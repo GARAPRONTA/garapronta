@@ -1,20 +1,20 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 28/11/2026 18:39 · 22 giorni · 632 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 28/11/2026 17:49 · 22 giorni · 632 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 404 su 632 (64%)**
-- Sulle gare con documenti pubblici (escluse 25 a inviti): **67%**
+- **Lette con i documenti: 402 su 632 (64%)**
+- Sulle gare con documenti pubblici (escluse 25 a inviti): **66%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 404 |
-| nessun file trovato | 110 |
-| bloccata | 73 |
+| ok | 402 |
+| nessun file trovato | 109 |
+| bloccata | 75 |
 | documenti riservati agli invitati | 25 |
 | file senza testo | 13 |
-| troppo lenta | 4 |
+| troppo lenta | 5 |
 | link senza file | 2 |
 | progetto su cloud da scaricare dall'Italia | 1 |
 
@@ -22,15 +22,15 @@ Ultimo aggiornamento: 28/11/2026 18:39 · 22 giorni · 632 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 28 | 61 | bloccata 30, nessun file trovato 30, file senza testo 1 |
+| Traspare | 27 | 62 | bloccata 30, nessun file trovato 30, file senza testo 1, troppo lenta 1 |
 | TuttoGare | 54 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
-| www.acquistinretepa.it | 2 | 19 | nessun file trovato 19 |
-| Maggioli PortaleAppalti | 103 | 15 | bloccata 4, nessun file trovato 4, troppo lenta 3, file senza testo 3, progetto su cloud da scaricare dall'Italia 1 |
+| www.acquistinretepa.it | 0 | 21 | nessun file trovato 21 |
+| Maggioli PortaleAppalti | 103 | 15 | bloccata 5, nessun file trovato 3, troppo lenta 3, file senza testo 3, progetto su cloud da scaricare dall'Italia 1 |
 | www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
 | acquisti.stradeanas.it | 0 | 8 | bloccata 7, nessun file trovato 1 |
 | app.albofornitori.it | 0 | 6 | nessun file trovato 6 |
-| www.ariaspa.it | 0 | 6 | nessun file trovato 6 |
 | eprocurement.gruppofs.it | 0 | 5 | bloccata 5 |
+| www.ariaspa.it | 1 | 5 | nessun file trovato 5 |
 | piattaforma.asmecomm.it | 25 | 4 | documenti riservati agli invitati 4 |
 | eappalti.regione.fvg.it | 0 | 4 | bloccata 3, nessun file trovato 1 |
 | sardegnacat.regione.sardegna.it | 37 | 3 | nessun file trovato 2, bloccata 1 |
@@ -62,7 +62,7 @@ Ultimo aggiornamento: 28/11/2026 18:39 · 22 giorni · 632 gare di lavori (bandi
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
 | 2026/11/27 | BE00789D8C | sac3.halleysac.it | nessun file trovato | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
-| 2026/11/27 | BDFFE68501 | Maggioli PortaleAppalti | nessun file trovato | https://provinciacomo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01790 |
+| 2026/11/27 | BDFFE68501 | Maggioli PortaleAppalti | bloccata (HTTP 403) | https://provinciacomo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01790 |
 | 2026/11/27 | BDFA961A4D | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
 | 2026/11/27 | BDF804C368 | Traspare | bloccata (HTTP 403) | https://trasparenza.porto.trieste.it/page/10/bandi-di-gara-e-contratti.html |
 | 2026/11/27 | BDEA5594A8 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125386 |
@@ -73,7 +73,7 @@ Ultimo aggiornamento: 28/11/2026 18:39 · 22 giorni · 632 gare di lavori (bandi
 | 2026/11/26 | BDF68F50AF | www.ats-brianza.it | nessun file trovato | https://www.ats-brianza.it |
 | 2026/11/26 | BDF018EC1C | eprocurement.gruppofs.it | bloccata (HTTP 500) | http://eprocurement.gruppofs.it |
 | 2026/11/26 | BCEC107BE9 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
-| 2026/11/25 | BDF50EA968 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it |
+| 2026/11/25 | BDF4F8A6EE | Traspare | troppo lenta | https://massafra.traspare.com/announcements/861 |
 | 2026/11/25 | BDF282113B | TuttoGare | documenti riservati agli invitati | https://parmainfrastrutture.tuttogare.it/gare/dettaglio.php?codice=738 |
 | 2026/11/25 | BDF26B225F | sardegnacat.regione.sardegna.it | nessun file trovato | https://sardegnacat.regione.sardegna.it/Application/CustomDoc/DettaglioProcedura.asp?ID=10 |
 | 2026/11/25 | BDF18B24C2 | Traspare | nessun file trovato | https://trasparenza.comune.cremona.it/bandi-gara-contratti/atti-amministrazioni-aggiudicat |
@@ -92,7 +92,7 @@ Ultimo aggiornamento: 28/11/2026 18:39 · 22 giorni · 632 gare di lavori (bandi
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
 | 2026/11/24 | BDEDA54D30 | Maggioli PortaleAppalti | troppo lenta | https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26012 |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
-| 2026/11/24 | BDED597433 | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
+| 2026/11/24 | BDED597433 | www.halleyweb.com | bloccata (URLError) | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
 | 2026/11/24 | BDECEB0207 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
