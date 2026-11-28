@@ -1,14 +1,38 @@
-"""Diagnosi sul server italiano: il lettore sulle gare difficili, con il tempo e l'esito."""
-import json, subprocess, sys, time, gzip
-PROVE = [('BD9032932E', 'https://app.albofornitori.it/alboeproc/albo_apsholding?customEntryView=elencoBandiAlboByLinkEntryView&idProcedura=943'), ('BD7CD0FBC5', 'https://eprocurement.gruppofs.it/esop/toolkit/negotiation/rfq/modify/configuration/initStepReadOnly.si?reset=true&isOnModification=false&_ncp=1792672144377.1581279-4'), ('BD8F1EB8A0', 'https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml'), ('BD70CECD5F', 'https://www.ariaspa.it'), ('BD9C3E2D59', 'https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_c02508c8-28be-43d1-142ca-352a188207f3'), ('BD8728892D', 'https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=25946'), ('BD98FD6A0A', 'https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti'), ('BD99F9ACA6', 'https://eappalti.regione.fvg.it/esop/guest/go/opportunity/detail?opportunityId=26006'), ('BDAC9769CB', 'https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=7793015b-39c2-4c25-95d8-6e782d77b39b'), ('BDA1C220DF', 'https://vigevano.e-pal.it/L190/?idSezione=&activePage=&search='), ('BDC9A0AB95', 'https://www.muzza.it/'), ('BDCA456AE1', 'https://www.fvgstrade.it/it/31063/avviso-ricerca-di-mercato-codice-mc26pvs001-interventi-di-manutenzione-straordinaria-per-il-ripristino-funzionale-dei-piani-viabili-lungo-tratte-di-piste-ciclabili-ciclopedonali-in-gestione-a-friuli-venezia-giulia-strade-s-p-a'), ('BDC7B818CB', 'https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26010'), ('BDD5E6DBD3', 'http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx'), ('BDFCAFB4E7', 'https://cuc-comunitamontanativoli.org/PortaleAppalti/it/procedure/codice/G00267')]
-for cig, url in PROVE:
-    t = time.time()
-    try:
-        p = subprocess.run([sys.executable, "/opt/garapronta/documenti.py", "--una", url, f"/tmp/dg/{cig}", cig, ""],
-                           capture_output=True, text=True, timeout=420)
-        out, err = p.stdout.strip()[-300:], p.stderr.strip()[-600:]
-    except Exception as e:
-        out, err = "", repr(e)
-    print(f"== {round(time.time() - t):4}s {out} {url[:90]}", flush=True)
-    if err:
-        print("   ERR", err)
+"""Diagnosi sul server italiano: browser_scarica passo per passo su JAGGAER (Anas) e Maggioli (Bari)."""
+import sys, time, traceback
+sys.path.insert(0, "/opt/garapronta")
+import documenti, lettori
+from playwright.sync_api import sync_playwright
+for url in ["https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
+            "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26013"]:
+    print("==", url, flush=True)
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        ctx = b.new_context(user_agent=documenti.UA, locale="it-IT", accept_downloads=True)
+        pg = ctx.new_page()
+        try:
+            pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+            pg.wait_for_timeout(8000)
+            print("   pagina:", pg.url, "link:", pg.locator("a").count())
+            documenti._cookie_e_sezione(pg)
+            html = pg.content()
+            links = lettori.link_file(html, pg.url)
+            print("   link trovati:", len(links), links[:3])
+            for u in links[:2]:
+                try:
+                    r = ctx.request.get(u, timeout=60000, headers={"referer": pg.url})
+                    print("   request:", r.status, r.headers.get("content-type"), len(r.body()), r.body()[:60])
+                except Exception as e:
+                    print("   request errore:", repr(e)[:200])
+                try:
+                    with pg.expect_download(timeout=25000) as dl:
+                        pg.evaluate("u => { const a = document.createElement('a'); a.href = u; document.body.appendChild(a); a.click(); }", u)
+                    print("   download:", dl.value.suggested_filename)
+                except Exception as e:
+                    print("   download errore:", repr(e)[:200], "| pagina ora:", pg.url)
+            t0 = time.time()
+            l, f = documenti._scarica_pagina(pg, ctx, t0)
+            print("   _scarica_pagina:", len(l), "link", len(f), "file", [n for n, _ in f][:5])
+        except Exception:
+            traceback.print_exc()
+        b.close()
