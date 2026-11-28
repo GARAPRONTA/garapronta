@@ -193,6 +193,15 @@ def testo_da(nome, data):
         t = re.sub(r"\\[a-z]+-?\d* ?|[{}]", "", t)
         if len(t.strip()) > 100:
             return "doc", t
+    if n.endswith(".doc") and data[:4] == b"\xd0\xcf\x11\xe0" and (shutil.which("antiword") or shutil.which("catdoc")):
+        with tempfile.NamedTemporaryFile(suffix=".doc", delete=False) as f:     # Word 97-2003
+            f.write(data)
+        prog = ["antiword", "-w", "0", f.name] if shutil.which("antiword") else ["catdoc", "-w", f.name]
+        r = subprocess.run(prog, capture_output=True, timeout=60)
+        os.unlink(f.name)
+        t = r.stdout.decode("utf-8", "ignore")
+        if t.strip():
+            return "doc", t
     if n.endswith((".doc", ".docx", ".rtf", ".odt")):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, os.path.basename(nome) or "x.doc")
