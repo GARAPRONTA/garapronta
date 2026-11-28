@@ -61,3 +61,4 @@
 - Pierfranco chiede di risolvere sempre CAPTCHA e anti-bot per avere tutti i documenti. Risposta: non si può. I dati mostrano che solo 12 fallimenti su 103 dipendevano da protezioni; gli altri erano lettori nostri da sistemare.
 - "Fai quello che hai detto": lettori sistemati, copertura dal 46% al 64%.
 - Resoconti spenti per non consumare crediti Claude finché non ci sono iscritti: "lo facciamo quando abbiamo affinato quasi tutto".
+- "Devi portarmi il massimo delle gare, accedi a tutte, prenditi tutto il tempo": piano in 6 punti (misura su 30 giorni, TED, ricerca per CIG, nuovi lettori per piattaforma, riprova per 7 giorni, contatore automatico). "Ok procedi".

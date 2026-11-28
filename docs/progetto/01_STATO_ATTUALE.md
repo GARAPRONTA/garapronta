@@ -49,7 +49,20 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Due email già scritte per chiedere l'accesso a Traspare e Consip (MEPA), non inviate: per ora si è scelto il solo link.
 
 ## Prossimo lavoro tecnico deciso
-0. Altri lettori: ricerca per CIG su ARIA/Sintel, JAGGAER (Anas, Acea, FS), Maggioli che non risponde. Traspare e MEPA solo con autorizzazione.
+0. **Obiettivo di Pierfranco (28/11): il massimo delle gare con i documenti, "neanche il 90, il massimo".** Misura su 30 giorni (632 gare): 59% di partenza, 61% dopo il primo giro di correzioni. Fatto il 28/11:
+   - giro TED (indirizzo dei documenti dall'avviso europeo);
+   - ricerca della gara per CIG o titolo quando il link porta alla home;
+   - Chrome quando la risposta è negata o il certificato non si verifica con urllib, con download tramite la rete di Chrome: Maggioli Bari e Tivoli ora funzionano;
+   - lettore SITAT Toscana;
+   - link JAGGAER (DownloadProxy);
+   - riprova automatica per 7 giorni;
+   - rapporto automatico in 09_COPERTURA.md.
+
+   Ancora aperti:
+   - JAGGAER (Anas, FVG, FS): dal server la pagina pubblica resta vuota;
+   - Sintel e ARIA quando il link porta alla home;
+   - net4market/albofornitori;
+   - Traspare (34) e MEPA (21): bloccano i programmi, serve l'autorizzazione; le email sono scritte e aspettano il sì di Pierfranco per partire.
 1. **"Gare prima che escano"** (leva 3 della visione). Proposta del 26/11; Pierfranco ha chiesto di fermarsi un attimo per preparare questa cartella. Il piano:
    - studiare le fonti: programmi triennali sul portale MIT Servizio Contratti Pubblici e su 10 portali regionali (Basilicata, Bolzano, Emilia-Romagna, Friuli-Venezia Giulia, Liguria, Lombardia, Marche, Toscana, Trento, Valle d'Aosta);
    - costruire una banca dei lavori programmati (CUI, descrizione, importo, anno, priorità, CUP);
