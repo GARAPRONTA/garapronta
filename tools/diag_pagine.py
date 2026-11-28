@@ -16,7 +16,7 @@ PAGINE = {
     "fvgstrade": "https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-venezia-giulia-strade-s-p-a-accordo-quadro-per-interve",
     "ted_808161": "https://ted.europa.eu/it/notice/808161-2026/xml",
 }
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "diag"
 SOLO = set(sys.argv[2].split(",")) if len(sys.argv) > 2 and sys.argv[2] else None
 os.makedirs(OUT, exist_ok=True)
