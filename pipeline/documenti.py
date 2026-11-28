@@ -512,9 +512,85 @@ def browser_start(url):
     return files
 
 
+
+def browser_sintel(cig):
+    """Sintel (Lombardia/ARIA): l'ente dà spesso solo il link alla home o alla ricerca. La ricerca pubblica ha il campo
+    'Codice CIG': lo compilo come una persona, apro la procedura trovata e scarico gli allegati."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return []
+    files = []
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        ctx = b.new_context(user_agent=UA, locale="it-IT", accept_downloads=True)
+        pg = ctx.new_page()
+        try:
+            pg.goto("https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml", wait_until="domcontentloaded", timeout=60000)
+            pg.wait_for_timeout(5000)
+            pg.locator("input[id$=cigCodeArca]").first.fill(cig, timeout=5000)
+            pg.get_by_role("button", name="Applica").first.click(timeout=5000)
+            pg.wait_for_timeout(8000)
+            det = pg.locator("a[href*=auctionDetail]")
+            if det.count():
+                href = det.first.get_attribute("href")
+                pg.goto(urljoin("https://www.sintel.regione.lombardia.it/eprocdata/", href), wait_until="domcontentloaded", timeout=60000)
+                pg.wait_for_timeout(5000)
+                _cookie_e_sezione(pg)
+                _, files = _scarica_pagina(pg, ctx, time.time())
+        except Exception:
+            pass
+        finally:
+            b.close()
+    return files
+
+
+def roma_suaff(url):
+    """Comune di Roma (SUAFF): la pagina della trasparenza legge un servizio pubblico con l'elenco dei documenti."""
+    m = re.search(r"/repository/(\d+)", url)
+    if not m:
+        return []
+    base = f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/trasparenza/{m.group(1)}"
+    out = []
+    for sez in ("Pubblicazione", "Affidamento"):
+        st, hd, body, _ = _get(f"{base}/repositorydoc?sezione={sez}&page=0&size=100", headers={"accept": "application/json"})
+        if st != 200 or body[:1] not in (b"{", b"["):
+            continue
+        j = json.loads(body)
+        righe = j.get("content", j) if isinstance(j, dict) else j
+        for r in righe if isinstance(righe, list) else []:
+            if not isinstance(r, dict):
+                continue
+            nome = r.get("nomeFile") or r.get("nome") or r.get("fileName") or r.get("titolo") or "documento.pdf"
+            link = next((v for k, v in r.items() if isinstance(v, str) and v.startswith("http")), None)
+            ident = r.get("id") or r.get("idDocumento") or r.get("idDoc")
+            prove = [link] if link else []
+            if ident:
+                prove += [f"{base}/repositorydoc/{ident}/download", f"{base}/download/{ident}",
+                          f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/documento/{ident}/download"]
+            for u in prove:
+                try:
+                    st, hd, data, _ = _get(u)
+                except Exception:
+                    continue
+                if st == 200 and data and "text/html" not in hd.get("content-type", "") and data[:1] != b"{":
+                    out.append((nome, data))
+                    break
+    return out[:MAX_FILES]
+
 def gara(cig, url, titolo=""):
     """Scarica i documenti di una gara. Restituisce (esito, metodo, files)."""
     metodo = "diretto"
+    if "sintel.regione.lombardia.it" in url or re.search(r"ariaspa\.it/?($|wps|\?)", url):
+        fl = browser_sintel(cig)
+        if fl:
+            return "ok", "browser-sintel", fl
+        if "auctionDetail" not in url:
+            return "nessun file trovato", "browser-sintel", []
+    if "comune.roma.it/SUAFF-public" in url:
+        fl = roma_suaff(url)
+        if fl:
+            return "ok", "api-roma", fl
     if "start.toscana.it" in url:
         try:
             fl = [(e[1], e[2]) for e in lettori.start_toscana(url, _get) if e[0] == "file"]
