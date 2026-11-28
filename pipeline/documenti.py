@@ -1125,7 +1125,7 @@ def main():
     os.makedirs(base, exist_ok=True)
     if (solo or gia_ok) and os.path.exists(f"{base}/rapporto.json"):   # tengo le gare già lette, aggiorno le altre
         nuovi = {r["cig"] for r in rapporto}
-        vecchio = [r for r in json.load(open(f"{base}/rapporto.json")) if r["cig"] not in nuovi and (r["cig"] not in solo if solo else r["cig"] in gia_ok)]
+        vecchio = [r for r in json.load(open(f"{base}/rapporto.json")) if r["cig"] not in nuovi]   # tutte le altre restano com'erano
         rapporto = vecchio + rapporto
     os.makedirs(base, exist_ok=True)
     json.dump(rapporto, open(f"{base}/rapporto.json", "w"), ensure_ascii=False, indent=1)
