@@ -1,33 +1,28 @@
-"""Diagnosi sul server italiano, passo passo: cosa trova il lettore diretto e il browser sulla coda lunga."""
-import sys, time, json, re
+"""Diagnosi sul server italiano: come si scarica un documento dalla trasparenza del Comune di Roma (SUAFF)."""
+import sys
 sys.path.insert(0, "/opt/garapronta")
-import documenti, lettori
+import documenti
 from playwright.sync_api import sync_playwright
-PROVE = [('BD9D09EF95', 'https://magenta.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/3199134'), ('BD97D19370', 'https://adespa.acquistitelematici.it/tender-esiti/dettaglio/697'), ('BD9032932E', 'https://app.albofornitori.it/alboeproc/albo_apsholding?customEntryView=elencoBandiAlboByLinkEntryView&idProcedura=943'), ('BDAC9769CB', 'https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=7793015b-39c2-4c25-95d8-6e782d77b39b'), ('BD98FD6A0A', 'https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti'), ('BD92DA1F06', 'https://marinadigioiosaionica.tuttogare.it/gare/dettaglio.php?codice=42'), ('BD9C3E2D59', 'https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_c02508c8-28be-43d1-142ca-352a188207f3')]
-for cig, url in PROVE:
-    print("==", cig, url, flush=True)
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    ctx = b.new_context(user_agent=documenti.UA, locale="it-IT", accept_downloads=True)
+    pg = ctx.new_page()
+    rich = []
+    ctx.on("request", lambda r: rich.append(f"{r.method} {r.url[:200]}"))
+    pg.goto("https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/61205", wait_until="domcontentloaded", timeout=60000)
+    pg.wait_for_timeout(12000)
+    els = pg.locator("a, button, span, td, li").filter(has_text=documenti.EST_RE)
+    print("voci con nome di file:", els.count())
+    for i in range(min(els.count(), 3)):
+        print("  voce:", els.nth(i).inner_text()[:80], "| tag:", els.nth(i).evaluate("e => e.outerHTML.slice(0,300)"))
+    n0 = len(rich)
     try:
-        st, h, body, fu = documenti._get(url)
-        print("   diretto:", st, len(body), fu[:100], h.get("content-type"))
-        if body[:4] != b"%PDF":
-            l = lettori.link_file(body.decode("utf-8", "ignore"), fu)
-            print("   link diretti:", len(l), l[:4])
+        with pg.expect_download(timeout=15000) as dl:
+            els.first.click(timeout=4000)
+        print("download:", dl.value.url, dl.value.suggested_filename)
     except Exception as e:
-        print("   diretto errore:", repr(e)[:200])
-    try:
-        with sync_playwright() as p:
-            b = p.chromium.launch()
-            ctx = b.new_context(user_agent=documenti.UA, locale="it-IT", accept_downloads=True)
-            pg = ctx.new_page()
-            pg.goto(url, wait_until="domcontentloaded", timeout=60000)
-            pg.wait_for_timeout(9000)
-            html = pg.content()
-            l = lettori.link_file(html, pg.url)
-            print("   chrome:", pg.url[:100], "a:", pg.locator("a").count(), "link file:", len(l), l[:4])
-            testo = (pg.inner_text("body") or "")
-            print("   CIG nel testo:", cig in testo, "| testo:", testo[:500].replace("\n", " | "))
-            altri = pg.eval_on_selector_all("a", "els => els.map(e => [e.innerText.trim().slice(0,60), (e.getAttribute('href')||'').slice(0,120), (e.getAttribute('onclick')||'').slice(0,80)]).filter(x => /allegat|document|scarica|download|pdf|p7m|zip|bando|disciplinare/i.test(x.join(' ')))")
-            print("   ancore documento:", altri[:12])
-            b.close()
-    except Exception as e:
-        print("   chrome errore:", repr(e)[:200])
+        print("niente download:", repr(e)[:120])
+    pg.wait_for_timeout(3000)
+    print("pagine aperte:", [x.url[:150] for x in ctx.pages])
+    print("richieste dopo il clic:", [x for x in rich[n0:] if "comune.roma" in x][:15])
+    b.close()
