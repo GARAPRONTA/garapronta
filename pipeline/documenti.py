@@ -369,7 +369,7 @@ def _scarica_pagina(pg, ctx, t0):
     return links, files
 
 
-SEZIONI_BANDI = ("Bandi e avvisi", "Bandi e avvisi in corso", "Bandi di gara", "Gare in corso", "Procedure in corso",
+SEZIONI_BANDI = ("Amministrazione trasparente", "Amministrazione Trasparente", "Bandi di gara e contratti", "Albo pretorio", "Albo Pretorio", "Bandi e avvisi", "Bandi e avvisi in corso", "Bandi di gara", "Gare in corso", "Procedure in corso",
                  "Bandi", "Gare", "Avvisi e gare attive", "Elenco bandi e avvisi in corso lavori", "Bandi aperti")
 
 
@@ -958,7 +958,7 @@ def main():
     giorno = os.environ.get("DATA") or giorno_default()
     d = datetime.strptime(giorno, "%d/%m/%Y")
     avvisi = json.load(gzip.open(f"data/{d:%Y/%m/%d}.json.gz", "rt"))
-    righe, titoli, ted = [], {}, {}
+    righe, titoli, ted, cf_di = [], {}, {}, {}
     for a in avvisi:
         if a["tipo"] != "avviso" or a["tipologia"] not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
             continue
@@ -967,6 +967,8 @@ def main():
                 righe.append((it["cig"], a["link"], a["tipologia"]))
                 if a.get("ted"):
                     ted[it["cig"]] = a["ted"]
+                if a.get("cf_ente"):
+                    cf_di[it["cig"]] = a["cf_ente"]
                 titoli[it["cig"]] = (a.get("titolo") or it.get("descr") or "")[:200]
                 break
     solo = {x.strip() for x in (os.environ.get("SOLO_CIG") or "").split(",") if x.strip()}
@@ -1075,6 +1077,41 @@ def main():
                 except Exception as e:
                     print(f"  Server italiano non disponibile (TED): {e}", flush=True)
             print(f"  TED: {sum(1 for v in alt if risultati[alt[v]]['esito'] == 'ok')} recuperate", flush=True)
+    # --- giro "sito dell'ente": Traspare e MEPA bloccano i programmi; spesso l'ente pubblica bando e disciplinare
+    # anche sul proprio sito (Amministrazione trasparente, Bandi di gara, Albo pretorio). Il sito viene dall'Indice PA.
+    try:
+        siti = json.load(gzip.open("indici/ipa_siti.json.gz", "rt"))
+    except Exception:
+        siti = {}
+    try:
+        alt_cf = {c: v.get("cf", "") for c, v in json.load(open("diag/alternative.json")).items()}
+    except Exception:
+        alt_cf = {}
+    bloccate = [u for u, r in risultati.items() if r["esito"] != "ok" and re.search(r"traspare\.com|acquistinretepa", u)]
+    da_sito = {}
+    for u in bloccate:
+        cf = cf_di.get(unici[u]) or alt_cf.get(unici[u], "")
+        if siti.get(cf):
+            da_sito[siti[cf]] = u
+    if da_sito:
+        print(f"\n== Sito dell'ente: {len(da_sito)} gare Traspare/MEPA da cercare sul sito istituzionale", flush=True)
+        ancora = list(da_sito)
+        if os.environ.get("VPS_HOST") and os.environ.get("SSHPASS"):
+            try:
+                for v, ris in vps_giro(ancora, {v: unici[da_sito[v]] for v in ancora}, titoli, base).items():
+                    cig = unici[da_sito[v]]
+                    try:      # sul sito dell'ente si trova di tutto: tengo solo se i documenti citano il CIG della gara
+                        testi = json.load(gzip.open(f"{base}/{cig}/testi.json.gz", "rt"))
+                        giusti = any(cig in (x.get("testo") or "") for x in testi)
+                    except Exception:
+                        giusti = False
+                    if giusti:
+                        risultati[da_sito[v]] = {**ris, "metodo": "sito-ente/server-IT/" + ris.get("metodo", "")}
+                    else:
+                        shutil.rmtree(f"{base}/{cig}", ignore_errors=True)
+            except Exception as e:
+                print(f"  Server italiano non disponibile (sito ente): {e}", flush=True)
+        print(f"  sito dell'ente: {sum(1 for v in da_sito if risultati[da_sito[v]]['esito'] == 'ok')} recuperate", flush=True)
     esiti, per_piatt, rapporto = Counter(), {}, []
     for cig, url, tip in righe:
         r = risultati[url]

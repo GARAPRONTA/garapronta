@@ -119,6 +119,18 @@ def scarica(giorno):
     return out
 
 
+
+def _campi(x, path=""):
+    """Tutte le coppie (percorso, valore) di un pezzo di template ANAC."""
+    if isinstance(x, dict):
+        for k, v in x.items():
+            yield from _campi(v, f"{path}.{k}")
+    elif isinstance(x, list):
+        for i, v in enumerate(x):
+            yield from _campi(v, f"{path}[{i}]")
+    else:
+        yield path, x
+
 def estrai(a):
     t = ((a.get("templates") or [{}])[0] or {}).get("template") or {}
     A, B, C = sezione(t, "A"), sezione(t, "B"), sezione(t, "C")
@@ -154,6 +166,7 @@ def estrai(a):
         "procedura": trova(B, "tipo_procedura_aggiudicazione"),
         "link": trova(B, "documenti_di_gara_link") or trova(C, "documenti_di_gara_link"),
         "ted": (t.get("metadata") or {}).get("link_eform_ted"),
+        "cf_ente": next((str(v) for k, v in _campi(A) if "codice_fiscale" in k and re.fullmatch(r"\d{11}", str(v or ""))), ""),
         "items": items,
     }
 
