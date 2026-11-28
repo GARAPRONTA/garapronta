@@ -63,3 +63,4 @@
 - Resoconti spenti per non consumare crediti Claude finché non ci sono iscritti: "lo facciamo quando abbiamo affinato quasi tutto".
 - "Devi portarmi il massimo delle gare, accedi a tutte, prenditi tutto il tempo": piano in 6 punti (misura su 30 giorni, TED, ricerca per CIG, nuovi lettori per piattaforma, riprova per 7 giorni, contatore automatico). "Ok procedi".
 - "Riscrivimi quando sei almeno all'80%". Arrivati al 63%: il resto dipende soprattutto dalle autorizzazioni di Traspare e Consip, quindi si chiede di nuovo il sì per inviarle.
+- "Concentrati solo su Traspare e MEPA, trova un modo, senza mail". Provate le vie pubbliche alternative: sito istituzionale dell'ente dall'Indice PA (47 enti su 50), link ANAC, TED. Risultato: 1 gara recuperata su 50. I documenti di queste gare stanno quasi solo sulle due piattaforme. Non si aggirano i blocchi.

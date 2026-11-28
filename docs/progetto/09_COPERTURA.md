@@ -1,17 +1,17 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 28/11/2026 17:12 · 22 giorni · 632 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 28/11/2026 18:39 · 22 giorni · 632 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 398 su 632 (63%)**
-- Sulle gare con documenti pubblici (escluse 25 a inviti): **66%**
+- **Lette con i documenti: 404 su 632 (64%)**
+- Sulle gare con documenti pubblici (escluse 25 a inviti): **67%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 398 |
-| nessun file trovato | 112 |
-| bloccata | 77 |
+| ok | 404 |
+| nessun file trovato | 110 |
+| bloccata | 73 |
 | documenti riservati agli invitati | 25 |
 | file senza testo | 13 |
 | troppo lenta | 4 |
@@ -22,9 +22,9 @@ Ultimo aggiornamento: 28/11/2026 17:12 · 22 giorni · 632 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 24 | 65 | bloccata 34, nessun file trovato 30, file senza testo 1 |
+| Traspare | 28 | 61 | bloccata 30, nessun file trovato 30, file senza testo 1 |
 | TuttoGare | 54 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
-| www.acquistinretepa.it | 0 | 21 | nessun file trovato 21 |
+| www.acquistinretepa.it | 2 | 19 | nessun file trovato 19 |
 | Maggioli PortaleAppalti | 103 | 15 | bloccata 4, nessun file trovato 4, troppo lenta 3, file senza testo 3, progetto su cloud da scaricare dall'Italia 1 |
 | www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
 | acquisti.stradeanas.it | 0 | 8 | bloccata 7, nessun file trovato 1 |
@@ -73,11 +73,7 @@ Ultimo aggiornamento: 28/11/2026 17:12 · 22 giorni · 632 gare di lavori (bandi
 | 2026/11/26 | BDF68F50AF | www.ats-brianza.it | nessun file trovato | https://www.ats-brianza.it |
 | 2026/11/26 | BDF018EC1C | eprocurement.gruppofs.it | bloccata (HTTP 500) | http://eprocurement.gruppofs.it |
 | 2026/11/26 | BCEC107BE9 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
-| 2026/11/25 | BDF5B38A5A | Traspare | bloccata (HTTP 403) | https://comunedicosenza.traspare.com/announcements/1077 |
-| 2026/11/25 | BDF5A1BF28 | Traspare | bloccata (HTTP 403) | https://cucdellagodiocchito.traspare.com/announcements/333 |
 | 2026/11/25 | BDF50EA968 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it |
-| 2026/11/25 | BDF4F8A6EE | Traspare | bloccata (HTTP 403) | https://massafra.traspare.com/announcements/861 |
-| 2026/11/25 | BDF4826D98 | Traspare | bloccata (HTTP 403) | https://cucdellagodiocchito.traspare.com/announcements/332 |
 | 2026/11/25 | BDF282113B | TuttoGare | documenti riservati agli invitati | https://parmainfrastrutture.tuttogare.it/gare/dettaglio.php?codice=738 |
 | 2026/11/25 | BDF26B225F | sardegnacat.regione.sardegna.it | nessun file trovato | https://sardegnacat.regione.sardegna.it/Application/CustomDoc/DettaglioProcedura.asp?ID=10 |
 | 2026/11/25 | BDF18B24C2 | Traspare | nessun file trovato | https://trasparenza.comune.cremona.it/bandi-gara-contratti/atti-amministrazioni-aggiudicat |
@@ -137,3 +133,7 @@ Ultimo aggiornamento: 28/11/2026 17:12 · 22 giorni · 632 gare di lavori (bandi
 | 2026/11/18 | BDD743BA3D | cloudanac.cittametropolitana.na.it:9191 | bloccata (URLError) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=ab963512-48df-4c28-a |
 | 2026/11/18 | BDD6DAF32B | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_1d1baab2-6add-4f69-c |
 | 2026/11/18 | BDD6644410 | eappalti.regione.fvg.it | bloccata (HTTP 500) | https://eappalti.regione.fvg.it/esop/guest/go/opportunity/detail?opportunityId=26100 |
+| 2026/11/18 | BDD5E6DBD3 | www.empulia.it | nessun file trovato | http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx |
+| 2026/11/18 | BDD415BE7D | Traspare | bloccata (HTTP 403) | https://comunedicosenza.traspare.com/announcements/1061 |
+| 2026/11/18 | BDD404E085 | Traspare | bloccata (HTTP 403) | https://comunedicosenza.traspare.com/announcements/1059 |
+| 2026/11/18 | BDD404BE07 | autobrennero.acquistitelematici.it | bloccata (HTTP 404) | https://autobrennero.acquistitelematici.it/tender-esiti/dettaglio/8475 |

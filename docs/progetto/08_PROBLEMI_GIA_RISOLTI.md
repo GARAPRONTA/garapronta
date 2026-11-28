@@ -27,4 +27,5 @@
 | Portali trasparenza JCityGov | Link in window.open(atob('…')) | link_file decodifica il base64 |
 | .docx con 0 caratteri | LibreOffice non installato | Testo letto dall'XML dentro il file (docx, odt), RTF a parte |
 | PDF scansionati senza testo | Nessun OCR | Tesseract italiano, fino a 25 pagine, solo sui documenti principali |
+| Copertura gonfiata (83%) dopo una prova mirata | L'unione del rapporto teneva solo le gare già lette e quelle riprovate | Unione corretta: restano tutte le altre; 144 righe ripristinate dalla storia git |
 | Numeri del parser come "5.78 kg" | Il punto delle migliaia italiano a volte è letto come decimale | DA SISTEMARE in computo.voci(): quantità con il punto delle migliaia |
