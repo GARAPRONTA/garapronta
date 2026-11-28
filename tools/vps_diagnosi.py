@@ -3,7 +3,7 @@ import sys, time, traceback
 sys.path.insert(0, "/opt/garapronta")
 import documenti, lettori
 from playwright.sync_api import sync_playwright
-for url in ["https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
+for url in ["https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304", "https://eappalti.regione.fvg.it/esop/guest/go/opportunity/detail?opportunityId=26006",
             "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26013"]:
     print("==", url, flush=True)
     with sync_playwright() as p:
@@ -11,6 +11,9 @@ for url in ["https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opp
         ctx = b.new_context(user_agent=documenti.UA, locale="it-IT", accept_downloads=True)
         pg = ctx.new_page()
         try:
+            l, f = documenti.browser_scarica(url)
+            print("   browser_scarica:", len(l), "link", len(f), "file", [n for n, _ in f][:6], flush=True)
+            continue
             pg.goto(url, wait_until="domcontentloaded", timeout=60000)
             pg.wait_for_timeout(8000)
             print("   pagina:", pg.url, "link:", pg.locator("a").count())
