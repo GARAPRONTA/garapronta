@@ -152,14 +152,6 @@
   "file": 6
  },
  {
-  "cig": "BDA8A421A5",
-  "url": "https://irsapsicilia.traspare.com/announcements/198",
-  "piattaforma": "Traspare",
-  "esito": "bloccata (HTTP 403)",
-  "metodo": "diretto",
-  "file": 0
- },
- {
   "cig": "BD96E63F9F",
   "url": "https://acquisti.stradeanas.it",
   "piattaforma": "acquisti.stradeanas.it",
@@ -200,6 +192,14 @@
   "file": 0
  },
  {
+  "cig": "BDA8A421A5",
+  "url": "https://irsapsicilia.traspare.com/announcements/198",
+  "piattaforma": "Traspare",
+  "esito": "bloccata (HTTP 403)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
   "cig": "BD99F9ACA6",
   "url": "https://eappalti.regione.fvg.it/esop/guest/go/opportunity/detail?opportunityId=26006",
   "piattaforma": "eappalti.regione.fvg.it",
@@ -212,7 +212,7 @@
   "url": "https://www.sintel.regione.lombardia.it",
   "piattaforma": "www.sintel.regione.lombardia.it",
   "esito": "nessun file trovato",
-  "metodo": "browser",
+  "metodo": "browser-sintel",
   "file": 0
  },
  {
@@ -220,7 +220,7 @@
   "url": "https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml",
   "piattaforma": "www.sintel.regione.lombardia.it",
   "esito": "nessun file trovato",
-  "metodo": "browser",
+  "metodo": "browser-sintel",
   "file": 0
  }
 ]
