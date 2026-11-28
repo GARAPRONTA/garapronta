@@ -456,8 +456,10 @@ def browser_scarica(url, cig="", titolo=""):
                     pass
                 if pg.locator("a").count() > 15:
                     break
-            _cookie_e_sezione(pg)
-            links, files = _scarica_pagina(pg, ctx, t0)
+            links, files = _scarica_pagina(pg, ctx, t0)          # prima così com'è (JAGGAER: i link sono già lì)
+            if not files:
+                _cookie_e_sezione(pg)
+                links, files = _scarica_pagina(pg, ctx, t0)
             if not files and cig and _trova_gara(pg, cig, titolo):
                 _cookie_e_sezione(pg)
                 links, files = _scarica_pagina(pg, ctx, time.time())
