@@ -25,6 +25,22 @@ righe = [f"# Copertura documenti di gara (aggiornata da sola ogni mattina)", "",
          f"- Sulle gare con documenti pubblici (escluse {ris} a inviti): **{tot['ok'] / max(1, n - ris):.0%}**", "",
          "## Esiti", "", "| Esito | Gare |", "|---|---|"]
 righe += [f"| {e} | {c} |" for e, c in tot.most_common()]
+def perche(e, u):
+    import re
+    from urllib.parse import urlparse
+    if e.startswith("documenti riservati"):
+        return "gara a inviti (documenti solo agli invitati)"
+    if re.search(r"traspare\.com|acquistinretepa|/esop/", u):
+        return "piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER)"
+    if re.search(r"esiti|esito", u, re.I):
+        return "gara già chiusa: l'ente ha tolto i documenti"
+    pth = urlparse(u).path.strip("/")
+    if not re.search(r"\d", u.split("//", 1)[-1].split("/", 1)[-1]) or re.search(r"sintelSearch|Home\.aspx|/wps/portal", u):
+        return "l'ente ha dato un link generico (home o sezione), non la gara"
+    return "da sistemare (lettore o sito)"
+motivi = Counter(perche(e, u) for g, cig, p, e, u in persi)
+righe += ["", "## Perché mancano", "", "| Motivo | Gare |", "|---|---|"]
+righe += [f"| {m} | {c} |" for m, c in motivi.most_common()]
 righe += ["", "## Piattaforme con più gare perse", "", "| Piattaforma | Lette | Perse | Motivi |", "|---|---|---|---|"]
 for p, c in sorted(per.items(), key=lambda x: -(sum(x[1].values()) - x[1]["ok"]))[:30]:
     perse = sum(c.values()) - c["ok"]
