@@ -295,6 +295,16 @@ def _scarica_pagina(pg, ctx, t0):
             ct = r.headers.get("content-type", "")
             if r.ok and body and len(body) < MAX_ARCH and ("text/html" not in ct or body[:4] == b"%PDF"):
                 files.append((nome_file(u, {k.lower(): v for k, v in r.headers.items()}), body))
+                continue
+        except Exception:
+            pass
+        # come una persona: clic su un link nella pagina, con la rete di Chrome (certificati, cookie, sessione)
+        try:
+            with pg.expect_download(timeout=25000) as dl:
+                pg.evaluate("u => { const a = document.createElement('a'); a.href = u; a.target = '_self';"
+                            " document.body.appendChild(a); a.click(); }", u)
+            d = dl.value
+            files.append((d.suggested_filename or nome_file(u, {}), open(d.path(), "rb").read()))
         except Exception:
             continue
     if files:
@@ -313,11 +323,24 @@ def _scarica_pagina(pg, ctx, t0):
             continue
         visti.add(testo)
         try:
-            with pg.expect_download(timeout=20000) as dl:
+            with pg.expect_download(timeout=12000) as dl:
                 el.click(timeout=4000)
+                pg.wait_for_timeout(1500)
+                for b in ("Download", "Scarica", "Scarica file", "Conferma"):   # finestra con il pulsante di download (JAGGAER)
+                    try:
+                        pg.get_by_role("button", name=b, exact=True).last.click(timeout=1500)
+                        break
+                    except Exception:
+                        continue
             d = dl.value
             files.append((d.suggested_filename or testo, open(d.path(), "rb").read()))
             n += 1
+            for b in ("Chiudi", "Annulla"):
+                try:
+                    pg.get_by_role("button", name=b, exact=True).last.click(timeout=800)
+                    break
+                except Exception:
+                    continue
             continue
         except Exception:
             pass
