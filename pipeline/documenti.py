@@ -446,12 +446,10 @@ def browser_scarica(url, cig="", titolo=""):
         pg = ctx.new_page()
         t0 = time.time()
         try:
-            m = re.search(r"(https?://[^/]+)/esop/guest/go/opportunity/detail\?opportunityId=(\d+)", url)
-            if m:     # JAGGAER (Anas, Acea, FS, eAppalti FVG): la pagina pubblica vera è quella del "toolkit"
-                url = f"{m.group(1)}/esop/toolkit/opportunity/ns/{m.group(2)}/detail.si"
+            lento = "/esop/" in url     # JAGGAER (Anas, Acea, FS, eAppalti FVG): la pagina pubblica si carica in più passaggi
             pg.goto(url, wait_until="domcontentloaded", timeout=60000)
             for _ in range(12):
-                pg.wait_for_timeout(2500)
+                pg.wait_for_timeout(5000 if lento else 2500)
                 try:
                     pg.get_by_text("Continua il caricamento della pagina in background").first.click(timeout=300)
                 except Exception:
