@@ -587,7 +587,41 @@ def roma_suaff(url):
                     break
     return out[:MAX_FILES]
 
-def gara(cig, url, titolo=""):
+SALTO_RE = re.compile(r"altri atti di gara|atti di gara|documentazione di gara|documenti di gara|documentazione completa|"
+                      r"vai alla (procedura|gara)|link alla (procedura|gara|piattaforma)|accedi alla (procedura|gara)|"
+                      r"piattaforma telematica|dettaglio (della )?(procedura|gara)", re.I)
+
+
+def salto(url):
+    """Pagine 'ponte' (trasparenza dell'ente, portali ANAC degli enti): un link porta alla piattaforma vera della gara."""
+    try:
+        st, hd, body, fu = _get(url)
+    except Exception:
+        return None
+    if st != 200 or body[:4] == b"%PDF":
+        return None
+    html = body.decode("utf-8", "ignore")
+    for href, testo in re.findall(r"<a[^>]+href=[\"']([^\"'#][^\"']*)[\"'][^>]*>(.*?)</a>", html, re.I | re.S):
+        t = re.sub(r"<[^>]+>|\s+", " ", testo).strip()
+        u = urljoin(fu, unescape(href))
+        if SALTO_RE.search(t) and u.startswith("http") and urlparse(u).netloc != urlparse(fu).netloc \
+                and "anticorruzione.it" not in u:
+            return u
+    return None
+
+
+def gara(cig, url, titolo="", _profondo=0):
+    esito, metodo, files = _gara(cig, url, titolo)
+    if esito != "ok" and not _profondo and not esito.startswith("documenti riservati"):
+        u = salto(url)
+        if u:
+            e2, m2, f2 = gara(cig, u, titolo, 1)
+            if e2 == "ok":
+                return e2, "ponte/" + m2, f2
+    return esito, metodo, files
+
+
+def _gara(cig, url, titolo=""):
     """Scarica i documenti di una gara. Restituisce (esito, metodo, files)."""
     metodo = "diretto"
     if "sintel.regione.lombardia.it" in url or re.search(r"ariaspa\.it/?($|wps|\?)", url):
