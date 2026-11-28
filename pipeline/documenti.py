@@ -980,6 +980,8 @@ def main():
         gia_ok = {r["cig"] for r in json.load(open(f"{base}/rapporto.json")) if r.get("esito") == "ok"}
         righe = [r for r in righe if r[0] not in gia_ok]
         print(f"   {len(gia_ok)} gare già lette nel giro precedente", flush=True)
+    if os.environ.get("SOLO_URL"):      # prove mirate: solo le gare il cui link corrisponde (es. traspare|acquistinretepa)
+        righe = [r for r in righe if re.search(os.environ["SOLO_URL"], r[1])]
     righe = righe[: int(os.environ.get("MAX_GARE", "200"))]
     print(f"== {giorno}: {len(righe)} gare di lavori da leggere · proxy {'sì' if os.environ.get('APIFY_TOKEN') else 'no'}", flush=True)
     base = f"testi/{d:%Y/%m/%d}"
