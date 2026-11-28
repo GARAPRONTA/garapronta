@@ -5,6 +5,7 @@
 - **Login:** Claude non inserisce password per autenticarsi.
 - **Protezioni anti-bot:** mai aggirarle (MEPA, Traspare, CAPTCHA). Il 28/11 Pierfranco ha chiesto di cambiare questa regola: non si può, è un limite di Claude in ogni chat. Si sistemano invece i lettori e si chiede l'accesso alle piattaforme. Niente flag per nascondere l'automazione, come --disable-blink-features=AutomationControlled.
 - **TLS:** mai disattivare la verifica (niente `curl -k`).
+- **Identità del programma:** lo user-agent dichiara "GaraPronta". Non lo si cambia per sembrare un browser normale quando un sito rifiuta il programma (28/11, caso JAGGAER).
 - **Workflow:** niente workflow che eseguono script arbitrari passati come input; solo script fissi nel repository.
 
 ## Crediti Claude

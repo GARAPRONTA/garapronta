@@ -62,3 +62,4 @@
 - "Fai quello che hai detto": lettori sistemati, copertura dal 46% al 64%.
 - Resoconti spenti per non consumare crediti Claude finché non ci sono iscritti: "lo facciamo quando abbiamo affinato quasi tutto".
 - "Devi portarmi il massimo delle gare, accedi a tutte, prenditi tutto il tempo": piano in 6 punti (misura su 30 giorni, TED, ricerca per CIG, nuovi lettori per piattaforma, riprova per 7 giorni, contatore automatico). "Ok procedi".
+- "Riscrivimi quando sei almeno all'80%". Arrivati al 63%: il resto dipende soprattutto dalle autorizzazioni di Traspare e Consip, quindi si chiede di nuovo il sì per inviarle.

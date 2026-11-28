@@ -1,53 +1,57 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 28/11/2026 12:44 · 6 giorni · 191 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 28/11/2026 17:12 · 22 giorni · 632 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 123 su 191 (64%)**
-- Sulle gare con documenti pubblici (escluse 12 a inviti): **69%**
+- **Lette con i documenti: 398 su 632 (63%)**
+- Sulle gare con documenti pubblici (escluse 25 a inviti): **66%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 123 |
-| nessun file trovato | 32 |
-| bloccata | 22 |
-| documenti riservati agli invitati | 12 |
-| troppo lenta | 1 |
-| link senza file | 1 |
+| ok | 398 |
+| nessun file trovato | 112 |
+| bloccata | 77 |
+| documenti riservati agli invitati | 25 |
+| file senza testo | 13 |
+| troppo lenta | 4 |
+| link senza file | 2 |
+| progetto su cloud da scaricare dall'Italia | 1 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 7 | 16 | bloccata 10, nessun file trovato 6 |
-| TuttoGare | 17 | 8 | documenti riservati agli invitati 7, nessun file trovato 1 |
-| Maggioli PortaleAppalti | 31 | 5 | bloccata 4, nessun file trovato 1 |
-| www.acquistinretepa.it | 0 | 5 | nessun file trovato 5 |
-| www.ariaspa.it | 0 | 4 | nessun file trovato 4 |
-| piattaforma.asmecomm.it | 6 | 3 | documenti riservati agli invitati 3 |
-| acquisti.stradeanas.it | 0 | 3 | bloccata 3 |
-| www.sintel.regione.lombardia.it | 2 | 2 | nessun file trovato 2 |
-| appalti.regionesiciliana.lavoripubblici.sicilia.it | 0 | 2 | documenti riservati agli invitati 2 |
-| app.albofornitori.it | 0 | 2 | nessun file trovato 2 |
-| sardegnacat.regione.sardegna.it | 18 | 1 | nessun file trovato 1 |
-| amagportalegare.aflink.it | 0 | 1 | nessun file trovato 1 |
-| autobrennero.acquistitelematici.it | 0 | 1 | bloccata 1 |
-| www.comune.cogoleto.ge.it | 0 | 1 | nessun file trovato 1 |
-| comune.rho.mi.it | 1 | 1 | nessun file trovato 1 |
-| www.empulia.it | 0 | 1 | nessun file trovato 1 |
-| vigevano.e-pal.it | 0 | 1 | nessun file trovato 1 |
-| drive.google.com | 0 | 1 | troppo lenta 1 |
-| procurement-gruppoacea.app.jaggaer.com | 0 | 1 | bloccata 1 |
-| provincia-rieti.acquistitelematici.it | 0 | 1 | bloccata 1 |
-| www.halleyweb.com | 0 | 1 | bloccata 1 |
-| www.ats-brianza.it | 0 | 1 | nessun file trovato 1 |
-| acquistionline.trenord.it | 0 | 1 | link senza file 1 |
-| eprocurement.gruppofs.it | 0 | 1 | bloccata 1 |
-| www.fvgstrade.it | 0 | 1 | nessun file trovato 1 |
-| sac3.halleysac.it | 0 | 1 | nessun file trovato 1 |
-| bandi.sanluigi.piemonte.it | 0 | 1 | nessun file trovato 1 |
-| eappalti.regione.fvg.it | 0 | 1 | nessun file trovato 1 |
+| Traspare | 24 | 65 | bloccata 34, nessun file trovato 30, file senza testo 1 |
+| TuttoGare | 54 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
+| www.acquistinretepa.it | 0 | 21 | nessun file trovato 21 |
+| Maggioli PortaleAppalti | 103 | 15 | bloccata 4, nessun file trovato 4, troppo lenta 3, file senza testo 3, progetto su cloud da scaricare dall'Italia 1 |
+| www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
+| acquisti.stradeanas.it | 0 | 8 | bloccata 7, nessun file trovato 1 |
+| app.albofornitori.it | 0 | 6 | nessun file trovato 6 |
+| www.ariaspa.it | 0 | 6 | nessun file trovato 6 |
+| eprocurement.gruppofs.it | 0 | 5 | bloccata 5 |
+| piattaforma.asmecomm.it | 25 | 4 | documenti riservati agli invitati 4 |
+| eappalti.regione.fvg.it | 0 | 4 | bloccata 3, nessun file trovato 1 |
+| sardegnacat.regione.sardegna.it | 37 | 3 | nessun file trovato 2, bloccata 1 |
+| www.comune.verona.it | 0 | 3 | file senza testo 3 |
+| cloudanac.cittametropolitana.na.it:9191 | 0 | 3 | bloccata 3 |
+| comune.rho.mi.it | 1 | 2 | nessun file trovato 2 |
+| vigevano.e-pal.it | 0 | 2 | nessun file trovato 2 |
+| www.portalegare.societagiubileo2025.it | 0 | 2 | bloccata 2 |
+| appalti.regionesiciliana.lavoripubblici.sicilia.it | 1 | 2 | documenti riservati agli invitati 2 |
+| www.muzza.it | 0 | 2 | link senza file 2 |
+| www.fvgstrade.it | 0 | 2 | nessun file trovato 2 |
+| autobrennero.acquistitelematici.it | 1 | 2 | bloccata 2 |
+| www.empulia.it | 0 | 2 | nessun file trovato 2 |
+| start.toscana.it | 30 | 1 | bloccata 1 |
+| intercenter.regione.emilia-romagna.it | 26 | 1 | nessun file trovato 1 |
+| www.polimi.it | 0 | 1 | nessun file trovato 1 |
+| cuctorredelgreco.acquistitelematici.it | 1 | 1 | nessun file trovato 1 |
+| acquistisacbo.tlk.app.jaggaer.com | 0 | 1 | bloccata 1 |
+| adespa.acquistitelematici.it | 0 | 1 | nessun file trovato 1 |
+| casaspa.acquistitelematici.it | 0 | 1 | file senza testo 1 |
+| gare.provincia.fr.it | 5 | 1 | file senza testo 1 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -58,16 +62,13 @@ Ultimo aggiornamento: 28/11/2026 12:44 · 6 giorni · 191 gare di lavori (bandi 
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
 | 2026/11/27 | BE00789D8C | sac3.halleysac.it | nessun file trovato | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
-| 2026/11/27 | BDFFE68501 | Maggioli PortaleAppalti | bloccata (HTTP 403) | https://provinciacomo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01790 |
-| 2026/11/27 | BDFCAFB4E7 | Maggioli PortaleAppalti | bloccata (URLError) | https://cuc-comunitamontanativoli.org/PortaleAppalti/it/procedure/codice/G00267 |
+| 2026/11/27 | BDFFE68501 | Maggioli PortaleAppalti | nessun file trovato | https://provinciacomo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01790 |
 | 2026/11/27 | BDFA961A4D | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
 | 2026/11/27 | BDF804C368 | Traspare | bloccata (HTTP 403) | https://trasparenza.porto.trieste.it/page/10/bandi-di-gara-e-contratti.html |
 | 2026/11/27 | BDEA5594A8 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125386 |
 | 2026/11/27 | BD8B91B68A | eappalti.regione.fvg.it | nessun file trovato | https://eappalti.regione.fvg.it/ |
 | 2026/11/26 | BDFC0D227E | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=217 |
 | 2026/11/26 | BDFA177267 | TuttoGare | documenti riservati agli invitati | https://marinadigioiosaionica.tuttogare.it/gare/dettaglio.php?codice=49 |
-| 2026/11/26 | BDF97C6304 | acquistionline.trenord.it | link senza file | https://acquistionline.trenord.it |
-| 2026/11/26 | BDF6D1AC3C | Maggioli PortaleAppalti | bloccata (URLError) | https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26013 |
 | 2026/11/26 | BDF69D6A59 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125795 |
 | 2026/11/26 | BDF68F50AF | www.ats-brianza.it | nessun file trovato | https://www.ats-brianza.it |
 | 2026/11/26 | BDF018EC1C | eprocurement.gruppofs.it | bloccata (HTTP 500) | http://eprocurement.gruppofs.it |
@@ -93,16 +94,15 @@ Ultimo aggiornamento: 28/11/2026 12:44 · 6 giorni · 191 gare di lavori (bandi 
 | 2026/11/24 | BDEF6D962C | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/7d9ef22e4a952d8d |
 | 2026/11/24 | BDEEFFFEB7 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8240 |
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
-| 2026/11/24 | BDEDA54D30 | Maggioli PortaleAppalti | bloccata (URLError) | https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26012 |
+| 2026/11/24 | BDEDA54D30 | Maggioli PortaleAppalti | troppo lenta | https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26012 |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
-| 2026/11/24 | BDED597433 | www.halleyweb.com | bloccata (URLError) | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
+| 2026/11/24 | BDED597433 | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
 | 2026/11/24 | BDECEB0207 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
 | 2026/11/24 | BDEBA87F05 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/ |
 | 2026/11/24 | BDEA7A59E2 | TuttoGare | nessun file trovato | https://comunetiriolo.tuttogare.it/gare/dettaglio.php?codice=25 |
 | 2026/11/24 | BDEA12F4F7 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125392 |
-| 2026/11/24 | BDE4D1D473 | Traspare | bloccata (URLError) | https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministraz |
 | 2026/11/24 | BDCA1D9D35 | drive.google.com | troppo lenta | https://drive.google.com/drive/folders/19f_wNY_wZvfTR-C8i-iJ1aFXm0uCKhy2?usp=drive_link |
 | 2026/11/23 | BDE7F9498A | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=212 |
 | 2026/11/23 | BDE74F883A | vigevano.e-pal.it | nessun file trovato | https://vigevano.e-pal.it/L190/?idSezione=&activePage=&search= |
@@ -121,3 +121,19 @@ Ultimo aggiornamento: 28/11/2026 12:44 · 6 giorni · 191 gare di lavori (bandi 
 | 2026/11/20 | BDDD54702B | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_deef66da-0a58-4431-c |
 | 2026/11/20 | BD441AF1A9 | comune.rho.mi.it | nessun file trovato | https://comune.rho.mi.it/it-it/amministrazione/bandi-di-gara  |
 | 2026/11/20 | B80CA55C30 | www.comune.cogoleto.ge.it | nessun file trovato | https://www.comune.cogoleto.ge.it/ |
+| 2026/11/19 | BDDE8775AC | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/cacf54057b6560b5 |
+| 2026/11/19 | BDDE309A9A | Traspare | bloccata (HTTP 403) | https://aliseo-liguria.traspare.com/announcements/198 |
+| 2026/11/19 | BDDDF3B6D6 | Traspare | bloccata (HTTP 403) | https://cucroggiano.traspare.com/announcements/2405 |
+| 2026/11/19 | BDDCF31A74 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
+| 2026/11/19 | BDDCAC1102 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/ae0ed6947cec63d6 |
+| 2026/11/19 | BDDB5B0E8C | anbilazio.acquistitelematici.it | file senza testo (scansioni?) | https://anbilazio.acquistitelematici.it/tender/8529 |
+| 2026/11/19 | BDDAC194A1 | Traspare | bloccata (HTTP 403) | https://suamontidauni.traspare.com/announcements/6773 |
+| 2026/11/19 | BDDA47DD14 | Traspare | bloccata (HTTP 403) | https://maletto.traspare.com/announcements/858 |
+| 2026/11/19 | BDDA24150F | TuttoGare | documenti riservati agli invitati | https://comunediripateatina.tuttogare.it/gare/dettaglio.php?codice=41 |
+| 2026/11/19 | BDD700A4C7 | Maggioli PortaleAppalti | bloccata (URLError) | https://appalti.erapmarche.it/PortaleAppalti/it/procedure/codice/G03009 |
+| 2026/11/18 | BDD99B6849 | capoterra.albofornitori.net | bloccata (HTTP 404) | https://capoterra.albofornitori.net/tender-esiti/dettaglio/512 |
+| 2026/11/18 | BDD8E030BE | Traspare | nessun file trovato | https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/58222 |
+| 2026/11/18 | BDD8253BA7 | arst.acquistitelematici.it | bloccata (HTTP 404) | https://arst.acquistitelematici.it/tender/631 |
+| 2026/11/18 | BDD743BA3D | cloudanac.cittametropolitana.na.it:9191 | bloccata (URLError) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=ab963512-48df-4c28-a |
+| 2026/11/18 | BDD6DAF32B | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_1d1baab2-6add-4f69-c |
+| 2026/11/18 | BDD6644410 | eappalti.regione.fvg.it | bloccata (HTTP 500) | https://eappalti.regione.fvg.it/esop/guest/go/opportunity/detail?opportunityId=26100 |

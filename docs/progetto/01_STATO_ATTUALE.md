@@ -49,7 +49,7 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Due email già scritte per chiedere l'accesso a Traspare e Consip (MEPA), non inviate: per ora si è scelto il solo link.
 
 ## Prossimo lavoro tecnico deciso
-0. **Obiettivo di Pierfranco (28/11): il massimo delle gare con i documenti, "neanche il 90, il massimo".** Misura su 30 giorni (632 gare): 59% di partenza, 61% dopo il primo giro di correzioni. Fatto il 28/11:
+0. **Obiettivo di Pierfranco (28/11): il massimo delle gare con i documenti, "neanche il 90, il massimo".** Misura su 30 giorni (632 gare): 59% di partenza, 63% a sera del 28/11. Pierfranco vuole almeno l'80% prima di essere ricontattato. Il tetto senza Traspare e MEPA è circa l'87%: per l'80% servono o le autorizzazioni Traspare/Consip (55 gare, quasi 9 punti) o lettori dedicati per circa 110 gare della coda lunga. Fatto il 28/11:
    - giro TED (indirizzo dei documenti dall'avviso europeo);
    - ricerca della gara per CIG o titolo quando il link porta alla home;
    - Chrome quando la risposta è negata o il certificato non si verifica con urllib, con download tramite la rete di Chrome: Maggioli Bari e Tivoli ora funzionano;
@@ -59,7 +59,8 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
    - rapporto automatico in 09_COPERTURA.md.
 
    Ancora aperti:
-   - JAGGAER (Anas, FVG, FS): dal server la pagina pubblica resta vuota;
+   - JAGGAER (Anas, FS, Invitalia, AGI, FVG, Giubileo: circa 25 gare): rispondono 500 al nostro programma, che si dichiara come GaraPronta. Non ci si traveste da browser normale;
+   - aggiunti il 28/11 sera: Sintel per CIG (ricerca pubblica), Roma SUAFF (API, download da completare), .doc con antiword;
    - Sintel e ARIA quando il link porta alla home;
    - net4market/albofornitori;
    - Traspare (34) e MEPA (21): bloccano i programmi, serve l'autorizzazione; le email sono scritte e aspettano il sì di Pierfranco per partire.
