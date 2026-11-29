@@ -1,0 +1,45 @@
+name: Lavori in arrivo (OpenCUP + ANAC)
+on:
+  schedule:
+    - cron: '23 4 18 * *'        # ogni mese il 18 (OpenCUP si aggiorna intorno al 15)
+  push:
+    paths: ['tools/arrivo_build.py', 'tools/arrivo_vps.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: arrivo, cancel-in-progress: false }
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: CUP con gara (server italiano, dati ANAC)
+        env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass >/dev/null
+          sshpass -e scp -o StrictHostKeyChecking=no tools/arrivo_vps.py root@$H:/opt/garapronta/
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 3000 ./venv/bin/python -u arrivo_vps.py"
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/cupcig.parquet /tmp/cupcig.parquet
+      - name: OpenCUP e storico
+        run: |
+          pip install -q duckdb
+          df -h / | tail -1
+          python -u tools/arrivo_build.py 2>&1 | tee /tmp/arrivo.log
+          mkdir -p docs/diag && tail -80 /tmp/arrivo.log > docs/diag/arrivo.txt
+      - name: Pagine dei lavori in arrivo
+        run: MODE=arrivo python pipeline/garapronta.py | tail -5 || true
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s/g && cp -r indici /tmp/s/ && cp -r docs/diag /tmp/s/ && (cp -r g/arrivo /tmp/s/g/ 2>/dev/null || true)
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p indici docs g && cp -r /tmp/s/indici/arrivo /tmp/s/indici/arrivo_storico.json /tmp/s/indici/arrivo_visti.json.gz indici/ \
+              && cp -r /tmp/s/diag docs/ && (cp -r /tmp/s/g/arrivo g/ 2>/dev/null || true)
+            git add indici/arrivo indici/arrivo_storico.json indici/arrivo_visti.json.gz docs/diag g/arrivo 2>/dev/null
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Lavori in arrivo $(date -u +%F)" && git push -q origin HEAD:main && exit 0; sleep 9
+          done; exit 1
