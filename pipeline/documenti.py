@@ -723,6 +723,15 @@ def _gara(cig, url, titolo=""):
         fl = roma_suaff(url)
         if fl:
             return "ok", "api-roma", fl
+        try:      # procedura negoziata senza bando: il Comune non pubblica i documenti (vanno solo agli invitati)
+            m = re.search(r"/repository/(\d+)", url)
+            st, hd, body, _ = _get(f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/trasparenza/{m.group(1)}/lotto",
+                                   headers={"accept": "application/json"})
+            if re.search(rb"senza (previa )?pubblicazione", body, re.I):
+                return "documenti riservati agli invitati", "api-roma", []
+        except Exception:
+            pass
+        return "nessun file trovato", "api-roma", []
     if "start.toscana.it" in url:
         try:
             fl = [(e[1], e[2]) for e in lettori.start_toscana(url, _get) if e[0] == "file"]
