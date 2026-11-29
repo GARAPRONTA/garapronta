@@ -32,5 +32,14 @@ jobs:
       - name: Salva gli indici
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          git add indici g && git commit -q -m "Indici ANAC $(date -u +%F)" || exit 0
-          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
+          python3 -c "import json,gzip; r=json.load(gzip.open('indici/ribassi.json.gz','rt')); print('anni', r.get('anni'), 'concorrenza', len(r.get('conc', {})))"
+          mkdir -p /tmp/salva && cp -r indici g /tmp/salva/
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp -r /tmp/salva/indici /tmp/salva/g .
+            git add indici g
+            git diff --cached --quiet && { echo "niente da salvare"; exit 0; }
+            git commit -q -m "Indici ANAC $(date -u +%F)" && git push -q origin HEAD:main && { echo "salvato"; exit 0; }
+            sleep 9
+          done
+          echo "push non riuscito"; exit 1

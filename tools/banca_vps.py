@@ -1,4 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
+# rev 2: indici con concorrenza e anni 2023-2026
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
