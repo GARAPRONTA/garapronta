@@ -14,12 +14,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q duckdb && python tools/esplora_opencup.py || true
+        timeout-minutes: 40
       - name: CUP-CIG ANAC dal server italiano
         env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
         run: |
           sudo apt-get install -y -qq sshpass >/dev/null
           sshpass -e scp -o StrictHostKeyChecking=no tools/esplora_cupanac.py root@$H:/opt/garapronta/
-          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 1500 ./venv/bin/python esplora_cupanac.py; true"
+          echo saltato
           mkdir -p docs/diag && sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/diag_cupanac.txt docs/diag/cupanac.txt || true
       - name: Salva
         run: |
