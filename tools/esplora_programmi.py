@@ -35,55 +35,38 @@ def prova(url, n=400_000, mostra=600):
         return None
 
 
-# 1) catalogo open data MIT (CKAN)
-for q in ("programmi", "programma triennale", "scp", "interventi", "opere"):
-    t = prova(f"https://dati.mit.gov.it/catalog/api/3/action/package_search?q={urllib.parse.quote(q)}&rows=50", mostra=0) if True else None
-    if t:
+# giro 2: app pubblica "pubblicazioni" del Servizio Contratti Pubblici e catalogo ANAC
+def esplora_app(u):
+    t = prova(u, mostra=200)
+    if not t:
+        return
+    for js in re.findall(r'''src=["']([^"']+\.js)["']''', t)[:10]:
+        ju = urllib.parse.urljoin(u, js)
         try:
-            j = json.loads(t)
-            for p in j["result"]["results"]:
-                log(f"   PKG {p['name']} | {p['title'][:90]}")
-                for r in p.get("resources", []):
-                    log(f"      RES {r.get('name','')[:60]} | {r.get('format')} | {r.get('url')}")
+            _, _, b = get(ju, 8_000_000)
+            s = b.decode("utf-8", "replace")
         except Exception as ex:
-            log("   json?", ex)
+            log("   JS errore", ju, ex)
+            continue
+        log(f"   JS {ju} ({len(s)} caratteri)")
+        for x in sorted(set(re.findall(r'''["'`]((?:https?://|/)[^"'`\s]{3,140})["'`]''', s))):
+            if re.search(r"ws|api|rest|programm|pubblic|ricerca|intervent|open|scheda|export|csv|json", x, re.I):
+                log("      PATH", x)
+        for m in list(re.finditer(r"captcha", s, re.I))[:6]:
+            log("      CAPTCHA ...", s[max(0, m.start() - 160):m.end() + 160].replace("\n", " "))
 
-# 2) cartella scp e nomi possibili
-prova("https://dati.mit.gov.it/scp/", mostra=3000)
-for nome in ("v_od_programmi", "v_od_programmi_lavori", "v_od_programma_lavori", "v_od_interventi", "v_od_interventi_lavori",
-             "v_od_programmi_triennali", "v_od_avvisi", "v_od_bandi", "v_od_opere_incompiute", "v_od_esiti"):
-    prova(f"https://dati.mit.gov.it/scp/{nome}.csv", n=3000, mostra=900)
 
-# 3) pagine SCP
-for u in ("https://www.serviziocontrattipubblici.it/it/open-data/",
-          "https://www.serviziocontrattipubblici.it/scpprogrammi-fe/"):
-    t = prova(u, mostra=300)
-    if t:
-        for l in sorted(set(re.findall(r'''(?:href|src)=["']([^"']+)["']''', t))):
-            if re.search(r"csv|json|xml|open|programm|\.js|api|ws", l, re.I):
-                log("   LINK", l)
-        # API dentro i file js dell'app
-        for js in re.findall(r'''src=["']([^"']+\.js)["']''', t)[:8]:
-            ju = urllib.parse.urljoin(u, js)
-            try:
-                _, _, b = get(ju, 6_000_000)
-                s = b.decode("utf-8", "replace")
-                urls = sorted(set(re.findall(r'''["'](https?://[^"'\s]{8,120}|/[a-zA-Z0-9_\-]+(?:/[a-zA-Z0-9_\-{}.]+){1,6})["']''', s)))
-                urls = [x for x in urls if re.search(r"ws|api|rest|programm|pubblic|ricerca|open", x, re.I)]
-                log(f"   JS {ju} -> {len(urls)} percorsi")
-                for x in urls[:120]:
-                    log("      ", x)
-            except Exception as ex:
-                log("   JS errore", ju, ex)
-
-# 4) ANAC open data (dal server italiano)
-for q in ("programm", "programmazione", "interventi"):
-    t = prova(f"https://dati.anticorruzione.it/opendata/api/3/action/package_search?q={q}&rows=50", mostra=0)
-    if t:
-        try:
-            for p in json.loads(t)["result"]["results"]:
-                log(f"   ANAC PKG {p['name']} | {p['title'][:90]}")
-        except Exception as ex:
-            log("   json?", ex)
+esplora_app("https://www.serviziocontrattipubblici.it/pubblicazioni/")
+prova("https://www.serviziocontrattipubblici.it/pubblicazioni/assets/env.js", mostra=3000)
+prova("https://dati.mit.gov.it/scp/v_od_esiti.csv", n=2000, mostra=500)
+prova("https://dati.mit.gov.it/catalog/dataset", mostra=200)
+t = prova("https://dati.anticorruzione.it/opendata/dataset", n=2_000_000, mostra=0)
+if t:
+    for x in sorted(set(re.findall(r'''href=["']([^"']*dataset/[^"'?#]+)["']''', t))):
+        log("   ANAC DS", x)
+t = prova("https://dati.anticorruzione.it/opendata/dataset?q=programm", n=2_000_000, mostra=0)
+if t:
+    for x in sorted(set(re.findall(r'''href=["']([^"']*dataset/[^"'?#]+)["']''', t))):
+        log("   ANAC DS programm", x)
 
 open(f"docs/diag/programmi_{DOVE}.txt", "w").write("\n".join(out))
