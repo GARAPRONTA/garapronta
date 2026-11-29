@@ -162,11 +162,28 @@ def testo_da(nome, data):
     if n.endswith(".p7m") or data[:2] == b"\x30\x80" or (data[:1] == b"\x30" and b"PDF" not in data[:1024]):
         with tempfile.NamedTemporaryFile(delete=False) as f:
             f.write(data)
-        r = subprocess.run(["openssl", "smime", "-verify", "-noverify", "-inform", "DER", "-in", f.name],
-                           capture_output=True, timeout=60)
+        interno = b""
+        for forma in ("DER", "PEM"):          # file firmato digitalmente (CAdES): estraggo il documento contenuto
+            for cmd in ("cms", "smime"):
+                r = subprocess.run(["openssl", cmd, "-verify", "-noverify", "-inform", forma, "-in", f.name],
+                                   capture_output=True, timeout=60)
+                if r.stdout:
+                    interno = r.stdout
+                    break
+            if interno:
+                break
         os.unlink(f.name)
-        if r.stdout:
-            return testo_da(re.sub(r"\.p7m$", "", nome, flags=re.I), r.stdout)
+        if not interno and data.lstrip()[:3] == b"MII":      # p7m in base64
+            try:
+                return testo_da(nome, base64.b64decode(re.sub(rb"\s+", b"", data)))
+            except Exception:
+                pass
+        if not interno and b"%PDF" in data:                    # ultima strada: il PDF è dentro la busta così com'è
+            a = data.find(b"%PDF")
+            z = data.rfind(b"%%EOF")
+            interno = data[a: z + 5] if z > a else data[a:]
+        if interno:
+            return testo_da(re.sub(r"\.p7m$", "", nome, flags=re.I), interno)
         return "p7m", ""
     if data[:4] == b"%PDF":
         with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:

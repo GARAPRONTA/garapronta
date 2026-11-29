@@ -86,6 +86,8 @@ def link_file(html, base):
             pass
     for href in re.findall(r"href=[\"']([^\"']+)[\"']", html, re.I):
         h = href.lower()
+        if re.search(r"\.(css|js|svg|png|jpe?g|gif|ico|woff2?|ttf)(\?|$)", unquote(h.split("#")[0])) or "flyimg" in h:   # grafica del sito, non documenti
+            continue
         if (h.split("?")[0].endswith(EST) or re.search(r"(download|scarica|getfile|allegato|attachment)[^/]*([?=&]|$)", h)
                 or "/downloadproxy/" in h) \
                 and not re.search(r"(login|registra|password|javascript:|mailto:|verifica|cookie|privacy)", h):
