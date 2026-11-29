@@ -49,7 +49,7 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Due email già scritte per chiedere l'accesso a Traspare e Consip (MEPA), non inviate: per ora si è scelto il solo link.
 
 ## Prossimo lavoro tecnico deciso
-0. **Obiettivo di Pierfranco (28/11): il massimo delle gare con i documenti, "neanche il 90, il massimo".** Misura su 30 giorni (632 gare): 59% di partenza, 63% a sera del 28/11. Pierfranco vuole almeno l'80% prima di essere ricontattato. Il tetto senza Traspare e MEPA è circa l'87%: per l'80% servono o le autorizzazioni Traspare/Consip (55 gare, quasi 9 punti) o lettori dedicati per circa 110 gare della coda lunga. Fatto il 28/11:
+0. **Obiettivo di Pierfranco (28/11): il massimo delle gare con i documenti, "neanche il 90, il massimo".** Misura su 23 giorni lavorativi (635 gare): dal 59% al 68% (71% sulle gare pubbliche) al 29/11. Giorno per giorno oscilla tra il 52% e l'88% sulle pubbliche, media ~70%, perché dipende da quali piattaforme pubblicano quel giorno (vedi copertura_giornaliera.csv). Pierfranco vuole il massimo. Verificato con le fonti ufficiali: non esiste un sito pubblico unico con i documenti; la fonte è la piattaforma di ogni gara, e per legge l'ANAC pubblica solo l'avviso con il link. Il tetto senza Traspare e MEPA è circa l'87%: per l'80% servono o le autorizzazioni Traspare/Consip (55 gare, quasi 9 punti) o lettori dedicati per circa 110 gare della coda lunga. Fatto il 28/11:
    - giro TED (indirizzo dei documenti dall'avviso europeo);
    - ricerca della gara per CIG o titolo quando il link porta alla home;
    - Chrome quando la risposta è negata o il certificato non si verifica con urllib, con download tramite la rete di Chrome: Maggioli Bari e Tivoli ora funzionano;
