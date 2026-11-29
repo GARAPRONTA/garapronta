@@ -1,0 +1,29 @@
+name: Diagnosi CUP
+on:
+  push:
+    paths: ['tools/diag_cup.py', 'tools/diag_cup_vps.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python tools/diag_cup.py || true
+      - env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass >/dev/null
+          sshpass -e scp -o StrictHostKeyChecking=no tools/diag_cup_vps.py root@$H:/opt/garapronta/
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 1500 ./venv/bin/python diag_cup_vps.py; true"
+          mkdir -p docs/diag && sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/diag_cup.txt docs/diag/cup_vps.txt || true
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s && cp -r docs/diag /tmp/s/
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && cp -r /tmp/s/diag docs/
+            git add docs/diag; git diff --cached --quiet && exit 0
+            git commit -q -m "Diagnosi CUP" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
