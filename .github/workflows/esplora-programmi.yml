@@ -1,0 +1,33 @@
+name: Esplora fonti programmi triennali
+on:
+  push:
+    paths: ['tools/esplora_programmi.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Da GitHub
+        run: mkdir -p docs/diag && python tools/esplora_programmi.py github || true
+      - name: Dal server italiano
+        env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass >/dev/null
+          sshpass -e scp -o StrictHostKeyChecking=no tools/esplora_programmi.py root@$H:/opt/garapronta/
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && mkdir -p docs/diag && timeout 900 ./venv/bin/python esplora_programmi.py italia; true"
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/docs/diag/programmi_italia.txt docs/diag/ || true
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s && cp -r docs/diag /tmp/s/
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs && cp -r /tmp/s/diag docs/
+            git add docs/diag; git diff --cached --quiet && exit 0
+            git commit -q -m "Diagnosi fonti programmi" && git push -q origin HEAD:main && exit 0; sleep 7
+          done; exit 1
