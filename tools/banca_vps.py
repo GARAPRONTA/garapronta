@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 2: indici con concorrenza e anni 2023-2026
+# rev 3: concorrenza anche senza vincitori ripetuti
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -246,10 +246,11 @@ for sig, col in (("E", "cf"), ("P", "provincia")):
                       count(DISTINCT v) FILTER (WHERE v <> '') diversi FROM x GROUP BY 1, 2 HAVING count(*) >= 4),
          w AS (SELECT k, cat, v, count(*) vinte, row_number() OVER (PARTITION BY k, cat ORDER BY count(*) DESC, max(data_agg) DESC) rn
                FROM x WHERE v <> '' GROUP BY 1, 2, 3)
-         SELECT t.k, t.cat, t.n, t.off_med, t.diversi, list(struct_pack(v := left(w.v, 70), n := w.vinte) ORDER BY w.rn)
-         FROM t JOIN w USING (k, cat) WHERE w.rn <= 3 AND w.vinte >= 2 GROUP BY ALL"""
+         SELECT t.k, t.cat, t.n, t.off_med, t.diversi,
+                list(struct_pack(v := left(w.v, 70), n := w.vinte) ORDER BY w.rn) FILTER (WHERE w.v IS NOT NULL)
+         FROM t LEFT JOIN w ON w.k = t.k AND w.cat = t.cat AND w.rn <= 3 AND w.vinte >= 2 GROUP BY ALL"""
     for k, c, n, off, diversi, top in con.execute(q).fetchall():
-        conc[f"{sig}|{k}|{c}"] = {"n": n, "off": off, "diversi": diversi, "top": top}
+        conc[f"{sig}|{k}|{c}"] = {"n": n, "off": off, "diversi": diversi, "top": top or []}
 ind["conc"] = conc
 print("  chiavi concorrenza:", len(conc), flush=True)
 
