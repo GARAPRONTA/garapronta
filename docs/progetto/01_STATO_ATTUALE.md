@@ -64,13 +64,7 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
    - Sintel e ARIA quando il link porta alla home;
    - net4market/albofornitori;
    - Traspare (34) e MEPA (21): bloccano i programmi, serve l'autorizzazione; le email sono scritte e aspettano il sì di Pierfranco per partire.
-1. **"Gare prima che escano"** (leva 3 della visione). Proposta del 26/11; Pierfranco ha chiesto di fermarsi un attimo per preparare questa cartella. Il piano:
-   - studiare le fonti: programmi triennali sul portale MIT Servizio Contratti Pubblici e su 10 portali regionali (Basilicata, Bolzano, Emilia-Romagna, Friuli-Venezia Giulia, Liguria, Lombardia, Marche, Toscana, Trento, Valle d'Aosta);
-   - costruire una banca dei lavori programmati (CUI, descrizione, importo, anno, priorità, CUP);
-   - togliere quelli già banditi, confrontando il CUI con i CIG ANAC;
-   - mettere nell'email "Lavori in arrivo nella tua zona", il segnale sugli enti seguiti e le preinformazioni del giorno (già presenti nei dati PVL).
-
-   Prima si studia e si portano i numeri (quante regioni e quanti lavori), poi si costruisce.
+1. **"Gare prima che escano" = LAVORI IN ARRIVO (costruito il 29/11 sera).** Fonte scelta: **OpenCUP** (CC-BY, nazionale, aggiornato ogni mese intorno al 15) invece dei programmi triennali, che sul portale MIT si consultano solo dall'app web (nessun open data scaricabile trovato; da riprovare col browser). Ogni lavoro pubblico riceve il CUP prima della gara, quindi CUP di lavori attivo, ≥150.000 €, generato negli ultimi 30 mesi e senza CIG di lavori su ANAC (dataset "cup" CIG-CUP, 7,2 milioni di coppie) = lavoro in arrivo. Probabilità di gara entro 12 mesi misurata sullo storico 2023-2026 per fascia d'importo ed età del CUP. Pagine g/arrivo/ (Italia, regioni, province) con filtri per categoria e provincia, blocco "Lavori in arrivo" nell'email del lunedì, avviso "Era tra i lavori in arrivo da …" sulle gare che escono. Workflow arrivo.yml il 18 di ogni mese. Ancora da fare: programmi triennali (CUI, livello di progettazione, anno previsto) come seconda fonte, quando si riesce a leggere la consultazione pubblica SCP.
 2. Prezzari mancanti: Toscana e Veneto (esportazioni dentro le loro web app), Trento, Valle d'Aosta, e quelli solo in PDF (Bolzano, Molise, Liguria, Basilicata, Calabria).
 3. Usare il "quadro d'incidenza della manodopera" per la quota non ribassabile nel calcolo del margine.
 4. Rapporto mensile per l'impresa: "sei iscritto a X enti su Y".

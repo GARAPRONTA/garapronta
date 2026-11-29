@@ -35,6 +35,7 @@ con = duckdb.connect()
 con.execute("SET memory_limit='1200MB'; SET threads=2; SET temp_directory='/opt/garapronta/anac/tmp'; SET preserve_insertion_order=false")
 con.execute(f"CREATE TABLE cc AS SELECT DISTINCT upper(trim(cig)) cig, upper(trim(cup)) cup FROM read_csv('{cupcsv}', {OPZ}) WHERE length(trim(cup)) = 15")
 print("coppie cig-cup", con.execute("SELECT count(*), count(DISTINCT cup) FROM cc").fetchone(), flush=True)
+con.execute("COPY cc TO '/opt/garapronta/indici/cupcig_coppie.parquet' (FORMAT parquet, COMPRESSION zstd)")
 lista = ", ".join(f"'{x}'" for x in cig_csv)
 colonne = {d[0] for d in con.execute(f"SELECT * FROM read_csv('{cig_csv[-1]}', {OPZ}) LIMIT 0").description}
 print("colonne CIG", sorted(colonne), flush=True)

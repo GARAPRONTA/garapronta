@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 3: concorrenza anche senza vincitori ripetuti
+# rev 4: anni dichiarati = anni con dati veri
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -69,6 +69,8 @@ for anno in ANNI:
         if z:
             cig_csv.append(estrai(z))
 print(f"  CIG: {len(cig_csv)} file mensili", flush=True)
+ANNI_DATI = sorted({int(re.search(r"_(20\d\d)_\d\d\.csv$", f).group(1)) for f in cig_csv})   # solo gli anni davvero scaricati
+print("  anni con dati:", ANNI_DATI, flush=True)
 agg = estrai(scarica("aggiudicazioni/filesystem/aggiudicazioni_csv.zip", forza=True))
 aggi = estrai(scarica("aggiudicatari/filesystem/aggiudicatari_csv.zip", forza=True))
 cat = estrai(scarica("categorie-opera/filesystem/categorie-opera_csv.zip", forza=True))
@@ -135,7 +137,7 @@ def stats(chiave):
 
 print("== indici", flush=True)
 ind = {"generato": str(date.today()), "fonte": "ANAC open data (CC BY-SA 4.0): cig, categorie-opera, aggiudicazioni, aggiudicatari",
-       "anni": ANNI, "ente": {}, "provincia": {}, "regione": {}, "italia": {}}
+       "anni": ANNI_DATI, "ente": {}, "provincia": {}, "regione": {}, "italia": {}}
 for row in stats("cf"):
     cf, c, n, med, p25, p75, off, ult, ultime = row
     ind["ente"].setdefault(cf, {})[c] = {"n": n, "med": med, "p25": p25, "p75": p75, "off": off, "ultime": ultime}

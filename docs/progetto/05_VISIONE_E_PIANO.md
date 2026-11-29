@@ -9,7 +9,7 @@ Un imprenditore non paga per ricevere gare: paga per vincere più lavori con men
 |---|---|---|---|
 | 1 | Ufficio gare in abbonamento (150-300 € al mese) | Ogni mattina "queste 3 sono da fare, questa no"; con un clic su "Partecipo" Claude prepara le bozze di DGUE, dichiarazioni e allegati | Da fare |
 | 2 | Motore "quanto offrire" | Ribassi vincenti dello stesso ente e tipo di lavori; margine dal computo rispetto al prezzario. Sono dati di mercato, non consigli d'offerta | Fatto in buona parte |
-| 3 | Gare prima che escano | Programmi triennali e preinformazioni: "a marzo il Comune di X mette a gara la scuola" | PROSSIMO, da studiare |
+| 3 | Gare prima che escano | Programmi triennali e preinformazioni: "a marzo il Comune di X mette a gara la scuola" | FATTO il 29/11 (OpenCUP + ANAC); manca la seconda fonte, i programmi triennali |
 | 4 | Dentro gli affidamenti diretti | Mappa degli enti bersaglio, "segui i tuoi enti", iscrizione assistita agli elenchi | Mappa e "segui" fatti |
 | 5 | Ricavi su ogni gara vinta | Commissione da un broker di cauzioni per la garanzia definitiva del 10%, poi anticipo dei crediti verso la PA | Serve la partita IVA |
 | 6 | Dati per chi vende alle imprese | Abbonamento "cantieri in arrivo" per produttori e distributori di materiali (200-500 € al mese) | Dopo |

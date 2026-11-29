@@ -76,3 +76,10 @@
   - SETTORE;
   - ENTI ed ENTI_NO: enti seguiti ed esclusi.
 - "Segui" e "smetti" funzionano con link tracciati: i clic si leggono da /smtp/statistics/events?event=clicks.
+
+## Lavori in arrivo (29/11)
+- tools/arrivo_vps.py (server italiano): scarica il dataset ANAC "cup", lo unisce ai CIG mensili già scaricati dalla banca, scrive /opt/garapronta/indici/cupcig.parquet (per CUP: primo CIG di lavori, procedura, gara di progettazione).
+- tools/arrivo_build.py (GitHub Actions): scarica i 5 file OpenCUP per area, tiene i lavori dal 2022 (parquet in cache), unisce cupcig, calcola lo storico (entro 6/12/18/24 mesi per fascia, tipo di ente, progettazione affidata) e la probabilità condizionata all'età; scrive indici/arrivo/<regione>.json.gz, indici/arrivo_storico.json, indici/arrivo_visti.json.gz (CUP → primo mese segnalato). OFFLINE=1 per provarlo con dati già filtrati.
+- pipeline/arrivo.py: scrivi_pagine() (MODE=arrivo → g/arrivo/index.html, g/arrivo/<regione>.html con i 600 più grandi, g/arrivo/p/<SIGLA>.html fino a 800), blocco_email(u) (lunedì, o ARRIVO=1), segnalato(cups) per l'avviso sulle gare.
+- garapronta.py: estrai() salva anche "cup" dagli avvisi PVL; badge_arrivo() in email e scheda.
+- .github/workflows/arrivo.yml: il 18 di ogni mese e a ogni modifica degli script.

@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 import zipfile
@@ -109,14 +110,39 @@ FROM ocv GROUP BY CUP""")
 log("cup lavori dal 2022:", con.execute("SELECT count(*), min(gen), max(gen) FROM cup").fetchone())
 con.execute("CREATE OR REPLACE TABLE cc AS SELECT * FROM '/tmp/cupcig.parquet'")
 fine_cig = con.execute("SELECT max(lav_data) FROM cc").fetchone()[0]
-log("CIG fino al", fine_cig)
+log("CIG ANAC fino al", fine_cig)
+
+# Gare di lavori pubblicate dopo l'ultimo mese dei dati ANAC: le prendiamo dai nostri avvisi giornalieri (PVL ANAC).
+import glob as _g
+righe_pvl = []
+for f in sorted(_g.glob("data/20*/*/*.json.gz")):
+    for a in json.load(gzip.open(f, "rt")):
+        d = (a.get("pubblicato") or "")[:10]
+        if not d or d <= str(fine_cig):
+            continue
+        for it in a.get("items") or []:
+            if (it.get("natura") or "").lower() in ("lavori", "works") and it.get("cig"):
+                righe_pvl.append((it["cig"].upper(), d, a.get("ente") or "", float(it.get("valore") or 0), (a.get("titolo") or it.get("descr") or "")[:300]))
+con.execute("CREATE OR REPLACE TABLE pvl (cig VARCHAR, data DATE, ente VARCHAR, valore DOUBLE, titolo VARCHAR)")
+con.executemany("INSERT INTO pvl VALUES (?, ?, ?, ?, ?)", righe_pvl)
+fine_pvl = con.execute("SELECT max(data) FROM pvl").fetchone()[0]
+log("gare di lavori dagli avvisi PVL dopo i dati ANAC:", len(righe_pvl), "fino al", fine_pvl)
+coppie = "/tmp/cupcig_coppie.parquet"
+if os.path.exists(coppie):
+    con.execute(f"CREATE OR REPLACE TABLE lav26 AS SELECT c.cup, min(p.data) data FROM '{coppie}' c JOIN pvl p USING (cig) GROUP BY 1")
+    tot_pvl = con.execute("SELECT count(DISTINCT cig) FROM pvl").fetchone()[0]
+    con_cup = con.execute(f"SELECT count(DISTINCT p.cig) FROM pvl p JOIN '{coppie}' c USING (cig)").fetchone()[0]
+    log(f"gare PVL con CUP nel dataset ANAC: {con_cup} su {tot_pvl}")
+else:
+    con.execute("CREATE OR REPLACE TABLE lav26 (cup VARCHAR, data DATE)")
+    tot_pvl, con_cup = len(righe_pvl), 0
 con.execute("""
 CREATE OR REPLACE TABLE u AS
-SELECT c.*, cc.lav_data, cc.lav_n, cc.lav_imp, cc.lav_proc, cc.lav_cig, cc.prog_data, cc.prog_n,
+SELECT c.*, cc.lav_data, cc.lav_n, cc.lav_imp, cc.lav_proc, cc.lav_cig, cc.prog_data, cc.prog_n, l26.data lav26,
        CASE WHEN costo < 150000 THEN 'A' WHEN costo < 1000000 THEN 'B' WHEN costo < 5404000 THEN 'C' ELSE 'D' END fascia,
        CASE WHEN tipo_ente ILIKE '%COMUNAL%' THEN 'comune' WHEN tipo_ente ILIKE '%PROVINC%' OR tipo_ente ILIKE '%METROPOLIT%' THEN 'provincia'
             WHEN tipo_ente ILIKE '%REGIONAL%' THEN 'regione' ELSE 'altro' END tente
-FROM cup c LEFT JOIN cc USING (cup)""")
+FROM cup c LEFT JOIN cc USING (cup) LEFT JOIN lav26 l26 USING (cup)""")
 
 # ---------------------------------------------------------------- storico: quanti CUP diventano gara e dopo quanto
 FINE = fine_cig
@@ -130,8 +156,8 @@ def tasso(where, mesi):
         FROM u WHERE costo >= 150000 AND gen >= DATE '2023-01-01' AND gen + INTERVAL {mesi} MONTH <= {oss} AND {where}""").fetchone()
 
 
-storico = {"fonte": "OpenCUP (CC-BY) + ANAC CIG-CUP e CIG 2023-2026 (CC BY-SA 4.0)", "opencup_al": aggiornato,
-           "cig_fino_al": str(FINE), "generato": str(OGGI), "gruppi": {}}
+storico = {"fonte": "OpenCUP (CC-BY) + ANAC CIG-CUP e CIG (CC BY-SA 4.0) + avvisi PVL ANAC", "opencup_al": aggiornato,
+           "cig_fino_al": str(FINE), "pvl_fino_al": str(fine_pvl), "pvl_con_cup": [con_cup, tot_pvl], "generato": str(OGGI), "gruppi": {}}
 gruppi = {"tutti": "true"}
 for f_, d in (("B", "150 mila-1 milione"), ("C", "1-5,4 milioni"), ("D", "sopra la soglia UE (5,4 milioni)")):
     gruppi[f"fascia {d}"] = f"fascia = '{f_}'"
@@ -186,31 +212,38 @@ def prob(fascia, eta_mesi):
 
 
 # ---------------------------------------------------------------- categoria SOA probabile (dalla classificazione CUP)
+SOTTOSETTORE_SOA = {
+    "STRADALI": "OG 3", "TRASPORTO URBANO": "OG 3", "AEROPORTUALI": "OG 3", "MARITTIME LACUALI E FLUVIALI": "OG 7",
+    "RISORSE IDRICHE E ACQUE REFLUE": "OG 6", "DIFESA DEL SUOLO": "OG 13", "BENI CULTURALI": "OG 2",
+    "SOCIALI E SCOLASTICHE": "OG 1", "ALTRE INFRASTRUTTURE SOCIALI": "OG 1", "DIREZIONALI E AMMINISTRATIVE": "OG 1",
+    "ABITATIVE": "OG 1", "SANITARIE": "OG 1", "SPORT, SPETTACOLO E TEMPO LIBERO": "OG 1", "GIUDIZIARIE E PENITENZIARIE": "OG 1",
+    "PUBBLICA SICUREZZA": "OG 1", "DIFESA": "OG 1", "SCUOLA E ISTRUZIONE": "OG 1", "OPERE E STRUTTURE PER IL TURISMO": "OG 1",
+    "CULTO": "OG 1", "PRODUZIONE  DI ENERGIA": "OG 9", "PRODUZIONE DI ENERGIA": "OG 9", "DISTRIBUZIONE DI ENERGIA": "OG 10",
+    "SMALTIMENTO RIFIUTI": "OG 12", "RIASSETTO E RECUPERO DI SITI URBANI E PRODUTTIVI": "OG 1",
+}
+
+
 def cat_probabile(r):
-    s = " ".join(str(r.get(k) or "") for k in ("sottosettore", "categoria", "tipologia", "descr_sint")).upper()
-    regole = [
-        (r"BENI CULTURALI|RESTAURO|CHIES|MUSEI|AREE ARCHEOLOGICHE|CULTO", "OG 2"),
-        (r"STRADAL|STRADE|PONT|VIADOTT|PISTE CICLABIL|MARCIAPIED|TRASPORTO URBANO|PARCHEGG", "OG 3"),
-        (r"RISORSE IDRICHE|ACQUE REFLUE|FOGNA|RETI IDRICHE|DEPURAZ|ACQUEDOTT|CAPTAZIONE|SERBATOI", "OG 6"),
-        (r"MARITTIM|PORTI", "OG 7"),
-        (r"CORSI D.ACQUA|REGIMAZIONE|ARGIN|IDRAULIC", "OG 8"),
-        (r"PRODUZIONE +DI ENERGIA|FOTOVOLTAIC|FONTI RINNOVABILI", "OG 9"),
-        (r"ILLUMINAZIONE PUBBLICA|DISTRIBUZIONE DI ENERGIA|TRASMISSIONE DI ENERGIA", "OG 10"),
-        (r"SMALTIMENTO RIFIUTI|RACCOLTA DIFFERENZIATA|DISCARIC", "OG 12"),
-        (r"DIFESA DEL SUOLO|DISSESTO|FRAN|CONSOLIDAMENTO", "OG 13"),
-        (r"VERDE PUBBLICO|PARCHI|FORESTE|SITI NATURALI", "OS 24"),
-        (r"IMPIANTISTICA|ANTINCENDIO|EFFICIENTAMENTO ENERGETICO|IMPIANTI PER L.EFFICIENZA", "OG 11"),
-        (r"SCOLAST|SCUOL|ASILI|SANITARI|OSPEDAL|SPORT|PALESTR|ABITATIV|RESIDENZ|EDIFIC|SEDI|UFFICI|CIMITER|CASERM|"
-         r"SOCIALI|DIREZIONALI|GIUDIZIARIE|SISMIC|TEATRI|BIBLIOTEC", "OG 1"),
-    ]
-    for rx, c in regole:
-        if re.search(rx, s):
-            return c
-    return None
+    """Prima la classificazione strutturata del CUP (sottosettore e categoria), poi poche correzioni per parola intera."""
+    sott = (r.get("sottosettore") or "").strip().upper()
+    cat = (r.get("categoria") or "").upper()
+    tip = (r.get("tipologia") or "").upper()
+    if sott == "DIFESA DEL SUOLO" and re.search(r"\bCORSI D.ACQUA\b|\bREGIMAZIONE\b", cat):
+        return "OG 8"
+    if sott == "PROTEZIONE, VALORIZZAZIONE E FRUIZIONE DELL'AMBIENTE":
+        return "OS 24" if re.search(r"\bVERDE\b|\bPARCHI\b|\bFORESTE\b", cat) else "OG 13"
+    if sott == "CULTO" and "RESTAURO" in tip:
+        return "OG 2"
+    if "ADEGUAMENTO IMPIANTISTICA" in tip:
+        return "OG 11"
+    if sott == "DISTRIBUZIONE DI ENERGIA" and not re.search(r"\bILLUMINAZIONE\b|\bELETTRIC", cat):
+        return "OG 11"
+    return SOTTOSETTORE_SOA.get(sott)
 
 
 def pulisci(s):
-    s = re.sub(r"\*+", " · ", s or "")
+    s = (s or "").replace("\x92", "'").replace("\x96", "–").replace("\x93", '"').replace("\x94", '"')
+    s = re.sub(r"\*+", " · ", s)
     s = re.sub(r"(\s·\s)+", " · ", s).strip(" ·")
     return re.sub(r"\s+", " ", s)[:400]
 
@@ -220,20 +253,58 @@ righe = con.execute(f"""
 SELECT cup, descr_sint, descr, struttura, costo, fin, regione, prov, comuni, ente, cf_ente, tente, tipologia, sottosettore, categoria,
        copertura, gen, fascia, prog_data, prog_n, n_reg
 FROM u
-WHERE costo >= 150000 AND stato = 'ATTIVO' AND lav_data IS NULL AND gen >= current_date - INTERVAL 30 MONTH
+WHERE costo >= 150000 AND stato = 'ATTIVO' AND lav_data IS NULL AND lav26 IS NULL AND gen >= current_date - INTERVAL 30 MONTH
   AND gen <= current_date AND n_reg = 1
 ORDER BY costo DESC""").fetchall()
 cols = ["cup", "descr_sint", "descr", "struttura", "costo", "fin", "regione", "prov", "comuni", "ente", "cf_ente", "tente", "tipologia",
         "sottosettore", "categoria", "copertura", "gen", "fascia", "prog_data", "prog_n", "n_reg"]
+STOP = set("""LAVORI INTERVENTO INTERVENTI REALIZZAZIONE MANUTENZIONE STRAORDINARIA ORDINARIA COMUNE PROGETTO OPERE MESSA SICUREZZA
+LOCALITA ADEGUAMENTO RIQUALIFICAZIONE EFFICIENTAMENTO ENERGETICO NUOVA EDIFICIO LOTTO FINANZIATO PNRR MISSIONE COMPONENTE INVESTIMENTO
+DELLA DELLE DEGLI DELLO NELLA NELLE PRESSO TERRITORIO COMUNALE COMUNALI PROVINCIALE PROVINCIALI REGIONALE ESECUZIONE AFFIDAMENTO
+PROCEDURA NEGOZIATA APERTA SERVIZIO RELATIVI RELATIVO STRADA STRADE""".split())
+
+
+def _ente(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().upper()
+    s = re.sub(r"\s+-\s+[A-Z' ]+\s+-\s*$", "", s.strip())
+    return re.sub(r"[^A-Z0-9]+", " ", s).strip()
+
+
+def _tok(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().upper()
+    return {w for w in re.findall(r"[A-Z]{5,}", s) if w not in STOP}
+
+
+per_ente = {}
+for cig_, d_, ente_, val_, tit_ in righe_pvl:
+    per_ente.setdefault(_ente(ente_), []).append((d_, val_, _tok(tit_), tit_))
+
+
+def forse_uscita(r):
+    for d_, val_, tk, tit_ in per_ente.get(_ente(r["ente"]), []):
+        if d_ < str(r["gen"]) or not val_ or not (0.3 * r["costo"] <= val_ <= 1.1 * r["costo"]):
+            continue
+        a_ = _tok((r["descr"] or "") + " " + (r["descr_sint"] or "") + " " + (r["struttura"] or ""))
+        com = a_ & tk
+        if len(com) >= 2 and len(com) / max(1, min(len(a_), len(tk))) >= 0.5:
+            return {"data": d_, "titolo": tit_[:160]}
+    return None
+
+
 vp = "indici/arrivo_visti.json.gz"
 visti = json.load(gzip.open(vp, "rt")) if os.path.exists(vp) else {}
 mese = OGGI.strftime("%Y-%m")
 per_reg = {}
+esclusi = 0
 for r in righe:
     r = dict(zip(cols, r))
+    if forse_uscita(r):
+        esclusi += 1
+        continue
     eta = (OGGI.year - r["gen"].year) * 12 + OGGI.month - r["gen"].month
     p = prob(r["fascia"], eta)
-    x = {"cup": r["cup"], "t": pulisci(r["descr_sint"] or r["descr"]), "d": pulisci(r["descr"]) if r["descr"] != r["descr_sint"] else "",
+    corto = pulisci(r["descr"] or r["descr_sint"])
+    x = {"cup": r["cup"], "t": corto[:200], "d": pulisci(r["struttura"]) if r["struttura"] and r["struttura"] != "DATO NON PRESENTE" else "",
          "costo": round(r["costo"] or 0), "ente": r["ente"], "cf": r["cf_ente"], "tente": r["tente"],
          "prov": [p_ for p_ in (r["prov"] or []) if p_], "comuni": [c for c in (r["comuni"] or []) if c][:6],
          "tip": r["tipologia"], "sett": r["sottosettore"], "catint": r["categoria"], "cop": r["copertura"],
@@ -248,4 +319,7 @@ for reg, l in per_reg.items():
     log("regione", reg, len(l), "lavori senza gara,", round(sum(x["costo"] for x in l) / 1e9, 2), "miliardi")
 with gzip.open(vp, "wt") as f:
     json.dump(visti, f, separators=(",", ":"))
-log("totale", len(righe))
+log("totale", len(righe), "di cui esclusi perché probabilmente già in gara (stesso ente, importo e parole simili):", esclusi)
+storico["esclusi_probabile_gara"] = esclusi
+storico["in_elenco"] = len(righe) - esclusi
+json.dump(storico, open("indici/arrivo_storico.json", "w"), ensure_ascii=False, indent=1)

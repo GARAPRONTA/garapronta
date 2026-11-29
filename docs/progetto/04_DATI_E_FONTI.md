@@ -40,14 +40,12 @@ Dataset ANAC disponibili ma non ancora usati: partecipanti, lavorazioni, quadro-
 - Infobandi, da 38 a 100 € al mese.
 - AppaltoChiaro, concorrente diretto.
 
-## Fonti trovate per "gare prima che escano" (da studiare)
-- **Programmi triennali dei lavori:** obbligatori per lavori da 150.000 € in su (art. 37 del D.Lgs. 36/2023, allegato I.5).
-  - Ogni intervento ha un CUI; la scheda D è il programma, la scheda E l'elenco annuale (lavori da avviare entro l'anno).
-  - Dove si pubblicano: portale nazionale MIT Servizio Contratti Pubblici, https://www.serviziocontrattipubblici.it/it/consultazione/programmazione-triennale-lavori-beni-e-servizi/. Esiste un tracciato tecnico dei dati ("tracciati_programmi"), ma nessun open data dichiarato.
-  - 10 regioni pubblicano su un portale proprio: Basilicata, Bolzano, Emilia-Romagna, Friuli-Venezia Giulia, Liguria, Lombardia, Marche, Toscana, Trento, Valle d'Aosta.
-- **Collegamento con le gare:** il CUI del programma compare nei CIG ANAC. Quindi programmato meno già bandito dà i lavori in arrivo.
-- **Preinformazioni:** avvisi PVL "AVVISI_DI_PRE-INFORMAZIONE", circa 23 in 5 giorni, già nei nostri dati.
-- **Da valutare:** OpenCUP (progetti finanziati prima della gara) e Puglia open data (CSV della programmazione).
+## Lavori in arrivo (dal 29/11)
+- **OpenCUP** (Dipartimento programmazione economica, CC-BY): file per area geografica (Isole, Nord-Est, Nord-Ovest, Centro, Sud), CSV ";" con 90 colonne, una riga per CUP e comune, aggiornati intorno al 15 di ogni mese. Pagine: https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-<area>. Colonne usate: CUP, descrizioni, STATO_PROGETTO, COSTO_PROGETTO, REGIONE/SIGLA_PROVINCIA/COMUNE, SOGGETTO_TITOLARE + CF, TIPOLOGIA/SETTORE/SOTTOSETTORE/CATEGORIA_INTERVENTO, DATA_GENERAZIONE_CUP ("18-JAN-2011"), COPERTURA_FINANZIARIA. Lavori pubblici = CODICE_NATURA_INTERVENTO "03". Solo nelle Isole: 8.576 CUP di lavori generati nel 2025, 4.741 nel 2026.
+- **ANAC dataset "cup"** (cup/filesystem/cup_csv.zip, solo dal server italiano): coppie CIG;CUP, 7,2 milioni di righe. Unito ai CIG mensili 2023-2026 dice quando un CUP è diventato gara di lavori (e se prima c'è stata una gara di progettazione, CPV 71).
+- **Programmi triennali** (CUI, schede D/E): si pubblicano sul Servizio Contratti Pubblici del MIT, consultazione pubblica dentro un'app web; open data non trovato; dati.mit.gov.it rispondeva 503 il 29/11; le pagine /it/ del sito SCP rispondono 404 al nostro programma. Da riprovare col browser.
+- **Preinformazioni:** avvisi PVL "AVVISI_DI_PRE-INFORMAZIONE", già nei nostri dati.
+- Regole citate nelle pagine: tra 150.000 € e 1 milione procedura negoziata con almeno 5 operatori; da 1 milione alla soglia UE (5.404.000 €) almeno 10 (art. 50 c.1 lett. c e d).
 
 ## Licenza
 I dati ANAC sono CC BY-SA 4.0: va sempre citata la fonte. Se un giorno ridistribuiamo i dati grezzi, vanno con la stessa licenza.

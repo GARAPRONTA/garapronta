@@ -23,6 +23,7 @@ jobs:
           sshpass -e scp -o StrictHostKeyChecking=no tools/arrivo_vps.py root@$H:/opt/garapronta/
           sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 3000 ./venv/bin/python -u arrivo_vps.py"
           sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/cupcig.parquet /tmp/cupcig.parquet
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/cupcig_coppie.parquet /tmp/cupcig_coppie.parquet
       - name: Cache dei dati OpenCUP filtrati
         uses: actions/cache@v4
         with:
