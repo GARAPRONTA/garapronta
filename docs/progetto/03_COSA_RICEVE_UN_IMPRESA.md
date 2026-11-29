@@ -80,3 +80,8 @@
 5. Analisi del computo: niente più margine per voce; "Voci da guardare" = voci ≥2% pagate ≥5% sotto o sopra il prezzario in vigore, NP molto sotto la voce simile.
 6. Partner, In breve, dati.
 Tutto letto con regole sul testo (pipeline/requisiti.py), senza IA: se un dato non si trova non si mostra.
+
+## Lavori in arrivo (dal 29/11)
+- Ogni lunedì nell'email: "Le gare che usciranno", fino a 6 lavori già finanziati nella sua regione e nelle sue categorie probabili, con probabilità di gara entro 12 mesi ≥20%, importo, ente, comune e "progettazione già affidata" se c'è; link alla pagina della regione filtrata per categoria.
+- Pagine pubbliche: g/arrivo/ (Italia), g/arrivo/<regione>.html (i 600 più grandi, filtri categoria e provincia), g/arrivo/p/<SIGLA>.html (fino a 800 per provincia), con link alla scheda OpenCUP di ogni lavoro e la tabella "Come leggerlo" con lo storico.
+- Sulle gare nuove: "🔭 Era tra i lavori in arrivo da <mese>" quando il CUP era già stato segnalato (funziona quando l'avviso porta il CUP; gli avvisi PVL oggi non lo portano, quindi vale soprattutto con i dati ANAC mensili).
