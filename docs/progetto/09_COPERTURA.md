@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 29/11/2026 16:54 · 23 giorni · 635 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 29/11/2026 16:44 · 23 giorni · 635 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 434 su 635 (68%)**
 - Sulle gare con documenti pubblici (escluse 26 a inviti): **71%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 29/11/2026 16:54 · 23 giorni · 635 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 434 |
-| nessun file trovato | 100 |
+| nessun file trovato | 101 |
 | bloccata | 56 |
 | documenti riservati agli invitati | 26 |
-| sito non raggiungibile ora | 9 |
+| sito non raggiungibile ora | 8 |
 | sito con certificato non valido | 3 |
 | troppo lenta | 3 |
 | file senza testo | 2 |
@@ -36,7 +36,7 @@ Ultimo aggiornamento: 29/11/2026 16:54 · 23 giorni · 635 gare di lavori (bandi
 |---|---|---|---|
 | Traspare | 42 | 50 | bloccata 22, nessun file trovato 22, sito non raggiungibile ora 5, documenti riservati agli invitati 1 |
 | TuttoGare | 54 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
-| www.acquistinretepa.it | 2 | 19 | nessun file trovato 18, sito non raggiungibile ora 1 |
+| www.acquistinretepa.it | 2 | 19 | nessun file trovato 19 |
 | Maggioli PortaleAppalti | 106 | 12 | nessun file trovato 4, sito con certificato non valido 3, troppo lenta 2, file senza testo 2, sito non raggiungibile ora 1 |
 | www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
 | acquisti.stradeanas.it | 0 | 8 | bloccata 7, nessun file trovato 1 |
@@ -94,7 +94,7 @@ Ultimo aggiornamento: 29/11/2026 16:54 · 23 giorni · 635 gare di lavori (bandi
 | 2026/11/25 | BDF0795571 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml |
 | 2026/11/25 | BDEDA3A7BD | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/25 | BDEB96D651 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/Home/bandi-convenzioni/e-procurement/piattaforma-si |
-| 2026/11/25 | BDEAE35445 | www.acquistinretepa.it | sito non raggiungibile ora (riprovo) | https://www.acquistinretepa.it/bandi/aperta/gara-asp/880751a639bbbd4e |
+| 2026/11/25 | BDEAE35445 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/880751a639bbbd4e |
 | 2026/11/24 | BDEFBAC155 | Traspare | nessun file trovato | https://orzinuovi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/displa |
 | 2026/11/24 | BDEF8C18E1 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305 |
 | 2026/11/24 | BDEF6E4F3D | procurement-gruppoacea.app.jaggaer.com | bloccata (HTTP 500) | https://procurement-gruppoacea.app.jaggaer.com/esop/guest/go/opportunity/detail?opportunit |
