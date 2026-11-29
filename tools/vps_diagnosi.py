@@ -16,9 +16,9 @@ while coda and len(visti) < 60:
     st, h, b, _ = documenti._get(B + j)
     t = b.decode("utf-8", "ignore")
     # altri pezzi caricati dopo (chunk): nomi tipo 123.abcdef.js
-    for c in re.findall(r'"([0-9a-z\-_.]+\.[0-9a-f]{8,20}\.js)"', t):
+    for c in re.findall(r'["/]((?:chunk|main|polyfills|scripts)-[A-Z0-9]{6,12}\.js)', t):
         coda.append(c)
-    for m in re.finditer(r'.{0,200}(idDocumentoDownload|repositorydoc|/download|getDocumento|scaricaDocumento|downloadDoc).{0,250}', t):
+    for m in re.finditer(r'.{0,160}(idDocumentoDownload|nomefileDownload|repositorydoc|ownload|/documento|responseType:"blob"|suaff-npa-public).{0,220}', t):
         print("  ", j, "::", m.group(0)[:450].replace("\n", " "))
 print("file js letti:", len(visti))
 st, h, body, _ = documenti._get(B + "suaff-npa-public/trasparenza/61205/repositorydoc?sezione=Pubblicazione&page=0&size=2", headers={"accept": "application/json"})
