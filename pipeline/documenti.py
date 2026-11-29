@@ -472,8 +472,12 @@ def browser_scarica(url, cig="", titolo=""):
             if not files and cig and _trova_gara(pg, cig, titolo):
                 _cookie_e_sezione(pg)
                 links, files = _scarica_pagina(pg, ctx, time.time())
-        except Exception:
-            pass
+            if os.environ.get("DEBUG_BROWSER"):
+                print(f"[browser] {pg.url[:120]} a={pg.locator('a').count()} link={len(links)} file={len(files)} "
+                      f"testo={(pg.inner_text('body') or '')[:300]!r}", file=sys.stderr)
+        except Exception as e:
+            if os.environ.get("DEBUG_BROWSER"):
+                print(f"[browser] errore {url[:100]}: {e!r}"[:500], file=sys.stderr)
         finally:
             b.close()
     return links, files

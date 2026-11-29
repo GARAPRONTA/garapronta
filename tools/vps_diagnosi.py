@@ -1,28 +1,14 @@
-"""Diagnosi sul server italiano: come si scarica un documento dalla trasparenza del Comune di Roma (SUAFF)."""
-import sys
-sys.path.insert(0, "/opt/garapronta")
-import documenti
-from playwright.sync_api import sync_playwright
-with sync_playwright() as p:
-    b = p.chromium.launch()
-    ctx = b.new_context(user_agent=documenti.UA, locale="it-IT", accept_downloads=True)
-    pg = ctx.new_page()
-    rich = []
-    ctx.on("request", lambda r: rich.append(f"{r.method} {r.url[:200]}"))
-    pg.goto("https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/61205", wait_until="domcontentloaded", timeout=60000)
-    pg.wait_for_timeout(12000)
-    els = pg.locator("a, button, span, td, li").filter(has_text=documenti.EST_RE)
-    print("voci con nome di file:", els.count())
-    for i in range(min(els.count(), 3)):
-        print("  voce:", els.nth(i).inner_text()[:80], "| tag:", els.nth(i).evaluate("e => e.outerHTML.slice(0,300)"))
-    n0 = len(rich)
+"""Diagnosi sul server italiano: il lettore con il browser in modalità di debug, una gara per famiglia."""
+import os, subprocess, sys, time
+PROVE = [('BD9418376F', 'https://sestrilevante.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/3214513'), ('BD8CC9484A', 'https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/51060'), ('BD9D9FEC21', 'https://chivasso-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01361'), ('BDC118204B', 'https://comunecelle.tuttogare.it/gare/dettaglio.php?codice=1776'), ('BDAC9769CB', 'https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=7793015b-39c2-4c25-95d8-6e782d77b39b'), ('BDBAB6B102', 'https://sardegnacat.regione.sardegna.it/application/ctl_library/document/document.asp?lo=base&JScript=BANDO_GARA&DOCUMENT=BANDO_GARA&IDDOC=1050746&MODE=SHOW'), ('BD9048B74E', 'https://infogare.comune.brescia.it/PortaleAppalti/it/procedure/codice/G13053'), ('BD934E8070', 'https://portaleappalti.gesap.it/PortaleAppalti/it/procedure/codice/G02728'), ('BDA05EAAF9', 'https://unipi.amministrazionetrasparente.cineca.it/archivio105_procedure-dal-01012024_0_5350320_566_1.html'), ('BDA462F46D', 'https://appaltiecontratti.comune.rimini.it/PortaleAppalti/it/procedure/codice/G14016'), ('BDA1C220DF', 'https://vigevano.e-pal.it/L190/?idSezione=&activePage=&search='), ('BDC28BCB13', 'https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e-documenti-relativi-alle-singole-procedure-e-link-alla-BDNCP/Gare-Documenti-Link-BDNCP-Art.-82-D.lgs-36-2023-Documenti-di-gara/Procedura-aperta-sotto-soglia-n.-40-26-Rifacimenti-e-completamenti-strade-Circ.-7-e-8'), ('BDCA456AE1', 'https://www.fvgstrade.it/it/31063/avviso-ricerca-di-mercato-codice-mc26pvs001-interventi-di-manutenzione-straordinaria-per-il-ripristino-funzionale-dei-piani-viabili-lungo-tratte-di-piste-ciclabili-ciclopedonali-in-gestione-a-friuli-venezia-giulia-strade-s-p-a'), ('BD9032932E', 'https://app.albofornitori.it/alboeproc/albo_apsholding?customEntryView=elencoBandiAlboByLinkEntryView&idProcedura=943'), ('BD93432A3C', 'https://iuav.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G01047'), ('BD96EFDEB5', 'https://gare.provincia.fr.it/gare/dettaglio.php?codice=5211'), ('BD9D387663', 'https://garetelematiche.provincia.terni.it/PortaleAppalti/it/procedure/codice/G04192'), ('BDB357BDC4', 'https://www.comune.ponte-di-legno.bs.it/Pages/Bandi/procedure/digara/?id=364334'), ('BDAF213DAA', 'https://www.cmsebino.bs.it/Pages/Bandi/procedure/digara/?pg=0'), ('BDB49921EB', 'https://www.sintel.regione.lombardia.it/fwep/prepareLaunchSavedAuctionV2.do?savedAuctionId=226263938'), ('BDBD503403', 'https://website.pa-online.it/aree-protette-alpi-marittime/amm_trasp/bandi-di-gara-e-contratti-procedure-dal-01-01-2024/'), ('BDBDD9568E', 'https://www.comune.sestosangiovanni.mi.it/it/b/66796/affidamento-dellappalto-di-lavori-per-la-realizzazione-di-una-nuova-fontana-scenografica-nella-rotatoria-stradale-di-via-partigiani-via-di-vittorio-in-sesto-san-giovanni'), ('BDBD9CF962', 'https://start.toscana.it/tendering/tenders/032662-2026/view/detail/1'), ('BDC7C91941', 'https://trasparenza.aci.it/aci/informatica/page/10/details/54929/lav0194l26.html'), ('BD227C17C4', 'https://www.comune.locatevaresino.co.it/amministrazione/trasparenza/bandi_di_gara/scheda_bando_nuovo_10.html'), ('BDD8253BA7', 'https://arst.acquistitelematici.it/tender/631'), ('BDD700A4C7', 'https://appalti.erapmarche.it/PortaleAppalti/it/procedure/codice/G03009'), ('BDE096A674', 'https://trasparenza.provincia.re.it/L190/?idSezione=266431&id=&justGrid=1&logo=1&ricerca=2026-4120'), ('BDEDA54D30', 'https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26012'), ('BDED597433', 'https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi'), ('BDF18B24C2', 'https://trasparenza.comune.cremona.it/bandi-gara-contratti/atti-amministrazioni-aggiudicatrici-enti-aggiudicatori-distintamente-ogni-procedura?sf=3130'), ('BDF804C368', 'https://trasparenza.porto.trieste.it/page/10/bandi-di-gara-e-contratti.html'), ('BE00789D8C', 'https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658'), ('BE0194E782', 'https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT3966 ')]
+for cig, url in PROVE:
+    t = time.time()
     try:
-        with pg.expect_download(timeout=15000) as dl:
-            els.first.click(timeout=4000)
-        print("download:", dl.value.url, dl.value.suggested_filename)
+        p = subprocess.run([sys.executable, "/opt/garapronta/documenti.py", "--una", url, f"/tmp/dg/{cig}", cig, ""],
+                           capture_output=True, text=True, timeout=300, env={**os.environ, "DEBUG_BROWSER": "1"})
+        out, err = p.stdout.strip()[-160:], p.stderr.strip()
     except Exception as e:
-        print("niente download:", repr(e)[:120])
-    pg.wait_for_timeout(3000)
-    print("pagine aperte:", [x.url[:150] for x in ctx.pages])
-    print("richieste dopo il clic:", [x for x in rich[n0:] if "comune.roma" in x][:15])
-    b.close()
+        out, err = repr(e), ""
+    print(f"== {round(time.time()-t):4}s {out}\n   {url[:110]}", flush=True)
+    for r in err.splitlines()[-4:]:
+        print("   ", r[:400])
