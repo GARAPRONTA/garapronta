@@ -1,38 +1,38 @@
-[   11s] OpenCUP aggiornato al 2026-11-15
-[   11s] uso i dati OpenCUP già filtrati in cache
-[   13s] cup lavori dal 2022: (503973, datetime.date(2022, 1, 3), datetime.date(2026, 11, 14))
-[   13s] CIG ANAC fino al 2025-12-31
-[  175s] gare di lavori dagli avvisi PVL dopo i dati ANAC: 152566 fino al 2026-11-27
-[  175s] gare PVL con CUP nel dataset ANAC: 57458 su 141163
-[  177s] storico tutti {'n': 92253, 'entro6': 17, 'entro12': 25, 'entro18': 30, 'entro24': 35, 'attesa_mesi': 4}
-[  177s] storico fascia 150 mila-1 milione {'n': 67257, 'entro6': 20, 'entro12': 28, 'entro18': 33, 'entro24': 38, 'attesa_mesi': 4}
-[  177s] storico fascia 1-5,4 milioni {'n': 20827, 'entro6': 11, 'entro12': 17, 'entro18': 23, 'entro24': 27, 'attesa_mesi': 5}
-[  177s] storico fascia sopra la soglia UE (5,4 milioni) {'n': 4169, 'entro6': 11, 'entro12': 16, 'entro18': 19, 'entro24': 23, 'attesa_mesi': 4}
-[  177s] storico ente comune {'n': 55675, 'entro6': 14, 'entro12': 22, 'entro18': 27, 'entro24': 33, 'attesa_mesi': 6}
-[  177s] storico ente provincia {'n': 8057, 'entro6': 17, 'entro12': 22, 'entro18': 29, 'entro24': 33, 'attesa_mesi': 5}
-[  177s] storico ente regione {'n': 3943, 'entro6': 21, 'entro12': 28, 'entro18': 29, 'entro24': 45, 'attesa_mesi': 2}
-[  177s] storico ente altro {'n': 24578, 'entro6': 25, 'entro12': 31, 'entro18': 35, 'entro24': 38, 'attesa_mesi': 2}
-[  177s] storico con progettazione già affidata {'n': 8936, 'entro6': 30, 'entro12': 46, 'entro18': 52, 'entro24': 53, 'attesa_mesi': 5}
-[  177s] probabilità per età {'B|0': {'n': 65531, 'p': 26}, 'B|6': {'n': 38576, 'p': 15}, 'B|12': {'n': 23053, 'p': 13}, 'B|18': {'n': 9092, 'p': 11}, 'B|24': {'n': 0, 'p': None}, 'B|30': {'n': 0, 'p': None}, 'C|0': {'n': 20489, 'p': 16}, 'C|6': {'n': 13675, 'p': 12}, 'C|12': {'n': 8218, 'p': 11}, 'C|18': {'n': 3567, 'p': 7}, 'C|24': {'n': 0, 'p': None}, 'C|30': {'n': 0, 'p': None}, 'D|0': {'n': 4096, 'p': 15}, 'D|6': {'n': 2801, 'p': 9}, 'D|12': {'n': 1792, 'p': 7}, 'D|18': {'n': 820, 'p': 6}, 'D|24': {'n': 0, 'p': None}, 'D|30': {'n': 0, 'p': None}, '*|0': {'n': 90116, 'p': 23}, '*|6': {'n': 55052, 'p': 14}, '*|12': {'n': 33063, 'p': 12}, '*|18': {'n': 13479, 'p': 10}, '*|24': {'n': 0, 'p': None}, '*|30': {'n': 0, 'p': None}}
-[  179s] url scheda progetto: https://www.opencup.gov.it/portale/progetto/-/cup/{cup}
-[  191s] regione ABRUZZO 3254 lavori senza gara, 6.44 miliardi
-[  191s] regione LAZIO 7789 lavori senza gara, 18.64 miliardi
-[  191s] regione PIEMONTE 5931 lavori senza gara, 8.52 miliardi
-[  192s] regione CAMPANIA 8985 lavori senza gara, 23.84 miliardi
-[  192s] regione UMBRIA 1433 lavori senza gara, 2.23 miliardi
-[  192s] regione VENETO 5502 lavori senza gara, 8.12 miliardi
-[  192s] regione FRIULI-VENEZIA GIULIA 2915 lavori senza gara, 6.01 miliardi
-[  193s] regione LOMBARDIA 10623 lavori senza gara, 15.14 miliardi
-[  193s] regione LIGURIA 2333 lavori senza gara, 5.15 miliardi
-[  193s] regione TOSCANA 4956 lavori senza gara, 6.84 miliardi
-[  193s] regione EMILIA-ROMAGNA 5022 lavori senza gara, 9.29 miliardi
-[  194s] regione PUGLIA 4827 lavori senza gara, 10.05 miliardi
-[  194s] regione SICILIA 8854 lavori senza gara, 19.16 miliardi
-[  194s] regione TRENTINO-ALTO ADIGE 2833 lavori senza gara, 5.68 miliardi
-[  194s] regione CALABRIA 5323 lavori senza gara, 6.33 miliardi
-[  195s] regione SARDEGNA 6710 lavori senza gara, 7.94 miliardi
-[  195s] regione MARCHE 2398 lavori senza gara, 3.0 miliardi
-[  195s] regione VALLE D'AOSTA 479 lavori senza gara, 0.85 miliardi
-[  195s] regione MOLISE 1351 lavori senza gara, 1.59 miliardi
-[  195s] regione BASILICATA 1733 lavori senza gara, 2.46 miliardi
-[  196s] totale 97453 di cui esclusi perché probabilmente già in gara (stesso ente, importo e parole simili): 4202
+[   14s] OpenCUP aggiornato al 2026-11-15
+[   14s] uso i dati OpenCUP già filtrati in cache
+[   16s] cup lavori dal 2022: (503973, datetime.date(2022, 1, 3), datetime.date(2026, 11, 14))
+[   17s] CIG ANAC fino al 2025-12-31
+[  184s] gare di lavori dagli avvisi PVL dopo i dati ANAC: 152566 fino al 2026-11-27
+[  184s] gare PVL con CUP nel dataset ANAC: 57458 su 141163
+[  186s] storico tutti {'n': 92253, 'entro6': 17, 'entro12': 25, 'entro18': 30, 'entro24': 35, 'attesa_mesi': 4}
+[  186s] storico fascia 150 mila-1 milione {'n': 67257, 'entro6': 20, 'entro12': 28, 'entro18': 33, 'entro24': 38, 'attesa_mesi': 4}
+[  186s] storico fascia 1-5,4 milioni {'n': 20827, 'entro6': 11, 'entro12': 17, 'entro18': 23, 'entro24': 27, 'attesa_mesi': 5}
+[  186s] storico fascia sopra la soglia UE (5,4 milioni) {'n': 4169, 'entro6': 11, 'entro12': 16, 'entro18': 19, 'entro24': 23, 'attesa_mesi': 4}
+[  186s] storico ente comune {'n': 55675, 'entro6': 14, 'entro12': 22, 'entro18': 27, 'entro24': 33, 'attesa_mesi': 6}
+[  186s] storico ente provincia {'n': 8057, 'entro6': 17, 'entro12': 22, 'entro18': 29, 'entro24': 33, 'attesa_mesi': 5}
+[  186s] storico ente regione {'n': 3943, 'entro6': 21, 'entro12': 28, 'entro18': 29, 'entro24': 45, 'attesa_mesi': 2}
+[  186s] storico ente altro {'n': 24578, 'entro6': 25, 'entro12': 31, 'entro18': 35, 'entro24': 38, 'attesa_mesi': 2}
+[  186s] storico con progettazione già affidata {'n': 8936, 'entro6': 30, 'entro12': 46, 'entro18': 52, 'entro24': 53, 'attesa_mesi': 5}
+[  186s] probabilità per età {'B|0': {'n': 65531, 'p': 26}, 'B|6': {'n': 38576, 'p': 15}, 'B|12': {'n': 23053, 'p': 13}, 'B|18': {'n': 9092, 'p': 11}, 'B|24': {'n': 0, 'p': None}, 'B|30': {'n': 0, 'p': None}, 'C|0': {'n': 20489, 'p': 16}, 'C|6': {'n': 13675, 'p': 12}, 'C|12': {'n': 8218, 'p': 11}, 'C|18': {'n': 3567, 'p': 7}, 'C|24': {'n': 0, 'p': None}, 'C|30': {'n': 0, 'p': None}, 'D|0': {'n': 4096, 'p': 15}, 'D|6': {'n': 2801, 'p': 9}, 'D|12': {'n': 1792, 'p': 7}, 'D|18': {'n': 820, 'p': 6}, 'D|24': {'n': 0, 'p': None}, 'D|30': {'n': 0, 'p': None}, '*|0': {'n': 90116, 'p': 23}, '*|6': {'n': 55052, 'p': 14}, '*|12': {'n': 33063, 'p': 12}, '*|18': {'n': 13479, 'p': 10}, '*|24': {'n': 0, 'p': None}, '*|30': {'n': 0, 'p': None}, 'P|0': {'n': 18808, 'p': 33}, 'P|6': {'n': 10730, 'p': 31}, 'P|12': {'n': 6170, 'p': 34}, 'P|18': {'n': 2293, 'p': 31}, 'P|24': {'n': 0, 'p': None}, 'P|30': {'n': 0, 'p': None}}
+[  190s] url scheda progetto: https://www.opencup.gov.it/portale/progetto/-/cup/{cup}
+[  199s] regione ABRUZZO 3254 lavori senza gara, 6.44 miliardi
+[  200s] regione LAZIO 7789 lavori senza gara, 18.64 miliardi
+[  200s] regione PIEMONTE 5931 lavori senza gara, 8.52 miliardi
+[  200s] regione CAMPANIA 8985 lavori senza gara, 23.84 miliardi
+[  200s] regione UMBRIA 1433 lavori senza gara, 2.23 miliardi
+[  201s] regione VENETO 5502 lavori senza gara, 8.12 miliardi
+[  201s] regione FRIULI-VENEZIA GIULIA 2915 lavori senza gara, 6.01 miliardi
+[  201s] regione LOMBARDIA 10623 lavori senza gara, 15.14 miliardi
+[  201s] regione LIGURIA 2333 lavori senza gara, 5.15 miliardi
+[  201s] regione TOSCANA 4956 lavori senza gara, 6.84 miliardi
+[  202s] regione EMILIA-ROMAGNA 5022 lavori senza gara, 9.29 miliardi
+[  202s] regione PUGLIA 4827 lavori senza gara, 10.05 miliardi
+[  202s] regione SICILIA 8854 lavori senza gara, 19.16 miliardi
+[  202s] regione TRENTINO-ALTO ADIGE 2833 lavori senza gara, 5.68 miliardi
+[  202s] regione CALABRIA 5323 lavori senza gara, 6.33 miliardi
+[  203s] regione SARDEGNA 6710 lavori senza gara, 7.94 miliardi
+[  203s] regione MARCHE 2398 lavori senza gara, 3.0 miliardi
+[  203s] regione VALLE D'AOSTA 479 lavori senza gara, 0.85 miliardi
+[  203s] regione MOLISE 1351 lavori senza gara, 1.59 miliardi
+[  203s] regione BASILICATA 1733 lavori senza gara, 2.46 miliardi
+[  204s] totale 97453 di cui esclusi perché probabilmente già in gara (stesso ente, importo e parole simili): 4202
