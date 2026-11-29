@@ -1,63 +1,38 @@
-[   22s] OpenCUP aggiornato al 2026-11-15
-[   22s] scarico isole https://www.opencup.gov.it/portale/documents/21195/299152/OpendataCsvIsole.zip/bb7d6c36-7354-93a0-3788-6f3da8fb4a32
-[  484s]    OpendataIsole0.csv (34356,)
-[  490s]    OpendataIsole1.csv (68052,)
-[  492s]    OpendataIsole2.csv (78288,)
-[  492s] scarico nord-est https://www.opencup.gov.it/portale/documents/21195/299152/OpendataCsvNordEst.zip/39835f20-0ea5-024c-3249-0fde701bd0d4
-[ 1647s]    OpendataNordEst0.csv (105071,)
-[ 1653s]    OpendataNordEst1.csv (131721,)
-[ 1659s]    OpendataNordEst2.csv (158105,)
-[ 1665s]    OpendataNordEst3.csv (184877,)
-[ 1671s]    OpendataNordEst4.csv (211376,)
-[ 1676s]    OpendataNordEst5.csv (229211,)
-[ 1676s] scarico nord-ovest https://www.opencup.gov.it/portale/documents/21195/299152/OpendataCsvNordOvest.zip/9d042bde-713f-dcc6-c888-ac640823e19d
-[ 2658s]    OpendataNordOvest0.csv (268924,)
-[ 2664s]    OpendataNordOvest1.csv (309549,)
-[ 2671s]    OpendataNordOvest2.csv (349558,)
-[ 2677s]    OpendataNordOvest3.csv (389873,)
-[ 2682s]    OpendataNordOvest4.csv (409411,)
-[ 2682s] scarico centro https://www.opencup.gov.it/portale/documents/21195/299152/OpendataCsvCentro.zip/76890f2f-ade3-5839-c588-b6642ae75334
-[ 3404s]    OpendataCentro0.csv (451620,)
-[ 3411s]    OpendataCentro1.csv (494538,)
-[ 3417s]    OpendataCentro2.csv (531463,)
-[ 3417s] scarico sud https://www.opencup.gov.it/portale/documents/21195/299152/OpendataCsvSud.zip/231840bd-cff2-4e7d-f74d-9dc6e779caf3
-[ 4385s]    OpendataSud0.csv (566736,)
-[ 4391s]    OpendataSud1.csv (601600,)
-[ 4399s]    OpendataSud2.csv (635768,)
-[ 4405s]    OpendataSud3.csv (670462,)
-[ 4408s]    OpendataSud4.csv (685242,)
-[ 4410s] parquet 64671328
-[ 4411s] cup lavori dal 2022: (503973, datetime.date(2022, 1, 3), datetime.date(2026, 11, 14))
-[ 4412s] CIG fino al 2025-12-31
-[ 4413s] storico tutti {'n': 92253, 'entro6': 17, 'entro12': 25, 'entro18': 30, 'entro24': 35, 'attesa_mesi': 4}
-[ 4413s] storico fascia 150 mila-1 milione {'n': 67257, 'entro6': 20, 'entro12': 28, 'entro18': 33, 'entro24': 38, 'attesa_mesi': 4}
-[ 4413s] storico fascia 1-5,4 milioni {'n': 20827, 'entro6': 11, 'entro12': 17, 'entro18': 23, 'entro24': 27, 'attesa_mesi': 5}
-[ 4413s] storico fascia sopra la soglia UE (5,4 milioni) {'n': 4169, 'entro6': 11, 'entro12': 16, 'entro18': 19, 'entro24': 23, 'attesa_mesi': 4}
-[ 4413s] storico ente comune {'n': 55675, 'entro6': 14, 'entro12': 22, 'entro18': 27, 'entro24': 33, 'attesa_mesi': 6}
-[ 4413s] storico ente provincia {'n': 8057, 'entro6': 17, 'entro12': 22, 'entro18': 29, 'entro24': 33, 'attesa_mesi': 5}
-[ 4413s] storico ente regione {'n': 3943, 'entro6': 21, 'entro12': 28, 'entro18': 29, 'entro24': 45, 'attesa_mesi': 2}
-[ 4413s] storico ente altro {'n': 24578, 'entro6': 25, 'entro12': 31, 'entro18': 35, 'entro24': 38, 'attesa_mesi': 2}
-[ 4413s] storico con progettazione già affidata {'n': 8936, 'entro6': 30, 'entro12': 46, 'entro18': 52, 'entro24': 53, 'attesa_mesi': 5}
-[ 4413s] probabilità per età {'B|0': {'n': 65531, 'p': 26}, 'B|6': {'n': 38576, 'p': 15}, 'B|12': {'n': 23053, 'p': 13}, 'B|18': {'n': 9092, 'p': 11}, 'B|24': {'n': 0, 'p': None}, 'B|30': {'n': 0, 'p': None}, 'C|0': {'n': 20489, 'p': 16}, 'C|6': {'n': 13675, 'p': 12}, 'C|12': {'n': 8218, 'p': 11}, 'C|18': {'n': 3567, 'p': 7}, 'C|24': {'n': 0, 'p': None}, 'C|30': {'n': 0, 'p': None}, 'D|0': {'n': 4096, 'p': 15}, 'D|6': {'n': 2801, 'p': 9}, 'D|12': {'n': 1792, 'p': 7}, 'D|18': {'n': 820, 'p': 6}, 'D|24': {'n': 0, 'p': None}, 'D|30': {'n': 0, 'p': None}, '*|0': {'n': 90116, 'p': 23}, '*|6': {'n': 55052, 'p': 14}, '*|12': {'n': 33063, 'p': 12}, '*|18': {'n': 13479, 'p': 10}, '*|24': {'n': 0, 'p': None}, '*|30': {'n': 0, 'p': None}}
-[ 4428s] url scheda progetto: https://www.opencup.gov.it/portale/progetto/-/cup/{cup}
-[ 4436s] regione ABRUZZO 3681 lavori senza gara, 6.87 miliardi
-[ 4436s] regione LAZIO 8882 lavori senza gara, 20.18 miliardi
-[ 4437s] regione LOMBARDIA 12626 lavori senza gara, 18.46 miliardi
-[ 4437s] regione PIEMONTE 6917 lavori senza gara, 9.34 miliardi
-[ 4437s] regione CAMPANIA 9847 lavori senza gara, 25.17 miliardi
-[ 4438s] regione UMBRIA 1589 lavori senza gara, 2.33 miliardi
-[ 4438s] regione VENETO 6752 lavori senza gara, 9.04 miliardi
-[ 4438s] regione FRIULI-VENEZIA GIULIA 3487 lavori senza gara, 6.37 miliardi
-[ 4438s] regione LIGURIA 2768 lavori senza gara, 5.4 miliardi
-[ 4439s] regione TOSCANA 6231 lavori senza gara, 7.7 miliardi
-[ 4439s] regione EMILIA-ROMAGNA 5908 lavori senza gara, 9.97 miliardi
-[ 4439s] regione PUGLIA 5420 lavori senza gara, 10.7 miliardi
-[ 4439s] regione TRENTINO-ALTO ADIGE 3642 lavori senza gara, 7.19 miliardi
-[ 4440s] regione SICILIA 10028 lavori senza gara, 20.4 miliardi
-[ 4440s] regione SARDEGNA 7759 lavori senza gara, 9.3 miliardi
-[ 4441s] regione CALABRIA 6157 lavori senza gara, 7.11 miliardi
-[ 4441s] regione MARCHE 2855 lavori senza gara, 3.4 miliardi
-[ 4441s] regione BASILICATA 1915 lavori senza gara, 2.74 miliardi
-[ 4441s] regione VALLE D'AOSTA 634 lavori senza gara, 0.95 miliardi
-[ 4441s] regione MOLISE 1492 lavori senza gara, 1.66 miliardi
-[ 4442s] totale 108590
+[   11s] OpenCUP aggiornato al 2026-11-15
+[   11s] uso i dati OpenCUP già filtrati in cache
+[   13s] cup lavori dal 2022: (503973, datetime.date(2022, 1, 3), datetime.date(2026, 11, 14))
+[   13s] CIG ANAC fino al 2025-12-31
+[  175s] gare di lavori dagli avvisi PVL dopo i dati ANAC: 152566 fino al 2026-11-27
+[  175s] gare PVL con CUP nel dataset ANAC: 57458 su 141163
+[  177s] storico tutti {'n': 92253, 'entro6': 17, 'entro12': 25, 'entro18': 30, 'entro24': 35, 'attesa_mesi': 4}
+[  177s] storico fascia 150 mila-1 milione {'n': 67257, 'entro6': 20, 'entro12': 28, 'entro18': 33, 'entro24': 38, 'attesa_mesi': 4}
+[  177s] storico fascia 1-5,4 milioni {'n': 20827, 'entro6': 11, 'entro12': 17, 'entro18': 23, 'entro24': 27, 'attesa_mesi': 5}
+[  177s] storico fascia sopra la soglia UE (5,4 milioni) {'n': 4169, 'entro6': 11, 'entro12': 16, 'entro18': 19, 'entro24': 23, 'attesa_mesi': 4}
+[  177s] storico ente comune {'n': 55675, 'entro6': 14, 'entro12': 22, 'entro18': 27, 'entro24': 33, 'attesa_mesi': 6}
+[  177s] storico ente provincia {'n': 8057, 'entro6': 17, 'entro12': 22, 'entro18': 29, 'entro24': 33, 'attesa_mesi': 5}
+[  177s] storico ente regione {'n': 3943, 'entro6': 21, 'entro12': 28, 'entro18': 29, 'entro24': 45, 'attesa_mesi': 2}
+[  177s] storico ente altro {'n': 24578, 'entro6': 25, 'entro12': 31, 'entro18': 35, 'entro24': 38, 'attesa_mesi': 2}
+[  177s] storico con progettazione già affidata {'n': 8936, 'entro6': 30, 'entro12': 46, 'entro18': 52, 'entro24': 53, 'attesa_mesi': 5}
+[  177s] probabilità per età {'B|0': {'n': 65531, 'p': 26}, 'B|6': {'n': 38576, 'p': 15}, 'B|12': {'n': 23053, 'p': 13}, 'B|18': {'n': 9092, 'p': 11}, 'B|24': {'n': 0, 'p': None}, 'B|30': {'n': 0, 'p': None}, 'C|0': {'n': 20489, 'p': 16}, 'C|6': {'n': 13675, 'p': 12}, 'C|12': {'n': 8218, 'p': 11}, 'C|18': {'n': 3567, 'p': 7}, 'C|24': {'n': 0, 'p': None}, 'C|30': {'n': 0, 'p': None}, 'D|0': {'n': 4096, 'p': 15}, 'D|6': {'n': 2801, 'p': 9}, 'D|12': {'n': 1792, 'p': 7}, 'D|18': {'n': 820, 'p': 6}, 'D|24': {'n': 0, 'p': None}, 'D|30': {'n': 0, 'p': None}, '*|0': {'n': 90116, 'p': 23}, '*|6': {'n': 55052, 'p': 14}, '*|12': {'n': 33063, 'p': 12}, '*|18': {'n': 13479, 'p': 10}, '*|24': {'n': 0, 'p': None}, '*|30': {'n': 0, 'p': None}}
+[  179s] url scheda progetto: https://www.opencup.gov.it/portale/progetto/-/cup/{cup}
+[  191s] regione ABRUZZO 3254 lavori senza gara, 6.44 miliardi
+[  191s] regione LAZIO 7789 lavori senza gara, 18.64 miliardi
+[  191s] regione PIEMONTE 5931 lavori senza gara, 8.52 miliardi
+[  192s] regione CAMPANIA 8985 lavori senza gara, 23.84 miliardi
+[  192s] regione UMBRIA 1433 lavori senza gara, 2.23 miliardi
+[  192s] regione VENETO 5502 lavori senza gara, 8.12 miliardi
+[  192s] regione FRIULI-VENEZIA GIULIA 2915 lavori senza gara, 6.01 miliardi
+[  193s] regione LOMBARDIA 10623 lavori senza gara, 15.14 miliardi
+[  193s] regione LIGURIA 2333 lavori senza gara, 5.15 miliardi
+[  193s] regione TOSCANA 4956 lavori senza gara, 6.84 miliardi
+[  193s] regione EMILIA-ROMAGNA 5022 lavori senza gara, 9.29 miliardi
+[  194s] regione PUGLIA 4827 lavori senza gara, 10.05 miliardi
+[  194s] regione SICILIA 8854 lavori senza gara, 19.16 miliardi
+[  194s] regione TRENTINO-ALTO ADIGE 2833 lavori senza gara, 5.68 miliardi
+[  194s] regione CALABRIA 5323 lavori senza gara, 6.33 miliardi
+[  195s] regione SARDEGNA 6710 lavori senza gara, 7.94 miliardi
+[  195s] regione MARCHE 2398 lavori senza gara, 3.0 miliardi
+[  195s] regione VALLE D'AOSTA 479 lavori senza gara, 0.85 miliardi
+[  195s] regione MOLISE 1351 lavori senza gara, 1.59 miliardi
+[  195s] regione BASILICATA 1733 lavori senza gara, 2.46 miliardi
+[  196s] totale 97453 di cui esclusi perché probabilmente già in gara (stesso ente, importo e parole simili): 4202
