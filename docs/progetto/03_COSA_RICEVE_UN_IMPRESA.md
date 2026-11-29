@@ -40,7 +40,7 @@
 - Pulsante "Avviso ufficiale ANAC" (pubblicitalegale.anticorruzione.it/bandi/ID), sempre funzionante. Avviso rosso se il link dell'ente non porta alla gara.
 - Cosa si fa, lavorazioni principali con le barre, "In breve" con la fonte di ogni punto.
 - **Quanto si ribassa per vincere:** gare simili e "Quanto ti resta".
-- **Analisi del computo metrico (dal 29/11):** tutte le voci nell'ordine del progetto, ognuna col prezzo del prezzario in vigore (stesso codice, oppure ≈ voce più simile), differenza %, importo e peso; totale del computo a prezzi 2026; per ogni nuovo prezzo (NP) o voce senza codice le 3 voci più simili del prezzario in vigore (descrizione + misure + unità di misura) con prezzo e scarto; stesso codice ma prezzo molto diverso = "da verificare"; computo aggiornato scaricabile in CSV (g/computo/CIG.csv). Prima c'era anche:
+- **Analisi del computo metrico (dal 29/11):** costi della manodopera (non ribassabili, art. 41 c. 14) e della sicurezza letti dal disciplinare o dal quadro d'incidenza; "Quanto ti resta" applica il ribasso solo alla parte ribassabile; "Dove guadagni e dove rischi" (margine per lavorazione al ribasso tipico, NP molto sotto le voci simili); "Quantità da controllare" (computo contro relazione, solo quantità complessive); voci complete in una tendina chiusa con freccetta. tutte le voci nell'ordine del progetto, ognuna col prezzo del prezzario in vigore (stesso codice, oppure ≈ voce più simile), differenza %, importo e peso; totale del computo a prezzi 2026; per ogni nuovo prezzo (NP) o voce senza codice le 3 voci più simili del prezzario in vigore (descrizione + misure + unità di misura) con prezzo e scarto; stesso codice ma prezzo molto diverso = "da verificare"; computo aggiornato scaricabile in CSV (g/computo/CIG.csv). Prima c'era anche:
   - voci e totale;
   - prezzario usato e anno; confronto con il prezzario in vigore (per esempio "−3,3% rispetto al 2026");
   - peso delle prime 3 voci;
@@ -51,7 +51,7 @@
 ## Regole di calcolo
 - I prezzi dei prezzari includono 15% di spese generali e 10% di utile, quindi RICARICO = 1,15 × 1,10 = 1,265.
 - Margine = (1 − ribasso) × (1 + differenza tra prezzi del progetto e prezzario attuale) × 1,265 − 1.
-- Il ribasso di pareggio è circa il 20,9% quando i prezzi del progetto sono quelli del prezzario in vigore.
+- Il ribasso di pareggio è circa il 20,9% quando i prezzi del progetto sono quelli del prezzario in vigore. Con la manodopera non ribassabile (quota q): ricavo = (1−q)(1−r)+q; margine = ricavo·(1+diff)·1,265 − 1. Teramo: q 22,7% → pareggio 24,7% invece di 19,1%.
 - Chiave delle gare simili: `{E|P|R|I}|chiave|categoria|fascia|criterio`.
   - Fasce: f1 sotto 150.000 €, f2 sotto 1 milione, f3 sotto 5,382 milioni, f4 sopra.
   - Criterio: prezzo o OEPV.

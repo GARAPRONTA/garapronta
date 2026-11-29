@@ -840,23 +840,35 @@ SG, UTILE = 0.15, 0.10           # spese generali e utile d'impresa compresi nei
 RICARICO = (1 + SG) * (1 + UTILE)  # 1,265: prezzo di prezzario = costo vivo x 1,265
 
 
-def margine(rib, diff_prezzi=0.0):
-    """Margine stimato sui costi vivi con un ribasso dato. diff_prezzi = quanto i prezzi del progetto sono sopra/sotto il prezzario in vigore (%)."""
-    return ((1 - rib / 100) * (1 + diff_prezzi / 100) * RICARICO - 1) * 100
+def margine(rib, diff_prezzi=0.0, q_fissa=0.0):
+    """Margine stimato sui costi vivi con un ribasso dato.
+    diff_prezzi = quanto i prezzi del progetto sono sopra/sotto il prezzario in vigore (%).
+    q_fissa = quota dei lavori non ribassabile (costi della manodopera, art. 41 c. 14 D.Lgs. 36/2023), in %."""
+    q = q_fissa / 100
+    ricavo = (1 - q) * (1 - rib / 100) + q
+    return (ricavo * (1 + diff_prezzi / 100) * RICARICO - 1) * 100
 
 
-def ribasso_pareggio(diff_prezzi=0.0):
-    return (1 - 1 / (RICARICO * (1 + diff_prezzi / 100))) * 100
+def ribasso_pareggio(diff_prezzi=0.0, q_fissa=0.0):
+    q = q_fissa / 100
+    x = 1 / (RICARICO * (1 + diff_prezzi / 100))      # ricavo minimo per pareggiare, in frazione dell'importo
+    return max(0.0, (1 - (x - q) / (1 - q)) * 100) if q < 1 else 0.0
 
 
 def resta(st, ac):
     """Dati per il riquadro 'Quanto ti resta'."""
     if not st:
         return None
-    diff = (ac or {}).get("confronto", {}) or {}
-    d = diff.get("diff", 0.0) if diff else 0.0
-    return {"med": st["med"], "m_med": margine(st["med"], d), "m_p25": margine(st["p25"], d), "m_p75": margine(st["p75"], d),
-            "pareggio": ribasso_pareggio(d), "diff": d, "verificato": bool(diff), "dove": st["livello"]}
+    ag = (ac or {}).get("aggiornato") or {}
+    if ag.get("diff") is not None and ag.get("coperto", 0) >= 50:
+        diff, d = ag, ag["diff"]
+    else:
+        diff = (ac or {}).get("confronto", {}) or {}
+        d = diff.get("diff", 0.0) if diff else 0.0
+    mo = (ac or {}).get("manodopera") or {}
+    q = mo.get("quota", 0.0) if mo else 0.0
+    return {"med": st["med"], "m_med": margine(st["med"], d, q), "m_p25": margine(st["p25"], d, q), "m_p75": margine(st["p75"], d, q),
+            "pareggio": ribasso_pareggio(d, q), "diff": d, "verificato": bool(diff), "dove": st["livello"], "q_fissa": q}
 
 
 def frase_resta(r):
@@ -883,9 +895,12 @@ def pag_resta(st, ac):
                                        ("Ribasso alto (un quarto delle gare vinte sopra)", st["p75"], r["m_p75"])])
     nota = (f"I prezzi del progetto sono stati verificati voce per voce sul prezzario in vigore ({'in linea' if abs(r['diff']) < 1 else virgola(r['diff']) + '%'})."
             if r["verificato"] else "Calcolo fatto supponendo che i prezzi del progetto siano quelli del prezzario regionale.")
+    if r.get("q_fissa"):
+        nota += (f" Il ribasso si applica solo al {virgola(round(100 - r['q_fissa'], 1))}% dei lavori: i costi della manodopera "
+                 f"({virgola(r['q_fissa'])}%) non sono ribassabili per legge.")
     return f"""<h2>Quanto ti resta</h2><p class="uff">Con il ribasso che vince di solito: <b style="color:{col}">{giud}</b>. Oltre il <b>{virgola(round(r['pareggio'], 1))}%</b> di ribasso si lavora in perdita.</p>
 <table class="u"><tr><th>Scenario</th><th style="text-align:right">Ribasso</th><th style="text-align:right">Margine stimato sui costi</th></tr>{righe}</table>
-<p class="f" style="text-align:left;margin-top:8px">I prezzi del prezzario comprendono circa il 15% di spese generali e il 10% di utile d'impresa (allegato I.7 del codice): il margine è calcolato sui costi vivi. {nota} I costi della manodopera e della sicurezza non soggetti a ribasso migliorano il risultato. Stima indicativa: il costo reale dipende dalla tua organizzazione.</p>"""
+<p class="f" style="text-align:left;margin-top:8px">I prezzi del prezzario comprendono circa il 15% di spese generali e il 10% di utile d'impresa (allegato I.7 del codice): il margine è calcolato sui costi vivi. {nota}{'' if r.get('q_fissa') else ' I costi della manodopera e della sicurezza non soggetti a ribasso migliorano il risultato.'} Stima indicativa: il costo reale dipende dalla tua organizzazione.</p>"""
 
 
 def blocco_resta(r):
@@ -1028,6 +1043,97 @@ def scheda(a, it, soa, tipo):
 </td></tr></table>"""
 
 
+
+_IMPORTO = r"(?:€|euro|eur\.?)?\s*([0-9]{1,3}(?:[.\s'´][0-9]{3})*(?:,[0-9]{1,2})|[0-9]{4,9}(?:,[0-9]{1,2})?)"
+
+
+def _importi_vicini(testo, chiave, finestra=160):
+    """Importi in euro scritti vicino a una parola chiave (es. 'costi della manodopera ... € 12.345,67')."""
+    out = []
+    for m in re.finditer(chiave, testo, re.I):
+        pezzo = testo[m.end(): m.end() + finestra]
+        for n in re.finditer(_IMPORTO, pezzo):
+            v = n.group(1)
+            v = re.sub(r"[.\s'´]", "", v).replace(",", ".")
+            try:
+                x = float(v)
+            except ValueError:
+                continue
+            if x >= 100:
+                out.append(x)
+                break
+    return out
+
+
+def costo_lavoro(testi, totale, valore):
+    """Costi della manodopera (non ribassabili, art. 41 c. 14 D.Lgs. 36/2023): prima dal bando/disciplinare,
+    poi dal quadro d'incidenza della manodopera. Restituisce importo, quota sui lavori e fonte."""
+    chiave = r"(?:costi?|importo|oneri|spesa)\s+(?:complessiv[oi]\s+)?(?:stimat[oi]\s+)?(?:della|per\s+la|di)\s+manodopera"
+    ordine = sorted(testi, key=lambda x: 0 if x[1] in ("disciplinare", "bando", "lettera_invito", "avviso") else
+                    (1 if re.search(r"manodopera", x[0], re.I) else 2))
+    for nome, tipo, t in ordine:
+        for x in _importi_vicini(t, chiave):
+            if 0.03 * totale <= x <= 0.75 * max(totale, valore):
+                return {"importo": round(x, 2), "quota": round(x / totale * 100, 1), "fonte": nome[:80]}
+    # quadro d'incidenza: percentuale complessiva
+    for nome, tipo, t in ordine:
+        if not re.search(r"manodopera|incidenza", nome, re.I):
+            continue
+        for m in re.finditer(r"(?:totale|complessiv|incidenza\s+media)[^%\n]{0,90}?(\d{1,2}[,.]\d{1,3})\s*%", t, re.I):
+            q = float(m.group(1).replace(",", "."))
+            if 3 <= q <= 75:
+                return {"importo": round(totale * q / 100, 2), "quota": round(q, 1), "fonte": nome[:80]}
+    return None
+
+
+def costi_sicurezza(testi, valore):
+    """Costi/oneri della sicurezza non soggetti a ribasso, dal bando o dal disciplinare."""
+    chiave = r"(?:costi|oneri)\s+(?:per\s+la|della|relativi\s+alla)\s+sicurezza"
+    for nome, tipo, t in sorted(testi, key=lambda x: 0 if x[1] in ("disciplinare", "bando", "lettera_invito", "avviso") else 1):
+        for x in _importi_vicini(t, chiave):
+            if 0.002 * valore <= x <= 0.15 * valore:
+                return {"importo": round(x, 2), "fonte": nome[:80]}
+    return None
+
+
+def controllo_quantita(testi, elenco):
+    """Confronta le quantità delle voci principali del computo con quelle scritte nella relazione tecnica:
+    segnala solo differenze evidenti (oltre il 30%), con la frase da cui viene il numero."""
+    from computo import _tok, _um
+    rel = " ".join(t for n, tipo, t in testi if tipo == "relazione" or re.search(r"relazione", n, re.I))
+    if len(rel) < 500:
+        return []
+    frasi = re.split(r"(?<=[.;:])\s+", re.sub(r"\s+", " ", rel))
+    unita = {"m2": r"m(?:q|2|²)|metri\s+quadr\w*", "m3": r"m(?:c|3|³)|metri\s+cub\w*", "m": r"m(?:l)?|metri(?:\s+lineari)?",
+             "kg": r"kg", "cad": r"n\.?|nr\.?|pezzi|elementi"}
+    out = []
+    for r in sorted(elenco, key=lambda r: -r["imp"])[:8]:
+        u = _um(r["um"])
+        if u not in unita or not r.get("qta"):
+            continue
+        q = _tok(r["descr"])
+        for fr in frasi:
+            ft = _tok(fr)
+            if len(q & ft) < 3:
+                continue
+            # solo quantità complessive ("per circa 540 mq", "superficie totale di 1.200 m2"), non misure di un pezzo ("barre lunghe 5 m")
+            for m in re.finditer(r"(?:circa|complessiv\w*|totale\s+(?:di\s+)?|superficie\s+(?:di\s+)?|sviluppo\s+(?:di\s+)?|per\s+(?:un\s+totale\s+di\s+)?)\s*"
+                                 r"(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)\s*(?:" + unita[u] + r")\b", fr, re.I):
+                try:
+                    n = float(m.group(1).replace(".", "").replace(",", "."))
+                except ValueError:
+                    continue
+                if n <= 0:
+                    continue
+                scarto = (r["qta"] - n) / n * 100
+                if abs(scarto) > 30 and n >= 10:
+                    out.append({"n": r["n"], "descr": r["descr"], "um": r["um"], "computo": r["qta"], "relazione": n,
+                                "scarto": round(scarto), "frase": fr[:220]})
+                break
+            if out and out[-1]["n"] == r["n"]:
+                break
+    return out[:5]
+
 def analisi_computo(it, giorno=None):
     """Analisi del computo metrico, se tra i documenti scaricati c'è (testi/AAAA/MM/GG/CIG/computo.json.gz)."""
     import glob
@@ -1047,6 +1153,16 @@ def analisi_computo(it, giorno=None):
                 a = analisi(d.get("testo") or "")
                 if a and (not migliore or a["voci"] > migliore["voci"]):
                     migliore = a
+        if migliore:
+            try:
+                altri = json.load(gzip.open(f.replace("computo.json.gz", "testi.json.gz"), "rt"))
+            except Exception:
+                altri = []
+            testi = [(d.get("nome", ""), d.get("tipo", ""), d.get("testo") or "") for d in docs + altri]
+            valore = it.get("valore") or migliore["totale"]
+            migliore["manodopera"] = costo_lavoro(testi, migliore["totale"], valore)
+            migliore["sicurezza"] = costi_sicurezza(testi, valore)
+            migliore["quantita"] = controllo_quantita(testi, (migliore.get("aggiornato") or {}).get("elenco") or [])
         return migliore
     return None
 
@@ -1180,6 +1296,7 @@ def pagina_gara(a, it, tipo):
                           'vicino all\'ente. Utili per un raggruppamento (RTI) o per l\'avvalimento.</p>' + "".join(sezioni) +
                           '<p class="f" style="text-align:left;margin-top:12px">Fonte: attestazioni SOA e aggiudicazioni 2023-2025 (ANAC, CC BY-SA 4.0).</p></div>')
     ac = analisi_computo(it)
+    st = storico(a, it)
     lav = lavorazioni(res, ac, 6)
     blocco_lav = ""
     if lav:
@@ -1243,21 +1360,79 @@ def pagina_gara(a, it, tipo):
             dif = ("da verificare" if r.get("verifica") else f'{"+" if r["diff"] > 0 else ""}{virgola(r["diff"])}%')
             return (f'<td style="text-align:right">{seg}{euro2(r["p_oggi"])}</td>'
                     f'<td style="text-align:right;color:{col}">{dif}</td>')
+        # margine per voce: al ribasso che vince di solito (se lo sappiamo), applicato solo alla parte ribassabile
+        mo, si = ac.get("manodopera"), ac.get("sicurezza")
+        q_f = (mo or {}).get("quota", 0.0) / 100
+        rib = (st["med"] / 100) if st else 0.0
+        rib_eff = rib * (1 - q_f)
+        for r in el:
+            if r.get("p_oggi") and r.get("prezzo") and not r.get("verifica"):
+                r["m_voce"] = round((r["prezzo"] * (1 - rib_eff) / (r["p_oggi"] / RICARICO) - 1) * 100)
+        lab_m = f"Margine al {virgola(st['med'])}%" if st else "Margine senza ribasso"
+
+        def _col_m(m):
+            return "#c2410c" if m < 0 else ("#b45309" if m < 8 else "#1f9d55")
+
         righe = "".join(
             f'<tr><td style="color:#86868b">{r["n"]}</td><td>{e(frase(r["descr"])[:140] or "—")}<small>{e(r["cod"])}{" · NP" if r["np"] else ""}</small></td>'
             f'<td style="text-align:right;white-space:nowrap">{virgola(round(r["qta"], 2)) if r["qta"] else ""} {e(r["um"])}</td>'
             f'<td style="text-align:right">{euro2(r["prezzo"]) if r["prezzo"] else ""}</td>{_cella_oggi(r)}'
-            f'<td style="text-align:right"><b>{euro(r["imp"])}</b></td><td style="text-align:right">{virgola(round(r["imp"] / ac["totale"] * 100, 1)) if ac["totale"] else ""}%</td></tr>'
+            f'<td style="text-align:right"><b>{euro(r["imp"])}</b></td><td style="text-align:right">{virgola(round(r["imp"] / ac["totale"] * 100, 1)) if ac["totale"] else ""}%</td>'
+            f'<td style="text-align:right;color:{_col_m(r["m_voce"]) if r.get("m_voce") is not None else "#86868b"}">{(str(r["m_voce"]) + "%") if r.get("m_voce") is not None else "—"}</td></tr>'
             for r in el)
         csv_url = scrivi_csv_computo(it.get("cig"), ac, anno_pz)
+
+        # costo del lavoro e sicurezza
+        nota_lav = ""
+        if mo or si:
+            pezzi = []
+            if mo:
+                pezzi.append(f'<b>costi della manodopera {euro(mo["importo"])}</b> ({virgola(mo["quota"])}% dei lavori): per legge non si ribassano, '
+                             f'quindi il ribasso si applica solo al resto')
+            if si:
+                pezzi.append(f'<b>costi della sicurezza {euro(si["importo"])}</b>, pagati per intero e fuori dal ribasso')
+            nota_lav = (f'<h2>Costo del lavoro e sicurezza</h2><p>{"; ".join(pezzi)}.</p>'
+                        f'<p class="uff" style="font-size:12px;margin-top:4px">Fonte: {e((mo or si)["fonte"])}. Il margine in "Quanto ti resta" tiene già conto della manodopera non ribassabile.</p>')
+
+        # dove guadagni e dove rischi: voci che pesano almeno il 2% dell'importo
+        pes = [r for r in el if r.get("m_voce") is not None and ac["totale"] and r["imp"] / ac["totale"] >= 0.02]
+        rischio = sorted([r for r in pes if r["m_voce"] < 8], key=lambda r: r["m_voce"])[:4]
+        buone = sorted([r for r in pes if r["m_voce"] >= 15], key=lambda r: -r["imp"])[:3]
+        np_bassi = [r for r in el if (r["np"] or not r["fonte"]) and r.get("simili") and r["prezzo"]
+                    and r["simili"][0]["prezzo"] and r["prezzo"] < 0.85 * r["simili"][0]["prezzo"] and r["simili"][0]["sim"] >= 0.3]
+        nota_rischi = ""
+        if rischio or buone or np_bassi:
+            li = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}% dell\'importo): margine stimato '
+                         f'<b style="color:{_col_m(r["m_voce"])}">{r["m_voce"]}%</b> · prezzo {euro2(r["prezzo"])} contro {euro2(r["p_oggi"])} di oggi</li>' for r in rischio)
+            li += "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> (nuovo prezzo): {euro2(r["prezzo"])}/{e(r["um"])}, '
+                          f'<b style="color:#c2410c">{round((1 - r["prezzo"] / r["simili"][0]["prezzo"]) * 100)}% sotto</b> la voce più simile del prezzario '
+                          f'({euro2(r["simili"][0]["prezzo"])}): controlla l\'analisi del prezzo</li>' for r in np_bassi[:3])
+            lb = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}%): margine stimato '
+                         f'<b style="color:#1f9d55">{r["m_voce"]}%</b></li>' for r in buone)
+            nota_rischi = ('<h2>Dove guadagni e dove rischi</h2><p class="uff">Margine di ogni lavorazione '
+                           + (f'con il ribasso che vince di solito ({virgola(st["med"])}%)' if st else 'senza ribasso')
+                           + ': prezzo del progetto contro il costo vivo stimato (prezzario di oggi senza spese generali e utile).</p>'
+                           + (f'<p style="margin-top:8px;color:#c2410c"><b>Attenzione</b></p><ul class="att" style="margin:4px 0 0;padding-left:20px">{li}</ul>' if li else "")
+                           + (f'<p style="margin-top:8px;color:#1f9d55"><b>Dove c\'è margine</b></p><ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{lb}</ul>' if lb else ""))
+
+        # quantità del computo diverse da quelle della relazione
+        nota_q = ""
+        if ac.get("quantita"):
+            li = "".join(f'<li><b>{e(nome_voce(x["descr"]))}</b>: computo {virgola(round(x["computo"], 1))} {e(x["um"])}, relazione '
+                         f'{virgola(round(x["relazione"], 1))} {e(x["um"])} ({"+" if x["scarto"] > 0 else ""}{x["scarto"]}%)'
+                         f'<small>«{e(x["frase"][:180])}»</small></li>' for x in ac["quantita"])
+            nota_q = ('<h2>Quantità da controllare</h2><p class="uff">Voci principali la cui quantità nel computo è molto diversa da quella scritta nella relazione '
+                      f'tecnica. Può essere un errore del progetto (a favore o contro): vale la pena verificarlo prima di offrire.</p><ul class="att" style="padding-left:20px">{li}</ul>')
+
         blocco_comp = f"""<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>
 <div class="imp">{euro(ac['totale'])}</div><p class="uff">{ac['voci']} voci lette dal computo metrico estimativo · le prime 3 lavorazioni valgono il <b>{ac['top3_quota']}%</b> dell'importo.</p>
-<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{nota_np}
-<h2>Tutte le voci del computo</h2><p class="uff">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è. 
+<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{nota_lav}{nota_rischi}{nota_q}{nota_np}
+<details style="margin-top:22px"><summary style="cursor:pointer;font-size:17px;font-weight:650;list-style:none">Voci complete del computo ({len(el)}) <span style="color:#007aff">▸</span></summary>
+<p class="uff" style="margin-top:8px">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è.
 In rosso le voci pagate meno di oggi (margine più stretto), in verde quelle pagate di più.{f' <a href="{csv_url}">Scarica il computo aggiornato (Excel/CSV)</a>' if csv_url else ''}</p>
-<div style="overflow-x:auto"><table class="u"><tr><th>N.</th><th>Lavorazione</th><th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{righe}</table></div>
-<p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale.</p></div>"""
-    st = storico(a, it)
+<div style="overflow-x:auto"><table class="u"><tr><th>N.</th><th>Lavorazione</th><th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th><th>{lab_m}</th></tr>{righe}</table></div>
+</details>
+<p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale. Margini stimati: non sono un consiglio d'offerta.</p></div>"""
     blocco_st = ""
     if st:
         dove = {"ente": e(a.get("ente") or "questo ente"), "italia": "in Italia"}.get(st["livello"], e(st["dove"] or ""))
@@ -1283,6 +1458,7 @@ body{{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",san
 td{{font-size:14px;padding:9px 0;border-top:1px solid #f0f0f3}} small{{display:block;color:#86868b;font-size:11px;margin-top:2px}}
 .att li{{color:#c2410c;font-size:14px;margin:4px 0}} .btn{{display:inline-block;background:#007aff;color:#fff;text-decoration:none;font-weight:600;border-radius:99px;padding:12px 22px;margin-top:8px}}
 .f{{font-size:12px;color:#86868b;text-align:center}}
+details summary::-webkit-details-marker{{display:none}} details[open] summary span{{display:inline-block;transform:rotate(90deg)}}
 table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-size:12px;padding:7px 8px 7px 0;vertical-align:top}}
 </style></head><body><div class="w">
 <header><a href="{SITE}">● GaraPronta</a></header>
