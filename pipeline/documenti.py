@@ -700,6 +700,10 @@ def _gara(cig, url, titolo=""):
             return "ok", "browser-sintel", fl
         if "auctionDetail" not in url:
             return "nessun file trovato", "browser-sintel", []
+    m = re.search(r"sardegnacat\.regione\.sardegna\.it/Application/CustomDoc/DettaglioProcedura\.asp\?ID=(\d+)", url, re.I)
+    if m:     # SardegnaCAT: la scheda vera della gara sta nel portale gare
+        url = ("https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando="
+               f"{m.group(1)}&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE")
     if "comune.roma.it/SUAFF-public" in url:
         fl = roma_suaff(url)
         if fl:
