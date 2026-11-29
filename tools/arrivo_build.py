@@ -177,9 +177,9 @@ for nome, w in gruppi.items():
 
 # probabilità condizionata all'età: tra i CUP ancora senza gara a età a (mesi), quanti la fanno nei 12 mesi dopo
 haz = {}
-for fascia in ("B", "C", "D", "*"):
+for fascia in ("B", "C", "D", "*", "P"):
     for a in (0, 6, 12, 18, 24, 30):
-        wf = "true" if fascia == "*" else f"fascia = '{fascia}'"
+        wf = "true" if fascia == "*" else ("prog_data IS NOT NULL" if fascia == "P" else f"fascia = '{fascia}'")
         n, k = con.execute(f"""
             SELECT count(*), count(*) FILTER (WHERE lav_data > gen + INTERVAL {a} MONTH AND lav_data <= gen + INTERVAL {a + 12} MONTH)
             FROM u WHERE costo >= 150000 AND gen >= DATE '2023-01-01' AND {wf}
@@ -203,9 +203,9 @@ log("url scheda progetto:", storico["url_progetto"])
 json.dump(storico, open("indici/arrivo_storico.json", "w"), ensure_ascii=False, indent=1)
 
 
-def prob(fascia, eta_mesi):
+def prob(fascia, eta_mesi, prog=False):
     a = max(x for x in (0, 6, 12, 18, 24, 30) if x <= max(0, eta_mesi))
-    for k in (f"{fascia}|{a}", f"*|{a}"):
+    for k in ([f"P|{a}"] if prog else []) + [f"{fascia}|{a}", f"*|{a}"]:
         if haz.get(k, {}).get("p") is not None:
             return haz[k]["p"]
     return None
@@ -242,7 +242,7 @@ def cat_probabile(r):
 
 
 def pulisci(s):
-    s = (s or "").replace("\x92", "'").replace("\x96", "–").replace("\x93", '"').replace("\x94", '"')
+    s = (s or "").replace("\x92", "'").replace("¿", "'").replace("\x96", "–").replace("\x93", '"').replace("\x94", '"')
     s = re.sub(r"\*+", " · ", s)
     s = re.sub(r"(\s·\s)+", " · ", s).strip(" ·")
     return re.sub(r"\s+", " ", s)[:400]
@@ -302,11 +302,11 @@ for r in righe:
         esclusi += 1
         continue
     eta = (OGGI.year - r["gen"].year) * 12 + OGGI.month - r["gen"].month
-    p = prob(r["fascia"], eta)
-    corto = pulisci(r["descr"] or r["descr_sint"])
+    p = prob(r["fascia"], eta, bool(r["prog_data"]))
+    corto = pulisci(r["descr"] if len((r["descr"] or "").strip()) >= 30 else (r["descr_sint"] or r["descr"]))
     x = {"cup": r["cup"], "t": corto[:200], "d": pulisci(r["struttura"]) if r["struttura"] and r["struttura"] != "DATO NON PRESENTE" else "",
          "costo": round(r["costo"] or 0), "ente": r["ente"], "cf": r["cf_ente"], "tente": r["tente"],
-         "prov": [p_ for p_ in (r["prov"] or []) if p_], "comuni": [c for c in (r["comuni"] or []) if c][:6],
+         "prov": [p_ for p_ in (r["prov"] or []) if p_ and re.fullmatch(r"[A-Z]{2}", p_)], "comuni": [c for c in (r["comuni"] or []) if c][:6],
          "tip": r["tipologia"], "sett": r["sottosettore"], "catint": r["categoria"], "cop": r["copertura"],
          "gen": str(r["gen"]), "eta": eta, "p12": p, "cat": cat_probabile(r),
          "prog": str(r["prog_data"]) if r["prog_data"] else None, "visto": visti.setdefault(r["cup"], mese)}

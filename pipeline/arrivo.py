@@ -18,9 +18,15 @@ MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", 
 _DATI = {}
 
 
+def num(n):
+    return f"{n:,}".replace(",", ".")
+
+
 def euro(v):
     if v is None:
         return "—"
+    if v >= 1e9:
+        return f"{v / 1e9:.1f} miliardi €".replace(".", ",")
     if v >= 1e6:
         return f"{v / 1e6:.1f} milioni €".replace(".", ",").replace(",0 milioni", " milioni")
     return f"{round(v):,} €".replace(",", ".")
@@ -92,7 +98,7 @@ def _frase_storico():
     if not g.get("entro12"):
         return ""
     return (f"Dei lavori finanziati dal 2023, il <b>{g['entro12']}%</b> è andato in gara entro 12 mesi e il <b>{g.get('entro24') or '—'}%</b> "
-            f"entro 24 mesi; quando la gara arriva, arriva in media dopo <b>{g.get('attesa_mesi')} mesi</b> dal finanziamento.")
+            f"entro 24 mesi; quando la gara arriva, di solito arriva <b>{g.get("attesa_mesi")} mesi</b> dopo il finanziamento (mediana).")
 
 
 def _riga(x, prov_nome=True):
@@ -148,9 +154,9 @@ Banca dati nazionale dei contratti pubblici – ANAC (CC BY-SA 4.0), gare fino a
 
 def _come_funziona():
     g = storico().get("gruppi") or {}
-    righe = "".join(f"<tr><td>{html.escape(k[0].upper() + k[1:])}</td><td style='text-align:right'>{v['n']:,}</td>"
+    righe = "".join(f"<tr><td>{html.escape(k[0].upper() + k[1:])}</td><td style='text-align:right'>{num(v['n'])}</td>"
                     f"<td style='text-align:right'>{v.get('entro6') or '—'}%</td><td style='text-align:right'><b>{v.get('entro12') or '—'}%</b></td>"
-                    f"<td style='text-align:right'>{v.get('entro24') or '—'}%</td><td style='text-align:right'>{v.get('attesa_mesi') or '—'} mesi</td></tr>".replace(",", ".")
+                    f"<td style='text-align:right'>{v.get('entro24') or '—'}%</td><td style='text-align:right'>{v.get('attesa_mesi') or '—'} mesi</td></tr>"
                     for k, v in g.items() if v.get("n"))
     return f"""<div class="card"><h2>Come leggerlo</h2>
 <p>Ogni lavoro pubblico, prima di andare in gara, riceve un <b>CUP</b>: è il momento in cui l'ente decide l'opera e ne indica costo e copertura.
@@ -175,15 +181,15 @@ def scrivi_pagine():
     n = 0
     for reg, d in sorted(R.items(), key=lambda kv: -sum(x["costo"] for x in kv[1]["lavori"])):
         L = d["lavori"]
-        righe_r += (f'<tr><td><a href="{slug(reg)}.html">{html.escape(titolo(reg))}</a></td><td style="text-align:right">{len(L):,}</td>'
+        righe_r += (f'<tr><td><a href="{slug(reg)}.html">{html.escape(titolo(reg))}</a></td><td style="text-align:right">{num(len(L))}</td>'
                     f'<td style="text-align:right">{euro(sum(x["costo"] for x in L))}</td>'
-                    f'<td style="text-align:right">{sum(1 for x in L if (x.get("p12") or 0) >= 30):,}</td></tr>').replace(",", ".")
+                    f'<td style="text-align:right">{num(sum(1 for x in L if (x.get("p12") or 0) >= 30))}</td></tr>')
         # pagina regione: i 600 lavori più grandi, con filtro per categoria e provincia
-        prov = sorted({p for x in L for p in x.get("prov") or []})
+        prov = sorted({p for x in L for p in x.get("prov") or [] if re.fullmatch(r"[A-Z]{2}", p or "")})
         cats = sorted({x["cat"] for x in L if x.get("cat")}, key=lambda c: (c[:2], int(re.sub(r"\D", "", c) or 0)))
         top = L[:600]
         corpo = (f'<div class="card"><h1>Lavori in arrivo in {html.escape(titolo(reg))}</h1>'
-                 f'<p>{len(L):,} lavori pubblici già finanziati e non ancora andati in gara, per {euro(sum(x["costo"] for x in L))}. {_frase_storico()}</p>'.replace(",", ".") +
+                 f'<p>{num(len(L))} lavori pubblici già finanziati e non ancora andati in gara, per {euro(sum(x["costo"] for x in L))}. {_frase_storico()}</p>' +
                  f'<p style="margin-top:12px"><select id="fc" onchange="gpFiltra()"><option value="">Tutte le categorie</option>'
                  + "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in cats) + '</select>'
                  + '<select id="fp" onchange="gpFiltra()"><option value="">Tutte le province</option>'
@@ -211,8 +217,8 @@ def scrivi_pagine():
             n += 1
     corpo = (f'<div class="card"><h1>Lavori in arrivo</h1><p>I lavori pubblici già finanziati che non sono ancora andati in gara: sapere prima dove arriveranno '
              f'le gare ti dà mesi per iscriverti agli elenchi degli enti, preparare i requisiti e cercare i partner.</p>'
-             f'<div><span class="k"><b>{tot:,}</b>lavori senza gara</span><span class="k"><b>{euro(val)}</b>valore</span>'
-             f'<span class="k"><b>{alta:,}</b>con probabilità alta (≥30%)</span></div><p style="margin-top:10px">{_frase_storico()}</p></div>'.replace(",", ".")
+             f'<div><span class="k"><b>{num(tot)}</b>lavori senza gara</span><span class="k"><b>{euro(val)}</b>valore</span>'
+             f'<span class="k"><b>{num(alta)}</b>con probabilità alta (≥30%)</span></div><p style="margin-top:10px">{_frase_storico()}</p></div>'
              + '<div class="card"><table style="min-width:480px"><tr><th>Regione</th><th style="text-align:right">Lavori</th><th style="text-align:right">Valore</th>'
                '<th style="text-align:right">Probabilità alta</th></tr>' + righe_r + '</table></div>' + _come_funziona())
     open("g/arrivo/index.html", "w").write(_pagina("Lavori in arrivo", corpo))
