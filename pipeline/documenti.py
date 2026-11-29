@@ -631,7 +631,7 @@ def roma_suaff(url):
         return []
     base = f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/trasparenza/{m.group(1)}"
     out = []
-    for sez in ("Pubblicazione", "Affidamento"):
+    for sez in ("Pubblicazione", "Affidamento", "Aggiudicazione", "Esecuzione"):
         st, hd, body, _ = _get(f"{base}/repositorydoc?sezione={sez}&page=0&size=100", headers={"accept": "application/json"})
         if st != 200 or body[:1] not in (b"{", b"["):
             continue
@@ -640,13 +640,9 @@ def roma_suaff(url):
         for r in righe if isinstance(righe, list) else []:
             if not isinstance(r, dict):
                 continue
-            nome = r.get("nomeFile") or r.get("nome") or r.get("fileName") or r.get("titolo") or "documento.pdf"
-            link = next((v for k, v in r.items() if isinstance(v, str) and v.startswith("http")), None)
-            ident = r.get("id") or r.get("idDocumento") or r.get("idDoc")
-            prove = [link] if link else []
-            if ident:
-                prove += [f"{base}/repositorydoc/{ident}/download", f"{base}/download/{ident}",
-                          f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/documento/{ident}/download"]
+            nome = r.get("nomefileDownload") or r.get("nomeFile") or r.get("nome") or "documento.pdf"
+            ident = r.get("idDocumentoDownload") or r.get("id")
+            prove = [f"{base}/repositorydoc/{ident}"] if ident else []     # come fa la pagina: GET .../repositorydoc/{id} -> file
             for u in prove:
                 try:
                     st, hd, data, _ = _get(u)
