@@ -71,7 +71,8 @@ def voci(testo):
                     ultimo_cod = False
         d = re.sub(r"\s+", " ", " ".join(x for x in descr if x)).strip()
         d = re.sub(r"^\d{1,4}(\s*/\s*\d{1,4})?\s+", "", d)
-        out.append({"cod": cod, "descr": d[:160], "um": (m.group("um") or "").strip(), "qta": qta, "prezzo": prezzo, "imp": imp})
+        d = re.sub(r"(\s+[\d.,]+)+$", "", d)      # code di misure finite in coda alla descrizione
+        out.append({"cod": cod, "descr": d[:500], "um": (m.group("um") or "").strip(), "qta": qta, "prezzo": prezzo, "imp": imp})
         blocco = []
     # scarta righe senza importo plausibile
     return [v for v in out if v["imp"] and v["imp"] > 0]
@@ -162,12 +163,41 @@ _STOP = {"della", "delle", "degli", "dello", "nella", "nelle", "sulla", "compres
 
 
 def _tok(t):
-    return {w[:6] for w in re.findall(r"[a-zà-ù]{4,}", (t or "").lower()) if w not in _STOP}
+    t = (t or "").lower()
+    parole = {w[:6] for w in re.findall(r"[a-zà-ù]{4,}", t) if w not in _STOP}
+    # misure e classi: "sp. 140 mm", "Ø 32", "C25/30", "B450C", "10 cm", "DN 110" -> token "#..."
+    misure = {"#" + re.sub(r"[\s.,]", "", m) for m in re.findall(
+        r"\b(\d{1,4}(?:[.,]\d{1,2})?\s?(?:mm|cm|kw|kn|mpa|dn)|[øφ]\s?\d{1,4}|c\d{2}/\d{2}|b450[ac]|dn\s?\d{2,4}|s\d{3})\b", t)}
+    return parole | misure
 
 
 def _um(u):
     u = (u or "").lower().replace("²", "2").replace("³", "3").replace(".", "").strip()
     return {"mq": "m2", "mc": "m3", "ml": "m", "cadauno": "cad", "n": "cad", "nr": "cad", "ore": "ora", "h": "ora"}.get(u, u)
+
+
+def simili(regione, descr, um, n=3, soglia=0.22):
+    """Le n voci del prezzario in vigore più simili per descrizione, misure e unità di misura."""
+    P = prezzario_corrente(regione)
+    if not P:
+        return []
+    simile(regione, "", "")          # costruisce l'indice
+    q, uq = _tok(descr), _um(um)
+    if len(q) < 3:
+        return []
+    cand = []
+    for k, pr, u, toks, d in _TOKEN.get(regione, []):
+        if u != uq or not toks:
+            continue
+        comuni = q & toks
+        if len(comuni) < 2:
+            continue
+        sc = len(comuni) / len(q | toks)
+        sc += 0.08 * sum(1 for x in comuni if x.startswith("#"))      # le misure uguali pesano di più
+        if sc >= soglia:
+            cand.append((min(sc, 1.0), k, pr, d))
+    cand.sort(key=lambda x: -x[0])
+    return [{"cod": k, "prezzo": pr, "descr": d, "sim": round(sc, 2)} for sc, k, pr, d in cand[:n]]
 
 
 def simile(regione, descr, um):
@@ -184,6 +214,8 @@ def simile(regione, descr, um):
             visti.add(key)
             idx.append((k, v[0], _um(v[1]), _tok(v[2]), v[2]))
         _TOKEN[regione] = idx
+    if not descr:
+        return None
     q, uq = _tok(descr), _um(um)
     if len(q) < 3:
         return None
@@ -212,6 +244,57 @@ def controllo_np(vs, regione):
     return out[:5]
 
 
+def aggiorna(vs, regione):
+    """Ogni voce del computo col prezzo del prezzario in vigore: stesso codice se c'è, altrimenti la voce più simile.
+    Restituisce l'elenco completo e i totali a prezzi di oggi."""
+    P0 = prezzario_corrente(regione) if regione else None
+    if regione and P0 and regione not in _NORM:
+        _NORM[regione] = {**{norm_cod(k): v for k, v in P0.items()}, **P0}
+    P = _NORM.get(regione) or {}
+    elenco, tot, tot_agg, coperto = [], 0.0, 0.0, 0.0
+    for i, v in enumerate(vs, 1):
+        r = {"n": i, "cod": v["cod"], "descr": v["descr"], "um": v["um"], "qta": v.get("qta") or 0,
+             "prezzo": v.get("prezzo") or 0, "imp": round(v["imp"], 2), "np": bool(nuovo_prezzo(v["cod"])),
+             "p_oggi": None, "fonte": None, "simili": []}
+        # l'importo è il dato più affidabile (la somma torna con la gara): se quantità × prezzo non torna,
+        # la quantità è stata letta male (es. separatore delle migliaia) e la ricavo da importo / prezzo
+        if r["prezzo"] and (not r["qta"] or abs(r["qta"] * r["prezzo"] - r["imp"]) > max(1.0, 0.01 * r["imp"])):
+            r["qta"] = round(r["imp"] / r["prezzo"], 3)
+        k = next((k for k in chiavi(v["cod"]) if k in P), None) if P else None
+        if k and P[k][0] and r["prezzo"]:
+            # stesso codice ma prezzo molto diverso: controllo che sia davvero la stessa voce (descrizioni simili)
+            if not (0.6 < r["prezzo"] / P[k][0] < 1.6):
+                pd = _tok(P[k][2] if len(P[k]) > 2 else "")
+                q = _tok(v["descr"])
+                if not pd or len(q & pd) / max(1, len(q | pd)) < 0.35:
+                    k = None
+        if r["um"] == "%" or not r["prezzo"]:
+            k = None
+        if k and P[k][0]:
+            r["p_oggi"], r["fonte"], r["cod_oggi"] = P[k][0], "codice", k
+            if not (0.6 < r["prezzo"] / P[k][0] < 1.6):
+                r["verifica"] = True      # stesso codice, prezzo molto diverso: forse una variante; non entra nel totale
+        elif P0 and r["um"] != "%":
+            sim = simili(regione, v["descr"], v["um"])
+            r["simili"] = sim
+            if sim and sim[0]["sim"] >= 0.5 and sim[0]["prezzo"] and (not r["prezzo"] or 0.2 < r["prezzo"] / sim[0]["prezzo"] < 5):
+                r["p_oggi"], r["fonte"], r["cod_oggi"] = sim[0]["prezzo"], "simile", sim[0]["cod"]
+        if r["p_oggi"] and r["prezzo"]:
+            r["diff"] = round((r["prezzo"] - r["p_oggi"]) / r["p_oggi"] * 100, 1)
+            r["imp_oggi"] = r["imp"] if r.get("verifica") else round(r["imp"] * r["p_oggi"] / r["prezzo"], 2)
+            # margine lordo della voce senza ribasso: prezzo del progetto contro il costo vivo stimato (prezzario / 1,265)
+            r["margine"] = round((r["prezzo"] / (r["p_oggi"] / 1.265) - 1) * 100)
+            coperto += r["imp"]
+        else:
+            r["imp_oggi"] = r["imp"]
+        tot += r["imp"]
+        tot_agg += r["imp_oggi"]
+        elenco.append(r)
+    return {"elenco": elenco, "totale": round(tot, 2), "totale_oggi": round(tot_agg, 2),
+            "diff": round((tot - tot_agg) / tot_agg * 100, 1) if tot_agg else None,
+            "coperto": round(coperto / tot * 100) if tot else 0}
+
+
 def analisi(testo, anno_corrente=2026):
     vs = voci(testo)
     if len(vs) < 3:
@@ -236,6 +319,7 @@ def analisi(testo, anno_corrente=2026):
         "prezzi_vecchi": vecchio,
         "confronto": confronto(vs, prez[0]["regione"] if prez else None),
         "np_check": controllo_np(vs, prez[0]["regione"]) if prez else [],
+        "aggiornato": aggiorna(vs, prez[0]["regione"] if prez else None),
     }
 
 

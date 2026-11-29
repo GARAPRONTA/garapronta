@@ -92,6 +92,13 @@ def euro(v):
     return f"{v:,.0f} €".replace(",", ".")
 
 
+def euro2(v):
+    """Prezzo unitario con i centesimi: 150,54 €."""
+    if v is None:
+        return ""
+    return f"{v:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 def pulisci(t):
     return html.unescape(" ".join((t or "").split()))
 
@@ -1119,6 +1126,30 @@ def url_scheda(it):
     return f"{SITE}g/{it.get('cig')}.html"
 
 
+
+def scrivi_csv_computo(cig, ac, anno):
+    """Computo aggiornato in CSV (separatore ; e virgola decimale, si apre in Excel): g/computo/CIG.csv."""
+    el = (ac.get("aggiornato") or {}).get("elenco") or []
+    if not cig or not el:
+        return None
+    import csv as _csv
+    os.makedirs("g/computo", exist_ok=True)
+    v = lambda x: "" if x is None else str(round(x, 2)).replace(".", ",")
+    with open(f"g/computo/{cig}.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = _csv.writer(f, delimiter=";")
+        w.writerow(["N.", "Codice", "Nuovo prezzo", "Descrizione", "UM", "Quantità", "Prezzo progetto", "Importo progetto",
+                    "Prezzo prezzario in vigore", "Come trovato", "Codice prezzario in vigore", "Differenza %", "Importo a prezzi di oggi",
+                    "Voce simile 1", "Prezzo simile 1", "Voce simile 2", "Prezzo simile 2", "Voce simile 3", "Prezzo simile 3"])
+        for r in el:
+            sim = r.get("simili") or []
+            riga = [r["n"], r["cod"], "sì" if r["np"] else "", r["descr"], r["um"], v(r["qta"]), v(r["prezzo"]), v(r["imp"]),
+                    v(r.get("p_oggi")), {"codice": "stesso codice", "simile": "voce più simile"}.get(r.get("fonte"), "") + (" (da verificare)" if r.get("verifica") else ""),
+                    r.get("cod_oggi", ""), v(r.get("diff")), v(r.get("imp_oggi"))]
+            for x in sim[:3]:
+                riga += [f'{x["cod"]} - {x["descr"][:200]}', v(x["prezzo"])]
+            w.writerow(riga)
+    return f"{SITE}g/computo/{cig}.csv"
+
 def pagina_gara(a, it, tipo):
     """Scheda web completa della gara (si apre da 'Leggi tutto' nell'email)."""
     res = RESOCONTI.get(it.get("cig") or "") or {}
@@ -1166,10 +1197,10 @@ def pagina_gara(a, it, tipo):
             nota_pz = f'Prezzi dal prezzario <b>{e(pz["regione"])} {pz["anno"]}</b>, quello in vigore ({pz["quota"]}% dell\'importo).'
         elif pz:
             nota_pz = (f'<span style="color:#c2410c">Prezzi dal prezzario <b>{e(pz["regione"])} {pz["anno"]}</b> ({pz["quota"]}% dell\'importo): '
-                       f'sono di {2026 - pz["anno"]} anni fa, i costi reali oggi possono essere più alti. Margine da verificare bene.</span>')
+                       f'sono di {2026 - pz["anno"]} {"anno" if 2026 - pz["anno"] == 1 else "anni"} fa: sotto trovi ogni voce confrontata con il prezzario in vigore.</span>')
         else:
             nota_pz = "Prezzario di riferimento non riconosciuto dai codici delle voci."
-        cf_ = ac.get("confronto")
+        cf_ = ac.get("confronto") if not (ac.get("aggiornato") or {}).get("diff") is not None else None
         if cf_:
             verso = "sotto" if cf_["diff"] < 0 else "sopra"
             colore = "#c2410c" if cf_["diff"] <= -3 else ("#1f9d55" if cf_["diff"] >= 3 else "#1d1d1f")
@@ -1180,21 +1211,51 @@ def pagina_gara(a, it, tipo):
         if ac["np_quota"] >= 15:
             nota_np = (f'<p style="margin-top:8px"><b>{ac["np_quota"]}% dell\'importo è in nuovi prezzi</b> (voci fuori prezzario, prezzate dal progettista con '
                        f'un\'analisi): è lì che si gioca il margine. Controlla l\'elenco prezzi e le analisi dei nuovi prezzi.</p>')
-        if ac.get("np_check"):
-            r_np = "".join(f'<tr><td>{e(frase(x["descr"]))}<small>{e(x["cod"])}</small></td><td style="text-align:right">{euro(x["prezzo"])}/{e(x["um"])}</td>'
-                           f'<td>{e(frase(x["simile"]))}<small>{e(x["simile_cod"])}</small></td><td style="text-align:right">{euro(x["simile_prezzo"])}</td>'
-                           f'<td style="text-align:right;color:{"#c2410c" if x["rapporto"] < 1 else "#1f9d55"}"><b>{"−" if x["rapporto"] < 1 else "+"}{round(abs(1 - x["rapporto"]) * 100)}%</b></td></tr>'
-                           for x in ac["np_check"])
-            nota_np += ('<h2>Nuovi prezzi da controllare</h2><p class="uff">Voci fuori prezzario confrontate con la voce più simile del prezzario in vigore. '
-                        'Un prezzo molto più basso può nascondere un costo non coperto; controlla l\'analisi del nuovo prezzo.</p>'
-                        f'<div style="overflow-x:auto"><table class="u"><tr><th>Nuovo prezzo</th><th>Prezzo</th><th>Voce simile del prezzario</th><th>Prezzo</th><th>Differenza</th></tr>{r_np}</table></div>')
-        righe = "".join(f'<tr><td>{e(frase(v["descr"]) or "—")}<small>{e(v["cod"])}</small></td><td style="text-align:right">{virgola(round(v["qta"], 2)) if v["qta"] else ""} {e(v["um"])}</td>'
-                        f'<td style="text-align:right">{euro(v["prezzo"]) if v["prezzo"] else ""}</td><td style="text-align:right"><b>{euro(v["imp"])}</b></td>'
-                        f'<td style="text-align:right">{virgola(v["quota"])}%</td></tr>' for v in ac["top"][:6])
+        ag = ac.get("aggiornato") or {}
+        el = ag.get("elenco") or []
+        anno_pz = pz["anno"] if pz else None
+        nota_agg = ""
+        if ag.get("diff") is not None and ag.get("coperto", 0) >= 50:
+            verso = "sotto" if ag["diff"] < 0 else "sopra"
+            nota_agg = (f'<p style="margin-top:8px"><b>Computo a prezzi 2026: {euro(ag["totale_oggi"])}</b> contro {euro(ag["totale"])} del progetto: '
+                        f'i prezzi del progetto sono <b>{virgola(abs(ag["diff"]))}% {verso}</b> quelli di oggi '
+                        f'(calcolato sul {ag["coperto"]}% dell\'importo, voce per voce).</p>')
+        # nuovi prezzi e voci senza codice: le 3 voci più simili del prezzario in vigore
+        senza = [r for r in el if (r["np"] or not r["fonte"]) and r.get("simili")]
+        r_sim = ""
+        for r in senza[:25]:
+            sims = "".join(f'<div style="margin-top:4px">{e(frase(x["descr"])[:110])}<small>{e(x["cod"])} · somiglianza {round(x["sim"] * 100)}%</small></div>'
+                           f'' for x in r["simili"])
+            prezzi = "".join(f'<div style="margin-top:4px;text-align:right">{euro2(x["prezzo"])}<small>{(("−" if r["prezzo"] < x["prezzo"] else "+") + str(round(abs(r["prezzo"] / x["prezzo"] - 1) * 100)) + "% il progetto") if r["prezzo"] and x["prezzo"] else ""}</small></div>' for x in r["simili"])
+            r_sim += (f'<tr><td><b>{e(frase(r["descr"])[:120])}</b><small>{e(r["cod"] or "senza codice")}{" · NP" if r["np"] else ""} · {euro2(r["prezzo"])}/{e(r["um"])} · {euro(r["imp"])}</small></td>'
+                      f'<td>{sims}</td><td>{prezzi}</td></tr>')
+        if r_sim:
+            nota_np += ('<h2>Nuovi prezzi: le voci più simili del prezzario in vigore</h2><p class="uff">Per ogni voce fuori prezzario, le 3 voci del prezzario '
+                        f'{e(pz["regione"]) if pz else ""} in vigore più vicine per descrizione, misure e unità di misura. Servono a capire se il nuovo prezzo è in linea: '
+                        'la somiglianza è calcolata in automatico, controlla sempre l\'analisi del nuovo prezzo.</p>'
+                        f'<div style="overflow-x:auto"><table class="u"><tr><th>Voce del progetto</th><th>Voci simili del prezzario</th><th>Prezzo</th></tr>{r_sim}</table></div>')
+        # tutte le voci, nell'ordine del computo
+        def _cella_oggi(r):
+            if not r.get("p_oggi"):
+                return '<td style="text-align:right;color:#86868b">—</td><td></td>'
+            seg = "≈ " if r["fonte"] == "simile" else ""
+            col = "#c2410c" if (r.get("diff") or 0) <= -3 else ("#1f9d55" if (r.get("diff") or 0) >= 3 else "#1d1d1f")
+            dif = ("da verificare" if r.get("verifica") else f'{"+" if r["diff"] > 0 else ""}{virgola(r["diff"])}%')
+            return (f'<td style="text-align:right">{seg}{euro2(r["p_oggi"])}</td>'
+                    f'<td style="text-align:right;color:{col}">{dif}</td>')
+        righe = "".join(
+            f'<tr><td style="color:#86868b">{r["n"]}</td><td>{e(frase(r["descr"])[:140] or "—")}<small>{e(r["cod"])}{" · NP" if r["np"] else ""}</small></td>'
+            f'<td style="text-align:right;white-space:nowrap">{virgola(round(r["qta"], 2)) if r["qta"] else ""} {e(r["um"])}</td>'
+            f'<td style="text-align:right">{euro2(r["prezzo"]) if r["prezzo"] else ""}</td>{_cella_oggi(r)}'
+            f'<td style="text-align:right"><b>{euro(r["imp"])}</b></td><td style="text-align:right">{virgola(round(r["imp"] / ac["totale"] * 100, 1)) if ac["totale"] else ""}%</td></tr>'
+            for r in el)
+        csv_url = scrivi_csv_computo(it.get("cig"), ac, anno_pz)
         blocco_comp = f"""<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>
 <div class="imp">{euro(ac['totale'])}</div><p class="uff">{ac['voci']} voci lette dal computo metrico estimativo · le prime 3 lavorazioni valgono il <b>{ac['top3_quota']}%</b> dell'importo.</p>
-<p style="margin-top:8px">{nota_pz}</p>{nota_np}
-<h2>Dove sono i soldi</h2><div style="overflow-x:auto"><table class="u"><tr><th>Lavorazione</th><th>Quantità</th><th>Prezzo</th><th>Importo</th><th>Peso</th></tr>{righe}</table></div>
+<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{nota_np}
+<h2>Tutte le voci del computo</h2><p class="uff">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è. 
+In rosso le voci pagate meno di oggi (margine più stretto), in verde quelle pagate di più.{f' <a href="{csv_url}">Scarica il computo aggiornato (Excel/CSV)</a>' if csv_url else ''}</p>
+<div style="overflow-x:auto"><table class="u"><tr><th>N.</th><th>Lavorazione</th><th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{righe}</table></div>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale.</p></div>"""
     st = storico(a, it)
     blocco_st = ""
