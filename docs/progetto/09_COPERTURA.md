@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 29/11/2026 18:06 · 24 giorni · 635 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 29/11/2026 22:10 · 24 giorni · 635 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 434 su 635 (68%)**
 - Sulle gare con documenti pubblici (escluse 26 a inviti): **71%**
