@@ -1,18 +1,24 @@
-"""Sul server: fin dove arrivano i CIG mensili e il dataset CIG-CUP? Le colonne dei CIG 2026 hanno il CUP?"""
-import glob, duckdb
-OPZ = "delim=';', quote='\"', header=true, all_varchar=true, ignore_errors=true"
+"""Sul server: esistono i CIG 2026 su ANAC? Con quale percorso?"""
+import urllib.request
+B = "https://dati.anticorruzione.it/opendata/download/dataset"
+UA = {"User-Agent": "GaraPronta/1.0 (garapronta@gmail.com) open data"}
 out = []
-con = duckdb.connect()
-fs = sorted(glob.glob("/opt/garapronta/anac/csv/cig_csv_20*.csv"))
-out.append(f"file CIG: {len(fs)}, ultimi: {[f.split('/')[-1] for f in fs[-4:]]}")
-for f in fs[-3:] + fs[:1]:
-    cols = [d[0] for d in con.execute(f"SELECT * FROM read_csv('{f}', {OPZ}) LIMIT 0").description]
-    n, mx = con.execute(f"SELECT count(*), max(data_pubblicazione) FROM read_csv('{f}', {OPZ})").fetchone()
-    out.append(f"{f.split('/')[-1]}: {n} righe, max data {mx}, colonne con cup: {[c for c in cols if 'cup' in c.lower()]}")
-cup = glob.glob("/opt/garapronta/anac/cup/*.csv")[0]
-lista = ", ".join(f"'{x}'" for x in fs)
-out.append("cig del dataset cup per anno di pubblicazione: " + str(con.execute(f"""
-  SELECT year(TRY_CAST(g.data_pubblicazione AS DATE)) a, count(*) FROM read_csv('{cup}', {OPZ}) c
-  JOIN read_csv([{lista}], {OPZ}, union_by_name=true) g ON upper(g.cig) = upper(c.cig) GROUP BY 1 ORDER BY 1""").fetchall()))
+for p in ("cig-2026/filesystem/cig_csv_2026_01.zip", "cig-2026/filesystem/cig_csv_2026_06.zip", "cig-2026/filesystem/cig_csv_2026_10.zip",
+          "cig-2026/filesystem/cig_json_2026_01.zip", "cig/filesystem/cig_csv_2026_01.zip", "cig_2026/filesystem/cig_csv_2026_01.zip"):
+    for ua in (UA, {"User-Agent": "Mozilla/5.0"}):
+        try:
+            req = urllib.request.Request(f"{B}/{p}", headers=ua, method="HEAD")
+            with urllib.request.urlopen(req, timeout=60) as r:
+                out.append(f"OK {p} {ua['User-Agent'][:9]} {r.status} {r.headers.get('Content-Length')}")
+        except Exception as ex:
+            out.append(f"NO {p} {ua['User-Agent'][:9]} {str(ex)[:80]}")
+for u in ("https://dati.anticorruzione.it/opendata/dataset/cig-2026", "https://dati.anticorruzione.it/opendata/dataset/cig-2025"):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
+            t = r.read().decode("utf-8", "replace")
+        import re
+        out.append(f"PAG {u}: {len(t)} " + " ".join(sorted(set(re.findall(r'cig_(?:csv|json)_20\d\d_\d\d\.zip', t)))[:30]))
+    except Exception as ex:
+        out.append(f"PAG {u} NO {ex}")
 open("/opt/garapronta/diag_cup.txt", "w").write("\n".join(out))
 print("\n".join(out))
