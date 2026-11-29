@@ -514,11 +514,24 @@ def browser_scarica(url, cig="", titolo=""):
         from playwright.sync_api import sync_playwright
     except ImportError:
         return [], []
-    files, links = [], []
+    files, links, rete = [], [], []
+
+    def _guarda(resp):
+        try:
+            ct = (resp.headers or {}).get("content-type", "")
+            u = resp.url
+            if resp.request.resource_type in ("document", "xhr", "fetch") and resp.ok and (
+                    "pdf" in ct or "zip" in ct or "octet-stream" in ct or "msword" in ct
+                    or "officedocument" in ct or EST_RE.search(u.split("?")[0])):
+                rete.append(u)
+        except Exception:
+            pass
+
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context(user_agent=UA, locale="it-IT", accept_downloads=True)
         pg = ctx.new_page()
+        pg.on("response", _guarda)
         t0 = time.time()
         try:
             lento = "/esop/" in url     # JAGGAER (Anas, Acea, FS, eAppalti FVG): la pagina pubblica si carica in più passaggi
@@ -538,6 +551,16 @@ def browser_scarica(url, cig="", titolo=""):
             if not files and cig and _trova_gara(pg, cig, titolo):
                 _cookie_e_sezione(pg)
                 links, files = _scarica_pagina(pg, ctx, time.time())
+            if not files and rete:      # documenti che la pagina stessa ha caricato (portali con elenco via JavaScript)
+                for u in dict.fromkeys(rete):
+                    if len(files) >= MAX_FILES:
+                        break
+                    try:
+                        r = ctx.request.get(u, timeout=60000, headers={"referer": pg.url})
+                        if r.ok and r.body() and len(r.body()) < MAX_ARCH:
+                            files.append((nome_file(u, {k.lower(): v for k, v in r.headers.items()}), r.body()))
+                    except Exception:
+                        continue
             if os.environ.get("DEBUG_BROWSER"):
                 print(f"[browser] {pg.url[:120]} a={pg.locator('a').count()} link={len(links)} file={len(files)} "
                       f"testo={(pg.inner_text('body') or '')[:300]!r}", file=sys.stderr)
@@ -715,7 +738,7 @@ def _gara(cig, url, titolo=""):
             return "ok", "browser-sintel", fl
         if "auctionDetail" not in url:
             return "nessun file trovato", "browser-sintel", []
-    m = re.search(r"sardegnacat\.regione\.sardegna\.it/Application/CustomDoc/DettaglioProcedura\.asp\?ID=(\d+)", url, re.I)
+    m = re.search(r"sardegnacat\.regione\.sardegna\.it/.*?\bID=(\d+)", url, re.I)
     if m:     # SardegnaCAT: la scheda vera della gara sta nel portale gare
         url = ("https://sardegnacat.regione.sardegna.it/portalegare/index.php/bandi?getdettaglio=yes&bando="
                f"{m.group(1)}&tipobando=Bando&RicQ=YES&VisQ=SI&tipoDoc=BANDO_GARA_PORTALE&xslt=XSLT_BANDO_GARA_PORTALE")
@@ -763,6 +786,11 @@ def _gara(cig, url, titolo=""):
         _, fl = browser_scarica(url, cig, titolo)
         if fl:
             return "ok", "browser", fl[:MAX_FILES]
+        testo = str(e).lower()
+        if "503" in testo or "502" in testo or "timed out" in testo or "timeout" in testo or "connection reset" in testo:
+            return "sito non raggiungibile ora (riprovo)", metodo, []   # temporaneo: lo riprende la riprova dei 7 giorni
+        if "certificate" in testo:
+            return "sito con certificato non valido", metodo, []        # scaduto/self-signed: non si forza la verifica TLS
         return f"bloccata ({motivo})", metodo, []
     if not elementi:
         links, fl = browser_scarica(url, cig, titolo)

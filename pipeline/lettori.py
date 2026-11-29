@@ -226,6 +226,8 @@ def sitat(url, get):
         return []
     st, h, body, _ = get(f"https://webs.rete.toscana.it/sitat-app/rest/gestione-trasparenza-ms/v1/public/procedura?uuid={m.group(1)}",
                          headers={"accept": "application/json"})
+    if st in (502, 503, 504):
+        raise RuntimeError(f"SITAT {st}")      # servizio della Regione giù: temporaneo, da riprovare
     if st != 200 or body[:1] not in (b"{", b"["):
         return []
     testo = body.decode("utf-8", "ignore")
