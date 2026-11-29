@@ -56,17 +56,24 @@ def esplora_app(u):
             log("      CAPTCHA ...", s[max(0, m.start() - 160):m.end() + 160].replace("\n", " "))
 
 
-esplora_app("https://www.serviziocontrattipubblici.it/pubblicazioni/")
-prova("https://www.serviziocontrattipubblici.it/pubblicazioni/assets/env.js", mostra=3000)
-prova("https://dati.mit.gov.it/scp/v_od_esiti.csv", n=2000, mostra=500)
-prova("https://dati.mit.gov.it/catalog/dataset", mostra=200)
-t = prova("https://dati.anticorruzione.it/opendata/dataset", n=2_000_000, mostra=0)
+# giro 3: pagina pubblica di consultazione e app collegate
+t = prova("https://www.serviziocontrattipubblici.it/it/consultazione/programmazione-lavori-beni-e-servizi/", n=2_000_000, mostra=0)
+viste = set()
 if t:
-    for x in sorted(set(re.findall(r'''href=["']([^"']*dataset/[^"'?#]+)["']''', t))):
-        log("   ANAC DS", x)
-t = prova("https://dati.anticorruzione.it/opendata/dataset?q=programm", n=2_000_000, mostra=0)
-if t:
-    for x in sorted(set(re.findall(r'''href=["']([^"']*dataset/[^"'?#]+)["']''', t))):
-        log("   ANAC DS programm", x)
+    tt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", t, flags=re.S)
+    log("   TESTO", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", tt))[:2500])
+    for l in sorted(set(re.findall(r'''(?:href|src)=["']([^"']+)["']''', t))):
+        log("   LINK", l)
+        if re.search(r"programm|pubblicaz|ricerca|consult|open|csv|json", l, re.I) and not re.search(r"\.(css|png|jpg|svg|ico|woff)", l, re.I):
+            u = urllib.parse.urljoin("https://www.serviziocontrattipubblici.it/it/consultazione/programmazione-lavori-beni-e-servizi/", l)
+            if u not in viste and len(viste) < 6 and "serviziocontrattipubblici" in u:
+                viste.add(u)
+                esplora_app(u)
+for u in ("https://www.serviziocontrattipubblici.it/pubblicazioni-fe/", "https://www.serviziocontrattipubblici.it/scppubblicazioni-fe/",
+          "https://www.serviziocontrattipubblici.it/pubblicazioni/index.html"):
+    if u not in viste:
+        esplora_app(u)
+for u in ("https://dati.mit.gov.it/scp/v_od_esiti.csv", "https://dati.mit.gov.it/"):
+    prova(u, n=1500, mostra=300)
 
 open(f"docs/diag/programmi_{DOVE}.txt", "w").write("\n".join(out))
