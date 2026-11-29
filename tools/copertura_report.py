@@ -55,3 +55,28 @@ for g, cig, p, e, u in sorted(persi, reverse=True)[:80]:
 os.makedirs("docs/progetto", exist_ok=True)
 open("docs/progetto/09_COPERTURA.md", "w").write("\n".join(righe) + "\n")
 print("\n".join(righe[:8]))
+
+# --- log del servizio dal vivo: la copertura delle gare di IERI (lette il giorno stesso), che è il numero per le imprese
+import csv
+from datetime import datetime as _dt, timedelta as _td
+ieri = (_dt.now() - _td(days=1)).strftime("%Y/%m/%d")
+fy = f"testi/{ieri}/rapporto.json"
+if os.path.exists(fy):
+    rr = json.load(open(fy))
+    nn = len(rr)
+    ok = sum(1 for r in rr if r["esito"] == "ok")
+    ris = sum(1 for r in rr if r["esito"].startswith("documenti riservati"))
+    pubbliche = max(1, nn - ris)
+    riga = {"giorno": ieri, "gare": nn, "lette": ok, "a_inviti": ris,
+            "pct_tutte": round(ok / max(1, nn) * 100), "pct_pubbliche": round(ok / pubbliche * 100)}
+    log = "docs/progetto/copertura_giornaliera.csv"
+    righe_log = []
+    if os.path.exists(log):
+        righe_log = [r for r in csv.DictReader(open(log)) if r["giorno"] != ieri]
+    righe_log.append(riga)
+    righe_log.sort(key=lambda r: r["giorno"])
+    with open(log, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["giorno", "gare", "lette", "a_inviti", "pct_tutte", "pct_pubbliche"])
+        w.writeheader()
+        w.writerows(righe_log)
+    print(f"servizio dal vivo ({ieri}): {ok}/{nn} = {riga['pct_tutte']}% (pubbliche {riga['pct_pubbliche']}%)")
