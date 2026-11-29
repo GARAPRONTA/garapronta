@@ -723,6 +723,17 @@ def _gara(cig, url, titolo=""):
         fl = roma_suaff(url)
         if fl:
             return "ok", "api-roma", fl
+        try:      # la gara vera sta sulla piattaforma telematica del Comune (TuttoGare): l'id è nella scheda
+            m = re.search(r"/repository/(\d+)", url)
+            st, hd, body, _ = _get(f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/trasparenza/{m.group(1)}",
+                                   headers={"accept": "application/json"})
+            ide = json.loads(body).get("idEproc") if st == 200 and body[:1] == b"{" else None
+            if ide:
+                e2, m2, f2 = _gara(cig, f"https://appalti.comune.roma.it/gare/dettaglio.php?codice={ide}", titolo)
+                if e2 == "ok" or e2.startswith("documenti riservati"):
+                    return e2, "roma-tuttogare/" + m2, f2
+        except Exception:
+            pass
         try:      # procedura negoziata senza bando: il Comune non pubblica i documenti (vanno solo agli invitati)
             m = re.search(r"/repository/(\d+)", url)
             st, hd, body, _ = _get(f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/trasparenza/{m.group(1)}/lotto",
