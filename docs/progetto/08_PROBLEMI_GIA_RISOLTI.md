@@ -28,4 +28,5 @@
 | .docx con 0 caratteri | LibreOffice non installato | Testo letto dall'XML dentro il file (docx, odt), RTF a parte |
 | PDF scansionati senza testo | Nessun OCR | Tesseract italiano, fino a 25 pagine, solo sui documenti principali |
 | Copertura gonfiata (83%) dopo una prova mirata | L'unione del rapporto teneva solo le gare già lette e quelle riprovate | Unione corretta: restano tutte le altre; 144 righe ripristinate dalla storia git |
+| Comune di Roma (SUAFF) senza documenti | Pagina Angular: elenco da API pubblica, file da GET .../trasparenza/{id}/repositorydoc/{idDocumentoDownload}; la gara vera sta su TuttoGare del Comune (idEproc nella scheda) | roma_suaff() + salto a appalti.comune.roma.it/gare/dettaglio.php?codice={idEproc}; negoziate senza bando = a inviti |
 | Numeri del parser come "5.78 kg" | Il punto delle migliaia italiano a volte è letto come decimale | DA SISTEMARE in computo.voci(): quantità con il punto delle migliaia |
