@@ -630,9 +630,25 @@ def roma_suaff(url):
     if not m:
         return []
     base = f"https://www.comune.roma.it/SUAFF-public/suaff-npa-public/trasparenza/{m.group(1)}"
-    out = []
-    for sez in ("Pubblicazione", "Affidamento", "Aggiudicazione", "Esecuzione"):
-        st, hd, body, _ = _get(f"{base}/repositorydoc?sezione={sez}&page=0&size=100", headers={"accept": "application/json"})
+    out, visti = [], set()
+    lotti = [None]
+    try:
+        st, hd, body, _ = _get(f"{base}/lotto", headers={"accept": "application/json"})
+        if st == 200 and body[:1] in (b"[", b"{"):
+            j = json.loads(body)
+            for x in (j.get("content", j) if isinstance(j, dict) else j) or []:
+                if isinstance(x, dict) and x.get("id"):
+                    lotti.append(x["id"])
+    except Exception:
+        pass
+    richieste = [f"{base}/repositorydoc?page=0&size=100"]
+    for lotto in lotti:
+        for sez in ("Pubblicazione", "Affidamento", "Aggiudicazione", "Esecuzione"):
+            richieste.append(f"{base}/repositorydoc?sezione={sez}&page=0&size=100" + (f"&idLotto={lotto}" if lotto else ""))
+    for q in richieste:
+        if len(out) >= MAX_FILES:
+            break
+        st, hd, body, _ = _get(q, headers={"accept": "application/json"})
         if st != 200 or body[:1] not in (b"{", b"["):
             continue
         j = json.loads(body)
@@ -642,6 +658,9 @@ def roma_suaff(url):
                 continue
             nome = r.get("nomefileDownload") or r.get("nomeFile") or r.get("nome") or "documento.pdf"
             ident = r.get("idDocumentoDownload") or r.get("id")
+            if ident in visti:
+                continue
+            visti.add(ident)
             prove = [f"{base}/repositorydoc/{ident}"] if ident else []     # come fa la pagina: GET .../repositorydoc/{id} -> file
             for u in prove:
                 try:
