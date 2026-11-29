@@ -40,7 +40,7 @@
 - Pulsante "Avviso ufficiale ANAC" (pubblicitalegale.anticorruzione.it/bandi/ID), sempre funzionante. Avviso rosso se il link dell'ente non porta alla gara.
 - Cosa si fa, lavorazioni principali con le barre, "In breve" con la fonte di ogni punto.
 - **Quanto si ribassa per vincere:** gare simili e "Quanto ti resta".
-- **Analisi del computo metrico:**
+- **Analisi del computo metrico (dal 29/11):** tutte le voci nell'ordine del progetto, ognuna col prezzo del prezzario in vigore (stesso codice, oppure ≈ voce più simile), differenza %, importo e peso; totale del computo a prezzi 2026; per ogni nuovo prezzo (NP) o voce senza codice le 3 voci più simili del prezzario in vigore (descrizione + misure + unità di misura) con prezzo e scarto; stesso codice ma prezzo molto diverso = "da verificare"; computo aggiornato scaricabile in CSV (g/computo/CIG.csv). Prima c'era anche:
   - voci e totale;
   - prezzario usato e anno; confronto con il prezzario in vigore (per esempio "−3,3% rispetto al 2026");
   - peso delle prime 3 voci;
