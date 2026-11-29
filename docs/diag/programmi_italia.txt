@@ -1,93 +1,20 @@
 
-== https://dati.mit.gov.it/catalog/api/3/action/package_search?q=programmi&rows=50
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
+== https://www.serviziocontrattipubblici.it/pubblicazioni/
+   ERRORE HTTPError: HTTP Error 404: Not Found
 
-== https://dati.mit.gov.it/catalog/api/3/action/package_search?q=programma%20triennale&rows=50
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/catalog/api/3/action/package_search?q=scp&rows=50
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/catalog/api/3/action/package_search?q=interventi&rows=50
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/catalog/api/3/action/package_search?q=opere&rows=50
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_programmi.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_programmi_lavori.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_programma_lavori.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_interventi.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_interventi_lavori.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_programmi_triennali.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_avvisi.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_bandi.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
-
-== https://dati.mit.gov.it/scp/v_od_opere_incompiute.csv
-   ERRORE HTTPError: HTTP Error 503: Service Unavailable
+== https://www.serviziocontrattipubblici.it/pubblicazioni/assets/env.js
+   ERRORE HTTPError: HTTP Error 404: Not Found
 
 == https://dati.mit.gov.it/scp/v_od_esiti.csv
    ERRORE HTTPError: HTTP Error 503: Service Unavailable
 
-== https://www.serviziocontrattipubblici.it/it/open-data/
-   ERRORE HTTPError: HTTP Error 404: Not Found
+== https://dati.mit.gov.it/catalog/dataset
+   ERRORE HTTPError: HTTP Error 503: Service Unavailable
 
-== https://www.serviziocontrattipubblici.it/scpprogrammi-fe/
-   200 text/html; charset=ISO-8859-1 len=1347
-   <!doctype html>
-   <html lang="it" translate="no" data-beasties-container>
-   
-   <head>
-     <meta charset="utf-8">
-     <title></title>
-     <base href="./">
-   
-     <meta name="viewport" content="width=device-width, initial-scale=1">
-     <meta http-equiv="cache-control" content="no-cache, must-revalidate, post-c
-   LINK assets/env.js
-   LINK main-2JEXRZNT.js
-   LINK polyfills-24XC2BY7.js
-   LINK scripts-VGAGJXHI.js
-   JS https://www.serviziocontrattipubblici.it/scpprogrammi-fe/assets/env.js -> 2 percorsi
-       https://www.serviziocontrattipubblici.it/pubblicazioni/
-       https://www.serviziocontrattipubblici.it/pubblicazioni/#/programmi/ricerca
-   JS https://www.serviziocontrattipubblici.it/scpprogrammi-fe/polyfills-24XC2BY7.js -> 0 percorsi
-   JS https://www.serviziocontrattipubblici.it/scpprogrammi-fe/scripts-VGAGJXHI.js -> 0 percorsi
-   JS https://www.serviziocontrattipubblici.it/scpprogrammi-fe/main-2JEXRZNT.js -> 4 percorsi
-       /gestioneConfigurazioni/getInizRicercaConfigurazioni
-       /gestioneEventi/getInizRicercaEventi
-       https://api.friendlycaptcha.com/api/v1/puzzle
-       https://apis.maggioli.cloud/rest/captcha/v2/puzzle
-
-== https://dati.anticorruzione.it/opendata/api/3/action/package_search?q=programm&rows=50
+== https://dati.anticorruzione.it/opendata/dataset
    200 None len=None
    
-   json? Expecting value: line 1 column 1 (char 0)
 
-== https://dati.anticorruzione.it/opendata/api/3/action/package_search?q=programmazione&rows=50
+== https://dati.anticorruzione.it/opendata/dataset?q=programm
    200 None len=None
    
-   json? Expecting value: line 1 column 1 (char 0)
-
-== https://dati.anticorruzione.it/opendata/api/3/action/package_search?q=interventi&rows=50
-   200 None len=None
-   
-   json? Expecting value: line 1 column 1 (char 0)
