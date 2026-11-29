@@ -32,6 +32,8 @@ def perche(e, u):
         return "gara a inviti (documenti solo agli invitati)"
     if re.search(r"traspare\.com|acquistinretepa|/esop/", u):
         return "piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER)"
+    if e.startswith("sito non raggiungibile") or e.startswith("sito con certificato") or "non raggiungibile ora" in e:
+        return "sito dell'ente momentaneamente giù o con certificato scaduto (riprovato)"
     if re.search(r"esiti|esito", u, re.I):
         return "gara già chiusa: l'ente ha tolto i documenti"
     pth = urlparse(u).path.strip("/")
