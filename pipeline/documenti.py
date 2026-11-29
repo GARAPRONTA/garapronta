@@ -234,14 +234,57 @@ PRIORITA = ["disciplinare", "lettera_invito", "bando", "avviso", "relazione", "c
 import lettori
 
 
-def _get(url, method="GET", data=None, headers=None):
+_CATENE = {}
+
+
+def _ssl_completo(url):
+    """Siti con certificato configurato male (manca il certificato intermedio): come fanno i browser, scarico
+    l'intermedio dall'indirizzo scritto nel certificato del sito (AIA) e lo uso SOLO se a sua volta è firmato
+    da un'autorità riconosciuta dal sistema. La verifica TLS resta completa."""
+    import ssl
+    u = urlparse(url)
+    chiave = (u.hostname, u.port or 443)
+    if chiave in _CATENE:
+        return _CATENE[chiave]
+    ctx = None
+    try:
+        out = subprocess.run(["openssl", "s_client", "-connect", f"{u.hostname}:{u.port or 443}", "-servername", u.hostname,
+                              "-showcerts"], input=b"", capture_output=True, timeout=20).stdout.decode("latin-1")
+        pems = re.findall(r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", out, re.S)
+        testo = subprocess.run(["openssl", "x509", "-noout", "-text"], input=pems[0].encode(), capture_output=True,
+                               timeout=10).stdout.decode()
+        buoni = []
+        for uri in re.findall(r"CA Issuers - URI:(\S+)", testo)[:2]:
+            der = urllib.request.urlopen(urllib.request.Request(uri, headers={"user-agent": UA}), timeout=20).read()
+            pem = der.decode() if der.startswith(b"-----") else subprocess.run(
+                ["openssl", "x509", "-inform", "DER"], input=der, capture_output=True, timeout=10).stdout.decode()
+            with tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False) as f:
+                f.write(pem)
+            ok = subprocess.run(["openssl", "verify", f.name], capture_output=True, timeout=10)   # firmato da una radice di sistema?
+            os.unlink(f.name)
+            if ok.returncode == 0 and pem.strip():
+                buoni.append(pem)
+        if buoni:
+            ctx = ssl.create_default_context()
+            for pem in buoni:
+                ctx.load_verify_locations(cadata=pem)
+    except Exception:
+        ctx = None
+    _CATENE[chiave] = ctx
+    return ctx
+
+
+def _get(url, method="GET", data=None, headers=None, _ctx=None):
     """get() per i lettori: sessione con cookie e referer, come un browser."""
     h = {"user-agent": UA, "accept-language": "it-IT,it;q=0.9",
          "accept": "text/html,application/xhtml+xml,application/pdf,application/json,*/*;q=0.8"}
     if _referer[0]:
         h["referer"] = _referer[0]
     h.update(headers or {})
-    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(_cookies))
+    gestori = [urllib.request.HTTPCookieProcessor(_cookies)]
+    if _ctx is not None:
+        gestori.append(urllib.request.HTTPSHandler(context=_ctx))
+    opener = urllib.request.build_opener(*gestori)
     req = urllib.request.Request(url, data=data, headers=h, method=method)
     fine = time.time() + 150
     try:
@@ -260,6 +303,12 @@ def _get(url, method="GET", data=None, headers=None):
             return r.status, hd, bytes(buf), r.geturl()
     except urllib.error.HTTPError as e:
         return e.code, {k.lower(): v for k, v in (e.headers or {}).items()}, b"", url
+    except urllib.error.URLError as e:
+        if _ctx is None and "CERTIFICATE_VERIFY_FAILED" in str(e) and url.startswith("https"):
+            ctx = _ssl_completo(url)
+            if ctx is not None:
+                return _get(url, method, data, headers, _ctx=ctx)
+        raise
 
 
 COOKIE_NO = ("Solo cookies tecnici", "Solo cookie tecnici", "Rifiuta", "Rifiuta tutti", "Rifiuto", "Accetta solo necessari",
@@ -868,8 +917,8 @@ def una(url, cart, cig="", titolo=""):
         nf = len(files)
         if not any(x["caratteri"] > 500 for x in docs):
             esito = "file senza testo (scansioni?)"
-        elif esterni and not presi:
-            esito = "progetto su cloud da scaricare dall'Italia"   # lo riprova il server italiano
+        elif esterni and not presi and not os.environ.get("SERVER_IT"):
+            esito = "progetto su cloud da scaricare dall'Italia"   # lo riprova il server italiano (se anche lì non scende, i documenti di gara restano buoni)
     print(json.dumps({"esito": esito, "metodo": metodo, "file": nf}))
 
 
@@ -941,7 +990,7 @@ def vps_giro(falliti, unici, titoli, base):
     subprocess.run(scp + [f"{d}/lettori.py", f"{d}/documenti.py", f"/tmp/vps_{tag}.tsv", f"root@{host}:/opt/garapronta/"],
                    check=True, timeout=120)
     r = subprocess.run(ssh + [f"cd /opt/garapronta && rm -rf /tmp/gp_{tag} && mkdir -p /tmp/gp_{tag} && "
-                              f"./venv/bin/python documenti.py --lista vps_{tag}.tsv /tmp/gp_{tag}"],
+                              f"SERVER_IT=1 ./venv/bin/python documenti.py --lista vps_{tag}.tsv /tmp/gp_{tag}"],
                        capture_output=True, text=True, timeout=3600)
     out = {}
     for l in r.stdout.splitlines():
