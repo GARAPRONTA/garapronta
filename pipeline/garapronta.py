@@ -438,6 +438,11 @@ def _indici():
     return _IND["r"], _IND["e"]
 
 
+def anni_txt():
+    a = (_indici()[0] or {}).get("anni") or [2023, 2025]
+    return f"{min(a)}-{max(a)}"
+
+
 def _nome(s):
     s = (s or "").upper().replace("'", " ")
     return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", s)).strip()
@@ -653,7 +658,7 @@ td{{font-size:14px;padding:11px 10px 11px 0;border-top:1px solid #f0f0f3;vertica
 <div class="card"><h1>Chi affida lavori {e(cs)} senza bando in {e(reg)}</h1>
 <p>Gli enti che negli ultimi 3 anni hanno affidato più lavori di queste categorie con affidamento diretto o con procedura negoziata su invito. Sotto i 150.000 € l'ente sceglie l'impresa e deve ruotare gli inviti: iscriversi ai loro elenchi e alle loro piattaforme è il modo per essere chiamati.</p></div>
 <div class="card"><table><tr><th>Ente</th><th style="text-align:right">Lavori senza bando</th><th style="text-align:right">Valore</th><th>Rotazione</th><th>Dove iscriversi</th></tr>{righe}</table></div>
-<p class="f">Fonte: Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), anni 2023-2025, e avvisi della Piattaforma di pubblicità legale ANAC. · <a href="{SITE}privacy.html" style="color:#86868b;font-weight:400">Privacy</a></p>
+<p class="f">Fonte: Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), anni {anni_txt()}, e avvisi della Piattaforma di pubblicità legale ANAC. · <a href="{SITE}privacy.html" style="color:#86868b;font-weight:400">Privacy</a></p>
 </div></body></html>"""
 
 
@@ -835,88 +840,75 @@ def aggiorna_seguiti(key):
     return len(cambi)
 
 
-# ---------------------------------------------------------------- quanto ti resta (stima del margine)
-SG, UTILE = 0.15, 0.10           # spese generali e utile d'impresa compresi nei prezzi del prezzario (all. I.7: 13-17% e 10%)
-RICARICO = (1 + SG) * (1 + UTILE)  # 1,265: prezzo di prezzario = costo vivo x 1,265
+# ---------------------------------------------------------------- fino a che ribasso conviene
+# I prezzi del prezzario sono costo di cantiere + spese generali + utile (allegato I.7: spese generali 13-17%, utile 10%).
+# Non conosciamo le spese generali della singola impresa: mostriamo il ribasso limite per ogni livello, e decide lei.
+SG, UTILE = 0.15, 0.10
+RICARICO = (1 + SG) * (1 + UTILE)  # 1,265: prezzo di prezzario = costo di cantiere x 1,265
+LIVELLI_SG = (10, 13, 15, 17)
 
 
-def margine(rib, diff_prezzi=0.0, q_fissa=0.0):
-    """Margine stimato sui costi vivi con un ribasso dato.
-    diff_prezzi = quanto i prezzi del progetto sono sopra/sotto il prezzario in vigore (%).
-    q_fissa = quota dei lavori non ribassabile (costi della manodopera, art. 41 c. 14 D.Lgs. 36/2023), in %."""
+def ribasso_limite(sg=15, diff_prezzi=0.0, q_fissa=0.0):
+    """Ribasso oltre il quale l'impresa non copre costi di cantiere + le SUE spese generali (utile zero).
+    diff_prezzi = prezzi del progetto rispetto al prezzario in vigore (%); q_fissa = manodopera non ribassabile (% dei lavori)."""
     q = q_fissa / 100
-    ricavo = (1 - q) * (1 - rib / 100) + q
-    return (ricavo * (1 + diff_prezzi / 100) * RICARICO - 1) * 100
-
-
-def ribasso_pareggio(diff_prezzi=0.0, q_fissa=0.0):
-    q = q_fissa / 100
-    x = 1 / (RICARICO * (1 + diff_prezzi / 100))      # ricavo minimo per pareggiare, in frazione dell'importo
+    x = (1 + sg / 100) / (RICARICO * (1 + diff_prezzi / 100))   # ricavo minimo, in frazione dell'importo
     return max(0.0, (1 - (x - q) / (1 - q)) * 100) if q < 1 else 0.0
 
 
 def resta(st, ac):
-    """Dati per il riquadro 'Quanto ti resta'."""
-    if not st:
-        return None
+    """Dati per il riquadro 'Fino a che ribasso conviene'."""
     ag = (ac or {}).get("aggiornato") or {}
     if ag.get("diff") is not None and ag.get("coperto", 0) >= 50:
-        diff, d = ag, ag["diff"]
+        d, verificato = ag["diff"], True
     else:
-        diff = (ac or {}).get("confronto", {}) or {}
-        d = diff.get("diff", 0.0) if diff else 0.0
-    mo = (ac or {}).get("manodopera") or {}
-    q = mo.get("quota", 0.0) if mo else 0.0
-    return {"med": st["med"], "m_med": margine(st["med"], d, q), "m_p25": margine(st["p25"], d, q), "m_p75": margine(st["p75"], d, q),
-            "pareggio": ribasso_pareggio(d, q), "diff": d, "verificato": bool(diff), "dove": st["livello"], "q_fissa": q}
-
-
-def frase_resta(r):
-    m = r["m_med"]
-    if m < 0:
-        giudizio, col = "con il ribasso che vince di solito si lavora in perdita", "#c2410c"
-    elif m < 4:
-        giudizio, col = "gara molto tirata", "#c2410c"
-    elif m < 9:
-        giudizio, col = "margine stretto", "#b45309"
-    else:
-        giudizio, col = "margine buono", "#1f9d55"
-    return giudizio, col
+        cf_ = (ac or {}).get("confronto") or {}
+        d, verificato = (cf_.get("diff", 0.0) if cf_ else 0.0), bool(cf_)
+    q = ((ac or {}).get("manodopera") or {}).get("quota", 0.0)
+    return {"limiti": [(sg, ribasso_limite(sg, d, q)) for sg in LIVELLI_SG], "diff": d, "verificato": verificato, "q_fissa": q,
+            "med": (st or {}).get("med"), "p25": (st or {}).get("p25"), "p75": (st or {}).get("p75")}
 
 
 def pag_resta(st, ac):
     r = resta(st, ac)
-    if not r:
-        return ""
-    giud, col = frase_resta(r)
-    righe = "".join(f'<tr><td>{lab}</td><td style="text-align:right">{virgola(rb)}%</td><td style="text-align:right;color:{"#c2410c" if m < 0 else "#1d1d1f"}"><b>{virgola(round(m, 1))}%</b></td></tr>'
-                    for lab, rb, m in [("Ribasso basso (un quarto delle gare vinte sotto)", st["p25"], r["m_p25"]),
-                                       ("Ribasso che vince di solito", st["med"], r["m_med"]),
-                                       ("Ribasso alto (un quarto delle gare vinte sopra)", st["p75"], r["m_p75"])])
-    nota = (f"I prezzi del progetto sono stati verificati voce per voce sul prezzario in vigore ({'in linea' if abs(r['diff']) < 1 else virgola(r['diff']) + '%'})."
+    med = r["med"]
+    righe = ""
+    for sg, lim in r["limiti"]:
+        if med is None:
+            giud = ""
+        elif med <= lim - 3:
+            giud = '<span style="color:#1f9d55">il ribasso che vince di solito sta sotto</span>'
+        elif med <= lim:
+            giud = '<span style="color:#b45309">il ribasso che vince di solito è vicino</span>'
+        else:
+            giud = '<span style="color:#c2410c">il ribasso che vince di solito è oltre</span>'
+        righe += (f'<tr><td>Spese generali {sg}%</td><td style="text-align:right"><b>{virgola(round(lim, 1))}%</b></td>'
+                  f'<td>{giud}</td></tr>')
+    nota = (f"Prezzi del progetto verificati voce per voce sul prezzario in vigore ({'in linea' if abs(r['diff']) < 1 else virgola(round(r['diff'], 1)) + '%'})."
             if r["verificato"] else "Calcolo fatto supponendo che i prezzi del progetto siano quelli del prezzario regionale.")
-    if r.get("q_fissa"):
+    if r["q_fissa"]:
         nota += (f" Il ribasso si applica solo al {virgola(round(100 - r['q_fissa'], 1))}% dei lavori: i costi della manodopera "
-                 f"({virgola(r['q_fissa'])}%) non sono ribassabili per legge.")
-    return f"""<h2>Quanto ti resta</h2><p class="uff">Con il ribasso che vince di solito: <b style="color:{col}">{giud}</b>. Oltre il <b>{virgola(round(r['pareggio'], 1))}%</b> di ribasso si lavora in perdita.</p>
-<table class="u"><tr><th>Scenario</th><th style="text-align:right">Ribasso</th><th style="text-align:right">Margine stimato sui costi</th></tr>{righe}</table>
-<p class="f" style="text-align:left;margin-top:8px">I prezzi del prezzario comprendono circa il 15% di spese generali e il 10% di utile d'impresa (allegato I.7 del codice): il margine è calcolato sui costi vivi. {nota}{'' if r.get('q_fissa') else ' I costi della manodopera e della sicurezza non soggetti a ribasso migliorano il risultato.'} Stima indicativa: il costo reale dipende dalla tua organizzazione.</p>"""
+                 f"({virgola(r['q_fissa'])}%) per legge non si ribassano.")
+    return f"""<h2>Fino a che ribasso conviene</h2><p class="uff">Il ribasso oltre il quale non copri i costi di cantiere e le tue spese generali (utile zero). Leggi la riga delle tue spese generali.</p>
+<table class="u"><tr><th>Le tue spese generali</th><th style="text-align:right">Ribasso limite</th><th></th></tr>{righe}</table>
+<p class="f" style="text-align:left;margin-top:8px">I prezzi dei prezzari comprendono le spese generali (13-17%) e l'utile d'impresa (10%) previsti dall'allegato I.7 del codice: il ribasso limite è il punto in cui l'utile si azzera. {nota} Non è un consiglio d'offerta: se compri i materiali sotto prezzario o hai squadre più produttive, il tuo limite è più alto.</p>"""
 
 
 def blocco_resta(r):
+    """Email: una riga sola, senza giudizi sul margine."""
     if not r:
         return ""
-    giud, col = frase_resta(r)
-    nota = ("prezzi del progetto verificati sul prezzario in vigore" if r["verificato"] else "se i prezzi sono quelli del prezzario regionale")
+    lim = dict(r["limiti"])
+    med = f"Il ribasso che vince di solito è {virgola(r['med'])}%. " if r.get("med") is not None else ""
     return f"""<div style="margin-top:10px;background:#fbfbfd;border:1px solid #ececf0;border-radius:14px;padding:12px 14px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:12px;color:{INK2}">Quanto ti resta · stima</td>
-<td align="right" style="font-size:15px;font-weight:700;color:{col}">{virgola(round(r['m_med'], 1))}%</td></tr></table>
-<div style="font-size:12px;color:{INK};margin-top:4px">Con il ribasso che vince di solito ({virgola(r['med'])}%): <b style="color:{col}">{giud}</b>. Oltre il {virgola(round(r['pareggio'], 1))}% di ribasso si lavora in perdita.</div>
-<div style="font-size:11px;color:{INK3};margin-top:4px">Margine sui costi vivi, {nota}: i prezzi comprendono circa 15% di spese generali e 10% di utile. Stima indicativa, non un consiglio d'offerta.</div></div>"""
+<div style="font-size:12px;color:{INK2}">Fino a che ribasso conviene</div>
+<div style="font-size:12px;color:{INK};margin-top:4px">{med}Oltre il <b>{virgola(round(lim[10], 1))}%</b> lavori senza utile se le tue spese generali sono il 10%, oltre il <b>{virgola(round(lim[15], 1))}%</b> se sono il 15%.</div>
+<div style="font-size:11px;color:{INK3};margin-top:4px">{"Prezzi del progetto verificati sul prezzario in vigore" if r["verificato"] else "Supponendo prezzi da prezzario regionale"}{", manodopera non ribassabile già considerata" if r["q_fissa"] else ""}. Non è un consiglio d'offerta.</div></div>"""
 
 
 def virgola(x):
+    if isinstance(x, float) and x.is_integer():
+        x = int(x)
     return str(x).replace(".", ",")
 
 
@@ -933,7 +925,7 @@ def blocco_storico(st):
 <td align="right" style="font-size:15px;font-weight:700;color:{INK}">{virgola(st['med'])}%</td></tr></table>
 <div style="position:relative;height:8px;background:#e3e3e8;border-radius:99px;margin:8px 0 6px">
 <div style="margin-left:{w1}%;width:{max(3, w2 - w1)}%;height:8px;background:{BLU};border-radius:99px"></div></div>
-<div style="font-size:11px;color:{INK3}">{html.escape(st.get('descr', ''))}, 2023-2025 · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div></div>"""
+<div style="font-size:11px;color:{INK3}">{html.escape(st.get('descr', ''))}, {anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div></div>"""
 
 
 def barra_ribasso(r):
@@ -1238,6 +1230,218 @@ def esito_documenti(it):
     return (_RAPPORTI.get(it.get("cig") or "") or {}).get("esito", "")
 
 
+_REQ = {}
+
+
+def requisiti_gara(it):
+    """Requisiti, date e tempi dai documenti scaricati (testi/AAAA/MM/GG/CIG/testi.json.gz)."""
+    import glob
+    cig = it.get("cig")
+    if not cig:
+        return {}
+    if cig not in _REQ:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import requisiti as _R
+        out = {}
+        for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
+            try:
+                out = _R.estrai(json.load(gzip.open(f, "rt")), it.get("valore"), it.get("cat"))
+            except Exception as ex:
+                print("  requisiti non letti", cig, ex)
+        _REQ[cig] = out
+    return _REQ[cig]
+
+
+def concorrenza(a, it):
+    """Chi vince più spesso e quante offerte arrivano: stesso ente e categoria, se no stessa provincia (ultimi 36 mesi)."""
+    R, E = _indici()
+    C = (R or {}).get("conc") or {}
+    pv = prevalente(it)
+    if not C or not pv:
+        return None
+    c = pv.replace(" ", "")
+    ente = E.get(_nome(a.get("ente"))) or {}
+    for sig, k, dove in (("E", ente.get("cf"), a.get("ente") or "questo ente"),
+                         ("P", ente.get("prov"), f"in provincia di {titolo_ente(ente.get('prov') or '')}")):
+        x = C.get(f"{sig}|{k}|{c}") if k else None
+        if x:
+            return {**x, "dove": dove, "livello": sig, "cat": c}
+    return None
+
+
+def blocco_concorrenza(co, rq):
+    e = html.escape
+    pezzi = []
+    if co:
+        top = co.get("top") or []
+        li = "".join(f'<li><b>{e(titolo_ente(pubblico(t["v"])))}</b>: {t["n"]} gare vinte su {co["n"]}</li>' for t in top)
+        quota = round(top[0]["n"] / co["n"] * 100) if top else 0
+        giud = (f'Una sola impresa ha vinto il {quota}% delle gare: c\'è un concorrente forte.' if quota >= 40 else
+                f'Vincitori molto diversi ({co["diversi"]} imprese su {co["n"]} gare): il mercato è aperto.'
+                if co.get("diversi", 0) >= co["n"] * 0.7 else "")
+        dove = ("di " + e(co["dove"])) if co["livello"] == "E" else e(co["dove"])
+        pezzi.append(f'<h2>Contro chi giochi</h2><p class="uff">Ultimi 3 anni, gare {e(co["cat"])} {dove}: <b>{co["n"]} gare</b>'
+                     + (f', di solito arrivano <b>{int(co["off"])} offerte</b>' if co.get("off") else "") + '.</p>'
+                     + (f'<p style="margin-top:6px">{e(giud)}</p>' if giud else "")
+                     + (f'<p class="uff" style="margin-top:8px">Chi ha vinto più spesso:</p>'
+                        f'<ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{li}</ul>' if li else ""))
+    es = (rq or {}).get("esclusione")
+    if es and es.get("si"):
+        pezzi.append('<p style="margin-top:10px"><b>Esclusione automatica delle offerte anomale</b>'
+                     + (f' (metodo {e(es["metodo"])} dell\'allegato II.2)' if es.get("metodo") else "")
+                     + ': sono escluse le offerte oltre la soglia di anomalia, calcolata sui ribassi di tutti i concorrenti. '
+                       'Di solito vince chi resta appena sotto la soglia.</p>')
+    return "".join(pezzi)
+
+
+CLASSI_JS = json.dumps(CLASSI)
+
+SEMAFORO_JS = r"""
+(function(){
+var D=__DATI__, CL=__CLASSI__;
+function leggi(t){var o={};(t||'').toUpperCase().split(/[,;\/]+/).forEach(function(p){p=p.replace(/\s+/g,'');
+ var m=p.match(/^(OG|OS)(\d{1,2})(-?[AB])?(?:-?(VIII|VII|VI|V|IV-?BIS|IV|III-?BIS|III|II|I))?$/);
+ if(m){var c=m[1]+parseInt(m[2],10)+(m[3]?'-'+m[3].replace('-',''):'');o[c]=m[4]?m[4].replace('BIS','-BIS').replace('--','-'):null;}});return o;}
+function lim(cl){return cl&&CL[cl]?CL[cl]*1.2:null;}
+function eur(x){return Math.round(x).toLocaleString('it-IT')+' €';}
+window.gpSoa=function(t){try{localStorage.setItem('gp_soa',t)}catch(e){};mostra(leggi(t),t);};
+function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null;
+ D.cats.forEach(function(x){var h=(x.c in S),l=h?lim(S[x.c]):null,ok=h&&(!x.imp||l===null||l>=x.imp);
+  if(x.r==='prevalente'){
+   if(D.tot&&D.tot<150000&&!ok){note.push('Prevalente '+x.c+': sotto i 150.000 € la SOA non serve, bastano i requisiti dell\'art. 28 (lavori analoghi, personale, attrezzatura).');}
+   else if(!h){col='r';note.push('Non hai la categoria prevalente '+x.c+': puoi partecipare solo in raggruppamento (RTI) o con avvalimento.');}
+   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner (RTI o avvalimento)';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
+   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
+  else if(!ok){if(col==='g'){col='y';tit=tit||'Sì, ma controlla le scorporabili';}note.push('Scorporabile '+x.c+(x.imp?' ('+eur(x.imp)+')':'')+': '+(h?'classifica non sufficiente':'non ce l\'hai')+'. Se è a qualificazione obbligatoria va subappaltata a un\'impresa qualificata, oppure RTI o avvalimento.');}
+ });
+ var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no']}[col];
+ box.style.display='block';box.style.background=st[0];
+ var safe=function(s){return String(s).replace(/[<>&"]/g,'')};
+ box.innerHTML='<div style="font-size:18px;font-weight:700;color:'+st[1]+'">● '+st[2]+'</div><div style="font-size:12px;color:#6e6e73;margin:2px 0 6px">Con le tue SOA: '+safe(t)+' · <a href="#" onclick="document.getElementById(\'sem-form\').style.display=\'block\';return false" style="color:#007aff">cambia</a></div>'+note.map(function(n){return '<div style="font-size:14px;margin-top:3px">'+safe(n)+'</div>'}).join('');
+ document.getElementById('sem-form').style.display='none';}
+var q=new URLSearchParams(location.search).get('soa');var t=q||(function(){try{return localStorage.getItem('gp_soa')}catch(e){return null}})();
+if(q){try{localStorage.setItem('gp_soa',q)}catch(e){}}
+if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
+})();
+"""
+
+ICS_JS = r"""
+function gpIcs(){var E=__EV__,T=__TIT__,L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
+E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
+L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download=__NOME__;a.click();}
+"""
+
+
+def _cl_min(imp):
+    for k, lim in CLASSI.items():
+        if imp and lim * 1.2 >= imp:
+            return k
+    return None
+
+
+def blocco_partecipa(a, it, rq):
+    """Card 'Puoi partecipare?': requisiti dai documenti + semaforo calcolato nel browser con le SOA dell'impresa (?soa=OG3-II,...)."""
+    e = html.escape
+    v = it.get("valore") or 0
+    cats = (rq or {}).get("categorie") or []
+    da_doc = bool(cats)
+    if not cats:
+        pv = prevalente(it)
+        lista = [c for c in (it.get("cat") or []) if re.match(r"^O[GS]", c.replace(" ", ""))]
+        cats = [{"cat": c, "importo": (v if len(lista) == 1 else None), "ruolo": "prevalente" if c == pv else "scorporabile"} for c in lista]
+    if not cats:
+        return ""
+    righe = "".join(f'<tr><td><b>{e(x["cat"])}</b>{" · prevalente" if x["ruolo"] == "prevalente" else (" · scorporabile" if x["ruolo"] == "scorporabile" else "")}</td>'
+                    f'<td style="text-align:right">{euro(x["importo"]) if x.get("importo") else "—"}</td>'
+                    f'<td style="text-align:right">{e(_cl_min(x.get("importo")) or "—")}</td></tr>' for x in cats)
+    extra = []
+    so = (rq or {}).get("sopralluogo")
+    if so:
+        extra.append(("Sopralluogo", ("<b style='color:#c2410c'>obbligatorio</b>" + (f" entro il {so['termine']:%d/%m/%Y}" if so.get("termine") else ""))
+                      if so["obbligatorio"] else "non obbligatorio"))
+    if ((rq or {}).get("subappalto") or {}).get("ammesso") is False:
+        extra.append(("Subappalto", "<b style='color:#c2410c'>non ammesso</b>"))
+    if ((rq or {}).get("avvalimento") or {}).get("ammesso") is False:
+        extra.append(("Avvalimento", "<b style='color:#c2410c'>limitato</b>: leggi il disciplinare, spesso vale solo per alcune categorie"))
+    ga = (rq or {}).get("garanzia")
+    if ga:
+        extra.append(("Garanzia provvisoria", "non richiesta" if not ga["perc"] else f"{virgola(ga['perc'])}% dell'importo (circa {euro(v * ga['perc'] / 100)})"))
+    tab_extra = "".join(f"<tr><th>{t}</th><td>{h}</td></tr>" for t, h in extra)
+    dati = json.dumps({"tot": v, "cats": [{"c": x["cat"].replace(" ", ""), "imp": x.get("importo"), "r": x["ruolo"]} for x in cats]})
+    sotto = ("Sotto i 150.000 € la SOA non è obbligatoria: bastano i requisiti semplificati dell'art. 28 dell'allegato II.12 "
+             "(lavori analoghi negli ultimi 5 anni, costo del personale, attrezzatura)." if v and v < 150_000 else
+             "Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.")
+    fonte = "dalla tabella delle lavorazioni del disciplinare" if da_doc else "dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti"
+    js = SEMAFORO_JS.replace("__DATI__", dati).replace("__CLASSI__", CLASSI_JS)
+    return f"""<div class="card" id="partecipa"><h2 style="margin-top:0;color:#007aff">Puoi partecipare?</h2>
+<div id="sem" style="display:none;border-radius:16px;padding:14px 16px;margin:6px 0 14px"></div>
+<div id="sem-form" style="margin:4px 0 14px;font-size:14px">Scrivi le tue SOA per vedere subito se puoi partecipare:<br>
+<input id="sem-in" placeholder="es. OG3-III, OS21-I" style="font:inherit;padding:8px 12px;border:1px solid #d2d2d7;border-radius:10px;width:220px;margin:6px 6px 0 0">
+<button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
+<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr>{righe}</table>
+<p class="uff" style="margin-top:8px;font-size:12px">Categorie {fonte}. {sotto}</p>
+{f'<table style="margin-top:10px">{tab_extra}</table>' if tab_extra else ''}
+<script>{js}</script></div>"""
+
+
+def blocco_date(a, it, rq):
+    """Date che contano (con 'aggiungi al calendario') e tempi del cantiere."""
+    e = html.escape
+    v = it.get("valore") or 0
+    righe, ev = [], []
+    so = (rq or {}).get("sopralluogo") or {}
+    if so.get("obbligatorio") and so.get("termine"):
+        righe.append(("Sopralluogo obbligatorio entro", so["termine"]))
+        ev.append(("Sopralluogo obbligatorio", so["termine"]))
+    ch = (rq or {}).get("chiarimenti") or {}
+    d_off, _ = giorni_a(it.get("scadenza") or a.get("scadenza") or "")
+    if ch.get("termine"):
+        righe.append(("Ultimo giorno per i chiarimenti", ch["termine"]))
+        ev.append(("Ultimo giorno chiarimenti", ch["termine"]))
+    elif ch.get("giorni_prima") and d_off:
+        t = d_off - timedelta(days=ch["giorni_prima"])
+        righe.append((f"Chiarimenti ({ch['giorni_prima']} giorni prima della scadenza)", t))
+        ev.append(("Ultimo giorno chiarimenti", t))
+    if d_off:
+        from zoneinfo import ZoneInfo
+        d_off = d_off.astimezone(ZoneInfo("Europe/Rome")).replace(tzinfo=None) if d_off.tzinfo else d_off
+        righe.append(("Scadenza dell'offerta", d_off))
+        ev.append(("Scadenza offerta", d_off))
+    oggi = datetime.now()
+
+    def fmt(d):
+        resto = (d.date() - oggi.date()).days
+        q = "passata" if resto < 0 else ("oggi" if resto == 0 else f"tra {resto} giorni")
+        ora = f" ore {d:%H:%M}" if (d.hour or d.minute) else ""
+        return f'{d:%d/%m/%Y}{ora} <span style="color:{"#c2410c" if 0 <= resto <= 5 else "#86868b"}">· {q}</span>'
+    tab = "".join(f"<tr><th>{e(t)}</th><td>{fmt(d)}</td></tr>" for t, d in sorted(righe, key=lambda x: x[1].replace(tzinfo=None)))
+    tempi = []
+    du = (rq or {}).get("durata")
+    if du:
+        tempi.append(("Durata dei lavori", f'{du["giorni"]} giorni' + (f' · circa {euro(v / du["giorni"])} di lavori al giorno' if v else "")))
+    pe = (rq or {}).get("penale")
+    if pe:
+        tempi.append(("Penale per ritardo", f'{virgola(pe["per_mille"])}‰ dell\'importo al giorno' + (f' · circa {euro(v * pe["per_mille"] / 1000)} per ogni giorno' if v else "")))
+    an = (rq or {}).get("anticipazione")
+    if an:
+        tempi.append(("Anticipazione", "non prevista" if not an["perc"] else
+                      f'{virgola(an["perc"])}% del contratto' + (f' · circa {euro(v * an["perc"] / 100)} all\'avvio dei lavori' if v else "")))
+    tab_t = "".join(f"<tr><th>{e(t)}</th><td>{h}</td></tr>" for t, h in tempi)
+    if not tab and not tab_t:
+        return ""
+    btn = ""
+    if ev:
+        js = (ICS_JS.replace("__EV__", json.dumps([{"t": t, "d": d.strftime("%Y%m%dT%H%M00")} for t, d in ev]))
+              .replace("__TIT__", json.dumps(pulito(a.get("titolo") or it.get("descr") or "Gara")[:80] + " · CIG " + (it.get("cig") or "")))
+              .replace("__NOME__", json.dumps(f"gara-{it.get('cig') or ''}.ics")))
+        btn = ('<button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;'
+               f'padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>{js}</script>')
+    return f"""<div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
+{f'<table>{tab}</table>' if tab else ''}{btn}
+{f'<h2>Il cantiere</h2><table>{tab_t}</table>' if tab_t else ''}
+<p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>"""
+
+
 def url_scheda(it):
     return f"{SITE}g/{it.get('cig')}.html"
 
@@ -1294,9 +1498,11 @@ def pagina_gara(a, it, tipo):
         blocco_partner = ('<div class="card" id="partner"><h2 style="margin-top:0;color:#007aff">Trova partner per le altre categorie</h2>'
                           '<p class="uff">Imprese con attestazione SOA in corso di validità nelle categorie richieste dalla gara oltre alla prevalente, '
                           'vicino all\'ente. Utili per un raggruppamento (RTI) o per l\'avvalimento.</p>' + "".join(sezioni) +
-                          '<p class="f" style="text-align:left;margin-top:12px">Fonte: attestazioni SOA e aggiudicazioni 2023-2025 (ANAC, CC BY-SA 4.0).</p></div>')
+                          f'<p class="f" style="text-align:left;margin-top:12px">Fonte: attestazioni SOA e aggiudicazioni {anni_txt()} (ANAC, CC BY-SA 4.0).</p></div>')
     ac = analisi_computo(it)
     st = storico(a, it)
+    rq = requisiti_gara(it)
+    co = concorrenza(a, it)
     lav = lavorazioni(res, ac, 6)
     blocco_lav = ""
     if lav:
@@ -1360,25 +1566,13 @@ def pagina_gara(a, it, tipo):
             dif = ("da verificare" if r.get("verifica") else f'{"+" if r["diff"] > 0 else ""}{virgola(r["diff"])}%')
             return (f'<td style="text-align:right">{seg}{euro2(r["p_oggi"])}</td>'
                     f'<td style="text-align:right;color:{col}">{dif}</td>')
-        # margine per voce: al ribasso che vince di solito (se lo sappiamo), applicato solo alla parte ribassabile
         mo, si = ac.get("manodopera"), ac.get("sicurezza")
-        q_f = (mo or {}).get("quota", 0.0) / 100
-        rib = (st["med"] / 100) if st else 0.0
-        rib_eff = rib * (1 - q_f)
-        for r in el:
-            if r.get("p_oggi") and r.get("prezzo") and not r.get("verifica"):
-                r["m_voce"] = round((r["prezzo"] * (1 - rib_eff) / (r["p_oggi"] / RICARICO) - 1) * 100)
-        lab_m = f"Margine al {virgola(st['med'])}%" if st else "Margine senza ribasso"
-
-        def _col_m(m):
-            return "#c2410c" if m < 0 else ("#b45309" if m < 8 else "#1f9d55")
 
         righe = "".join(
             f'<tr><td style="color:#86868b">{r["n"]}</td><td>{e(frase(r["descr"])[:140] or "—")}<small>{e(r["cod"])}{" · NP" if r["np"] else ""}</small></td>'
             f'<td style="text-align:right;white-space:nowrap">{virgola(round(r["qta"], 2)) if r["qta"] else ""} {e(r["um"])}</td>'
             f'<td style="text-align:right">{euro2(r["prezzo"]) if r["prezzo"] else ""}</td>{_cella_oggi(r)}'
-            f'<td style="text-align:right"><b>{euro(r["imp"])}</b></td><td style="text-align:right">{virgola(round(r["imp"] / ac["totale"] * 100, 1)) if ac["totale"] else ""}%</td>'
-            f'<td style="text-align:right;color:{_col_m(r["m_voce"]) if r.get("m_voce") is not None else "#86868b"}">{(str(r["m_voce"]) + "%") if r.get("m_voce") is not None else "—"}</td></tr>'
+            f'<td style="text-align:right"><b>{euro(r["imp"])}</b></td><td style="text-align:right">{virgola(round(r["imp"] / ac["totale"] * 100, 1)) if ac["totale"] else ""}%</td></tr>'
             for r in el)
         csv_url = scrivi_csv_computo(it.get("cig"), ac, anno_pz)
 
@@ -1392,28 +1586,26 @@ def pagina_gara(a, it, tipo):
             if si:
                 pezzi.append(f'<b>costi della sicurezza {euro(si["importo"])}</b>, pagati per intero e fuori dal ribasso')
             nota_lav = (f'<h2>Costo del lavoro e sicurezza</h2><p>{"; ".join(pezzi)}.</p>'
-                        f'<p class="uff" style="font-size:12px;margin-top:4px">Fonte: {e((mo or si)["fonte"])}. Il margine in "Quanto ti resta" tiene già conto della manodopera non ribassabile.</p>')
+                        f'<p class="uff" style="font-size:12px;margin-top:4px">Fonte: {e((mo or si)["fonte"])}. Il ribasso limite qui sopra tiene già conto della manodopera non ribassabile.</p>')
 
-        # dove guadagni e dove rischi: voci che pesano almeno il 2% dell'importo
-        pes = [r for r in el if r.get("m_voce") is not None and ac["totale"] and r["imp"] / ac["totale"] >= 0.02]
-        rischio = sorted([r for r in pes if r["m_voce"] < 8], key=lambda r: r["m_voce"])[:4]
-        buone = sorted([r for r in pes if r["m_voce"] >= 15], key=lambda r: -r["imp"])[:3]
+        # voci da guardare: prezzi del progetto contro il prezzario in vigore (fatti, non stime di margine)
+        pes = [r for r in el if r.get("diff") is not None and not r.get("verifica") and ac["totale"] and r["imp"] / ac["totale"] >= 0.02]
+        rischio = sorted([r for r in pes if r["diff"] <= -5], key=lambda r: r["diff"])[:4]
+        buone = sorted([r for r in pes if r["diff"] >= 5], key=lambda r: -r["imp"])[:3]
         np_bassi = [r for r in el if (r["np"] or not r["fonte"]) and r.get("simili") and r["prezzo"]
                     and r["simili"][0]["prezzo"] and r["prezzo"] < 0.85 * r["simili"][0]["prezzo"] and r["simili"][0]["sim"] >= 0.3]
         nota_rischi = ""
         if rischio or buone or np_bassi:
-            li = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}% dell\'importo): margine stimato '
-                         f'<b style="color:{_col_m(r["m_voce"])}">{r["m_voce"]}%</b> · prezzo {euro2(r["prezzo"])} contro {euro2(r["p_oggi"])} di oggi</li>' for r in rischio)
+            li = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}% dell\'importo): pagata '
+                         f'{euro2(r["prezzo"])} contro {euro2(r["p_oggi"])} del prezzario in vigore (<b>{virgola(r["diff"])}%</b>)</li>' for r in rischio)
             li += "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> (nuovo prezzo): {euro2(r["prezzo"])}/{e(r["um"])}, '
-                          f'<b style="color:#c2410c">{round((1 - r["prezzo"] / r["simili"][0]["prezzo"]) * 100)}% sotto</b> la voce più simile del prezzario '
+                          f'<b>{round((1 - r["prezzo"] / r["simili"][0]["prezzo"]) * 100)}% sotto</b> la voce più simile del prezzario '
                           f'({euro2(r["simili"][0]["prezzo"])}): controlla l\'analisi del prezzo</li>' for r in np_bassi[:3])
-            lb = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}%): margine stimato '
-                         f'<b style="color:#1f9d55">{r["m_voce"]}%</b></li>' for r in buone)
-            nota_rischi = ('<h2>Dove guadagni e dove rischi</h2><p class="uff">Margine di ogni lavorazione '
-                           + (f'con il ribasso che vince di solito ({virgola(st["med"])}%)' if st else 'senza ribasso')
-                           + ': prezzo del progetto contro il costo vivo stimato (prezzario di oggi senza spese generali e utile).</p>'
-                           + (f'<p style="margin-top:8px;color:#c2410c"><b>Attenzione</b></p><ul class="att" style="margin:4px 0 0;padding-left:20px">{li}</ul>' if li else "")
-                           + (f'<p style="margin-top:8px;color:#1f9d55"><b>Dove c\'è margine</b></p><ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{lb}</ul>' if lb else ""))
+            lb = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}%): pagata '
+                         f'{virgola(r["diff"])}% sopra il prezzario in vigore</li>' for r in buone)
+            nota_rischi = ('<h2>Voci da guardare</h2><p class="uff">Lavorazioni che pesano almeno il 2% dell\'importo, con il prezzo del progetto confrontato col prezzario in vigore.</p>'
+                           + (f'<p style="margin-top:8px;color:#c2410c"><b>Pagate meno di oggi</b></p><ul class="att" style="margin:4px 0 0;padding-left:20px">{li}</ul>' if li else "")
+                           + (f'<p style="margin-top:8px;color:#1f9d55"><b>Pagate più di oggi</b></p><ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{lb}</ul>' if lb else ""))
 
         # quantità del computo diverse da quelle della relazione
         nota_q = ""
@@ -1429,21 +1621,27 @@ def pagina_gara(a, it, tipo):
 <p style="margin-top:8px">{nota_pz}</p>{nota_agg}{nota_lav}{nota_rischi}{nota_q}{nota_np}
 <details style="margin-top:22px"><summary style="cursor:pointer;font-size:17px;font-weight:650;list-style:none">Voci complete del computo ({len(el)}) <span style="color:#007aff">▸</span></summary>
 <p class="uff" style="margin-top:8px">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è.
-In rosso le voci pagate meno di oggi (margine più stretto), in verde quelle pagate di più.{f' <a href="{csv_url}">Scarica il computo aggiornato (Excel/CSV)</a>' if csv_url else ''}</p>
-<div style="overflow-x:auto"><table class="u"><tr><th>N.</th><th>Lavorazione</th><th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th><th>{lab_m}</th></tr>{righe}</table></div>
+In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href="{csv_url}">Scarica il computo aggiornato (Excel/CSV)</a>' if csv_url else ''}</p>
+<div style="overflow-x:auto"><table class="u"><tr><th>N.</th><th>Lavorazione</th><th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{righe}</table></div>
 </details>
-<p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale. Margini stimati: non sono un consiglio d'offerta.</p></div>"""
+<p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale.</p></div>"""
     blocco_st = ""
     if st:
         dove = {"ente": e(a.get("ente") or "questo ente"), "italia": "in Italia"}.get(st["livello"], e(st["dove"] or ""))
-        righe = "".join(f'<tr><td>{e(x["d"])}</td><td>{e(frase(x["g"]))}</td><td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td>'
+        righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(frase(x.get("g") or ""))}</td><td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td>'
                         f'<td style="text-align:right"><b>{virgola(x["r"])}%</b></td><td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>'
                         for x in (st.get("ultime") or (st.get("ente_poche") or {}).get("ultime") or []))
         tab = (f'<h2>Le ultime gare {st["cat"]} di {e(a.get("ente") or "questo ente")}</h2><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Oggetto</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
         blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
-<div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso mediano di {e(st.get('descr', ''))} (2023-2025). Metà delle gare tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b> · {st['n']} gare{(' · in media ' + str(round(st['off'])) + ' offerte') if st.get('off') else ''}.</p>
+<div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso mediano di {e(st.get('descr', ''))} ({anni_txt()}). Metà delle gare tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b> · {st['n']} gare{(' · in media ' + str(round(st['off'])) + ' offerte') if st.get('off') else ''}.</p>
+{blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}
 {tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
+    if not st and (co or ac or (rq or {}).get("esclusione")):
+        blocco_st = (f'<div class="card"><h2 style="margin-top:0;color:#007aff">Concorrenza e ribasso</h2>{blocco_concorrenza(co, rq)}'
+                     + (pag_resta(None, ac) if ac else "") + '</div>')
+    blocco_req = blocco_partecipa(a, it, rq) if tipo == "bando" or rq else ""
+    blocco_dt = blocco_date(a, it, rq)
     return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(titolo[:90])} · GaraPronta</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
@@ -1476,6 +1674,8 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 {('<p class="uff" style="margin-top:12px;color:#c2410c">Il link indicato dall\'ente non porta alla pagina della gara (o la gara non è ancora visibile sulla piattaforma). Usa l\'avviso ufficiale ANAC e, per i documenti, contatta l\'ente o riprova nei prossimi giorni: noi ricontrolliamo ogni mattina.</p>') if esito_documenti(it).startswith(("nessun file", "bloccata", "link senza")) else ''}
 {('<p class="uff" style="margin-top:12px;color:#c2410c">Procedura a inviti: sulla piattaforma la scheda e i documenti sono visibili solo alle imprese invitate. Se ti interessa, chiedi all\'ente di essere invitato o iscriviti al suo elenco operatori.</p>') if esito_documenti(it).startswith("documenti riservati") else ''}
 </div>
+{blocco_req}
+{blocco_dt}
 {blocco_st}
 {blocco_comp}
 {blocco_partner}
@@ -1626,9 +1826,12 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
 <div style="text-align:center;margin:34px 0 0">
 <table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td style="background:{INK};border-radius:999px"><a href="{SITE}" style="display:inline-block;padding:12px 22px;color:#fff;font-size:14px;font-weight:600;text-decoration:none">Modifica categorie e zona</a></td></tr></table></div>
 <div style="font-size:11px;color:{INK3};margin-top:26px;line-height:1.55;text-align:center">Fonte: Piattaforma di pubblicità legale ANAC (dati CC BY 4.0). Controlla sempre i requisiti sui documenti ufficiali.<br>
-Ribassi: mediana delle gare vinte 2023-2025, dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). È un dato di mercato, non un consiglio d'offerta.<br>
+Ribassi: mediana delle gare vinte {anni_txt()}, dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). È un dato di mercato, non un consiglio d'offerta.<br>
 Ricevi questa email perché ti sei iscritto a GaraPronta · <a href="mailto:garapronta@gmail.com?subject=Disiscrivimi" style="color:{INK3}">Disiscriviti</a> · <a href="{SITE}privacy.html" style="color:{INK3}">Privacy</a></div>
 </td></tr></table></td></tr></table></body></html>"""
+    sp = ",".join(c.replace(" ", "") + (("-" + u["classi"][c]) if (u.get("classi") or {}).get(c) else "") for c in u.get("soa") or [] if c != "ALTRA")
+    if sp:   # le schede mostrano il semaforo "puoi partecipare" con le SOA dell'impresa
+        corpo = re.sub(r'(' + re.escape(SITE) + r'g/[A-Z0-9]+\.html)(?=[#"])', lambda m: m.group(1) + "?soa=" + urllib.parse.quote(sp), corpo)
     return corpo, n
 
 

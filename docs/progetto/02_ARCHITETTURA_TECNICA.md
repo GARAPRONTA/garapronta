@@ -43,7 +43,7 @@
 - **pipeline/garapronta.py:** il cuore. MODE = dati / schede / invio / tutto. Variabili: DATA (gg/mm/aaaa), LIVE=1 per inviare a tutti, DRY=1 per non inviare. Funzioni:
   - profilo dell'impresa: leggi_soa() legge "OG8-III, OS21", regioni_di(), per_iscritto() fa il filtro per impresa;
   - email: email_html(), pagina_gara() per le schede g/CIG.html;
-  - ribassi e margine: storico() per i ribassi su gare simili, resta()/margine()/ribasso_pareggio();
+  - ribassi e margine: storico() per i ribassi su gare simili, resta()/ribasso_limite() (tabella spese generali 10-17%); requisiti_gara() → pipeline/requisiti.py (categorie, sopralluogo, chiarimenti, durata, penale, anticipazione, esclusione automatica, garanzia); concorrenza() (indice conc); blocco_partecipa() con semaforo JS (?soa=); blocco_date() con .ics;
   - computo: analisi_computo(), lavorazioni() e nome_voce();
   - partner ed enti: partner_per(), seguiti(), movimenti_enti(), sezione_enti(), pagina_mappa();
   - nomi: pubblico(), che esclude chi è in rimozioni.txt.

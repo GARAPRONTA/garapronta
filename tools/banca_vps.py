@@ -13,7 +13,7 @@ B = "https://dati.anticorruzione.it/opendata/download/dataset"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"
 D = "/opt/garapronta/anac"
 OUT = "/opt/garapronta/indici"
-ANNI = [2023, 2024, 2025]
+ANNI = [2023, 2024, 2025, 2026]
 os.makedirs(D, exist_ok=True); os.makedirs(OUT, exist_ok=True); os.makedirs(f"{D}/csv", exist_ok=True)
 
 
@@ -235,6 +235,22 @@ for sig, col in LIVELLI:
                               **({"ultime": ult} if sig == "E" else {})}
 ind["simili"] = simili
 print("  chiavi gare simili:", len(simili), flush=True)
+
+# ---- concorrenza: chi vince più spesso e quante offerte arrivano, per ente+categoria e provincia+categoria (ultimi 36 mesi)
+conc = {}
+for sig, col in (("E", "cf"), ("P", "provincia")):
+    q = f"""WITH x AS (SELECT {col} k, cat, coalesce(vincitori, '') v, offerenti, offerte, data_agg FROM esiti2
+                   WHERE {col} IS NOT NULL AND data_agg >= current_date - INTERVAL 36 MONTH),
+         t AS (SELECT k, cat, count(*) n, round(median(coalesce(offerenti, offerte)), 0) off_med,
+                      count(DISTINCT v) FILTER (WHERE v <> '') diversi FROM x GROUP BY 1, 2 HAVING count(*) >= 4),
+         w AS (SELECT k, cat, v, count(*) vinte, row_number() OVER (PARTITION BY k, cat ORDER BY count(*) DESC, max(data_agg) DESC) rn
+               FROM x WHERE v <> '' GROUP BY 1, 2, 3)
+         SELECT t.k, t.cat, t.n, t.off_med, t.diversi, list(struct_pack(v := left(w.v, 70), n := w.vinte) ORDER BY w.rn)
+         FROM t JOIN w USING (k, cat) WHERE w.rn <= 3 AND w.vinte >= 2 GROUP BY ALL"""
+    for k, c, n, off, diversi, top in con.execute(q).fetchall():
+        conc[f"{sig}|{k}|{c}"] = {"n": n, "off": off, "diversi": diversi, "top": top}
+ind["conc"] = conc
+print("  chiavi concorrenza:", len(conc), flush=True)
 
 enti = {}
 for cf, nome, prov in con.execute("SELECT cf, any_value(ente), any_value(provincia) FROM lavori WHERE cf IS NOT NULL GROUP BY cf").fetchall():

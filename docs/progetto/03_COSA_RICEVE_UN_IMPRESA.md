@@ -26,7 +26,7 @@
    - **Cosa si fa:** 3-4 righe sul lavoro vero, cioè problema e luogo esatto, fasi e tecniche, quantità dal computo, condizioni di cantiere e durata;
    - **Lavorazioni principali** raggruppate per tipo, con la percentuale sull'importo. Le scrive il resoconto; se manca, si prendono dalle voci più pesanti del computo;
    - **Ribasso che vince in gare simili:** mediana dello stesso tipo di lavori e fascia d'importo. Si cerca nello stesso ente, poi provincia, regione e Italia, con almeno 6 gare;
-   - **Quanto ti resta:** margine stimato e ribasso di pareggio;
+   - **Fino a che ribasso conviene:** il ribasso che vince di solito e il ribasso limite con spese generali al 10% e al 15% (nessuna cifra di "margine");
    - link **"Leggi la descrizione completa"** alla scheda web.
 3. **Elenchi operatori** aperti.
 4. **Cercano proprio te:** gare dove la categoria dell'impresa è secondaria e quella prevalente non è sua.
@@ -51,7 +51,7 @@
 ## Regole di calcolo
 - I prezzi dei prezzari includono 15% di spese generali e 10% di utile, quindi RICARICO = 1,15 × 1,10 = 1,265.
 - Margine = (1 − ribasso) × (1 + differenza tra prezzi del progetto e prezzario attuale) × 1,265 − 1.
-- Il ribasso di pareggio è circa il 20,9% quando i prezzi del progetto sono quelli del prezzario in vigore. Con la manodopera non ribassabile (quota q): ricavo = (1−q)(1−r)+q; margine = ricavo·(1+diff)·1,265 − 1. Teramo: q 22,7% → pareggio 24,7% invece di 19,1%.
+- Ribasso limite (utile zero) con spese generali sg: ricavo minimo x = (1+sg)/(1,265·(1+diff)); con manodopera non ribassabile q: r = 1 − (x−q)/(1−q). Teramo (q 22,7%, diff −2,3%): 14,2% con sg 10%, 9,0% con sg 15%. ERRORE CORRETTO il 29/11: prima il "margine" era calcolato sui soli costi di cantiere, senza togliere le spese generali (16% mostrato, utile vero circa 1%).
 - Chiave delle gare simili: `{E|P|R|I}|chiave|categoria|fascia|criterio`.
   - Fasce: f1 sotto 150.000 €, f2 sotto 1 milione, f3 sotto 5,382 milioni, f4 sopra.
   - Criterio: prezzo o OEPV.
@@ -71,3 +71,12 @@
 - **Lavorazioni:** chiodature e tiranti 45%, rete e funi 29%, muretto 14%, pulizia e disgaggio 10%, trasporti 2%.
 - **Computo:** 33 voci per 158.964 €, prezzario Abruzzo 2025, prezzi del 3,3% sotto il 2026, prime 3 voci pari al 62%.
 - **Ribasso:** 6 gare OS21 tra 150.000 € e 1 milione della stessa Provincia di Teramo.
+
+## Scheda web dal 29/11 sera (ordine delle sezioni)
+1. Titolo, importo, cosa si fa, lavorazioni principali, pulsanti documenti.
+2. **Puoi partecipare?** Categorie richieste con importo e classifica minima (già con l'aumento di un quinto, all. II.12). Importi per categoria letti dalla tabella del disciplinare SOLO per le categorie dell'avviso ANAC e solo se la somma sta tra 85% e 110% dell'importo; altrimenti solo le categorie ANAC (importo solo se la categoria è una). Prevalente = categoria di importo più alto. Semaforo calcolato nel browser con le SOA dell'impresa (link email con ?soa=OG3-II,...; oppure casella da compilare, ricordata nel browser): verde da solo, giallo con partner o "controlla le scorporabili", rosso senza prevalente. Sotto 150.000 €: SOA non obbligatoria (art. 28 all. II.12). Sopralluogo, subappalto/avvalimento limitati, garanzia provvisoria.
+3. **Date e tempi:** sopralluogo obbligatorio, ultimo giorno chiarimenti, scadenza offerta, pulsante "Aggiungi al calendario" (.ics con promemoria 2 giorni prima); durata, lavori al giorno, penale per ritardo (‰ e € al giorno), anticipazione.
+4. **Quanto si ribassa per vincere** + **Contro chi giochi** (ultimi 36 mesi, stesso ente o provincia e categoria: gare, offerte tipiche, chi vince più spesso; indice "conc" della banca dati) + nota su esclusione automatica + **Fino a che ribasso conviene** (tabella spese generali 10/13/15/17%).
+5. Analisi del computo: niente più margine per voce; "Voci da guardare" = voci ≥2% pagate ≥5% sotto o sopra il prezzario in vigore, NP molto sotto la voce simile.
+6. Partner, In breve, dati.
+Tutto letto con regole sul testo (pipeline/requisiti.py), senza IA: se un dato non si trova non si mostra.
