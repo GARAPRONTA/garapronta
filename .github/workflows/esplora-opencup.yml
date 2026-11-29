@@ -1,0 +1,25 @@
+name: Esplora OpenCUP
+on:
+  push:
+    paths: ['tools/esplora_opencup.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python tools/esplora_opencup.py || true
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s && cp -r docs/diag /tmp/s/
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs && cp -r /tmp/s/diag docs/
+            git add docs/diag; git diff --cached --quiet && exit 0
+            git commit -q -m "Diagnosi OpenCUP" && git push -q origin HEAD:main && exit 0; sleep 7
+          done; exit 1
