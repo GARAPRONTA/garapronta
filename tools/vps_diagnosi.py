@@ -1,21 +1,25 @@
-"""Diagnosi sul server italiano: ricerca Sintel per CIG, cosa mostra la pagina."""
-import sys
+"""Diagnosi sul server italiano: come scarica i documenti la pagina SUAFF del Comune di Roma (codice della pagina e JSON)."""
+import sys, re, json
 sys.path.insert(0, "/opt/garapronta")
 import documenti
-from playwright.sync_api import sync_playwright
-for cig in ['BCEC107BE9', 'BDF0795571', 'BDEB96D651']:
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_context(user_agent=documenti.UA, locale="it-IT").new_page()
-        pg.goto("https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml", wait_until="domcontentloaded", timeout=60000)
-        pg.wait_for_timeout(5000)
-        print("==", cig)
-        print("   select:", pg.eval_on_selector_all("select", "els => els.map(e => [e.id, Array.from(e.options).map(o => o.text).join('/')].join(': '))"))
-        print("   checkbox:", pg.eval_on_selector_all("input[type=checkbox], input[type=radio]", "els => els.map(e => [e.id, e.checked, (e.labels && e.labels[0] ? e.labels[0].innerText : '')].join('|'))")[:30])
-        pg.locator("input[id$=cigCodeArca]").first.fill(cig)
-        pg.get_by_role("button", name="Applica").first.click()
-        pg.wait_for_timeout(8000)
-        t = pg.inner_text("body") or ""
-        i = t.find("Risultat")
-        print("   risultati:", pg.locator("a[href*=auctionDetail]").count(), "|", t[max(0, i - 200): i + 700].replace("\n", " | "))
-        b.close()
+B = "https://www.comune.roma.it/SUAFF-public/"
+st, h, body, _ = documenti._get(B)
+html = body.decode("utf-8", "ignore")
+js = re.findall(r'(?:src|href)="([^"]+\.js)"', html)
+print("js:", js)
+visti, coda = set(), list(js)
+while coda and len(visti) < 60:
+    j = coda.pop(0)
+    if j in visti:
+        continue
+    visti.add(j)
+    st, h, b, _ = documenti._get(B + j)
+    t = b.decode("utf-8", "ignore")
+    # altri pezzi caricati dopo (chunk): nomi tipo 123.abcdef.js
+    for c in re.findall(r'"([0-9a-z\-_.]+\.[0-9a-f]{8,20}\.js)"', t):
+        coda.append(c)
+    for m in re.finditer(r'.{0,200}(idDocumentoDownload|repositorydoc|/download|getDocumento|scaricaDocumento|downloadDoc).{0,250}', t):
+        print("  ", j, "::", m.group(0)[:450].replace("\n", " "))
+print("file js letti:", len(visti))
+st, h, body, _ = documenti._get(B + "suaff-npa-public/trasparenza/61205/repositorydoc?sezione=Pubblicazione&page=0&size=2", headers={"accept": "application/json"})
+print("JSON:", body[:1200].decode("utf-8", "ignore"))
