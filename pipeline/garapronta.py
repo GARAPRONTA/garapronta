@@ -1170,12 +1170,19 @@ def nome_voce(d):
     dove = re.search(r"\bsu\s+(?:parete|pareti|superfici\w*|copertur\w*|solai\w*|muratur\w*)(?:\s+\w+)?", t[:80], re.I)
     for _ in range(2):
         t = _PREFISSO.sub("", t, count=1)
+    luogo = re.match(r"^(su|in|a)\s+(\w+)", t, re.I)
+    if luogo:   # "su scarpate, pareti rocciose ..., di funi di acciaio" -> "funi di acciaio ... su scarpate"
+        ogg = re.search(r"[,)]\s*(?:di|dei|delle|degli|del|della)\s+(?!qualsiasi|personale|grado)([a-zà-ü].{8,})", t[:260], re.I)
+        if ogg:
+            t = ogg.group(1)
+            dove = re.match(r"(?:su|in|a)\s+\w+", luogo.group(0), re.I)
     t = re.split(r"\s[-–]\s|\.\s|;|:|\s\(|,|\s(?:da eseguir\w*|eseguit\w*|realizzat\w*|costituit\w*|parzialmente|in possesso|compres\w*|di qualsiasi|mediante|con\s)", t)[0].strip(" ,.-")
     if len(t.split()) < 2 and dove:
         t += " " + dove.group(0)
     t = re.sub(r"^([A-ZÀ-Ü]{4,})\b", lambda m: m.group(1).capitalize(), t)
     if t.isupper() or sum(c.isupper() for c in t[:30]) > 12:
         t = t.lower()
+    t = re.sub(r"\b[A-ZÀ-Ü]{2,}\b", lambda m: m.group(0) if m.group(0) in ("PVC", "CE", "HDPE", "LED", "UPS", "ETICS", "DN", "PE", "PP", "PEAD", "CLS", "XPS", "EPS") else m.group(0).lower(), t)
     t = re.sub(r"(?<=\s)(kw|pvc|ce|etics|ca|c\.a\.|hdpe|led|ups)\b", lambda m: m.group(1).upper(), t, flags=re.I)
     if len(t) > 60:
         t = t[:58].rsplit(" ", 1)[0] + "…"
@@ -1616,9 +1623,23 @@ def pagina_gara(a, it, tipo):
             nota_q = ('<h2>Quantità da controllare</h2><p class="uff">Voci principali la cui quantità nel computo è molto diversa da quella scritta nella relazione '
                       f'tecnica. Può essere un errore del progetto (a favore o contro): vale la pena verificarlo prima di offrire.</p><ul class="att" style="padding-left:20px">{li}</ul>')
 
+        # le voci con più peso (dove sta l'importo): prime 5 per importo
+        top_v = sorted([r for r in el if r.get("imp")], key=lambda r: -r["imp"])[:5]
+        top_voci = ""
+        if top_v and ac["totale"]:
+            rr = "".join(
+                f'<tr><td><b>{e(nome_voce(r["descr"]) or "—")}</b><small>{e(r["cod"] or "")}{" · NP" if r["np"] else ""}</small></td>'
+                f'<td style="text-align:right;white-space:nowrap">{virgola(round(r["qta"], 1)) if r["qta"] else ""} {e(r["um"])}</td>'
+                f'<td style="text-align:right">{euro2(r["prezzo"]) if r["prezzo"] else ""}</td>{_cella_oggi(r)}'
+                f'<td style="text-align:right"><b>{euro(r["imp"])}</b></td>'
+                f'<td style="text-align:right"><b>{virgola(round(r["imp"] / ac["totale"] * 100, 1))}%</b></td></tr>' for r in top_v)
+            quota = round(sum(r["imp"] for r in top_v) / ac["totale"] * 100)
+            top_voci = (f'<h2>Le voci che pesano di più</h2><p class="uff">Queste {len(top_v)} voci valgono il <b>{quota}%</b> del computo: '
+                        f'è qui che conviene controllare prezzi e quantità.</p><div style="overflow-x:auto"><table class="u"><tr><th>Lavorazione</th>'
+                        f'<th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{rr}</table></div>')
         blocco_comp = f"""<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>
 <div class="imp">{euro(ac['totale'])}</div><p class="uff">{ac['voci']} voci lette dal computo metrico estimativo · le prime 3 lavorazioni valgono il <b>{ac['top3_quota']}%</b> dell'importo.</p>
-<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{nota_lav}{nota_rischi}{nota_q}{nota_np}
+<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{top_voci}{nota_lav}{nota_rischi}{nota_q}{nota_np}
 <details style="margin-top:22px"><summary style="cursor:pointer;font-size:17px;font-weight:650;list-style:none">Voci complete del computo ({len(el)}) <span style="color:#007aff">▸</span></summary>
 <p class="uff" style="margin-top:8px">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è.
 In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href="{csv_url}">Scarica il computo aggiornato (Excel/CSV)</a>' if csv_url else ''}</p>
