@@ -23,22 +23,32 @@ jobs:
           sshpass -e scp -o StrictHostKeyChecking=no tools/arrivo_vps.py root@$H:/opt/garapronta/
           sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 3000 ./venv/bin/python -u arrivo_vps.py"
           sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/cupcig.parquet /tmp/cupcig.parquet
+      - name: Cache dei dati OpenCUP filtrati
+        uses: actions/cache@v4
+        with:
+          path: /tmp/oc/opencup_lavori.parquet*
+          key: opencup-${{ github.run_id }}
+          restore-keys: opencup-
       - name: OpenCUP e storico
         run: |
+          set -o pipefail
           pip install -q duckdb
           df -h / | tail -1
           python -u tools/arrivo_build.py 2>&1 | tee /tmp/arrivo.log
-          mkdir -p docs/diag && tail -80 /tmp/arrivo.log > docs/diag/arrivo.txt
+      - name: Diagnosi
+        if: always()
+        run: mkdir -p docs/diag && tail -120 /tmp/arrivo.log > docs/diag/arrivo.txt || true
       - name: Pagine dei lavori in arrivo
         run: MODE=arrivo python pipeline/garapronta.py | tail -5 || true
       - name: Salva
+        if: always()
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          mkdir -p /tmp/s/g && cp -r indici /tmp/s/ && cp -r docs/diag /tmp/s/ && (cp -r g/arrivo /tmp/s/g/ 2>/dev/null || true)
+          mkdir -p /tmp/s/g; cp -r indici /tmp/s/; cp -r docs/diag /tmp/s/; cp -r g/arrivo /tmp/s/g/ 2>/dev/null; true
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
-            mkdir -p indici docs g && cp -r /tmp/s/indici/arrivo /tmp/s/indici/arrivo_storico.json /tmp/s/indici/arrivo_visti.json.gz indici/ \
-              && cp -r /tmp/s/diag docs/ && (cp -r /tmp/s/g/arrivo g/ 2>/dev/null || true)
+            mkdir -p indici docs g; cp -r /tmp/s/indici/arrivo /tmp/s/indici/arrivo_storico.json /tmp/s/indici/arrivo_visti.json.gz indici/ 2>/dev/null
+            cp -r /tmp/s/diag docs/; cp -r /tmp/s/g/arrivo g/ 2>/dev/null
             git add indici/arrivo indici/arrivo_storico.json indici/arrivo_visti.json.gz docs/diag g/arrivo 2>/dev/null
             git diff --cached --quiet && exit 0
             git commit -q -m "Lavori in arrivo $(date -u +%F)" && git push -q origin HEAD:main && exit 0; sleep 9

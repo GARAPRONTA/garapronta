@@ -152,6 +152,7 @@ def estrai(a):
                 aggi.append({"nome": s.get("denominazione"), "cf": s.get("codice_fiscale")})
         items.append({
             "cig": it.get("cig"),
+            "cup": [c for c in re.findall(r"\b[A-Z]\d{2}[A-Z0-9]{12}\b", json.dumps(it.get("cup") or trova(it, "cup") or ""))],
             "natura": it.get("natura_principale"),
             "descr": pulisci(it.get("descrizione"))[:1200],
             "cpv": trova(it.get("cpv"), "codice") if isinstance(it.get("cpv"), (list, dict)) else it.get("cpv"),
@@ -959,6 +960,7 @@ def scheda(a, it, soa, tipo):
             if nomi:
                 badge += (f'<div style="font-size:12px;color:{INK2};margin-top:8px;line-height:1.5">🤝 Partner possibili in zona · '
                           + " · ".join(nomi) + f' <a href="{html.escape(url_scheda(it))}#partner" style="color:{BLU};text-decoration:none;font-weight:600">tutti ›</a></div>')
+    badge += badge_arrivo(it)
     rib = ""
     ac = analisi_computo(it)
     if ac:
@@ -1449,6 +1451,26 @@ def blocco_date(a, it, rq):
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>"""
 
 
+def _arrivo():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import arrivo
+    return arrivo
+
+
+def badge_arrivo(it, email=True):
+    """La gara era tra i lavori in arrivo segnalati da GaraPronta?"""
+    try:
+        m = _arrivo().segnalato(it.get("cup"))
+    except Exception:
+        return ""
+    if not m:
+        return ""
+    t = f"Era tra i lavori in arrivo da {_arrivo().mese_it(m)}"
+    if email:
+        return f'<div style="font-size:12px;color:#1f7a45;margin-top:8px">🔭 {t}: l\'ente lo aveva già finanziato.</div>'
+    return f'<p style="margin:8px 0 0;color:#1f7a45;font-size:14px">🔭 {t}: l\'ente lo aveva già finanziato.</p>'
+
+
 def url_scheda(it):
     return f"{SITE}g/{it.get('cig')}.html"
 
@@ -1683,7 +1705,7 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 <header><a href="{SITE}">● GaraPronta</a></header>
 <div class="card">
 <div class="ente">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
-<h1>{e(titolo)}</h1>
+<h1>{e(titolo)}</h1>{badge_arrivo(it, False)}
 <div class="imp">{euro(it.get("valore"))}</div>
 <span class="pill b">{"Indagine di mercato · candidati per essere invitato" if tipo == "indagine" else "Gara aperta"}</span><span class="pill">{e(" · ".join(it.get("cat") or []) or "categoria n.d.")}</span><span class="pill">Scadenza {e(scad)}</span>
 {f'<h2>Cosa si fa</h2><p>{e(res["lavori"])}</p>' if res.get("lavori") else ""}
@@ -1829,6 +1851,11 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
             esiti[:8], True, "Importo di aggiudicazione e ribasso rispetto alla base d'asta, dai dati ANAC."))
     if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("MAPPA") == "1":
         blocchi.append(sezione_enti(u))
+    if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("ARRIVO") == "1":
+        try:
+            blocchi.append(_arrivo().blocco_email(u, INK, INK2, INK3, BLU))
+        except Exception as ex:
+            print("  lavori in arrivo non inseriti:", ex)
     blocchi.append(riepilogo_diretti(diretti, u))
     top = PER_ISCRITTO_EXTRA.get("diretti_top") or []
     if top:
@@ -1876,6 +1903,9 @@ def main():
     giorno = os.environ.get("DATA") or giorno_default()
     modo = os.environ.get("MODE", "tutto")
     print(f"== Giorno {giorno} · modo {modo}")
+    if modo == "arrivo":
+        print(f"Pagine dei lavori in arrivo: {_arrivo().scrivi_pagine()}")
+        return
     dd = datetime.strptime(giorno, "%d/%m/%Y")
     if modo in ("invio", "schede") and os.path.exists(f"data/{dd:%Y/%m/%d}.json.gz"):
         avvisi = json.load(gzip.open(f"data/{dd:%Y/%m/%d}.json.gz", "rt"))

@@ -53,28 +53,46 @@ COLS = """CUP, DESCRIZIONE_SINTETICA_CUP, DESCRIZIONE_INTERVENTO, STRUTTURA_INFR
 COSTO_PROGETTO, FINANZIAMENTO_PROGETTO, REGIONE, SIGLA_PROVINCIA, PROVINCIA, COMUNE, SOGGETTO_TITOLARE,
 PIVA_CODFISCALE_SOG_TITOLARE, SOTTOCATEGORIA_SOGGETTO, TIPOLOGIA_INTERVENTO, SETTORE_INTERVENTO, SOTTOSETTORE_INTERVENTO,
 CATEGORIA_INTERVENTO, DATA_GENERAZIONE_CUP, CUP_MASTER, COPERTURA_FINANZIARIA, TIPOLOGIA_CUP, DATA_CHIUSURA_REVOCA"""
-con.execute(f"CREATE OR REPLACE TABLE oc AS SELECT {COLS} FROM (SELECT NULL::VARCHAR {COLS.replace(',', ', NULL::VARCHAR')}) WHERE false")
+PQ = f"{W}/opencup_lavori.parquet"     # in cache tra un'esecuzione e l'altra (stesso aggiornamento OpenCUP)
 aggiornato = None
-for ar in AREE:
+pagine = {}
+for ar in ([] if os.environ.get("OFFLINE") else AREE):
     pag = f"https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-{ar}"
     t = get(pag)
-    m = re.search(r"Dati aggiornati al:?\s*</?[^>]*>?\s*([\d-]{10})", t) or re.search(r"aggiornati al:?[^\d]{0,80}([\d]{4}-[\d]{2}-[\d]{2})", t)
+    txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", " ", t, flags=re.S)))
+    m = re.search(r"Dati aggiornati al:?\s*([\d-]{10})", txt)
     aggiornato = aggiornato or (m.group(1) if m else None)
-    zu = [l for l in re.findall(r'''href=["']([^"']+\.zip[^"']*)["']''', t) if "Csv" in l][0]
-    zu = urllib.parse.urljoin(pag, zu.replace("&amp;", "&")) if not zu.startswith("http") else zu
-    zp = f"{W}/{ar}.zip"
-    log("scarico", ar, zu)
-    scarica(zu, zp)
-    z = zipfile.ZipFile(zp)
-    for n in sorted(x for x in z.namelist() if x.lower().endswith(".csv")):
-        z.extract(n, W)
-        f = f"{W}/{n}"
-        con.execute(f"""INSERT INTO oc SELECT {COLS} FROM read_csv('{f}', delim=';', header=true, all_varchar=true,
-                        ignore_errors=true, quote='"', strict_mode=false)
-                        WHERE CODICE_NATURA_INTERVENTO = '03' AND right(DATA_GENERAZIONE_CUP, 4) >= '2022'""")
-        os.remove(f)
-        log("  ", n, con.execute("SELECT count(*) FROM oc").fetchone())
-    os.remove(zp)
+    pagine[ar] = t
+if os.environ.get("OFFLINE"):
+    aggiornato = open(PQ + ".data").read().strip()
+log("OpenCUP aggiornato al", aggiornato)
+if os.path.exists(PQ) and open(PQ + ".data").read().strip() == str(aggiornato):
+    log("uso i dati OpenCUP già filtrati in cache")
+else:
+    con.execute(f"CREATE OR REPLACE TABLE oc AS SELECT {COLS} FROM (SELECT NULL::VARCHAR {COLS.replace(',', ', NULL::VARCHAR')}) WHERE false")
+    for ar in AREE:
+        t = pagine[ar]
+        zu = [l for l in re.findall(r'''href=["']([^"']+\.zip[^"']*)["']''', t) if "Csv" in l][0]
+        zu = urllib.parse.urljoin(f"https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-{ar}", zu.replace("&amp;", "&"))
+        zp = f"{W}/{ar}.zip"
+        log("scarico", ar, zu)
+        scarica(zu, zp)
+        z = zipfile.ZipFile(zp)
+        for n in sorted(x for x in z.namelist() if x.lower().endswith(".csv")):
+            z.extract(n, W)
+            f = f"{W}/{n}"
+            have = {d[0] for d in con.execute(f"SELECT * FROM read_csv('{f}', delim=';', header=true, all_varchar=true, ignore_errors=true, quote='\"', strict_mode=false) LIMIT 0").description}
+            sel = ", ".join(c.strip() if c.strip() in have else f"NULL AS {c.strip()}" for c in COLS.split(","))
+            con.execute(f"""INSERT INTO oc SELECT {sel} FROM read_csv('{f}', delim=';', header=true, all_varchar=true,
+                            ignore_errors=true, quote='"', strict_mode=false)
+                            WHERE CODICE_NATURA_INTERVENTO = '03' AND right(DATA_GENERAZIONE_CUP, 4) >= '2022'""")
+            os.remove(f)
+            log("  ", n, con.execute("SELECT count(*) FROM oc").fetchone())
+        os.remove(zp)
+    con.execute(f"COPY oc TO '{PQ}' (FORMAT parquet, COMPRESSION zstd)")
+    open(PQ + ".data", "w").write(str(aggiornato))
+    log("parquet", os.path.getsize(PQ))
+con.execute(f"CREATE OR REPLACE VIEW ocv AS SELECT * FROM '{PQ}'")
 
 # una riga per CUP (i file per area ripetono il CUP per ogni comune)
 con.execute("""
@@ -87,7 +105,7 @@ SELECT CUP cup,
        any_value(TIPOLOGIA_INTERVENTO) tipologia, any_value(SETTORE_INTERVENTO) settore, any_value(SOTTOSETTORE_INTERVENTO) sottosettore,
        any_value(CATEGORIA_INTERVENTO) categoria, any_value(COPERTURA_FINANZIARIA) copertura, any_value(CUP_MASTER) master,
        min(TRY_STRPTIME(DATA_GENERAZIONE_CUP, '%d-%b-%Y'))::DATE gen, count(DISTINCT REGIONE) n_reg
-FROM oc GROUP BY CUP""")
+FROM ocv GROUP BY CUP""")
 log("cup lavori dal 2022:", con.execute("SELECT count(*), min(gen), max(gen) FROM cup").fetchone())
 con.execute("CREATE OR REPLACE TABLE cc AS SELECT * FROM '/tmp/cupcig.parquet'")
 fine_cig = con.execute("SELECT max(lav_data) FROM cc").fetchone()[0]
@@ -95,7 +113,7 @@ log("CIG fino al", fine_cig)
 con.execute("""
 CREATE OR REPLACE TABLE u AS
 SELECT c.*, cc.lav_data, cc.lav_n, cc.lav_imp, cc.lav_proc, cc.lav_cig, cc.prog_data, cc.prog_n,
-       CASE WHEN costo < 150000 THEN 'A' WHEN costo < 1000000 THEN 'B' WHEN costo < 5382000 THEN 'C' ELSE 'D' END fascia,
+       CASE WHEN costo < 150000 THEN 'A' WHEN costo < 1000000 THEN 'B' WHEN costo < 5404000 THEN 'C' ELSE 'D' END fascia,
        CASE WHEN tipo_ente ILIKE '%COMUNAL%' THEN 'comune' WHEN tipo_ente ILIKE '%PROVINC%' OR tipo_ente ILIKE '%METROPOLIT%' THEN 'provincia'
             WHEN tipo_ente ILIKE '%REGIONAL%' THEN 'regione' ELSE 'altro' END tente
 FROM cup c LEFT JOIN cc USING (cup)""")
@@ -115,7 +133,7 @@ def tasso(where, mesi):
 storico = {"fonte": "OpenCUP (CC-BY) + ANAC CIG-CUP e CIG 2023-2026 (CC BY-SA 4.0)", "opencup_al": aggiornato,
            "cig_fino_al": str(FINE), "generato": str(OGGI), "gruppi": {}}
 gruppi = {"tutti": "true"}
-for f_, d in (("B", "150 mila-1 milione"), ("C", "1-5,4 milioni"), ("D", "oltre 5,4 milioni")):
+for f_, d in (("B", "150 mila-1 milione"), ("C", "1-5,4 milioni"), ("D", "sopra la soglia UE (5,4 milioni)")):
     gruppi[f"fascia {d}"] = f"fascia = '{f_}'"
 for t_ in ("comune", "provincia", "regione", "altro"):
     gruppi[f"ente {t_}"] = f"tente = '{t_}'"
@@ -144,6 +162,18 @@ for fascia in ("B", "C", "D", "*"):
         haz[f"{fascia}|{a}"] = {"n": n, "p": round(k / n * 100) if n >= 80 else None}
 storico["prob12_per_eta"] = haz
 log("probabilità per età", haz)
+esempio = con.execute("SELECT cup FROM u WHERE stato = 'ATTIVO' AND costo > 1000000 LIMIT 1").fetchone()[0]
+storico["url_progetto"] = None
+modelli = () if os.environ.get("OFFLINE") else ("https://www.opencup.gov.it/portale/progetto/-/cup/{cup}", "https://opencup.gov.it/portale/progetto/-/cup/{cup}",
+                "https://www.opencup.gov.it/portale/web/opencup/home/progetto/-/cup/{cup}")
+for modello in modelli:
+    try:
+        if esempio in get(modello.format(cup=esempio)):
+            storico["url_progetto"] = modello
+            break
+    except Exception as ex:
+        log("url progetto no", modello, ex)
+log("url scheda progetto:", storico["url_progetto"])
 json.dump(storico, open("indici/arrivo_storico.json", "w"), ensure_ascii=False, indent=1)
 
 
