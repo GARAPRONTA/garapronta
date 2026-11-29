@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 29/11/2026 17:24 · 23 giorni · 635 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 29/11/2026 18:06 · 24 giorni · 635 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 434 su 635 (68%)**
 - Sulle gare con documenti pubblici (escluse 26 a inviti): **71%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 29/11/2026 17:24 · 23 giorni · 635 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 434 |
-| nessun file trovato | 101 |
+| nessun file trovato | 102 |
 | bloccata | 56 |
 | documenti riservati agli invitati | 26 |
-| sito non raggiungibile ora | 8 |
+| sito non raggiungibile ora | 7 |
 | sito con certificato non valido | 3 |
 | troppo lenta | 3 |
 | file senza testo | 2 |
@@ -25,9 +25,9 @@ Ultimo aggiornamento: 29/11/2026 17:24 · 23 giorni · 635 gare di lavori (bandi
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 54 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 52 |
-| da sistemare (lettore o sito) | 49 |
+| da sistemare (lettore o sito) | 50 |
 | gara a inviti (documenti solo agli invitati) | 26 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 11 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 10 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
@@ -102,7 +102,7 @@ Ultimo aggiornamento: 29/11/2026 17:24 · 23 giorni · 635 gare di lavori (bandi
 | 2026/11/24 | BDEEFFFEB7 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8240 |
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
-| 2026/11/24 | BDED597433 | www.halleyweb.com | sito non raggiungibile ora (riprovo) | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
+| 2026/11/24 | BDED597433 | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
 | 2026/11/24 | BDECEB0207 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
