@@ -7,6 +7,16 @@ if not os.path.exists(src):
 d = json.load(gzip.open(src, "rt"))
 shutil.rmtree("g/imp", ignore_errors=True)
 os.makedirs("g/imp", exist_ok=True)
+import sys
+sys.path.insert(0, "pipeline")
+import garapronta as g
+sistemate = 0
+for cf, x in d["imprese"].items():     # regione dalla provincia della sede (i dati CIG a volte dicono "CENTRALE")
+    r = g._COMUNI.get(g._norm(x.get("prov") or ""))
+    if r and (not x.get("reg") or "CENTRAL" in (x.get("reg") or "").upper() or x["reg"].upper() != r.upper()):
+        x["reg"] = r
+        sistemate += 1
+print("regioni sistemate dalla provincia:", sistemate)
 gruppi = {}
 for cf, x in d["imprese"].items():
     gruppi.setdefault(cf[:3], {})[cf] = x
