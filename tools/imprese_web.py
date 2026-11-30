@@ -22,8 +22,8 @@ print("regioni sistemate dalla provincia:", sistemate)
 #      I file ANAC delle aggiudicazioni arrivano solo fino a fine 2025: qui si aggiungono i contratti dopo, senza doppioni (stesso CIG).
 import glob, re
 # stesse regole del server (tools/banca_vps.py): ordini dentro accordi quadro, importi plausibili, doppioni, date
-AQ = re.compile(r"ACCORDO\s+QUADRO|\bA\.?\s?Q\.?\b", re.I)
-ORD = re.compile(r"\b(ODL|ODA|ORDINE DI LAVORO|ORDINATIVO)\b|CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)", re.I)
+AQ = re.compile(r"ACCORDO\s+QUADRO|A\.\s?Q\.|\bAQ\b", re.I)
+ORD = re.compile(r"\b(ODL|ODA|ORDINATIVO)\b|\bORDINE\s+(DI\s+LAVOR|ATTUATIV|APPLICATIV)|ATTUATIVO\s+SU\s+CQ|\bAPPLICATIVO\s+N|CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)", re.I)
 LEGATO = re.compile(r"APPLICATIV|ATTUATIV|ADESIONE|IN EMISSIONE|\bSU\s+(L.)?A\.?\s?Q|DERIVAT|SPECIFIC|\bC\.?\s?A\.?\s*N|INCARICO", re.I)
 EUR = {"I": 258e3, "II": 516e3, "III": 1033e3, "IIIBIS": 1.5e6, "IV": 2582e3, "IVBIS": 3.5e6, "V": 5165e3, "VI": 10329e3, "VII": 15494e3, "VIII": 1e12}
 def cap(x):

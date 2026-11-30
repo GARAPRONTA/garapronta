@@ -242,11 +242,11 @@ try:
                    CASE WHEN a.imp_agg > 0 AND (coalesce(l.importo, 0) <= 0 OR a.imp_agg <= l.importo * 1.5) THEN a.imp_agg
                         WHEN l.importo > 0 THEN l.importo END val0,
                    (coalesce(trim(l.aq), '') NOT IN ('', 'NULL', 'null')
-                    OR regexp_matches(l.oggetto, '\b(ODL|ODA|ORDINE DI LAVORO|ORDINATIVO)\b', 'i')
-                    OR (regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|\bA\.?\s?Q\.?\b', 'i')
+                    OR regexp_matches(l.oggetto, '\b(ODL|ODA|ORDINATIVO)\b|\bORDINE\s+(DI\s+LAVOR|ATTUATIV|APPLICATIV)|ATTUATIVO\s+SU\s+CQ|\bAPPLICATIVO\s+N', 'i')
+                    OR (regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|A\.\s?Q\.|\bAQ\b', 'i')
                         AND regexp_matches(l.oggetto, 'APPLICATIV|ATTUATIV|ADESIONE|IN EMISSIONE|\bSU\s+(L.)?A\.?\s?Q|DERIVAT|SPECIFIC|\bC\.?\s?A\.?\s*N|INCARICO', 'i'))
                     OR regexp_matches(l.oggetto, 'CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)', 'i')) app,
-                   (l.modalita ILIKE '%ACCORDO QUADRO%' OR regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|\bA\.?\s?Q\.?\b', 'i')) aq0,
+                   (l.modalita ILIKE '%ACCORDO QUADRO%' OR regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|A\.\s?Q\.|\bAQ\b', 'i')) aq0,
                    cap.cap
             FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN k ON k.id = a.id JOIN cap ON cap.cf_imp = v.cf_imp),
       x2 AS (SELECT *, aq0 AND NOT app aq,
