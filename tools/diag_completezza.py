@@ -1,5 +1,7 @@
 """Confronto: quanti avvisi dichiara oggi l'API ANAC per ogni giorno, contro quanti ne abbiamo salvati."""
-import gzip, json, os, urllib.request
+import gzip, json, os, sys, urllib.request
+sys.path.insert(0, "pipeline")
+import garapronta as gp   # stessa chiamata della pipeline
 from datetime import date, timedelta
 API = "https://pubblicitalegale.anticorruzione.it/api/v0/avvisi"
 out = []
@@ -7,8 +9,7 @@ for n in range(1, 22):
     d = date.today() - timedelta(days=n)
     g = d.strftime("%d/%m/%Y")
     try:
-        with urllib.request.urlopen(f"{API}?dataPubblicazioneStart={g}&dataPubblicazioneEnd={g}&page=0&size=1", timeout=60) as r:
-            j = json.load(r)
+        j = gp.http_json(f"{API}?dataPubblicazioneStart={g}&dataPubblicazioneEnd={g}&page=0&size=1")
         api = j.get("totalElements")
     except Exception as ex:
         api = f"errore {ex}"
