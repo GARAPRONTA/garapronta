@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T16:35:37.125572+00:00",
+ "aggiornato": "2026-11-30T16:36:57.736978+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -277,7 +277,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -383,7 +383,8 @@
    "documenti": "ok",
    "tipi": [
     "altro",
-    "capitolato"
+    "capitolato",
+    "modulistica"
    ],
    "computo": false,
    "cosa_si_fa": false,
@@ -422,8 +423,13 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
-   "tipi": [],
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "avviso",
+    "capitolato",
+    "modulistica"
+   ],
    "computo": false,
    "cosa_si_fa": false,
    "scheda": false,
@@ -532,9 +538,16 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "capitolato",
+    "computo",
+    "elenco_prezzi",
+    "lettera_invito",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": false,
    "parziale": false
@@ -585,9 +598,16 @@
    ],
    "documenti": "ok",
    "tipi": [
-    "avviso"
+    "altro",
+    "avviso",
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
    "parziale": false
@@ -600,7 +620,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -615,9 +635,18 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": false,
    "parziale": false
@@ -782,7 +811,8 @@
    "documenti": "ok",
    "tipi": [
     "altro",
-    "disciplinare"
+    "disciplinare",
+    "modulistica"
    ],
    "computo": false,
    "cosa_si_fa": true,
