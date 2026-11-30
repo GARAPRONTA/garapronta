@@ -1,0 +1,25 @@
+name: Diagnosi fonti partita IVA
+on:
+  push:
+    paths: ['tools/diag_fonti_piva.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p docs/diag && python3 tools/diag_fonti_piva.py
+      - env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass >/dev/null
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "for d in partecipanti partecipanti-gare operatori-economici; do echo \$d; curl -sI -A 'Mozilla/5.0' https://dati.anticorruzione.it/opendata/download/dataset/\$d/filesystem/\${d}_csv.zip | head -3; done; ls /opt/garapronta/anac | head -40" >> docs/diag/fonti_piva.txt 2>&1 || true
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          cp docs/diag/fonti_piva.txt /tmp/f.txt
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag && cp /tmp/f.txt docs/diag/fonti_piva.txt
+            git add docs/diag; git diff --cached --quiet && exit 0
+            git commit -q -m "Diagnosi fonti partita IVA" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
