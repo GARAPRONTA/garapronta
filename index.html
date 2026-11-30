@@ -804,7 +804,7 @@ f.addEventListener('submit',async e=>{
   const shard=await js('g/imp/'+p.slice(0,3)+'.json');
   let x=shard&&shard.imprese&&shard.imprese[p];
   if(!x){const an=await js('g/anag/'+p.slice(0,3)+'.json');const a=an&&an[p];   // anagrafe: chi ha partecipato a gare o ha avuto una SOA
-    x=a?{nome:a[0],reg:a[1],soa:[],part:{tutte:a[2],lav:a[3]}}:{nome:null,soa:[],reg:null,ignota:true}}
+    x=a?{nome:a[0],reg:a[1],soa:[],part:{tutte:a[2],lav:a[3]},cat_v:(a[4]||[]).map(c=>[c,1])}:{nome:null,soa:[],reg:null,ignota:true}}
   sec.style.display='block';err.textContent=MSG;
   const conSoa=x.soa&&x.soa.length>0;
   // categorie: dalla SOA; senza SOA le sceglie l'impresa (partiamo da quelle dei lavori che ha già avuto)

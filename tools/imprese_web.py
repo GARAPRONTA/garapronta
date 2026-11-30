@@ -134,11 +134,13 @@ if os.path.exists("indici/anagrafe.json.gz"):
     shutil.rmtree("g/anag", ignore_errors=True)
     os.makedirs("g/anag", exist_ok=True)
     gr = {}
-    for cf, (nome, prov, n_tutte, n_lav) in an.items():
+    for cf, r_ in an.items():
+        nome, prov, n_tutte, n_lav = r_[:4]
+        cats = r_[4] if len(r_) > 4 else []
         if cf in d["imprese"] or not nome:
             continue
         reg = g._COMUNI.get(g._norm(prov or "")) if prov else None
-        gr.setdefault(cf[:3], {})[cf] = [nome, reg, n_tutte, n_lav]
+        gr.setdefault(cf[:3], {})[cf] = [nome, reg, n_tutte, n_lav] + ([cats] if cats else [])
     for k, v in gr.items():
         json.dump(v, open(f"g/anag/{k}.json", "w"), ensure_ascii=False, separators=(",", ":"))
     print("anagrafe per il sito:", sum(len(v) for v in gr.values()), "società in", len(gr), "file")

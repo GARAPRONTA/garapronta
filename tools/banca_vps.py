@@ -341,15 +341,20 @@ try:
         SELECT p.codice_fiscale cf, upper(trim(l.provincia)) prov, count(*) k
         FROM read_csv('{part}', {OPZ}) p JOIN lavori l ON l.cig = p.cig
         WHERE regexp_full_match(p.codice_fiscale, '[0-9]{{11}}') AND l.provincia IS NOT NULL GROUP BY 1, 2) GROUP BY 1""").fetchall())
+    cat_part = {}
+    for cf, cats in con.execute(f"""SELECT cf, list(cat ORDER BY k DESC)[1:3] FROM (
+        SELECT p.codice_fiscale cf, c.cat, count(*) k FROM read_csv('{part}', {OPZ}) p JOIN cat c ON c.cig = p.cig
+        WHERE regexp_full_match(p.codice_fiscale, '[0-9]{{11}}') GROUP BY 1, 2) GROUP BY 1""").fetchall():
+        cat_part[cf] = [c for c in cats if c]
     OPZ2b = "delim=';', header=true, all_varchar=true, ignore_errors=true"
     soa_tutte = {cf: (nome, prov, stato) for cf, nome, prov, stato in con.execute(f"""
         SELECT ATA_impresa_codiceFiscale, any_value(ATA_impresa_denominazione), any_value(ATA_provincia_nome),
                max(ATA_attestato_stato) FROM read_csv('{att}', {OPZ2b}) WHERE regexp_full_match(ATA_impresa_codiceFiscale, '[0-9]{{11}}') GROUP BY 1""").fetchall()}
     anag = {}
     for cf, nome, n_tutte, n_lav in con.execute("SELECT cf, nome, n_tutte, n_lav FROM part").fetchall():
-        anag[cf] = [re.sub(r"\s+", " ", nome or "").strip()[:80], prov_lav.get(cf), n_tutte, n_lav]
+        anag[cf] = [re.sub(r"\s+", " ", nome or "").strip()[:80], prov_lav.get(cf), n_tutte, n_lav, cat_part.get(cf) or []]
     for cf, (nome, prov, stato) in soa_tutte.items():
-        x = anag.setdefault(cf, [re.sub(r"\s+", " ", nome or "").strip()[:80], None, 0, 0])
+        x = anag.setdefault(cf, [re.sub(r"\s+", " ", nome or "").strip()[:80], None, 0, 0, []])
         x[1] = prov or x[1]
     with gzip.open(f"{OUT}/anagrafe.json.gz", "wt", encoding="utf-8") as f:
         json.dump({"generato": str(date.today()), "fonte": "ANAC partecipanti e attestazioni SOA (CC BY-SA 4.0)", "imprese": anag}, f,
