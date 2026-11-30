@@ -965,7 +965,7 @@ def scheda(a, it, soa, tipo):
     ac = analisi_computo(it)
     if ac:
         pz = ac["prezzari"][0] if ac["prezzari"] else None
-        bits = [f"{ac['top3_quota']}% dell'importo in 3 lavorazioni"]
+        bits = [f"{ac['top3_quota']}% dell'importo in 3 lavorazioni"] if not ac.get("solo_sicurezza") else ["solo il computo della sicurezza è leggibile"]
         if ac["np_quota"] >= 15:
             bits.append(f"{ac['np_quota']}% in nuovi prezzi")
         if pz and pz["anno"] < 2026:
@@ -1155,13 +1155,18 @@ def analisi_computo(it, giorno=None):
         except Exception:
             return None
         migliore, testo_m = None, ""
-        for d in docs:
-            if d.get("tipo") == "computo" or re.search(r"comput|metrico", d.get("nome", ""), re.I):
-                if re.search(r"sicurezza|oneri|PSC|manodopera", d.get("nome", "").split("/")[-1], re.I):
-                    continue          # il computo della sicurezza non è il computo dei lavori
-                a = analisi(d.get("testo") or "")
-                if a and (not migliore or a["voci"] > migliore["voci"]):
-                    migliore, testo_m = a, d.get("testo") or ""
+        for solo_sic in (False, True):   # prima il computo dei lavori; se non è leggibile, quello della sicurezza (dichiarato tale)
+            for d in docs:
+                if d.get("tipo") == "computo" or re.search(r"comput|metrico", d.get("nome", ""), re.I):
+                    e_sic = bool(re.search(r"sicurezza|oneri|PSC|manodopera", d.get("nome", "").split("/")[-1], re.I))
+                    if e_sic != solo_sic:
+                        continue
+                    a = analisi(d.get("testo") or "")
+                    if a and (not migliore or a["voci"] > migliore["voci"]):
+                        migliore, testo_m = a, d.get("testo") or ""
+                        migliore["solo_sicurezza"] = solo_sic
+            if migliore:
+                break
         if migliore:
             try:
                 altri = json.load(gzip.open(f.replace("computo.json.gz", "testi.json.gz"), "rt"))
@@ -1184,7 +1189,7 @@ _COERENZA = {}
 def coerenza_gara(it, ac, rq=None):
     """Controllo computo/progetto (pipeline/coerenza.py), una volta per gara."""
     cig = it.get("cig")
-    if not ac or not ac.get("_voci"):
+    if not ac or not ac.get("_voci") or ac.get("solo_sicurezza"):
         return None
     if cig not in _COERENZA:
         from coerenza import controlla, verifica_fase2
@@ -1718,7 +1723,9 @@ def pagina_gara(a, it, tipo):
                         f'è qui che conviene controllare prezzi e quantità.</p><div style="overflow-x:auto"><table class="u"><tr><th>Lavorazione</th>'
                         f'<th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{rr}</table></div>')
         blocco_comp = f"""<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>
-<div class="imp">{euro(ac['totale'])}</div><p class="uff">{ac['voci']} voci lette dal computo metrico estimativo · le prime 3 lavorazioni valgono il <b>{ac['top3_quota']}%</b> dell'importo.</p>
+{('<p style="color:#c2410c;font-size:14px;margin:0 0 10px"><b>Attenzione:</b> il computo dei lavori pubblicato non è leggibile in automatico '
+  '(o non è tra i documenti scaricati). Qui sotto c\'è il <b>computo dei costi della sicurezza</b>, non quello dei lavori.</p>') if ac.get('solo_sicurezza') else ''}
+<div class="imp">{euro(ac['totale'])}</div><p class="uff">{ac['voci']} voci lette dal computo {'dei costi della sicurezza' if ac.get('solo_sicurezza') else 'metrico estimativo'} · le prime 3 lavorazioni valgono il <b>{ac['top3_quota']}%</b> dell'importo.</p>
 <p style="margin-top:8px">{nota_pz}</p>{nota_agg}{top_voci}{nota_lav}{nota_rischi}{nota_np}
 <details style="margin-top:22px"><summary style="cursor:pointer;font-size:17px;font-weight:650;list-style:none">Voci complete del computo ({len(el)}) <span style="color:#007aff">▸</span></summary>
 <p class="uff" style="margin-top:8px">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è.
