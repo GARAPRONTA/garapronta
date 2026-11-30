@@ -27,7 +27,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 
 <div style="margin-top:22px"><a class="btn" href="https://massafra.traspare.com/announcements/861">Apri i documenti di gara</a>
 <a class="btn" style="background:#f0f0f3;color:#1d1d1f;margin-left:8px" href="https://pubblicitalegale.anticorruzione.it/bandi/a20e336f-f277-4778-b844-959cfce2dd43">Avviso ufficiale ANAC</a></div>
-<p class="uff" style="margin-top:12px;color:#c2410c">Il link indicato dall'ente non porta alla pagina della gara (o la gara non è ancora visibile sulla piattaforma). Usa l'avviso ufficiale ANAC e, per i documenti, contatta l'ente o riprova nei prossimi giorni: noi ricontrolliamo ogni mattina.</p>
+
 
 </div>
 <div class="card" id="partecipa"><h2 style="margin-top:0;color:#007aff">Puoi partecipare?</h2>
@@ -35,12 +35,12 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div id="sem-form" style="margin:4px 0 14px;font-size:14px">Scrivi le tue SOA per vedere subito se puoi partecipare:<br>
 <input id="sem-in" placeholder="es. OG3-III, OS21-I" style="font:inherit;padding:8px 12px;border:1px solid #d2d2d7;border-radius:10px;width:220px;margin:6px 6px 0 0">
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
-<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OG 6</b> · prevalente</td><td style="text-align:right">2.398.032 €</td><td style="text-align:right">IV</td></tr></table>
-<p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
-
+<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OG 6</b> · prevalente</td><td style="text-align:right">2.335.455 €</td><td style="text-align:right">IV</td></tr></table>
+<p class="uff" style="margin-top:8px;font-size:12px">Categorie dalla tabella delle lavorazioni del disciplinare. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
+<table style="margin-top:10px"><tr><th>Sopralluogo</th><td>non obbligatorio</td></tr><tr><th>Garanzia provvisoria</th><td>non richiesta</td></tr></table>
 <script>
 (function(){
-var D={"tot": 2398032.03, "cats": [{"c": "OG6", "imp": 2398032.03, "r": "prevalente"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
+var D={"tot": 2398032.03, "cats": [{"c": "OG6", "imp": 2335455.3, "r": "prevalente"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
 function leggi(t){var o={};(t||'').toUpperCase().split(/[,;\/]+/).forEach(function(p){p=p.replace(/\s+/g,'');
  var m=p.match(/^(OG|OS)(\d{1,2})(-?[AB])?(?:-?(VIII|VII|VI|V|IV-?BIS|IV|III-?BIS|III|II|I))?$/);
  if(m){var c=m[1]+parseInt(m[2],10)+(m[3]?'-'+m[3].replace('-',''):'');o[c]=m[4]?m[4].replace('BIS','-BIS').replace('--','-'):null;}});return o;}
@@ -72,7 +72,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261230T130000"}],T="Ad
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDF4F8A6EE.ics";a.click();}
 </script>
-
+<h2>Il cantiere</h2><table><tr><th>Durata dei lavori</th><td>290 giorni · circa 8.269 € di lavori al giorno</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">29,65%</div><p class="uff">Ribasso mediano di 72 gare OG6 tra 1 e 5,4 milioni in Puglia (2023-2025). Metà delle gare tra <b>21,51%</b> e <b>30,17%</b> · 72 gare · in media 19 offerte.</p>
