@@ -756,7 +756,7 @@ f.addEventListener('submit',async e=>{
   const liC=(x.conc||[]).map(c=>'<div class="ap-li"><b>'+esc(tc(c.nome))+'</b><small>'+c.n+' gare vinte nelle tue categorie e nella tua provincia</small></div>').join('')
      ||'<div class="ap-li">Nessun concorrente ricorrente nella tua provincia: il mercato è aperto.</div>';
   const TAG={rti:'in raggruppamento',aq:'accordo quadro: importo massimo',app:'ordine dentro un accordo quadro'};
-  const liV=v&&v.ultime?v.ultime.slice(0,5).map(u=>'<div class="ap-li"><b>'+esc(sc(u.o))+'</b><small>'+esc(tc(u.e))+(u.i?' · '+eur(u.i):'')+(TAG[u.t]?' · '+TAG[u.t]:'')+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(mese(u.d))+'</small></div>').join('')
+  const liV=v&&v.ultime?v.ultime.filter(u=>u.t!=='app').slice(0,5).map(u=>'<div class="ap-li"><b>'+esc(sc(u.o))+'</b><small>'+esc(tc(u.e))+(u.i?' · '+eur(u.i):'')+(TAG[u.t]?' · '+TAG[u.t]:'')+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(mese(u.d))+'</small></div>').join('')
      +(v.fino?'<div class="ap-li"><small>Aggiornato agli avvisi ANAC del '+esc(mese(v.fino))+'</small></div>':''):'';
   const liL=lav.slice(0,3).map(l=>'<div class="ap-li"><b>'+esc(sc(l.t))+'</b><small>'+esc(l.e)+(l.co.length?' · '+esc(l.co.join(', ')):'')+' · '+eur(l.v)+' · '+(l.pr?'progettazione già affidata':'gara entro 12 mesi: '+l.p+'%')+'</small></div>').join('');
   box.innerHTML='<div class="ap glass"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+esc(tc(x.nome))+'</h2>'

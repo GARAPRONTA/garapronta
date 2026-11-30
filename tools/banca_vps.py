@@ -246,7 +246,7 @@ try:
              (list(ente ORDER BY data_agg DESC) FILTER (WHERE NOT app))[1:40],
              (list(struct_pack(d := strftime(data_agg, '%Y-%m-%d'), e := left(ente, 60), o := left(oggetto, 110), i := round(val),
                                r := round(rib, 2), t := CASE WHEN app THEN 'app' WHEN aq THEN 'aq' WHEN rti THEN 'rti' ELSE '' END)
-                   ORDER BY data_agg DESC NULLS LAST))[1:8],
+                   ORDER BY data_agg DESC NULLS LAST) FILTER (WHERE NOT app))[1:8],
              list(cig) FILTER (WHERE data_agg >= DATE '2025-06-01' OR data_agg IS NULL)
       FROM y GROUP BY 1""").fetchall():
         top_enti = [e for e, _ in __import__("collections").Counter(enti or []).most_common(3)]

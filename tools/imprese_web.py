@@ -70,7 +70,7 @@ for cf, x in d["imprese"].items():
             v["rti"] = (v.get("rti") or 0) + 1; v["tot_rti"] = (v.get("tot_rti") or 0) + r["i"]
         else:
             v["soli"] = (v.get("soli") or 0) + 1; v["tot"] = (v.get("tot") or 0) + r["i"]
-    v["ultime"] = sorted((v.get("ultime") or []) + nuovi, key=lambda u: u.get("d") or "", reverse=True)[:8]
+    v["ultime"] = sorted([u for u in (v.get("ultime") or []) + nuovi if u.get("t") != "app"], key=lambda u: u.get("d") or "", reverse=True)[:8]
     v["fino"] = ultimo
     aggiunti += len(nuovi)
 anno = (ultimo or "")[:4]
