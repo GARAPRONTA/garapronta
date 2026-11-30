@@ -793,6 +793,12 @@ const giorni=s=>{const o=new Date();o.setHours(0,0,0,0);return Math.round((new D
 const quando=d=>d<=0?' (oggi)':d===1?' (domani)':d<=7?' (tra '+d+' giorni)':'';
 function valida(p){if(!/^\d{11}$/.test(p))return false;let s=0;for(let i=0;i<11;i++){let n=+p[i];if(i%2){n*=2;if(n>9)n-=9}s+=n}return s%10===0}
 async function js(u){try{const r=await fetch(u,{cache:'no-cache'});return r.ok?await r.json():null}catch(e){return null}}
+function regDaUfficio(p){const c=+p.slice(7,10);const R=[['Piemonte',[1,2,3,4,5,6,96,103]],["Valle d'Aosta",[7]],['Liguria',[8,9,10,11]],
+  ['Lombardia',[12,13,14,15,16,17,18,19,20,97,98,108]],['Trentino-Alto Adige',[21,22]],['Veneto',[23,24,25,26,27,28,29]],['Friuli-Venezia Giulia',[30,31,32,93]],
+  ['Emilia-Romagna',[33,34,35,36,37,38,39,40,99]],['Marche',[41,42,43,44,109]],['Toscana',[45,46,47,48,49,50,51,52,53,100]],['Umbria',[54,55]],
+  ['Lazio',[56,57,58,59,60]],['Campania',[61,62,63,64,65]],['Abruzzo',[66,67,68,69]],['Molise',[70,94]],['Puglia',[71,72,73,74,75,110]],
+  ['Basilicata',[76,77]],['Calabria',[78,79,80,101,102]],['Sicilia',[81,82,83,84,85,86,87,88,89]],['Sardegna',[90,91,92,95,104,105,106,107,111]]];
+  const t=R.find(([,cs])=>cs.includes(c));return t?t[0]:null}
 function regioneSito(r){const R=typeof REGIONI!=='undefined'?REGIONI:[];return R.find(x=>slug(x)===slug(r))||null}
 
 f.addEventListener('submit',async e=>{
@@ -804,7 +810,7 @@ f.addEventListener('submit',async e=>{
   const shard=await js('g/imp/'+p.slice(0,3)+'.json');
   let x=shard&&shard.imprese&&shard.imprese[p];
   if(!x){const an=await js('g/anag/'+p.slice(0,3)+'.json');const a=an&&an[p];   // anagrafe: chi ha partecipato a gare o ha avuto una SOA
-    x=a?{nome:a[0],reg:a[1],soa:[],part:{tutte:a[2],lav:a[3]},cat_v:(a[4]||[]).map(c=>[c,1])}:{nome:null,soa:[],reg:null,ignota:true}}
+    x=a?{nome:a[0],reg:a[1],soa:[],part:{tutte:a[2],lav:a[3]},cat_v:(a[4]||[]).map(c=>[c,1])}:{nome:null,soa:[],reg:regDaUfficio(p),daUfficio:true,ignota:true}}
   sec.style.display='block';err.textContent=MSG;
   const conSoa=x.soa&&x.soa.length>0;
   // categorie: dalla SOA; senza SOA le sceglie l'impresa (partiamo da quelle dei lavori che ha già avuto)
@@ -859,7 +865,7 @@ f.addEventListener('submit',async e=>{
       +((e.elenco||e.piatt)?'<small>'+(e.elenco?'<a href="'+esc(e.elenco)+'" target="_blank" rel="noopener" style="color:var(--ok);font-weight:600">Elenco imprese ›</a> ':'')+(e.piatt?'<a href="'+esc(e.piatt)+'" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">Piattaforma gare ›</a>':'')+'</small>':'')+'</div>').join('')}
   const titolo=x.nome?esc(tc(x.nome)):'Partita IVA '+esc(p);
   const sotto_tit=conSoa?esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità'
-     :(x.ignota?'Questa partita IVA non compare negli archivi ANAC di gare e attestazioni SOA: non ha ancora lavorato con enti pubblici. '
+     :(x.ignota?'Partita IVA valida'+(x.daUfficio&&reg?', rilasciata in '+esc(reg):'')+'. Non compare negli archivi pubblici ANAC (gare, partecipanti, SOA): non ha ancora lavorato con enti pubblici, per questo non abbiamo il nome. '
         :((x.prov?esc(tc(x.prov))+' · ':'')+(reg?(x.part?'zona: ':'lavora soprattutto in ')+esc(reg)+' · ':'')
           +(x.part?'ha partecipato a <b>'+num(x.part.tutte)+' '+(x.part.tutte===1?'gara pubblica':'gare pubbliche')+'</b>'+(x.part.lav?' ('+num(x.part.lav)+' di lavori dal 2023)':'')+', nessun lavoro vinto negli archivi · ':'')))
       +'Senza attestazione SOA: lavori fino a 150.000 €. <b>Tocca le categorie</b> dei lavori che fai: tutto si aggiorna.';
