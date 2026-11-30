@@ -27,16 +27,14 @@ button,input,select{font:inherit;color:inherit}
 img,svg{display:block}
 
 /* ---------- sfondo vivo: dà al vetro qualcosa da rifrangere ---------- */
-.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#eef1f8}
-.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.9;will-change:transform}
-.b1{width:62vmax;height:62vmax;left:-16vmax;top:-22vmax;background:radial-gradient(circle,#5ac8fa 0%,#0a84ff55 38%,transparent 68%);animation:drift1 26s ease-in-out infinite}
-.b2{width:56vmax;height:56vmax;right:-20vmax;top:6vh;background:radial-gradient(circle,#bf5af2aa 0%,#5e5ce655 40%,transparent 68%);animation:drift2 32s ease-in-out infinite}
-.b3{width:48vmax;height:48vmax;left:18vw;bottom:-26vmax;background:radial-gradient(circle,#ff9f0aaa 0%,#ff375f44 42%,transparent 68%);animation:drift3 38s ease-in-out infinite}
-.b4{width:34vmax;height:34vmax;left:40vw;top:30vh;background:radial-gradient(circle,#30d15888 0%,transparent 66%);animation:drift2 44s ease-in-out infinite reverse}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.75;will-change:transform}
+.b1{width:60vmax;height:60vmax;left:-15vmax;top:-20vmax;background:radial-gradient(circle,#cfe6ff 0%,transparent 65%);animation:drift1 26s ease-in-out infinite}
+.b2{width:55vmax;height:55vmax;right:-20vmax;top:10vh;background:radial-gradient(circle,#dcefff 0%,transparent 65%);animation:drift2 32s ease-in-out infinite}
+.b3{width:45vmax;height:45vmax;left:20vw;bottom:-25vmax;background:radial-gradient(circle,#e9ddff 0%,transparent 65%);animation:drift3 38s ease-in-out infinite}
 @keyframes drift1{50%{transform:translate(12vw,10vh) scale(1.1)}}
 @keyframes drift2{50%{transform:translate(-14vw,8vh) scale(.92)}}
 @keyframes drift3{50%{transform:translate(-8vw,-12vh) scale(1.08)}}
-.grid{position:absolute;inset:0;opacity:.35;background-image:radial-gradient(rgba(29,29,31,.16) 1px,transparent 1.2px);background-size:22px 22px}
 .grain{position:absolute;inset:0;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 /* ---------- Liquid Glass ----------
@@ -303,7 +301,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 </style>
 </head>
 <body>
-<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div><div class="grid"></div><div class="grain"></div></div>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grain"></div></div>
 <svg id="lgdefs" width="0" height="0" style="position:absolute" aria-hidden="true"><defs></defs></svg>
 
 <nav class="nav glass" id="nav">
