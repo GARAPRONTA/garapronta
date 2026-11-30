@@ -118,9 +118,9 @@ img,svg{display:block}
 .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;
   display:flex;align-items:center;gap:6px;padding:6px 6px 6px 18px;border-radius:999px;
   width:min(820px,calc(100% - 24px));justify-content:space-between;transition:padding .4s var(--ease),width .5s var(--ease)}
-.nav.small{width:min(720px,calc(100% - 24px))}
+.nav.small{width:min(820px,calc(100% - 24px))}  /* stessa larghezza: logo, voci e bottone stanno sempre dentro */
 .nav ul{transition:opacity .35s var(--ease),max-width .55s var(--spring);max-width:600px;overflow:hidden}
-.nav.mini{width:auto;gap:14px}.nav.mini ul{opacity:0;max-width:0;pointer-events:none}
+.nav{min-width:max-content}.nav.mini{width:auto;gap:14px;min-width:0}.nav.mini ul{opacity:0;max-width:0;pointer-events:none}
 .nav .btn{white-space:nowrap}
 .logo{display:flex;align-items:center;gap:9px;font-weight:650;letter-spacing:-.02em;font-size:17px}
 .logo i{width:22px;height:22px;border-radius:7px;background:var(--ink);display:grid;place-items:center}
