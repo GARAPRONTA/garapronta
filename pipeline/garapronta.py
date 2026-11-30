@@ -1158,7 +1158,8 @@ def analisi_computo(it, giorno=None):
         for solo_sic in (False, True):   # prima il computo dei lavori; se non è leggibile, quello della sicurezza (dichiarato tale)
             for d in docs:
                 if d.get("tipo") == "computo" or re.search(r"comput|metrico", d.get("nome", ""), re.I):
-                    e_sic = bool(re.search(r"sicurezza|oneri|PSC|manodopera", d.get("nome", "").split("/")[-1], re.I))
+                    e_sic = bool(re.search(r"sicurezza|oneri|PSC|manodopera", d.get("nome", "").split("/")[-1], re.I)
+                                 or re.search(r"(computo|stima)[^\n]{0,60}(oneri|costi)[^\n]{0,30}sicurezza", (d.get("testo") or "")[:1500], re.I))
                     if e_sic != solo_sic:
                         continue
                     a = analisi(d.get("testo") or "")

@@ -245,6 +245,22 @@ def tipo_doc(nome):
     return "altro"
 
 
+def tipo_da_testo(tipo, testo):
+    """File con nomi in codice (cs02.pdf, tav14.pdf, G04.pdf): se il frontespizio dice "Computo metrico" o "Elenco prezzi"
+    e dentro ci sono davvero gli importi, è quello. Un elenco elaborati che li cita soltanto non basta."""
+    if tipo not in ("altro", "progetto") or not testo:
+        return tipo
+    testa = testo[:1500]
+    if re.search(r"compenso|parcella|onorari|corrispettiv[oi]\s+(per\s+)?(la\s+)?progettazion", testa, re.I):
+        return tipo                                   # calcolo della parcella del progettista, non i lavori
+    importi = len(re.findall(r"\d,\d\d\b", testo[:20000]))
+    if re.search(r"computo\s+metric|stima\s+(dei\s+)?lavori", testa, re.I) and importi >= 20:
+        return "computo"
+    if re.search(r"elenco\s+(dei\s+)?prezzi", testa, re.I) and (importi >= 3 or re.search(r"\beuro\s+[a-z]", testo[:20000], re.I)):
+        return "elenco_prezzi"
+    return tipo
+
+
 PRIORITA = ["disciplinare", "lettera_invito", "bando", "avviso", "relazione", "capitolato", "elenco_prezzi", "computo", "altro", "modulistica", "dgue", "progetto"]
 
 
@@ -915,7 +931,7 @@ def salva_gara(files, cart):
             formato, testo = testo_da(nome, data)
         except Exception:
             formato, testo = "errore", ""
-        docs.append({"nome": nome[:150], "tipo": tipo_doc(nome), "formato": formato,
+        docs.append({"nome": nome[:150], "tipo": tipo_da_testo(tipo_doc(nome), testo), "formato": formato,
                      "kb": len(data) // 1024, "caratteri": len(testo), "testo": testo})
     docs.sort(key=lambda x: PRIORITA.index(x["tipo"]))
     # computo metrico ed elenco prezzi: testo intero a parte (servono all'analisi del margine)
