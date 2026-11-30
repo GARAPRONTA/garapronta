@@ -1,0 +1,56 @@
+toms/vies/rest-api/ms/IT/vat/00651720666 200 CORS=None b'{\n  "isValid" : true,\n  "requestDate" : "2026-11-30T14:47:25.421Z",\n  "userError" : "VALID",\n  "name" : "CODIMAR S.R.L",\n  "address" : "VIALE ETTORE FRANCESCHINI 91 \\n00155 ROMA RM\\n",\n  "requestIdentifier" : "",\n  "originalVatNumber" : "00651720666",\n  "vatNumber" : "00651720666",\n  "viesApproximate" : {\n    "name" : "---",\n    "street" : "---",\n    "postalCode" : "---",\n    "city" : "---",\n    "'
+n_customs/vies/rest-api/check-vat-number 200 CORS=None b'{\n  "countryCode" : "IT",\n  "vatNumber" : "00651720666",\n  "requestDate" : "2026-11-30T14:47:25.841Z",\n  "valid" : true,\n  "requestIdentifier" : "",\n  "name" : "CODIMAR S.R.L",\n  "address" : "VIALE ETTORE FRANCESCHINI 91 \\n00155 ROMA RM\\n",\n  "traderName" : "---",\n  "traderStreet" : "---",\n  "traderPostalCode" : "---",\n  "traderCity" : "---",\n  "traderCompanyType" : "---",\n  "traderNameMatch" : "N'
+toms/vies/rest-api/ms/IT/vat/01555340692 200 CORS=None b'{\n  "isValid" : false,\n  "requestDate" : "2026-11-30T14:47:26.267Z",\n  "userError" : "INVALID",\n  "name" : "",\n  "address" : "",\n  "requestIdentifier" : "",\n  "originalVatNumber" : "01555340692",\n  "vatNumber" : "01555340692",\n  "viesApproximate" : {\n    "name" : "---",\n    "street" : "---",\n    "postalCode" : "---",\n    "city" : "---",\n    "companyType" : "---",\n    "matchName" : 3,\n    "matchStr'
+n_customs/vies/rest-api/check-vat-number 200 CORS=None b'{\n  "countryCode" : "IT",\n  "vatNumber" : "01555340692",\n  "requestDate" : "2026-11-30T14:47:26.714Z",\n  "valid" : false,\n  "requestIdentifier" : "",\n  "name" : "",\n  "address" : "",\n  "traderName" : "---",\n  "traderStreet" : "---",\n  "traderPostalCode" : "---",\n  "traderCity" : "---",\n  "traderCompanyType" : "---",\n  "traderNameMatch" : "NOT_PROCESSED",\n  "traderStreetMatch" : "NOT_PROCESSED",\n  'Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
+partecipanti
+HTTP/2 200 
+server: volt-adc
+strict-transport-security: max-age=31536000
+partecipanti-gare
+HTTP/2 200 
+server: volt-adc
+strict-transport-security: max-age=31536000
+operatori-economici
+HTTP/2 200 
+server: volt-adc
+strict-transport-security: max-age=31536000
+aggiudicatari_csv.zip
+aggiudicazioni_csv.zip
+attestato_CKAN.csv
+banca.duckdb
+categorie-opera_csv.zip
+categorie_rilasciate_CKAN.csv
+cig_csv_2023_01.zip
+cig_csv_2023_02.zip
+cig_csv_2023_03.zip
+cig_csv_2023_04.zip
+cig_csv_2023_05.zip
+cig_csv_2023_06.zip
+cig_csv_2023_07.zip
+cig_csv_2023_08.zip
+cig_csv_2023_09.zip
+cig_csv_2023_10.zip
+cig_csv_2023_11.zip
+cig_csv_2023_12.zip
+cig_csv_2024_01.zip
+cig_csv_2024_02.zip
+cig_csv_2024_03.zip
+cig_csv_2024_04.zip
+cig_csv_2024_05.zip
+cig_csv_2024_06.zip
+cig_csv_2024_07.zip
+cig_csv_2024_08.zip
+cig_csv_2024_09.zip
+cig_csv_2024_10.zip
+cig_csv_2024_11.zip
+cig_csv_2024_12.zip
+cig_csv_2025_01.zip
+cig_csv_2025_02.zip
+cig_csv_2025_03.zip
+cig_csv_2025_04.zip
+cig_csv_2025_05.zip
+cig_csv_2025_06.zip
+cig_csv_2025_07.zip
+cig_csv_2025_08.zip
+cig_csv_2025_09.zip
+cig_csv_2025_10.zip
