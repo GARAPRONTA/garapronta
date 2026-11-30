@@ -1,7 +1,7 @@
 """Diagnosi: il registro europeo VIES risponde con nome e indirizzo? Si può chiamare dal browser (CORS)?"""
 import json, urllib.request
 out = []
-for piva in ("00651720666", "01555340692"):
+for piva in ("01762610663",):
     for url, data in (("https://ec.europa.eu/taxation_customs/vies/rest-api/ms/IT/vat/" + piva, None),
                       ("https://ec.europa.eu/taxation_customs/vies/rest-api/check-vat-number",
                        json.dumps({"countryCode": "IT", "vatNumber": piva}).encode())):
