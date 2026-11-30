@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 30/11/2026 13:13 · 23 giorni · 611 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 14:15 · 23 giorni · 611 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 422 su 611 (69%)**
 - Sulle gare con documenti pubblici (escluse 25 a inviti): **72%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 30/11/2026 13:13 · 23 giorni · 611 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 422 |
-| nessun file trovato | 97 |
+| nessun file trovato | 96 |
 | bloccata | 52 |
 | documenti riservati agli invitati | 25 |
-| sito non raggiungibile ora | 6 |
+| sito non raggiungibile ora | 7 |
 | troppo lenta | 3 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
@@ -23,12 +23,12 @@ Ultimo aggiornamento: 30/11/2026 13:13 · 23 giorni · 611 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 49 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 49 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 49 |
+| da sistemare (lettore o sito) | 48 |
 | gara a inviti (documenti solo agli invitati) | 25 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 8 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 9 |
 
 ## Piattaforme con più gare perse
 
@@ -63,7 +63,7 @@ Ultimo aggiornamento: 30/11/2026 13:13 · 23 giorni · 611 gare di lavori (bandi
 | acquisti.gruppocap.it | 0 | 1 | bloccata 1 |
 | gransassolagapark.acquistitelematici.it | 0 | 1 | bloccata 1 |
 | ingate.invitalia.it | 0 | 1 | bloccata 1 |
-| www.halleyweb.com | 1 | 1 | nessun file trovato 1 |
+| www.halleyweb.com | 1 | 1 | sito non raggiungibile ora 1 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -100,7 +100,7 @@ Ultimo aggiornamento: 30/11/2026 13:13 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/24 | BDEEFFFEB7 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8240 |
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
-| 2026/11/24 | BDED597433 | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
+| 2026/11/24 | BDED597433 | www.halleyweb.com | sito non raggiungibile ora (riprovo) | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
 | 2026/11/24 | BDECEB0207 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
