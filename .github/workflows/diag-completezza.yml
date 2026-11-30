@@ -1,0 +1,21 @@
+name: Diagnosi completezza avvisi
+on:
+  push:
+    paths: ['tools/diag_completezza.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p docs/diag && python3 tools/diag_completezza.py
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          cp docs/diag/completezza.txt /tmp/f.txt
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag && cp /tmp/f.txt docs/diag/completezza.txt
+            git add docs/diag; git diff --cached --quiet && exit 0
+            git commit -q -m "Diagnosi completezza" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
