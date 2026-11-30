@@ -520,6 +520,13 @@ def browser_scarica(url, cig="", titolo=""):
         try:
             ct = (resp.headers or {}).get("content-type", "")
             u = resp.url
+            if os.environ.get("DEBUG_BROWSER") and resp.request.resource_type in ("xhr", "fetch"):
+                corpo = ""
+                try:
+                    corpo = resp.text()[:400] if "json" in ct or "xml" in ct else ""
+                except Exception:
+                    pass
+                print(f"[rete] {resp.request.method} {resp.status} {ct[:30]} {u[:160]} {corpo!r}", file=sys.stderr)
             if resp.request.resource_type in ("document", "xhr", "fetch") and resp.ok and (
                     "pdf" in ct or "zip" in ct or "octet-stream" in ct or "msword" in ct
                     or "officedocument" in ct or EST_RE.search(u.split("?")[0])):
@@ -844,7 +851,7 @@ def espandi(files, livello=0):
             arch = "7z"
         elif data[:4] == b"Rar!" or n.endswith(".rar"):
             arch = "rar"
-        if not arch or livello > 2:
+        if not arch or livello > 4:       # tuttogare: "scarica tutto".zip > P.E.zip > progetto.rar > ...
             out.append((nome, data))
             continue
         interni = []
@@ -878,7 +885,8 @@ def espandi(files, livello=0):
                                 p = os.path.join(root, f)
                                 if os.path.getsize(p) < (MAX_ARCH if f.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE):
                                     interni.append((os.path.relpath(p, f"{d}/x"), open(p, "rb").read()))
-        except Exception:
+        except Exception as e:
+            print(f"[rar] archivio {nome[:80]} non aperto: {e!r}"[:200], file=sys.stderr)
             out.append((nome, data))
             continue
         base = os.path.basename(nome)
