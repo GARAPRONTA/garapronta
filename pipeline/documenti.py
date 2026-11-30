@@ -976,6 +976,69 @@ def link_esterni(files):
     return list(dict.fromkeys(out))[:3]
 
 
+def carbonio(u, max_file=20):
+    """Cartella condivisa dalla webmail Zextras Carbonio dell'ente (…/files/public/link/access/<id>):
+    elenca i file con la stessa API pubblica che usa la pagina e li scarica, preferendo computo, elenco prezzi, capitolato."""
+    host = re.match(r"https?://[^/]+", u).group(0)
+    link = u.rstrip("/").split("/")[-1]
+    gql = host + "/services/files/public/graphql/"
+
+    def q(query, var):
+        req = urllib.request.Request(gql, data=json.dumps({"query": query, "variables": var}).encode(),
+                                     headers={"user-agent": UA, "content-type": "application/json"})
+        return json.load(urllib.request.urlopen(req, timeout=60))["data"]
+    radice = q("query($l:String!){getPublicNode(node_link_id:$l){id name type}}", {"l": link})["getPublicNode"]
+    nodi, coda = [], [(radice["id"], radice["name"])]
+    if radice.get("type") != "FOLDER":
+        nodi, coda = [(radice["id"], radice["name"], radice["name"])], []
+    while coda and len(nodi) < 400:
+        fid, percorso = coda.pop(0)
+        tok = None
+        while True:
+            r = q("query($f:ID!,$l:String,$t:String){findNodes(folder_id:$f,limit:100,page_token:$t,node_link_id:$l)"
+                  "{nodes{id name type __typename ... on File{extension size}} page_token}}",
+                  {"f": fid, "l": link, "t": tok})["findNodes"]
+            for n in r["nodes"]:
+                nome = n["name"] + ("" if not n.get("extension") or n["name"].lower().endswith("." + n["extension"].lower())
+                                    else "." + n["extension"])
+                if n["__typename"] == "Folder" or n.get("type") == "FOLDER":
+                    coda.append((n["id"], f"{percorso}/{n['name']}"))
+                elif (n.get("size") or 0) < MAX_FILE:
+                    nodi.append((n["id"], nome, f"{percorso}/{nome}"))
+            tok = r.get("page_token")
+            if not tok:
+                break
+    # stessi documenti in PDF e firmati .p7m: tengo il PDF; prima i documenti economici
+    pdf = {os.path.splitext(n)[0].lower() for _, n, _ in nodi if n.lower().endswith(".pdf")}
+    nodi = [x for x in nodi if not (x[1].lower().endswith(".p7m") and re.sub(r"\.p7m$", "", x[1].lower()) in {p + ".pdf" for p in pdf} | pdf)]
+    nodi = [x for x in nodi if _utile(x[1])]
+    nodi.sort(key=lambda x: not re.search(r"comput|prezz|capitolat|quadro|stima|relazion", x[1], re.I))
+    files, buono = [], None
+    for nid, nome, percorso in nodi[:max_file]:
+        modi = [buono] if buono else [f"{host}/services/files/public/link/download/{link}/{nid}",
+                                       f"{host}/services/files/public/download/{nid}?node_link_id={link}",
+                                       f"{host}/services/files/public/link/download/{nid}?node_link_id={link}",
+                                       f"{host}/services/files/public/download/{link}/{nid}"]
+        for m in modi:
+            url = m.replace("{nid}", nid) if buono else m
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={"user-agent": UA}), timeout=120) as r:
+                    data = r.read(MAX_FILE)
+                if data[:4] == b"%PDF" or data[:2] == b"PK" or data[:1] == b"0" or data[:4] == b"Rar!":
+                    files.append((percorso, data))
+                    if not buono:
+                        buono = m.replace(nid, "{nid}")
+                        print(f"[cloud] carbonio: scarico da {buono[:120]}", file=sys.stderr)
+                    break
+            except Exception as e:
+                if not buono:
+                    print(f"[cloud] carbonio {url[:110]} -> {e!r}"[:200], file=sys.stderr)
+        if not buono:
+            break
+    print(f"[cloud] carbonio: {len(nodi)} file utili, {len(files)} scaricati", file=sys.stderr)
+    return files
+
+
 def scarica_esterno(u):
     """Scarica un progetto da un link di condivisione pubblico (fino a 250 MB)."""
     req = urllib.request.Request(u, headers={"user-agent": UA})
@@ -1015,6 +1078,16 @@ def una(url, cart, cig="", titolo=""):
     # progetto su cloud esterno (link dentro un PDF di gara)
     esterni, presi = link_esterni(files), 0
     for u in esterni:
+        if "/files/public/link/access/" in u:          # webmail Carbonio dell'ente
+            try:
+                fc = carbonio(u)
+                if fc:
+                    files += fc
+                    metodo += "+cloud"
+                    presi += 1
+                    continue
+            except Exception as e:
+                print(f"[cloud] carbonio errore {e!r}"[:200], file=sys.stderr)
         try:
             nome_e, buf = scarica_esterno(u)
             if buf[:4] in (b"%PDF", b"Rar!") or buf[:2] == b"PK" or buf[:6] == b"7z\xbc\xaf\x27\x1c":
