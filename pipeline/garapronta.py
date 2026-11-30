@@ -1187,13 +1187,36 @@ def coerenza_gara(it, ac, rq=None):
     if not ac or not ac.get("_voci"):
         return None
     if cig not in _COERENZA:
-        from coerenza import controlla
+        from coerenza import controlla, verifica_fase2
         try:
-            _COERENZA[cig] = controlla(it, rq if rq is not None else requisiti_gara(it), ac, ac["_voci"], ac.get("_testi") or [])
+            r = controlla(it, rq if rq is not None else requisiti_gara(it), ac, ac["_voci"], ac.get("_testi") or [])
+            f2 = verifica_fase2(_fase2(cig), ac.get("_testi") or [])
+            if r is not None and f2:
+                r["ok"] += [x["testo"] for x in f2["ok"]]
+                r["chiarire"] += [dict(x, fase=2) for x in f2["chiarire"]]
+                r["fase2"] = True
+            _COERENZA[cig] = r
         except Exception as ex:
             print("coerenza", cig, ex)
             _COERENZA[cig] = None
     return _COERENZA[cig]
+
+
+_F2 = None
+
+
+def _fase2(cig):
+    """Risultati della lettura di Claude (coerenza2/AAAA/MM/GG.json), se ci sono."""
+    global _F2
+    if _F2 is None:
+        import glob
+        _F2 = {}
+        for f in sorted(glob.glob("coerenza2/*/*/*.json")):
+            try:
+                _F2.update(json.load(open(f)))
+            except Exception:
+                pass
+    return _F2.get(cig)
 
 
 _SICUREZZA = re.compile(r"sicurezza|apprestament|\bPSC\b|oneri", re.I)
@@ -1727,11 +1750,13 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
         termine = ((rq or {}).get("chiarimenti") or {}).get("termine")
         dc = "".join(
             f'<div class="dc"><b>{e(x["titolo"])}</b><p class="uff" style="margin-top:4px">{e(x["dettaglio"])}</p>'
-            f'<div class="q" id="q{i}">{e(x["domanda"])}</div>'
+            + "".join(f'<p class="cit"><span>{e(c.get("dove") or c.get("doc") or "")}</span>«{e(c["testo"])}»</p>' for c in x.get("citazioni") or [])
+            + f'<div class="q" id="q{i}">{e(x["domanda"])}</div>'
             f'<button class="cp" type="button" onclick="navigator.clipboard.writeText(document.getElementById(\'q{i}\').innerText);'
             f'this.textContent=\'Copiata ✓\'">Copia la domanda</button></div>' for i, x in enumerate(ch))
         blocco_coe = (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">Computo e progetto: i conti tornano?</h2>'
-                      f'<p class="uff">Abbiamo confrontato il computo metrico con il bando, il quadro economico e l\'elenco prezzi unitari.</p>'
+                      f'<p class="uff">Abbiamo confrontato il computo metrico con il bando, il quadro economico e l\'elenco prezzi unitari'
+                      + (', e letto relazione tecnica e capitolato voce per voce' if coe.get("fase2") else '') + '.</p>'
                       + (f'<h2 style="color:#c2410c">Da chiarire prima dell\'offerta ({len(ch)})</h2>'
                          f'<p class="uff">Per ogni punto c\'è la domanda già scritta da mandare all\'ente'
                          + (f', entro il <b>{e(termine)}</b>' if termine else ' entro il termine per i chiarimenti')
@@ -1739,8 +1764,9 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
                          '<p style="margin-top:12px;color:#1f9d55;font-weight:600">Nessuna differenza tra i documenti che abbiamo potuto confrontare.</p>')
                       + ('<ul class="okl">' + "".join(f'<li>{e(x)}</li>' for x in coe["ok"]) + '</ul>' if coe["ok"] else "")
                       + "".join(f'<p class="uff" style="margin-top:8px">{e(x)}</p>' for x in coe.get("info") or [])
-                      + '<p class="f" style="text-align:left;margin-top:12px">Controllo automatico sui numeri scritti nei documenti di gara: segnaliamo solo '
-                        'differenze nette, mai "errori". Verifica sempre sugli originali.</p></div>')
+                      + (f'<p class="f" style="text-align:left;margin-top:12px">Controllo automatico sui documenti di gara: segnaliamo solo differenze nette, mai "errori"'
+                         + ('; ogni frase citata è stata ritrovata parola per parola nel documento indicato' if coe.get("fase2") else '')
+                         + '. Verifica sempre sugli originali.</p></div>'))
     return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(titolo[:90])} · GaraPronta</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
@@ -1760,6 +1786,7 @@ ul.okl{{list-style:none;padding:0;margin:14px 0 0}} ul.okl li{{font-size:14px;ma
 ul.okl li::before{{content:"✓";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#1f9d55;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}}
 .dc{{border:1px solid #fde2d0;background:#fff8f3;border-radius:18px;padding:16px 16px 14px;margin-top:12px}} .dc b{{color:#c2410c}}
 .q{{background:#fff;border:1px solid #e5e5ea;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px;line-height:1.5}}
+.cit{{font-size:13px;color:#3a3a3c;margin-top:8px;padding-left:10px;border-left:3px solid #fdba8c}} .cit span{{display:block;font-size:11px;color:#86868b;text-transform:uppercase;letter-spacing:.03em}}
 .cp{{margin-top:10px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 13px Inter,sans-serif;padding:9px 16px;cursor:pointer}}
 table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-size:12px;padding:7px 8px 7px 0;vertical-align:top}}
 </style></head><body><div class="w">

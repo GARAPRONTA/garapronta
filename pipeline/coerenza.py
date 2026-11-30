@@ -283,3 +283,39 @@ def controlla(it, rq, ac, voci_computo, testi):
             frase += f": con il prezzario in vigore il computo varrebbe {'+' if agg['diff'] > 0 else ''}{str(agg['diff']).replace('.', ',')}%"
         info.append(frase + ".")
     return {"ok": ok, "chiarire": chi, "info": info}
+
+
+# ---------------- fase 2: lettura di relazione e capitolato (Claude) ----------------
+# Claude scrive coerenza2/AAAA/MM/GG.json seguendo pipeline/COERENZA2.md. Qui si tiene SOLO ciò che si può verificare:
+# ogni citazione deve comparire davvero nel documento indicato, e le "assenze" non devono comparire nel computo.
+def _norm(t):
+    t = (t or "").replace("’", "'").replace("´", "'").replace("“", '"').replace("”", '"')
+    t = re.sub(r"-\s*\n\s*", "", t)            # parole spezzate a fine riga
+    return re.sub(r"\s+", " ", t).strip().lower()
+
+
+def verifica_fase2(r, testi):
+    """r = {"ok": [{"testo", "citazioni"}], "chiarire": [{"titolo", "dettaglio", "domanda", "citazioni", "assente_nel_computo"}]}."""
+    if not r:
+        return None
+    docs = [(n.split("/")[-1].lower(), ti, _norm(t)) for n, ti, t in migliori(testi)]
+    tutto = " ".join(t for _, _, t in docs)
+    computo = " ".join(t for n, ti, t in docs if ti == "computo" and not re.search(r"sicurezza", n))
+
+    def citazione_vera(c):
+        q = _norm(c.get("testo"))
+        if len(q) < 12:
+            return False
+        d = (c.get("doc") or "").lower()
+        dove = [t for n, ti, t in docs if d and (d in n or n in d)] or [tutto]
+        return any(q in t for t in dove)
+
+    def tiene(x):
+        cit = x.get("citazioni") or []
+        if not cit or not all(citazione_vera(c) for c in cit):
+            return False
+        return not any(re.search(p, computo, re.I) for p in x.get("assente_nel_computo") or [])
+
+    out = {"ok": [x for x in r.get("ok") or [] if tiene(x)], "chiarire": [x for x in r.get("chiarire") or [] if tiene(x)]}
+    out["scartati"] = len(r.get("ok") or []) + len(r.get("chiarire") or []) - len(out["ok"]) - len(out["chiarire"])
+    return out
