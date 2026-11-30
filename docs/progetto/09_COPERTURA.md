@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 30/11/2026 15:35 · 23 giorni · 611 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 16:15 · 23 giorni · 611 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 423 su 611 (69%)**
 - Sulle gare con documenti pubblici (escluse 25 a inviti): **72%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 30/11/2026 15:35 · 23 giorni · 611 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 423 |
-| nessun file trovato | 96 |
+| nessun file trovato | 94 |
 | bloccata | 52 |
 | documenti riservati agli invitati | 25 |
-| sito non raggiungibile ora | 6 |
+| sito non raggiungibile ora | 8 |
 | troppo lenta | 3 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
@@ -25,10 +25,10 @@ Ultimo aggiornamento: 30/11/2026 15:35 · 23 giorni · 611 gare di lavori (bandi
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 49 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 49 |
-| da sistemare (lettore o sito) | 48 |
+| da sistemare (lettore o sito) | 46 |
 | gara a inviti (documenti solo agli invitati) | 25 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 10 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 8 |
 
 ## Piattaforme con più gare perse
 
@@ -73,7 +73,7 @@ Ultimo aggiornamento: 30/11/2026 15:35 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/27 | BE0194E782 | Traspare | nessun file trovato | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
-| 2026/11/27 | BE00789D8C | sac3.halleysac.it | nessun file trovato | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
+| 2026/11/27 | BE00789D8C | sac3.halleysac.it | sito non raggiungibile ora (riprovo) | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
 | 2026/11/27 | BDFA961A4D | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
 | 2026/11/27 | BDF804C368 | Traspare | bloccata (HTTP 403) | https://trasparenza.porto.trieste.it/page/10/bandi-di-gara-e-contratti.html |
 | 2026/11/27 | BDEA5594A8 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125386 |
