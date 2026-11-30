@@ -1,0 +1,32 @@
+name: Diagnosi documenti di una gara
+on:
+  workflow_dispatch:
+    inputs:
+      url: { required: true }
+      cig: { required: true }
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Strumenti
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends poppler-utils p7zip-full tesseract-ocr tesseract-ocr-ita antiword catdoc >/dev/null
+          for x in 7zip unrar unar libarchive-tools; do sudo apt-get install -y -qq --no-install-recommends $x >/dev/null 2>&1 || echo "manca $x"; done
+          which 7z 7zz unrar unar bsdtar || true
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+      - name: Una gara, con tutti i messaggi
+        env: { DEBUG_BROWSER: "1" }
+        run: |
+          timeout 900 python pipeline/documenti.py --una "${{ inputs.url }}" /tmp/out "${{ inputs.cig }}" "" 2>&1 | tail -60 || true
+          ls -la /tmp/out || true
+          python - <<'PY'
+          import gzip, json, glob
+          for f in glob.glob("/tmp/out/testi.json*"):
+              op = gzip.open if f.endswith(".gz") else open
+              for d in json.load(op(f, "rt")):
+                  print(d.get("tipo"), d.get("caratteri"), d["nome"][-100:])
+          PY

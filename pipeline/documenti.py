@@ -1199,6 +1199,9 @@ def main():
             r = subprocess.run([sys.executable, __file__, "--una", url, f"{base}/{cig}", cig, titoli.get(cig, "")],
                                capture_output=True, text=True, timeout=240)
             ris = json.loads((r.stdout.strip().splitlines() or ["{}"])[-1] or "{}") or {"esito": "errore", "metodo": "-", "file": 0}
+            for riga in (r.stderr or "").splitlines():          # avvisi utili (RAR non aperti, progetto su cloud)
+                if riga.startswith(("[rar]", "[cloud]")):
+                    print(f"        {cig} {riga[:200]}", flush=True)
         except subprocess.TimeoutExpired:
             ris = {"esito": "troppo lenta", "metodo": "-", "file": 0}
         except Exception as e:
