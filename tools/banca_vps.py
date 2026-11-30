@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 5: profili imprese per l'anteprima con la partita IVA
+# rev 6: profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -84,12 +84,17 @@ OPZ = "delim=';', quote='\"', header=true, all_varchar=true, ignore_errors=true"
 
 print("== tabelle", flush=True)
 lista = ", ".join(f"'{x}'" for x in cig_csv)
+colonne = {c[0].lower() for c in con.execute(f"DESCRIBE SELECT * FROM read_csv('{cig_csv[-1]}', {OPZ}) LIMIT 0").fetchall()}
+print("  colonne CIG:", sorted(colonne), flush=True)
+AQ = "any_value(cig_accordo_quadro)" if "cig_accordo_quadro" in colonne else "NULL"
+MOD = "any_value(modalita_realizzazione)" if "modalita_realizzazione" in colonne else "NULL"
 con.execute(f"""
 CREATE OR REPLACE TABLE lavori AS
 SELECT cig, any_value(cf_amministrazione_appaltante) cf, any_value(denominazione_amministrazione_appaltante) ente,
        any_value(provincia) provincia, any_value(TRY_CAST(importo_lotto AS DOUBLE)) importo,
        any_value(tipo_scelta_contraente) procedura, any_value(TRY_CAST(data_pubblicazione AS DATE)) data_pub,
-       any_value(oggetto_lotto) oggetto, any_value(replace(sezione_regionale, 'SEZIONE REGIONALE ', '')) regione
+       any_value(oggetto_lotto) oggetto, any_value(replace(sezione_regionale, 'SEZIONE REGIONALE ', '')) regione,
+       {AQ}::VARCHAR aq, {MOD}::VARCHAR modalita
 FROM read_csv([{lista}], {OPZ}, union_by_name=true)
 WHERE oggetto_principale_contratto = 'LAVORI'
 GROUP BY cig""")
@@ -216,17 +221,41 @@ try:
     con.execute("""CREATE OR REPLACE TABLE imp AS SELECT * FROM soa WHERE regexp_full_match(cf_imp, '[0-9]{11}')""")
     prov_reg = dict(con.execute("SELECT upper(trim(provincia)), any_value(regione) FROM lavori WHERE provincia IS NOT NULL GROUP BY 1").fetchall())
     vinte = {}
-    for cf_imp, n, rib, tot, enti, ultime in con.execute("""
-      WITH x AS (SELECT v.cf_imp, a.cig, a.rib, a.imp_agg, a.data_agg, l.ente, l.oggetto, l.provincia
-                 FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig
-                 WHERE v.cf_imp IN (SELECT cf_imp FROM imp))
-      SELECT cf_imp, count(*), round(avg(rib) FILTER (WHERE rib > 0 AND rib < 60), 1), round(sum(imp_agg)),
-             (list(ente ORDER BY data_agg DESC))[1:40],
-             (list(struct_pack(d := strftime(data_agg, '%Y-%m'), e := left(ente, 60), o := left(oggetto, 110), i := round(imp_agg), r := round(rib, 2))
-                   ORDER BY data_agg DESC))[1:5]
-      FROM x GROUP BY 1""").fetchall():
-        top_enti = [e for e, _ in __import__("collections").Counter(enti).most_common(3)]
-        vinte[cf_imp] = {"n": n, "rib": rib, "tot": tot, "enti": top_enti, "ultime": ultime}
+    # Ogni contratto (CIG) una volta sola. Si separano: vinti da sola; vinti in raggruppamento (l'importo è dell'intero RTI,
+    # non la quota dell'impresa); accordi quadro (l'importo è il tetto massimo, non lavoro certo); contratti applicativi
+    # (ordini dentro un accordo quadro già vinto: non sono gare nuove).
+    for (cf_imp, contratti, soli, rti, aq, app, tot_soli, tot_rti, rib, enti, ultime, recenti) in con.execute("""
+      WITH k AS (SELECT id, count(DISTINCT cf_imp) k FROM vinc_righe GROUP BY id),
+      x AS (SELECT DISTINCT v.cf_imp, a.cig, a.rib, a.data_agg, l.ente, l.oggetto, k.k > 1 rti,
+                   coalesce(nullif(a.imp_agg, 0), l.importo) val,
+                   (coalesce(trim(l.aq), '') NOT IN ('', 'NULL', 'null') OR l.oggetto ILIKE '%CONTRATTO APPLICATIVO%'
+                     OR l.oggetto ILIKE '%CONTRATTO ATTUATIVO%' OR l.oggetto ILIKE '%CONTRATTO SPECIFICO%') app,
+                   (l.modalita ILIKE '%ACCORDO QUADRO%' OR l.oggetto ILIKE '%ACCORDO QUADRO%') aq0
+            FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN k ON k.id = a.id
+            WHERE v.cf_imp IN (SELECT cf_imp FROM imp)),
+      y AS (SELECT *, aq0 AND NOT app aq FROM x QUALIFY row_number() OVER (PARTITION BY cf_imp, cig ORDER BY data_agg DESC) = 1)
+      SELECT cf_imp,
+             count(*) FILTER (WHERE NOT app),
+             count(*) FILTER (WHERE NOT app AND NOT aq AND NOT rti),
+             count(*) FILTER (WHERE NOT app AND NOT aq AND rti),
+             count(*) FILTER (WHERE aq),
+             count(*) FILTER (WHERE app),
+             round(sum(val) FILTER (WHERE NOT app AND NOT aq AND NOT rti)),
+             round(sum(val) FILTER (WHERE NOT app AND NOT aq AND rti)),
+             round(avg(rib) FILTER (WHERE rib > 0 AND rib < 60 AND NOT app), 1),
+             (list(ente ORDER BY data_agg DESC) FILTER (WHERE NOT app))[1:40],
+             (list(struct_pack(d := strftime(data_agg, '%Y-%m-%d'), e := left(ente, 60), o := left(oggetto, 110), i := round(val),
+                               r := round(rib, 2), t := CASE WHEN app THEN 'app' WHEN aq THEN 'aq' WHEN rti THEN 'rti' ELSE '' END)
+                   ORDER BY data_agg DESC NULLS LAST))[1:8],
+             list(cig) FILTER (WHERE data_agg >= DATE '2025-06-01' OR data_agg IS NULL)
+      FROM y GROUP BY 1""").fetchall():
+        top_enti = [e for e, _ in __import__("collections").Counter(enti or []).most_common(3)]
+        vinte[cf_imp] = {"n": contratti, "soli": soli, "rti": rti, "aq": aq, "app": app, "tot": tot_soli, "tot_rti": tot_rti,
+                         "rib": rib, "enti": top_enti, "ultime": ultime, "cig": recenti or [], "fonte_fino": None}
+    fino = con.execute("SELECT strftime(max(data_agg), '%Y-%m-%d') FROM agg WHERE data_agg <= current_date").fetchone()[0]
+    for v in vinte.values():
+        v["fonte_fino"] = fino
+    print("  aggiudicazioni ANAC fino al", fino, flush=True)
     conc_imp = {}
     for cf_imp, wcf, nome, n in con.execute("""
       WITH f AS (SELECT DISTINCT cf_imp, upper(trim(prov)) p, cat FROM imp),

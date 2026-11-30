@@ -276,6 +276,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .ap-sub{color:var(--ink2);margin-top:6px}.ap-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .ap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
 .ap-k{padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 1px var(--line)}
+.ap-det{display:block;font-style:normal;font-size:12.5px;line-height:1.45;color:var(--ink3);margin-top:8px}
 .ap-k b{display:block;font-size:30px;letter-spacing:-.03em}.ap-k span{font-size:13px;color:var(--ink2)}
 .ap-cols{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px}
 .ap-card{padding:22px;border-radius:22px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 1px var(--line)}
@@ -709,7 +710,7 @@ const eur=v=>v>=1e9?(v/1e9).toFixed(1).replace('.',',')+' mld €':v>=1e6?(v/1e6
 const slug=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
 const tc=s=>{s=String(s||'').trim();return s===s.toUpperCase()?s.toLowerCase().replace(/(^|[\s'(.-])([a-zà-ù])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(S\.?r\.?l|S\.?p\.?a|S\.?n\.?c|S\.?a\.?s)\b\.?/gi,m=>m.toUpperCase()):s};
 const sc=s=>{s=String(s||'').trim();if(s===s.toUpperCase())s=s.toLowerCase();return s.charAt(0).toUpperCase()+s.slice(1)};
-const mese=d=>{const M=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];return d&&d.length>=7?M[+d.slice(5,7)-1]+' '+d.slice(0,4):(d||'')};
+const mese=d=>{const M=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];return d&&d.length>=7?(d.length>=10?(+d.slice(8,10))+' ':'')+M[+d.slice(5,7)-1]+' '+d.slice(0,4):(d||'')};
 const cat=c=>c.replace(/^(O[GS])(\d+)/,'$1 $2');
 const clRom=c=>{c=String(c||'').toUpperCase().replace(/\s|-/g,'');return c.endsWith('BIS')?c.slice(0,-3)+'-bis':c};
 const data=s=>{const d=new Date(s+'T12:00:00');return d.toLocaleDateString('it-IT',{day:'numeric',month:'short'})};
@@ -743,13 +744,20 @@ f.addEventListener('submit',async e=>{
   const chips=x.soa.map(s=>'<span class="chip on">'+esc(cat(s[0]))+(s[1]?' · '+esc(clRom(s[1])):'')+'</span>').join('');
   const kpi=[
     ['<b>'+gare.length+'</b><span>gare aperte per te'+(reg?' in '+esc(reg):'')+(tot?' · '+eur(tot):'')+'</span>'],
-    [v?'<b>'+v.n+'</b><span>lavori aggiudicati dal 2023 (gare e affidamenti)'+(v.tot?' · '+eur(v.tot):'')+'</span>':'<b>–</b><span>nessun lavoro aggiudicato nei dati ANAC 2023-2025</span>'],
+    [v?'<b>'+v.n+'</b><span>contratti di lavori vinti dal 2023'+(v.fino?' al '+esc(mese(v.fino)):'')+(v.anno?', di cui <strong>'+v.anno+' nel '+esc(String(v.fino).slice(0,4))+'</strong>':'')+'</span>'
+       +(v.soli!=null?'<em class="ap-det">'+[v.soli?v.soli+' da sola'+(v.tot?' per '+eur(v.tot):''):'',
+          v.rti?v.rti+' in raggruppamento'+(v.tot_rti?' ('+eur(v.tot_rti)+' è il valore dell\'intero raggruppamento, non la tua quota)':''):'',
+          v.aq?v.aq+(v.aq>1?' accordi quadro':' accordo quadro'):'',
+          v.app?'più '+v.app+' ordini dentro accordi quadro già vinti':''].filter(Boolean).join(' · ')+'</em>':'')
+      :'<b>–</b><span>nessun lavoro vinto negli avvisi ANAC dal 2023 a oggi</span>'],
     [v&&v.rib?'<b>'+String(v.rib).replace('.',',')+'%</b><span>il tuo ribasso medio nelle gare vinte</span>':'<b>'+lav.length+'</b><span>lavori in arrivo nelle tue categorie</span>']];
   const liG=gare.slice(0,6).map(g=>{const d=giorni(g.s);return '<div class="ap-li"><a href="'+esc(g.u||'#')+'" target="_blank" rel="noopener"><b>'+esc(sc(g.t).slice(0,120))+'</b></a><small>'+esc(tc(g.e))+' · '+eur(g.v)+' · '+esc(g.c.map(cat).join(', '))+' · scade '+data(g.s)+quando(d)+(g.k==='indagine'?' · cerca imprese da invitare':'')+'</small></div>'}).join('')
      ||'<div class="ap-li">Oggi nessuna gara aperta nelle tue categorie in '+esc(reg||'regione')+'. Ti avvisiamo appena esce.</div>';
   const liC=(x.conc||[]).map(c=>'<div class="ap-li"><b>'+esc(tc(c.nome))+'</b><small>'+c.n+' gare vinte nelle tue categorie e nella tua provincia</small></div>').join('')
      ||'<div class="ap-li">Nessun concorrente ricorrente nella tua provincia: il mercato è aperto.</div>';
-  const liV=v&&v.ultime?v.ultime.slice(0,3).map(u=>'<div class="ap-li"><b>'+esc(sc(u.o))+'</b><small>'+esc(tc(u.e))+' · '+eur(u.i)+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(mese(u.d))+'</small></div>').join(''):'';
+  const TAG={rti:'in raggruppamento',aq:'accordo quadro: importo massimo',app:'ordine dentro un accordo quadro'};
+  const liV=v&&v.ultime?v.ultime.slice(0,5).map(u=>'<div class="ap-li"><b>'+esc(sc(u.o))+'</b><small>'+esc(tc(u.e))+(u.i?' · '+eur(u.i):'')+(TAG[u.t]?' · '+TAG[u.t]:'')+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(mese(u.d))+'</small></div>').join('')
+     +(v.fino?'<div class="ap-li"><small>Aggiornato agli avvisi ANAC del '+esc(mese(v.fino))+'</small></div>':''):'';
   const liL=lav.slice(0,3).map(l=>'<div class="ap-li"><b>'+esc(sc(l.t))+'</b><small>'+esc(l.e)+(l.co.length?' · '+esc(l.co.join(', ')):'')+' · '+eur(l.v)+' · '+(l.pr?'progettazione già affidata':'gara entro 12 mesi: '+l.p+'%')+'</small></div>').join('');
   box.innerHTML='<div class="ap glass"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+esc(tc(x.nome))+'</h2>'
    +'<p class="ap-sub">'+esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità</p><div class="ap-chips">'+chips+'</div>'
