@@ -523,7 +523,9 @@ def browser_scarica(url, cig="", titolo=""):
             if os.environ.get("DEBUG_BROWSER") and resp.request.resource_type in ("xhr", "fetch"):
                 corpo = ""
                 try:
-                    corpo = resp.text()[:400] if "json" in ct or "xml" in ct else ""
+                    corpo = resp.text()[:1500] if "json" in ct or "xml" in ct else ""
+                    if "graphql" in u:
+                        corpo = f"REQ={(resp.request.post_data or '')[:1500]} RESP={corpo}"
                 except Exception:
                     pass
                 print(f"[rete] {resp.request.method} {resp.status} {ct[:30]} {u[:160]} {corpo!r}", file=sys.stderr)
