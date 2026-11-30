@@ -1,17 +1,17 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 30/11/2026 05:17 · 23 giorni · 611 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 08:39 · 23 giorni · 611 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 420 su 611 (69%)**
+- **Lette con i documenti: 421 su 611 (69%)**
 - Sulle gare con documenti pubblici (escluse 25 a inviti): **72%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 420 |
+| ok | 421 |
 | nessun file trovato | 97 |
-| bloccata | 53 |
+| bloccata | 52 |
 | documenti riservati agli invitati | 25 |
 | sito non raggiungibile ora | 7 |
 | troppo lenta | 3 |
@@ -23,8 +23,8 @@ Ultimo aggiornamento: 30/11/2026 05:17 · 23 giorni · 611 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 50 |
 | da sistemare (lettore o sito) | 49 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 49 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 49 |
 | gara a inviti (documenti solo agli invitati) | 25 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
@@ -34,7 +34,7 @@ Ultimo aggiornamento: 30/11/2026 05:17 · 23 giorni · 611 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 41 | 47 | nessun file trovato 22, bloccata 20, sito non raggiungibile ora 5 |
+| Traspare | 42 | 46 | nessun file trovato 22, bloccata 19, sito non raggiungibile ora 5 |
 | TuttoGare | 53 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
 | www.acquistinretepa.it | 2 | 18 | nessun file trovato 18 |
 | Maggioli PortaleAppalti | 103 | 11 | nessun file trovato 4, troppo lenta 2, sito con certificato non valido 2, file senza testo 2, sito non raggiungibile ora 1 |
@@ -85,7 +85,6 @@ Ultimo aggiornamento: 30/11/2026 05:17 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/26 | BDF68F50AF | www.ats-brianza.it | nessun file trovato | https://www.ats-brianza.it |
 | 2026/11/26 | BDF018EC1C | eprocurement.gruppofs.it | bloccata (HTTP 500) | http://eprocurement.gruppofs.it |
 | 2026/11/26 | BCEC107BE9 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
-| 2026/11/25 | BDF4F8A6EE | Traspare | bloccata (HTTP 403) | https://massafra.traspare.com/announcements/861 |
 | 2026/11/25 | BDF282113B | TuttoGare | documenti riservati agli invitati | https://parmainfrastrutture.tuttogare.it/gare/dettaglio.php?codice=738 |
 | 2026/11/25 | BDF26B225F | sardegnacat.regione.sardegna.it | nessun file trovato | https://sardegnacat.regione.sardegna.it/Application/CustomDoc/DettaglioProcedura.asp?ID=10 |
 | 2026/11/25 | BDF18B24C2 | Traspare | nessun file trovato | https://trasparenza.comune.cremona.it/bandi-gara-contratti/atti-amministrazioni-aggiudicat |
@@ -149,3 +148,4 @@ Ultimo aggiornamento: 30/11/2026 05:17 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/17 | BDD21A5351 | sardegnacat.regione.sardegna.it | nessun file trovato | https://sardegnacat.regione.sardegna.it/Application/CustomDoc/DettaglioProcedura.asp?ID=10 |
 | 2026/11/17 | BDD1815F26 | Traspare | bloccata (HTTP 403) | https://unipi.amministrazionetrasparente.cineca.it/archivio105_procedure-dal-01012024_0_53 |
 | 2026/11/17 | BDD1753F0E | Maggioli PortaleAppalti | sito con certificato non valido | https://infogare.comune.brescia.it/PortaleAppalti/it/procedure/codice/G13101 |
+| 2026/11/17 | BDCFC612A9 | www.muzza.it | link senza file | https://www.muzza.it/ |
