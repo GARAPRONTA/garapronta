@@ -27,35 +27,60 @@ button,input,select{font:inherit;color:inherit}
 img,svg{display:block}
 
 /* ---------- sfondo vivo: dà al vetro qualcosa da rifrangere ---------- */
-.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
-.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.75;will-change:transform}
-.b1{width:60vmax;height:60vmax;left:-15vmax;top:-20vmax;background:radial-gradient(circle,#cfe6ff 0%,transparent 65%);animation:drift1 26s ease-in-out infinite}
-.b2{width:55vmax;height:55vmax;right:-20vmax;top:10vh;background:radial-gradient(circle,#dcefff 0%,transparent 65%);animation:drift2 32s ease-in-out infinite}
-.b3{width:45vmax;height:45vmax;left:20vw;bottom:-25vmax;background:radial-gradient(circle,#e9ddff 0%,transparent 65%);animation:drift3 38s ease-in-out infinite}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#eef1f8}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.9;will-change:transform}
+.b1{width:62vmax;height:62vmax;left:-16vmax;top:-22vmax;background:radial-gradient(circle,#5ac8fa 0%,#0a84ff55 38%,transparent 68%);animation:drift1 26s ease-in-out infinite}
+.b2{width:56vmax;height:56vmax;right:-20vmax;top:6vh;background:radial-gradient(circle,#bf5af2aa 0%,#5e5ce655 40%,transparent 68%);animation:drift2 32s ease-in-out infinite}
+.b3{width:48vmax;height:48vmax;left:18vw;bottom:-26vmax;background:radial-gradient(circle,#ff9f0aaa 0%,#ff375f44 42%,transparent 68%);animation:drift3 38s ease-in-out infinite}
+.b4{width:34vmax;height:34vmax;left:40vw;top:30vh;background:radial-gradient(circle,#30d15888 0%,transparent 66%);animation:drift2 44s ease-in-out infinite reverse}
 @keyframes drift1{50%{transform:translate(12vw,10vh) scale(1.1)}}
 @keyframes drift2{50%{transform:translate(-14vw,8vh) scale(.92)}}
 @keyframes drift3{50%{transform:translate(-8vw,-12vh) scale(1.08)}}
+.grid{position:absolute;inset:0;opacity:.35;background-image:radial-gradient(rgba(29,29,31,.16) 1px,transparent 1.2px);background-size:22px 22px}
 .grain{position:absolute;inset:0;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-/* ---------- liquid glass ---------- */
+/* ---------- Liquid Glass ----------
+   Come il materiale di iOS 26: vetro quasi trasparente (poca sfocatura), lente che piega lo sfondo sul bordo,
+   riflesso del bordo che segue la luce (il puntatore), leggera aberrazione cromatica, ombra morbida.
+   La rifrazione vera (SVG feDisplacementMap dentro backdrop-filter) funziona nei browser Chromium;
+   Safari e Firefox ricevono lo stesso vetro senza la lente. */
 .glass{
+  --tint:.16; --blur:2px;
   position:relative;isolation:isolate;
-  background:linear-gradient(180deg,rgba(255,255,255,.62),rgba(255,255,255,.38));
-  -webkit-backdrop-filter:blur(28px) saturate(190%);backdrop-filter:blur(28px) saturate(190%);
+  background:linear-gradient(180deg,rgba(255,255,255,calc(var(--tint) + .08)),rgba(255,255,255,var(--tint)));
+  -webkit-backdrop-filter:blur(var(--blur)) saturate(180%) brightness(1.05);
+  backdrop-filter:blur(var(--blur)) saturate(180%) brightness(1.05);
   border-radius:var(--r);
   box-shadow:
-    inset 0 1px 0 rgba(255,255,255,.95),
-    inset 0 0 0 1px rgba(255,255,255,.55),
-    inset 0 -10px 24px -18px rgba(255,255,255,.9),
-    0 1px 1px rgba(0,0,0,.03),
-    0 18px 50px -20px rgba(30,40,80,.22);
+    inset 0 0 0 .5px rgba(255,255,255,.55),
+    inset 1.5px 1.5px 0 -.5px rgba(255,255,255,.95),
+    inset -1px -1px 0 -.5px rgba(255,255,255,.55),
+    inset 0 0 18px -6px rgba(255,255,255,.65),
+    0 1px 2px rgba(0,0,0,.04),
+    0 14px 40px -16px rgba(20,30,70,.28);
+  transition:transform .5s var(--spring),box-shadow .4s var(--ease);
 }
-.glass::after{ /* riflesso speculare che segue il dito/mouse */
+.glass.lens{backdrop-filter:var(--lens) blur(var(--blur)) saturate(180%) brightness(1.05)}
+/* bordo speculare: un filo di luce che gira col puntatore */
+.glass::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1.2px;z-index:1;
+  background:conic-gradient(from var(--ang,135deg) at 50% 50%,rgba(255,255,255,.95),rgba(255,255,255,.08) 22%,rgba(255,255,255,0) 40%,rgba(255,255,255,.55) 52%,rgba(255,255,255,.06) 70%,rgba(255,255,255,.95));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+}
+/* riflesso morbido sulla superficie, dove "batte la luce" */
+.glass::after{
   content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
-  background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.55),transparent 45%);
-  opacity:var(--glow,0);transition:opacity .4s var(--ease);
+  background:radial-gradient(360px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.42),transparent 55%);
+  opacity:var(--glow,.55);transition:opacity .4s var(--ease);
 }
-.glass:hover{--glow:1}
+.glass:hover{--glow:.9}
+.btn.glass:active,.chip:active{transform:scale(.96)}
+/* vetro "regular" per i riquadri con tanto testo: un po' più denso, per leggere bene */
+.form-card.glass,.ap.glass,.faq.glass,.zona.glass,.price.glass{--tint:.5;--blur:14px}
+.tile.glass,.stat.glass,.sector.glass{--tint:.34;--blur:8px}
+@media (prefers-reduced-transparency:reduce){.glass{--tint:.85;--blur:20px}.glass.lens{backdrop-filter:blur(20px)}}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}.glass{transition:none}}
 
 /* ---------- nav ---------- */
 .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;
@@ -278,7 +303,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 </style>
 </head>
 <body>
-<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grain"></div></div>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div><div class="grid"></div><div class="grain"></div></div>
+<svg id="lgdefs" width="0" height="0" style="position:absolute" aria-hidden="true"><defs></defs></svg>
 
 <nav class="nav glass" id="nav">
   <a href="#" class="logo"><i></i>GaraPronta</a>
@@ -556,14 +582,55 @@ function count(el){
 }
 function fillBars(){document.querySelectorAll('#bars .fill').forEach((f,i)=>setTimeout(()=>f.style.width=(f.dataset.w/22*100)+'%',i*140))}
 
-/* riflesso del vetro che segue il puntatore */
-document.querySelectorAll('.glass').forEach(g=>{
-  g.addEventListener('pointermove',e=>{
-    const r=g.getBoundingClientRect();
-    g.style.setProperty('--mx',(e.clientX-r.left)+'px');
-    g.style.setProperty('--my',(e.clientY-r.top)+'px');
-  });
-});
+/* Liquid Glass: lente sul bordo (solo Chromium supporta un filtro SVG dentro backdrop-filter) e luce che segue il puntatore */
+const LG=(()=>{
+  const ua=navigator.userAgent,chromium=/(Chrome|Chromium)\//.test(ua)&&!/CriOS|FxiOS|Firefox/.test(ua);  // su iPhone tutti i browser sono WebKit: niente lente
+  const ridotto=matchMedia('(prefers-reduced-transparency: reduce)').matches;
+  const defs=document.querySelector('#lgdefs defs');let n=0;
+  function mappa(w,h,r,bez){            // spostamento verso l'interno vicino al bordo: il vetro "curva" e piega lo sfondo
+    const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),im=x.createImageData(w,h),d=im.data;
+    const cx=w/2,cy=h/2,ax=w/2-r,ay=h/2-r;
+    const sdf=(px,py)=>{const qx=Math.abs(px-cx)-ax,qy=Math.abs(py-cy)-ay;
+      return Math.hypot(Math.max(qx,0),Math.max(qy,0))+Math.min(Math.max(qx,qy),0)-r};
+    for(let j=0;j<h;j++)for(let i=0;i<w;i++){
+      const px=i+.5,py=j+.5,dist=-sdf(px,py);let dx=0,dy=0;
+      if(dist>=0&&dist<bez){
+        const t=1-dist/bez,forza=t*t*(3-2*t)*t;                 // cupola: quasi zero all'interno, massima sul bordo
+        const gx=sdf(px+1,py)-sdf(px-1,py),gy=sdf(px,py+1)-sdf(px,py-1),l=Math.hypot(gx,gy)||1;
+        dx=-gx/l*forza;dy=-gy/l*forza;
+      }
+      const k=(j*w+i)*4;d[k]=128+dx*127;d[k+1]=128+dy*127;d[k+2]=128;d[k+3]=255;
+    }
+    x.putImageData(im,0,0);return c.toDataURL();
+  }
+  function lente(el){
+    const r=el.getBoundingClientRect(),w=Math.round(r.width),h=Math.round(r.height);
+    if(w<20||h<20||w*h>1.6e6)return;
+    const rad=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||24,h/2,w/2);
+    const bez=Math.min(26,Math.max(10,Math.min(w,h)*.28)),sc=Math.min(46,bez*1.7);
+    const id='lg'+(++n),f=document.createElementNS('http://www.w3.org/2000/svg','filter');
+    f.setAttribute('id',id);f.setAttribute('x','0');f.setAttribute('y','0');f.setAttribute('width',w);f.setAttribute('height',h);
+    f.setAttribute('filterUnits','userSpaceOnUse');f.setAttribute('color-interpolation-filters','sRGB');
+    const cm=(c)=>'<feColorMatrix type="matrix" values="'+(c==='r'?'1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0':c==='g'?'0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0':'0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0')+'"';
+    f.innerHTML='<feImage href="'+mappa(w,h,rad,bez)+'" x="0" y="0" width="'+w+'" height="'+h+'" result="m"/>'
+      +'<feDisplacementMap in="SourceGraphic" in2="m" scale="'+sc+'" xChannelSelector="R" yChannelSelector="G" result="dr"/>'+cm('r')+' in="dr" result="r"/>'
+      +'<feDisplacementMap in="SourceGraphic" in2="m" scale="'+(sc*.93)+'" xChannelSelector="R" yChannelSelector="G" result="dg"/>'+cm('g')+' in="dg" result="g"/>'
+      +'<feDisplacementMap in="SourceGraphic" in2="m" scale="'+(sc*.86)+'" xChannelSelector="R" yChannelSelector="G" result="db"/>'+cm('b')+' in="db" result="b"/>'
+      +'<feBlend in="r" in2="g" mode="screen" result="rg"/><feBlend in="rg" in2="b" mode="screen"/>';
+    const vecchio=el.dataset.lg&&document.getElementById(el.dataset.lg);if(vecchio)vecchio.remove();
+    defs.append(f);el.dataset.lg=id;el.style.setProperty('--lens','url(#'+id+')');el.classList.add('lens');
+  }
+  function luce(el){
+    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+      el.style.setProperty('--mx',x+'px');el.style.setProperty('--my',y+'px');
+      el.style.setProperty('--ang',(Math.atan2(y-r.height/2,x-r.width/2)*180/Math.PI+90)+'deg')});
+  }
+  const ro=chromium&&!ridotto?new ResizeObserver(es=>es.forEach(e=>lente(e.target))):null;
+  function vetro(el){if(el.dataset.lgOk)return;el.dataset.lgOk=1;luce(el);if(ro)ro.observe(el)}
+  document.querySelectorAll('.glass').forEach(vetro);
+  new MutationObserver(()=>document.querySelectorAll('.glass').forEach(vetro)).observe(document.body,{childList:true,subtree:true});
+  return {vetro};
+})();
 
 /* nav che si stringe */
 const nav=document.getElementById('nav');
