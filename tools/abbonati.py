@@ -1,0 +1,154 @@
+"""Gare degli abbonati: per ogni abbonato (pipeline/abbonati.json) tutte le gare e le indagini di lavori ancora aperte
+nelle sue categorie e regioni (anche dove la sua categoria è secondaria), e per ognuna cosa manca.
+
+  python tools/abbonati.py gare        -> abbonati/gare.json (stato di ogni gara) + riepilogo
+  python tools/abbonati.py documenti   -> riprova i documenti mancanti, falliti o parziali (pipeline/documenti.py, giorno per giorno)
+  python tools/abbonati.py schede      -> scheda web per OGNI gara di lavori ancora aperta in Italia (niente link rotti)
+"""
+import glob, gzip, json, os, re, subprocess, sys
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
+sys.path.insert(0, "pipeline")
+import garapronta as g
+
+ORA = datetime.now(timezone.utc)
+TIPI = ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA", "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA", "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI")
+NON_RIPROVARE = ("documenti riservati agli invitati",)
+PRINCIPALI = ("disciplinare", "bando", "lettera_invito", "avviso", "capitolato", "computo", "relazione", "progetto", "elenco_prezzi")
+
+
+def aperta(a, it, giorno):
+    s = it.get("scadenza") or a.get("scadenza")
+    if not s:                       # scadenza non scritta nell'avviso: la teniamo se pubblicato da poco
+        return giorno >= (ORA - timedelta(days=45)).strftime("%Y/%m/%d")
+    try:
+        d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)) >= ORA
+    except Exception:
+        return True
+
+
+def gare_aperte():
+    """{cig: (giorno, avviso, item)} per tutte le gare di lavori ancora aperte (ultimo anno)."""
+    out = {}
+    da = (ORA - timedelta(days=365)).strftime("%Y/%m/%d")
+    for f in sorted(glob.glob("data/20*/*/*.json.gz")):
+        giorno = f[5:15]
+        if giorno < da:
+            continue
+        for a in json.load(gzip.open(f, "rt")):
+            if a.get("tipo") != "avviso" or a.get("tipologia") not in TIPI:
+                continue
+            for it in a.get("items") or []:
+                if (it.get("natura") or "").lower() in ("lavori", "works") and it.get("cig") and aperta(a, it, giorno):
+                    out[it["cig"]] = (giorno, a, it)
+    return out
+
+
+def profili():
+    out = []
+    for p in json.load(open("pipeline/abbonati.json"))["abbonati"]:
+        soa, classi = g.leggi_soa(p["soa"])
+        out.append({**p, "soa": soa, "classi": classi, "settore": "Lavori edili", "enti": [], "no_enti": []})
+    return out
+
+
+def stato(cig, giorno):
+    """Cosa abbiamo per questa gara: esito documenti, tipi di documento, computo, resoconto, scheda."""
+    esito, tipi = "mai provati", set()
+    rp = f"testi/{giorno}/rapporto.json"
+    if os.path.exists(rp):
+        for r in json.load(open(rp)):
+            if r["cig"] == cig:
+                esito = r["esito"]
+    for f in glob.glob(f"testi/*/*/*/{cig}/testi.json.gz") + glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"):
+        try:
+            tipi |= {d.get("tipo") for d in json.load(gzip.open(f, "rt")) if (d.get("testo") or "").strip()}
+        except Exception:
+            pass
+    computo = bool(glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"))
+    reso = False
+    rf = f"resoconti/{giorno}.json"
+    if os.path.exists(rf):
+        try:
+            reso = cig in json.load(open(rf))
+        except Exception:
+            pass
+    parziale = esito == "ok" and not (tipi & {"disciplinare", "bando", "lettera_invito", "avviso", "capitolato"})
+    return {"documenti": esito, "tipi": sorted(t for t in tipi if t), "computo": computo, "cosa_si_fa": reso,
+            "scheda": os.path.exists(f"g/{cig}.html"), "parziale": parziale}
+
+
+def gare():
+    tutte = gare_aperte()
+    per_giorno = defaultdict(list)
+    for cig, (giorno, a, it) in tutte.items():
+        per_giorno[giorno].append(dict(a, items=[it]))
+    out = {}
+    for p in profili():
+        avvisi = [a for l in per_giorno.values() for a in l]
+        b, i, _, _ = g.per_iscritto(avvisi, p)
+        soa = set(p["soa"])
+        cercano = [(a, it) for a in avvisi for it in a["items"] if it.get("cat") and g.prevalente(it) not in soa
+                   and soa & set(it["cat"]) and g.regione(it) in g.regioni_di(p)]
+        for a, it in b + i + cercano:
+            giorno = tutte[it["cig"]][0]
+            x = out.setdefault(it["cig"], {"giorno": giorno, "ente": a.get("ente"), "titolo": (it.get("descr") or a.get("titolo") or "")[:120],
+                                           "link": a.get("link"), "abbonati": []})
+            if p["piva"] not in x["abbonati"]:
+                x["abbonati"].append(p["piva"])
+    for cig, x in out.items():
+        x.update(stato(cig, x["giorno"]))
+    os.makedirs("abbonati", exist_ok=True)
+    json.dump({"aggiornato": ORA.isoformat(), "gare": out}, open("abbonati/gare.json", "w"), ensure_ascii=False, indent=1)
+    c = Counter()
+    for x in out.values():
+        c["gare"] += 1
+        c["scheda"] += x["scheda"]
+        c["documenti ok"] += x["documenti"] == "ok" and not x["parziale"]
+        c["documenti parziali"] += x["parziale"]
+        c["computo"] += x["computo"]
+        c["cosa si fa"] += x["cosa_si_fa"]
+    print("Gare degli abbonati:", dict(c))
+    print("Esiti documenti:", dict(Counter(re.sub(r"\(.*", "", x["documenti"]).strip() for x in out.values())))
+    return out
+
+
+def documenti():
+    out = json.load(open("abbonati/gare.json"))["gare"] if os.path.exists("abbonati/gare.json") else gare()
+    da_fare = defaultdict(list)
+    for cig, x in out.items():
+        if x["documenti"].startswith(NON_RIPROVARE):
+            continue
+        if x["documenti"] != "ok" or x["parziale"] or not x["computo"]:
+            da_fare[x["giorno"]].append(cig)
+    for giorno, cigs in sorted(da_fare.items()):
+        d = datetime.strptime(giorno, "%Y/%m/%d").strftime("%d/%m/%Y")
+        print(f"== {d}: riprovo {len(cigs)} gare dell'abbonato", flush=True)
+        try:
+            subprocess.run([sys.executable, "pipeline/documenti.py"], env={**os.environ, "DATA": d, "SOLO_CIG": ",".join(cigs)}, timeout=2400)
+        except Exception as ex:
+            print("   non riuscito:", ex, flush=True)
+    gare()
+
+
+def schede():
+    """Scheda di ogni gara di lavori ancora aperta (con il resoconto del suo giorno, se c'è)."""
+    per_giorno = defaultdict(list)
+    for cig, (giorno, a, it) in gare_aperte().items():
+        per_giorno[giorno].append(dict(a, items=[it], tipologia=("BANDI" if a["tipologia"] in ("BANDI", "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI")
+                                                                 else "INDAGINI_DI_MERCATO_SOTTO_SOGLIA")))
+    n = 0
+    for giorno, avvisi in sorted(per_giorno.items()):
+        rp = f"resoconti/{giorno}.json"
+        g.RESOCONTI = json.load(open(rp)) if os.path.exists(rp) else {}
+        g._COERENZA.clear()
+        try:
+            n += g.scrivi_schede(avvisi)
+        except Exception as ex:
+            print("  schede", giorno, ex, flush=True)
+    print("Schede delle gare aperte scritte:", n)
+
+
+if __name__ == "__main__":
+    {"gare": gare, "documenti": documenti, "schede": schede}[sys.argv[1] if len(sys.argv) > 1 else "gare"]()
