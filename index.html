@@ -679,7 +679,7 @@ const LG=(()=>{
   function tinta(){document.querySelectorAll('.btn-accent:not(.tint)').forEach(b=>{if(!b.parentElement.closest('.glass'))b.classList.add('glass','tint')})}
   tinta();
   const ro=chromium&&!ridotto?new ResizeObserver(es=>es.forEach(e=>lente(e.target))):null;
-  function vetro(el){if(el.dataset.lgOk)return;el.dataset.lgOk=1;luce(el);if(ro)ro.observe(el)}
+  function vetro(el){if(el.dataset.lgOk)return;el.dataset.lgOk=1;luce(el);if(ro&&!el.classList.contains('note'))ro.observe(el)}  // le notifiche si muovono e cambiano misura: niente lente, solo vetro
   document.querySelectorAll('.glass').forEach(vetro);
   new MutationObserver(()=>{tinta();document.querySelectorAll('.glass').forEach(vetro)}).observe(document.body,{childList:true,subtree:true});
   return {vetro};
