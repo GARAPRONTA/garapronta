@@ -21,7 +21,7 @@ jobs:
       - name: Strumenti (pdf, firme digitali, browser automatico)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends poppler-utils sshpass p7zip-full tesseract-ocr tesseract-ocr-ita antiword catdoc >/dev/null
-          sudo apt-get install -y -qq --no-install-recommends 7zip unrar >/dev/null 2>&1 || true   # per i progetti in RAR
+          for x in 7zip unrar unar libarchive-tools; do sudo apt-get install -y -qq --no-install-recommends $x >/dev/null 2>&1 || echo "manca $x"; done   # per i progetti in RAR
           pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
       - name: Documenti mancanti o parziali delle gare degli abbonati
         env:

@@ -861,7 +861,8 @@ def espandi(files, livello=0):
                     open(a, "wb").write(data)
                     subprocess.run(["7z", "x", "-y", f"-o{d}/x", a], capture_output=True, timeout=300)
                     if arch == "rar" and not any(fs for _, _, fs in os.walk(f"{d}/x")):     # il 7z di Ubuntu non apre i RAR
-                        for cmd in (["7zz", "x", "-y", f"-o{d}/x", a], ["unrar", "x", "-o+", a, f"{d}/x/"]):
+                        for cmd in (["7zz", "x", "-y", f"-o{d}/x", a], ["unrar", "x", "-o+", a, f"{d}/x/"],
+                                    ["unar", "-f", "-o", f"{d}/x", a], ["bsdtar", "-xf", a, "-C", f"{d}/x"]):
                             try:
                                 os.makedirs(f"{d}/x", exist_ok=True)
                                 subprocess.run(cmd, capture_output=True, timeout=300)
@@ -869,6 +870,8 @@ def espandi(files, livello=0):
                                 continue
                             if any(fs for _, _, fs in os.walk(f"{d}/x")):
                                 break
+                        else:
+                            print(f"[rar] non riesco ad aprire {nome[:80]} ({len(data)//1024} KB)", file=sys.stderr)
                     for root, _, fs in os.walk(f"{d}/x"):
                         for f in fs:
                             if _utile(f) and len(interni) < 40:
@@ -1003,11 +1006,25 @@ def una(url, cart, cig="", titolo=""):
     esterni, presi = link_esterni(files), 0
     for u in esterni:
         try:
-            files.append(scarica_esterno(u))
-            metodo += "+cloud"
-            presi += 1
-        except Exception:
-            pass
+            nome_e, buf = scarica_esterno(u)
+            if buf[:4] in (b"%PDF", b"Rar!") or buf[:2] == b"PK" or buf[:6] == b"7z\xbc\xaf\x27\x1c":
+                files.append((nome_e, buf))
+                metodo += "+cloud"
+                presi += 1
+                continue
+            print(f"[cloud] {u[:90]} -> pagina web ({len(buf)} byte), provo col browser", file=sys.stderr)
+        except Exception as e:
+            print(f"[cloud] {u[:90]} -> {type(e).__name__}, provo col browser", file=sys.stderr)
+        try:            # pagine di condivisione che scaricano solo da un pulsante (webmail dell'ente, Carbonio, OneDrive)
+            _, fb = browser_scarica(u)
+            fb = [(n, d) for n, d in fb if d[:4] in (b"%PDF", b"Rar!") or d[:2] == b"PK" or d[:6] == b"7z\xbc\xaf\x27\x1c"]
+            if fb:
+                files += fb
+                metodo += "+cloud"
+                presi += 1
+            print(f"[cloud] browser: {len(fb)} file", file=sys.stderr)
+        except Exception as e:
+            print(f"[cloud] browser errore {e!r}"[:200], file=sys.stderr)
     nf = 0
     if files:
         docs = salva_gara(files, cart)
@@ -1312,7 +1329,6 @@ def main():
         vecchio = [r for r in json.load(open(f"{base}/rapporto.json")) if r["cig"] not in nuovi]   # tutte le altre restano com'erano
         rapporto = vecchio + rapporto
     # gare a lotti: i documenti sono gli stessi per tutti i lotti dello stesso avviso -> li copio a ogni lotto
-    import shutil
     fatti = {r["cig"]: r for r in rapporto}
     for a in avvisi:
         if a.get("tipo") != "avviso" or a.get("tipologia") not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
