@@ -1,21 +1,21 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 29/11/2026 22:49 · 24 giorni · 635 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 05:17 · 23 giorni · 611 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 434 su 635 (68%)**
-- Sulle gare con documenti pubblici (escluse 26 a inviti): **71%**
+- **Lette con i documenti: 420 su 611 (69%)**
+- Sulle gare con documenti pubblici (escluse 25 a inviti): **72%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 434 |
-| nessun file trovato | 101 |
-| bloccata | 56 |
-| documenti riservati agli invitati | 26 |
-| sito non raggiungibile ora | 8 |
-| sito con certificato non valido | 3 |
+| ok | 420 |
+| nessun file trovato | 97 |
+| bloccata | 53 |
+| documenti riservati agli invitati | 25 |
+| sito non raggiungibile ora | 7 |
 | troppo lenta | 3 |
+| sito con certificato non valido | 2 |
 | file senza testo | 2 |
 | link senza file | 2 |
 
@@ -23,29 +23,29 @@ Ultimo aggiornamento: 29/11/2026 22:49 · 24 giorni · 635 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 54 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 52 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 50 |
 | da sistemare (lettore o sito) | 49 |
-| gara a inviti (documenti solo agli invitati) | 26 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 11 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 49 |
+| gara a inviti (documenti solo agli invitati) | 25 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 42 | 50 | bloccata 22, nessun file trovato 22, sito non raggiungibile ora 5, documenti riservati agli invitati 1 |
-| TuttoGare | 54 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
-| www.acquistinretepa.it | 2 | 19 | nessun file trovato 19 |
-| Maggioli PortaleAppalti | 106 | 12 | nessun file trovato 4, sito con certificato non valido 3, troppo lenta 2, file senza testo 2, sito non raggiungibile ora 1 |
-| www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
+| Traspare | 41 | 47 | nessun file trovato 22, bloccata 20, sito non raggiungibile ora 5 |
+| TuttoGare | 53 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
+| www.acquistinretepa.it | 2 | 18 | nessun file trovato 18 |
+| Maggioli PortaleAppalti | 103 | 11 | nessun file trovato 4, troppo lenta 2, sito con certificato non valido 2, file senza testo 2, sito non raggiungibile ora 1 |
+| www.sintel.regione.lombardia.it | 6 | 8 | nessun file trovato 8 |
 | acquisti.stradeanas.it | 0 | 8 | bloccata 7, nessun file trovato 1 |
-| app.albofornitori.it | 0 | 6 | nessun file trovato 5, sito non raggiungibile ora 1 |
-| eprocurement.gruppofs.it | 0 | 5 | bloccata 5 |
-| piattaforma.asmecomm.it | 25 | 4 | documenti riservati agli invitati 4 |
+| app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
+| piattaforma.asmecomm.it | 24 | 4 | documenti riservati agli invitati 4 |
 | www.ariaspa.it | 2 | 4 | nessun file trovato 4 |
+| eprocurement.gruppofs.it | 0 | 4 | bloccata 4 |
 | eappalti.regione.fvg.it | 0 | 4 | bloccata 3, nessun file trovato 1 |
-| sardegnacat.regione.sardegna.it | 37 | 3 | nessun file trovato 2, bloccata 1 |
+| sardegnacat.regione.sardegna.it | 36 | 3 | nessun file trovato 2, bloccata 1 |
 | www.comune.verona.it | 1 | 2 | nessun file trovato 2 |
 | comune.rho.mi.it | 1 | 2 | nessun file trovato 2 |
 | vigevano.e-pal.it | 0 | 2 | nessun file trovato 2 |
@@ -55,15 +55,15 @@ Ultimo aggiornamento: 29/11/2026 22:49 · 24 giorni · 635 gare di lavori (bandi
 | www.fvgstrade.it | 0 | 2 | nessun file trovato 2 |
 | autobrennero.acquistitelematici.it | 1 | 2 | bloccata 2 |
 | www.empulia.it | 0 | 2 | nessun file trovato 2 |
-| start.toscana.it | 30 | 1 | bloccata 1 |
-| intercenter.regione.emilia-romagna.it | 26 | 1 | nessun file trovato 1 |
-| www.polimi.it | 0 | 1 | nessun file trovato 1 |
+| intercenter.regione.emilia-romagna.it | 24 | 1 | nessun file trovato 1 |
+| start.toscana.it | 28 | 1 | bloccata 1 |
 | cuctorredelgreco.acquistitelematici.it | 1 | 1 | nessun file trovato 1 |
 | acquistisacbo.tlk.app.jaggaer.com | 0 | 1 | bloccata 1 |
 | adespa.acquistitelematici.it | 0 | 1 | nessun file trovato 1 |
 | acquisti.gruppocap.it | 0 | 1 | bloccata 1 |
 | gransassolagapark.acquistitelematici.it | 0 | 1 | bloccata 1 |
 | ingate.invitalia.it | 0 | 1 | bloccata 1 |
+| www.halleyweb.com | 1 | 1 | sito non raggiungibile ora 1 |
 
 ## Ultime gare perse (più recenti prima)
 
