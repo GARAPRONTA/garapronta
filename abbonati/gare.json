@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T18:34:19.634075+00:00",
+ "aggiornato": "2026-11-30T19:24:57.132127+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -342,11 +342,16 @@
    ],
    "documenti": "ok",
    "tipi": [
+    "altro",
+    "capitolato",
+    "computo",
     "disciplinare",
+    "elenco_prezzi",
     "modulistica",
-    "progetto"
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
    "parziale": false
@@ -747,10 +752,14 @@
     "altro",
     "bando",
     "capitolato",
+    "computo",
     "disciplinare",
-    "modulistica"
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false
