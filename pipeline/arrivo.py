@@ -237,10 +237,11 @@ def per_utente(u, max_n=6):
         for x in d["lavori"]:
             if soa and (x.get("cat") or "").replace(" ", "") not in soa:
                 continue
-            if (x.get("p12") or 0) < 20:
+            # solo i segnali forti: progettazione già affidata, oppure probabilità di gara entro 12 mesi dal 30% in su
+            if not x.get("prog") and (x.get("p12") or 0) < 30:
                 continue
             pool.append((reg, x))
-    pool.sort(key=lambda t: (-(t[1].get("p12") or 0) // 10, -t[1]["costo"]))
+    pool.sort(key=lambda t: (not t[1].get("prog"), -(t[1].get("p12") or 0), -t[1]["costo"]))
     return pool[:max_n], len(pool)
 
 
@@ -258,7 +259,7 @@ def blocco_email(u, INK="#1d1d1f", INK2="#6e6e73", INK3="#86868b", BLU="#007aff"
     link = f"{SITE}g/arrivo/{slug(reg0)}.html" + (f"?cat={cat}" if cat else "")
     return (f"""<div style="margin:34px 0 14px"><div style="font-size:13px;font-weight:600;color:{BLU};margin-bottom:4px">Lavori in arrivo</div>
 <div style="font-size:24px;font-weight:700;letter-spacing:-.03em;color:{INK}">Le gare che usciranno</div>
-<div style="font-size:14px;color:{INK2};margin-top:4px">Lavori già finanziati nella tua zona e nelle tue categorie, non ancora in gara ({tot} in tutto). Tra 150.000 € e 1 milione l'ente invita almeno 5 imprese, scelte con indagini di mercato o dai suoi elenchi: conviene iscriversi adesso.</div></div>
+<div style="font-size:14px;color:{INK2};margin-top:4px">Lavori già finanziati nella tua zona e nelle tue categorie, non ancora in gara, solo quelli più vicini alla gara ({tot} in tutto). Tra 150.000 € e 1 milione l'ente invita almeno 5 imprese, scelte con indagini di mercato o dai suoi elenchi: conviene iscriversi adesso.</div></div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{righe}</table>
 <div style="padding-top:10px"><a href="{e(link)}" style="color:{BLU};font-size:14px;font-weight:600;text-decoration:none">Tutti i lavori in arrivo →</a></div></td></tr></table>""")

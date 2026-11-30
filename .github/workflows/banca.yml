@@ -33,10 +33,10 @@ jobs:
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           python3 -c "import json,gzip; r=json.load(gzip.open('indici/ribassi.json.gz','rt')); print('anni', r.get('anni'), 'concorrenza', len(r.get('conc', {})))"
-          mkdir -p /tmp/salva && cp -r indici g /tmp/salva/
+          mkdir -p /tmp/salva/indici /tmp/salva/g && cp indici/*.json.gz /tmp/salva/indici/ && rm -f /tmp/salva/indici/arrivo_* && cp g/*.html /tmp/salva/g/ 2>/dev/null; true
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
-            cp -r /tmp/salva/indici /tmp/salva/g .
+            cp /tmp/salva/indici/*.json.gz indici/ && cp /tmp/salva/g/*.html g/ 2>/dev/null; true
             git add indici g
             git diff --cached --quiet && { echo "niente da salvare"; exit 0; }
             git commit -q -m "Indici ANAC $(date -u +%F)" && git push -q origin HEAD:main && { echo "salvato"; exit 0; }

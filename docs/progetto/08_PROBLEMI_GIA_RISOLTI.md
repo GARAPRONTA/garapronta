@@ -30,3 +30,5 @@
 | Copertura gonfiata (83%) dopo una prova mirata | L'unione del rapporto teneva solo le gare già lette e quelle riprovate | Unione corretta: restano tutte le altre; 144 righe ripristinate dalla storia git |
 | Comune di Roma (SUAFF) senza documenti | Pagina Angular: elenco da API pubblica, file da GET .../trasparenza/{id}/repositorydoc/{idDocumentoDownload}; la gara vera sta su TuttoGare del Comune (idEproc nella scheda) | roma_suaff() + salto a appalti.comune.roma.it/gare/dettaglio.php?codice={idEproc}; negoziate senza bando = a inviti |
 | Numeri del parser come "5.78 kg" | Il punto delle migliaia italiano a volte è letto come decimale | DA SISTEMARE in computo.voci(): quantità con il punto delle migliaia |
+
+- 30/11: il salvataggio della banca ANAC (banca.yml) copiava tutta la cartella indici e tutte le pagine g/, e così riportava indietro i file dei lavori in arrivo scritti da arrivo.yml. Ora salva solo i suoi indici (non arrivo_*) e solo le schede g/*.html. File dei lavori in arrivo ripristinati dal commit bae7605, senza rifare il calcolo.
