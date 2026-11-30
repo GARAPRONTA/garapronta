@@ -1298,6 +1298,26 @@ def main():
         nuovi = {r["cig"] for r in rapporto}
         vecchio = [r for r in json.load(open(f"{base}/rapporto.json")) if r["cig"] not in nuovi]   # tutte le altre restano com'erano
         rapporto = vecchio + rapporto
+    # gare a lotti: i documenti sono gli stessi per tutti i lotti dello stesso avviso -> li copio a ogni lotto
+    import shutil
+    fatti = {r["cig"]: r for r in rapporto}
+    for a in avvisi:
+        if a.get("tipo") != "avviso" or a.get("tipologia") not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
+            continue
+        lotti = [it["cig"] for it in a.get("items") or [] if it.get("cig") and (it.get("natura") or "").lower() == "lavori"]
+        primo = next((c for c in lotti if c in fatti), None)
+        if not primo:
+            continue
+        for c in lotti:
+            if c == primo or (c in fatti and fatti[c].get("esito") == "ok"):
+                continue
+            if fatti[primo].get("esito") == "ok" and os.path.isdir(f"{base}/{primo}"):
+                os.makedirs(f"{base}/{c}", exist_ok=True)
+                for f in os.listdir(f"{base}/{primo}"):
+                    if f.endswith(".json.gz"):
+                        shutil.copyfile(f"{base}/{primo}/{f}", f"{base}/{c}/{f}")
+            r = {**fatti[primo], "cig": c, "lotto_di": primo}
+            rapporto = [x for x in rapporto if x["cig"] != c] + [r]
     os.makedirs(base, exist_ok=True)
     json.dump(rapporto, open(f"{base}/rapporto.json", "w"), ensure_ascii=False, indent=1)
     if not solo:
