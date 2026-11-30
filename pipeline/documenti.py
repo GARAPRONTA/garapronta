@@ -860,6 +860,15 @@ def espandi(files, livello=0):
                     a = os.path.join(d, "a." + arch)
                     open(a, "wb").write(data)
                     subprocess.run(["7z", "x", "-y", f"-o{d}/x", a], capture_output=True, timeout=300)
+                    if arch == "rar" and not any(fs for _, _, fs in os.walk(f"{d}/x")):     # il 7z di Ubuntu non apre i RAR
+                        for cmd in (["7zz", "x", "-y", f"-o{d}/x", a], ["unrar", "x", "-o+", a, f"{d}/x/"]):
+                            try:
+                                os.makedirs(f"{d}/x", exist_ok=True)
+                                subprocess.run(cmd, capture_output=True, timeout=300)
+                            except FileNotFoundError:
+                                continue
+                            if any(fs for _, _, fs in os.walk(f"{d}/x")):
+                                break
                     for root, _, fs in os.walk(f"{d}/x"):
                         for f in fs:
                             if _utile(f) and len(interni) < 40:
@@ -922,7 +931,7 @@ def salva_gara(files, cart):
     return docs
 
 
-CONDIVISI = re.compile(r"https?://[^\s\"'<>]*?(?:/index\.php)?/s/[A-Za-z0-9]{8,}|https?://(?:www\.)?dropbox\.com/[^\s\"'<>]+|"
+CONDIVISI = re.compile(r"https?://[^\s\"'<>]+/files/public/link/access/[A-Za-z0-9]{12,}|https?://[^\s\"'<>]*?(?:/index\.php)?/s/[A-Za-z0-9]{8,}|https?://(?:www\.)?dropbox\.com/[^\s\"'<>]+|"
                        r"https?://drive\.google\.com/[^\s\"'<>]+|https?://(?:[\w-]+\.)?sharepoint\.com/[^\s\"'<>]+", re.I)
 
 
@@ -937,9 +946,13 @@ def link_esterni(files):
             _, t = testo_da(nome, data)
         except Exception:
             continue
+        # link spezzati su due righe nel PDF ("...access/pev7QtLP2Q\n   k0UEslgjz2TU6ew...")
+        t = re.sub(r"(/files/public/link/access/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
         for u in CONDIVISI.findall(t.replace("\n", " ")):
             u = u.rstrip(".,;)")
-            if "/s/" in u and "drive.google" not in u:            # Nextcloud / ownCloud: cartella o file condiviso
+            if "/files/public/link/access/" in u:                  # condivisione della webmail dell'ente (Open-Xchange)
+                out.append(u)
+            elif "/s/" in u and "drive.google" not in u:            # Nextcloud / ownCloud: cartella o file condiviso
                 out.append(u.split("?")[0].rstrip("/") + "/download")
             elif "dropbox.com" in u:
                 out.append(re.sub(r"([?&])dl=0", r"\1dl=1", u) if "dl=" in u else u + ("&" if "?" in u else "?") + "dl=1")
