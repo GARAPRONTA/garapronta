@@ -49,5 +49,11 @@ for r, x in R.items():
     }
 out['_periodo'] = f'{lim:%m/%Y} - {oggi:%m/%Y}'
 json.dump(out, open('dati/regioni.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+# copia anche dentro la home, così il rapporto della zona non resta mai vuoto (anche se il file non si carica)
+import re as _re
+_h = open('index.html').read()
+_d = json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+_h = _re.sub(r'<!--ZDATI-->.*?<!--/ZDATI-->', lambda m: '<!--ZDATI-->' + _d + '<!--/ZDATI-->', _h, flags=_re.S)
+open('index.html', 'w').write(_h)
 it = out['Italia']; print(out['_periodo'], it['affidamenti'], it['lavori_valore_stimato'], it['lavori_mediana'], it['enti_attivi'])
 print('Lazio', out['Lazio']['affidamenti'], out['Lazio']['top_enti'][:3], out['Lazio']['mesi'])
