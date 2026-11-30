@@ -15,7 +15,7 @@ jobs:
       - env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
         run: |
           sudo apt-get install -y -qq sshpass >/dev/null
-          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "for d in partecipanti partecipanti-gare operatori-economici; do echo \$d; curl -sI -A 'Mozilla/5.0' https://dati.anticorruzione.it/opendata/download/dataset/\$d/filesystem/\${d}_csv.zip | head -3; done; ls /opt/garapronta/anac | head -40" >> docs/diag/fonti_piva.txt 2>&1 || true
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta/anac; for d in partecipanti operatori-economici; do echo \$d; curl -s -A 'Mozilla/5.0' -o /tmp/\$d.zip https://dati.anticorruzione.it/opendata/download/dataset/\$d/filesystem/\${d}_csv.zip; ls -la /tmp/\$d.zip; unzip -l /tmp/\$d.zip 2>&1 | tail -3; unzip -p /tmp/\$d.zip 2>/dev/null | head -3; done; head -2 attestato_CKAN.csv; wc -l attestato_CKAN.csv; cut -d';' -f1-3 attestato_CKAN.csv | head -1" >> docs/diag/fonti_piva.txt 2>&1 || true
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"

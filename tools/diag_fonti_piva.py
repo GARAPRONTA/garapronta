@@ -14,3 +14,5 @@ for piva in ("00651720666", "01555340692"):
             out.append(f"{url[-40:]} ERRORE {ex}")
 open("docs/diag/fonti_piva.txt", "w").write("\n".join(out))
 print("\n".join(out))
+
+# rev 2
