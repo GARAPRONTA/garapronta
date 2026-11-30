@@ -21,8 +21,17 @@ print("regioni sistemate dalla provincia:", sistemate)
 # ---- aggiornamento fino a ieri: gli esiti pubblicati ogni giorno sulla Pubblicità legale ANAC (archivio data/AAAA/MM/GG.json.gz).
 #      I file ANAC delle aggiudicazioni arrivano solo fino a fine 2025: qui si aggiungono i contratti dopo, senza doppioni (stesso CIG).
 import glob, re
-APP = re.compile(r"CONTRATT[OI] (APPLICATIV|ATTUATIV|SPECIFIC)|ORDINATIVO", re.I)
-AQ = re.compile(r"ACCORDO QUADRO", re.I)
+# stesse regole del server (tools/banca_vps.py): ordini dentro accordi quadro, importi plausibili, doppioni, date
+AQ = re.compile(r"ACCORDO\s+QUADRO|\bA\.?\s?Q\.?\b", re.I)
+ORD = re.compile(r"\b(ODL|ODA|ORDINE DI LAVORO|ORDINATIVO)\b|CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)", re.I)
+LEGATO = re.compile(r"APPLICATIV|ATTUATIV|ADESIONE|IN EMISSIONE|\bSU\s+(L.)?A\.?\s?Q|DERIVAT|SPECIFIC|\bC\.?\s?A\.?\s*N|INCARICO", re.I)
+EUR = {"I": 258e3, "II": 516e3, "III": 1033e3, "IIIBIS": 1.5e6, "IV": 2582e3, "IVBIS": 3.5e6, "V": 5165e3, "VI": 10329e3, "VII": 15494e3, "VIII": 1e12}
+def cap(x):
+    return max([EUR.get(re.sub(r"[\s-]", "", (c or "").upper()), 0) for _, c in x.get("soa") or []] or [0]) * 1.2
+def chiave(u):
+    n = lambda t: re.sub(r"[^A-Z]", "", (t or "").upper())
+    return (n(u.get("e"))[:20], round(u.get("i") or 0), n(u.get("o"))[:40]) if u.get("i") else None
+oggi = __import__("datetime").date.today().isoformat()
 pvl, ultimo = {}, None
 for f in sorted(glob.glob("data/20*/*/*.json.gz")):
     try:
@@ -39,19 +48,30 @@ for f in sorted(glob.glob("data/20*/*/*.json.gz")):
                 continue
             soggetti = {s.get("cf") for s in it.get("aggiudicatari") or [] if s.get("cf")}
             testo = (it.get("descr") or "") + " " + (a.get("titolo") or "")
-            app = bool(APP.search(testo))
+            app = bool(ORD.search(testo) or (AQ.search(testo) and LEGATO.search(testo)))
             tipo = "app" if app else "aq" if AQ.search(testo) else "rti" if len(soggetti) > 1 else ""
+            base, off = it.get("valore") or 0, it.get("vincente") or 0
+            val = off if off > 0 and (base <= 0 or off <= base * 1.5) else base
             for cf in soggetti:
                 cf = re.sub(r"^IT", "", cf.strip().upper())
                 if cf in d["imprese"]:
-                    pvl.setdefault(cf, {})[it["cig"]] = {"d": (a.get("pubblicato") or "")[:10], "e": (a.get("ente") or "")[:60],
-                        "o": (it.get("descr") or a.get("titolo") or "")[:110], "i": round(it.get("vincente") or it.get("valore") or 0),
-                        "r": 0, "t": tipo, "fonte": "pvl"}
+                    i = val if val <= 3e9 and (tipo in ("rti", "aq") or val <= max(cap(d["imprese"][cf]) * 10, 20e6)) else 0
+                    dd = (a.get("pubblicato") or "")[:10]
+                    pvl.setdefault(cf, {})[it["cig"]] = {"d": dd if dd <= oggi else None, "e": (a.get("ente") or "")[:60],
+                        "o": (it.get("descr") or a.get("titolo") or "")[:110], "i": round(i), "r": 0, "t": tipo, "fonte": "pvl"}
 aggiunti = 0
 for cf, x in d["imprese"].items():
     v = x.get("vinte")
     gia = set((v or {}).pop("cig", []) or [])
-    nuovi = [r for c, r in (pvl.get(cf) or {}).items() if c not in gia]
+    visti = {chiave(u) for u in (v or {}).get("ultime") or [] if u and chiave(u)}
+    nuovi = []
+    for c, r in sorted((pvl.get(cf) or {}).items(), key=lambda kv: kv[1]["d"] or "", reverse=True):
+        k = chiave(r)
+        if c in gia or (k and k in visti):
+            continue
+        if k:
+            visti.add(k)
+        nuovi.append(r)
     if not nuovi:
         if v:
             v["fino"] = ultimo
@@ -78,7 +98,8 @@ for cf, x in d["imprese"].items():
     v = x.get("vinte")
     if v:
         v.pop("cig", None)
-        v["anno"] = sum(1 for r in (pvl.get(cf) or {}).values() if r["d"].startswith(anno) and r["t"] != "app")
+        v["anno"] = sum(1 for r in (pvl.get(cf) or {}).values() if (r["d"] or "").startswith(anno) and r["t"] != "app")
+        v["ultime"] = [u for u in v.get("ultime") or [] if u]
 print("contratti aggiunti dalla Pubblicità legale:", aggiunti, "· archivio fino al", ultimo)
 gruppi = {}
 for cf, x in d["imprese"].items():

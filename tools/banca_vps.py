@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 6: profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
+# rev 7: profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -224,16 +224,39 @@ try:
     # Ogni contratto (CIG) una volta sola. Si separano: vinti da sola; vinti in raggruppamento (l'importo è dell'intero RTI,
     # non la quota dell'impresa); accordi quadro (l'importo è il tetto massimo, non lavoro certo); contratti applicativi
     # (ordini dentro un accordo quadro già vinto: non sono gare nuove).
-    for (cf_imp, contratti, soli, rti, aq, app, tot_soli, tot_rti, rib, enti, ultime, recenti) in con.execute("""
+    # Regole uguali per tutte le imprese:
+    #  - ordine dentro un accordo quadro (non è una gara nuova): CIG collegato a un accordo quadro, oppure ODL/ODA/ordinativo,
+    #    oppure testo che parla di accordo quadro insieme a applicativo/attuativo/adesione/"in emissione"/"su AQ"/"C.A. n."
+    #  - importo: quello di aggiudicazione se plausibile (non oltre 1,5 volte la base), altrimenti la base di gara
+    #  - importo incompatibile con la SOA dell'impresa (da sola oltre 10 volte la classifica massima) = errore di registrazione:
+    #    il contratto resta, l'importo no
+    #  - stesso ente, stesso importo, stesso oggetto = stesso lavoro registrato due volte: si tiene una volta
+    #  - date future = errore di registrazione: senza data
+    con.execute(r"""CREATE OR REPLACE MACRO eur_cl(c) AS CASE upper(replace(replace(c, ' ', ''), '-', ''))
+        WHEN 'I' THEN 258000 WHEN 'II' THEN 516000 WHEN 'III' THEN 1033000 WHEN 'IIIBIS' THEN 1500000 WHEN 'IV' THEN 2582000
+        WHEN 'IVBIS' THEN 3500000 WHEN 'V' THEN 5165000 WHEN 'VI' THEN 10329000 WHEN 'VII' THEN 15494000 WHEN 'VIII' THEN 1e12 ELSE 0 END""")
+    for (cf_imp, contratti, soli, rti, aq, app, tot_soli, tot_rti, rib, enti, ultime, recenti) in con.execute(r"""
       WITH k AS (SELECT id, count(DISTINCT cf_imp) k FROM vinc_righe GROUP BY id),
-      x AS (SELECT DISTINCT v.cf_imp, a.cig, a.rib, a.data_agg, l.ente, l.oggetto, k.k > 1 rti,
-                   coalesce(nullif(a.imp_agg, 0), l.importo) val,
-                   (coalesce(trim(l.aq), '') NOT IN ('', 'NULL', 'null') OR l.oggetto ILIKE '%CONTRATTO APPLICATIVO%'
-                     OR l.oggetto ILIKE '%CONTRATTO ATTUATIVO%' OR l.oggetto ILIKE '%CONTRATTO SPECIFICO%') app,
-                   (l.modalita ILIKE '%ACCORDO QUADRO%' OR l.oggetto ILIKE '%ACCORDO QUADRO%') aq0
-            FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN k ON k.id = a.id
-            WHERE v.cf_imp IN (SELECT cf_imp FROM imp)),
-      y AS (SELECT *, aq0 AND NOT app aq FROM x QUALIFY row_number() OVER (PARTITION BY cf_imp, cig ORDER BY data_agg DESC) = 1)
+      cap AS (SELECT cf_imp, max(eur_cl(classe)) * 1.2 cap FROM imp GROUP BY 1),
+      x AS (SELECT DISTINCT v.cf_imp, a.cig, a.rib, CASE WHEN a.data_agg <= current_date THEN a.data_agg END data_agg, l.ente, l.oggetto, k.k > 1 rti,
+                   CASE WHEN a.imp_agg > 0 AND (coalesce(l.importo, 0) <= 0 OR a.imp_agg <= l.importo * 1.5) THEN a.imp_agg
+                        WHEN l.importo > 0 THEN l.importo END val0,
+                   (coalesce(trim(l.aq), '') NOT IN ('', 'NULL', 'null')
+                    OR regexp_matches(l.oggetto, '\b(ODL|ODA|ORDINE DI LAVORO|ORDINATIVO)\b', 'i')
+                    OR (regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|\bA\.?\s?Q\.?\b', 'i')
+                        AND regexp_matches(l.oggetto, 'APPLICATIV|ATTUATIV|ADESIONE|IN EMISSIONE|\bSU\s+(L.)?A\.?\s?Q|DERIVAT|SPECIFIC|\bC\.?\s?A\.?\s*N|INCARICO', 'i'))
+                    OR regexp_matches(l.oggetto, 'CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)', 'i')) app,
+                   (l.modalita ILIKE '%ACCORDO QUADRO%' OR regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|\bA\.?\s?Q\.?\b', 'i')) aq0,
+                   cap.cap
+            FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN k ON k.id = a.id JOIN cap ON cap.cf_imp = v.cf_imp),
+      x2 AS (SELECT *, aq0 AND NOT app aq,
+                    CASE WHEN val0 > 3e9 THEN NULL
+                         WHEN NOT rti AND NOT (aq0 AND NOT app) AND val0 > greatest(cap * 10, 20e6) THEN NULL ELSE val0 END val
+             FROM x),
+      y0 AS (SELECT * FROM x2 QUALIFY row_number() OVER (PARTITION BY cf_imp, cig ORDER BY data_agg DESC NULLS LAST) = 1),
+      y AS (SELECT * FROM y0 QUALIFY val IS NULL OR row_number() OVER (
+              PARTITION BY cf_imp, left(regexp_replace(upper(ente), '[^A-Z]', '', 'g'), 20), round(val),
+                           left(regexp_replace(upper(oggetto), '[^A-Z]', '', 'g'), 40) ORDER BY data_agg DESC NULLS LAST) = 1)
       SELECT cf_imp,
              count(*) FILTER (WHERE NOT app),
              count(*) FILTER (WHERE NOT app AND NOT aq AND NOT rti),
@@ -245,7 +268,7 @@ try:
              round(avg(rib) FILTER (WHERE rib > 0 AND rib < 60 AND NOT app), 1),
              (list(ente ORDER BY data_agg DESC) FILTER (WHERE NOT app))[1:40],
              (list(struct_pack(d := strftime(data_agg, '%Y-%m-%d'), e := left(ente, 60), o := left(oggetto, 110), i := round(val),
-                               r := round(rib, 2), t := CASE WHEN app THEN 'app' WHEN aq THEN 'aq' WHEN rti THEN 'rti' ELSE '' END)
+                               r := round(rib, 2), t := CASE WHEN aq THEN 'aq' WHEN rti THEN 'rti' ELSE '' END)
                    ORDER BY data_agg DESC NULLS LAST) FILTER (WHERE NOT app))[1:8],
              list(cig) FILTER (WHERE data_agg >= DATE '2025-06-01' OR data_agg IS NULL)
       FROM y GROUP BY 1""").fetchall():
