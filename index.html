@@ -324,6 +324,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .ap-sub{color:var(--ink2);margin-top:6px}.ap-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .ap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
 .ap-k{padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 1px var(--line)}
+.ap-reg{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;font-weight:600}.ap-reg select{max-width:260px;padding:9px 12px}
+.ap-chips button.chip{border:0;cursor:pointer}
 .ap-det{display:block;font-style:normal;font-size:12.5px;line-height:1.45;color:var(--ink3);margin-top:8px}
 .ap-k b{display:block;font-size:30px;letter-spacing:-.03em}.ap-k span{font-size:13px;color:var(--ink2)}
 .ap-cols{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px}
@@ -800,23 +802,30 @@ f.addEventListener('submit',async e=>{
   if(!valida(p)){err.className='err';err.textContent='Controlla la partita IVA: servono 11 cifre valide.';return}
   err.textContent='Cerco la tua impresa…';
   const shard=await js('g/imp/'+p.slice(0,3)+'.json');
-  const x=shard&&shard.imprese&&shard.imprese[p];
-  sec.style.display='block';
-  if(!x){
-    err.textContent=MSG;
-    box.innerHTML='<div class="ap mat"><h2>Non troviamo un\'attestazione SOA valida.</h2><p class="ap-sub">Per questa partita IVA non c\'è una SOA in corso di validità nei dati ANAC. Se lavori sotto i 150.000 €, dove la SOA non serve, scegli tu categorie e zona: domani mattina ricevi le prime gare.</p><div class="ap-cta"><a href="#prova" class="btn btn-accent">Scegli categorie e zona</a></div></div>';
-    sec.scrollIntoView({behavior:'smooth'});return}
-  err.textContent=MSG;
-  const reg=x.reg?tc(x.reg):null, regS=reg?regioneSito(reg):null;
-  const cats=new Set(x.soa.map(s=>s[0].replace(/\s/g,'')));
-  const [ap,arr]=await Promise.all([reg?js('g/aperte/'+slug(reg)+'.json'):null, reg?js('g/arrivo/'+slug(reg)+'.json'):null]);
-  const gare=((ap&&ap.gare)||[]).filter(g=>g.c.length&&cats.has(g.c[0]));   // la categoria prevalente è tra le sue
+  const x=(shard&&shard.imprese&&shard.imprese[p])||{nome:null,soa:[],reg:null,ignota:true};
+  sec.style.display='block';err.textContent=MSG;
+  const conSoa=x.soa&&x.soa.length>0;
+  // categorie: dalla SOA; senza SOA le sceglie l'impresa (partiamo da quelle dei lavori che ha già avuto)
+  const sel=new Set(conSoa?x.soa.map(s=>s[0].replace(/\s/g,'')):(x.cat_v||[]).map(c=>c[0].replace(/\s/g,'')).filter(c=>/^O[GS]\d/.test(c)).slice(0,3));
+  let reg=x.reg?regioneSito(tc(x.reg))||tc(x.reg):null, tutteCat=false;
+  const cache={};
+  async function dati(r){if(!r)return {};if(!cache[r]){const s=slug(r);const [ap,arr,zo]=await Promise.all([js('g/aperte/'+s+'.json'),js('g/arrivo/'+s+'.json'),conSoa?null:js('g/zona/'+s+'.json')]);cache[r]={ap,arr,zo}}return cache[r]}
+  async function disegna(){
+  const {ap,arr,zo}=await dati(reg);
+  const cats=sel;
+  const gare=((ap&&ap.gare)||[]).filter(g=>g.c.length&&cats.has(g.c[0].replace(/\s/g,'')))   // la categoria prevalente è tra le sue
+       .sort((a,b)=>conSoa?0:((a.v>150000)-(b.v>150000)));
+  const sotto=gare.filter(g=>g.v<=150000).length;
   const tot=gare.reduce((a,g)=>a+(g.v||0),0);
-  const lav=((arr&&arr.lavori)||[]).filter(l=>cats.has(l.c)).sort((a,b)=>(b.pr-a.pr)||((b.p||0)-(a.p||0))||(b.v-a.v));
+  const lav=((arr&&arr.lavori)||[]).filter(l=>cats.has(String(l.c).replace(/\s/g,''))).sort((a,b)=>(b.pr-a.pr)||((b.p||0)-(a.p||0))||(b.v-a.v));
   const v=x.vinte;
-  const chips=x.soa.map(s=>'<span class="chip on">'+esc(cat(s[0]))+(s[1]?' · '+esc(clRom(s[1])):'')+'</span>').join('');
+  const ELENCO=[...new Set([...PRINC.map(c=>c.replace(/\s/g,'')),...cats,...(tutteCat?TUTTE.map(c=>c.replace(/\s/g,'')):[])])];
+  const chips=conSoa?x.soa.map(s=>'<span class="chip on">'+esc(cat(s[0]))+(s[1]?' · '+esc(clRom(s[1])):'')+'</span>').join('')
+     :ELENCO.map(c=>'<button type="button" class="chip'+(cats.has(c)?' on':'')+'" data-c="'+esc(c)+'">'+esc(cat(c))+'</button>').join('')
+      +(tutteCat?'':'<button type="button" class="chip" data-tutte="1" style="background:none;box-shadow:inset 0 0 0 1px var(--line)">Altre categorie…</button>');
+  const scegliReg=!conSoa?'<label class="ap-reg">Zona <select id="apReg" class="inp">'+REGIONI.filter(r=>r!=='Tutta Italia').map(r=>'<option'+(r===reg?' selected':'')+'>'+esc(r)+'</option>').join('')+(reg?'':'<option selected disabled>scegli la regione</option>')+'</select></label>':'';
   const kpi=[
-    ['<b>'+gare.length+'</b><span>gare aperte per te'+(reg?' in '+esc(reg):'')+(tot?' · '+eur(tot):'')+'</span>'],
+    ['<b>'+gare.length+'</b><span>gare aperte per te'+(reg?' in '+esc(reg):'')+(tot?' · '+eur(tot):'')+(!conSoa&&gare.length?' · <strong>'+sotto+' fino a 150.000 €</strong>':'')+'</span>'],
     [v?'<b>'+v.n+'</b><span>contratti di lavori vinti dal 2023'+(v.fino?' al '+esc(mese(v.fino)):'')+(v.anno?', di cui <strong>'+v.anno+' nel '+esc(String(v.fino).slice(0,4))+'</strong>':'')+'</span>'
        +(v.soli!=null?'<em class="ap-det">'+[v.soli?v.soli+' da sola'+(v.tot?' per '+eur(v.tot):''):'',
           v.rti?v.rti+' in raggruppamento'+(v.tot_rti?' ('+eur(v.tot_rti)+' è il valore dell\'intero raggruppamento, non la tua quota)':''):'',
@@ -824,29 +833,55 @@ f.addEventListener('submit',async e=>{
           v.app?'più '+v.app+' ordini dentro accordi quadro già vinti':''].filter(Boolean).join(' · ')+'</em>':'')
       :'<b>–</b><span>nessun lavoro vinto negli avvisi ANAC dal 2023 a oggi</span>'],
     [v&&v.rib?'<b>'+String(v.rib).replace('.',',')+'%</b><span>il tuo ribasso medio nelle gare vinte</span>':'<b>'+lav.length+'</b><span>lavori in arrivo nelle tue categorie</span>']];
-  const liG=gare.slice(0,6).map(g=>{const d=giorni(g.s);return '<div class="ap-li"><a href="'+esc(g.u||'#')+'" target="_blank" rel="noopener"><b>'+esc(sc(g.t).slice(0,120))+'</b></a><small>'+esc(tc(g.e))+' · '+eur(g.v)+' · '+esc(g.c.map(cat).join(', '))+' · scade '+data(g.s)+quando(d)+(g.k==='indagine'?' · cerca imprese da invitare':'')+'</small></div>'}).join('')
+  const liG=!cats.size?'<div class="ap-li">Scegli qui sopra le categorie dei lavori che fai.</div>'
+     :gare.slice(0,6).map(g=>{const d=giorni(g.s);return '<div class="ap-li"><a href="'+esc(g.u||'#')+'" target="_blank" rel="noopener"><b>'+esc(sc(g.t).slice(0,120))+'</b></a><small>'+esc(tc(g.e))+' · '+eur(g.v)+' · '+esc(g.c.map(cat).join(', '))+' · scade '+data(g.s)+quando(d)+(g.k==='indagine'?' · cerca imprese da invitare':'')+(!conSoa&&g.v>150000?' · <b style="color:var(--warn)">sopra 150.000 €: serve la SOA o un partner con SOA</b>':'')+'</small></div>'}).join('')
      ||'<div class="ap-li">Oggi nessuna gara aperta nelle tue categorie in '+esc(reg||'regione')+'. Ti avvisiamo appena esce.</div>';
-  const liC=(x.conc||[]).map(c=>'<div class="ap-li"><b>'+esc(tc(c.nome))+'</b><small>'+c.n+' gare vinte nelle tue categorie e nella tua provincia</small></div>').join('')
-     ||'<div class="ap-li">Nessun concorrente ricorrente nella tua provincia: il mercato è aperto.</div>';
+  // chi vince contro di te: con SOA le gare della sua provincia; senza SOA chi prende gli affidamenti diretti nelle categorie scelte
+  let liC;
+  if(conSoa){liC=(x.conc||[]).map(c=>'<div class="ap-li"><b>'+esc(tc(c.nome))+'</b><small>'+c.n+' gare vinte nelle tue categorie e nella tua provincia</small></div>').join('')
+     ||'<div class="ap-li">Nessun concorrente ricorrente nella tua provincia: il mercato è aperto.</div>'}
+  else{const sum={};let tutti=0;cats.forEach(c=>{const d=zo&&zo.diretti&&zo.diretti[c];if(!d)return;tutti+=d.n;d.top.forEach(t=>{sum[t.v]=(sum[t.v]||0)+t.n})});
+    const mio=String(x.nome||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+    liC=Object.entries(sum).filter(([k])=>k.toUpperCase().replace(/[^A-Z0-9]/g,'')!==mio).sort((a,b)=>b[1]-a[1]).slice(0,4)
+      .map(([k,n])=>'<div class="ap-li"><b>'+esc(tc(k))+'</b><small>'+n+' lavori avuti senza gara nelle tue categorie in '+esc(reg)+', ultimi 12 mesi</small></div>').join('')
+      +(tutti?'<div class="ap-li"><small>'+num(tutti)+' affidamenti diretti nelle tue categorie in '+esc(reg)+' negli ultimi 12 mesi.</small></div>':'')
+      ||'<div class="ap-li">'+(cats.size?'Nessun concorrente ricorrente nelle tue categorie in '+esc(reg||'regione')+'.':'Scegli le categorie per vedere chi prende i lavori.')+'</div>'}
   const TAG={rti:'in raggruppamento',aq:'accordo quadro: importo massimo',app:'ordine dentro un accordo quadro'};
   const liV=v&&v.ultime?v.ultime.filter(u=>u.t!=='app').slice(0,5).map(u=>'<div class="ap-li"><b>'+esc(sc(u.o))+'</b><small>'+esc(tc(u.e))+(u.i?' · '+eur(u.i):'')+(TAG[u.t]?' · '+TAG[u.t]:'')+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(mese(u.d))+'</small></div>').join('')
      +(v.fino?'<div class="ap-li"><small>Aggiornato agli avvisi ANAC del '+esc(mese(v.fino))+'</small></div>':''):'';
   const liL=lav.slice(0,3).map(l=>'<div class="ap-li"><b>'+esc(sc(l.t))+'</b><small>'+esc(l.e)+(l.co.length?' · '+esc(l.co.join(', ')):'')+' · '+eur(l.v)+' · '+(l.pr?'progettazione già affidata':'gara entro 12 mesi: '+l.p+'%')+'</small></div>').join('');
-  box.innerHTML='<div class="ap mat"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+esc(tc(x.nome))+'</h2>'
-   +'<p class="ap-sub">'+esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità</p><div class="ap-chips">'+chips+'</div>'
+  // senza SOA: chi affida senza gara le sue categorie, e dove iscriversi
+  let liE='';
+  if(!conSoa&&zo&&zo.enti){const m={};cats.forEach(c=>(zo.enti[c]||[]).forEach(e=>{const t=m[e.ente]||(m[e.ente]={...e,dir:0,neg:0,val:0});t.dir+=e.dir;t.neg+=e.neg;t.val+=e.val}));
+    liE=Object.values(m).sort((a,b)=>(b.dir+b.neg)-(a.dir+a.neg)).slice(0,6).map(e=>'<div class="ap-li"><b>'+esc(e.ente)+'</b><small>'+(e.prov?esc(e.prov)+' · ':'')+(e.dir+e.neg)+' lavori senza bando in 3 anni ('+e.dir+' diretti, '+e.neg+' su invito)'+(e.rot?' · '+esc(e.rot):'')+'</small>'
+      +((e.elenco||e.piatt)?'<small>'+(e.elenco?'<a href="'+esc(e.elenco)+'" target="_blank" rel="noopener" style="color:var(--ok);font-weight:600">Elenco imprese ›</a> ':'')+(e.piatt?'<a href="'+esc(e.piatt)+'" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">Piattaforma gare ›</a>':'')+'</small>':'')+'</div>').join('')}
+  const titolo=x.nome?esc(tc(x.nome)):'Partita IVA '+esc(p);
+  const sotto_tit=conSoa?esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità'
+     :(x.ignota?'Non risultano lavori a questa partita IVA negli avvisi ANAC dal 2023. ':((x.prov?esc(tc(x.prov))+' · ':'')+(reg?'lavora soprattutto in '+esc(reg)+' · ':'')))
+      +'Senza attestazione SOA: lavori fino a 150.000 €. <b>Tocca le categorie</b> dei lavori che fai: tutto si aggiorna.';
+  box.innerHTML='<div class="ap mat"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+titolo+'</h2>'
+   +'<p class="ap-sub">'+sotto_tit+'</p><div class="ap-chips">'+chips+'</div>'+scegliReg
    +'<div class="ap-grid">'+kpi.map(k=>'<div class="ap-k">'+k+'</div>').join('')+'</div>'
    +'<div class="ap-cols"><div class="ap-card"><h3>Le gare aperte adesso per te</h3>'+liG+'</div>'
    +'<div class="ap-card"><h3>Chi vince contro di te</h3>'+liC+(liV?'<h3 style="margin-top:18px">I tuoi ultimi lavori aggiudicati</h3>'+liV:'')+'</div></div>'
+   +(liE?'<div class="ap-card" style="margin-top:16px"><h3>Chi affida senza gara i tuoi lavori</h3><p class="ap-sub" style="margin:0 0 6px;font-size:14px">Sotto i 150.000 € l\'ente sceglie l\'impresa: iscriversi ai suoi elenchi e alla sua piattaforma è il modo per essere chiamati.</p>'+liE+'</div>':'')
    +(liL?'<div class="ap-card" style="margin-top:16px"><h3>Le gare che usciranno</h3>'+liL+'<div class="ap-li"><a href="g/arrivo/'+slug(reg)+'.html" style="color:var(--accent);font-weight:600">Tutti i lavori in arrivo in '+esc(reg)+' →</a></div></div>':'')
    +'<div class="ap-cta"><button class="btn btn-accent" id="apGo" type="button">Ricevile ogni mattina · 14 giorni gratis</button><span style="font-size:14px;color:var(--ink2)">Categorie e zona sono già compilate: aggiungi solo l\'email.</span></div>'
    +'<p class="ap-src">Fonti: ANAC, attestazioni SOA, aggiudicazioni dal 2023 ed esiti pubblicati ogni giorno fino a ieri (CC BY-SA 4.0); OpenCUP (CC-BY). La ricerca avviene nel tuo browser: al nostro sito arrivano solo le prime tre cifre della partita IVA.</p></div>';
+  if(!conSoa){
+    box.querySelectorAll('.ap-chips [data-c]').forEach(b=>b.onclick=()=>{const c=b.dataset.c;sel.has(c)?sel.delete(c):sel.add(c);disegna()});
+    const t=box.querySelector('[data-tutte]');if(t)t.onclick=()=>{tutteCat=true;disegna()};
+    const rs=document.getElementById('apReg');if(rs)rs.onchange=()=>{reg=rs.value;disegna()};
+  }
   document.getElementById('apGo').onclick=()=>{
     try{
-      picked.clear();x.soa.forEach(s=>{const c=cat(s[0]);picked.add(c);if(s[1])classe[c]=clRom(s[1])});
+      picked.clear();if(conSoa)x.soa.forEach(s=>{const c=cat(s[0]);picked.add(c);if(s[1])classe[c]=clRom(s[1])});else sel.forEach(c=>picked.add(cat(c)));
       disegnaSoa(TUTTE.concat(['Altra']));const sa=document.getElementById('soaAll');if(sa)sa.style.display='none';disegnaClassi();
-      if(regS){regPick.clear();regPick.add(regS);[...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)))}
+      if(reg){regPick.clear();regPick.add(reg);[...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)))}
     }catch(e){}
     document.getElementById('prova').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('mail').focus(),700)};
+  }
+  await disegna();
   sec.scrollIntoView({behavior:'smooth'});
 });
 })();
