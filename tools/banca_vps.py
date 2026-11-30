@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 4: anni dichiarati = anni con dati veri
+# rev 5: profili imprese per l'anteprima con la partita IVA
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -209,6 +209,51 @@ with gzip.open(f"{OUT}/partner.json.gz", "wt", encoding="utf-8") as f:
     json.dump({"generato": str(date.today()), "fonte": "ANAC attestazioni SOA e aggiudicatari (CC BY-SA 4.0)", "province": partner},
               f, ensure_ascii=False, separators=(",", ":"))
 print("  partner: province", len(partner), "· imprese SOA valide", con.execute("select count(distinct cf_imp) from soa").fetchone(), flush=True)
+
+# ---- profilo pubblico delle imprese con SOA (solo partita IVA di 11 cifre: niente ditte individuali col codice fiscale personale)
+#      per l'anteprima "scrivi la tua partita IVA" del sito: SOA, gare vinte, ribasso medio, enti, chi vince nelle stesse gare
+try:
+    con.execute("""CREATE OR REPLACE TABLE imp AS SELECT * FROM soa WHERE regexp_full_match(cf_imp, '[0-9]{11}')""")
+    prov_reg = dict(con.execute("SELECT upper(trim(provincia)), any_value(regione) FROM lavori WHERE provincia IS NOT NULL GROUP BY 1").fetchall())
+    vinte = {}
+    for cf_imp, n, rib, tot, enti, ultime in con.execute("""
+      WITH x AS (SELECT v.cf_imp, a.cig, a.rib, a.imp_agg, a.data_agg, l.ente, l.oggetto, l.provincia
+                 FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig
+                 WHERE v.cf_imp IN (SELECT cf_imp FROM imp))
+      SELECT cf_imp, count(*), round(avg(rib) FILTER (WHERE rib > 0 AND rib < 60), 1), round(sum(imp_agg)),
+             (list(ente ORDER BY data_agg DESC))[1:40],
+             (list(struct_pack(d := strftime(data_agg, '%Y-%m'), e := left(ente, 60), o := left(oggetto, 110), i := round(imp_agg), r := round(rib, 2))
+                   ORDER BY data_agg DESC))[1:5]
+      FROM x GROUP BY 1""").fetchall():
+        top_enti = [e for e, _ in __import__("collections").Counter(enti).most_common(3)]
+        vinte[cf_imp] = {"n": n, "rib": rib, "tot": tot, "enti": top_enti, "ultime": ultime}
+    conc_imp = {}
+    for cf_imp, wcf, nome, n in con.execute("""
+      WITH f AS (SELECT DISTINCT cf_imp, upper(trim(prov)) p, cat FROM imp),
+           w AS (SELECT upper(trim(l.provincia)) p, c.cat, v.cf_imp wcf, any_value(v.denominazione) nome, count(*) n
+                 FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN cat c ON c.cig = a.cig
+                 WHERE a.rib > 0 GROUP BY 1, 2, 3)
+      SELECT f.cf_imp, w.wcf, any_value(w.nome), sum(w.n) n FROM f JOIN w ON w.p = f.p AND w.cat = f.cat
+      WHERE w.wcf <> f.cf_imp GROUP BY 1, 2
+      QUALIFY row_number() OVER (PARTITION BY f.cf_imp ORDER BY sum(w.n) DESC) <= 3""").fetchall():
+        conc_imp.setdefault(cf_imp, []).append({"nome": (nome or "")[:70], "n": int(n)})
+    imprese = {}
+    for cf_imp, nome, prov, cat, classe in con.execute("SELECT cf_imp, nome, prov, cat, classe FROM imp ORDER BY cf_imp, cat").fetchall():
+        x = imprese.setdefault(cf_imp, {"nome": nome, "prov": prov, "reg": prov_reg.get((prov or "").upper().strip()), "soa": []})
+        x["soa"].append([cat, classe])
+    for cf_imp, x in imprese.items():
+        if cf_imp in vinte:
+            x["vinte"] = vinte[cf_imp]
+        if cf_imp in conc_imp:
+            x["conc"] = conc_imp[cf_imp]
+    with gzip.open(f"{OUT}/imprese.json.gz", "wt", encoding="utf-8") as f:
+        json.dump({"generato": str(date.today()), "fonte": "ANAC attestazioni SOA, aggiudicazioni e aggiudicatari (CC BY-SA 4.0)", "imprese": imprese},
+                  f, ensure_ascii=False, separators=(",", ":"), default=str)
+    print("  profili imprese:", len(imprese), "· con gare vinte:", sum(1 for x in imprese.values() if "vinte" in x),
+          "· con concorrenti:", sum(1 for x in imprese.values() if "conc" in x), "· regione trovata:",
+          sum(1 for x in imprese.values() if x["reg"]), flush=True)
+except Exception as ex:
+    print("  profili imprese NON fatti:", ex, flush=True)
 
 # ---- ribassi su gare simili: categoria + fascia d'importo + criterio, a diversi livelli di zona
 print("  criteri:", con.execute("SELECT criterio, count(*) FROM esiti GROUP BY 1 ORDER BY 2 DESC LIMIT 8").fetchall(), flush=True)

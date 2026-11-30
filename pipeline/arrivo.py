@@ -201,6 +201,11 @@ def scrivi_pagine():
                  + (f'<p class="f" style="margin-top:12px">Mostrati i {len(top)} lavori più grandi su {len(L)}. Gli altri sono nelle pagine delle province.</p>' if len(L) > len(top) else "")
                  + '</div>' + _come_funziona() + FILTRO_JS)
         open(f"g/arrivo/{slug(reg)}.html", "w").write(_pagina(f"Lavori in arrivo in {titolo(reg)}", corpo))
+        # versione leggera per l'anteprima della home: solo i segnali forti
+        forti = [{"t": titolo(x["t"])[:140], "e": ente_bello(x["ente"]), "co": [titolo(c) for c in (x.get("comuni") or [])[:2]],
+                  "v": x["costo"], "c": (x.get("cat") or "").replace(" ", ""), "p": x.get("p12"), "pr": bool(x.get("prog"))}
+                 for x in L if x.get("prog") or (x.get("p12") or 0) >= 30]
+        json.dump({"regione": reg, "lavori": forti}, open(f"g/arrivo/{slug(reg)}.json", "w"), ensure_ascii=False, separators=(",", ":"))
         n += 1
         for p in prov:
             Lp = [x for x in L if p in (x.get("prov") or [])][:800]

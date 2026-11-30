@@ -122,7 +122,7 @@ h2{font-size:clamp(36px,5.4vw,64px)}
 .tile{padding:34px;min-height:300px;display:flex;flex-direction:column;overflow:hidden}
 .tile h3{font-size:28px;margin-bottom:10px}
 .tile p{color:var(--ink2);font-size:16px;max-width:380px}
-.t1{grid-column:span 4}.t2{grid-column:span 2}.t3{grid-column:span 3}.t4{grid-column:span 3}.t5{grid-column:span 3}.t6{grid-column:span 3}
+.t1{grid-column:span 3}.t4{grid-column:span 3}
 .chips-demo{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:28px}
 .chip{padding:8px 14px;border-radius:999px;font-size:14px;font-weight:560;background:rgba(255,255,255,.7);
   box-shadow:inset 0 0 0 1px var(--line);transition:all .4s var(--spring)}
@@ -244,11 +244,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .elist em{font-style:normal;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .zcta{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:22px}
 .zcta p{color:var(--ink2);font-size:14px;max-width:560px}
+.piva{margin-top:26px;padding:18px 20px;border-radius:24px;max-width:560px}
+.piva label{display:block;font-size:14px;font-weight:600;margin-bottom:10px}
+.piva-row{display:flex;gap:10px}.piva-row .inp{flex:1;font-size:20px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.piva small{display:block;margin-top:10px;font-size:13px;color:var(--ink2)}.piva small.err{color:#c2410c}
+.ap{padding:30px;border-radius:30px}.ap h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.03em;margin:0}
+.ap-sub{color:var(--ink2);margin-top:6px}.ap-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.ap-k{padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 1px var(--line)}
+.ap-k b{display:block;font-size:30px;letter-spacing:-.03em}.ap-k span{font-size:13px;color:var(--ink2)}
+.ap-cols{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px}
+.ap-card{padding:22px;border-radius:22px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 1px var(--line)}
+.ap-card h3{font-size:18px;margin:0 0 10px}.ap-li{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.ap-li:first-of-type{border-top:0}.ap-li small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}.ap-li a{color:inherit}
+.ap-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}.ap-src{font-size:12px;color:var(--ink3);margin-top:14px}
+@media (max-width:900px){.ap-grid,.ap-cols{grid-template-columns:1fr}.piva-row{flex-direction:column}}
 @media (max-width:900px){.sectors{grid-template-columns:1fr 1fr}.znums{grid-template-columns:1fr 1fr}.zgrid{grid-template-columns:1fr}.zona{padding:24px}}
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .phone{margin-top:20px}
-  .bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto}
+  .bento{grid-template-columns:1fr}.t1,.t4{grid-column:auto}
   .stats{grid-template-columns:1fr 1fr}
   .prices{grid-template-columns:1fr}
   .nav ul{display:none}
@@ -282,11 +297,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
   <div class="wrap hero-grid">
     <div>
       <h1 data-split>Le gare giuste. <span class="l2">Ogni mattina.</span></h1>
-      <p class="lead" data-r style="--d:.35s">Ogni giorno leggiamo tutti gli avvisi pubblici ANAC: gare, inviti e lavori affidati. A te arrivano solo quelli del tuo settore e della tua zona, con il ribasso che di solito vince.</p>
-      <div class="cta-row" data-r style="--d:.5s">
-        <a href="#prova" class="btn btn-accent">Prova 14 giorni gratis</a>
-        <a href="#come" class="btn btn-glass glass">Come funziona</a>
-      </div>
+      <p class="lead" data-r style="--d:.35s">Ogni giorno leggiamo tutti gli avvisi pubblici ANAC. A te arrivano solo le gare che puoi fare, con tutto quello che serve per decidere in un minuto.</p>
+      <form class="piva glass" id="pivaForm" data-r style="--d:.5s" autocomplete="off">
+        <label for="piva">Scrivi la partita IVA della tua impresa</label>
+        <div class="piva-row"><input class="inp" id="piva" inputmode="numeric" maxlength="13" placeholder="es. 01234567890" aria-describedby="pivaErr">
+        <button class="btn btn-accent" type="submit">Guarda le tue gare</button></div>
+        <small id="pivaErr">In 10 secondi: le tue SOA, le gare aperte per te, chi vince contro di te. Senza iscriverti.</small>
+      </form>
+      <div class="cta-row" data-r style="--d:.6s;margin-top:14px"><a href="#prova" class="btn btn-glass glass">Prova 14 giorni gratis</a><a href="#come" class="btn btn-glass glass">Come funziona</a></div>
       <div class="trust" data-r style="--d:.65s"><span><b>Senza carta</b> di credito</span><span><b>Dati ufficiali</b> ANAC</span><span><b>Disdici</b> quando vuoi</span></div>
     </div>
 
@@ -296,6 +314,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
       <div class="stack" id="stack"></div>
     </div>
   </div>
+</section>
+
+<!-- ANTEPRIMA PARTITA IVA -->
+<section id="anteprima" style="display:none;padding-top:20px">
+  <div class="wrap"><div id="apBox"></div></div>
 </section>
 
 <!-- COME FUNZIONA -->
@@ -315,23 +338,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
           <span class="chip on">OG 1</span><span class="chip">OG 2</span><span class="chip on">OG 3</span><span class="chip">OG 6</span><span class="chip">OG 8</span><span class="chip">OG 11</span><span class="chip">OS 21</span><span class="chip">OS 28</span><span class="chip">Puglia</span><span class="chip on">Lazio</span><span class="chip">Abruzzo</span>
         </div>
       </div>
-      <div class="tile glass t2" data-r style="--d:.1s">
-        <h3>Puoi partecipare?</h3>
-        <p>Te lo diciamo noi, gara per gara.</p>
-        <div class="big-check">
-          <div class="row">Strade, Maglie <span class="tag ok">✓ Sì</span></div>
-          <div class="row">Fiumi, Alberobello <span class="tag warn">Partner OG 8</span></div>
-        </div>
-      </div>
-      <div class="tile glass t3" data-r>
-        <h3>Il ribasso che vince.</h3>
-        <p>Mediana dei ribassi vincenti in gare simili, e chi vince più spesso nella tua zona.</p>
-        <div class="bars" id="bars">
-          <div class="bar"><b>OG 1</b><div class="track"><div class="fill" data-w="13.0"></div></div><span>13,0%</span></div>
-          <div class="bar"><b>OG 3</b><div class="track"><div class="fill" data-w="14.6"></div></div><span>14,6%</span></div>
-          <div class="bar hi"><b>OG 8</b><div class="track"><div class="fill" data-w="19.2"></div></div><span>19,2%</span></div>
-        </div>
-      </div>
       <div class="tile glass t4" data-r style="--d:.1s">
         <h3>Le date nel tuo calendario.</h3>
         <p>Sopralluogo, chiarimenti e scadenza letti dal disciplinare: un tocco e sono nel tuo calendario, con avviso 2 giorni prima.</p>
@@ -339,22 +345,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
           <div class="day"><small>Sopralluogo</small><b>2 dic</b></div>
           <div class="day"><small>Chiarimenti</small><b>5 dic</b></div>
           <div class="day now"><small>Scade</small><b>9 dic</b></div>
-        </div>
-      </div>
-      <div class="tile glass t5" data-r>
-        <h3>Il computo già letto.</h3>
-        <p>Le voci che pesano di più, i prezzi confrontati con il prezzario in vigore e fino a che ribasso conviene.</p>
-        <div class="big-check">
-          <div class="row">Tiranti in roccia · 31% <span class="tag ok">in linea</span></div>
-          <div class="row">Ribasso limite, spese generali 15% <span class="tag warn">9%</span></div>
-        </div>
-      </div>
-      <div class="tile glass t6" data-r style="--d:.1s">
-        <h3>Le gare che usciranno.</h3>
-        <p>Lavori già finanziati che non sono ancora andati in gara, con la probabilità che escano entro un anno.</p>
-        <div class="big-check">
-          <div class="row">Strada provinciale, Atri · 5 mln <span class="tag ok">34%</span></div>
-          <div class="row"><a href="g/arrivo/" style="color:inherit">Guarda i lavori in arrivo nella tua regione →</a></div>
         </div>
       </div>
     </div>
@@ -641,6 +631,75 @@ const sSel=document.getElementById('sett'),soaF=document.getElementById('soaFiel
 const sBtn=document.querySelector('#form button[type=submit]');
 sSel.addEventListener('change',()=>{const ed=sSel.value==='Lavori edili';soaF.style.display=ed?'':'none';
   sBtn.textContent=ed?'Attiva la prova gratuita':'Entra in lista d\'attesa'});
+
+/* anteprima con la partita IVA: tutto nel browser, al sito arrivano solo le prime 3 cifre (nome del file) */
+(()=>{
+const f=document.getElementById('pivaForm'),inp=document.getElementById('piva'),err=document.getElementById('pivaErr'),
+      sec=document.getElementById('anteprima'),box=document.getElementById('apBox');
+const MSG=err.textContent;
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=n=>Math.round(n||0).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const eur=v=>v>=1e9?(v/1e9).toFixed(1).replace('.',',')+' mld €':v>=1e6?(v/1e6).toFixed(1).replace('.',',').replace(',0','')+' mln €':num(v)+' €';
+const slug=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+const tc=s=>{s=String(s||'').trim();return s===s.toUpperCase()?s.toLowerCase().replace(/(^|[\s'(.-])([a-zà-ù])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(S\.?r\.?l|S\.?p\.?a|S\.?n\.?c|S\.?a\.?s)\b\.?/gi,m=>m.toUpperCase()):s};
+const cat=c=>c.replace(/^(O[GS])(\d+)/,'$1 $2');
+const clRom=c=>{c=String(c||'').toUpperCase().replace(/\s|-/g,'');return c.endsWith('BIS')?c.slice(0,-3)+'-bis':c};
+const data=s=>{const d=new Date(s+'T12:00:00');return d.toLocaleDateString('it-IT',{day:'numeric',month:'short'})};
+const giorni=s=>Math.ceil((new Date(s+'T23:59:00')-new Date())/864e5);
+function valida(p){if(!/^\d{11}$/.test(p))return false;let s=0;for(let i=0;i<11;i++){let n=+p[i];if(i%2){n*=2;if(n>9)n-=9}s+=n}return s%10===0}
+async function js(u){try{const r=await fetch(u,{cache:'no-cache'});return r.ok?await r.json():null}catch(e){return null}}
+function regioneSito(r){const R=typeof REGIONI!=='undefined'?REGIONI:[];return R.find(x=>slug(x)===slug(r))||null}
+
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const p=inp.value.replace(/\D/g,'');
+  err.className='';
+  if(!valida(p)){err.className='err';err.textContent='Controlla la partita IVA: servono 11 cifre valide.';return}
+  err.textContent='Cerco la tua impresa…';
+  const shard=await js('g/imp/'+p.slice(0,3)+'.json');
+  const x=shard&&shard.imprese&&shard.imprese[p];
+  sec.style.display='block';
+  if(!x){
+    err.textContent=MSG;
+    box.innerHTML='<div class="ap glass"><h2>Non troviamo un\'attestazione SOA valida.</h2><p class="ap-sub">Per questa partita IVA non c\'è una SOA in corso di validità nei dati ANAC. Se lavori sotto i 150.000 €, dove la SOA non serve, scegli tu categorie e zona: domani mattina ricevi le prime gare.</p><div class="ap-cta"><a href="#prova" class="btn btn-accent">Scegli categorie e zona</a></div></div>';
+    sec.scrollIntoView({behavior:'smooth'});return}
+  err.textContent=MSG;
+  const reg=x.reg?tc(x.reg):null, regS=reg?regioneSito(reg):null;
+  const cats=new Set(x.soa.map(s=>s[0].replace(/\s/g,'')));
+  const [ap,arr]=await Promise.all([reg?js('g/aperte/'+slug(reg)+'.json'):null, reg?js('g/arrivo/'+slug(reg)+'.json'):null]);
+  const gare=((ap&&ap.gare)||[]).filter(g=>g.c.some(c=>cats.has(c)));
+  const tot=gare.reduce((a,g)=>a+(g.v||0),0);
+  const lav=((arr&&arr.lavori)||[]).filter(l=>cats.has(l.c)).sort((a,b)=>(b.pr-a.pr)||((b.p||0)-(a.p||0))||(b.v-a.v));
+  const v=x.vinte;
+  const chips=x.soa.map(s=>'<span class="chip on">'+esc(cat(s[0]))+(s[1]?' · '+esc(clRom(s[1])):'')+'</span>').join('');
+  const kpi=[
+    ['<b>'+gare.length+'</b><span>gare aperte per te'+(reg?' in '+esc(reg):'')+(tot?' · '+eur(tot):'')+'</span>'],
+    [v?'<b>'+v.n+'</b><span>gare vinte negli ultimi anni'+(v.tot?' · '+eur(v.tot):'')+'</span>':'<b>–</b><span>nessuna gara vinta nei dati ANAC 2023-2025</span>'],
+    [v&&v.rib?'<b>'+String(v.rib).replace('.',',')+'%</b><span>il tuo ribasso medio quando vinci</span>':'<b>'+lav.length+'</b><span>lavori in arrivo nelle tue categorie</span>']];
+  const liG=gare.slice(0,6).map(g=>{const d=giorni(g.s);return '<div class="ap-li"><a href="'+esc(g.u||'#')+'" target="_blank" rel="noopener"><b>'+esc(tc(g.t).slice(0,120))+'</b></a><small>'+esc(tc(g.e))+' · '+eur(g.v)+' · '+esc(g.c.map(cat).join(', '))+' · scade '+data(g.s)+(d<=7?' (tra '+d+' giorni)':'')+(g.k==='indagine'?' · cerca imprese da invitare':'')+'</small></div>'}).join('')
+     ||'<div class="ap-li">Oggi nessuna gara aperta nelle tue categorie in '+esc(reg||'regione')+'. Ti avvisiamo appena esce.</div>';
+  const liC=(x.conc||[]).map(c=>'<div class="ap-li"><b>'+esc(tc(c.nome))+'</b><small>'+c.n+' gare vinte nelle tue categorie e nella tua provincia</small></div>').join('')
+     ||'<div class="ap-li">Nessun concorrente ricorrente nella tua provincia: il mercato è aperto.</div>';
+  const liV=v&&v.ultime?v.ultime.slice(0,3).map(u=>'<div class="ap-li"><b>'+esc(tc(u.o))+'</b><small>'+esc(tc(u.e))+' · '+eur(u.i)+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(u.d)+'</small></div>').join(''):'';
+  const liL=lav.slice(0,3).map(l=>'<div class="ap-li"><b>'+esc(l.t)+'</b><small>'+esc(l.e)+(l.co.length?' · '+esc(l.co.join(', ')):'')+' · '+eur(l.v)+' · '+(l.pr?'progettazione già affidata':'gara entro 12 mesi: '+l.p+'%')+'</small></div>').join('');
+  box.innerHTML='<div class="ap glass"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+esc(tc(x.nome))+'</h2>'
+   +'<p class="ap-sub">'+esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità</p><div class="ap-chips">'+chips+'</div>'
+   +'<div class="ap-grid">'+kpi.map(k=>'<div class="ap-k">'+k+'</div>').join('')+'</div>'
+   +'<div class="ap-cols"><div class="ap-card"><h3>Le gare aperte adesso per te</h3>'+liG+'</div>'
+   +'<div class="ap-card"><h3>Chi vince contro di te</h3>'+liC+(liV?'<h3 style="margin-top:18px">Le tue ultime gare vinte</h3>'+liV:'')+'</div></div>'
+   +(liL?'<div class="ap-card" style="margin-top:16px"><h3>Le gare che usciranno</h3>'+liL+'<div class="ap-li"><a href="g/arrivo/'+slug(reg)+'.html" style="color:var(--accent);font-weight:600">Tutti i lavori in arrivo in '+esc(reg)+' →</a></div></div>':'')
+   +'<div class="ap-cta"><button class="btn btn-accent" id="apGo" type="button">Ricevile ogni mattina · 14 giorni gratis</button><span style="font-size:14px;color:var(--ink2)">Categorie e zona sono già compilate: aggiungi solo l\'email.</span></div>'
+   +'<p class="ap-src">Fonti: ANAC, attestazioni SOA, aggiudicazioni 2023-2025 e avvisi di oggi (CC BY-SA 4.0); OpenCUP (CC-BY). La ricerca avviene nel tuo browser: al nostro sito arrivano solo le prime tre cifre della partita IVA.</p></div>';
+  document.getElementById('apGo').onclick=()=>{
+    try{
+      picked.clear();x.soa.forEach(s=>{const c=cat(s[0]);picked.add(c);if(s[1])classe[c]=clRom(s[1])});
+      disegnaSoa(TUTTE.concat(['Altra']));const sa=document.getElementById('soaAll');if(sa)sa.style.display='none';disegnaClassi();
+      if(regS){regPick.clear();regPick.add(regS);[...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)))}
+    }catch(e){}
+    document.getElementById('prova').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('mail').focus(),700)};
+  sec.scrollIntoView({behavior:'smooth'});
+});
+})();
 
 /* rapporto della zona */
 (async()=>{

@@ -26,6 +26,8 @@ jobs:
           ls -la indici
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - name: Profili imprese per il sito (anteprima con la partita IVA)
+        run: python tools/imprese_web.py || true
       - name: Rigenera le schede delle ultime 3 settimane con gli indici nuovi
         run: |
           for i in $(seq 0 21); do MODE=schede DATA=$(date -d "-$i day" +%d/%m/%Y) python pipeline/garapronta.py | tail -1 || true; done
@@ -33,10 +35,10 @@ jobs:
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           python3 -c "import json,gzip; r=json.load(gzip.open('indici/ribassi.json.gz','rt')); print('anni', r.get('anni'), 'concorrenza', len(r.get('conc', {})))"
-          mkdir -p /tmp/salva/indici /tmp/salva/g && cp indici/*.json.gz /tmp/salva/indici/ && rm -f /tmp/salva/indici/arrivo_* && cp g/*.html /tmp/salva/g/ 2>/dev/null; true
+          mkdir -p /tmp/salva/indici /tmp/salva/g && cp indici/*.json.gz /tmp/salva/indici/ && rm -f /tmp/salva/indici/arrivo_* && cp g/*.html /tmp/salva/g/ 2>/dev/null; cp -r g/imp /tmp/salva/g/ 2>/dev/null; true
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
-            cp /tmp/salva/indici/*.json.gz indici/ && cp /tmp/salva/g/*.html g/ 2>/dev/null; true
+            cp /tmp/salva/indici/*.json.gz indici/ && cp /tmp/salva/g/*.html g/ 2>/dev/null; rm -rf g/imp; cp -r /tmp/salva/g/imp g/ 2>/dev/null; true
             git add indici g
             git diff --cached --quiet && { echo "niente da salvare"; exit 0; }
             git commit -q -m "Indici ANAC $(date -u +%F)" && git push -q origin HEAD:main && { echo "salvato"; exit 0; }
