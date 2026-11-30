@@ -126,3 +126,20 @@ for cf, x in d["imprese"].items():
 for k, v in gruppi.items():
     json.dump({"generato": d["generato"], "imprese": v}, open(f"g/imp/{k}.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print("file", len(gruppi), "imprese", len(d["imprese"]))
+
+# ---- anagrafe per tutte le altre partite IVA (chi ha partecipato a gare pubbliche o ha avuto una SOA): g/anag/<prime 3 cifre>.json
+#      {piva: [nome, regione, gare a cui ha partecipato, di cui di lavori]}
+if os.path.exists("indici/anagrafe.json.gz"):
+    an = json.load(gzip.open("indici/anagrafe.json.gz", "rt"))["imprese"]
+    shutil.rmtree("g/anag", ignore_errors=True)
+    os.makedirs("g/anag", exist_ok=True)
+    gr = {}
+    for cf, (nome, prov, n_tutte, n_lav) in an.items():
+        if cf in d["imprese"] or not nome:
+            continue
+        reg = g._COMUNI.get(g._norm(prov or "")) if prov else None
+        gr.setdefault(cf[:3], {})[cf] = [nome, reg, n_tutte, n_lav]
+    for k, v in gr.items():
+        json.dump(v, open(f"g/anag/{k}.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    print("anagrafe per il sito:", sum(len(v) for v in gr.values()), "società in", len(gr), "file")
+

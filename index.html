@@ -802,7 +802,9 @@ f.addEventListener('submit',async e=>{
   if(!valida(p)){err.className='err';err.textContent='Controlla la partita IVA: servono 11 cifre valide.';return}
   err.textContent='Cerco la tua impresa…';
   const shard=await js('g/imp/'+p.slice(0,3)+'.json');
-  const x=(shard&&shard.imprese&&shard.imprese[p])||{nome:null,soa:[],reg:null,ignota:true};
+  let x=shard&&shard.imprese&&shard.imprese[p];
+  if(!x){const an=await js('g/anag/'+p.slice(0,3)+'.json');const a=an&&an[p];   // anagrafe: chi ha partecipato a gare o ha avuto una SOA
+    x=a?{nome:a[0],reg:a[1],soa:[],part:{tutte:a[2],lav:a[3]}}:{nome:null,soa:[],reg:null,ignota:true}}
   sec.style.display='block';err.textContent=MSG;
   const conSoa=x.soa&&x.soa.length>0;
   // categorie: dalla SOA; senza SOA le sceglie l'impresa (partiamo da quelle dei lavori che ha già avuto)
@@ -857,7 +859,9 @@ f.addEventListener('submit',async e=>{
       +((e.elenco||e.piatt)?'<small>'+(e.elenco?'<a href="'+esc(e.elenco)+'" target="_blank" rel="noopener" style="color:var(--ok);font-weight:600">Elenco imprese ›</a> ':'')+(e.piatt?'<a href="'+esc(e.piatt)+'" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">Piattaforma gare ›</a>':'')+'</small>':'')+'</div>').join('')}
   const titolo=x.nome?esc(tc(x.nome)):'Partita IVA '+esc(p);
   const sotto_tit=conSoa?esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità'
-     :(x.ignota?'Non risultano lavori a questa partita IVA negli avvisi ANAC dal 2023. ':((x.prov?esc(tc(x.prov))+' · ':'')+(reg?'lavora soprattutto in '+esc(reg)+' · ':'')))
+     :(x.ignota?'Questa partita IVA non compare negli archivi ANAC di gare e attestazioni SOA: non ha ancora lavorato con enti pubblici. '
+        :((x.prov?esc(tc(x.prov))+' · ':'')+(reg?(x.part?'zona: ':'lavora soprattutto in ')+esc(reg)+' · ':'')
+          +(x.part?'ha partecipato a <b>'+num(x.part.tutte)+' '+(x.part.tutte===1?'gara pubblica':'gare pubbliche')+'</b>'+(x.part.lav?' ('+num(x.part.lav)+' di lavori dal 2023)':'')+', nessun lavoro vinto negli archivi · ':'')))
       +'Senza attestazione SOA: lavori fino a 150.000 €. <b>Tocca le categorie</b> dei lavori che fai: tutto si aggiorna.';
   box.innerHTML='<div class="ap mat"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+titolo+'</h2>'
    +'<p class="ap-sub">'+sotto_tit+'</p><div class="ap-chips">'+chips+'</div>'+scegliReg

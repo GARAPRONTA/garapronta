@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 8: anche imprese senza SOA; profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
+# rev 9: anagrafe di tutte le società (partecipanti ANAC); rev 8: anche imprese senza SOA; profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -76,6 +76,10 @@ aggi = estrai(scarica("aggiudicatari/filesystem/aggiudicatari_csv.zip", forza=Tr
 cat = estrai(scarica("categorie-opera/filesystem/categorie-opera_csv.zip", forza=True))
 att = scarica("attestazioni-soa-v2/filesystem/attestato_CKAN.csv", forza=True)
 att_cat = scarica("attestazioni-soa-v2/filesystem/categorie_rilasciate_CKAN.csv", forza=True)
+# partecipanti a tutte le gare (175 MB): si riscarica una volta a settimana
+_pz = f"{D}/partecipanti_csv.zip"
+part = estrai(scarica("partecipanti/filesystem/partecipanti_csv.zip",
+                      forza=not os.path.exists(_pz) or time.time() - os.path.getmtime(_pz) > 6 * 86400))
 print(f"  scaricato in {time.time() - t0:.0f}s", flush=True)
 
 con = duckdb.connect(f"{D}/banca.duckdb")
@@ -324,6 +328,35 @@ try:
           sum(1 for x in imprese.values() if x["reg"]), flush=True)
 except Exception as ex:
     print("  profili imprese NON fatti:", ex, flush=True)
+
+# ---- anagrafe: tutte le società (partita IVA di 11 cifre) che hanno partecipato a gare pubbliche o hanno avuto una SOA,
+#      per dare nome, provincia e numeri a qualunque partita IVA scritta nella home, anche se non ha mai vinto
+try:
+    t1 = time.time()
+    con.execute(f"""CREATE OR REPLACE TABLE part AS
+      SELECT codice_fiscale cf, any_value(denominazione) nome, count(DISTINCT cig) n_tutte,
+             count(DISTINCT cig) FILTER (WHERE cig IN (SELECT cig FROM lavori)) n_lav
+      FROM read_csv('{part}', {OPZ}) WHERE regexp_full_match(codice_fiscale, '[0-9]{{11}}') GROUP BY 1""")
+    prov_lav = dict(con.execute(f"""SELECT cf, arg_max(prov, k) FROM (
+        SELECT p.codice_fiscale cf, upper(trim(l.provincia)) prov, count(*) k
+        FROM read_csv('{part}', {OPZ}) p JOIN lavori l ON l.cig = p.cig
+        WHERE regexp_full_match(p.codice_fiscale, '[0-9]{{11}}') AND l.provincia IS NOT NULL GROUP BY 1, 2) GROUP BY 1""").fetchall())
+    OPZ2b = "delim=';', header=true, all_varchar=true, ignore_errors=true"
+    soa_tutte = {cf: (nome, prov, stato) for cf, nome, prov, stato in con.execute(f"""
+        SELECT ATA_impresa_codiceFiscale, any_value(ATA_impresa_denominazione), any_value(ATA_provincia_nome),
+               max(ATA_attestato_stato) FROM read_csv('{att}', {OPZ2b}) WHERE regexp_full_match(ATA_impresa_codiceFiscale, '[0-9]{{11}}') GROUP BY 1""").fetchall()}
+    anag = {}
+    for cf, nome, n_tutte, n_lav in con.execute("SELECT cf, nome, n_tutte, n_lav FROM part").fetchall():
+        anag[cf] = [re.sub(r"\s+", " ", nome or "").strip()[:80], prov_lav.get(cf), n_tutte, n_lav]
+    for cf, (nome, prov, stato) in soa_tutte.items():
+        x = anag.setdefault(cf, [re.sub(r"\s+", " ", nome or "").strip()[:80], None, 0, 0])
+        x[1] = prov or x[1]
+    with gzip.open(f"{OUT}/anagrafe.json.gz", "wt", encoding="utf-8") as f:
+        json.dump({"generato": str(date.today()), "fonte": "ANAC partecipanti e attestazioni SOA (CC BY-SA 4.0)", "imprese": anag}, f,
+                  ensure_ascii=False, separators=(",", ":"))
+    print(f"  anagrafe: {len(anag)} società · con SOA (anche scadute): {len(soa_tutte)} · in {time.time() - t1:.0f}s", flush=True)
+except Exception as ex:
+    print("  anagrafe NON fatta:", ex, flush=True)
 
 # ---- ribassi su gare simili: categoria + fascia d'importo + criterio, a diversi livelli di zona
 print("  criteri:", con.execute("SELECT criterio, count(*) FROM esiti GROUP BY 1 ORDER BY 2 DESC LIMIT 8").fetchall(), flush=True)
