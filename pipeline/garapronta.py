@@ -975,6 +975,15 @@ def scheda(a, it, soa, tipo):
             bits.append(f"prezzi {virgola(abs(d_))}% {'sotto' if d_ < 0 else 'sopra'} il prezzario 2026")
         rib_comp = (f'<div style="font-size:12px;color:{INK2};margin-top:10px">📊 <b>Computo</b> · ' + " · ".join(html.escape(b) for b in bits) +
                     f' <a href="{html.escape(url_scheda(it))}#computo" style="color:{BLU};text-decoration:none;font-weight:600">analisi ›</a></div>')
+        coe = coerenza_gara(it, ac)
+        if coe and coe["chiarire"]:
+            n_ = len(coe["chiarire"])
+            rib_comp += (f'<div style="font-size:12px;color:#c2410c;margin-top:6px">⚠️ <b>{n_} {"punto" if n_ == 1 else "punti"} da chiarire prima dell\'offerta</b> · '
+                         f'{html.escape(coe["chiarire"][0]["titolo"].lower())}{" e altro" if n_ > 1 else ""} '
+                         f'<a href="{html.escape(url_scheda(it))}#chiarire" style="color:{BLU};text-decoration:none;font-weight:600">domande pronte ›</a></div>')
+        elif coe and len(coe["ok"]) >= 3:
+            rib_comp += (f'<div style="font-size:12px;color:#1f9d55;margin-top:6px">✓ Computo coerente con bando, quadro economico ed elenco prezzi '
+                         f'<a href="{html.escape(url_scheda(it))}#chiarire" style="color:{BLU};text-decoration:none;font-weight:600">dettagli ›</a></div>')
     else:
         rib_comp = ""
     if tipo == "bando":
@@ -1048,6 +1057,10 @@ def _importi_vicini(testo, chiave, finestra=160):
         pezzo = testo[m.end(): m.end() + finestra]
         for n in re.finditer(_IMPORTO, pezzo):
             v = n.group(1)
+            prima = pezzo[max(0, n.start(1) - 2):n.start(1)]
+            # numeri di legge e anni ("D.Lgs. 81/2008", "art. 100", "2023") non sono importi
+            if "/" in prima or re.fullmatch(r"(?:19|20)\d\d", v) or re.search(r"(?:art|n|comma|c)\.?\s*$", pezzo[max(0, n.start(1) - 8):n.start(1)], re.I):
+                continue
             v = re.sub(r"[.\s'´]", "", v).replace(",", ".")
             try:
                 x = float(v)
@@ -1141,12 +1154,14 @@ def analisi_computo(it, giorno=None):
             docs = json.load(gzip.open(f, "rt"))
         except Exception:
             return None
-        migliore = None
+        migliore, testo_m = None, ""
         for d in docs:
             if d.get("tipo") == "computo" or re.search(r"comput|metrico", d.get("nome", ""), re.I):
+                if re.search(r"sicurezza|oneri|PSC|manodopera", d.get("nome", "").split("/")[-1], re.I):
+                    continue          # il computo della sicurezza non è il computo dei lavori
                 a = analisi(d.get("testo") or "")
                 if a and (not migliore or a["voci"] > migliore["voci"]):
-                    migliore = a
+                    migliore, testo_m = a, d.get("testo") or ""
         if migliore:
             try:
                 altri = json.load(gzip.open(f.replace("computo.json.gz", "testi.json.gz"), "rt"))
@@ -1157,8 +1172,28 @@ def analisi_computo(it, giorno=None):
             migliore["manodopera"] = costo_lavoro(testi, migliore["totale"], valore)
             migliore["sicurezza"] = costi_sicurezza(testi, valore)
             migliore["quantita"] = controllo_quantita(testi, (migliore.get("aggiornato") or {}).get("elenco") or [])
+            from computo import voci as _voci
+            migliore["_voci"], migliore["_testi"] = _voci(testo_m), testi     # per il controllo computo/progetto
         return migliore
     return None
+
+
+_COERENZA = {}
+
+
+def coerenza_gara(it, ac, rq=None):
+    """Controllo computo/progetto (pipeline/coerenza.py), una volta per gara."""
+    cig = it.get("cig")
+    if not ac or not ac.get("_voci"):
+        return None
+    if cig not in _COERENZA:
+        from coerenza import controlla
+        try:
+            _COERENZA[cig] = controlla(it, rq if rq is not None else requisiti_gara(it), ac, ac["_voci"], ac.get("_testi") or [])
+        except Exception as ex:
+            print("coerenza", cig, ex)
+            _COERENZA[cig] = None
+    return _COERENZA[cig]
 
 
 _SICUREZZA = re.compile(r"sicurezza|apprestament|\bPSC\b|oneri", re.I)
@@ -1661,7 +1696,7 @@ def pagina_gara(a, it, tipo):
                         f'<th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{rr}</table></div>')
         blocco_comp = f"""<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>
 <div class="imp">{euro(ac['totale'])}</div><p class="uff">{ac['voci']} voci lette dal computo metrico estimativo · le prime 3 lavorazioni valgono il <b>{ac['top3_quota']}%</b> dell'importo.</p>
-<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{top_voci}{nota_lav}{nota_rischi}{nota_q}{nota_np}
+<p style="margin-top:8px">{nota_pz}</p>{nota_agg}{top_voci}{nota_lav}{nota_rischi}{nota_np}
 <details style="margin-top:22px"><summary style="cursor:pointer;font-size:17px;font-weight:650;list-style:none">Voci complete del computo ({len(el)}) <span style="color:#007aff">▸</span></summary>
 <p class="uff" style="margin-top:8px">Nell'ordine del progetto, col prezzo del prezzario in vigore accanto: stesso codice, oppure <b>≈</b> la voce più simile se il codice non c'è.
 In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href="{csv_url}">Scarica il computo aggiornato (Excel/CSV)</a>' if csv_url else ''}</p>
@@ -1685,6 +1720,27 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
                      + (pag_resta(None, ac) if ac else "") + '</div>')
     blocco_req = blocco_partecipa(a, it, rq) if tipo == "bando" or rq else ""
     blocco_dt = blocco_date(a, it, rq)
+    blocco_coe = ""
+    coe = coerenza_gara(it, ac, rq) if ac else None
+    if coe and (coe["ok"] or coe["chiarire"]):
+        ch = coe["chiarire"]
+        termine = ((rq or {}).get("chiarimenti") or {}).get("termine")
+        dc = "".join(
+            f'<div class="dc"><b>{e(x["titolo"])}</b><p class="uff" style="margin-top:4px">{e(x["dettaglio"])}</p>'
+            f'<div class="q" id="q{i}">{e(x["domanda"])}</div>'
+            f'<button class="cp" type="button" onclick="navigator.clipboard.writeText(document.getElementById(\'q{i}\').innerText);'
+            f'this.textContent=\'Copiata ✓\'">Copia la domanda</button></div>' for i, x in enumerate(ch))
+        blocco_coe = (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">Computo e progetto: i conti tornano?</h2>'
+                      f'<p class="uff">Abbiamo confrontato il computo metrico con il bando, il quadro economico e l\'elenco prezzi unitari.</p>'
+                      + (f'<h2 style="color:#c2410c">Da chiarire prima dell\'offerta ({len(ch)})</h2>'
+                         f'<p class="uff">Per ogni punto c\'è la domanda già scritta da mandare all\'ente'
+                         + (f', entro il <b>{e(termine)}</b>' if termine else ' entro il termine per i chiarimenti')
+                         + '. Una risposta scritta vale per tutti i concorrenti e ti tutela in cantiere.</p>' + dc if ch else
+                         '<p style="margin-top:12px;color:#1f9d55;font-weight:600">Nessuna differenza tra i documenti che abbiamo potuto confrontare.</p>')
+                      + ('<ul class="okl">' + "".join(f'<li>{e(x)}</li>' for x in coe["ok"]) + '</ul>' if coe["ok"] else "")
+                      + "".join(f'<p class="uff" style="margin-top:8px">{e(x)}</p>' for x in coe.get("info") or [])
+                      + '<p class="f" style="text-align:left;margin-top:12px">Controllo automatico sui numeri scritti nei documenti di gara: segnaliamo solo '
+                        'differenze nette, mai "errori". Verifica sempre sugli originali.</p></div>')
     return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(titolo[:90])} · GaraPronta</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
@@ -1700,6 +1756,11 @@ td{{font-size:14px;padding:9px 0;border-top:1px solid #f0f0f3}} small{{display:b
 .att li{{color:#c2410c;font-size:14px;margin:4px 0}} .btn{{display:inline-block;background:#007aff;color:#fff;text-decoration:none;font-weight:600;border-radius:99px;padding:12px 22px;margin-top:8px}}
 .f{{font-size:12px;color:#86868b;text-align:center}}
 details summary::-webkit-details-marker{{display:none}} details[open] summary span{{display:inline-block;transform:rotate(90deg)}}
+ul.okl{{list-style:none;padding:0;margin:14px 0 0}} ul.okl li{{font-size:14px;margin:7px 0;padding-left:26px;position:relative}}
+ul.okl li::before{{content:"✓";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#1f9d55;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}}
+.dc{{border:1px solid #fde2d0;background:#fff8f3;border-radius:18px;padding:16px 16px 14px;margin-top:12px}} .dc b{{color:#c2410c}}
+.q{{background:#fff;border:1px solid #e5e5ea;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px;line-height:1.5}}
+.cp{{margin-top:10px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 13px Inter,sans-serif;padding:9px 16px;cursor:pointer}}
 table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-size:12px;padding:7px 8px 7px 0;vertical-align:top}}
 </style></head><body><div class="w">
 <header><a href="{SITE}">● GaraPronta</a></header>
@@ -1720,6 +1781,7 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 {blocco_req}
 {blocco_dt}
 {blocco_st}
+{blocco_coe}
 {blocco_comp}
 {blocco_partner}
 {f'<div class="card"><h2 style="margin-top:0;color:#007aff">In breve · letto dai documenti di gara</h2><table>{punti}</table>' + (f'<ul class="att">{att}</ul>' if att else "") + "</div>" if punti else ""}
