@@ -21,6 +21,7 @@ print("regioni sistemate dalla provincia:", sistemate)
 # ---- aggiornamento fino a ieri: gli esiti pubblicati ogni giorno sulla Pubblicità legale ANAC (archivio data/AAAA/MM/GG.json.gz).
 #      I file ANAC delle aggiudicazioni arrivano solo fino a fine 2025: qui si aggiungono i contratti dopo, senza doppioni (stesso CIG).
 import glob, re
+from collections import Counter
 # stesse regole del server (tools/banca_vps.py): ordini dentro accordi quadro, importi plausibili, doppioni, date
 AQ = re.compile(r"ACCORDO\s+QUADRO|A\.\s?Q\.|\bAQ\b", re.I)
 ORD = re.compile(r"\b(ODL|ODA|ORDINATIVO)\b|\bORDINE\s+(DI\s+LAVOR|ATTUATIV|APPLICATIV)|ATTUATIVO\s+SU\s+CQ|\bAPPLICATIVO\s+N|CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)", re.I)
@@ -33,6 +34,7 @@ def chiave(u):
     return (n(u.get("e"))[:20], round(u.get("i") or 0), n(u.get("o"))[:40]) if u.get("i") else None
 oggi = __import__("datetime").date.today().isoformat()
 pvl, ultimo = {}, None
+nuove = {}          # imprese che compaiono solo negli avvisi (es. senza SOA e con lavori solo nel 2026): nome, regioni, categorie
 for f in sorted(glob.glob("data/20*/*/*.json.gz")):
     try:
         avvisi = json.load(gzip.open(f, "rt"))
@@ -52,8 +54,17 @@ for f in sorted(glob.glob("data/20*/*/*.json.gz")):
             tipo = "app" if app else "aq" if AQ.search(testo) else "rti" if len(soggetti) > 1 else ""
             base, off = it.get("valore") or 0, it.get("vincente") or 0
             val = off if off > 0 and (base <= 0 or off <= base * 1.5) else base
+            nomi = {re.sub(r"^IT", "", (x.get("cf") or "").strip().upper()): x.get("nome") for x in it.get("aggiudicatari") or []}
             for cf in soggetti:
                 cf = re.sub(r"^IT", "", cf.strip().upper())
+                if cf not in d["imprese"] and re.fullmatch(r"\d{11}", cf):
+                    n = nuove.setdefault(cf, {"nome": nomi.get(cf) or "", "reg": Counter(), "cat": Counter()})
+                    r_ = g._COMUNI.get(g._norm(it.get("istat") or "")) if it.get("istat") else None
+                    if r_:
+                        n["reg"][r_] += 1
+                    for c in it.get("cat") or []:
+                        n["cat"][re.sub(r"\s+", "", c.upper())] += 1
+                    d["imprese"][cf] = {"nome": n["nome"], "prov": None, "reg": None, "soa": [], "_nuova": True}
                 if cf in d["imprese"]:
                     i = val if val <= 3e9 and (tipo in ("rti", "aq") or val <= max(cap(d["imprese"][cf]) * 10, 20e6)) else 0
                     dd = (a.get("pubblicato") or "")[:10]
@@ -93,6 +104,14 @@ for cf, x in d["imprese"].items():
     v["ultime"] = sorted([u for u in (v.get("ultime") or []) + nuovi if u.get("t") != "app"], key=lambda u: u.get("d") or "", reverse=True)[:8]
     v["fino"] = ultimo
     aggiunti += len(nuovi)
+for cf, n in nuove.items():
+    x = d["imprese"].get(cf)
+    if x and x.pop("_nuova", None):
+        x["reg"] = n["reg"].most_common(1)[0][0] if n["reg"] else None
+        x["cat_v"] = [[c, k] for c, k in n["cat"].most_common(6)]
+for cf in [cf for cf, x in d["imprese"].items() if x.get("_nuova")]:
+    d["imprese"][cf].pop("_nuova", None)
+print("imprese senza SOA:", sum(1 for x in d["imprese"].values() if not x.get("soa")), "· solo dagli avvisi:", len(nuove))
 anno = (ultimo or "")[:4]
 for cf, x in d["imprese"].items():
     v = x.get("vinte")

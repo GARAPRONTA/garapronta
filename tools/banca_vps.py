@@ -1,5 +1,5 @@
 """Banca dati GaraPronta (gira sul server italiano, perché ANAC blocca gli IP esteri).
-# rev 7: profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
+# rev 8: anche imprese senza SOA; profili imprese contati per contratto (da sola / RTI / accordi quadro / applicativi)
 
 Scarica i dataset aperti ANAC (CC BY-SA 4.0), li unisce con DuckDB e produce gli indici usati da email e schede:
   indici/ribassi.json.gz  -> per ente+categoria e per provincia+categoria: ribassi vincenti, offerte, ultimi esiti
@@ -247,8 +247,11 @@ try:
                         AND regexp_matches(l.oggetto, 'APPLICATIV|ATTUATIV|ADESIONE|IN EMISSIONE|\bSU\s+(L.)?A\.?\s?Q|DERIVAT|SPECIFIC|\bC\.?\s?A\.?\s*N|INCARICO', 'i'))
                     OR regexp_matches(l.oggetto, 'CONTRATT[OI]\s+(APPLICATIV|ATTUATIV)', 'i')) app,
                    (l.modalita ILIKE '%ACCORDO QUADRO%' OR regexp_matches(l.oggetto, 'ACCORDO\s+QUADRO|A\.\s?Q\.|\bAQ\b', 'i')) aq0,
-                   cap.cap
-            FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN k ON k.id = a.id JOIN cap ON cap.cf_imp = v.cf_imp),
+                   coalesce(cap0.cap, dflt.cap) cap
+            FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig JOIN k ON k.id = a.id
+                 LEFT JOIN (SELECT cf_imp, coalesce(cap, 180000) cap FROM cap) cap0 ON cap0.cf_imp = v.cf_imp
+                 CROSS JOIN (SELECT 180000 cap) dflt
+            WHERE regexp_full_match(v.cf_imp, '[0-9]{11}')),
       x2 AS (SELECT *, aq0 AND NOT app aq,
                     CASE WHEN val0 > 3e9 THEN NULL
                          WHEN NOT rti AND NOT (aq0 AND NOT app) AND val0 > greatest(cap * 10, 20e6) THEN NULL ELSE val0 END val
@@ -293,7 +296,22 @@ try:
     for cf_imp, nome, prov, cat, classe in con.execute("SELECT cf_imp, nome, prov, cat, classe FROM imp ORDER BY cf_imp, cat").fetchall():
         x = imprese.setdefault(cf_imp, {"nome": nome, "prov": prov, "reg": prov_reg.get((prov or "").upper().strip()), "soa": []})
         x["soa"].append([cat, classe])
+    # imprese senza SOA (lavori sotto i 150.000 €): stessi dati, la zona è quella dove hanno lavorato di più
+    for cf_imp, nome, prov, cats in con.execute("""
+      WITH w AS (SELECT v.cf_imp, any_value(v.denominazione) nome, upper(trim(l.provincia)) p, c.cat, count(*) n
+                 FROM vinc_righe v JOIN agg a ON a.id = v.id JOIN lavori l ON l.cig = a.cig LEFT JOIN cat c ON c.cig = a.cig
+                 WHERE regexp_full_match(v.cf_imp, '[0-9]{11}') AND v.cf_imp NOT IN (SELECT cf_imp FROM imp) GROUP BY 1, 3, 4)
+      SELECT cf_imp, any_value(nome), arg_max(p, n), list(DISTINCT cat ORDER BY cat) FILTER (WHERE cat IS NOT NULL)
+      FROM w GROUP BY 1""").fetchall():
+        if cf_imp in vinte:
+            imprese[cf_imp] = {"nome": nome, "prov": prov, "reg": prov_reg.get((prov or "").upper().strip()), "soa": []}
+    cat_v = {}
+    for cf_imp, cat, n in con.execute("""SELECT v.cf_imp, c.cat, count(DISTINCT a.cig) n FROM vinc_righe v JOIN agg a ON a.id = v.id
+                                        JOIN cat c ON c.cig = a.cig WHERE regexp_full_match(v.cf_imp, '[0-9]{11}') GROUP BY 1, 2""").fetchall():
+        cat_v.setdefault(cf_imp, []).append((cat, n))
     for cf_imp, x in imprese.items():
+        if cf_imp in cat_v:
+            x["cat_v"] = [[c, n] for c, n in sorted(cat_v[cf_imp], key=lambda t: -t[1])[:6]]
         if cf_imp in vinte:
             x["vinte"] = vinte[cf_imp]
         if cf_imp in conc_imp:
