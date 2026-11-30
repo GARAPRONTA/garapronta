@@ -21,7 +21,7 @@ from urllib.parse import urljoin, urlparse, parse_qs, unquote
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
 MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
-MAX_FILES = 15
+MAX_FILES = 35      # le gare dei piccoli comuni hanno spesso 20-30 allegati: il computo può essere in fondo
 MAX_TESTO = 900_000          # caratteri salvati per gara
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx")
 
@@ -351,6 +351,15 @@ def _cookie_e_sezione(pg):
             pass
 
 
+PRIMA = re.compile(r"comput|prezz|capitolat|disciplinar|bando|lettera|progett|esecutiv|quadro|stima|\.zip|\.rar|\.7z", re.I)
+
+
+def _priorita(x):
+    """Prima i documenti che servono (computo, elenco prezzi, capitolato, disciplinare, archivi di progetto)."""
+    t = x if isinstance(x, str) else " ".join(str(v) for v in x[:2] if isinstance(v, str))
+    return 0 if PRIMA.search(unquote(t)) else 1
+
+
 def _scarica_pagina(pg, ctx, t0):
     """Scarica gli allegati della pagina aperta: prima i link veri (stessi cookie), poi le voci con nome di file."""
     files = []
@@ -360,9 +369,9 @@ def _scarica_pagina(pg, ctx, t0):
             html += fr.content()
         except Exception:
             pass
-    links = lettori.link_file(html, pg.url)
+    links = sorted(lettori.link_file(html, pg.url), key=_priorita)
     for u in links:
-        if len(files) >= MAX_FILES or time.time() - t0 > 150:
+        if len(files) >= MAX_FILES or time.time() - t0 > 200:
             break
         try:
             r = ctx.request.get(u, timeout=60000, headers={"referer": pg.url})
@@ -810,8 +819,8 @@ def _gara(cig, url, titolo=""):
     if not elementi:
         return "nessun file trovato", metodo, []
     files, t0 = [], time.time()
-    for el in elementi:
-        if len(files) >= MAX_FILES or time.time() - t0 > 150:
+    for el in sorted(elementi, key=_priorita):
+        if len(files) >= MAX_FILES or time.time() - t0 > 200:
             break
         if el[0] == "file":
             files.append((el[1], el[2]))
@@ -1280,7 +1289,7 @@ def main():
         t = time.time()
         try:
             r = subprocess.run([sys.executable, __file__, "--una", url, f"{base}/{cig}", cig, titoli.get(cig, "")],
-                               capture_output=True, text=True, timeout=240)
+                               capture_output=True, text=True, timeout=360)
             ris = json.loads((r.stdout.strip().splitlines() or ["{}"])[-1] or "{}") or {"esito": "errore", "metodo": "-", "file": 0}
             for riga in (r.stderr or "").splitlines():          # avvisi utili (RAR non aperti, progetto su cloud)
                 if riga.startswith(("[rar]", "[cloud]")):
