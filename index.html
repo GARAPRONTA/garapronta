@@ -75,16 +75,52 @@ img,svg{display:block}
 .glass:hover{--glow:.9}
 .btn.glass:active,.chip:active{transform:scale(.96)}
 /* vetro "regular" per i riquadri con tanto testo: un po' più denso, per leggere bene */
-.form-card.glass,.ap.glass,.faq.glass,.zona.glass,.price.glass{--tint:.5;--blur:14px}
-.tile.glass,.stat.glass,.sector.glass{--tint:.34;--blur:8px}
-@media (prefers-reduced-transparency:reduce){.glass{--tint:.85;--blur:20px}.glass.lens{backdrop-filter:blur(20px)}}
-@media (prefers-reduced-motion:reduce){.blob{animation:none}.glass{transition:none}}
+/* vetro colorato: solo per l'azione principale (Apple: "tint only primary elements") */
+.glass.tint{--tint:0;color:#fff;background:linear-gradient(180deg,rgba(40,145,255,.92),rgba(0,112,245,.86));
+  box-shadow:inset 0 0 0 .5px rgba(255,255,255,.5),inset 1.5px 1.5px 0 -.5px rgba(255,255,255,.75),inset 0 -8px 16px -10px rgba(0,40,120,.45),
+    inset 0 0 16px -6px rgba(255,255,255,.45),0 10px 28px -10px rgba(0,122,255,.75)}
+.glass.tint::after{background:radial-gradient(220px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.55),transparent 60%)}
+/* tocco: il vetro si illumina da dentro, dal punto del dito, e si flette come un gel */
+.glass.press{--glow:1;transform:scale(1.035)}
+.btn.glass.press{transform:scale(.97)}
+.glass.press::after{background:radial-gradient(160px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.85),transparent 70%)}
+.glass.tint.press::after{background:radial-gradient(140px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.6),transparent 70%)}
+.nav.glass.press{transform:translateX(-50%) scale(1.012)}
+
+/* ---------- materiale standard per i contenuti (Apple: "don't use Liquid Glass in the content layer") ---------- */
+.mat{position:relative;border-radius:var(--r);
+  background:linear-gradient(180deg,rgba(255,255,255,.66),rgba(255,255,255,.52));
+  -webkit-backdrop-filter:blur(24px) saturate(170%);backdrop-filter:blur(24px) saturate(170%);
+  box-shadow:inset 0 0 0 .5px rgba(0,0,0,.06),inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(0,0,0,.03),0 20px 50px -28px rgba(20,30,70,.22)}
+.price.pro.mat,.sector.live.mat{box-shadow:inset 0 0 0 .5px rgba(255,255,255,.12),inset 0 1px 0 rgba(255,255,255,.14),0 24px 50px -24px rgba(0,0,0,.45)}
+
+/* angoli concentrici: raggio interno = raggio esterno - margine */
+.phone{--r:46px}.phone.mat{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.34))}.note{border-radius:30px}
+.ap{border-radius:40px!important;padding:24px!important}.ap-k,.ap-card{border-radius:16px!important}
+.zona{--r:42px;padding:22px!important}.znum,.zbox{border-radius:20px}
+.tile{--r:44px}.row,.day{border-radius:18px}
+.form-card{--r:44px}
+.piva{border-radius:36px!important;padding:16px 16px 14px 22px!important}.piva-row .inp{border-radius:999px;padding-left:22px}
+.piva-row .btn{padding-inline:24px}
+
+/* effetto bordo di scorrimento: il contenuto si dissolve sotto la barra */
+.edge{position:fixed;left:0;right:0;top:0;height:96px;z-index:40;pointer-events:none;opacity:0;transition:opacity .4s var(--ease);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  -webkit-mask:linear-gradient(#000 35%,transparent);mask:linear-gradient(#000 35%,transparent)}
+.edge.on{opacity:1}
+
+@media (prefers-reduced-transparency:reduce){.glass{--tint:.85;--blur:20px}.glass.lens{backdrop-filter:blur(20px)}.mat{background:rgba(255,255,255,.92)}.edge{display:none}}
+@media (prefers-contrast:more){.glass,.mat{background:#fff!important;color:#000;box-shadow:inset 0 0 0 1.5px #000!important;backdrop-filter:none!important}
+  .glass::before,.glass::after{display:none}.glass.tint{background:#0040dd!important;color:#fff}.price.pro.mat,.sector.live.mat{background:#000!important;color:#fff}}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}.glass,.nav{transition:none!important}.glass.press{transform:none}}
 
 /* ---------- nav ---------- */
 .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;
   display:flex;align-items:center;gap:6px;padding:6px 6px 6px 18px;border-radius:999px;
   width:min(820px,calc(100% - 24px));justify-content:space-between;transition:padding .4s var(--ease),width .5s var(--ease)}
 .nav.small{width:min(720px,calc(100% - 24px))}
+.nav ul{transition:opacity .35s var(--ease),max-width .55s var(--spring);max-width:600px;overflow:hidden}
+.nav.mini{width:auto;gap:14px}.nav.mini ul{opacity:0;max-width:0;pointer-events:none}
 .nav .btn{white-space:nowrap}
 .logo{display:flex;align-items:center;gap:9px;font-weight:650;letter-spacing:-.02em;font-size:17px}
 .logo i{width:22px;height:22px;border-radius:7px;background:var(--ink);display:grid;place-items:center}
@@ -100,6 +136,7 @@ img,svg{display:block}
   box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px -8px rgba(0,122,255,.7)}
 .btn-accent:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 14px 30px -10px rgba(0,122,255,.8)}
 .btn-glass{color:var(--ink)}
+.btn-fill{color:var(--ink);background:rgba(0,0,0,.055);box-shadow:inset 0 0 0 .5px rgba(0,0,0,.06)}.btn-fill:hover{background:rgba(0,0,0,.085)}
 .nav .btn{padding:9px 16px;font-size:14px}
 
 /* ---------- layout ---------- */
@@ -305,6 +342,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grain"></div></div>
 <svg id="lgdefs" width="0" height="0" style="position:absolute" aria-hidden="true"><defs></defs></svg>
 
+<div class="edge" id="edge" aria-hidden="true"></div>
 <nav class="nav glass" id="nav">
   <a href="#" class="logo"><i></i>GaraPronta</a>
   <ul>
@@ -334,7 +372,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
       <div class="trust" data-r style="--d:.65s"><span><b>Senza carta</b> di credito</span><span><b>Dati ufficiali</b> ANAC</span><span><b>Disdici</b> quando vuoi</span></div>
     </div>
 
-    <div class="phone glass" data-r style="--d:.3s" aria-label="Esempio di avvisi GaraPronta">
+    <div class="phone mat" data-r style="--d:.3s" aria-label="Esempio di avvisi GaraPronta">
       <div class="phone-top"><span>7:30</span><span>●●●</span></div>
       <div class="clock"><b>7:30</b><small>lunedì 23 novembre</small></div>
       <div class="stack" id="stack"></div>
@@ -357,14 +395,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     </div>
 
     <div class="bento">
-      <div class="tile glass t1" data-r>
+      <div class="tile mat t1" data-r>
         <h3>Solo le tue gare.</h3>
         <p>Scegli le tue categorie SOA e le regioni dove lavori. Il resto non lo vedi più.</p>
         <div class="chips-demo" id="chipsDemo">
           <span class="chip on">OG 1</span><span class="chip">OG 2</span><span class="chip on">OG 3</span><span class="chip">OG 6</span><span class="chip">OG 8</span><span class="chip">OG 11</span><span class="chip">OS 21</span><span class="chip">OS 28</span><span class="chip">Puglia</span><span class="chip on">Lazio</span><span class="chip">Abruzzo</span>
         </div>
       </div>
-      <div class="tile glass t4" data-r style="--d:.1s">
+      <div class="tile mat t4" data-r style="--d:.1s">
         <h3>Le date nel tuo calendario.</h3>
         <p>Sopralluogo, chiarimenti e scadenza letti dal disciplinare: un tocco e sono nel tuo calendario, con avviso 2 giorni prima.</p>
         <div class="timeline">
@@ -383,10 +421,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     <p class="eyebrow" data-r>Un anno di dati ANAC</p>
     <h2 data-split>La maggior parte dei lavori non passa da un bando.</h2>
     <div class="stats">
-      <div class="stat glass" data-r><b data-count="119587">0</b><span>lavori affidati senza gara in 12 mesi</span></div>
-      <div class="stat glass" data-r style="--d:.08s"><b data-count="5986">0</b><span>bandi di lavori aperti, nello stesso periodo</span></div>
-      <div class="stat glass" data-r style="--d:.16s"><b data-count="23018">0</b><span>enti pubblici che hanno affidato lavori, servizi o forniture</span></div>
-      <div class="stat glass" data-r style="--d:.24s"><b><span data-count="14.7" data-dec="1" style="display:inline;margin:0;color:inherit;font-size:inherit">0</span>%</b><span>ribasso mediano vincente nelle gare di lavori</span></div>
+      <div class="stat mat" data-r><b data-count="119587">0</b><span>lavori affidati senza gara in 12 mesi</span></div>
+      <div class="stat mat" data-r style="--d:.08s"><b data-count="5986">0</b><span>bandi di lavori aperti, nello stesso periodo</span></div>
+      <div class="stat mat" data-r style="--d:.16s"><b data-count="23018">0</b><span>enti pubblici che hanno affidato lavori, servizi o forniture</span></div>
+      <div class="stat mat" data-r style="--d:.24s"><b><span data-count="14.7" data-dec="1" style="display:inline;margin:0;color:inherit;font-size:inherit">0</span>%</b><span>ribasso mediano vincente nelle gare di lavori</span></div>
     </div>
     <p class="note-src" data-r>Fonte: Piattaforma di pubblicità legale ANAC, novembre 2025 – novembre 2026, dati CC BY 4.0. Per ogni bando aperto ci sono circa 20 lavori affidati direttamente: gli enti scelgono le imprese dai loro elenchi e dalle indagini di mercato. GaraPronta ti dice dove iscriverti e quando candidarti.</p>
   </div>
@@ -399,7 +437,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     <p class="eyebrow" data-r>Gratis, subito</p>
     <h2 data-split>Il rapporto della tua zona.</h2>
     <p class="lead" data-r style="--d:.2s;margin-top:20px">Scegli la regione: ecco quanti lavori hanno affidato gli enti negli ultimi 12 mesi, chi affida di più e in quali mesi.</p>
-    <div class="zona glass" data-r>
+    <div class="zona mat" data-r>
       <div class="zona-top">
         <div><div style="font-size:13px;color:var(--ink3)" id="zPer">Ultimi 12 mesi</div><div style="font-size:26px;font-weight:650;letter-spacing:-.03em" id="zTit">Italia</div></div>
         <select class="inp" id="zReg" aria-label="Scegli la regione"><option>Italia</option></select>
@@ -426,14 +464,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     <h2 data-split>Partiamo dai lavori. Poi tutti gli altri.</h2>
     <p class="lead" data-r style="--d:.2s;margin-top:20px">Ogni settore apre solo quando lo riconosciamo con precisione. Iscriviti alla lista d'attesa del tuo: il primo mese è gratis.</p>
     <div class="sectors">
-      <div class="sector glass live" data-r><i>🏗️</i><b>Lavori edili</b><small>Strade, edifici, impianti, opere idrauliche. Con categorie SOA.</small><span class="st on">Attivo</span></div>
-      <div class="sector glass" data-r style="--d:.04s"><i>🌳</i><b>Manutenzione del verde</b><small>Sfalci, potature, parchi e aree verdi.</small><span class="st soon">In arrivo</span></div>
-      <div class="sector glass" data-r style="--d:.08s"><i>🧽</i><b>Pulizie e sanificazione</b><small>Uffici, scuole, strutture pubbliche.</small><span class="st soon">In arrivo</span></div>
-      <div class="sector glass" data-r style="--d:.12s"><i>🚧</i><b>Segnaletica e strade</b><small>Segnaletica, manutenzione stradale, neve.</small><span class="st soon">In arrivo</span></div>
-      <div class="sector glass" data-r><i>💻</i><b>Informatica</b><small>Software, hardware, reti, assistenza.</small><span class="st soon">In arrivo</span></div>
-      <div class="sector glass" data-r style="--d:.04s"><i>📐</i><b>Servizi tecnici</b><small>Progettazione, direzione lavori, collaudi.</small><span class="st soon">In arrivo</span></div>
-      <div class="sector glass" data-r style="--d:.08s"><i>🔧</i><b>Impianti e manutenzioni</b><small>Elettrici, termici, ascensori, antincendio.</small><span class="st soon">In arrivo</span></div>
-      <div class="sector glass" data-r style="--d:.12s"><i>📦</i><b>Forniture</b><small>Arredi, materiali, attrezzature, mezzi.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat live" data-r><i>🏗️</i><b>Lavori edili</b><small>Strade, edifici, impianti, opere idrauliche. Con categorie SOA.</small><span class="st on">Attivo</span></div>
+      <div class="sector mat" data-r style="--d:.04s"><i>🌳</i><b>Manutenzione del verde</b><small>Sfalci, potature, parchi e aree verdi.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat" data-r style="--d:.08s"><i>🧽</i><b>Pulizie e sanificazione</b><small>Uffici, scuole, strutture pubbliche.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat" data-r style="--d:.12s"><i>🚧</i><b>Segnaletica e strade</b><small>Segnaletica, manutenzione stradale, neve.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat" data-r><i>💻</i><b>Informatica</b><small>Software, hardware, reti, assistenza.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat" data-r style="--d:.04s"><i>📐</i><b>Servizi tecnici</b><small>Progettazione, direzione lavori, collaudi.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat" data-r style="--d:.08s"><i>🔧</i><b>Impianti e manutenzioni</b><small>Elettrici, termici, ascensori, antincendio.</small><span class="st soon">In arrivo</span></div>
+      <div class="sector mat" data-r style="--d:.12s"><i>📦</i><b>Forniture</b><small>Arredi, materiali, attrezzature, mezzi.</small><span class="st soon">In arrivo</span></div>
     </div>
   </div>
 </section>
@@ -445,7 +483,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     <h2 data-split>Costa meno di una gara persa.</h2>
     <p class="lead" data-r style="--d:.2s;margin-top:20px">14 giorni gratis, senza carta. Poi scegli tu.</p>
     <div class="prices" style="text-align:left">
-      <div class="price glass" data-r>
+      <div class="price mat" data-r>
         <h3>Base</h3>
         <div class="amt">19 €<small> /mese</small></div>
         <p class="sub">Per l'impresa che lavora in zona.</p>
@@ -455,9 +493,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
           <li>Verifica "puoi partecipare"</li>
           <li>Date nel tuo calendario</li>
         </ul>
-        <a href="#prova" class="btn btn-glass glass">Inizia la prova</a>
+        <a href="#prova" class="btn btn-fill">Inizia la prova</a>
       </div>
-      <div class="price glass pro" data-r style="--d:.1s">
+      <div class="price mat pro" data-r style="--d:.1s">
         <span class="badge">Consigliato</span>
         <h3>Pro</h3>
         <div class="amt">49 €<small> /mese</small></div>
@@ -479,7 +517,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
   <div class="wrap center">
     <p class="eyebrow" data-r>Prova gratuita</p>
     <h2 data-split>Domani mattina, le tue prime gare.</h2>
-    <form class="form-card glass" id="form" data-r style="text-align:left" novalidate>
+    <form class="form-card mat" id="form" data-r style="text-align:left" novalidate>
       <div id="fields">
         <div class="field">
           <label for="sett">Il tuo settore</label>
@@ -520,7 +558,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 <section style="padding-top:40px">
   <div class="wrap">
     <h2 class="center" data-split>Domande frequenti.</h2>
-    <div class="faq glass" data-r>
+    <div class="faq mat" data-r>
       <details><summary>Da dove prendete le gare?</summary><p class="ans">Dalla Piattaforma di pubblicità legale di ANAC, dove dal 2024 devono passare tutti i bandi pubblici italiani. Ogni gara ha il link ai documenti ufficiali.</p></details>
       <details><summary>Come sapete se posso partecipare?</summary><p class="ans">Confrontiamo le categorie SOA richieste dal bando con quelle che ci indichi. Se ne manca una, te lo diciamo e ti suggeriamo di cercare un partner. La verifica finale sul bando resta tua.</p></details>
       <details><summary>Il ribasso è un consiglio su quanto offrire?</summary><p class="ans">No. È la mediana dei ribassi vincenti in gare simili, calcolata sugli esiti pubblicati. Ti aiuta a capire il mercato; l'offerta la decidi tu.</p></details>
@@ -603,7 +641,7 @@ const LG=(()=>{
     x.putImageData(im,0,0);return c.toDataURL();
   }
   function lente(el){
-    const r=el.getBoundingClientRect(),w=Math.round(r.width),h=Math.round(r.height);
+    const w=el.offsetWidth,h=el.offsetHeight;
     if(w<20||h<20||w*h>1.6e6)return;
     const rad=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||24,h/2,w/2);
     const bez=Math.min(26,Math.max(10,Math.min(w,h)*.28)),sc=Math.min(46,bez*1.7);
@@ -618,22 +656,40 @@ const LG=(()=>{
       +'<feBlend in="r" in2="g" mode="screen" result="rg"/><feBlend in="rg" in2="b" mode="screen"/>';
     const vecchio=el.dataset.lg&&document.getElementById(el.dataset.lg);if(vecchio)vecchio.remove();
     defs.append(f);el.dataset.lg=id;el.style.setProperty('--lens','url(#'+id+')');el.classList.add('lens');
+    if(!el.dataset.lgMat){el.dataset.lgMat=1;f.querySelectorAll('feDisplacementMap').forEach(d=>d.setAttribute('scale','0'));io.observe(el)}
   }
   function luce(el){
-    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+    const pos=e=>{const r=el.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
       el.style.setProperty('--mx',x+'px');el.style.setProperty('--my',y+'px');
-      el.style.setProperty('--ang',(Math.atan2(y-r.height/2,x-r.width/2)*180/Math.PI+90)+'deg')});
+      el.style.setProperty('--ang',(Math.atan2(y-r.height/2,x-r.width/2)*180/Math.PI+90)+'deg')};
+    el.addEventListener('pointermove',pos);
+    el.addEventListener('pointerdown',e=>{pos(e);el.classList.add('press')});
+    ['pointerup','pointerleave','pointercancel'].forEach(t=>el.addEventListener(t,()=>el.classList.remove('press')));
   }
+  /* il vetro "si materializza": la lente cresce da zero quando l'elemento entra in vista (niente dissolvenza) */
+  const lento=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);materializza(e.target)}),{threshold:.2});
+  function materializza(el){
+    const f=el.dataset.lg&&document.getElementById(el.dataset.lg);if(!f||lento)return;
+    const ds=[...f.querySelectorAll('feDisplacementMap')],fin=ds.map(d=>+d.getAttribute('scale')),t0=performance.now();
+    (function passo(t){const k=Math.min(1,(t-t0)/900),e=1+2.2*Math.pow(k-1,3)+1.2*Math.pow(k-1,2);   // leggero rimbalzo
+      ds.forEach((d,i)=>d.setAttribute('scale',(fin[i]*e).toFixed(1)));if(k<1)requestAnimationFrame(passo)})(t0);
+  }
+  /* colore solo sull'azione principale: il bottone blu diventa vetro colorato (ma non sopra altro vetro) */
+  function tinta(){document.querySelectorAll('.btn-accent:not(.tint)').forEach(b=>{if(!b.parentElement.closest('.glass'))b.classList.add('glass','tint')})}
+  tinta();
   const ro=chromium&&!ridotto?new ResizeObserver(es=>es.forEach(e=>lente(e.target))):null;
   function vetro(el){if(el.dataset.lgOk)return;el.dataset.lgOk=1;luce(el);if(ro)ro.observe(el)}
   document.querySelectorAll('.glass').forEach(vetro);
-  new MutationObserver(()=>document.querySelectorAll('.glass').forEach(vetro)).observe(document.body,{childList:true,subtree:true});
+  new MutationObserver(()=>{tinta();document.querySelectorAll('.glass').forEach(vetro)}).observe(document.body,{childList:true,subtree:true});
   return {vetro};
 })();
 
 /* nav che si stringe */
 const nav=document.getElementById('nav');
-addEventListener('scroll',()=>nav.classList.toggle('small',scrollY>40),{passive:true});
+let ultimoY=scrollY;const edge=document.getElementById('edge');
+addEventListener('scroll',()=>{const y=scrollY;nav.classList.toggle('small',y>40);edge.classList.toggle('on',y>40);
+  if(Math.abs(y-ultimoY)>8){nav.classList.toggle('mini',y>ultimoY&&y>500);ultimoY=y}},{passive:true});
 
 /* notifiche stile iPhone */
 const gare=[
@@ -731,7 +787,7 @@ f.addEventListener('submit',async e=>{
   sec.style.display='block';
   if(!x){
     err.textContent=MSG;
-    box.innerHTML='<div class="ap glass"><h2>Non troviamo un\'attestazione SOA valida.</h2><p class="ap-sub">Per questa partita IVA non c\'è una SOA in corso di validità nei dati ANAC. Se lavori sotto i 150.000 €, dove la SOA non serve, scegli tu categorie e zona: domani mattina ricevi le prime gare.</p><div class="ap-cta"><a href="#prova" class="btn btn-accent">Scegli categorie e zona</a></div></div>';
+    box.innerHTML='<div class="ap mat"><h2>Non troviamo un\'attestazione SOA valida.</h2><p class="ap-sub">Per questa partita IVA non c\'è una SOA in corso di validità nei dati ANAC. Se lavori sotto i 150.000 €, dove la SOA non serve, scegli tu categorie e zona: domani mattina ricevi le prime gare.</p><div class="ap-cta"><a href="#prova" class="btn btn-accent">Scegli categorie e zona</a></div></div>';
     sec.scrollIntoView({behavior:'smooth'});return}
   err.textContent=MSG;
   const reg=x.reg?tc(x.reg):null, regS=reg?regioneSito(reg):null;
@@ -759,7 +815,7 @@ f.addEventListener('submit',async e=>{
   const liV=v&&v.ultime?v.ultime.filter(u=>u.t!=='app').slice(0,5).map(u=>'<div class="ap-li"><b>'+esc(sc(u.o))+'</b><small>'+esc(tc(u.e))+(u.i?' · '+eur(u.i):'')+(TAG[u.t]?' · '+TAG[u.t]:'')+(u.r?' · ribasso '+String(u.r).replace('.',',')+'%':'')+' · '+esc(mese(u.d))+'</small></div>').join('')
      +(v.fino?'<div class="ap-li"><small>Aggiornato agli avvisi ANAC del '+esc(mese(v.fino))+'</small></div>':''):'';
   const liL=lav.slice(0,3).map(l=>'<div class="ap-li"><b>'+esc(sc(l.t))+'</b><small>'+esc(l.e)+(l.co.length?' · '+esc(l.co.join(', ')):'')+' · '+eur(l.v)+' · '+(l.pr?'progettazione già affidata':'gara entro 12 mesi: '+l.p+'%')+'</small></div>').join('');
-  box.innerHTML='<div class="ap glass"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+esc(tc(x.nome))+'</h2>'
+  box.innerHTML='<div class="ap mat"><p class="eyebrow" style="margin:0 0 8px">La tua impresa, dai dati pubblici ANAC</p><h2>'+esc(tc(x.nome))+'</h2>'
    +'<p class="ap-sub">'+esc(tc(x.prov||''))+(reg?' · '+esc(reg):'')+' · SOA in corso di validità</p><div class="ap-chips">'+chips+'</div>'
    +'<div class="ap-grid">'+kpi.map(k=>'<div class="ap-k">'+k+'</div>').join('')+'</div>'
    +'<div class="ap-cols"><div class="ap-card"><h3>Le gare aperte adesso per te</h3>'+liG+'</div>'
