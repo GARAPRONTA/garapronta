@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 30/11/2026 21:23 · 24 giorni · 691 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 472 su 691 (68%)**
+- **Lette con i documenti: 471 su 690 (68%)**
 - Sulle gare con documenti pubblici (escluse 27 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 472 |
-| nessun file trovato | 105 |
+| ok | 471 |
+| nessun file trovato | 104 |
 | bloccata | 69 |
 | documenti riservati agli invitati | 27 |
-| sito non raggiungibile ora | 8 |
+| sito non raggiungibile ora | 9 |
 | troppo lenta | 4 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
@@ -25,16 +25,16 @@ Ultimo aggiornamento: 30/11/2026 21:23 · 24 giorni · 691 gare di lavori (bandi
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
 | da sistemare (lettore o sito) | 56 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 55 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 54 |
 | gara a inviti (documenti solo agli invitati) | 27 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 10 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 11 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 44 | 52 | nessun file trovato 27, bloccata 19, sito non raggiungibile ora 6 |
+| Traspare | 44 | 52 | nessun file trovato 26, bloccata 19, sito non raggiungibile ora 7 |
 | TuttoGare | 58 | 26 | documenti riservati agli invitati 21, nessun file trovato 4, troppo lenta 1 |
 | acquisti.stradeanas.it | 0 | 20 | bloccata 19, nessun file trovato 1 |
 | www.acquistinretepa.it | 2 | 18 | nessun file trovato 18 |
@@ -42,7 +42,7 @@ Ultimo aggiornamento: 30/11/2026 21:23 · 24 giorni · 691 gare di lavori (bandi
 | www.sintel.regione.lombardia.it | 6 | 8 | nessun file trovato 8 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
 | app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
-| piattaforma.asmecomm.it | 27 | 4 | documenti riservati agli invitati 4 |
+| piattaforma.asmecomm.it | 26 | 4 | documenti riservati agli invitati 4 |
 | www.ariaspa.it | 2 | 4 | nessun file trovato 4 |
 | eappalti.regione.fvg.it | 0 | 4 | bloccata 3, nessun file trovato 1 |
 | www.fvgstrade.it | 0 | 4 | nessun file trovato 4 |
@@ -122,7 +122,7 @@ Ultimo aggiornamento: 30/11/2026 21:23 · 24 giorni · 691 gare di lavori (bandi
 | 2026/11/24 | BDEC8FAB89 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC8F9AB6 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
-| 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
+| 2026/11/24 | BDEC190D41 | Traspare | sito non raggiungibile ora (riprovo) | https://uc.casentino.toscana.it/trasparenza |
 | 2026/11/24 | BDEBA87F05 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/ |
 | 2026/11/24 | BDEA7A59E2 | TuttoGare | nessun file trovato | https://comunetiriolo.tuttogare.it/gare/dettaglio.php?codice=25 |
 | 2026/11/24 | BDEA12F4F7 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125392 |
