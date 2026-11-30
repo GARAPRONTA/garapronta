@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 13:13 · 23 giorni · 611 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 421 su 611 (69%)**
+- **Lette con i documenti: 422 su 611 (69%)**
 - Sulle gare con documenti pubblici (escluse 25 a inviti): **72%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 421 |
+| ok | 422 |
 | nessun file trovato | 97 |
 | bloccata | 52 |
 | documenti riservati agli invitati | 25 |
-| sito non raggiungibile ora | 7 |
+| sito non raggiungibile ora | 6 |
 | troppo lenta | 3 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
@@ -28,7 +28,7 @@ Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi
 | l'ente ha dato un link generico (home o sezione), non la gara | 49 |
 | gara a inviti (documenti solo agli invitati) | 25 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 9 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 8 |
 
 ## Piattaforme con più gare perse
 
@@ -37,7 +37,7 @@ Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi
 | Traspare | 42 | 46 | nessun file trovato 22, bloccata 19, sito non raggiungibile ora 5 |
 | TuttoGare | 53 | 23 | documenti riservati agli invitati 19, nessun file trovato 4 |
 | www.acquistinretepa.it | 2 | 18 | nessun file trovato 18 |
-| Maggioli PortaleAppalti | 103 | 11 | nessun file trovato 4, troppo lenta 2, sito con certificato non valido 2, file senza testo 2, sito non raggiungibile ora 1 |
+| Maggioli PortaleAppalti | 104 | 10 | nessun file trovato 3, troppo lenta 2, sito con certificato non valido 2, file senza testo 2, sito non raggiungibile ora 1 |
 | www.sintel.regione.lombardia.it | 6 | 8 | nessun file trovato 8 |
 | acquisti.stradeanas.it | 0 | 8 | bloccata 7, nessun file trovato 1 |
 | app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
@@ -63,7 +63,7 @@ Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi
 | acquisti.gruppocap.it | 0 | 1 | bloccata 1 |
 | gransassolagapark.acquistitelematici.it | 0 | 1 | bloccata 1 |
 | ingate.invitalia.it | 0 | 1 | bloccata 1 |
-| www.halleyweb.com | 1 | 1 | sito non raggiungibile ora 1 |
+| www.halleyweb.com | 1 | 1 | nessun file trovato 1 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -74,7 +74,6 @@ Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
 | 2026/11/27 | BE00789D8C | sac3.halleysac.it | nessun file trovato | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
-| 2026/11/27 | BDFFE68501 | Maggioli PortaleAppalti | nessun file trovato | https://provinciacomo-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01790 |
 | 2026/11/27 | BDFA961A4D | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
 | 2026/11/27 | BDF804C368 | Traspare | bloccata (HTTP 403) | https://trasparenza.porto.trieste.it/page/10/bandi-di-gara-e-contratti.html |
 | 2026/11/27 | BDEA5594A8 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125386 |
@@ -101,7 +100,7 @@ Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/24 | BDEEFFFEB7 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8240 |
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
-| 2026/11/24 | BDED597433 | www.halleyweb.com | sito non raggiungibile ora (riprovo) | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
+| 2026/11/24 | BDED597433 | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
 | 2026/11/24 | BDECEB0207 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
@@ -149,3 +148,4 @@ Ultimo aggiornamento: 30/11/2026 10:00 · 23 giorni · 611 gare di lavori (bandi
 | 2026/11/17 | BDD1815F26 | Traspare | bloccata (HTTP 403) | https://unipi.amministrazionetrasparente.cineca.it/archivio105_procedure-dal-01012024_0_53 |
 | 2026/11/17 | BDD1753F0E | Maggioli PortaleAppalti | sito con certificato non valido | https://infogare.comune.brescia.it/PortaleAppalti/it/procedure/codice/G13101 |
 | 2026/11/17 | BDCFC612A9 | www.muzza.it | link senza file | https://www.muzza.it/ |
+| 2026/11/17 | BDCB037865 | eprocurement.gruppofs.it | bloccata (HTTP 500) | https://eprocurement.gruppofs.it/ |
