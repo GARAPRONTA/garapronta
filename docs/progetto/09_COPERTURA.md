@@ -1,20 +1,20 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 30/11/2026 23:38 · 24 giorni · 691 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 471 su 690 (68%)**
+- **Lette con i documenti: 473 su 691 (68%)**
 - Sulle gare con documenti pubblici (escluse 27 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 471 |
-| nessun file trovato | 104 |
+| ok | 473 |
+| nessun file trovato | 107 |
 | bloccata | 69 |
 | documenti riservati agli invitati | 27 |
-| sito non raggiungibile ora | 9 |
-| troppo lenta | 4 |
+| sito non raggiungibile ora | 7 |
+| troppo lenta | 2 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
 | link senza file | 2 |
@@ -27,15 +27,15 @@ Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi
 | da sistemare (lettore o sito) | 56 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 54 |
 | gara a inviti (documenti solo agli invitati) | 27 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 11 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 44 | 52 | nessun file trovato 26, bloccata 19, sito non raggiungibile ora 7 |
-| TuttoGare | 58 | 26 | documenti riservati agli invitati 21, nessun file trovato 4, troppo lenta 1 |
+| Traspare | 44 | 52 | nessun file trovato 27, bloccata 19, sito non raggiungibile ora 6 |
+| TuttoGare | 59 | 25 | documenti riservati agli invitati 21, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 20 | bloccata 19, nessun file trovato 1 |
 | www.acquistinretepa.it | 2 | 18 | nessun file trovato 18 |
 | Maggioli PortaleAppalti | 121 | 11 | nessun file trovato 4, troppo lenta 2, sito con certificato non valido 2, file senza testo 2, sito non raggiungibile ora 1 |
@@ -63,7 +63,7 @@ Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi
 | adespa.acquistitelematici.it | 0 | 1 | nessun file trovato 1 |
 | gransassolagapark.acquistitelematici.it | 0 | 1 | bloccata 1 |
 | ingate.invitalia.it | 0 | 1 | bloccata 1 |
-| www.halleyweb.com | 1 | 1 | sito non raggiungibile ora 1 |
+| www.halleyweb.com | 1 | 1 | nessun file trovato 1 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -74,7 +74,6 @@ Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi
 | 2026/11/30 | BE04E4D35B | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=221 |
 | 2026/11/30 | BE04798A6F | www.arca.regione.lombardia.it | nessun file trovato | https://www.arca.regione.lombardia.it/wps/portal/ARCA/Home/e-procurement/piattaforma-sinte |
 | 2026/11/30 | BE045D12F7 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
-| 2026/11/30 | BE038F0232 | TuttoGare | troppo lenta | https://paviaacque.tuttogare.it/gare/dettaglio.php?codice=1185 |
 | 2026/11/30 | BDFE64E15D | Maggioli PortaleAppalti | nessun file trovato | https://portvenice-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00042 |
 | 2026/11/27 | BE029B0C80 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/29cade40f39ca284 |
 | 2026/11/27 | BE0194E782 | Traspare | nessun file trovato | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
@@ -113,7 +112,7 @@ Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi
 | 2026/11/24 | BDEEFFFEB7 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8240 |
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
-| 2026/11/24 | BDED597433 | www.halleyweb.com | sito non raggiungibile ora (riprovo) | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
+| 2026/11/24 | BDED597433 | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/c018153/zf/index.php/bandi-gara/avvisi/avvisi |
 | 2026/11/24 | BDECEB3480 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDECEB23AD | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
 | 2026/11/24 | BDECEB12DA | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304 |
@@ -126,7 +125,7 @@ Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi
 | 2026/11/24 | BDEBA87F05 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/ |
 | 2026/11/24 | BDEA7A59E2 | TuttoGare | nessun file trovato | https://comunetiriolo.tuttogare.it/gare/dettaglio.php?codice=25 |
 | 2026/11/24 | BDEA12F4F7 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125392 |
-| 2026/11/24 | BDCA1D9D35 | drive.google.com | troppo lenta | https://drive.google.com/drive/folders/19f_wNY_wZvfTR-C8i-iJ1aFXm0uCKhy2?usp=drive_link |
+| 2026/11/24 | BDCA1D9D35 | drive.google.com | nessun file trovato | https://drive.google.com/drive/folders/19f_wNY_wZvfTR-C8i-iJ1aFXm0uCKhy2?usp=drive_link |
 | 2026/11/23 | BDE7F9498A | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=212 |
 | 2026/11/23 | BDE74F883A | vigevano.e-pal.it | nessun file trovato | https://vigevano.e-pal.it/L190/?idSezione=&activePage=&search= |
 | 2026/11/23 | BDE68A9FEE | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
@@ -149,3 +148,4 @@ Ultimo aggiornamento: 30/11/2026 22:46 · 24 giorni · 690 gare di lavori (bandi
 | 2026/11/19 | BDDE309A9A | Traspare | bloccata (HTTP 403) | https://aliseo-liguria.traspare.com/announcements/198 |
 | 2026/11/19 | BDDDF3B6D6 | Traspare | bloccata (HTTP 403) | https://cucroggiano.traspare.com/announcements/2405 |
 | 2026/11/19 | BDDCF31A74 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
+| 2026/11/19 | BDDCAC1102 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/ae0ed6947cec63d6 |
