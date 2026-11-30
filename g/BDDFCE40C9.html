@@ -20,7 +20,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Libero Consorzio Comunale di Agrigento · Sciacca · Sicilia</div>
 <h1>Lavori riguardanti gli interventi di adeguamento antisismico, impiantistico e funzionale - istituto d&#x27;arte &quot;g. bonachia&quot; di sciacca - codice edificio ares 0840411628- 0840411629</h1>
 <div class="imp">3.604.695 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 1</span><span class="pill">Scadenza 07/12/2026 12:00 · tra 8 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 1</span><span class="pill">Scadenza 07/12/2026 12:00 · tra 7 giorni</span>
 
 
 <h2>Oggetto ufficiale</h2><p class="uff">Lavori riguardanti gli interventi di adeguamento antisismico, impiantistico e funzionale - istituto d&#x27;arte &quot;g. bonachia&quot; di sciacca - codice edificio ares 0840411628- 0840411629</p>
@@ -67,7 +67,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>07/12/2026 ore 12:00 <span style="color:#86868b">· tra 8 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>07/12/2026 ore 12:00 <span style="color:#86868b">· tra 7 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261207T120000"}],T="Lavori riguardanti gli interventi di adeguamento antisismico, impiantistico e fu \u00b7 CIG BDDFCE40C9",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDDFCE40C9.ics";a.click();}

@@ -122,7 +122,7 @@ h2{font-size:clamp(36px,5.4vw,64px)}
 .tile{padding:34px;min-height:300px;display:flex;flex-direction:column;overflow:hidden}
 .tile h3{font-size:28px;margin-bottom:10px}
 .tile p{color:var(--ink2);font-size:16px;max-width:380px}
-.t1{grid-column:span 4}.t2{grid-column:span 2}.t3{grid-column:span 3}.t4{grid-column:span 3}
+.t1{grid-column:span 4}.t2{grid-column:span 2}.t3{grid-column:span 3}.t4{grid-column:span 3}.t5{grid-column:span 3}.t6{grid-column:span 3}
 .chips-demo{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:28px}
 .chip{padding:8px 14px;border-radius:999px;font-size:14px;font-weight:560;background:rgba(255,255,255,.7);
   box-shadow:inset 0 0 0 1px var(--line);transition:all .4s var(--spring)}
@@ -248,7 +248,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .phone{margin-top:20px}
-  .bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4{grid-column:auto}
+  .bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto}
   .stats{grid-template-columns:1fr 1fr}
   .prices{grid-template-columns:1fr}
   .nav ul{display:none}
@@ -270,6 +270,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
     <li><a href="#come">Come funziona</a></li>
     <li><a href="#zona">La tua zona</a></li>
     <li><a href="#settori">Settori</a></li>
+    <li><a href="g/arrivo/">Lavori in arrivo</a></li>
     <li><a href="#prezzi">Prezzi</a></li>
   </ul>
   <a href="#prova" class="btn btn-accent">Prova gratis</a>
@@ -324,7 +325,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
       </div>
       <div class="tile glass t3" data-r>
         <h3>Il ribasso che vince.</h3>
-        <p>Mediana dei ribassi vincenti negli ultimi 60 giorni, per categoria.</p>
+        <p>Mediana dei ribassi vincenti in gare simili, e chi vince più spesso nella tua zona.</p>
         <div class="bars" id="bars">
           <div class="bar"><b>OG 1</b><div class="track"><div class="fill" data-w="13.0"></div></div><span>13,0%</span></div>
           <div class="bar"><b>OG 3</b><div class="track"><div class="fill" data-w="14.6"></div></div><span>14,6%</span></div>
@@ -332,12 +333,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
         </div>
       </div>
       <div class="tile glass t4" data-r style="--d:.1s">
-        <h3>Nessuna scadenza persa.</h3>
-        <p>Ti ricordiamo la gara 7 giorni e 2 giorni prima della chiusura.</p>
+        <h3>Le date nel tuo calendario.</h3>
+        <p>Sopralluogo, chiarimenti e scadenza letti dal disciplinare: un tocco e sono nel tuo calendario, con avviso 2 giorni prima.</p>
         <div class="timeline">
-          <div class="day"><small>Pubblicata</small><b>23 nov</b></div>
-          <div class="day"><small>Promemoria</small><b>2 dic</b></div>
+          <div class="day"><small>Sopralluogo</small><b>2 dic</b></div>
+          <div class="day"><small>Chiarimenti</small><b>5 dic</b></div>
           <div class="day now"><small>Scade</small><b>9 dic</b></div>
+        </div>
+      </div>
+      <div class="tile glass t5" data-r>
+        <h3>Il computo già letto.</h3>
+        <p>Le voci che pesano di più, i prezzi confrontati con il prezzario in vigore e fino a che ribasso conviene.</p>
+        <div class="big-check">
+          <div class="row">Tiranti in roccia · 31% <span class="tag ok">in linea</span></div>
+          <div class="row">Ribasso limite, spese generali 15% <span class="tag warn">9%</span></div>
+        </div>
+      </div>
+      <div class="tile glass t6" data-r style="--d:.1s">
+        <h3>Le gare che usciranno.</h3>
+        <p>Lavori già finanziati che non sono ancora andati in gara, con la probabilità che escano entro un anno.</p>
+        <div class="big-check">
+          <div class="row">Strada provinciale, Atri · 5 mln <span class="tag ok">34%</span></div>
+          <div class="row"><a href="g/arrivo/" style="color:inherit">Guarda i lavori in arrivo nella tua regione →</a></div>
         </div>
       </div>
     </div>
@@ -419,7 +436,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
           <li>Fino a 2 categorie SOA</li>
           <li>1 regione</li>
           <li>Verifica "puoi partecipare"</li>
-          <li>Archivio degli ultimi 30 giorni</li>
+          <li>Date nel tuo calendario</li>
         </ul>
         <a href="#prova" class="btn btn-glass glass">Inizia la prova</a>
       </div>
@@ -430,9 +447,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
         <p class="sub">Per chi vuole vincere di più.</p>
         <ul>
           <li>Categorie e regioni illimitate</li>
-          <li>Ribassi vincenti e chi vince nella tua zona</li>
-          <li>Promemoria a 7 e 2 giorni dalla scadenza</li>
-          <li>Archivio completo</li>
+          <li>Ribasso che vince e contro chi giochi</li>
+          <li>Analisi del computo e ribasso limite</li>
+          <li>Lavori in arrivo nella tua zona</li>
         </ul>
         <a href="#prova" class="btn btn-accent">Inizia la prova</a>
       </div>
@@ -490,7 +507,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
       <details><summary>Da dove prendete le gare?</summary><p class="ans">Dalla Piattaforma di pubblicità legale di ANAC, dove dal 2024 devono passare tutti i bandi pubblici italiani. Ogni gara ha il link ai documenti ufficiali.</p></details>
       <details><summary>Come sapete se posso partecipare?</summary><p class="ans">Confrontiamo le categorie SOA richieste dal bando con quelle che ci indichi. Se ne manca una, te lo diciamo e ti suggeriamo di cercare un partner. La verifica finale sul bando resta tua.</p></details>
       <details><summary>Il ribasso è un consiglio su quanto offrire?</summary><p class="ans">No. È la mediana dei ribassi vincenti in gare simili, calcolata sugli esiti pubblicati. Ti aiuta a capire il mercato; l'offerta la decidi tu.</p></details>
-      <details><summary>Posso disdire quando voglio?</summary><p class="ans">Sì. Nessun vincolo: disdici con un clic e non paghi il mese successivo. La prova di 14 giorni non chiede la carta.</p></details>
+      <details><summary>Posso disdire quando voglio?</summary><p class="ans">Sì. Nessun vincolo: la prova di 14 giorni non chiede la carta e puoi disiscriverti dal link in fondo a ogni email.</p></details>
+      <details><summary>Cosa sono i lavori in arrivo?</summary><p class="ans">Lavori pubblici che hanno già un finanziamento (un CUP attivo su OpenCUP) ma non sono ancora andati in gara. Per ognuno ti diciamo quanto è probabile che la gara esca entro un anno, misurato su come sono andati i lavori simili negli anni scorsi.</p></details>
     </div>
   </div>
 </section>

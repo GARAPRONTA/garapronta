@@ -20,7 +20,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune Dell&#x27;aquila · L&#x27;Aquila · Abruzzo</div>
 <h1>Procedura aperta, ai sensi dell’art. 71 del D.lgs n. 36/2023, per l’affidamento dei lavori relativi all’intervento di demolizione dell&#x27;edificio “Ex Inam” e riqualificazione dell&#x27;area, anche a parcheggio, conseguente alla demolizione - secondo lotto articolato negli Interventi 2A e 2B</h1>
 <div class="imp">3.227.564 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OS 21 · OG 9 · OG 1 · OS 18-A</span><span class="pill">Scadenza 30/11/2026 12:00 · tra 1 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OS 21 · OG 9 · OG 1 · OS 18-A</span><span class="pill">Scadenza 30/11/2026 12:00 · tra 0 giorni</span>
 
 
 <h2>Oggetto ufficiale</h2><p class="uff">Procedura aperta, ai sensi dell’art. 71 del D.lgs n. 36/2023, per l’affidamento dei lavori relativi all’intervento di demolizione dell&#x27;edificio “Ex Inam” e riqualificazione dell&#x27;area, anche a parcheggio, conseguente alla demolizione - secondo lotto articolato negli Interventi 2A e 2B</p>
@@ -67,7 +67,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>30/11/2026 ore 12:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>30/11/2026 ore 12:00 <span style="color:#c2410c">· oggi</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261130T120000"}],T="Procedura aperta, ai sensi dell\u2019art. 71 del D.lgs n. 36/2023, per l\u2019affidamento  \u00b7 CIG BDBDDA321D",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDBDDA321D.ics";a.click();}
