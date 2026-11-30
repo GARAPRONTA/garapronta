@@ -766,7 +766,7 @@ f.addEventListener('submit',async e=>{
    +'<div class="ap-card"><h3>Chi vince contro di te</h3>'+liC+(liV?'<h3 style="margin-top:18px">I tuoi ultimi lavori aggiudicati</h3>'+liV:'')+'</div></div>'
    +(liL?'<div class="ap-card" style="margin-top:16px"><h3>Le gare che usciranno</h3>'+liL+'<div class="ap-li"><a href="g/arrivo/'+slug(reg)+'.html" style="color:var(--accent);font-weight:600">Tutti i lavori in arrivo in '+esc(reg)+' →</a></div></div>':'')
    +'<div class="ap-cta"><button class="btn btn-accent" id="apGo" type="button">Ricevile ogni mattina · 14 giorni gratis</button><span style="font-size:14px;color:var(--ink2)">Categorie e zona sono già compilate: aggiungi solo l\'email.</span></div>'
-   +'<p class="ap-src">Fonti: ANAC, attestazioni SOA, aggiudicazioni 2023-2025 e avvisi di oggi (CC BY-SA 4.0); OpenCUP (CC-BY). La ricerca avviene nel tuo browser: al nostro sito arrivano solo le prime tre cifre della partita IVA.</p></div>';
+   +'<p class="ap-src">Fonti: ANAC, attestazioni SOA, aggiudicazioni dal 2023 ed esiti pubblicati ogni giorno fino a ieri (CC BY-SA 4.0); OpenCUP (CC-BY). La ricerca avviene nel tuo browser: al nostro sito arrivano solo le prime tre cifre della partita IVA.</p></div>';
   document.getElementById('apGo').onclick=()=>{
     try{
       picked.clear();x.soa.forEach(s=>{const c=cat(s[0]);picked.add(c);if(s[1])classe[c]=clRom(s[1])});
