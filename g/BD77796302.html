@@ -78,7 +78,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261211T100000"}],T="Ma
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BD77796302.ics";a.click();}
 </script>
-
+<h2>Il cantiere</h2><p class="uff">Durata dei lavori, penale e anticipazione non risultano nei documenti scaricati: chiedile alla stazione appaltante prima di fare l'offerta.</p>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">31,85%</div><p class="uff">Ribasso mediano di 58 gare OG3 tra 150.000 € e 1 milione in provincia di Messina (2023-2025). Metà delle gare tra <b>25,68%</b> e <b>33,2%</b> · 58 gare · in media 30 offerte.</p>

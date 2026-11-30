@@ -43,7 +43,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261231T130000"}],T="La
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BBEA5F2257.ics";a.click();}
 </script>
-
+<h2>Il cantiere</h2><p class="uff">Durata dei lavori, penale e anticipazione non risultano nei documenti scaricati: chiedile alla stazione appaltante prima di fare l'offerta.</p>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 
 

@@ -1334,8 +1334,12 @@ def concorrenza(a, it):
         return None
     c = pv.replace(" ", "")
     ente = E.get(_nome(a.get("ente"))) or {}
-    for sig, k, dove in (("E", ente.get("cf"), a.get("ente") or "questo ente"),
-                         ("P", ente.get("prov"), f"in provincia di {titolo_ente(ente.get('prov') or '')}")):
+    cf = a.get("cf_ente") or ente.get("cf")          # il codice fiscale dell'ente è nell'avviso: più sicuro del nome
+    if "cf2prov" not in _IND:
+        _IND["cf2prov"] = {v.get("cf"): v.get("prov") for v in E.values() if v.get("cf") and v.get("prov")}
+    prov = ente.get("prov") or _IND["cf2prov"].get(cf)
+    for sig, k, dove in (("E", cf, a.get("ente") or "questo ente"),
+                         ("P", prov, f"in provincia di {titolo_ente(prov or '')}")):
         x = C.get(f"{sig}|{k}|{c}") if k else None
         if x:
             return {**x, "dove": dove, "livello": sig, "cat": c}
@@ -1358,6 +1362,10 @@ def blocco_concorrenza(co, rq):
                      + (f'<p style="margin-top:6px">{e(giud)}</p>' if giud else "")
                      + (f'<p class="uff" style="margin-top:8px">Chi ha vinto più spesso:</p>'
                         f'<ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{li}</ul>' if li else ""))
+    else:   # la sezione resta, con il perché: una scheda non deve mai avere buchi muti
+        pezzi.append('<h2>Contro chi giochi</h2><p class="uff">Negli ultimi 3 anni non risultano almeno 4 gare aggiudicate '
+                     'della stessa categoria da questo ente o nella sua provincia: non c\'è uno storico affidabile dei vincitori. '
+                     'Di solito vuol dire meno concorrenti abituali.</p>')
     es = (rq or {}).get("esclusione")
     if es and es.get("si"):
         pezzi.append('<p style="margin-top:10px"><b>Esclusione automatica delle offerte anomale</b>'
@@ -1365,6 +1373,35 @@ def blocco_concorrenza(co, rq):
                      + ': sono escluse le offerte oltre la soglia di anomalia, calcolata sui ribassi di tutti i concorrenti. '
                        'Di solito vince chi resta appena sotto la soglia.</p>')
     return "".join(pezzi)
+
+
+def blocco_senza_computo(it, a):
+    """Gara con documenti ma senza analisi del computo: la scheda spiega perché, non lascia un buco."""
+    import glob
+    if not esito_documenti(it).startswith("ok"):
+        return ""
+    cig = it.get("cig") or ""
+    tit = ((a.get("titolo") or "") + " " + (it.get("descr") or "")).lower()
+    n = 0
+    for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
+        try:
+            n = len(json.load(gzip.open(f, "rt")))
+        except Exception:
+            pass
+    if glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"):
+        msg = ("Il computo metrico è tra i documenti di gara ma non si lascia leggere voce per voce (probabilmente è una scansione "
+               "o una tabella in un formato non standard). Aprilo dal link ai documenti: lo ricontrolliamo ogni notte.")
+    elif "accordo quadro" in tit:
+        msg = (f"Accordo quadro: abbiamo letto {n} documenti e il computo metrico non c'è, perché i singoli lavori si definiscono "
+               "dopo, con contratti applicativi. Per l'offerta contano l'elenco prezzi e il capitolato.")
+    elif re.search(r"concession|partenariat|finanza di progetto|project financing|proposta progettuale", tit):
+        msg = (f"Abbiamo letto {n} documenti: il computo metrico non c'è perché il progetto lo propone l'impresa "
+               "(concessione o partenariato).")
+    else:
+        msg = (f"Abbiamo letto {n} documenti di gara e il computo metrico non è tra quelli pubblicati. Senza computo non si può "
+               "valutare il margine: chiedilo alla stazione appaltante (è un elaborato obbligatorio del progetto esecutivo).")
+    return (f'<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>'
+            f'<p class="uff">{html.escape(msg)}</p></div>')
 
 
 CLASSI_JS = json.dumps(CLASSI)
@@ -1511,7 +1548,7 @@ def blocco_date(a, it, rq):
                f'padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>{js}</script>')
     return f"""<div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
 {f'<table>{tab}</table>' if tab else ''}{btn}
-{f'<h2>Il cantiere</h2><table>{tab_t}</table>' if tab_t else ''}
+{f'<h2>Il cantiere</h2><table>{tab_t}</table>' if tab_t else '<h2>Il cantiere</h2><p class="uff">Durata dei lavori, penale e anticipazione non risultano nei documenti scaricati: chiedile alla stazione appaltante prima di fare l\'offerta.</p>'}
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>"""
 
 
@@ -1749,10 +1786,19 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
     if not st and (co or ac or (rq or {}).get("esclusione")):
         blocco_st = (f'<div class="card"><h2 style="margin-top:0;color:#007aff">Concorrenza e ribasso</h2>{blocco_concorrenza(co, rq)}'
                      + (pag_resta(None, ac) if ac else "") + '</div>')
-    blocco_req = blocco_partecipa(a, it, rq) if tipo == "bando" or rq else ""
+    blocco_req = blocco_partecipa(a, it, rq) if tipo == "bando" or rq or it.get("cat") else ""
     blocco_dt = blocco_date(a, it, rq)
     blocco_coe = ""
     coe = coerenza_gara(it, ac, rq) if ac else None
+    if ac and (ac.get("solo_sicurezza") or not (coe and (coe["ok"] or coe["chiarire"]))):
+        motivo = ("Dei documenti si legge voce per voce solo il computo della sicurezza: quello dei lavori è una scansione o in un "
+                  "formato non leggibile, quindi i controlli su totali, elenco prezzi e categorie non si possono fare in automatico. "
+                  "Lo ricontrolliamo ogni notte." if ac.get("solo_sicurezza") else
+                  "Nei documenti scaricati non ci sono un quadro economico o un totale del bando leggibili da confrontare con il computo: "
+                  "i controlli automatici non hanno trovato né conferme né differenze. La lettura di relazione e capitolato contro il computo "
+                  "viene fatta a parte e compare qui appena pronta.")
+        blocco_coe = (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">Computo e progetto: i conti tornano?</h2>'
+                      f'<p class="uff">{e(motivo)}</p></div>')
     if coe and (coe["ok"] or coe["chiarire"]):
         ch = coe["chiarire"]
         termine = ((rq or {}).get("chiarimenti") or {}).get("termine")
@@ -1817,7 +1863,7 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 {blocco_dt}
 {blocco_st}
 {blocco_coe}
-{blocco_comp}
+{blocco_comp or blocco_senza_computo(it, a)}
 {blocco_partner}
 {f'<div class="card"><h2 style="margin-top:0;color:#007aff">In breve · letto dai documenti di gara</h2><table>{punti}</table>' + (f'<ul class="att">{att}</ul>' if att else "") + "</div>" if punti else ""}
 <div class="card"><table>

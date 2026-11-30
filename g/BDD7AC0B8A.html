@@ -78,7 +78,7 @@ function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261214T000000
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDD7AC0B8A.ics";a.click();}
 </script>
-
+<h2>Il cantiere</h2><p class="uff">Durata dei lavori, penale e anticipazione non risultano nei documenti scaricati: chiedile alla stazione appaltante prima di fare l'offerta.</p>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">19,29%</div><p class="uff">Ribasso mediano di 7 gare OG3 tra 1 e 5,4 milioni in provincia di Pisa (2023-2025). Metà delle gare tra <b>10,16%</b> e <b>20,12%</b> · 7 gare · in media 5 offerte.</p>
@@ -88,7 +88,7 @@ L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjec
 <p class="f" style="text-align:left;margin-top:8px">I prezzi dei prezzari comprendono le spese generali (13-17%) e l'utile d'impresa (10%) previsti dall'allegato I.7 del codice: il ribasso limite è il punto in cui l'utile si azzera. Calcolo fatto supponendo che i prezzi del progetto siano quelli del prezzario regionale. Non è un consiglio d'offerta: se compri i materiali sotto prezzario o hai squadre più produttive, il tuo limite è più alto.</p>
 <p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>
 
-
+<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2><p class="uff">Il computo metrico è tra i documenti di gara ma non si lascia leggere voce per voce (probabilmente è una scansione o una tabella in un formato non standard). Aprilo dal link ai documenti: lo ricontrolliamo ogni notte.</p></div>
 
 
 <div class="card"><table>
