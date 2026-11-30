@@ -78,7 +78,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261222T010000"}],T="Pr
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDD1D9E083.ics";a.click();}
 </script>
-
+<h2>Il cantiere</h2><table><tr><th>Durata dei lavori</th><td>10 giorni · circa 5.400.000 € di lavori al giorno</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">27%</div><p class="uff">Ribasso mediano di 19 gare OG1 sopra la soglia europea in Lazio (2023-2025). Metà delle gare tra <b>17,5%</b> e <b>30,02%</b> · 19 gare · in media 11 offerte.</p>
