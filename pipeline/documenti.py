@@ -993,12 +993,21 @@ def link_esterni(files, anche_pagine=True):
     trova quei link nei documenti piccoli e restituisce gli URL di download diretto."""
     out = []
     for nome, data in files:
-        if len(data) > 3_000_000 or not (data[:4] == b"%PDF" or nome.lower().endswith((".pdf", ".p7m", ".txt", ".html"))):
+        if len(data) > 3_000_000 or not (data[:4] == b"%PDF" or nome.lower().endswith(
+                (".pdf", ".p7m", ".txt", ".html", ".docx", ".doc", ".odt", ".rtf"))):
             continue
         try:
             _, t = testo_da(nome, data)
         except Exception:
             continue
+        if data[:2] == b"PK":     # Word/OpenOffice: i link cliccabili stanno anche nelle relazioni del documento
+            try:
+                with zipfile.ZipFile(io.BytesIO(data)) as z:
+                    for x in z.namelist():
+                        if x.endswith(".rels") or x == "content.xml":
+                            t += "\n" + " ".join("progetto " + h for h in re.findall(r'(?:Target|xlink:href)="(https?://[^"]+)"', z.read(x).decode("utf-8", "ignore")))
+            except Exception:
+                pass
         # link spezzati su due righe nel PDF ("...access/pev7QtLP2Q\n   k0UEslgjz2TU6ew...")
         t = re.sub(r"(/files/public/link/access/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
         for u in CONDIVISI.findall(t.replace("\n", " ")):
@@ -1021,7 +1030,7 @@ def link_esterni(files, anche_pagine=True):
             u = (u[1] if isinstance(u, tuple) else u).rstrip(".,;)»”\"'")
             pu = urlparse(u)
             # niente home page, link troncati a fine riga ("...atti-") o pagine di regole della piattaforma
-            if (not ESCLUSI.search(u) and len(pu.path.strip("/")) > 3 and not u.endswith(("-", "_", "="))
+            if (not ESCLUSI.search(u) and not CONDIVISI.match(u) and len(pu.path.strip("/")) > 3 and not u.endswith(("-", "_", "="))
                     and not re.search(r"norme|regolament|manual|istruzion|registrazion|login", pu.path, re.I)):
                 out.append(u)
     return list(dict.fromkeys(out))[:4]
