@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 01/12/2026 20:04 · 24 giorni · 699 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 01/12/2026 23:12 · 24 giorni · 699 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 474 su 699 (68%)**
 - Sulle gare con documenti pubblici (escluse 32 a inviti): **71%**
@@ -10,8 +10,8 @@ Ultimo aggiornamento: 01/12/2026 20:04 · 24 giorni · 699 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 474 |
-| nessun file trovato | 104 |
-| bloccata | 72 |
+| nessun file trovato | 105 |
+| bloccata | 71 |
 | documenti riservati agli invitati | 32 |
 | sito non raggiungibile ora | 10 |
 | sito con certificato non valido | 2 |
@@ -37,7 +37,7 @@ Ultimo aggiornamento: 01/12/2026 20:04 · 24 giorni · 699 gare di lavori (bandi
 | Traspare | 42 | 56 | nessun file trovato 27, bloccata 20, sito non raggiungibile ora 7, documenti riservati agli invitati 2 |
 | TuttoGare | 61 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
-| www.acquistinretepa.it | 2 | 16 | nessun file trovato 15, bloccata 1 |
+| www.acquistinretepa.it | 2 | 16 | nessun file trovato 16 |
 | www.sintel.regione.lombardia.it | 6 | 9 | nessun file trovato 9 |
 | Maggioli PortaleAppalti | 119 | 8 | sito con certificato non valido 2, file senza testo 2, nessun file trovato 2, sito non raggiungibile ora 2 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
@@ -124,7 +124,7 @@ Ultimo aggiornamento: 01/12/2026 20:04 · 24 giorni · 699 gare di lavori (bandi
 | 2026/11/24 | BDEF8C29B4 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305 |
 | 2026/11/24 | BDEF8C18E1 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305 |
 | 2026/11/24 | BDEF6E4F3D | procurement-gruppoacea.app.jaggaer.com | bloccata (HTTP 500) | https://procurement-gruppoacea.app.jaggaer.com/esop/guest/go/opportunity/detail?opportunit |
-| 2026/11/24 | BDEF6D962C | www.acquistinretepa.it | bloccata (RemoteDisconnected) | https://www.acquistinretepa.it/bandi/negoziata/adi/7d9ef22e4a952d8d |
+| 2026/11/24 | BDEF6D962C | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/7d9ef22e4a952d8d |
 | 2026/11/24 | BDEEFFFEB7 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8240 |
 | 2026/11/24 | BDEE968E8F | Maggioli PortaleAppalti | nessun file trovato | https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice |
 | 2026/11/24 | BDED97A94B | provincia-rieti.acquistitelematici.it | bloccata (HTTP 404) | https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700 |
