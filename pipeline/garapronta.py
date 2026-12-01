@@ -14,7 +14,7 @@ DATA (gg/mm/aaaa, default ieri), LIVE=1 per inviare a tutti, DRY=1 per non invia
 import re
 import gzip, html, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 from collections import Counter, defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 ANAC = "https://pubblicitalegale.anticorruzione.it/api/v0/avvisi"
 BREVO = "https://api.brevo.com/v3"
@@ -411,6 +411,7 @@ _CODICI = re.compile(r"\s*[-–,;(]?\s*\b(?:CIG|CUP)\b\s*[:n.°]*\s*[A-Z0-9]{10,
 def pulito(t):
     """Oggetto della gara leggibile e completo: niente maiuscolo urlato, niente formule burocratiche, niente CIG/CUP."""
     t = (t or "").replace('\\"', '"').replace("\\", "").replace("_", " ")
+    t = re.sub(r"\[(dup|copia|test)\]\s*", "", t, flags=re.I)
     t = re.sub(r"\s*[\"“]?\s*importo (complessivo|totale|dell'intervento|lavori)[^\n]*$", "", t, flags=re.I)
     t = re.sub(r"\s+", " ", _CODICI.sub("", t)).strip(" .-–:;\"'“”_")
     t = frase(t)
@@ -1890,6 +1891,139 @@ def scrivi_schede(avvisi):
     return n
 
 
+_ABB = None
+
+
+def _abbonati():
+    """abbonati/gare.json + pipeline/abbonati.json: le gare aperte seguite per ogni abbonato e il loro stato."""
+    global _ABB
+    if _ABB is None:
+        try:
+            gare = json.load(open("abbonati/gare.json"))["gare"]
+            prof = json.load(open("pipeline/abbonati.json"))["abbonati"]
+        except Exception:
+            gare, prof = {}, []
+        _ABB = (gare, {p["email"].lower(): p["piva"] for p in prof})
+    return _ABB
+
+
+_C2 = None
+
+
+def _chiarire(cig):
+    global _C2
+    if _C2 is None:
+        import glob
+        _C2 = {}
+        for f in glob.glob("coerenza2/*/*/*.json"):
+            try:
+                _C2.update(json.load(open(f)))
+            except Exception:
+                pass
+    return len((_C2.get(cig) or {}).get("chiarire") or [])
+
+
+def _cosa_si_fa(cig, giorno):
+    try:
+        return (json.load(open(f"resoconti/{giorno}.json")).get(cig) or {}).get("lavori") or ""
+    except Exception:
+        return ""
+
+
+def riga_stato(cig, giorno=None):
+    """Una riga con quello che la scheda contiene: computo, punti da chiarire, link."""
+    gare, _ = _abbonati()
+    g = gare.get(cig) or {}
+    pezzi = []
+    if g.get("cosa_si_fa"):
+        pezzi.append("📝 cosa si fa")
+    if g.get("computo"):
+        pezzi.append("📊 computo analizzato")
+    n = _chiarire(cig)
+    if n:
+        pezzi.append(f'<span style="color:#c2410c">⚠️ {n} {"punto" if n == 1 else "punti"} da chiarire</span>')
+    pezzi.append(f'<a href="{SITE}g/{cig}.html" style="color:{BLU};font-weight:600;text-decoration:none">Apri la scheda →</a>')
+    return " · ".join(pezzi)
+
+
+def _giorno_gara(it, a):
+    gare, _ = _abbonati()
+    if (gare.get(it.get("cig")) or {}).get("giorno"):
+        return gare[it["cig"]]["giorno"]
+    p = (a.get("pubblicato") or "")[:10]
+    return p.replace("-", "/") if p else ""
+
+
+def _breve(t, n=200):
+    t = re.sub(r"\s+", " ", t or "").strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def sezione_ancora_aperte(u, gia):
+    """Le gare aperte dell'abbonato uscite nei giorni scorsi: ogni mattina restano davanti, con scadenza e scheda."""
+    gare, mappa = _abbonati()
+    piva = mappa.get((u.get("email") or "").lower())
+    if not piva:
+        return ""
+    oggi = datetime.now(timezone.utc).date()
+    righe = []
+    for cig, g in gare.items():
+        if piva not in (g.get("abbonati") or []) or cig in gia:
+            continue
+        sc = _scadenza(cig, g.get("giorno"))
+        if sc and sc < oggi:
+            continue
+        righe.append((sc or date(2100, 1, 1), cig, g))
+    if not righe:
+        return ""
+    righe.sort(key=lambda x: x[0])
+    corpo = "".join(f"""<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3">
+<div style="font-size:12px;color:{INK3}">{html.escape(g.get('ente') or '')}{(' · ' + euro(_valore(cig, g.get('giorno')))) if _valore(cig, g.get('giorno')) else ''}{(' · <b style="color:#c2410c">' + ('scade OGGI' if sc == oggi else 'scade domani' if (sc - oggi).days == 1 else 'scade il ' + sc.strftime('%d/%m') + ' · ' + str((sc - oggi).days) + ' gg') + '</b>') if sc.year < 2100 else ''}</div>
+<div style="font-size:14px;color:{INK};margin:3px 0"><a href="{SITE}g/{cig}.html" style="color:{INK};text-decoration:none">{html.escape(_titolo_lotto(cig, g))}</a></div>
+<div style="font-size:12px">{riga_stato(cig) if g.get('documenti') == 'ok' else '<span style="color:' + INK3 + '">Documenti sul portale dell\'ente</span> · <a href="' + SITE + 'g/' + cig + '.html" style="color:' + BLU + ';font-weight:600;text-decoration:none">Apri la scheda →</a>'}</div></td></tr>""" for sc, cig, g in righe[:20])
+    altre = f'<div style="font-size:12px;color:{INK3};padding-top:10px">e altre {len(righe) - 20} sul sito.</div>' if len(righe) > 20 else ""
+    return (titolo_sezione("Le tue gare", f"Ancora aperte per te: {len(righe)}",
+                           "Uscite nei giorni scorsi, in ordine di scadenza. Ogni scheda ha cosa si fa, computo e domande da fare all'ente.")
+            + f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{corpo}</table>{altre}</td></tr></table>')
+
+
+_SCAD = {}
+
+
+def _scadenza(cig, giorno):
+    """Scadenza della gara dal file dei dati del giorno in cui è uscita."""
+    if not giorno:
+        return None
+    if giorno not in _SCAD:
+        _SCAD[giorno] = {}
+        try:
+            for a in json.load(gzip.open(f"data/{giorno}.json.gz", "rt")):
+                for it in a.get("items") or []:
+                    s = it.get("scadenza") or a.get("scadenza")
+                    if not it.get("cig"):
+                        continue
+                    try:
+                        d = datetime.fromisoformat(s.replace("Z", "+00:00")).date() if s else None
+                    except Exception:
+                        d = None
+                    _SCAD[giorno][it["cig"]] = (d, it.get("descr") or a.get("titolo") or "", it.get("valore"))
+        except Exception:
+            pass
+    return (_SCAD[giorno].get(cig) or (None, "", None))[0]
+
+
+def _valore(cig, giorno):
+    _scadenza(cig, giorno)
+    return ((_SCAD.get(giorno) or {}).get(cig) or (None, "", None))[2]
+
+
+def _titolo_lotto(cig, g):
+    """Oggetto del singolo lotto (dai dati ANAC), completo: due lotti della stessa gara non devono sembrare uguali."""
+    _scadenza(cig, g.get("giorno"))
+    t = (_SCAD.get(g.get("giorno")) or {}).get(cig, (None, "", None))[1] or g.get("titolo") or ""
+    return _breve(pulito(t), 160)
+
+
 def titolo_sezione(eyebrow, titolo, sotto):
     return f"""<div style="margin:34px 0 14px">
 <div style="font-size:13px;font-weight:600;color:{BLU};margin-bottom:4px">{eyebrow}</div>
@@ -1955,12 +2089,12 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td style="font-size:16px;font-weight:650;color:{INK}"><span style="display:inline-block;width:20px;height:20px;border-radius:6px;background:{INK};vertical-align:-4px;margin-right:8px;text-align:center"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:{BLU};margin-top:6.5px"></span></span>GaraPronta</td>
 <td align="right" style="font-size:12px;color:{INK2}">{data_txt}</td></tr></table>
-<div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{INK};margin:26px 0 8px">{n} occasioni<br><span style="color:{INK3}">per te oggi.</span></div>
+<div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{INK3}">per te oggi.</span></div>
 <div style="font-size:13px;color:{INK2};margin-bottom:18px">{html.escape(profilo)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-{tile(len(indagini), "inviti a cui candidarti", BLU)}{tile(len(bandi), "gare aperte per te")}{tile(len(diretti), "lavori affidati senza gara")}
+{tile(len(indagini), "invito a cui candidarti" if len(indagini) == 1 else "inviti a cui candidarti", BLU)}{tile(len(bandi), "gara aperta per te" if len(bandi) == 1 else "gare aperte per te")}{tile(len(diretti), "lavoro affidato senza gara" if len(diretti) == 1 else "lavori affidati senza gara")}
 </tr></table></td></tr></table>"""
-    blocchi = [head, sezione_miei_enti(PER_ISCRITTO_EXTRA.get("mov") or [])]
+    blocchi = [head]
     if indagini:
         blocchi.append(titolo_sezione("Fatti invitare", "Cercano imprese come la tua",
                                       "Candidati entro la scadenza per essere invitato alla gara.") +
@@ -1980,10 +2114,15 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
         righe_c = "".join(f"""<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3">
 <div style="font-size:12px;color:{INK3}">{html.escape(a.get('ente') or '')} · {html.escape(regione(it) or '')}</div>
 <div style="font-size:14px;color:{INK};margin:3px 0"><a href="{html.escape(url_scheda(it))}" style="color:{INK};text-decoration:none">{html.escape(pulito(a.get('titolo') or it.get('descr') or ''))}</a></div>
-<div style="font-size:12px;color:{INK2}">{euro(it.get('valore'))} · prevalente <b>{html.escape((prevalente(it) or '').replace(' ', ''))}</b> · serve anche <b style="color:{BLU}">{html.escape(', '.join(c.replace(' ', '') for c in it['cat'] if c in set(u['soa'])))}</b></div></td></tr>""" for a, it in cerc)
+{('<div style="font-size:13px;color:' + INK2 + ';margin:4px 0">' + html.escape(_breve(_cosa_si_fa(it.get('cig'), _giorno_gara(it, a)))) + '</div>') if _cosa_si_fa(it.get('cig'), _giorno_gara(it, a)) else ''}
+<div style="font-size:12px;color:{INK2}">{euro(it.get('valore'))} · prevalente <b>{html.escape((prevalente(it) or '').replace(' ', ''))}</b> · serve anche <b style="color:{BLU}">{html.escape(', '.join(c.replace(' ', '') for c in it['cat'] if c in set(u['soa'])))}</b></div>
+<div style="font-size:12px;margin-top:6px">{riga_stato(it.get('cig'))}</div></td></tr>""" for a, it in cerc)
         blocchi.append(titolo_sezione("Cercano proprio te", "Gare dove serve la tua specializzazione",
                                       "La tua categoria è richiesta come secondaria: le imprese che partecipano devono avere un partner come te (raggruppamento o subappalto qualificato).") +
                        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{righe_c}</table></td></tr></table>')
+    gia = {it.get("cig") for _, it in bandi + indagini + cerc}
+    blocchi.append(sezione_ancora_aperte(u, gia))
+    blocchi.append(sezione_miei_enti(PER_ISCRITTO_EXTRA.get("mov") or []))
     esiti = PER_ISCRITTO_EXTRA.get("esiti") or []
     if esiti:
         rbs = [ribasso(it) for _, it in esiti if ribasso(it) is not None]
@@ -2010,7 +2149,7 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
         blocchi.insert(1, f'<div style="background:#fff;border-radius:22px;border:1px solid #ececf0;padding:18px 22px;margin-top:20px;font-size:14px;color:{INK}">Ieri nessuna gara nuova per le tue categorie nella tua zona. Ti scriviamo appena esce.</div>')
     corpo = f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
 <body style="margin:0;padding:0;background:#f5f5f7;font-family:{FONT};color:{INK};-webkit-font-smoothing:antialiased">
-<div style="display:none;max-height:0;overflow:hidden">{len(indagini)} inviti, {len(bandi)} gare aperte e {len(diretti)} lavori diretti nella tua zona.</div>
+<div style="display:none;max-height:0;overflow:hidden">{len(indagini)} {"invito" if len(indagini) == 1 else "inviti"}, {len(bandi)} {"gara aperta" if len(bandi) == 1 else "gare aperte"} e {len(diretti)} {"lavoro diretto" if len(diretti) == 1 else "lavori diretti"} nella tua zona.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f7"><tr><td align="center" style="padding:20px 12px 40px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px"><tr><td>
 {''.join(blocchi)}
@@ -2097,7 +2236,7 @@ def main():
         print(f"  {u['email']}: {len(b)} bandi, {len(i)} indagini, {len(e)} elenchi, {len(d)} affid. diretti")
         if dry or (not live and "+test" not in u["email"]):
             continue
-        oggetto = f"{n} occasioni per te oggi · {' '.join(u['soa'][:3]) or 'GaraPronta'}" if n else "GaraPronta · il punto di oggi"
+        oggetto = f"{n} {'occasione' if n == 1 else 'occasioni'} per te oggi · {' '.join(u['soa'][:3]) or 'GaraPronta'}" if n else "GaraPronta · il punto di oggi"
         invia(key, u["email"], oggetto, corpo)
         inviate += 1
     print(f"Email inviate: {inviate}")
