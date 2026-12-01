@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 01/12/2026 06:11 · 23 giorni · 666 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 01/12/2026 16:18 · 23 giorni · 666 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 457 su 666 (69%)**
-- Sulle gare con documenti pubblici (escluse 26 a inviti): **71%**
+- **Lette con i documenti: 458 su 666 (69%)**
+- Sulle gare con documenti pubblici (escluse 26 a inviti): **72%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 457 |
+| ok | 458 |
 | nessun file trovato | 97 |
-| bloccata | 71 |
+| bloccata | 69 |
 | documenti riservati agli invitati | 26 |
-| sito non raggiungibile ora | 8 |
+| sito non raggiungibile ora | 9 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
 | link senza file | 2 |
@@ -25,9 +25,9 @@ Ultimo aggiornamento: 01/12/2026 06:11 · 23 giorni · 666 gare di lavori (bandi
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 60 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 54 |
-| da sistemare (lettore o sito) | 50 |
+| da sistemare (lettore o sito) | 48 |
 | gara a inviti (documenti solo agli invitati) | 26 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 10 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 11 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
@@ -37,9 +37,9 @@ Ultimo aggiornamento: 01/12/2026 06:11 · 23 giorni · 666 gare di lavori (bandi
 | Traspare | 41 | 50 | nessun file trovato 25, bloccata 19, sito non raggiungibile ora 6 |
 | TuttoGare | 59 | 24 | documenti riservati agli invitati 20, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 20 | bloccata 19, nessun file trovato 1 |
-| www.acquistinretepa.it | 2 | 16 | nessun file trovato 15, bloccata 1 |
-| Maggioli PortaleAppalti | 114 | 8 | sito con certificato non valido 2, file senza testo 2, nessun file trovato 2, sito non raggiungibile ora 1, bloccata 1 |
+| www.acquistinretepa.it | 2 | 16 | nessun file trovato 16 |
 | www.sintel.regione.lombardia.it | 6 | 8 | nessun file trovato 8 |
+| Maggioli PortaleAppalti | 115 | 7 | sito con certificato non valido 2, file senza testo 2, nessun file trovato 2, sito non raggiungibile ora 1 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
 | app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
 | piattaforma.asmecomm.it | 26 | 4 | documenti riservati agli invitati 4 |
@@ -74,12 +74,11 @@ Ultimo aggiornamento: 01/12/2026 06:11 · 23 giorni · 666 gare di lavori (bandi
 | 2026/11/30 | BE04E4D35B | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=221 |
 | 2026/11/30 | BE04798A6F | www.arca.regione.lombardia.it | nessun file trovato | https://www.arca.regione.lombardia.it/wps/portal/ARCA/Home/e-procurement/piattaforma-sinte |
 | 2026/11/30 | BE045D12F7 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
-| 2026/11/30 | BDFE64E15D | Maggioli PortaleAppalti | bloccata (HTTP 403) | https://portvenice-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00042 |
 | 2026/11/27 | BE029B0C80 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/29cade40f39ca284 |
 | 2026/11/27 | BE0194E782 | Traspare | nessun file trovato | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
-| 2026/11/27 | BE00789D8C | sac3.halleysac.it | nessun file trovato | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
+| 2026/11/27 | BE00789D8C | sac3.halleysac.it | sito non raggiungibile ora (riprovo) | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
 | 2026/11/27 | BDFA963BF3 | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
 | 2026/11/27 | BDFA962B20 | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
 | 2026/11/27 | BDFA961A4D | www.fvgstrade.it | nessun file trovato | https://www.fvgstrade.it/it/31103/gara-europea-a-procedura-aperta-gara-08-2026-friuli-vene |
@@ -149,3 +148,4 @@ Ultimo aggiornamento: 01/12/2026 06:11 · 23 giorni · 666 gare di lavori (bandi
 | 2026/11/19 | BDDDF3B6D6 | Traspare | bloccata (HTTP 403) | https://cucroggiano.traspare.com/announcements/2405 |
 | 2026/11/19 | BDDCF31A74 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
 | 2026/11/19 | BDDCAC1102 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/ae0ed6947cec63d6 |
+| 2026/11/19 | BDDAC194A1 | Traspare | bloccata (HTTP 403) | https://suamontidauni.traspare.com/announcements/6773 |
