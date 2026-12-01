@@ -31,7 +31,9 @@ for cig, g in sorted(gare.items(), key=lambda x: x[1]["giorno"]):
     html = open(f, encoding="utf-8").read() if os.path.exists(f) else ""
     titoli = " | ".join(re.findall(r"<h2[^>]*>([^<]*)", html))
     manca = [k for k, t in SEZIONI.items() if t not in titoli]
-    if not g["computo"] or "solo il computo della sicurezza" in html or "non si lascia leggere" in html:
+    if not html:
+        manca = ["SCHEDA VUOTA"]
+    if not g["computo"] or "solo il computo della sicurezza" in html or "non si lascia leggere" in html or "Lettura da verificare" in html:
         # computo assente o illeggibile: va bene solo se la scheda lo spiega (card "Analisi del computo metrico" con il motivo)
         spiegato = "Analisi del computo metrico" in titoli
         manca = [k for k in manca if k not in DAL_COMPUTO] + ([] if spiegato else ["COMPUTO (senza spiegazione)"])

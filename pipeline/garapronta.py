@@ -964,6 +964,10 @@ def scheda(a, it, soa, tipo):
     badge += badge_arrivo(it)
     rib = ""
     ac = analisi_computo(it)
+    if ac and ac.get("affidabile") is False:
+        badge += (f'<div style="font-size:12px;color:#c2410c;margin-top:8px">📊 Computo: lettura da verificare, i totali non tornano con '
+                  f'l\'importo della gara. Aprilo dai documenti.</div>')
+        ac = None
     if ac:
         pz = ac["prezzari"][0] if ac["prezzari"] else None
         bits = [f"{ac['top3_quota']}% dell'importo in 3 lavorazioni"] if not ac.get("solo_sicurezza") else ["solo il computo della sicurezza è leggibile"]
@@ -1169,6 +1173,27 @@ def analisi_computo(it, giorno=None):
                         migliore["solo_sicurezza"] = solo_sic
             if migliore:
                 break
+        # computo diviso in più file (opere edili, impianti, strutture...): se il migliore da solo è lontano dall'importo
+        # della gara, provo a unire i computi dei lavori diversi tra loro (i doppioni "aggiornati" con lo stesso totale li scarto)
+        base = it.get("valore") or 0
+        if migliore and not migliore.get("solo_sicurezza") and base and not (0.5 <= migliore["totale"] / base <= 1.6):
+            pezzi, totali = [], []
+            for d in docs:
+                nm = d.get("nome", "").split("/")[-1]
+                if not (d.get("tipo") == "computo" or re.search(r"comput|metrico", nm, re.I)):
+                    continue
+                if re.search(r"sicurezza|oneri|PSC|manodopera", nm, re.I):
+                    continue
+                a = analisi(d.get("testo") or "")
+                if not a or any(abs(a["totale"] - t) <= 0.01 * t for t in totali):
+                    continue
+                totali.append(a["totale"])
+                pezzi.append(d.get("testo") or "")
+            if len(pezzi) > 1:
+                unito = analisi("\n".join(pezzi))
+                if unito and 0.5 <= unito["totale"] / base <= 1.6:
+                    unito["solo_sicurezza"], unito["unito"] = False, len(pezzi)
+                    migliore, testo_m = unito, "\n".join(pezzi)
         if migliore:
             try:
                 altri = json.load(gzip.open(f.replace("computo.json.gz", "testi.json.gz"), "rt"))
@@ -1181,6 +1206,19 @@ def analisi_computo(it, giorno=None):
             migliore["quantita"] = controllo_quantita(testi, (migliore.get("aggiornato") or {}).get("elenco") or [])
             from computo import voci as _voci
             migliore["_voci"], migliore["_testi"] = _voci(testo_m), testi     # per il controllo computo/progetto
+            # VERIFICA PUNTUALE del totale letto: un computo dei lavori deve valere quanto i lavori della gara.
+            # Se il totale delle voci lette è molto lontano dall'importo a base di gara, la lettura è parziale o sbagliata:
+            # in quel caso la scheda non mostra cifre come se fossero vere.
+            base = it.get("valore") or 0
+            tot = migliore.get("totale") or 0
+            migliore["affidabile"], migliore["motivo_lettura"] = True, ""
+            if not migliore.get("solo_sicurezza"):
+                if tot < 1000:
+                    migliore["affidabile"], migliore["motivo_lettura"] = False, f"il totale letto ({euro(tot)}) è troppo basso per un computo dei lavori"
+                elif base and not (0.5 <= tot / base <= 1.6):
+                    migliore["affidabile"] = False
+                    migliore["motivo_lettura"] = (f"le voci lette sommano {euro(tot)}, contro {euro(base)} di lavori a base di gara: "
+                                                  f"il computo è diviso in più file o non si legge tutto")
         return migliore
     return None
 
@@ -1191,7 +1229,7 @@ _COERENZA = {}
 def coerenza_gara(it, ac, rq=None):
     """Controllo computo/progetto (pipeline/coerenza.py), una volta per gara."""
     cig = it.get("cig")
-    if not ac or not ac.get("_voci") or ac.get("solo_sicurezza"):
+    if not ac or not ac.get("_voci") or ac.get("solo_sicurezza") or ac.get("affidabile") is False:
         return None
     if cig not in _COERENZA:
         from coerenza import controlla, verifica_fase2
@@ -1645,7 +1683,19 @@ def pagina_gara(a, it, tipo):
         fonte = "letto dai documenti di gara" if res.get("lavorazioni") else "dalle voci più pesanti del computo metrico"
         blocco_lav = f'<h2>Lavorazioni principali</h2><p class="uff" style="font-size:12px">% sull\'importo dei lavori · {fonte}</p>{righe}'
     blocco_comp = ""
-    if ac:
+    if ac and ac.get("affidabile") is False:
+        # lettura non verificata: niente totali, pesi o confronti presentati come veri; solo le voci lette, una per una
+        lette = sorted(ac.get("_voci") or [], key=lambda v: -(v.get("imp") or 0))[:8]
+        rr = "".join(f'<tr><td><b>{e(nome_voce(v["descr"]) or "—")}</b><small>{e(v.get("cod") or "")}</small></td>'
+                     f'<td style="text-align:right;white-space:nowrap">{virgola(round(v["qta"], 1)) if v.get("qta") else ""} {e(v.get("um") or "")}</td>'
+                     f'<td style="text-align:right">{euro2(v["prezzo"]) if v.get("prezzo") else ""}</td>'
+                     f'<td style="text-align:right"><b>{euro(v["imp"])}</b></td></tr>' for v in lette)
+        blocco_comp = (f'<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2>'
+                       f'<p style="color:#c2410c;font-size:14px"><b>Lettura da verificare:</b> {e(ac.get("motivo_lettura") or "")}. '
+                       f'Per non darti numeri sbagliati non mostriamo totali, pesi e confronti: apri il computo dai documenti di gara.</p>'
+                       + (f'<h2>Alcune voci lette</h2><div style="overflow-x:auto"><table class="u"><tr><th>Lavorazione</th><th>Quantità</th>'
+                          f'<th>Prezzo</th><th>Importo</th></tr>{rr}</table></div>' if rr else "") + '</div>')
+    elif ac:
         pz = ac["prezzari"][0] if ac["prezzari"] else None
         if pz and pz["anno"] >= 2026:
             nota_pz = f'Prezzi dal prezzario <b>{e(pz["regione"])} {pz["anno"]}</b>, quello in vigore ({pz["quota"]}% dell\'importo).'
@@ -1791,7 +1841,11 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
     blocco_dt = blocco_date(a, it, rq)
     blocco_coe = ""
     coe = coerenza_gara(it, ac, rq) if ac else None
-    if ac and (ac.get("solo_sicurezza") or not (coe and (coe["ok"] or coe["chiarire"]))):
+    if ac and ac.get("affidabile") is False:
+        blocco_coe = (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">Computo e progetto: i conti tornano?</h2>'
+                      f'<p class="uff">I controlli automatici su totali, elenco prezzi e categorie non si fanno: la lettura del computo è da verificare '
+                      f'({e(ac.get("motivo_lettura") or "")}).</p></div>')
+    elif ac and (ac.get("solo_sicurezza") or not (coe and (coe["ok"] or coe["chiarire"]))):
         motivo = ("Dei documenti si legge voce per voce solo il computo della sicurezza: quello dei lavori è una scansione o in un "
                   "formato non leggibile, quindi i controlli su totali, elenco prezzi e categorie non si possono fare in automatico. "
                   "Lo ricontrolliamo ogni notte." if ac.get("solo_sicurezza") else
@@ -1803,6 +1857,8 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
     if coe and (coe["ok"] or coe["chiarire"]):
         ch = coe["chiarire"]
         termine = ((rq or {}).get("chiarimenti") or {}).get("termine")
+        if termine is not None and not isinstance(termine, str):          # a volte è una data, non un testo
+            termine = termine.strftime("%d/%m/%Y") if hasattr(termine, "strftime") else str(termine)
         dc = "".join(
             f'<div class="dc"><b>{e(x["titolo"])}</b><p class="uff" style="margin-top:4px">{e(x["dettaglio"])}</p>'
             + "".join(f'<p class="cit"><span>{e(c.get("dove") or c.get("doc") or "")}</span>«{e(c["testo"])}»</p>' for c in x.get("citazioni") or [])
@@ -1885,8 +1941,13 @@ def scrivi_schede(avvisi):
         for it in a["items"]:
             if (it.get("natura") or "").lower() == "lavori" and it.get("cig"):
                 tipo = "indagine" if a["tipologia"].startswith("INDAGINI") else "bando"
+                try:
+                    pagina = pagina_gara(a, it, tipo)
+                except Exception as ex:        # mai una scheda vuota: se la pagina nuova va in errore resta quella di prima
+                    print("scheda", it["cig"], "errore:", repr(ex)[:200])
+                    continue
                 with open(f"g/{it['cig']}.html", "w", encoding="utf-8") as f:
-                    f.write(pagina_gara(a, it, tipo))
+                    f.write(pagina)
                 n += 1
     return n
 

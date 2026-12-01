@@ -7,8 +7,8 @@ il prezzario regionale in vigore, la differenza tra i prezzi del progetto e quel
 import re
 from collections import Counter
 
-NUM = r"\d{1,3}(?:[´'.’]\d{3})*(?:,\d+)?|\d+(?:,\d+)?"
-SOMMANO = re.compile(r"SOMMANO\s*\.*\s*(?P<um>[^\d\s][^\s]{0,12})?\s+(?P<n>(?:(?:" + NUM + r")\s+){1,3}(?:" + NUM + r"))\s*$", re.I)
+NUM = r"\d{1,3}(?:[´'.’]\d{3})+(?:,\d+)?|\d+(?:,\d+)?"     # prima le migliaia col punto (1.286,21), poi i numeri semplici (1286,21)
+SOMMANO = re.compile(r"SOMMANO\s*\.*\s*(?P<um>[^\d\s][^\s]{0,12})?\s+(?P<n>(?:(?:" + NUM + r")\s+){1,4}(?:" + NUM + r"))\s*$", re.I)
 INIZIO = re.compile(r"^\s{0,4}(\d{1,4}(?:\s*/\s*\d{1,4})?)\s{2,}(?=\S)")
 CODICE = re.compile(r"^[A-Z0-9][A-Za-z0-9_.\-/]*$")
 PREFISSO = re.compile(r"^([A-Z]{2,6})[_.\- ]?(\d{2})(?:[_.\-]|\b)")
@@ -46,7 +46,14 @@ def voci(testo):
         if len(numeri) < 2:
             blocco = []
             continue
-        qta, prezzo, imp = (numeri[-3], numeri[-2], numeri[-1]) if len(numeri) >= 3 else (numeri[0], None, numeri[-1])
+        # la riga SOMMANO può avere dopo l'importo anche l'incidenza % o la manodopera: cerco la terna in cui
+        # quantità x prezzo = importo, invece di prendere sempre gli ultimi tre numeri
+        terna = next(((numeri[k], numeri[k + 1], numeri[k + 2]) for k in range(len(numeri) - 2)
+                      if numeri[k] and numeri[k + 1] and abs(numeri[k] * numeri[k + 1] - numeri[k + 2]) <= max(0.05, 0.01 * numeri[k + 2])), None)
+        if terna:
+            qta, prezzo, imp = terna
+        else:
+            qta, prezzo, imp = (numeri[-3], numeri[-2], numeri[-1]) if len(numeri) >= 3 else (numeri[0], None, numeri[-1])
         # codice: frammenti all'inizio delle righe dopo il numero d'ordine
         cod, descr, dentro, ultimo_cod = "", [], False, False
         for b in blocco[-400:]:
