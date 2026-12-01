@@ -23,7 +23,7 @@ MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
 MAX_FILES = 35      # le gare dei piccoli comuni hanno spesso 20-30 allegati: il computo può essere in fondo
 MAX_TESTO = 900_000          # caratteri salvati per gara
-EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx")
+EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
 PIATTAFORME = [  # (nome, test sul dominio/percorso, pattern dei link ai file)
     ("TuttoGare", lambda u: "tuttogare" in u, r"/?allegati/open\.php\?[^\"'\s<>]+"),
@@ -219,6 +219,19 @@ def testo_da(nome, data):
         t = r.stdout.decode("utf-8", "ignore")
         if t.strip():
             return "doc", t
+    if n.endswith((".xls", ".xlsx", ".ods")) and shutil.which("soffice"):     # computo/elenco prezzi in Excel o Calc
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, re.sub(r"[^\w.]+", "_", os.path.basename(nome)) or "x.xlsx")
+            open(p, "wb").write(data)
+            subprocess.run(["soffice", "--headless", "--convert-to", "csv:Text - txt - csv (StarCalc):59,34,76,1,,0,false,true,false,false,false,-1",
+                            "--outdir", d, p], capture_output=True, timeout=180)
+            t = ""
+            for x in sorted(os.listdir(d)):
+                if x.endswith(".csv"):
+                    t += open(os.path.join(d, x), encoding="utf-8", errors="ignore").read().replace(";", "  ") + "\n"
+            if t.strip():   # numeri all'italiana (23.45 -> 23,45), come nei computi in PDF; i codici (A.01.02) restano
+                return "xls", "[[foglio di calcolo]]\n" + re.sub(r"(?<![\w.])(\d+)\.(\d{1,4})(?![\w.])", r"\1,\2", t)
+        return "xls", ""
     if n.endswith((".doc", ".docx", ".rtf", ".odt")):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, os.path.basename(nome) or "x.doc")
@@ -233,12 +246,14 @@ def testo_da(nome, data):
 TIPI = [("relazione", r"relazione[\s_.-]*(tecnic|illustrativ|descrittiv|generale(?![\s_.-]*di[\s_.-]*calcol))|quadro esigenziale|\bdip\b|documento.{0,4}indirizzo"),
         ("disciplinare", r"disciplinar"), ("lettera_invito", r"lettera.{0,5}invito|invito"),
         ("bando", r"bando"), ("avviso", r"avviso|manifestazion|indagine"), ("capitolato", r"capitolat|csa\b"),
-        ("computo", r"computo|\bcme\b|metrico.?estim|stima.?lavori"), ("elenco_prezzi", r"elenco.{0,3}prezz"), ("dgue", r"dgue"),
+        ("computo", r"computo|\bc ?m ?e\b|metrico.?estim|stima.?lavori|\bcm\b|computi"), ("elenco_prezzi", r"elenco.{0,3}prezz"), ("dgue", r"dgue"),
         ("modulistica", r"modell|allegato|istanza|dichiaraz|modulo|offerta"), ("progetto", r"relazion|tavol|progett")]
 
 
 def tipo_doc(nome):
     n = os.path.basename(nome).lower()
+    n = re.sub(r"\.(pdf|p7m|docx?|xlsx?|odt|ods|rtf|zip|rar|7z)$", "", re.sub(r"\.(pdf|p7m|docx?|xlsx?)\.p7m$", "", n))
+    n = re.sub(r"[_\-.]+", " ", n)          # "07_CME_ott2026" -> "07 cme ott2026": i separatori non devono nascondere le sigle
     for t, p in TIPI:
         if re.search(p, n):
             return t
@@ -973,7 +988,7 @@ CONDIVISI = re.compile(r"https?://[^\s\"'<>]+/files/public/link/access/[A-Za-z0-
                        r"https?://drive\.google\.com/[^\s\"'<>]+|https?://(?:[\w-]+\.)?sharepoint\.com/[^\s\"'<>]+", re.I)
 
 
-def link_esterni(files):
+def link_esterni(files, anche_pagine=True):
     """Il progetto è spesso su un cloud dell'ente (Nextcloud/ownCloud, Google Drive, Dropbox) indicato in un PDF:
     trova quei link nei documenti piccoli e restituisce gli URL di download diretto."""
     out = []
@@ -994,11 +1009,68 @@ def link_esterni(files):
                 out.append(u.split("?")[0].rstrip("/") + "/download")
             elif "dropbox.com" in u:
                 out.append(re.sub(r"([?&])dl=0", r"\1dl=1", u) if "dl=" in u else u + ("&" if "?" in u else "?") + "dl=1")
+            elif "drive.google.com" in u and "/folders/" in u:
+                m = re.search(r"/folders/([\w-]{20,})", u)
+                if m:
+                    out.append(f"https://drive.google.com/embeddedfolderview?id={m.group(1)}")
             elif "drive.google.com" in u:
                 m = re.search(r"/d/([\w-]{20,})|id=([\w-]{20,})", u)
                 if m and "/folders/" not in u:
                     out.append(f"https://drive.google.com/uc?export=download&id={m.group(1) or m.group(2)}")
-    return list(dict.fromkeys(out))[:3]
+        for u in (PAGINE_PROGETTO.findall(t.replace("\n", " ")) if anche_pagine else []):
+            u = (u[1] if isinstance(u, tuple) else u).rstrip(".,;)»”\"'")
+            pu = urlparse(u)
+            # niente home page, link troncati a fine riga ("...atti-") o pagine di regole della piattaforma
+            if (not ESCLUSI.search(u) and len(pu.path.strip("/")) > 3 and not u.endswith(("-", "_", "="))
+                    and not re.search(r"norme|regolament|manual|istruzion|registrazion|login", pu.path, re.I)):
+                out.append(u)
+    return list(dict.fromkeys(out))[:4]
+
+
+# "gli elaborati progettuali sono disponibili al link https://..." / "https://... (progetto esecutivo)"
+PAGINE_PROGETTO = re.compile(r"(?:progett|elaborat|documentazione\s+(?:tecnica|di\s+gara|progettual)|comput|allegati\s+tecnici)"
+                             r"[^.\n]{0,220}?(https?://[^\s\"'<>]+)", re.I)
+ESCLUSI = re.compile(r"normattiva|gazzettaufficiale|eur-lex|anticorruzione|anac\.|pec\.|mailto:|garanteprivacy|agid|mit\.gov\.it/?$|"
+                     r"acquistinretepa|mepa|\.gov\.it/?$|/privacy|cookie|google\.com/maps|youtube|facebook|linkedin", re.I)
+
+
+def pagina_con_file(u, html_txt, max_file=12):
+    """Una pagina dell'ente (albo, amministrazione trasparente, sito del progetto) che elenca i file:
+    scarica prima computo, prezzi, capitolato, relazioni e archivi di progetto."""
+    if "embeddedfolderview" in u:      # cartella pubblica di Google Drive: file (e sottocartelle) con il loro nome
+        links = []
+        for fid, nome in re.findall(r'href="https://drive\.google\.com/file/d/([\w-]{20,})[^"]*"[^>]*>.*?flip-entry-title">([^<]+)<', html_txt, re.S):
+            links.append((nome, f"https://drive.google.com/uc?export=download&id={fid}"))
+        for sid in re.findall(r'href="https://drive\.google\.com/drive/folders/([\w-]{20,})', html_txt)[:6]:
+            try:
+                sub = urllib.request.urlopen(urllib.request.Request(f"https://drive.google.com/embeddedfolderview?id={sid}",
+                                                                    headers={"user-agent": UA}), timeout=60).read().decode("utf-8", "ignore")
+                for fid, nome in re.findall(r'href="https://drive\.google\.com/file/d/([\w-]{20,})[^"]*"[^>]*>.*?flip-entry-title">([^<]+)<', sub, re.S):
+                    links.append((nome, f"https://drive.google.com/uc?export=download&id={fid}"))
+            except Exception:
+                pass
+        links.sort(key=lambda x: _priorita(x[0]))
+        files = []
+        for nome, l in links[:max_file]:
+            try:
+                _, b = scarica_esterno(l)
+                if b[:4] in (b"%PDF", b"Rar!") or b[:2] == b"PK" or b[:4] == b"\xd0\xcf\x11\xe0" or b[:1] == b"0":
+                    files.append((unescape(nome), b))
+            except Exception:
+                continue
+        return files
+    links = sorted(lettori.link_file(html_txt, u), key=_priorita)[:max_file]
+    files = []
+    for l in links:
+        try:
+            n, b = scarica_esterno(l)
+            if b[:4] in (b"%PDF", b"Rar!") or b[:2] == b"PK" or b[:4] == b"\xd0\xcf\x11\xe0" or b[:1] == b"0":
+                if n.startswith("progetto_esterno"):
+                    n = unquote(l.split("?")[0].rstrip("/").split("/")[-1]) or n
+                files.append((n, b))
+        except Exception:
+            continue
+    return files
 
 
 def carbonio(u, max_file=20):
@@ -1101,7 +1173,8 @@ def una(url, cart, cig="", titolo=""):
         esito, metodo, files = f"errore {type(e).__name__}", "diretto", []
     files = senza_doppi(files)
     # progetto su cloud esterno (link dentro un PDF di gara)
-    esterni, presi = link_esterni(files), 0
+    # le pagine generiche dell'ente le seguo solo se il computo non c'è già (costano tempo)
+    esterni, presi = link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files)), 0
     for u in esterni:
         if "/files/public/link/access/" in u:          # webmail Carbonio dell'ente
             try:
@@ -1119,6 +1192,13 @@ def una(url, cart, cig="", titolo=""):
                 files.append((nome_e, buf))
                 metodo += "+cloud"
                 presi += 1
+                continue
+            fp = pagina_con_file(u, buf.decode("utf-8", "ignore")) if b"<" in buf[:2000] else []
+            if fp:
+                files += fp
+                metodo += "+pagina"
+                presi += 1
+                print(f"[cloud] {u[:90]} -> pagina con {len(fp)} file", file=sys.stderr)
                 continue
             print(f"[cloud] {u[:90]} -> pagina web ({len(buf)} byte), provo col browser", file=sys.stderr)
         except Exception as e:

@@ -75,7 +75,41 @@ def voci(testo):
         out.append({"cod": cod, "descr": d[:500], "um": (m.group("um") or "").strip(), "qta": qta, "prezzo": prezzo, "imp": imp})
         blocco = []
     # scarta righe senza importo plausibile
-    return [v for v in out if v["imp"] and v["imp"] > 0]
+    out = [v for v in out if v["imp"] and v["imp"] > 0]
+    # la lettura a tabella solo per i fogli di calcolo: sui PDF di PriMus scambierebbe le righe di misura per voci
+    return out if len(out) >= 3 or not testo.startswith(FOGLIO) else (voci_tabella(testo) or out)
+
+
+FOGLIO = "[[foglio di calcolo]]"
+UM_RE = re.compile(r"^(?:m[23²³]?|mq|mc|ml|kg|q\.?li|t|n\.?|nr\.?|cad\.?|corpo|a\.?c\.?|h|ore|ora|lt|l|km|cm|dm|giorn\w*|mese|mesi|%|ha)$", re.I)
+NUM_RE = re.compile(r"^-?(?:" + NUM + r")$")
+COD_RE = re.compile(r"^[A-Z0-9][A-Za-z0-9_.\-/]*\d[A-Za-z0-9_.\-/]*$")
+FINE_IMPORTO = re.compile(r"\d,\d{2}\s*$")
+
+
+def voci_tabella(testo):
+    """Computi in tabella (Excel, PDF esportati da fogli di calcolo, programmi senza "SOMMANO"): una riga per voce con
+    unità, quantità, prezzo e importo. Tengo la riga solo se quantità x prezzo = importo (scarto dell'1%), così non
+    scambio per voci le righe di riepilogo o di misura. Lettura a token dalla fine della riga: veloce anche sui testi enormi."""
+    out = []
+    for r in testo.splitlines():
+        if len(r) > 400 or not FINE_IMPORTO.search(r):
+            continue
+        t = r.split()
+        if len(t) < 5 or not (NUM_RE.match(t[-1]) and NUM_RE.match(t[-2]) and NUM_RE.match(t[-3]) and UM_RE.match(t[-4])):
+            continue
+        q, p, i = num(t[-3]), num(t[-2]), num(t[-1])
+        if not (q and p and i) or abs(q * p - i) > max(0.02, 0.01 * i):
+            continue
+        resto = t[:-4]
+        if resto and re.fullmatch(r"\d{1,4}", resto[0]):          # numero d'ordine
+            resto = resto[1:]
+        cod = resto[0] if resto and COD_RE.match(resto[0]) else ""
+        descr = " ".join(resto[1:] if cod else resto)
+        if len(descr) < 4 or re.match(r"sommano|totale|a riportare|riporto", descr, re.I):
+            continue
+        out.append({"cod": cod, "descr": descr[:500], "um": t[-4], "qta": q, "prezzo": p, "imp": i})
+    return out if len(out) >= 5 else []
 
 
 def prezzario_di(cod):
