@@ -1,0 +1,111 @@
+{
+ "BDD6647689": {
+  "ok": [
+   {
+    "testo": "Paratia del muro di sottoscarpa: pali Ø600 a interasse 90 cm per 45 m nelle relazioni, 50 pali da 18 m (900 m) nel computo.",
+    "citazioni": [
+     {
+      "doc": "ps09.pdf",
+      "testo": "un interasse di 90 cm per 45 m su cui ricostruire il paramento murario tirantato su due punti"
+     },
+     {
+      "doc": "cs02.pdf",
+      "testo": "Paratia di pali muro sottoscarpa 50,00 18,00"
+     }
+    ]
+   },
+   {
+    "testo": "Tiranti: lunghezze 30 m e 32 m a 7 trefoli nel particolare P002, 15+15 tiranti per 930 m nel computo.",
+    "citazioni": [
+     {
+      "doc": "p002.pdf",
+      "testo": "Lunghezza L = 30 m ----> 15 m di bulbo + 15 liberi"
+     },
+     {
+      "doc": "cs02.pdf",
+      "testo": "lavoro finito: per tiranti da 7 trefoli"
+     }
+    ]
+   },
+   {
+    "testo": "Muro di sottoscarpa: calcestruzzo C28/35 sia nella relazione sui materiali sia nel computo.",
+    "citazioni": [
+     {
+      "doc": "ps06.pdf",
+      "testo": "2) MURO C28/35"
+     },
+     {
+      "doc": "cs02.pdf",
+      "testo": "resistenza a compressione C 28/35 - Rck 35 N/mm²"
+     }
+    ]
+   },
+   {
+    "testo": "Durata: nove mesi sia nel riepilogo della SUA sia nello schema di contratto.",
+    "citazioni": [
+     {
+      "doc": "su.38624.2026.prot.pdf",
+      "testo": "Il termine per l’ultimazione dei lavori è stabilito in nove mesi"
+     },
+     {
+      "doc": "cs13.pdf",
+      "testo": "ultimare i lavori appaltati in giorni 9 mesi"
+     }
+    ]
+   }
+  ],
+  "chiarire": [
+   {
+    "titolo": "Perforazioni dei tiranti: Ø160 mm o Ø90-109 mm?",
+    "dettaglio": "Il particolare costruttivo dei tiranti (P002) prescrive un perforo di diametro minimo 160 mm, mentre il computo paga 930 m di perforazione con la voce per diametro medio 90-109 mm (69,91 €/m, 65.016 €). Una perforazione da 160 mm costa di più a metro: con il prezzo del computo la lavorazione risulta sottostimata.",
+    "domanda": "Il particolare dei tiranti (elaborato P002) prescrive un diametro di perforazione minimo di 160 mm, mentre il computo metrico (voce A05.02.001.c, 930 m) compensa perfori di diametro medio 90-109 mm. Si chiede quale diametro debba essere eseguito e, se 160 mm, con quale prezzo sarà compensata la perforazione.",
+    "citazioni": [
+     {
+      "doc": "p002.pdf",
+      "dove": "P002, prescrizioni dei tiranti",
+      "testo": "Diametro perforo d = 160 mm minimo"
+     },
+     {
+      "doc": "cs02.pdf",
+      "dove": "Computo metrico, voce A05.02.001.c",
+      "testo": "il lavoro finito: per diametro medio reso di 90-109 mm"
+     }
+    ]
+   },
+   {
+    "titolo": "Pali Ø600: calcestruzzo C28/35 o Rck 250?",
+    "dettaglio": "La relazione sui materiali prescrive per pali e trave calcestruzzo C28/35, mentre la voce del computo dei 900 m di pali trivellati Ø600 (108,81 €/m, 97.929 €) è per conglomerato Rck 250, cioè una classe inferiore. Il calcestruzzo di classe più alta costa di più e non è pagato dalla voce.",
+    "domanda": "La relazione sui materiali (PS06) prescrive per i pali calcestruzzo di classe C28/35, mentre il computo metrico (voce A05.01.001.a, 900 m di pali Ø600) prevede conglomerato Rck 250. Si chiede quale classe di calcestruzzo debba essere impiegata per i pali e, nel caso di C28/35, come sarà compensato il maggior costo.",
+    "citazioni": [
+     {
+      "doc": "ps06.pdf",
+      "dove": "Relazione sui materiali, tabella conglomerati",
+      "testo": "1) PALI E TRAVE C28/35"
+     },
+     {
+      "doc": "cs02.pdf",
+      "dove": "Computo metrico, voce A05.01.001.a",
+      "testo": "formato da conglomerato cementizio Rck 250"
+     }
+    ]
+   },
+   {
+    "titolo": "Dreni sub-orizzontali ogni 2 m o ogni 3 m?",
+    "dettaglio": "Le relazioni prevedono tubi dreno sub-orizzontali Ø200 ogni 2 metri dietro il muro; il computo ne paga uno ogni 3 m (2 file da 15, 225 m, 8.042 €). Sui 45 m di muro, con passo 2 m servirebbero circa 46 dreni e circa 345 m di tubo, oltre il 50% in più.",
+    "domanda": "La relazione di calcolo e la relazione di sintesi prevedono dreni sub-orizzontali Ø200 mm ogni 2 metri, mentre il computo metrico (voce B02.03.011.b, 225 m) li conteggia con passo di 3 m. Si chiede quale passo debba essere realizzato e come saranno contabilizzati gli eventuali dreni aggiuntivi.",
+    "citazioni": [
+     {
+      "doc": "ps09.pdf",
+      "dove": "Relazione di sintesi, §1 Premessa",
+      "testo": "sub-orizzontali ogni 2 metri del diametro di 200mm"
+     },
+     {
+      "doc": "cs02.pdf",
+      "dove": "Computo metrico, voce B02.03.011.b",
+      "testo": "Tubo dreno DN 200mm ogni 3m"
+     }
+    ]
+   }
+  ]
+ }
+}
