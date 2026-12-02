@@ -5,6 +5,8 @@
 - Vale per tutti: programma che scarica, attività notturne, agenti, Claude in chat. Nessuna lettura "per sezioni utili" al posto della lettura completa; i testi lunghi si leggono tutti, a pezzi consecutivi, fino alla fine.
 - Si aprono tutte le schede/tab della pagina della gara (es. "Pubblicazioni" su DigitalPA), tutti gli archivi (zip, rar, 7z, p7m, anche annidati), tutti i link a cloud (Nextcloud, Drive, Dropbox, webmail) e si leggono anche i chiarimenti pubblicati sul portale.
 - I documenti si salvano interi: bando, disciplinare, lettera d'invito, avviso, relazioni e capitolato senza tagli. Se un documento risulta salvato solo in parte ("caratteri" > lunghezza del testo) la gara resta "in verifica" (tools/controllo_certosino.py) e non arriva nessuna cifra al cliente.
+- **Nessun limite al numero di file (Pierfranco, 2/12/2026 sera): se una gara ha 60 file, si leggono tutti e 60.** Si leggono tutti i formati di testo: pdf, p7m, doc/docx, rtf, odt, xls/xlsx/ods, txt, tavole grafiche comprese. Ogni documento rimasto non letto (per numero, dimensione o formato) viene segnalato dal controllo certosino e la gara resta "in verifica".
+- Per ora niente OCR sulle tavole grafiche che sono solo immagini scansionate (decisione di Pierfranco, 2/12/2026): rallenterebbe le passate.
 - Prima di dire che un documento "non c'è" o "è dietro login" si controlla tutta la pagina della gara: mai concludere da una sola scheda.
 - Il computo deve tornare al centesimo col totale scritto nel computo stesso; altrimenti i suoi numeri non si usano.
 
