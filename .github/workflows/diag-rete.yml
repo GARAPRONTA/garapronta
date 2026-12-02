@@ -23,7 +23,14 @@ jobs:
                   if t in ("xhr", "fetch", "document"):
                       body = ""
                       try:
-                          if "json" in (resp.headers.get("content-type") or ""): body = resp.text()[:1500]
+                          if "json" in (resp.headers.get("content-type") or ""):
+                              body = resp.text()[:1500]
+                              import json as _j, re as _re
+                              hh = (_j.loads(resp.text()) or {}).get("html") or ""
+                              for m in _re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', hh, _re.S):
+                                  print("DOC:", _re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()[:100], "->", m.group(1)[:200])
+                              for m in _re.finditer(r'<th[^>]*>(.*?)</th>', hh, _re.S):
+                                  print("SEZ:", _re.sub(r"<[^>]+>|\s+", " ", m.group(1)).strip()[:100])
                       except Exception: pass
                       print("RETE:", resp.request.method, resp.status, resp.url[:200], body.replace("\n", " "))
               pg.on("response", r)
