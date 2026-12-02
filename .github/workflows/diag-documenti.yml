@@ -29,4 +29,5 @@ jobs:
               op = gzip.open if f.endswith(".gz") else open
               for d in json.load(op(f, "rt")):
                   print(d.get("tipo"), d.get("caratteri"), d["nome"][-100:])
+                  if "link" in d["nome"].lower(): print("LINKPROG:", d.get("testo", "")[:2600].replace("\n", " "))
           PY
