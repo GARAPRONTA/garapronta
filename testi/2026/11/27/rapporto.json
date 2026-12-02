@@ -24,6 +24,20 @@
   "file": 11
  },
  {
+  "cig": "BDFC9AF2EE",
+  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125235",
+  "piattaforma": "piattaforma.asmecomm.it",
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 12,
+  "scadenza_portale": "2026-12-27T18:00:00+01:00",
+  "stato_portale": null,
+  "elencati": 12,
+  "scaricati": 12,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BE0285B31C",
   "url": "https://cuc-pantelleria.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G03291",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -262,81 +276,52 @@
   "non_letti": []
  },
  {
-  "cig": "BE0286180E",
-  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=126138",
-  "piattaforma": "piattaforma.asmecomm.it",
-  "scadenza_portale": "2026-12-13T12:00:00+01:00",
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 8,
-  "elencati": 8,
-  "scaricati": 8,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDFC9AF2EE",
-  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125235",
-  "piattaforma": "piattaforma.asmecomm.it",
-  "scadenza_portale": "2026-12-27T18:00:00+01:00",
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 12,
-  "elencati": 12,
-  "scaricati": 12,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
   "cig": "BE00F3E9B9",
   "url": "https://smlc.traspare.com/announcements/1663",
   "piattaforma": "Traspare",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 403)",
   "metodo": "diretto",
   "file": 0,
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
-  "non_letti": []
+  "non_letti": [],
+  "stato_portale": null
  },
  {
   "cig": "BDFF2C175A",
   "url": "https://comune-mugnano-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00036",
   "piattaforma": "Maggioli PortaleAppalti",
-  "scadenza_portale": "2026-12-30T12:00:00+01:00",
-  "stato_portale": "In corso",
   "esito": "ok",
   "metodo": "diretto+cloud+cloud+pagina",
   "file": 21,
   "elencati": 11,
   "scaricati": 11,
   "mancanti": 0,
-  "non_letti": []
+  "scadenza_portale": "2026-12-30T12:00:00+01:00",
+  "non_letti": [],
+  "stato_portale": "In corso"
  },
  {
   "cig": "BDFCAFB4E7",
   "url": "https://cuc-comunitamontanativoli.org/PortaleAppalti/it/procedure/codice/G00267",
   "piattaforma": "Maggioli PortaleAppalti",
-  "scadenza_portale": "2026-12-17T12:00:00+01:00",
-  "stato_portale": "In corso",
   "esito": "ok",
   "metodo": "diretto+pagina",
   "file": 30,
   "elencati": 22,
   "scaricati": 22,
   "mancanti": 0,
-  "non_letti": []
+  "scadenza_portale": "2026-12-17T12:00:00+01:00",
+  "non_letti": [],
+  "stato_portale": "In corso"
  },
  {
   "cig": "BDF80BCFD1",
   "url": "https://sestofiorentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/5777083",
   "piattaforma": "Traspare",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "ok",
   "metodo": "diretto",
   "file": 5,
@@ -356,10 +341,10 @@
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
+  "lotto_di": "BDFA961A4D",
   "scadenza_portale": null,
   "stato_portale": null,
-  "non_letti": [],
-  "lotto_di": "BDFA961A4D"
+  "non_letti": []
  },
  {
   "cig": "BDFA963BF3",
@@ -371,9 +356,23 @@
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
+  "lotto_di": "BDFA961A4D",
   "scadenza_portale": null,
   "stato_portale": null,
-  "non_letti": [],
-  "lotto_di": "BDFA961A4D"
+  "non_letti": []
+ },
+ {
+  "cig": "BE0286180E",
+  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=126138",
+  "piattaforma": "piattaforma.asmecomm.it",
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 8,
+  "scadenza_portale": "2026-12-13T12:00:00+01:00",
+  "stato_portale": null,
+  "elencati": 8,
+  "scaricati": 8,
+  "mancanti": 0,
+  "non_letti": []
  }
 ]
