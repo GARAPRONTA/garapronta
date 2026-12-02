@@ -30,6 +30,8 @@ JS_START = """async (tid) => {
   return out;
 }"""
 
+CLOUD = re.compile(r"^https?://[^\s\"'<>]*(?:/index\.php/s/[A-Za-z0-9]{8,}|/s/[A-Za-z0-9]{12,}$|/files/public/link/|dropbox\.com/|"
+                   r"drive\.google\.com/|sharepoint\.com/|1drv\.ms/|we\.tl/|wetransfer\.com/)", re.I)
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt")
 PATTERN = [
     r"/?allegati/open\.php\?[^\"'\s<>]+",                                   # TuttoGare
@@ -86,6 +88,9 @@ def link_file(html, base):
             pass
     for href in re.findall(r"href=[\"']([^\"']+)[\"']", html, re.I):
         h = href.lower()
+        if CLOUD.search(href):          # cartella o file su cloud dell'ente (Nextcloud, Drive, Dropbox, OneDrive, WeTransfer)
+            trovati.append(href)
+            continue
         if re.search(r"\.(css|js|svg|png|jpe?g|gif|ico|woff2?|ttf)(\?|$)", unquote(h.split("#")[0])) or "flyimg" in h:   # grafica del sito, non documenti
             continue
         if (h.split("?")[0].endswith(EST) or re.search(r"(download|scarica|getfile|allegato|attachment)[^/]*([?=&]|$)", h)

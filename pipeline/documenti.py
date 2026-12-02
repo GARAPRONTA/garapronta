@@ -1286,7 +1286,7 @@ def una(url, cart, cig="", titolo=""):
     cloud_pagina = list(dict.fromkeys(PAGINA_CLOUD + [u for u in lettori.ELENCATI if CONDIVISI.match(u or "")]))
     esterni = [d for d in map(cloud_diretto, cloud_pagina) if d] + \
         link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files))
-    esterni, presi = list(dict.fromkeys(esterni)), 0
+    esterni, presi, presi_url = list(dict.fromkeys(esterni)), 0, set()
     if cloud_pagina:
         print(f"[cloud] link cloud nella pagina della gara: {cloud_pagina[:3]}", file=sys.stderr)
     for u in esterni:
@@ -1296,7 +1296,7 @@ def una(url, cart, cig="", titolo=""):
                 if fc:
                     files += fc
                     metodo += "+cloud"
-                    presi += 1
+                    presi += 1; presi_url.add(u)
                     continue
             except Exception as e:
                 print(f"[cloud] carbonio errore {e!r}"[:200], file=sys.stderr)
@@ -1305,13 +1305,13 @@ def una(url, cart, cig="", titolo=""):
             if buf[:4] in (b"%PDF", b"Rar!") or buf[:2] == b"PK" or buf[:6] == b"7z\xbc\xaf\x27\x1c":
                 files.append((nome_e, buf))
                 metodo += "+cloud"
-                presi += 1
+                presi += 1; presi_url.add(u)
                 continue
             fp = pagina_con_file(u, buf.decode("utf-8", "ignore")) if b"<" in buf[:2000] else []
             if fp:
                 files += fp
                 metodo += "+pagina"
-                presi += 1
+                presi += 1; presi_url.add(u)
                 print(f"[cloud] {u[:90]} -> pagina con {len(fp)} file", file=sys.stderr)
                 continue
             print(f"[cloud] {u[:90]} -> pagina web ({len(buf)} byte), provo col browser", file=sys.stderr)
@@ -1323,7 +1323,7 @@ def una(url, cart, cig="", titolo=""):
             if fb:
                 files += fb
                 metodo += "+cloud"
-                presi += 1
+                presi += 1; presi_url.add(u)
             print(f"[cloud] browser: {len(fb)} file", file=sys.stderr)
         except Exception as e:
             print(f"[cloud] browser errore {e!r}"[:200], file=sys.stderr)
@@ -1338,6 +1338,7 @@ def una(url, cart, cig="", titolo=""):
     # CONTROLLO CERTOSINO: i documenti elencati sulla pagina della gara devono essere stati scaricati tutti.
     # Se ne manca anche uno, la gara non è "completa": la mail non deve dare per certo quello che c'è nei documenti.
     elencati = len(lettori.ELENCATI)
+    scaricati_pagina += sum(1 for c in cloud_pagina if cloud_diretto(c) in presi_url)   # cartelle cloud della pagina
     mancanti = max(0, elencati - scaricati_pagina)
     print(json.dumps({"esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
                       "scaricati": scaricati_pagina, "mancanti": mancanti}))
