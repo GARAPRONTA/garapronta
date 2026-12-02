@@ -809,6 +809,36 @@ def digitalpa_pubblicazioni(url):
     return files
 
 
+MESI = {m: i + 1 for i, m in enumerate(["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
+                                        "settembre", "ottobre", "novembre", "dicembre"])}
+
+
+def scadenza_portale(url):
+    """Scadenza dell'offerta come la scrive ADESSO la pagina della gara (comprese proroghe e rettifiche).
+    Solo etichette esplicite ("Data scadenza : 28/12/2026 entro le 08:30", "Data scadenza: 20 dicembre 2026 23:59"):
+    se non c'è un'etichetta chiara si restituisce None e vale la data ANAC."""
+    st, hd, body, _ = _get(url)
+    if st != 200 or "html" not in hd.get("content-type", ""):
+        return None
+    t = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", body.decode("utf-8", "ignore"))))
+    m = re.search(r"(?:Data (?:di )?scadenza|Termine (?:ultimo )?(?:di |per la )?presentazione (?:delle )?offert[ae])\s*:\s*"
+                  r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})(?:\s*(?:entro le|ore|alle ore|-)?\s*(\d{1,2})[:.](\d{2}))?", t, re.I)
+    if m:
+        g_, me, a_, h, mi = m.groups()
+    else:
+        m = re.search(r"Data (?:di )?scadenza\s*:\s*(\d{1,2}) (" + "|".join(MESI) + r") (\d{4})(?:\s+(\d{1,2}):(\d{2}))?", t, re.I)
+        if not m:
+            return None
+        g_, me, a_, h, mi = m.groups()
+        me = MESI[me.lower()]
+    try:
+        from zoneinfo import ZoneInfo
+        d = datetime(int(a_), int(me), int(g_), int(h or 23), int(mi or 59), tzinfo=ZoneInfo("Europe/Rome"))
+        return d.isoformat()
+    except ValueError:
+        return None
+
+
 def gara(cig, url, titolo="", _profondo=0):
     esito, metodo, files = _gara(cig, url, titolo)
     if "acquistitelematici.it/tender/" in url:          # DigitalPA: aggiungo la scheda "Pubblicazioni" (bando, disciplinare, progetto)
@@ -1349,7 +1379,11 @@ def una(url, cart, cig="", titolo=""):
     elencati = len(lettori.ELENCATI)
     scaricati_pagina += sum(1 for c in cloud_pagina if cloud_diretto(c) in presi_url)   # cartelle cloud della pagina
     mancanti = max(0, elencati - scaricati_pagina)
-    print(json.dumps({"esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
+    try:
+        scad_p = scadenza_portale(url) if url.startswith("http") else None
+    except Exception:
+        scad_p = None
+    print(json.dumps({"scadenza_portale": scad_p, "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
                       "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:80]}))
 
 

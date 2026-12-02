@@ -18,7 +18,7 @@ PRINCIPALI = ("disciplinare", "bando", "lettera_invito", "avviso", "capitolato",
 
 
 def aperta(a, it, giorno):
-    s = it.get("scadenza") or a.get("scadenza")
+    s = g.scad_di(it, a)
     if not s:                       # scadenza non scritta nell'avviso: la teniamo se pubblicato da poco
         return giorno >= (ORA - timedelta(days=45)).strftime("%Y/%m/%d")
     try:

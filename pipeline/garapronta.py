@@ -311,7 +311,7 @@ def per_iscritto(avvisi, u):
 
     def aperta(r):
         a, it = r
-        s = it.get("scadenza") or a.get("scadenza")
+        s = scad_di(it, a)
         try:
             return datetime.fromisoformat(s.replace("Z", "+00:00")).date() >= oggi
         except Exception:
@@ -380,7 +380,10 @@ def pill(testo, fg, bg):
 def giorni_a(s):
     try:
         d = datetime.fromisoformat(s.replace("Z", "+00:00"))
-        return d, (d.date() - datetime.now(timezone.utc).date()).days
+        if d.tzinfo:            # le date ANAC sono in UTC: al cliente si mostra SEMPRE l'ora italiana
+            from zoneinfo import ZoneInfo
+            d = d.astimezone(ZoneInfo("Europe/Rome"))
+            return d, (d.date() - datetime.now(ZoneInfo("Europe/Rome")).date()).days
     except Exception:
         return None, None
 
@@ -1354,6 +1357,14 @@ def esito_documenti(it):
 _TIPI_DOC = {}
 
 
+def scad_di(it, a):
+    """Scadenza dell'offerta: quella letta ORA sul portale della gara (tiene conto delle rettifiche/proroghe),
+    altrimenti quella dei dati ANAC."""
+    esito_documenti(it)
+    r = _RAPPORTI.get(it.get("cig") or "") or {}
+    return r.get("scadenza_portale") or it.get("scadenza") or (a or {}).get("scadenza")
+
+
 def documenti_completi(it):
     """CONTROLLO CERTOSINO prima di dire qualcosa al cliente: la gara è "letta tutta" solo se
     1) lo scaricamento è riuscito, 2) tutti i documenti elencati sulla pagina della gara sono stati scaricati,
@@ -1615,7 +1626,7 @@ def blocco_date(a, it, rq):
         righe.append(("Sopralluogo obbligatorio entro", so["termine"]))
         ev.append(("Sopralluogo obbligatorio", so["termine"]))
     ch = (rq or {}).get("chiarimenti") or {}
-    d_off, _ = giorni_a(it.get("scadenza") or a.get("scadenza") or "")
+    d_off, _ = giorni_a(scad_di(it, a) or "")
     if ch.get("termine"):
         righe.append(("Ultimo giorno per i chiarimenti", ch["termine"]))
         ev.append(("Ultimo giorno chiarimenti", ch["termine"]))
@@ -1718,7 +1729,7 @@ def pagina_gara(a, it, tipo):
     descr = pulito(it.get("descr") or "")
     titolo = res.get("titolo") or ufficiale
     luogo = " · ".join(x for x in [it.get("istat") and str(it["istat"]).title(), regione(it)] if x)
-    d, gg = giorni_a(it.get("scadenza") or a.get("scadenza") or "")
+    d, gg = giorni_a(scad_di(it, a) or "")
     scad = f"{d:%d/%m/%Y %H:%M}" + (f" · tra {gg} giorni" if gg is not None and gg >= 0 else "") if d else "Non indicata"
     e = html.escape
     punti = "".join(f'<tr><th>{e(p.get("t",""))}</th><td>{e(p.get("v",""))}'
@@ -2133,7 +2144,7 @@ def _scadenza(cig, giorno):
         try:
             for a in json.load(gzip.open(f"data/{giorno}.json.gz", "rt")):
                 for it in a.get("items") or []:
-                    s = it.get("scadenza") or a.get("scadenza")
+                    s = scad_di(it, a)
                     if not it.get("cig"):
                         continue
                     try:
