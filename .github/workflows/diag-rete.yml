@@ -1,0 +1,40 @@
+name: Diagnosi rete di una pagina
+on:
+  workflow_dispatch:
+    inputs:
+      url: { required: true }
+      clic: { required: false, default: "" }
+jobs:
+  guarda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          u = "${{ inputs.url }}"; clic = "${{ inputs.clic }}"
+          with sync_playwright() as p:
+              b = p.chromium.launch(); pg = b.new_page(user_agent="GaraPronta (avvisi di gara per imprese edili)")
+              def r(resp):
+                  t = resp.request.resource_type
+                  if t in ("xhr", "fetch", "document"):
+                      body = ""
+                      try:
+                          if "json" in (resp.headers.get("content-type") or ""): body = resp.text()[:1500]
+                      except Exception: pass
+                      print("RETE:", resp.request.method, resp.status, resp.url[:200], body.replace("\n", " "))
+              pg.on("response", r)
+              pg.goto(u, wait_until="networkidle", timeout=90000)
+              if clic:
+                  try:
+                      pg.get_by_text(clic, exact=False).first.click(); pg.wait_for_timeout(6000)
+                  except Exception as e: print("CLIC errore", e)
+              for a in pg.query_selector_all("a"):
+                  h = a.get_attribute("href") or ""
+                  if any(k in h.lower() for k in ("download", "document", "allegat", ".pdf", ".zip", ".p7m", "file")):
+                      print("A:", (a.inner_text() or "").strip()[:100], "->", h[:200])
+              b.close()
+          PY
