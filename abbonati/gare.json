@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T10:50:41.820943+00:00",
+ "aggiornato": "2026-12-02T10:51:28.809047+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -208,9 +208,11 @@
    "documenti": "ok",
    "tipi": [
     "altro",
+    "capitolato",
     "computo",
     "elenco_prezzi",
-    "modulistica"
+    "modulistica",
+    "relazione"
    ],
    "computo": true,
    "cosa_si_fa": true,
@@ -467,8 +469,8 @@
    "computo": false,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
+   "parziale": true,
+   "mancanti": 1,
    "elencati": 8
   },
   "BDE4A6239E": {
