@@ -6,6 +6,17 @@ Il lettore gira due volte: la sera (circa 23:15, sulle gare del giorno) e la mat
 Se il file del giorno esiste già, AGGIUNGI solo i CIG che mancano e non toccare quelli già scritti.
 Output: `resoconti/AAAA/MM/GG.json` = oggetto { "<CIG>": {titolo, lavori, punti[], attenzione[]} } (vedi 2026/11/20.json come esempio).
 
+## CONTROLLO CERTOSINO (obbligatorio, prima di scrivere qualunque resoconto)
+- Leggi `abbonati/controllo_certosino.json` (lo rigenera `python tools/controllo_certosino.py`).
+  Scrivi o riscrivi il resoconto SOLO per le gare con `"certa": true`. Per le altre: NON scrivere nulla e riporta nel resoconto
+  della notte il motivo (`problemi`).
+- "certa" vuol dire: tutti i documenti elencati sulla pagina della gara scaricati (anche scheda "Pubblicazioni", cartelle cloud
+  messe nella pagina, archivi zip/rar/p7m aperti), bando o disciplinare presenti, e il computo che TORNA AL CENTESIMO col
+  totale scritto nel computo stesso (`computi[].torna`).
+- Le cifre del computo (quote delle lavorazioni, quantità) si prendono solo da un computo con `torna: true`.
+- Prima di dire che un documento "non c'è" o "è dietro login": apri la pagina della gara e TUTTE le sue schede/tab
+  (es. "Pubblicazioni", "Documentazione", "Altri atti") e i link a cloud. Mai concludere da una sola scheda.
+
 Campi:
 - "titolo": titolo chiaro e COMPLETO in italiano normale (non maiuscolo), che dica cosa e dove: es. "Rifacimento della copertura della scuola primaria Rodari · Comune di Novara". Niente formule tipo "procedura aperta per l'affidamento dei lavori di". Non tagliare.
 - "lavori": la DESCRIZIONE DELL'INTERVENTO, 3-4 righe (60-100 parole), precisa e concreta, come la spiegherebbe il direttore tecnico
