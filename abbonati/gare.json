@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T10:32:17.648162+00:00",
+ "aggiornato": "2026-12-02T10:32:27.303978+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -263,7 +263,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 0,
-   "elencati": 5
+   "elencati": null
   },
   "BDAF757614": {
    "giorno": "2026/11/09",
@@ -401,20 +401,15 @@
    "documenti": "ok",
    "tipi": [
     "altro",
-    "capitolato",
     "computo",
-    "disciplinare",
-    "elenco_prezzi",
-    "modulistica",
-    "progetto",
-    "relazione"
+    "elenco_prezzi"
    ],
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": false,
+   "parziale": true,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 1
   },
   "BD9C91BCAD": {
    "giorno": "2026/11/03",
@@ -2521,9 +2516,9 @@
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": null
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 4
   },
   "BDDA24150F": {
    "giorno": "2026/11/19",
@@ -2608,9 +2603,9 @@
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": null
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 5
   },
   "BDE53B7714": {
    "giorno": "2026/11/20",
