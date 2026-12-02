@@ -1,5 +1,8 @@
 # Come scrivere i resoconti di gara (istruzioni per l'attività delle 6:40)
 
+> **REGOLA IMPERATIVA (2/12/2026): leggi SEMPRE TUTTO di TUTTI i documenti della gara, PER INTERO, dalla prima all'ultima pagina. Non tralasciare MAI nulla: niente documenti saltati, niente testi letti a metà, niente "sezioni utili" al posto della lettura completa. Se un documento è salvato solo in parte ("caratteri" > lunghezza del testo) non scrivere nulla per quella gara.**
+
+
 Input: `testi/AAAA/MM/GG/<CIG>/testi.json.gz` = lista di documenti {nome, tipo, formato, caratteri, testo},
 già ordinati per importanza (disciplinare, lettera d'invito, bando, avviso, capitolato…).
 Il lettore gira due volte: la sera (circa 23:15, sulle gare del giorno) e la mattina (circa 7:10, solo le gare arrivate dopo).

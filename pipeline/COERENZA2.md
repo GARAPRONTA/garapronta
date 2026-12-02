@@ -1,5 +1,8 @@
 # Controllo computo/progetto, fase 2 (istruzioni per l'attività notturna)
 
+> **REGOLA IMPERATIVA (2/12/2026): leggi SEMPRE TUTTO di TUTTI i documenti della gara, PER INTERO, dalla prima all'ultima pagina. Non tralasciare MAI nulla: niente documenti saltati, niente testi letti a metà, niente "sezioni utili" al posto della lettura completa. Se un documento è salvato solo in parte ("caratteri" > lunghezza del testo) non scrivere nulla per quella gara.**
+
+
 La fase 1 (pipeline/coerenza.py, senza intelligenza artificiale) confronta già i numeri delle tabelle: totali di computo,
 bando e quadro economico, sicurezza, manodopera, prezzi dell'elenco prezzi, categorie evidenti. Non ripeterla.
 La fase 2 legge le PAROLE: relazione tecnica e illustrativa, capitolato speciale (parte I e II), disciplinare, e le

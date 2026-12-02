@@ -1,5 +1,13 @@
 # GaraPronta — regole e vincoli (sempre validi)
 
+## LETTURA DEI DOCUMENTI — REGOLA IMPERATIVA (Pierfranco, 2/12/2026)
+- **Si legge SEMPRE TUTTO di TUTTI i documenti di ogni gara, PER INTERO, dalla prima all'ultima pagina. Non si tralascia MAI nulla.**
+- Vale per tutti: programma che scarica, attività notturne, agenti, Claude in chat. Nessuna lettura "per sezioni utili" al posto della lettura completa; i testi lunghi si leggono tutti, a pezzi consecutivi, fino alla fine.
+- Si aprono tutte le schede/tab della pagina della gara (es. "Pubblicazioni" su DigitalPA), tutti gli archivi (zip, rar, 7z, p7m, anche annidati), tutti i link a cloud (Nextcloud, Drive, Dropbox, webmail) e si leggono anche i chiarimenti pubblicati sul portale.
+- I documenti si salvano interi: bando, disciplinare, lettera d'invito, avviso, relazioni e capitolato senza tagli. Se un documento risulta salvato solo in parte ("caratteri" > lunghezza del testo) la gara resta "in verifica" (tools/controllo_certosino.py) e non arriva nessuna cifra al cliente.
+- Prima di dire che un documento "non c'è" o "è dietro login" si controlla tutta la pagina della gara: mai concludere da una sola scheda.
+- Il computo deve tornare al centesimo col totale scritto nel computo stesso; altrimenti i suoi numeri non si usano.
+
 ## Sicurezza
 - **Password e chiavi:** "Non mandarmi mai password o chiavi". Le chiavi (BREVO_API_KEY, VPS_PASSWORD, ecc.) le inserisce Pierfranco come segreti GitHub. Claude non le chiede, non le scrive, non le ripete. Una password incollata in chat in passato non va mai usata né ripetuta.
 - **Login:** Claude non inserisce password per autenticarsi.
