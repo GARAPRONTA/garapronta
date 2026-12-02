@@ -129,11 +129,36 @@ def documenti():
     for giorno, cigs in sorted(da_fare.items()):
         d = datetime.strptime(giorno, "%Y/%m/%d").strftime("%d/%m/%Y")
         print(f"== {d}: riprovo {len(cigs)} gare dell'abbonato", flush=True)
+        prima = {c: _firma_documenti(giorno, c) for c in cigs}
         try:
             subprocess.run([sys.executable, "pipeline/documenti.py"], env={**os.environ, "DATA": d, "SOLO_CIG": ",".join(cigs)}, timeout=2400)
         except Exception as ex:
             print("   non riuscito:", ex, flush=True)
+        # documenti nuovi arrivati (es. disciplinare o progetto che prima mancavano): resoconto e controllo fatti sui
+        # documenti di prima non valgono più, li tolgo e l'attività della notte li riscrive
+        for c in cigs:
+            dopo = _firma_documenti(giorno, c)
+            if prima[c] and dopo - prima[c]:
+                print(f"   {c}: nuovi documenti {sorted(dopo - prima[c])[:5]} -> resoconto da rifare", flush=True)
+                for cart in ("resoconti", "coerenza2"):
+                    f = f"{cart}/{giorno}.json"
+                    if os.path.exists(f):
+                        try:
+                            j = json.load(open(f))
+                            if j.pop(c, None) is not None:
+                                json.dump(j, open(f, "w"), ensure_ascii=False, indent=1)
+                        except Exception:
+                            pass
     gare()
+
+
+def _firma_documenti(giorno, cig):
+    """Nomi dei documenti già letti di una gara."""
+    f = f"testi/{giorno}/{cig}/testi.json.gz"
+    try:
+        return {os.path.basename(x["nome"]) for x in json.load(gzip.open(f, "rt"))}
+    except Exception:
+        return set()
 
 
 def schede():

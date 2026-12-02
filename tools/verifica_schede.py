@@ -33,6 +33,8 @@ for cig, g in sorted(gare.items(), key=lambda x: x[1]["giorno"]):
     manca = [k for k, t in SEZIONI.items() if t not in titoli]
     if not html:
         manca = ["SCHEDA VUOTA"]
+    if g.get("parziale"):        # scaricati solo moduli o allegati: mancano disciplinare/bando/capitolato, la scheda non è completa
+        manca = ["DOCUMENTI INCOMPLETI"] + manca
     if not g["computo"] or "solo il computo della sicurezza" in html or "non si lascia leggere" in html or "Lettura da verificare" in html:
         # computo assente o illeggibile: va bene solo se la scheda lo spiega (card "Analisi del computo metrico" con il motivo)
         spiegato = "Analisi del computo metrico" in titoli
