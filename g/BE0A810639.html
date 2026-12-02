@@ -79,7 +79,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270107T130000"}],T="Pr
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE0A810639.ics";a.click();}
 </script>
-<h2>Il cantiere</h2><table><tr><th>Anticipazione</th><td>20% del contratto · circa 115.069 € all'avvio dei lavori</td></tr></table>
+<h2>Il cantiere</h2><table><tr><th>Penale per ritardo</th><td>1,5‰ dell'importo al giorno · circa 863 € per ogni giorno</td></tr><tr><th>Anticipazione</th><td>20% del contratto · circa 115.069 € all'avvio dei lavori</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">21,89%</div><p class="uff">Ribasso mediano di 31 gare OG8 tra 150.000 € e 1 milione in Abruzzo (2023-2025). Metà delle gare tra <b>6,69%</b> e <b>24,08%</b> · 31 gare · in media 13 offerte.</p>
