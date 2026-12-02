@@ -109,7 +109,7 @@ def link_file(html, base):
     # controllo certosino: quanti documenti elenca la pagina di gara (il massimo visto in questo processo)
     if len(out) > len(ELENCATI):
         ELENCATI[:] = out
-    return out[:30]
+    return out[:120]     # tutti i documenti della pagina: il controllo certosino li conta e li scarica tutti
 
 
 ELENCATI = []     # link ai documenti trovati sulla pagina della gara: servono a verificare di averli scaricati tutti

@@ -21,7 +21,7 @@ from urllib.parse import urljoin, urlparse, parse_qs, unquote
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
 MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
-MAX_FILES = 35      # le gare dei piccoli comuni hanno spesso 20-30 allegati: il computo può essere in fondo
+MAX_FILES = 120     # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
 MAX_TESTO = 900_000          # caratteri salvati per gara
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
@@ -402,7 +402,7 @@ def _scarica_pagina(pg, ctx, t0):
             pass
     links = sorted(lettori.link_file(html, pg.url), key=_priorita)
     for u in links:
-        if len(files) >= MAX_FILES or time.time() - t0 > 200:
+        if len(files) >= MAX_FILES or time.time() - t0 > 480:
             break
         try:
             r = ctx.request.get(u, timeout=60000, headers={"referer": pg.url})
@@ -427,7 +427,7 @@ def _scarica_pagina(pg, ctx, t0):
     cand = pg.locator(CLICCABILI).filter(has_text=EST_RE)
     visti, n = set(), 0
     for i in range(min(cand.count(), 120)):
-        if n >= MAX_FILES or time.time() - t0 > 200:
+        if n >= MAX_FILES or time.time() - t0 > 480:
             break
         el = cand.nth(i)
         try:
@@ -851,7 +851,7 @@ def _gara(cig, url, titolo=""):
         return "nessun file trovato", metodo, []
     files, t0 = [], time.time()
     for el in sorted(elementi, key=_priorita):
-        if len(files) >= MAX_FILES or time.time() - t0 > 200:
+        if len(files) >= MAX_FILES or time.time() - t0 > 480:
             break
         if el[0] == "file":
             files.append((el[1], el[2]))
@@ -1259,7 +1259,7 @@ def una(url, cart, cig="", titolo=""):
     # CONTROLLO CERTOSINO: i documenti elencati sulla pagina della gara devono essere stati scaricati tutti.
     # Se ne manca anche uno, la gara non è "completa": la mail non deve dare per certo quello che c'è nei documenti.
     elencati = len(lettori.ELENCATI)
-    mancanti = max(0, min(elencati, 30) - scaricati_pagina)
+    mancanti = max(0, elencati - scaricati_pagina)
     print(json.dumps({"esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
                       "scaricati": scaricati_pagina, "mancanti": mancanti}))
 
@@ -1426,7 +1426,7 @@ def main():
         t = time.time()
         try:
             r = subprocess.run([sys.executable, __file__, "--una", url, f"{base}/{cig}", cig, titoli.get(cig, "")],
-                               capture_output=True, text=True, timeout=360)
+                               capture_output=True, text=True, timeout=720)
             ris = json.loads((r.stdout.strip().splitlines() or ["{}"])[-1] or "{}") or {"esito": "errore", "metodo": "-", "file": 0}
             for riga in (r.stderr or "").splitlines():          # avvisi utili (RAR non aperti, progetto su cloud)
                 if riga.startswith(("[rar]", "[cloud]")):
