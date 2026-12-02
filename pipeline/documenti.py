@@ -22,7 +22,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
 MAX_FILES = 120     # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
-MAX_TESTO = 900_000          # caratteri salvati per gara
+MAX_TESTO = 3_000_000          # caratteri salvati per gara
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
 PIATTAFORME = [  # (nome, test sul dominio/percorso, pattern dei link ai file)
@@ -279,7 +279,7 @@ def tipo_da_testo(tipo, testo):
         return tipo
     for t, rx in (("disciplinare", r"disciplinare\s+di\s+gara"), ("bando", r"bando\s+di\s+gara|bando[-\s]+disciplinare|riepilogo\s+dati\s+principali"),
                   ("lettera_invito", r"lettera\s+(di\s+)?invito"), ("capitolato", r"capitolato\s+speciale"),
-                  ("relazione", r"relazione\s+(tecnica|generale|illustrativa|descrittiva)")):
+                  ("relazione", r"relazione\s+(tecnic[ao]|generale|illustrativa|descrittiva)")):
         if re.search(rx, testa2, re.I):
             return t
     return tipo
@@ -1092,8 +1092,8 @@ def salva_gara(files, cart):
         elif h:
             visti.add(h)
     # budget per tipo: i documenti di gara interi, poi relazione e capitolato, il resto si divide quel che avanza
-    TETTO = {"disciplinare": 250_000, "lettera_invito": 250_000, "bando": 250_000, "avviso": 150_000,
-             "relazione": 100_000, "capitolato": 60_000}
+    TETTO = {"disciplinare": 400_000, "lettera_invito": 400_000, "bando": 400_000, "avviso": 200_000,
+             "relazione": 300_000, "capitolato": 300_000}
     budget = MAX_TESTO
     quota = [0] * len(docs)
     for i, x in enumerate(docs):
@@ -1102,7 +1102,7 @@ def salva_gara(files, cart):
             budget -= quota[i]
     resto = [i for i, x in enumerate(docs) if x["tipo"] not in TETTO and x["testo"]]
     for n, i in enumerate(resto):
-        quota[i] = min(len(docs[i]["testo"]), 40_000, budget // max(1, len(resto) - n))
+        quota[i] = min(len(docs[i]["testo"]), 120_000, budget // max(1, len(resto) - n))
         budget -= quota[i]
     out = []
     for i, x in enumerate(docs):

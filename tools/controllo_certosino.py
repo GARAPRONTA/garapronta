@@ -39,6 +39,11 @@ def controlla(cig, info, valore=None):
             testi = json.load(gzip.open(f, "rt"))
         except Exception:
             pass
+    tagliati = [os.path.basename(d.get("nome", "")) for d in testi
+                if d.get("tipo") in ("disciplinare", "bando", "lettera_invito", "avviso", "relazione", "capitolato")
+                and (d.get("caratteri") or 0) > len(d.get("testo") or "") + 50 and not d.get("doppio")]
+    if tagliati:
+        problemi.append("testo salvato solo in parte per: " + ", ".join(tagliati[:4]))
     regole = " ".join((d.get("testo") or "")[:200000] for d in testi if d.get("tipo") in ("disciplinare", "bando", "lettera_invito"))
     cita_progetto = re.search(r"progetto\s+(esecutivo|definitivo)|elaborati\s+(progettuali|del\s+progetto)", regole, re.I)
     computi = []
