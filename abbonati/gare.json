@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T15:17:28.641710+00:00",
+ "aggiornato": "2026-12-02T15:33:31.946811+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -351,7 +351,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -404,7 +404,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -634,7 +634,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 14
+   "elencati": 5
   },
   "BD999DE13B": {
    "giorno": "2026/11/02",
@@ -748,7 +748,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 1,
-   "elencati": 6
+   "elencati": 5
   },
   "BDA16319B1": {
    "giorno": "2026/11/05",
@@ -1560,7 +1560,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "nessun file trovato",
+   "documenti": "sito non raggiungibile ora (riprovo)",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -2147,7 +2147,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (START non raggiungibile: URLError)",
+   "documenti": "ok",
    "tipi": [
     "altro",
     "disciplinare",
@@ -2168,17 +2168,19 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
+   "documenti": "ok",
    "tipi": [
     "altro",
-    "bando"
+    "bando",
+    "modulistica",
+    "relazione"
    ],
    "computo": false,
    "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 11
   },
   "BDF223E59C": {
    "giorno": "2026/11/26",
@@ -2461,7 +2463,7 @@
     "elenco_prezzi"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -2515,7 +2517,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 2
+   "elencati": 1
   },
   "BDF7772571": {
    "giorno": "2026/11/26",
@@ -2805,7 +2807,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 1,
-   "elencati": 8
+   "elencati": 7
   },
   "BDED97A94B": {
    "giorno": "2026/11/24",
