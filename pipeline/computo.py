@@ -8,7 +8,7 @@ import re
 from collections import Counter
 
 NUM = r"\d{1,3}(?:[´'.’]\d{3})+(?:,\d+)?|\d+(?:,\d+)?"     # prima le migliaia col punto (1.286,21), poi i numeri semplici (1286,21)
-SOMMANO = re.compile(r"SOMMANO\s*\.*\s*(?P<um>a\s+corpo|[^\d\s][^\s]{0,12}(?:\s+(?:x|per|\*)\s+[^\d\s][^\s]{0,8})?)?\s+(?P<n>(?:-?(?:" + NUM + r")\s+){1,4}-?(?:" + NUM + r"))\s*$", re.I)
+SOMMANO = re.compile(r"SOMMANO\s*\.*\s*(?P<um>[^\d\s\-][^\s]{0,12}(?: {1,2}[^\d\s\-][^\s]{0,8}){0,2})?\s+(?P<n>(?:-?(?:" + NUM + r")\s+){1,4}-?(?:" + NUM + r"))\s*$", re.I)
 INIZIO = re.compile(r"^\s{0,4}(\d{1,4}(?:\s*/\s*\d{1,4})?)\s{2,}(?=\S)")
 CODICE = re.compile(r"^[A-Z0-9][A-Za-z0-9_.\-/]*$")
 PREFISSO = re.compile(r"^([A-Z]{2,6})[_.\- ]?(\d{2})(?:[_.\-]|\b)")
@@ -32,24 +32,81 @@ def num(s):
         return None
 
 
+def totali_dichiarati(testo):
+    """Totali che il computo scrive di sé: totale generale, "Parziale LAVORI A MISURA/CORPO", somma dei capitoli del riepilogo."""
+    n = lambda x: num(x.replace("°", "´"))
+    cand = set()
+    for m in re.finditer(r"(?im)^\s*(?:T O T A L E|TOTALE(?: GENERALE| COMPLESSIVO| LAVORI)?|IMPORTO (?:COMPLESSIVO|TOTALE) (?:DEI )?LAVORI"
+                         r"|Parziale LAVORI A (?:MISURA|CORPO)[^\d\n]*|Totale (?:SUPER |SUB )?CATEGORIE)\s*(?:euro|€)?\s*([\d´.°]+,\d\d)(?:\s+100,0+)?\s*$", testo):
+        d = n(m.group(1))
+        if d:
+            cand.add(d)
+    cap = {}
+    for m in re.finditer(r"(?m)^\s*(\d{1,3})\)\s*Totale\s+(\S[^\n]*?)\s+([\d´.]+,\d\d)\s*$", testo):
+        cap[(m.group(1), m.group(2).strip())] = n(m.group(3)) or 0
+    if cap:
+        cand.add(round(sum(cap.values()), 2))
+    return sorted(cand)
+
+
+def _terna(numeri, perc=False):
+    """Prima terna consecutiva quantità, prezzo, importo con quantità x prezzo = importo (per le percentuali: / 100)."""
+    for k in range(len(numeri) - 2):
+        q, p, i = numeri[k], numeri[k + 1], numeri[k + 2]
+        if not (q and p):
+            continue
+        for d in ((1, 100) if perc else (1,)):
+            if abs(q * p / d - i) <= max(0.05, 0.01 * abs(i)):
+                return (q, p / d if d != 1 else p, i)
+    return None
+
+
+def _sommano_riserva(r):
+    """Righe SOMMANO scritte in modo insolito ("1 m³", "100 kg", "m³ X km =", "mc/ 5km", "61°420,00", "€", "%"):
+    le accetto SOLO se contengono una terna verificata quantità x prezzo = importo."""
+    i = r.find("SOMMANO")
+    if i < 0:
+        return None
+    coda = r[i + 7:].replace("°", "´").replace("€", " ")
+    if not re.search(r"\d,\d{2,3}\s*%?\s*$", coda):
+        return None
+    pos = [(mm.start(), num(mm.group(0))) for mm in re.finditer(r"-?(?:" + NUM + r")", coda)]
+    pos = [(a, b) for a, b in pos if b is not None]
+    numeri = [b for _, b in pos]
+    terna = _terna(numeri, perc="%" in coda)
+    if not terna:
+        return None
+    k = next(j for j in range(len(numeri) - 2) if numeri[j] == terna[0] and numeri[j + 2] == terna[2])
+    um = re.sub(r"[=\s]+$", "", coda[:pos[k][0]]).strip()[:20]
+    return um, numeri, terna
+
+
 def voci(testo):
     """Estrae le voci del computo: una per ogni riga 'SOMMANO'."""
     righe = testo.splitlines()
+    # riga SOMMANO spezzata in due ("SOMMANO... mq x" / "cm   5´600,00  0,61  3´416,00"): la riunisco
+    for k in range(len(righe) - 1):
+        if "SOMMANO" in righe[k] and not re.search(r"\d,\d{2}", righe[k]) and re.search(r"\d,\d{2,3}\s*%?\s*$", righe[k + 1]):
+            righe[k], righe[k + 1] = righe[k].rstrip() + " " + righe[k + 1].strip(), ""
     out, blocco = [], []
     for r in righe:
         m = SOMMANO.search(r)
-        if not m:
+        riserva = None if m else _sommano_riserva(r)
+        if not m and not riserva:
             blocco.append(r)
             continue
-        numeri = [num(x) for x in re.findall(r"-?(?:" + NUM + r")", m.group("n"))]
-        numeri = [x for x in numeri if x is not None]
-        if len(numeri) < 2:
-            blocco = []
-            continue
-        # la riga SOMMANO può avere dopo l'importo anche l'incidenza % o la manodopera: cerco la terna in cui
-        # quantità x prezzo = importo, invece di prendere sempre gli ultimi tre numeri
-        terna = next(((numeri[k], numeri[k + 1], numeri[k + 2]) for k in range(len(numeri) - 2)
-                      if numeri[k] and numeri[k + 1] and abs(numeri[k] * numeri[k + 1] - numeri[k + 2]) <= max(0.05, 0.01 * numeri[k + 2])), None)
+        if riserva:
+            um_riga, numeri, terna = riserva
+        else:
+            um_riga = (m.group("um") or "").strip()
+            numeri = [num(x) for x in re.findall(r"-?(?:" + NUM + r")", m.group("n"))]
+            numeri = [x for x in numeri if x is not None]
+            if len(numeri) < 2:
+                blocco = []
+                continue
+            # la riga SOMMANO può avere dopo l'importo anche l'incidenza % o la manodopera: cerco la terna in cui
+            # quantità x prezzo = importo, invece di prendere sempre gli ultimi tre numeri
+            terna = _terna(numeri, perc="%" in r)
         if terna:
             qta, prezzo, imp = terna
         else:
@@ -79,7 +136,7 @@ def voci(testo):
         d = re.sub(r"\s+", " ", " ".join(x for x in descr if x)).strip()
         d = re.sub(r"^\d{1,4}(\s*/\s*\d{1,4})?\s+", "", d)
         d = re.sub(r"(\s+[\d.,]+)+$", "", d)      # code di misure finite in coda alla descrizione
-        out.append({"cod": cod, "descr": d[:500], "um": (m.group("um") or "").strip(), "qta": qta, "prezzo": prezzo, "imp": imp})
+        out.append({"cod": cod, "descr": d[:500], "um": um_riga, "qta": qta, "prezzo": prezzo, "imp": imp})
         blocco = []
     # scarta righe senza importo plausibile
     out = [v for v in out if v["imp"] and (v["imp"] > 0 or (v["prezzo"] is not None and v["prezzo"] < 0 and v["qta"]

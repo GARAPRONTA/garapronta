@@ -1213,9 +1213,17 @@ def analisi_computo(it, giorno=None):
             base = it.get("valore") or 0
             tot = migliore.get("totale") or 0
             migliore["affidabile"], migliore["motivo_lettura"] = True, ""
+            from computo import totali_dichiarati as _td
+            _dich = _td(testo_m)
+            _somma = sum(v["imp"] for v in migliore["_voci"])
             if not migliore.get("solo_sicurezza"):
                 if tot < 1000:
                     migliore["affidabile"], migliore["motivo_lettura"] = False, f"il totale letto ({euro(tot)}) è troppo basso per un computo dei lavori"
+                elif not migliore.get("unito") and _dich and not any(abs(_somma - d) <= max(1, 0.001 * d) for d in _dich):
+                    # CONTROLLO AL CENTESIMO: il computo scrive il suo totale; se le voci lette non lo rifanno, non mostro cifre
+                    migliore["affidabile"] = False
+                    migliore["motivo_lettura"] = (f"le voci lette sommano {euro(_somma)}, ma il computo riporta un totale di "
+                                                  f"{euro(max(_dich))}: lettura incompleta, da verificare sul documento")
                 elif base and not (0.5 <= tot / base <= 1.6):
                     migliore["affidabile"] = False
                     migliore["motivo_lettura"] = (f"le voci lette sommano {euro(tot)}, contro {euro(base)} di lavori a base di gara: "
