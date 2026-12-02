@@ -34,6 +34,13 @@ jobs:
               print("GREZZO:", re.sub(r"\s+", " ", m.group(0))[:600])
           i0 = t.find("Disciplinare di gara (All. 3)")
           print("INTORNO:", re.sub(r"\s+", " ", t[i0-1500:i0+300]))
+          import lettori
+          ls = lettori.link_file(t, u)
+          print("LINK_FILE:", len(ls))
+          for l in ls: print("LF:", l)
+          for l in ls[:3]:
+              r2 = D._get(l)
+              print("GET:", l[-60:], r2[0], r2[1].get("content-type"), r2[1].get("content-disposition"), r2[2][:12])
           corpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", t)))
           i = corpo.find("Dettaglio")
           for k in range(max(0, i), min(len(corpo), i + 8000), 400):
