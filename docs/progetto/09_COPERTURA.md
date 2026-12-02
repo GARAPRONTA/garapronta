@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 02/12/2026 14:42 · 24 giorni · 709 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 02/12/2026 16:18 · 24 giorni · 710 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 466 su 709 (66%)**
+- **Lette con i documenti: 467 su 710 (66%)**
 - Sulle gare con documenti pubblici (escluse 32 a inviti): **69%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 466 |
-| nessun file trovato | 105 |
+| ok | 467 |
+| nessun file trovato | 106 |
 | bloccata | 85 |
 | documenti riservati agli invitati | 32 |
-| sito non raggiungibile ora | 13 |
+| sito non raggiungibile ora | 12 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
 | link senza file | 2 |
@@ -25,20 +25,20 @@ Ultimo aggiornamento: 02/12/2026 14:42 · 24 giorni · 709 gare di lavori (bandi
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 74 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 59 |
-| da sistemare (lettore o sito) | 54 |
+| da sistemare (lettore o sito) | 55 |
 | gara a inviti (documenti solo agli invitati) | 32 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 15 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 14 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 39 | 68 | bloccata 32, nessun file trovato 27, sito non raggiungibile ora 6, documenti riservati agli invitati 2, troppo lenta 1 |
+| Traspare | 39 | 68 | bloccata 32, nessun file trovato 28, sito non raggiungibile ora 5, documenti riservati agli invitati 2, troppo lenta 1 |
 | TuttoGare | 62 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
 | www.acquistinretepa.it | 2 | 16 | nessun file trovato 16 |
-| Maggioli PortaleAppalti | 117 | 10 | sito non raggiungibile ora 4, sito con certificato non valido 2, file senza testo 2, nessun file trovato 2 |
+| Maggioli PortaleAppalti | 118 | 10 | sito non raggiungibile ora 4, sito con certificato non valido 2, file senza testo 2, nessun file trovato 2 |
 | www.sintel.regione.lombardia.it | 6 | 9 | nessun file trovato 9 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
 | app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
