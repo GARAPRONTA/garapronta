@@ -22,7 +22,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
 MAX_FILES = 120     # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
-MAX_TESTO = 6_000_000          # caratteri salvati per gara
+MAX_TESTO = 20_000_000          # caratteri salvati per gara
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
 PIATTAFORME = [  # (nome, test sul dominio/percorso, pattern dei link ai file)
@@ -1102,7 +1102,7 @@ def salva_gara(files, cart):
             budget -= quota[i]
     resto = [i for i, x in enumerate(docs) if x["tipo"] not in TETTO and x["testo"]]
     for n, i in enumerate(resto):
-        quota[i] = min(len(docs[i]["testo"]), 120_000, budget // max(1, len(resto) - n))
+        quota[i] = min(len(docs[i]["testo"]), budget // max(1, len(resto) - n))     # REGOLA: ogni documento si salva intero
         budget -= quota[i]
     out = []
     for i, x in enumerate(docs):
