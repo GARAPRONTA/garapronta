@@ -6,7 +6,7 @@ on:
       cig: { description: "uno o più CIG separati da virgola", required: true }
 permissions:
   contents: write
-concurrency: una-gara
+concurrency: una-gara-${{ github.run_id }}
 jobs:
   scarica:
     runs-on: ubuntu-latest
