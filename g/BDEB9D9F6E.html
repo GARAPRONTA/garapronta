@@ -79,7 +79,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261223T090000"}],T="Pr
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDEB9D9F6E.ics";a.click();}
 </script>
-<h2>Il cantiere</h2><table><tr><th>Durata dei lavori</th><td>120 giorni · circa 1.346 € di lavori al giorno</td></tr><tr><th>Anticipazione</th><td>20% del contratto · circa 32.294 € all'avvio dei lavori</td></tr></table>
+<h2>Il cantiere</h2><table><tr><th>Durata dei lavori</th><td>120 giorni · circa 1.346 € di lavori al giorno</td></tr><tr><th>Penale per ritardo</th><td>0,3‰ dell'importo al giorno · circa 48 € per ogni giorno</td></tr><tr><th>Anticipazione</th><td>20% del contratto · circa 32.294 € all'avvio dei lavori</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">7,61%</div><p class="uff">Ribasso mediano di 6 gare OS21 tra 150.000 € e 1 milione di Provincia di Teramo (2023-2025). Metà delle gare tra <b>2,38%</b> e <b>18,68%</b> · 6 gare · in media 2 offerte.</p>
