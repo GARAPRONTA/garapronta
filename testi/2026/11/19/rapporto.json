@@ -4,7 +4,7 @@
   "url": "https://start.toscana.it/tendering/tenders/047922-2026/view/detail/1",
   "piattaforma": "start.toscana.it",
   "esito": "ok",
-  "metodo": "server-IT/browser-start",
+  "metodo": "server-IT/api-start",
   "file": 6,
   "scadenza_portale": null,
   "stato_portale": null,
@@ -26,7 +26,7 @@
   "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=124967",
   "piattaforma": "piattaforma.asmecomm.it",
   "esito": "ok",
-  "metodo": "server-IT/diretto",
+  "metodo": "diretto",
   "file": 6,
   "scadenza_portale": "2026-12-23T12:00:00+01:00",
   "stato_portale": null,
@@ -72,7 +72,7 @@
   "url": "https://provanco.tuttogare.it/gare/dettaglio.php?codice=867",
   "piattaforma": "TuttoGare",
   "esito": "ok",
-  "metodo": "server-IT/diretto",
+  "metodo": "diretto",
   "file": 12,
   "scadenza_portale": "2026-12-21T10:00:00+01:00",
   "stato_portale": null,
@@ -250,6 +250,34 @@
   "stato_portale": null
  },
  {
+  "cig": "BDDB1B0188",
+  "url": "https://provincia.pistoia.it/gara/2026/11/procedura-aperta-su-start-adeguamento-regimazione-delle-acque-prossimita-di-fosso",
+  "piattaforma": "provincia.pistoia.it",
+  "scadenza_portale": null,
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 2,
+  "elencati": 2,
+  "scaricati": 2,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDDA60A4B4",
+  "url": "https://start.toscana.it/tendering/tenders/047758-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/browser-start",
+  "file": 9,
+  "elencati": 0,
+  "scaricati": 9,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
   "cig": "BDDB5B0E8C",
   "url": "https://anbilazio.acquistitelematici.it/tender/8529",
   "piattaforma": "anbilazio.acquistitelematici.it",
@@ -286,33 +314,5 @@
    "PROGETTO_ESECUTIVO. Cassia Capranica marciapiede.zip/TAV_A09 PLANIMETRIA OCCUPAZIONE PRORPRIETA' PRIVATE.pdf.p7m",
    "PROGETTO_ESECUTIVO. Cassia Capranica marciapiede.zip/TAV_A14.2 LAYOUT DI CANTIERE.pdf.p7m"
   ]
- },
- {
-  "cig": "BDDB1B0188",
-  "url": "https://provincia.pistoia.it/gara/2026/11/procedura-aperta-su-start-adeguamento-regimazione-delle-acque-prossimita-di-fosso",
-  "piattaforma": "provincia.pistoia.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 2,
-  "elencati": 2,
-  "scaricati": 2,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDDA60A4B4",
-  "url": "https://start.toscana.it/tendering/tenders/047758-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "server-IT/browser-start",
-  "file": 9,
-  "elencati": 0,
-  "scaricati": 9,
-  "mancanti": 0,
-  "non_letti": []
  }
 ]
