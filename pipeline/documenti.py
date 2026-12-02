@@ -265,7 +265,7 @@ def tipo_da_testo(tipo, testo):
     e dentro ci sono davvero gli importi, è quello. Un elenco elaborati che li cita soltanto non basta."""
     if tipo not in ("altro", "progetto") or not testo:
         return tipo
-    testa = testo[:1500]
+    testa = re.sub(r"\s+", " ", testo[:12000])[:1500]     # i PDF impaginati iniziano spesso con centinaia di spazi
     if re.search(r"compenso|parcella|onorari|corrispettiv[oi]\s+(per\s+)?(la\s+)?progettazion", testa, re.I):
         return tipo                                   # calcolo della parcella del progettista, non i lavori
     importi = len(re.findall(r"\d,\d\d\b", testo[:20000]))
@@ -274,7 +274,7 @@ def tipo_da_testo(tipo, testo):
     if re.search(r"elenco\s+(dei\s+)?prezzi", testa, re.I) and (importi >= 3 or re.search(r"\beuro\s+[a-z]", testo[:20000], re.I)):
         return "elenco_prezzi"
     # documenti che regolano la gara con nomi in codice ("su.38624.2026.prot.pdf"): li riconosco dalla prima pagina
-    testa2 = testo[:800]          # solo il frontespizio: un modulo che "cita" il disciplinare non è il disciplinare
+    testa2 = re.sub(r"\s+", " ", testo[:8000])[:800]          # solo il frontespizio: un modulo che "cita" il disciplinare non è il disciplinare
     if re.search(r"\bmod(\.|ello)\s*\w|elenco\s+(degli\s+)?elaborati|dichiarazion|fac.?simile|schema\s+di\s+(domanda|offerta)", testa2, re.I):
         return tipo
     for t, rx in (("disciplinare", r"disciplinare\s+di\s+gara"), ("bando", r"bando\s+di\s+gara|bando[-\s]+disciplinare|riepilogo\s+dati\s+principali"),
