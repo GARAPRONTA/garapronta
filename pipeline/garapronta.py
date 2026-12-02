@@ -483,7 +483,34 @@ def criterio(it):
         return "prezzo"
     if re.search(r"vantaggios|oepv|qualit[aà]/prezzo|punteggio tecnico", t):
         return "oepv"
-    return None
+    return criterio_documenti(it.get("cig"))
+
+
+_CRIT = {}
+
+
+def criterio_documenti(cig):
+    """Criterio letto dai documenti che regolano la gara (bando, disciplinare, lettera d'invito, avviso), letti per intero."""
+    import glob
+    if not cig:
+        return None
+    if cig not in _CRIT:
+        out = None
+        for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
+            try:
+                t = " ".join(d.get("testo") or "" for d in json.load(gzip.open(f, "rt"))
+                             if d.get("tipo") in ("bando", "disciplinare", "lettera_invito", "avviso")).lower()
+            except Exception:
+                t = ""
+            t = re.sub(r"\s+", " ", t)
+            p = len(re.findall(r"criterio del (minor|prezzo pi[uù] basso)|minor prezzo|prezzo pi[uù] basso|massimo ribasso", t))
+            o = len(re.findall(r"miglior rapporto qualit[aà] ?/ ?prezzo|offerta economicamente pi[uù] vantaggiosa(?! .{0,40}minor prezzo)|punteggio tecnico|offerta tecnica", t))
+            if p and p >= 2 * o:
+                out = "prezzo"
+            elif o and o >= 2 * p:
+                out = "oepv"
+        _CRIT[cig] = out
+    return _CRIT[cig]
 
 
 def _reg_anac(it):
@@ -492,7 +519,61 @@ def _reg_anac(it):
     return [x for x in (R.get("regione") or {}) if _nome(x).replace(" ", "") == k or ("TRENTINO" in k and ("TRENTO" in x or "BOLZANO" in x))]
 
 
+def ente_anac(nome):
+    """L'ente nell'anagrafe ANAC, anche quando lo chiama in un altro modo ("Provincia di Latina" = "Amministrazione Provinciale di Latina")."""
+    _, E = _indici()
+    n = _nome(nome)
+    prove = [n]
+    m = re.match(r"(?:AMMINISTRAZIONE PROVINCIALE|PROVINCIA)(?: DI| DE| DELL| DELLA)? (.+)$", n)
+    if m:
+        x = m.group(1)
+        prove += [f"AMMINISTRAZIONE PROVINCIALE DI {x}", f"AMMINISTRAZIONE PROVINCIALE {x}", f"PROVINCIA DI {x}", f"AMMINISTRAZIONE PROVINCIALE DE {x}"]
+    m = re.match(r"COMUNE (?:DI )?(.+)$", n)
+    if m:
+        prove += [f"COMUNE DI {m.group(1)}", f"COMUNE {m.group(1)}"]
+    for p in prove:
+        if E.get(p):
+            return E[p]
+    return {}
+
+
+def procedura_tipo(a, it):
+    """Aperta o negoziata: decide quali gare sono confrontabili (i ribassi delle due sono molto diversi)."""
+    t = " ".join(str(x or "") for x in (a.get("procedura"), a.get("tipologia"), a.get("titolo"), it.get("descr"))).lower()
+    if "indagin" in t or "negoziata" in t or "manifestazione di interesse" in t:
+        return "negoziata"
+    if "ristretta" in t:
+        return "ristretta"
+    return "aperta"
+
+
 def storico(a, it):
+    """Quanto si ribassa per vincere: GARE GEMELLE (pipeline/ribassi.py), con il vecchio calcolo per fasce come riserva."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ribassi as _RB
+        R, E = _indici()
+        ente = ente_anac(a.get("ente"))
+        cf = a.get("cf_ente") or ente.get("cf") or ""
+        prov = ente.get("prov") or ""
+        regs = _reg_anac(it)
+        pv = (prevalente(it) or "").replace(" ", "")
+        cr = criterio(it)
+        pr = procedura_tipo(a, it)
+        stm = _RB.stima(cf, prov, regs[0] if regs else (regione(it) or "").upper(), pv, it.get("valore"), cr, pr,
+                        " ".join(str(x or "") for x in (a.get("titolo"), it.get("descr"))), it.get("cpv") or "")
+        if stm and pv:
+            crtxt = {"prezzo": "al prezzo più basso", "oepv": "con offerta economicamente più vantaggiosa"}.get(cr, "")
+            prtxt = {"aperta": "procedure aperte", "negoziata": "procedure negoziate", "ristretta": "procedure ristrette"}.get(pr, "gare")
+            descr = f"{stm['n']} {prtxt} {crtxt} più simili a questa ({stm['zona']}, stesso tipo di lavoro e importo vicino)".replace("  ", " ")
+            return {"med": stm["med"], "p25": stm["p25"], "p75": stm["p75"], "n": stm["n"], "off": stm["offerte_tipiche"],
+                    "descr": descr, "cat": pv, "livello": "gemelle", "dove": stm["zona"], "ultime": stm["simili"], "gemelle": stm}
+    except Exception as ex:
+        print("  gare gemelle non calcolate:", ex)
+    return storico_fasce(a, it)
+
+
+def storico_fasce(a, it):
     """Ribassi vincenti in gare SIMILI: stessa categoria prevalente, stessa fascia d'importo e stesso criterio.
     Si parte dalla zona più stretta (stesso ente) e si allarga a provincia, regione, Italia solo se i casi sono pochi."""
     R, E = _indici()
@@ -926,11 +1007,20 @@ def blocco_storico(st):
     off = f" · in media {round(st['off'])} offerte" if st.get("off") else ""
     return f"""<div style="margin-top:14px;background:#f5f5f7;border-radius:14px;padding:12px 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:12px;color:{INK2}">Ribasso che vince in gare simili</td>
+<td style="font-size:12px;color:{INK2}">{"Ribasso che vince in gare gemelle" if st.get("gemelle") else "Ribasso che vince in gare simili"}</td>
 <td align="right" style="font-size:15px;font-weight:700;color:{INK}">{virgola(st['med'])}%</td></tr></table>
 <div style="position:relative;height:8px;background:#e3e3e8;border-radius:99px;margin:8px 0 6px">
 <div style="margin-left:{w1}%;width:{max(3, w2 - w1)}%;height:8px;background:{BLU};border-radius:99px"></div></div>
-<div style="font-size:11px;color:{INK3}">{html.escape(st.get('descr', ''))}, {anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div></div>"""
+<div style="font-size:11px;color:{INK3}">{riga_gemelle(st) if st.get("gemelle") else html.escape(st.get('descr', '')) + ', ' + anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div></div>"""
+
+
+def riga_gemelle(st):
+    gm = st["gemelle"]
+    pr = {"aperta": "gare aperte", "negoziata": "negoziate", "ristretta": "ristrette"}.get(gm.get("proc"), "gare")
+    aff = {"alta": "affidabilità alta", "media": "affidabilità media",
+           "bassa": "affidabilità bassa: conta l'offerta tecnica" if gm.get("crit") == "oepv" else
+                    "affidabilità bassa: conta quante imprese offrono" if gm.get("crit") else "affidabilità bassa: criterio non indicato"}[gm["affidabilita"]]
+    return html.escape(f"{st['n']} {pr} gemelle ({gm['zona']}) · {aff}")
 
 
 def barra_ribasso(r):
@@ -1920,7 +2010,34 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
 </details>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale.</p></div>"""
     blocco_st = ""
-    if st:
+    if st and st.get("gemelle"):
+        gm = st["gemelle"]
+        righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(titolo_ente(x.get("ente") or ""))}{" <b>(stesso ente)</b>" if x.get("stesso_ente") else ""}<br><small>{e(frase(x.get("g") or ""))}</small></td>'
+                        f'<td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td><td style="text-align:right"><b>{virgola(x["r"])}%</b></td>'
+                        f'<td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>' for x in gm["simili"])
+        tab = (f'<h2>Le gare gemelle</h2><p class="uff">Le gare già aggiudicate più simili a questa, dalla più somigliante: stessa procedura e stesso criterio, '
+               f'poi stesso ente o zona, tipo di lavoro, categoria e importo.</p><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Ente e lavoro</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
+        aff = {"alta": f"Affidabilità <b>alta</b>: provato sulle gare del 2025, per questo tipo di gara la previsione ha sbagliato in media di {virgola(gm['errore_storico'])} punti.",
+               "media": f"Affidabilità <b>media</b>: provato sulle gare del 2025, errore medio {virgola(gm['errore_storico'] or 0)} punti.",
+               "bassa": (f"Affidabilità <b>bassa</b>: nelle gare a offerta più vantaggiosa il ribasso segue l'offerta tecnica e varia molto "
+                         f"(errore medio sulle gare del 2025: {virgola(gm['errore_storico'])} punti)." if gm.get("crit") == "oepv" and gm.get("errore_storico") else
+                         f"Affidabilità <b>bassa</b>: in questo tipo di gara il ribasso dipende soprattutto da quante imprese offrono "
+                         f"(errore medio sulle gare del 2025: {virgola(gm['errore_storico'])} punti)." if gm.get("errore_storico") else
+                         "Affidabilità <b>bassa</b>: il criterio di aggiudicazione non risulta dai documenti, il confronto mescola gare al prezzo più basso e a offerta più vantaggiosa.")}[gm["affidabilita"]]
+        scen = ""
+        if gm.get("scenari"):
+            scen = ('<table class="u" style="margin-top:10px"><tr><th>Se offrono</th><th style="text-align:right">Ribasso che vince di solito</th></tr>'
+                    + "".join(f'<tr><td>{e(x["quando"])}</td><td style="text-align:right"><b>{virgola(x["med"])}%</b></td></tr>' for x in gm["scenari"]) + '</table>'
+                    '<p class="uff" style="margin-top:6px">Nelle procedure negoziate il ribasso cresce con il numero di imprese che offrono: chi è invitato insieme a pochi altri vince di solito con ribassi molto più bassi.</p>')
+        oepv = ('<p class="uff" style="margin-top:8px"><b>Attenzione:</b> qui vince l’offerta più vantaggiosa: il prezzo vale pochi punti e conta soprattutto l’offerta tecnica. '
+                'Il ribasso delle gare gemelle è un riferimento, non il modo per vincere.</p>') if gm.get("crit") == "oepv" else ""
+        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
+<div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso che ha vinto, a metà, nelle {e(st.get('descr', ''))}. Metà di queste gare è stata vinta tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>
+<p class="uff" style="margin-top:6px">{aff}</p>{scen}{oepv}
+{blocco_concorrenza(co, rq)}
+{pag_resta(st, ac)}
+{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), gare di lavori aggiudicate 2023-2025. Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
+    elif st:
         dove = {"ente": e(a.get("ente") or "questo ente"), "italia": "in Italia"}.get(st["livello"], e(st["dove"] or ""))
         righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(frase(x.get("g") or ""))}</td><td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td>'
                         f'<td style="text-align:right"><b>{virgola(x["r"])}%</b></td><td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>'
