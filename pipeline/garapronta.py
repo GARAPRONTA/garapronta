@@ -1358,13 +1358,17 @@ def documenti_completi(it):
     if not r or r.get("esito") != "ok":
         return False, ""
     if cig not in _TIPI_DOC:
-        tipi = set()
+        tipi, cita_progetto = set(), False
         for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
             try:
-                tipi = {d.get("tipo") for d in json.load(gzip.open(f, "rt"))}
+                dd = json.load(gzip.open(f, "rt"))
+                tipi = {d.get("tipo") for d in dd}
+                regole = " ".join((d.get("testo") or "")[:200000] for d in dd if d.get("tipo") in ("disciplinare", "bando", "lettera_invito"))
+                cita_progetto = bool(re.search(r"progetto\s+(esecutivo|definitivo)\s+e\s+(relativi\s+)?(allegati|elaborati)|"
+                                               r"elaborati\s+(progettuali|del\s+progetto)", regole, re.I))
             except Exception:
                 pass
-        _TIPI_DOC[cig] = tipi
+        _TIPI_DOC[cig] = tipi | ({"_cita_progetto"} if cita_progetto else set())
     mancano = r.get("mancanti") or 0
     if mancano:
         return False, (f"Documenti in verifica: la pagina della gara ne elenca {r.get('elencati')}, ne abbiamo letti "
@@ -1372,6 +1376,9 @@ def documenti_completi(it):
     if not (_TIPI_DOC[cig] & {"disciplinare", "bando", "lettera_invito", "avviso"}):
         return False, ("Documenti in verifica: tra quelli scaricati non ci sono ancora bando o disciplinare. "
                        "Il riassunto compare solo quando li abbiamo letti.")
+    if "_cita_progetto" in _TIPI_DOC[cig] and not (_TIPI_DOC[cig] & {"computo", "capitolato", "relazione", "progetto", "elenco_prezzi"}):
+        return False, ("Documenti in verifica: il disciplinare elenca il progetto esecutivo tra i documenti di gara, ma sul portale "
+                       "non è pubblicato. Il riassunto compare solo quando abbiamo letto anche il progetto.")
     return True, ""
 
 
