@@ -924,12 +924,16 @@ def _gara(cig, url, titolo=""):
 
 UTILI = (".pdf", ".p7m", ".doc", ".docx", ".rtf", ".odt", ".zip", ".7z", ".rar")
 # negli archivi di progetto: niente tavole grafiche (lente da leggere e inutili per il resoconto)
-GRAFICI = re.compile(r"(^|[\W_])(tav|tavola|planimetri|pianta|piante|sezion|prospett|particolar|grafic|render|foto|dwg|layout|schema)", re.I)
+GRAFICI = re.compile(r"(^|[\W_])(planimetri|pianta|piante|sezion|prospett|particolar|grafic|render|foto|dwg|layout|schema|"
+                     r"inquadrament|rilievo|stralci|ortofoto|corografi|profil|carpenteri|armatur)", re.I)
+# "TAV_A12 QUADRO ECONOMICO", "TAV_A15 CSA NORME GENERALI": numerati come tavole ma sono documenti scritti, si leggono
+SCRITTI = re.compile(r"comput|prezz|stima|capitolat|\bcsa\b|relazion|quadro.?econ|\bqte?\b|psc|sicurezza|manutenzion|"
+                     r"cronoprogramm|disciplinar|schema.?di.?contratt|norme|incidenza|manodopera|analisi|verific|validazion", re.I)
 
 
 def _utile(nome):
     b = os.path.basename(nome)
-    return b.lower().endswith(UTILI) and (not GRAFICI.search(b) or re.search(r"comput|prezz|stima|capitolat|relazion", b, re.I))
+    return b.lower().endswith(UTILI) and (not GRAFICI.search(b) or bool(SCRITTI.search(b)))
 
 
 def sbusta_p7m(data):
@@ -948,6 +952,9 @@ def sbusta_p7m(data):
     finally:
         os.unlink(f.name)
     return b""
+
+
+NON_LETTI = []     # file dentro gli archivi non letti (tavole grafiche, formati non testuali): finiscono nel registro
 
 
 def espandi(files, livello=0):
@@ -979,8 +986,10 @@ def espandi(files, livello=0):
                 with zipfile.ZipFile(io.BytesIO(data)) as z:
                     for i in z.infolist()[:200]:
                         lim = MAX_ARCH if i.filename.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE
-                        if not i.is_dir() and i.file_size < lim and _utile(i.filename) and len(interni) < 40:
+                        if not i.is_dir() and i.file_size < lim and _utile(i.filename) and len(interni) < 60:
                             interni.append((i.filename, z.read(i)))
+                        elif not i.is_dir():
+                            NON_LETTI.append(f"{os.path.basename(nome)}/{i.filename}")
             else:
                 with tempfile.TemporaryDirectory() as d:
                     a = os.path.join(d, "a." + arch)
@@ -1341,7 +1350,7 @@ def una(url, cart, cig="", titolo=""):
     scaricati_pagina += sum(1 for c in cloud_pagina if cloud_diretto(c) in presi_url)   # cartelle cloud della pagina
     mancanti = max(0, elencati - scaricati_pagina)
     print(json.dumps({"esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
-                      "scaricati": scaricati_pagina, "mancanti": mancanti}))
+                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:80]}))
 
 
 ACTOR = "nIBsoLkrJU9zeelw0"   # garapronta-fetcher su Apify
