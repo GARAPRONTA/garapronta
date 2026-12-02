@@ -57,7 +57,7 @@ jobs:
               dl = f"https://appalti.comune.pescara.it/PortaleAppalti/do/FrontEnd/FirmaDigitale/downloadDocumentoPubblico.action?id=63039&idprg=PG&pos={pos}&uuid="
               r4 = D._get(dl)
               print("FIRMATO pos", pos, r4[0], r4[1].get("content-type"), r4[1].get("content-disposition"), r4[2][:8], len(r4[2]))
-          for l in ls[:1]:
+          for l in ls:
               r2 = D._get(l)
               print("GET:", l[-60:], r2[0], r2[1].get("content-type"), r2[1].get("content-disposition"), r2[2][:12])
           corpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", t)))

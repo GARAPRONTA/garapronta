@@ -964,6 +964,13 @@ def espandi(files, livello=0):
 def salva_gara(files, cart):
     """Estrae i testi e salva testi.json.gz nella cartella della gara. Restituisce l'elenco dei documenti."""
     os.makedirs(cart, exist_ok=True)
+    # mai perdere documenti già letti: se un nuovo giro ne scarica meno (portale lento, link cambiati) tengo anche i vecchi
+    vecchi, vecchi_c = [], []
+    for nomef, lista in (("testi.json.gz", vecchi), ("computo.json.gz", vecchi_c)):
+        try:
+            lista += json.load(gzip.open(f"{cart}/{nomef}", "rt"))
+        except Exception:
+            pass
     docs = []
     files = espandi(files)
     for nome, data in files:
@@ -977,6 +984,8 @@ def salva_gara(files, cart):
     # computo metrico ed elenco prezzi: testo intero a parte (servono all'analisi del margine)
     comp = [{"nome": x["nome"], "tipo": x["tipo"], "testo": x["testo"][:3_000_000]} for x in docs
             if x["tipo"] in ("computo", "elenco_prezzi") or re.search(r"manodopera|quadro.?econ", x["nome"], re.I)]
+    nomi_c = {os.path.basename(x["nome"]) for x in comp}
+    comp += [x for x in vecchi_c if os.path.basename(x["nome"]) not in nomi_c]
     if comp:
         with gzip.open(f"{cart}/computo.json.gz", "wt", encoding="utf-8") as f:
             json.dump(comp, f, ensure_ascii=False)
@@ -1004,9 +1013,13 @@ def salva_gara(files, cart):
     out = []
     for i, x in enumerate(docs):
         out.append({**x, "testo": x.pop("testo")[:quota[i]]})
+    nomi = {os.path.basename(x["nome"]) for x in out}
+    tenuti = [x for x in vecchi if os.path.basename(x["nome"]) not in nomi]
+    if tenuti:
+        print(f"[salva] tengo {len(tenuti)} documenti già letti che questo giro non ha riscaricato", file=sys.stderr)
     with gzip.open(f"{cart}/testi.json.gz", "wt", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False)
-    return docs
+        json.dump(out + tenuti, f, ensure_ascii=False)
+    return docs + tenuti
 
 
 CONDIVISI = re.compile(r"https?://[^\s\"'<>]+/files/public/link/(?:access|download)/[A-Za-z0-9]{12,}|https?://[^\s\"'<>]*?(?:/index\.php)?/s/[A-Za-z0-9]{8,}|https?://(?:www\.)?dropbox\.com/[^\s\"'<>]+|"
