@@ -168,14 +168,6 @@
   "file": 3
  },
  {
-  "cig": "BDAB011501",
-  "url": "https://trasparenza.comune.rosignano.livorno.it/archivio105_procedure-dal-01012024_0_230934_566_1.html",
-  "piattaforma": "Traspare",
-  "esito": "ok",
-  "metodo": "server-IT/browser",
-  "file": 6
- },
- {
   "cig": "BDAB42A6AA",
   "url": "https://www.comune.forgarianelfriuli.ud.it/it/amministrazione-trasparente-30910/bandi-di-gara-e-contratti-30987",
   "piattaforma": "Traspare",
@@ -190,22 +182,6 @@
   "esito": "ok",
   "metodo": "diretto",
   "file": 2
- },
- {
-  "cig": "BDAC9769CB",
-  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=7793015b-39c2-4c25-95d8-6e782d77b39b",
-  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
-  "esito": "ok",
-  "metodo": "server-IT/ponte/diretto",
-  "file": 8
- },
- {
-  "cig": "BDAC9E98B2",
-  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=611a252d-dabc-4b35-bbc4-9a63f099cf31",
-  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
-  "esito": "ok",
-  "metodo": "server-IT/ponte/diretto",
-  "file": 8
  },
  {
   "cig": "BDADE12BAF",
@@ -252,6 +228,30 @@
   "url": "https://cittadisusa.traspare.com/announcements/873",
   "piattaforma": "Traspare",
   "esito": "bloccata (HTTP 403)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
+  "cig": "BDAC9769CB",
+  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=7793015b-39c2-4c25-95d8-6e782d77b39b",
+  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
+  "cig": "BDAB011501",
+  "url": "https://trasparenza.comune.rosignano.livorno.it/archivio105_procedure-dal-01012024_0_230934_566_1.html",
+  "piattaforma": "Traspare",
+  "esito": "ok",
+  "metodo": "server-IT/browser",
+  "file": 6
+ },
+ {
+  "cig": "BDAC9E98B2",
+  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=611a252d-dabc-4b35-bbc4-9a63f099cf31",
+  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
+  "esito": "sito non raggiungibile ora (riprovo)",
   "metodo": "diretto",
   "file": 0
  }

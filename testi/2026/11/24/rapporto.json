@@ -48,14 +48,6 @@
   "file": 4
  },
  {
-  "cig": "BDECF2E9FF",
-  "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G12005",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "esito": "ok",
-  "metodo": "server-IT/diretto",
-  "file": 2
- },
- {
   "cig": "BDE546FEE9",
   "url": "https://www.comune.padova.it/node/105079",
   "piattaforma": "www.comune.padova.it",
@@ -118,14 +110,6 @@
   "esito": "ok",
   "metodo": "diretto",
   "file": 7
- },
- {
-  "cig": "BDEC4F38BB",
-  "url": "https://appalti-bonificachiana.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00748",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 8
  },
  {
   "cig": "BDEEEBB35B",
@@ -288,22 +272,6 @@
   "lotto_di": "BDEDA54D30"
  },
  {
-  "cig": "BDEE968E8F",
-  "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00494",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0
- },
- {
-  "cig": "BDEC190D41",
-  "url": "https://uc.casentino.toscana.it/trasparenza",
-  "piattaforma": "Traspare",
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0
- },
- {
   "cig": "BDCA1D9D35",
   "url": "https://drive.google.com/drive/folders/19f_wNY_wZvfTR-C8i-iJ1aFXm0uCKhy2?usp=drive_link",
   "piattaforma": "drive.google.com",
@@ -320,27 +288,11 @@
   "file": 0
  },
  {
-  "cig": "BDECEB0207",
-  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
-  "piattaforma": "acquisti.stradeanas.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0
- },
- {
   "cig": "BDEFBAC155",
   "url": "https://orzinuovi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/8503375",
   "piattaforma": "Traspare",
   "esito": "nessun file trovato",
   "metodo": "browser",
-  "file": 0
- },
- {
-  "cig": "BDEC8F89E3",
-  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
-  "piattaforma": "acquisti.stradeanas.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
   "file": 0
  },
  {
@@ -368,8 +320,32 @@
   "file": 0
  },
  {
-  "cig": "BDEF8C18E1",
-  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
+  "cig": "BDEE968E8F",
+  "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00494",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0
+ },
+ {
+  "cig": "BDEC190D41",
+  "url": "https://uc.casentino.toscana.it/trasparenza",
+  "piattaforma": "Traspare",
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0
+ },
+ {
+  "cig": "BDECF2E9FF",
+  "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G12005",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
+  "cig": "BDECEB0207",
+  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
   "piattaforma": "acquisti.stradeanas.it",
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
@@ -384,10 +360,34 @@
   "file": 0
  },
  {
+  "cig": "BDEC8F89E3",
+  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
+  "piattaforma": "acquisti.stradeanas.it",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
+  "cig": "BDEC4F38BB",
+  "url": "https://appalti-bonificachiana.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00748",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "ok",
+  "metodo": "diretto+pagina",
+  "file": 20
+ },
+ {
   "cig": "BDED97A94B",
   "url": "https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700",
   "piattaforma": "provincia-rieti.acquistitelematici.it",
   "esito": "bloccata (HTTP 404)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
+  "cig": "BDEF8C18E1",
+  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
+  "piattaforma": "acquisti.stradeanas.it",
+  "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0
  },

@@ -8,14 +8,6 @@
   "file": 9
  },
  {
-  "cig": "BDF61DE6E4",
-  "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00495",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 8
- },
- {
   "cig": "BDF080A5FE",
   "url": "https://appalti.ragusa.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=2998",
   "piattaforma": "appalti.ragusa.lavoripubblici.sicilia.it",
@@ -126,14 +118,6 @@
   "esito": "ok",
   "metodo": "server-IT/api-start",
   "file": 6
- },
- {
-  "cig": "BDF55DEFC9",
-  "url": "https://start.toscana.it/tendering/tenders/049164-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "esito": "ok",
-  "metodo": "server-IT/api-start",
-  "file": 8
  },
  {
   "cig": "BDF4826D98",
@@ -286,5 +270,21 @@
   "esito": "ok",
   "metodo": "server-IT/diretto",
   "file": 9
+ },
+ {
+  "cig": "BDF61DE6E4",
+  "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00495",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "bloccata (HTTP 403)",
+  "metodo": "diretto",
+  "file": 0
+ },
+ {
+  "cig": "BDF55DEFC9",
+  "url": "https://start.toscana.it/tendering/tenders/049164-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "esito": "bloccata (START non raggiungibile: URLError)",
+  "metodo": "api-start",
+  "file": 0
  }
 ]

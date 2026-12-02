@@ -1,13 +1,5 @@
 [
  {
-  "cig": "BDB1E542AA",
-  "url": "https://start.toscana.it/tendering/tenders/045399-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "esito": "ok",
-  "metodo": "server-IT/api-start",
-  "file": 15
- },
- {
   "cig": "BDBCAFCDA5",
   "url": "https://direzioneregionalemuseipiemonte.acquistitelematici.it/tender/230",
   "piattaforma": "direzioneregionalemuseipiemonte.acquistitelematici.it",
@@ -46,14 +38,6 @@
   "esito": "ok",
   "metodo": "diretto",
   "file": 3
- },
- {
-  "cig": "BDBD178787",
-  "url": "https://appalti-cmmontilattari.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00144",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 11
  },
  {
   "cig": "BDBE436EF4",
@@ -142,6 +126,22 @@
   "esito": "ok",
   "metodo": "diretto",
   "file": 5
+ },
+ {
+  "cig": "BDB1E542AA",
+  "url": "https://start.toscana.it/tendering/tenders/045399-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "esito": "bloccata (START non raggiungibile: URLError)",
+  "metodo": "api-start",
+  "file": 0
+ },
+ {
+  "cig": "BDBD178787",
+  "url": "https://appalti-cmmontilattari.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00144",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 11
  },
  {
   "cig": "BDBDC375BA",
