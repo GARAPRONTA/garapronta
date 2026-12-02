@@ -18,6 +18,8 @@ PRINCIPALI = ("disciplinare", "bando", "lettera_invito", "avviso", "capitolato",
 
 
 def aperta(a, it, giorno):
+    if g.chiusa_sul_portale(it):      # annullata, revocata, aggiudicata... sul portale: non si propone più al cliente
+        return False
     s = g.scad_di(it, a)
     if not s:                       # scadenza non scritta nell'avviso: la teniamo se pubblicato da poco
         return giorno >= (ORA - timedelta(days=45)).strftime("%Y/%m/%d")

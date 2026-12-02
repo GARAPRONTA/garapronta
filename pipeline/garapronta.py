@@ -1357,6 +1357,20 @@ def esito_documenti(it):
 _TIPI_DOC = {}
 
 
+CHIUSA = re.compile(r"annullat|revocat|conclus|aggiudicat|desert|sospes|chius|scadut", re.I)
+
+
+def stato_portale(it):
+    """Stato della gara come lo scrive ADESSO il portale ("In corso", "Conclusa - Annullata/revocata ...")."""
+    esito_documenti(it)
+    return (_RAPPORTI.get(it.get("cig") or "") or {}).get("stato_portale")
+
+
+def chiusa_sul_portale(it):
+    s = stato_portale(it) or ""
+    return bool(s and CHIUSA.search(s) and not re.search(r"in corso|aperta|in pubblicazione", s, re.I))
+
+
 def scad_di(it, a):
     """Scadenza dell'offerta: quella letta ORA sul portale della gara (tiene conto delle rettifiche/proroghe),
     altrimenti quella dei dati ANAC."""

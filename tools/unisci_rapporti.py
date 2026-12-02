@@ -22,7 +22,9 @@ def unisci(remoto, locale):
             ordine.append(c)
             per[c] = r
         elif _bonta(r) >= _bonta(per[c]):
-            per[c] = r
+            per[c] = {**per[c], **r}     # i dati che la riga nuova non ha (es. scritta da una versione vecchia) restano
+        else:
+            per[c] = {**r, **per[c]}
     return [per[c] for c in ordine]
 
 

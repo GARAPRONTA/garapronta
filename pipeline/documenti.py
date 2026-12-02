@@ -809,6 +809,7 @@ def digitalpa_pubblicazioni(url):
     return files
 
 
+STATO_PORTALE = [None]     # "In corso", "Conclusa - Annullata/revocata ...", "Aggiudicata"... come lo scrive la pagina della gara
 MESI = {m: i + 1 for i, m in enumerate(["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
                                         "settembre", "ottobre", "novembre", "dicembre"])}
 
@@ -821,6 +822,8 @@ def scadenza_portale(url):
     if st != 200 or "html" not in hd.get("content-type", ""):
         return None
     t = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", body.decode("utf-8", "ignore"))))
+    st_m = re.search(r"\bStato\s*:\s*([^:]{3,90}?)(?=\s+(?:Riferimento|Centro di costo|Data|Lotti|Termine|Importo|CIG|Tipologia)\b|$)", t)
+    STATO_PORTALE[0] = st_m.group(1).strip() if st_m else None
     m = re.search(r"(?:Data (?:di )?scadenza|Termine (?:ultimo )?(?:di |per la )?presentazione (?:delle )?offert[ae])\s*:\s*"
                   r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})(?:\s*(?:entro le|ore|alle ore|-)?\s*(\d{1,2})[:.](\d{2}))?", t, re.I)
     if m:
@@ -1383,7 +1386,7 @@ def una(url, cart, cig="", titolo=""):
         scad_p = scadenza_portale(url) if url.startswith("http") else None
     except Exception:
         scad_p = None
-    print(json.dumps({"scadenza_portale": scad_p, "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
+    print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
                       "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:80]}))
 
 
