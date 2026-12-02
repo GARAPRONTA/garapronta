@@ -43,8 +43,8 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <input id="sem-in" placeholder="es. OG3-III, OS21-I" style="font:inherit;padding:8px 12px;border:1px solid #d2d2d7;border-radius:10px;width:220px;margin:6px 6px 0 0">
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
 <table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OS 21</b> · prevalente</td><td style="text-align:right">1.363.550 €</td><td style="text-align:right">III-BIS</td></tr></table>
-<p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
-
+<p class="uff" style="margin-top:8px;font-size:12px">Categorie dalla tabella delle lavorazioni del disciplinare. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
+<table style="margin-top:10px"><tr><th>Sopralluogo</th><td><b style='color:#c2410c'>obbligatorio</b></td></tr></table>
 <script>
 (function(){
 var D={"tot": 1363550.2, "cats": [{"c": "OS21", "imp": 1363550.2, "r": "prevalente"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
@@ -79,7 +79,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261217T100000"}],T="GA
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDD6647689.ics";a.click();}
 </script>
-<h2>Il cantiere</h2><p class="uff">Durata dei lavori, penale e anticipazione non risultano nei documenti scaricati: chiedile alla stazione appaltante prima di fare l'offerta.</p>
+<h2>Il cantiere</h2><table><tr><th>Anticipazione</th><td>20% del contratto · circa 272.710 € all'avvio dei lavori</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">27,17%</div><p class="uff">Ribasso mediano di 8 gare OS21 tra 1 e 5,4 milioni in Lazio (2023-2025). Metà delle gare tra <b>20,28%</b> e <b>31,31%</b> · 8 gare · in media 32 offerte.</p>
