@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 02/12/2026 16:18 · 24 giorni · 710 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 02/12/2026 23:26 · 25 giorni · 737 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 467 su 710 (66%)**
+- **Lette con i documenti: 485 su 737 (66%)**
 - Sulle gare con documenti pubblici (escluse 32 a inviti): **69%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 467 |
-| nessun file trovato | 106 |
-| bloccata | 85 |
+| ok | 485 |
+| nessun file trovato | 108 |
+| bloccata | 89 |
 | documenti riservati agli invitati | 32 |
-| sito non raggiungibile ora | 12 |
+| sito non raggiungibile ora | 15 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
 | link senza file | 2 |
@@ -23,34 +23,34 @@ Ultimo aggiornamento: 02/12/2026 16:18 · 24 giorni · 710 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 74 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 59 |
-| da sistemare (lettore o sito) | 55 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 78 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 60 |
+| da sistemare (lettore o sito) | 56 |
 | gara a inviti (documenti solo agli invitati) | 32 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 14 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 17 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 39 | 68 | bloccata 32, nessun file trovato 28, sito non raggiungibile ora 5, documenti riservati agli invitati 2, troppo lenta 1 |
-| TuttoGare | 62 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
+| Traspare | 40 | 74 | bloccata 35, nessun file trovato 29, sito non raggiungibile ora 7, documenti riservati agli invitati 2, troppo lenta 1 |
+| TuttoGare | 64 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
-| www.acquistinretepa.it | 2 | 16 | nessun file trovato 16 |
-| Maggioli PortaleAppalti | 118 | 10 | sito non raggiungibile ora 4, sito con certificato non valido 2, file senza testo 2, nessun file trovato 2 |
-| www.sintel.regione.lombardia.it | 6 | 9 | nessun file trovato 9 |
+| www.acquistinretepa.it | 2 | 17 | nessun file trovato 15, bloccata 2 |
+| Maggioli PortaleAppalti | 124 | 10 | sito non raggiungibile ora 4, sito con certificato non valido 2, file senza testo 2, nessun file trovato 2 |
+| www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
 | app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
-| piattaforma.asmecomm.it | 27 | 4 | documenti riservati agli invitati 4 |
+| piattaforma.asmecomm.it | 28 | 4 | documenti riservati agli invitati 4 |
 | eappalti.regione.fvg.it | 0 | 4 | bloccata 3, nessun file trovato 1 |
 | www.fvgstrade.it | 0 | 4 | nessun file trovato 4 |
-| start.toscana.it | 27 | 3 | bloccata 3 |
 | acquisti.gruppocap.it | 0 | 3 | bloccata 3 |
 | www.portalegare.societagiubileo2025.it | 0 | 3 | bloccata 3 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 1 | 3 | documenti riservati agli invitati 3 |
 | www.ariaspa.it | 2 | 3 | nessun file trovato 3 |
 | www.empulia.it | 0 | 3 | nessun file trovato 3 |
+| start.toscana.it | 28 | 2 | bloccata 2 |
 | sardegnacat.regione.sardegna.it | 43 | 2 | bloccata 1, nessun file trovato 1 |
 | www.comune.verona.it | 1 | 2 | nessun file trovato 2 |
 | comune.rho.mi.it | 1 | 2 | nessun file trovato 2 |
@@ -58,17 +58,27 @@ Ultimo aggiornamento: 02/12/2026 16:18 · 24 giorni · 710 gare di lavori (bandi
 | vigevano.e-pal.it | 0 | 2 | nessun file trovato 2 |
 | www.muzza.it | 0 | 2 | link senza file 2 |
 | autobrennero.acquistitelematici.it | 1 | 2 | bloccata 2 |
+| sac3.halleysac.it | 0 | 2 | sito non raggiungibile ora 2 |
 | www.comune.monte-marenzo.lc.it | 0 | 2 | nessun file trovato 2 |
 | acquistisacbo.tlk.app.jaggaer.com | 0 | 1 | bloccata 1 |
 | adespa.acquistitelematici.it | 0 | 1 | nessun file trovato 1 |
 | cuctorredelgreco.acquistitelematici.it | 1 | 1 | nessun file trovato 1 |
-| intercenter.regione.emilia-romagna.it | 24 | 1 | nessun file trovato 1 |
-| gransassolagapark.acquistitelematici.it | 0 | 1 | bloccata 1 |
+| intercenter.regione.emilia-romagna.it | 25 | 1 | nessun file trovato 1 |
 
 ## Ultime gare perse (più recenti prima)
 
 | Giorno | CIG | Piattaforma | Esito | Link |
 |---|---|---|---|---|
+| 2026/12/02 | BE1462E1BB | Traspare | nessun file trovato | https://www.comune.dongo.co.it/amministrazione/trasparenza/bandi_di_gara/scheda_bando_nuov |
+| 2026/12/02 | BE13F7A9A2 | www.acquistinretepa.it | bloccata (HTTP 500) | https://www.acquistinretepa.it/bandi/aperta/gara-asp/d2bc3f03ceb1f8b2 |
+| 2026/12/02 | BE11CE3E40 | sac3.halleysac.it | sito non raggiungibile ora (riprovo) | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
+| 2026/12/02 | BE10C1829E | Traspare | bloccata (HTTP 403) | https://montedoro.traspare.com/announcements/31423 |
+| 2026/12/02 | BE1077C4D9 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/fwep/searchAuctionMarkets.do |
+| 2026/12/02 | BE0EA8D466 | Traspare | bloccata (HTTP 403) | https://montedoro.traspare.com/announcements/31412 |
+| 2026/12/02 | BE0E793F90 | Traspare | bloccata (HTTP 403) | https://montedoro.traspare.com/announcements/31409 |
+| 2026/12/02 | BE0DB916D4 | cloud.urbi.it | nessun file trovato | https://cloud.urbi.it/urbi/progs/urp/ur1UR038.sto?DB_NAME=l200130&headerAT=S&NodoSel=173 |
+| 2026/12/02 | BE086749F9 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_3f595ff1-10ca-47a7-1 |
+| 2026/12/02 | BE08638876 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_0fd3f7ee-8503-4849-8 |
 | 2026/12/01 | BE0D446223 | Traspare | nessun file trovato | https://voghera.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_ |
 | 2026/12/01 | BE0C85683D | www.comune.monte-marenzo.lc.it | nessun file trovato | https://www.comune.monte-marenzo.lc.it |
 | 2026/12/01 | BE0BE91859 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8265 |
@@ -139,13 +149,3 @@ Ultimo aggiornamento: 02/12/2026 16:18 · 24 giorni · 710 gare di lavori (bandi
 | 2026/11/24 | BDEC8F9AB6 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC8F89E3 | acquisti.stradeanas.it | bloccata (HTTP 500) | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306 |
 | 2026/11/24 | BDEC190D41 | Traspare | nessun file trovato | https://uc.casentino.toscana.it/trasparenza |
-| 2026/11/24 | BDEBA87F05 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/ |
-| 2026/11/24 | BDEA7A59E2 | TuttoGare | nessun file trovato | https://comunetiriolo.tuttogare.it/gare/dettaglio.php?codice=25 |
-| 2026/11/24 | BDEA12F4F7 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125392 |
-| 2026/11/24 | BDCA1D9D35 | drive.google.com | troppo lenta | https://drive.google.com/drive/folders/19f_wNY_wZvfTR-C8i-iJ1aFXm0uCKhy2?usp=drive_link |
-| 2026/11/23 | BDE7F9498A | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=212 |
-| 2026/11/23 | BDE74F883A | vigevano.e-pal.it | nessun file trovato | https://vigevano.e-pal.it/L190/?idSezione=&activePage=&search= |
-| 2026/11/23 | BDE68A9FEE | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
-| 2026/11/23 | BDE3CAB240 | www.empulia.it | nessun file trovato | http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx |
-| 2026/11/23 | BDE3CAA16D | www.empulia.it | nessun file trovato | http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx |
-| 2026/11/23 | BDE096A674 | Traspare | sito non raggiungibile ora (riprovo) | https://trasparenza.provincia.re.it/L190/?idSezione=266431&id=&justGrid=1&logo=1&ricerca=2 |
