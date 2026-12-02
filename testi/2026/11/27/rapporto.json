@@ -270,43 +270,53 @@
   "non_letti": []
  },
  {
+  "cig": "BE0286180E",
+  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=126138",
+  "piattaforma": "piattaforma.asmecomm.it",
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 8
+ },
+ {
   "cig": "BE00F3E9B9",
   "url": "https://smlc.traspare.com/announcements/1663",
   "piattaforma": "Traspare",
   "scadenza_portale": null,
+  "stato_portale": null,
   "esito": "bloccata (HTTP 403)",
   "metodo": "diretto",
   "file": 0,
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
-  "non_letti": [],
-  "stato_portale": null
+  "non_letti": []
  },
  {
   "cig": "BDFF2C175A",
   "url": "https://comune-mugnano-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00036",
   "piattaforma": "Maggioli PortaleAppalti",
+  "scadenza_portale": "2026-12-30T12:00:00+01:00",
+  "stato_portale": "In corso",
   "esito": "ok",
   "metodo": "diretto+cloud+cloud+pagina",
   "file": 21,
   "elencati": 11,
   "scaricati": 11,
   "mancanti": 0,
-  "scadenza_portale": "2026-12-30T12:00:00+01:00",
   "non_letti": []
  },
  {
   "cig": "BDFCAFB4E7",
   "url": "https://cuc-comunitamontanativoli.org/PortaleAppalti/it/procedure/codice/G00267",
   "piattaforma": "Maggioli PortaleAppalti",
+  "scadenza_portale": "2026-12-17T12:00:00+01:00",
+  "stato_portale": "In corso",
   "esito": "ok",
   "metodo": "diretto+pagina",
   "file": 30,
   "elencati": 22,
   "scaricati": 22,
   "mancanti": 0,
-  "scadenza_portale": "2026-12-17T12:00:00+01:00",
   "non_letti": []
  },
  {
@@ -314,6 +324,7 @@
   "url": "https://sestofiorentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/5777083",
   "piattaforma": "Traspare",
   "scadenza_portale": null,
+  "stato_portale": null,
   "esito": "ok",
   "metodo": "diretto",
   "file": 5,
@@ -332,10 +343,10 @@
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
-  "lotto_di": "BDFA961A4D",
   "scadenza_portale": null,
   "stato_portale": null,
-  "non_letti": []
+  "non_letti": [],
+  "lotto_di": "BDFA961A4D"
  },
  {
   "cig": "BDFA963BF3",
@@ -347,17 +358,9 @@
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
-  "lotto_di": "BDFA961A4D",
   "scadenza_portale": null,
   "stato_portale": null,
-  "non_letti": []
- },
- {
-  "cig": "BE0286180E",
-  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=126138",
-  "piattaforma": "piattaforma.asmecomm.it",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 8
+  "non_letti": [],
+  "lotto_di": "BDFA961A4D"
  }
 ]
