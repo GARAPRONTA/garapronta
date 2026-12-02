@@ -1206,6 +1206,7 @@ def una(url, cart, cig="", titolo=""):
     except Exception as e:
         esito, metodo, files = f"errore {type(e).__name__}", "diretto", []
     files = senza_doppi(files)
+    scaricati_pagina = len(files)
     # progetto su cloud esterno (link dentro un PDF di gara)
     # le pagine generiche dell'ente le seguo solo se il computo non c'è già (costano tempo)
     esterni, presi = link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files)), 0
@@ -1255,7 +1256,12 @@ def una(url, cart, cig="", titolo=""):
             esito = "file senza testo (scansioni?)"
         elif esterni and not presi and not os.environ.get("SERVER_IT"):
             esito = "progetto su cloud da scaricare dall'Italia"   # lo riprova il server italiano (se anche lì non scende, i documenti di gara restano buoni)
-    print(json.dumps({"esito": esito, "metodo": metodo, "file": nf}))
+    # CONTROLLO CERTOSINO: i documenti elencati sulla pagina della gara devono essere stati scaricati tutti.
+    # Se ne manca anche uno, la gara non è "completa": la mail non deve dare per certo quello che c'è nei documenti.
+    elencati = len(lettori.ELENCATI)
+    mancanti = max(0, min(elencati, 30) - scaricati_pagina)
+    print(json.dumps({"esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
+                      "scaricati": scaricati_pagina, "mancanti": mancanti}))
 
 
 ACTOR = "nIBsoLkrJU9zeelw0"   # garapronta-fetcher su Apify
@@ -1400,7 +1406,8 @@ def main():
     base = f"testi/{d:%Y/%m/%d}"
     gia_ok = set()
     if not solo and os.path.exists(f"{base}/rapporto.json"):   # giro del mattino dopo quello serale: solo le gare nuove o fallite
-        gia_ok = {r["cig"] for r in json.load(open(f"{base}/rapporto.json")) if r.get("esito") == "ok"}
+        gia_ok = {r["cig"] for r in json.load(open(f"{base}/rapporto.json"))
+                  if r.get("esito") == "ok" and not r.get("mancanti")}     # se mancava qualche documento, si riprova
         righe = [r for r in righe if r[0] not in gia_ok]
         print(f"   {len(gia_ok)} gare già lette nel giro precedente", flush=True)
     if os.environ.get("SOLO_URL"):      # prove mirate: solo le gare il cui link corrisponde (es. traspare|acquistinretepa)

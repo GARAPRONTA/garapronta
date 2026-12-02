@@ -995,7 +995,7 @@ def scheda(a, it, soa, tipo):
         st = storico(a, it)
         rib = blocco_storico(st) if st else barra_ribasso(next((RIBASSO[c] for c in it["cat"] if c in RIBASSO), RIBASSO_TUTTI))
         rib += blocco_resta(resta(st, ac))
-    res = RESOCONTI.get(it.get("cig") or "")
+    res, avviso_doc = resoconto_certo(it)
     ufficiale = pulito(a["titolo"] or it["descr"] or "Lavori")
     if len(ufficiale) < 20 and (it.get("descr") or "").strip():   # titoli tipo "Lotto 1": meglio la descrizione
         ufficiale = pulito(it["descr"])
@@ -1006,7 +1006,8 @@ def scheda(a, it, soa, tipo):
     t = breve_tit or ufficiale
     titolo = html.escape(t if len(t) <= 120 else t[:115].rsplit(" ", 1)[0] + "…")
     oggetto = ""
-    cosa = ""
+    cosa = (f'<div style="font-size:13px;color:#c2410c;line-height:1.5;margin:0 0 10px">⏳ {html.escape(avviso_doc)}</div>'
+            if avviso_doc else "")
     if res and res.get("lavori"):
         cosa = (f'<div style="font-size:14px;color:{INK};line-height:1.5;margin:0 0 10px">'
                 f'<b style="color:{BLU}">Cosa si fa ·</b> {html.escape(res["lavori"])}</div>')
@@ -1342,6 +1343,45 @@ def esito_documenti(it):
     return (_RAPPORTI.get(it.get("cig") or "") or {}).get("esito", "")
 
 
+_TIPI_DOC = {}
+
+
+def documenti_completi(it):
+    """CONTROLLO CERTOSINO prima di dire qualcosa al cliente: la gara è "letta tutta" solo se
+    1) lo scaricamento è riuscito, 2) tutti i documenti elencati sulla pagina della gara sono stati scaricati,
+    3) tra i documenti ci sono quelli che regolano la gara (bando, disciplinare, lettera d'invito o avviso).
+    Restituisce (True, "") oppure (False, spiegazione per il cliente)."""
+    import glob
+    cig = it.get("cig") or ""
+    esito_documenti(it)
+    r = _RAPPORTI.get(cig) or {}
+    if not r or r.get("esito") != "ok":
+        return False, ""
+    if cig not in _TIPI_DOC:
+        tipi = set()
+        for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
+            try:
+                tipi = {d.get("tipo") for d in json.load(gzip.open(f, "rt"))}
+            except Exception:
+                pass
+        _TIPI_DOC[cig] = tipi
+    mancano = r.get("mancanti") or 0
+    if mancano:
+        return False, (f"Documenti in verifica: la pagina della gara ne elenca {r.get('elencati')}, ne abbiamo letti "
+                       f"{r.get('scaricati')}. Il riassunto compare solo quando li abbiamo letti tutti.")
+    if not (_TIPI_DOC[cig] & {"disciplinare", "bando", "lettera_invito", "avviso"}):
+        return False, ("Documenti in verifica: tra quelli scaricati non ci sono ancora bando o disciplinare. "
+                       "Il riassunto compare solo quando li abbiamo letti.")
+    return True, ""
+
+
+def resoconto_certo(it):
+    """Il resoconto si mostra solo se è stato scritto su TUTTI i documenti della gara."""
+    res = RESOCONTI.get(it.get("cig") or "") or {}
+    ok, avviso = documenti_completi(it)
+    return (res if ok else {}), avviso
+
+
 _REQ = {}
 
 
@@ -1641,7 +1681,7 @@ def scrivi_csv_computo(cig, ac, anno):
 
 def pagina_gara(a, it, tipo):
     """Scheda web completa della gara (si apre da 'Leggi tutto' nell'email)."""
-    res = RESOCONTI.get(it.get("cig") or "") or {}
+    res, avviso_doc = resoconto_certo(it)
     ufficiale = pulito(a.get("titolo") or it.get("descr") or "Lavori")
     descr = pulito(it.get("descr") or "")
     titolo = res.get("titolo") or ufficiale
@@ -1907,6 +1947,7 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 <h1>{e(titolo)}</h1>{badge_arrivo(it, False)}
 <div class="imp">{euro(it.get("valore"))}</div>
 <span class="pill b">{"Indagine di mercato · candidati per essere invitato" if tipo == "indagine" else "Gara aperta"}</span><span class="pill">{e(" · ".join(it.get("cat") or []) or "categoria n.d.")}</span><span class="pill">Scadenza {e(scad)}</span>
+{f'<p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ {e(avviso_doc)}</p>' if avviso_doc else ""}
 {f'<h2>Cosa si fa</h2><p>{e(res["lavori"])}</p>' if res.get("lavori") else ""}
 {blocco_lav}
 <h2>Oggetto ufficiale</h2><p class="uff">{e(ufficiale)}</p>

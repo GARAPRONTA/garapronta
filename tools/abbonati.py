@@ -55,12 +55,12 @@ def profili():
 
 def stato(cig, giorno):
     """Cosa abbiamo per questa gara: esito documenti, tipi di documento, computo, resoconto, scheda."""
-    esito, tipi = "mai provati", set()
+    esito, tipi, mancanti, elencati = "mai provati", set(), 0, None
     rp = f"testi/{giorno}/rapporto.json"
     if os.path.exists(rp):
         for r in json.load(open(rp)):
             if r["cig"] == cig:
-                esito = r["esito"]
+                esito, mancanti, elencati = r["esito"], r.get("mancanti") or 0, r.get("elencati")
     for f in glob.glob(f"testi/*/*/*/{cig}/testi.json.gz") + glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"):
         try:
             tipi |= {d.get("tipo") for d in json.load(gzip.open(f, "rt")) if (d.get("testo") or "").strip()}
@@ -74,9 +74,10 @@ def stato(cig, giorno):
             reso = cig in json.load(open(rf))
         except Exception:
             pass
-    parziale = esito == "ok" and not (tipi & {"disciplinare", "bando", "lettera_invito", "avviso", "capitolato"})
+    # parziale = mancano documenti che la pagina della gara elenca, o mancano bando/disciplinare: si riprova e la mail non li dà per certi
+    parziale = esito == "ok" and (bool(mancanti) or not (tipi & {"disciplinare", "bando", "lettera_invito", "avviso"}))
     return {"documenti": esito, "tipi": sorted(t for t in tipi if t), "computo": computo, "cosa_si_fa": reso,
-            "scheda": os.path.exists(f"g/{cig}.html"), "parziale": parziale}
+            "scheda": os.path.exists(f"g/{cig}.html"), "parziale": parziale, "mancanti": mancanti, "elencati": elencati}
 
 
 def gare():

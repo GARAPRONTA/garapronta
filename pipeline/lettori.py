@@ -106,7 +106,13 @@ def link_file(html, base):
         if u not in visti and urlparse(u).scheme in ("http", "https"):
             visti.add(u)
             out.append(u)
+    # controllo certosino: quanti documenti elenca la pagina di gara (il massimo visto in questo processo)
+    if len(out) > len(ELENCATI):
+        ELENCATI[:] = out
     return out[:30]
+
+
+ELENCATI = []     # link ai documenti trovati sulla pagina della gara: servono a verificare di averli scaricati tutti
 
 
 # ---------------------------------------------------------------- START Toscana (API pubblica)
