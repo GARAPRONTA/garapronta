@@ -96,6 +96,12 @@ def link_file(html, base):
     out, visti = [], set()
     for t in trovati:
         u = re.sub(r";jsessionid=[^?]+", "", urljoin(base, t.strip()))
+        # Maggioli PortaleAppalti, documenti firmati (.p7m: bando, disciplinare, progetto): il link passa dalla cornice
+        # della pagina (ppgare_detail.wp?actionPath=...) che restituisce una pagina, non il file. Uso l'indirizzo diretto.
+        m = re.search(r"actionPath=(/ExtStr2)?/do/FrontEnd/DocDig/downloadDocumentoPubblico\.action.*?[?&]id=(\d+)", u)
+        if m:
+            radice = u.split("/it/ppgare_detail.wp")[0].split("/ppgare_detail.wp")[0]
+            u = f"{radice}/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?id={m.group(2)}"
         if u not in visti and urlparse(u).scheme in ("http", "https"):
             visti.add(u)
             out.append(u)

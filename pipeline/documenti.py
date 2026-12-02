@@ -880,6 +880,24 @@ def _utile(nome):
     return b.lower().endswith(UTILI) and (not GRAFICI.search(b) or re.search(r"comput|prezz|stima|capitolat|relazion", b, re.I))
 
 
+def sbusta_p7m(data):
+    """Contenuto di un file firmato digitalmente (CAdES .p7m), o b"" se non si apre."""
+    with tempfile.NamedTemporaryFile(delete=False) as f:
+        f.write(data)
+    try:
+        for forma in ("DER", "PEM"):
+            for cmd in ("cms", "smime"):
+                r = subprocess.run(["openssl", cmd, "-verify", "-noverify", "-inform", forma, "-in", f.name],
+                                   capture_output=True, timeout=120)
+                if r.stdout:
+                    return r.stdout
+    except Exception:
+        pass
+    finally:
+        os.unlink(f.name)
+    return b""
+
+
 def espandi(files, livello=0):
     """Apre gli archivi (zip, 7z, rar) e restituisce i singoli documenti, con il nome 'archivio/percorso/file'.
     Così computo metrico, elenco prezzi e stima manodopera dentro lo ZIP del progetto vengono riconosciuti."""
@@ -887,6 +905,13 @@ def espandi(files, livello=0):
     for nome, data in files:
         n = nome.lower()
         arch = None
+        # archivio firmato digitalmente (progetto.zip.p7m, elaborati.rar.p7m): tolgo la busta della firma e apro l'archivio
+        if (n.endswith(".p7m") or data[:2] == b"\x30\x80") and re.search(r"\.(zip|rar|7z)\.p7m$", n) or (
+                n.endswith(".p7m") and len(data) > 3_000_000):
+            interno = sbusta_p7m(data)
+            if interno[:2] == b"PK" or interno[:4] == b"Rar!" or interno[:6] == b"7z\xbc\xaf\x27\x1c":
+                nome, data = re.sub(r"\.p7m$", "", nome, flags=re.I), interno
+                n = nome.lower()
         if data[:2] == b"PK" and not n.endswith((".docx", ".xlsx", ".odt", ".ods")):
             arch = "zip"
         elif data[:6] == b"7z\xbc\xaf\x27\x1c" or n.endswith(".7z"):
