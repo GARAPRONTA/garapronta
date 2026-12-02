@@ -824,7 +824,7 @@ def scadenza_portale(url):
     t = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", body.decode("utf-8", "ignore"))))
     st_m = re.search(r"\bStato\s*:\s*([^:]{3,90}?)(?=\s+(?:Riferimento|Centro di costo|Data|Lotti|Termine|Importo|CIG|Tipologia)\b|$)", t)
     STATO_PORTALE[0] = st_m.group(1).strip() if st_m else None
-    m = re.search(r"(?:Data (?:di )?scadenza|Termine (?:ultimo )?(?:di |per la )?presentazione (?:delle )?offert[ae])\s*:\s*"
+    m = re.search(r"(?:(?:Data (?:di )?scadenza|Termine (?:ultimo )?(?:di |per la )?presentazione (?:delle )?offert[ae])\s*:\s*|Scadenza presentazione\s+)"
                   r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})(?:\s*(?:entro le|ore|alle ore|-)?\s*(\d{1,2})[:.](\d{2}))?", t, re.I)
     if m:
         g_, me, a_, h, mi = m.groups()
