@@ -112,14 +112,6 @@
   "file": 6
  },
  {
-  "cig": "BDF4826D98",
-  "url": "https://cucdellagodiocchito.traspare.com/announcements/332",
-  "piattaforma": "Traspare",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 8
- },
- {
   "cig": "BDF5A1BF28",
   "url": "https://cucdellagodiocchito.traspare.com/announcements/333",
   "piattaforma": "Traspare",
@@ -142,14 +134,6 @@
   "esito": "ok",
   "metodo": "browser-sintel",
   "file": 4
- },
- {
-  "cig": "BDEA04A7FC",
-  "url": "https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/61205",
-  "piattaforma": "Traspare",
-  "esito": "ok",
-  "metodo": "api-roma",
-  "file": 14
  },
  {
   "cig": "BDF282113B",
@@ -190,20 +174,6 @@
   "esito": "ok",
   "metodo": "diretto",
   "file": 6
- },
- {
-  "cig": "BDE9F6AF20",
-  "url": "https://giada.areacom.eu/Application/CustomDoc/DettaglioProcedura.asp?ID=363222",
-  "piattaforma": "giada.areacom.eu",
-  "scadenza_portale": null,
-  "esito": "ok",
-  "metodo": "server-IT/diretto",
-  "file": 9,
-  "elencati": 9,
-  "scaricati": 9,
-  "mancanti": 0,
-  "non_letti": [],
-  "stato_portale": null
  },
  {
   "cig": "BDEDA3A7BD",
@@ -276,13 +246,41 @@
   "non_letti": []
  },
  {
+  "cig": "BDF4826D98",
+  "url": "https://cucdellagodiocchito.traspare.com/announcements/332",
+  "piattaforma": "Traspare",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "bloccata (HTTP 403)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
+  "cig": "BDE9F6AF20",
+  "url": "https://giada.areacom.eu/Application/CustomDoc/DettaglioProcedura.asp?ID=363222",
+  "piattaforma": "giada.areacom.eu",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/diretto",
+  "file": 9,
+  "elencati": 9,
+  "scaricati": 9,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BDF61DE6E4",
   "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00495",
   "piattaforma": "Maggioli PortaleAppalti",
   "scadenza_portale": "2026-12-21T10:00:00+01:00",
   "stato_portale": "In corso",
   "esito": "ok",
-  "metodo": "diretto",
+  "metodo": "browser",
   "file": 10,
   "elencati": 11,
   "scaricati": 11,
@@ -290,18 +288,18 @@
   "non_letti": []
  },
  {
-  "cig": "BDF55DEFC9",
-  "url": "https://start.toscana.it/tendering/tenders/049164-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
+  "cig": "BDEA04A7FC",
+  "url": "https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/61205",
+  "piattaforma": "Traspare",
   "scadenza_portale": null,
+  "stato_portale": null,
   "esito": "ok",
-  "metodo": "server-IT/browser-start",
-  "file": 8,
+  "metodo": "api-roma",
+  "file": 14,
   "elencati": 0,
-  "scaricati": 8,
+  "scaricati": 14,
   "mancanti": 0,
-  "non_letti": [],
-  "stato_portale": null
+  "non_letti": []
  },
  {
   "cig": "BDF5AB80BC",
@@ -315,18 +313,20 @@
   "elencati": 16,
   "scaricati": 16,
   "mancanti": 0,
-  "non_letti": [
-   "progetto esecutivo in p7m.zip/A.01 Inquadramento generale.pdf.p7m",
-   "progetto esecutivo in p7m.zip/B.03 Sezioni di progetto.pdf.p7m",
-   "progetto esecutivo in p7m.zip/B.06 Planimetria catastale.pdf.p7m",
-   "progetto esecutivo in p7m.zip/T.03 Sezioni stato di fatto.pdf.p7m",
-   "progetto esecutivo in p7m.zip/B.05 Particolari costruttivi barriere paramassi.pdf.p7m",
-   "progetto esecutivo in p7m.zip/S.05 Layout di cantiere.pdf.p7m",
-   "progetto esecutivo in p7m.zip/B.01 Planimetria generale di progetto.pdf.p7m",
-   "progetto esecutivo in p7m.zip/B.02 Planimetrie di progetto.pdf.p7m",
-   "progetto esecutivo in p7m.zip/T.02 Planimetria stato di fatto e documentazione fotografica.pdf.p7m",
-   "progetto esecutivo in p7m.zip/T.01 Planimetria stato di fatto segnaletica e barriere stradali.pdf.p7m",
-   "progetto esecutivo in p7m.zip/B.04 Particolari costruttivi protezione corticale.pdf.p7m"
-  ]
+  "non_letti": []
+ },
+ {
+  "cig": "BDF55DEFC9",
+  "url": "https://start.toscana.it/tendering/tenders/049164-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "bloccata (START non raggiungibile: URLError)",
+  "metodo": "api-start",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": []
  }
 ]

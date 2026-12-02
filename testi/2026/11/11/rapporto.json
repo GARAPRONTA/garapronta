@@ -120,18 +120,11 @@
   "file": 0
  },
  {
-  "cig": "BDBD9DE5C4",
-  "url": "https://comunelaquila.tuttogare.it/gare/dettaglio.php?codice=1015",
-  "piattaforma": "TuttoGare",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 5
- },
- {
   "cig": "BDB1E542AA",
   "url": "https://start.toscana.it/tendering/tenders/045399-2026/view/detail/1",
   "piattaforma": "start.toscana.it",
   "scadenza_portale": null,
+  "stato_portale": null,
   "esito": "bloccata (START non raggiungibile: URLError)",
   "metodo": "api-start",
   "file": 0,
@@ -147,12 +140,26 @@
   "piattaforma": "Maggioli PortaleAppalti",
   "scadenza_portale": "2026-12-11T12:00:00+01:00",
   "stato_portale": "In corso",
-  "esito": "ok",
+  "esito": "progetto su cloud da scaricare dall'Italia",
   "metodo": "diretto",
   "file": 11,
-  "elencati": 12,
-  "scaricati": 11,
-  "mancanti": 1,
+  "elencati": 112,
+  "scaricati": 12,
+  "mancanti": 100,
+  "non_letti": []
+ },
+ {
+  "cig": "BDBD9DE5C4",
+  "url": "https://comunelaquila.tuttogare.it/gare/dettaglio.php?codice=1015",
+  "piattaforma": "TuttoGare",
+  "scadenza_portale": "2026-12-14T12:00:00+01:00",
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 5,
+  "elencati": 5,
+  "scaricati": 5,
+  "mancanti": 0,
   "non_letti": []
  },
  {

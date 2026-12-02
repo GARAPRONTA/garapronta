@@ -64,14 +64,6 @@
   "file": 2
  },
  {
-  "cig": "BDCC12D787",
-  "url": "https://pietramelara.traspare.com/announcements/354",
-  "piattaforma": "Traspare",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 13
- },
- {
   "cig": "BDC7B818CB",
   "url": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/L26010",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -194,7 +186,21 @@
   "piattaforma": "Traspare",
   "scadenza_portale": null,
   "stato_portale": null,
-  "esito": "sito non raggiungibile ora (riprovo)",
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
+  "cig": "BDCC12D787",
+  "url": "https://pietramelara.traspare.com/announcements/354",
+  "piattaforma": "Traspare",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "bloccata (HTTP 403)",
   "metodo": "diretto",
   "file": 0,
   "elencati": 0,
