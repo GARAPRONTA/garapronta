@@ -22,7 +22,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
 MAX_FILES = 120     # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
-MAX_TESTO = 3_000_000          # caratteri salvati per gara
+MAX_TESTO = 6_000_000          # caratteri salvati per gara
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
 PIATTAFORME = [  # (nome, test sul dominio/percorso, pattern dei link ai file)
@@ -1092,8 +1092,8 @@ def salva_gara(files, cart):
         elif h:
             visti.add(h)
     # budget per tipo: i documenti di gara interi, poi relazione e capitolato, il resto si divide quel che avanza
-    TETTO = {"disciplinare": 400_000, "lettera_invito": 400_000, "bando": 400_000, "avviso": 200_000,
-             "relazione": 300_000, "capitolato": 300_000}
+    TETTO = {"disciplinare": 2_000_000, "lettera_invito": 2_000_000, "bando": 2_000_000, "avviso": 1_000_000,
+             "relazione": 1_500_000, "capitolato": 1_500_000}     # interi: sono i documenti che si leggono per il cliente
     budget = MAX_TESTO
     quota = [0] * len(docs)
     for i, x in enumerate(docs):
