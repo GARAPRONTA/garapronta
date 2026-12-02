@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T13:14:18.479687+00:00",
+ "aggiornato": "2026-12-02T13:50:06.441147+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -266,9 +266,9 @@
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 3,
-   "elencati": 21
+   "parziale": false,
+   "mancanti": 0,
+   "elencati": 22
   },
   "BDEF6E4F3D": {
    "giorno": "2026/11/24",
@@ -620,14 +620,21 @@
    "documenti": "ok",
    "tipi": [
     "altro",
-    "modulistica"
+    "bando",
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
+   "parziale": false,
    "mancanti": 0,
-   "elencati": 5
+   "elencati": 14
   },
   "BD999DE13B": {
    "giorno": "2026/11/02",
@@ -640,14 +647,19 @@
    "documenti": "ok",
    "tipi": [
     "altro",
-    "modulistica"
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": true,
-   "mancanti": 0,
-   "elencati": 2
+   "mancanti": 1,
+   "elencati": 5
   },
   "BD9C3E2D59": {
    "giorno": "2026/11/03",
@@ -699,7 +711,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "troppo lenta",
    "tipi": [
     "altro",
     "bando",
@@ -710,9 +722,9 @@
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 2,
-   "elencati": 13
+   "parziale": false,
+   "mancanti": 0,
+   "elencati": null
   },
   "BDA9B00290": {
    "giorno": "2026/11/05",
@@ -736,7 +748,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 1,
-   "elencati": 5
+   "elencati": 6
   },
   "BDA16319B1": {
    "giorno": "2026/11/05",
@@ -823,14 +835,16 @@
     "altro",
     "bando",
     "capitolato",
-    "disciplinare"
+    "dgue",
+    "disciplinare",
+    "modulistica"
    ],
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 6
+   "parziale": true,
+   "mancanti": 23,
+   "elencati": 29
   },
   "BDA408DE70": {
    "giorno": "2026/11/06",
@@ -995,7 +1009,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "progetto su cloud da scaricare dall'Italia",
    "tipi": [
     "altro",
     "bando",
@@ -1006,9 +1020,9 @@
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
-   "elencati": 12
+   "parziale": false,
+   "mancanti": 100,
+   "elencati": 112
   },
   "BDC3C43862": {
    "giorno": "2026/11/12",
@@ -1546,7 +1560,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "sito non raggiungibile ora (riprovo)",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -2186,8 +2200,8 @@
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
+   "parziale": false,
+   "mancanti": 0,
    "elencati": 19
   },
   "BDF5AAC6D3": {
@@ -2279,8 +2293,8 @@
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
+   "parziale": false,
+   "mancanti": 0,
    "elencati": 11
   },
   "BE0286180E": {
@@ -2349,6 +2363,7 @@
     "altro",
     "capitolato",
     "computo",
+    "disciplinare",
     "elenco_prezzi",
     "modulistica",
     "progetto",
@@ -2357,9 +2372,9 @@
    "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
+   "parziale": false,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 16
   },
   "BE05AC4CA4": {
    "giorno": "2026/12/01",
@@ -2486,14 +2501,21 @@
    ],
    "documenti": "ok",
    "tipi": [
-    "modulistica"
+    "altro",
+    "avviso",
+    "capitolato",
+    "computo",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
-   "cosa_si_fa": true,
+   "computo": true,
+   "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
+   "parziale": false,
    "mancanti": 0,
-   "elencati": 1
+   "elencati": 2
   },
   "BDF7772571": {
    "giorno": "2026/11/26",
@@ -2750,13 +2772,17 @@
    "documenti": "ok",
    "tipi": [
     "altro",
+    "bando",
+    "capitolato",
     "computo",
-    "elenco_prezzi"
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
+   "parziale": false,
    "mancanti": 0,
    "elencati": 53
   },
@@ -2771,6 +2797,7 @@
    "documenti": "ok",
    "tipi": [
     "altro",
+    "disciplinare",
     "modulistica"
    ],
    "computo": false,
@@ -2778,7 +2805,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 1,
-   "elencati": 7
+   "elencati": 8
   },
   "BDED97A94B": {
    "giorno": "2026/11/24",
@@ -2873,15 +2900,19 @@
    "tipi": [
     "altro",
     "bando",
+    "capitolato",
+    "computo",
     "disciplinare",
-    "modulistica"
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
    ],
-   "computo": false,
-   "cosa_si_fa": true,
+   "computo": true,
+   "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
-   "elencati": 11
+   "parziale": false,
+   "mancanti": 0,
+   "elencati": 12
   },
   "BE098C791C": {
    "giorno": "2026/12/01",

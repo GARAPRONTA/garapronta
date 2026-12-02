@@ -284,25 +284,53 @@
   "mancanti": 0
  },
  {
+  "cig": "BDF5AB80BC",
+  "url": "https://appalti.provincia.teramo.it/PortaleAppalti/it/procedure/codice/G03567",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "ok",
+  "metodo": "server-IT/diretto+cloud",
+  "file": 10,
+  "elencati": 16,
+  "scaricati": 16,
+  "mancanti": 0
+ },
+ {
+  "cig": "BDE9F6AF20",
+  "url": "https://giada.areacom.eu/Application/CustomDoc/DettaglioProcedura.asp?ID=363222",
+  "piattaforma": "giada.areacom.eu",
+  "scadenza_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/diretto",
+  "file": 9,
+  "elencati": 9,
+  "scaricati": 9,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BDF61DE6E4",
   "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00495",
   "piattaforma": "Maggioli PortaleAppalti",
+  "scadenza_portale": "2026-12-21T10:00:00+01:00",
   "esito": "bloccata (HTTP 403)",
   "metodo": "diretto",
   "file": 0,
   "elencati": 0,
   "scaricati": 0,
-  "mancanti": 0
+  "mancanti": 0,
+  "non_letti": []
  },
  {
   "cig": "BDF55DEFC9",
   "url": "https://start.toscana.it/tendering/tenders/049164-2026/view/detail/1",
   "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
   "esito": "bloccata (START non raggiungibile: URLError)",
   "metodo": "api-start",
   "file": 0,
   "elencati": 0,
   "scaricati": 0,
-  "mancanti": 0
+  "mancanti": 0,
+  "non_letti": []
  }
 ]
