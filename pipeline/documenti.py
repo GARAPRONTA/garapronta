@@ -776,8 +776,49 @@ def salto(url):
     return None
 
 
+def digitalpa_pubblicazioni(url):
+    """DigitalPA / acquistitelematici: bando, disciplinare e progetto non stanno nella pagina della gara ma nella scheda
+    "Pubblicazioni" (/tender/publications/<id>), dentro l'elenco <dms-tender-fe-list docs="..."> in base64.
+    Ogni documento si scarica da /tender/documenti/<id>/<nome file>?dmsDoc=true, come fa il pulsante della pagina."""
+    m = re.match(r"(https?://[^/]+)/tender/(?:publications/)?(\d+)", url)
+    if not m:
+        return []
+    radice, ide = m.group(1), m.group(2)
+    st, hd, body, _ = _get(f"{radice}/tender/publications/{ide}")
+    if st != 200:
+        return []
+    mm = re.search(rb'<dms-tender-fe-list[^>]*\bdocs="([A-Za-z0-9+/=]+)"', body)
+    if not mm:
+        return []
+    import base64
+    docs = json.loads(base64.b64decode(mm.group(1)))
+    files, links = [], []
+    for d in docs:
+        nome = ((d.get("file") or {}).get("filename")) or (((d.get("workingRevision") or {}).get("file") or {}).get("filename"))
+        if not nome or ((d.get("file") or {}).get("size") or 0) > MAX_ARCH:
+            continue
+        u = f"{radice}/tender/documenti/{d['id']}/{urllib.parse.quote(nome)}?dmsDoc=true"
+        links.append(u)
+        try:
+            st, hd, b, _ = _get(u)
+            if st == 200 and b:
+                files.append((nome, b))
+        except Exception as e:
+            print(f"[digitalpa] {nome} non scaricato: {e!r}"[:160], file=sys.stderr)
+    lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + links))
+    return files
+
+
 def gara(cig, url, titolo="", _profondo=0):
     esito, metodo, files = _gara(cig, url, titolo)
+    if "acquistitelematici.it/tender/" in url:          # DigitalPA: aggiungo la scheda "Pubblicazioni" (bando, disciplinare, progetto)
+        try:
+            pub = digitalpa_pubblicazioni(url)
+            if pub:
+                files = list(files) + pub
+                esito, metodo = "ok", metodo + "+pubblicazioni"
+        except Exception as e:
+            print(f"[digitalpa] pubblicazioni non lette: {e!r}"[:160], file=sys.stderr)
     if esito != "ok" and not _profondo and not esito.startswith("documenti riservati"):
         u = salto(url)
         if u:
