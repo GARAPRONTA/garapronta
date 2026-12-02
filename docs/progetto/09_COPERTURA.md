@@ -1,17 +1,17 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 01/12/2026 23:12 · 24 giorni · 699 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 02/12/2026 06:12 · 24 giorni · 699 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 474 su 699 (68%)**
+- **Lette con i documenti: 475 su 699 (68%)**
 - Sulle gare con documenti pubblici (escluse 32 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 474 |
+| ok | 475 |
 | nessun file trovato | 105 |
-| bloccata | 71 |
+| bloccata | 70 |
 | documenti riservati agli invitati | 32 |
 | sito non raggiungibile ora | 10 |
 | sito con certificato non valido | 2 |
@@ -23,7 +23,7 @@ Ultimo aggiornamento: 01/12/2026 23:12 · 24 giorni · 699 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 61 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 59 |
 | da sistemare (lettore o sito) | 51 |
 | gara a inviti (documenti solo agli invitati) | 32 |
@@ -34,7 +34,7 @@ Ultimo aggiornamento: 01/12/2026 23:12 · 24 giorni · 699 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 42 | 56 | nessun file trovato 27, bloccata 20, sito non raggiungibile ora 7, documenti riservati agli invitati 2 |
+| Traspare | 43 | 55 | nessun file trovato 27, bloccata 19, sito non raggiungibile ora 7, documenti riservati agli invitati 2 |
 | TuttoGare | 61 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
 | www.acquistinretepa.it | 2 | 16 | nessun file trovato 16 |
@@ -83,7 +83,6 @@ Ultimo aggiornamento: 01/12/2026 23:12 · 24 giorni · 699 gare di lavori (bandi
 | 2026/12/01 | BE05AC4CA4 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://gtprmc.regione.marche.it/PortaleAppalti/it/procedure/codice/G03625 |
 | 2026/12/01 | BE053360AB | TuttoGare | documenti riservati agli invitati | https://sogesid.tuttogare.it/gare/dettaglio.php?codice=1783 |
 | 2026/12/01 | BE01FCA164 | seamilano.bravosolution.com | bloccata (HTTP 500) | https://seamilano.bravosolution.com/esop/guest/login.do |
-| 2026/12/01 | BE01A16C8C | Traspare | bloccata (HTTP 403) | https://arcajonica.traspare.com |
 | 2026/12/01 | BDF90332E7 | Traspare | nessun file trovato | https://pumenengo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza? |
 | 2026/12/01 | BD93B779FB | www.comune.monte-marenzo.lc.it | nessun file trovato | https://www.comune.monte-marenzo.lc.it |
 | 2026/11/30 | BE059A931D | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=222 |
@@ -149,3 +148,4 @@ Ultimo aggiornamento: 01/12/2026 23:12 · 24 giorni · 699 gare di lavori (bandi
 | 2026/11/23 | BDE3CAA16D | www.empulia.it | nessun file trovato | http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx |
 | 2026/11/23 | BDE096A674 | Traspare | sito non raggiungibile ora (riprovo) | https://trasparenza.provincia.re.it/L190/?idSezione=266431&id=&justGrid=1&logo=1&ricerca=2 |
 | 2026/11/20 | BDE53B7714 | TuttoGare | documenti riservati agli invitati | https://castelfidardo.tuttogare.it/gare/dettaglio.php?codice=1811 |
+| 2026/11/20 | BDE52FCCC1 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
