@@ -43,6 +43,19 @@ def controlla(cig, info, valore=None):
                 if (d.get("caratteri") or 0) > len(d.get("testo") or "") + 50 and not d.get("doppio")]
     if tagliati:
         problemi.append("testo salvato solo in parte per: " + ", ".join(tagliati[:4]))
+    # REGOLA: nessun documento dentro gli archivi resta non letto (formati di testo saltati per limiti o dimensione)
+    doc = (".pdf", ".p7m", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods", ".txt")
+    letti = {os.path.basename(d.get("nome", "")) for d in testi}
+    nl = list(info.get("non_letti") or [])
+    for f in glob.glob(f"testi/*/*/*/{cig}/../rapporto.json")[:1]:
+        try:
+            nl += next((r.get("non_letti") or [] for r in json.load(open(f)) if r.get("cig") == cig), [])
+        except Exception:
+            pass
+    saltati = [os.path.basename(x) for x in nl
+               if x.lower().endswith(doc) and os.path.basename(x) not in letti]
+    if saltati:
+        problemi.append(f"{len(saltati)} documenti negli archivi non letti: " + ", ".join(saltati[:4]))
     regole = " ".join((d.get("testo") or "")[:200000] for d in testi if d.get("tipo") in ("disciplinare", "bando", "lettera_invito"))
     cita_progetto = re.search(r"progetto\s+(esecutivo|definitivo)|elaborati\s+(progettuali|del\s+progetto)", regole, re.I)
     computi = []

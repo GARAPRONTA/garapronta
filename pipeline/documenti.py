@@ -21,7 +21,7 @@ from urllib.parse import urljoin, urlparse, parse_qs, unquote
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
 MAX_FILE = 100 * 1024 * 1024   # singolo documento
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
-MAX_FILES = 120     # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
+MAX_FILES = 2000    # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
 MAX_TESTO = 20_000_000          # caratteri salvati per gara
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
@@ -155,7 +155,7 @@ def testo_da(nome, data):
     if data[:2] == b"PK" and not n.endswith((".docx", ".xlsx", ".odt")):
         out = []
         with zipfile.ZipFile(io.BytesIO(data)) as z:
-            for i in z.infolist()[:20]:
+            for i in z.infolist():
                 if i.file_size < MAX_FILE:
                     out.append((i.filename, testo_da(i.filename, z.read(i))[1]))
         return "zip", "\n\n".join(f"### {f}\n{t}" for f, t in out if t)
@@ -371,7 +371,7 @@ def _get(url, method="GET", data=None, headers=None, _ctx=None):
 COOKIE_NO = ("Solo cookies tecnici", "Solo cookie tecnici", "Rifiuta", "Rifiuta tutti", "Rifiuto", "Accetta solo necessari",
              "Solo necessari", "Accetto i cookie", "Ho capito", "OK")   # prima le scelte più riservate
 CLICCABILI = ("a, label, span, button, td, li, div[onclick], [data-chiave-allegato]")
-EST_RE = re.compile(r"\.(pdf|p7m|zip|7z|rar|docx?|odt|rtf)\s*(\(.*\))?\s*$", re.I)
+EST_RE = re.compile(r"\.(pdf|p7m|zip|7z|rar|docx?|odt|rtf|xlsx?|ods)\s*(\(.*\))?\s*$", re.I)
 
 
 def _cookie_e_sezione(pg):
@@ -649,7 +649,7 @@ def browser_start(url):
         try:
             pg.goto(url, wait_until="domcontentloaded", timeout=120000)
             pg.wait_for_timeout(8000)
-            cand = pg.locator("a").filter(has_text=re.compile(r"\.(pdf|p7m|zip|7z|docx?|odt|rtf)\s*$", re.I))
+            cand = pg.locator("a").filter(has_text=re.compile(r"\.(pdf|p7m|zip|7z|docx?|odt|rtf|xlsx?|ods)\s*$", re.I))
             nomi = []
             for i in range(min(cand.count(), 40)):
                 t = cand.nth(i).inner_text().strip()
@@ -955,7 +955,7 @@ def _gara(cig, url, titolo=""):
     return ("ok" if files else "link senza file"), metodo, files
 
 
-UTILI = (".pdf", ".p7m", ".doc", ".docx", ".rtf", ".odt", ".zip", ".7z", ".rar")
+UTILI = (".pdf", ".p7m", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods", ".txt", ".zip", ".7z", ".rar")     # REGOLA IMPERATIVA: anche Excel e testo
 # negli archivi di progetto: niente tavole grafiche (lente da leggere e inutili per il resoconto)
 GRAFICI = re.compile(r"(^|[\W_])(planimetri|pianta|piante|sezion|prospett|particolar|grafic|render|foto|dwg|layout|schema|"
                      r"inquadrament|rilievo|stralci|ortofoto|corografi|profil|carpenteri|armatur)", re.I)
@@ -1022,9 +1022,9 @@ def espandi(files, livello=0):
         try:
             if arch == "zip":
                 with zipfile.ZipFile(io.BytesIO(data)) as z:
-                    for i in sorted(z.infolist()[:400], key=lambda i: _grafico(i.filename)):     # prima i documenti scritti, poi le tavole
+                    for i in sorted(z.infolist(), key=lambda i: _grafico(i.filename)):     # prima i documenti scritti, poi le tavole
                         lim = MAX_ARCH if i.filename.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE
-                        if not i.is_dir() and i.file_size < lim and _utile(i.filename) and len(interni) < 150:
+                        if not i.is_dir() and i.file_size < lim and _utile(i.filename) and len(interni) < 2000:
                             interni.append((i.filename, z.read(i)))
                         elif not i.is_dir():
                             NON_LETTI.append(f"{os.path.basename(nome)}/{i.filename}")
@@ -1047,10 +1047,11 @@ def espandi(files, livello=0):
                             print(f"[rar] non riesco ad aprire {nome[:80]} ({len(data)//1024} KB)", file=sys.stderr)
                     tutti = sorted(((root, f) for root, _, fs in os.walk(f"{d}/x") for f in fs), key=lambda rf: _grafico(rf[1]))
                     for root, f in tutti:
-                            if _utile(f) and len(interni) < 150:
-                                p = os.path.join(root, f)
-                                if os.path.getsize(p) < (MAX_ARCH if f.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE):
-                                    interni.append((os.path.relpath(p, f"{d}/x"), open(p, "rb").read()))
+                            p = os.path.join(root, f)
+                            if _utile(f) and len(interni) < 2000 and os.path.getsize(p) < (MAX_ARCH if f.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE):
+                                interni.append((os.path.relpath(p, f"{d}/x"), open(p, "rb").read()))
+                            else:
+                                NON_LETTI.append(f"{os.path.basename(nome)}/{os.path.relpath(p, f'{d}/x')}")
         except Exception as e:
             print(f"[rar] archivio {nome[:80]} non aperto: {e!r}"[:200], file=sys.stderr)
             out.append((nome, data))
@@ -1152,7 +1153,7 @@ def link_esterni(files, anche_pagine=True):
     trova quei link nei documenti piccoli e restituisce gli URL di download diretto."""
     out = []
     for nome, data in files:
-        if len(data) > 3_000_000 or not (data[:4] == b"%PDF" or nome.lower().endswith(
+        if len(data) > 30_000_000 or not (data[:4] == b"%PDF" or nome.lower().endswith(
                 (".pdf", ".p7m", ".txt", ".html", ".docx", ".doc", ".odt", ".rtf"))):
             continue
         try:
@@ -1393,7 +1394,7 @@ def una(url, cart, cig="", titolo=""):
     except Exception:
         scad_p = None
     print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
-                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:80]}))
+                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:300]}))
 
 
 ACTOR = "nIBsoLkrJU9zeelw0"   # garapronta-fetcher su Apify
