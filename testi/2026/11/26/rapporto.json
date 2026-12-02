@@ -176,30 +176,6 @@
   "file": 29
  },
  {
-  "cig": "BDF68F50AF",
-  "url": "https://www.ats-brianza.it",
-  "piattaforma": "www.ats-brianza.it",
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0
- },
- {
-  "cig": "BCEC107BE9",
-  "url": "https://www.ariaspa.it/wps/portal/Aria/",
-  "piattaforma": "www.ariaspa.it",
-  "esito": "nessun file trovato",
-  "metodo": "browser-sintel",
-  "file": 0
- },
- {
-  "cig": "BDF018EC1C",
-  "url": "http://eprocurement.gruppofs.it",
-  "piattaforma": "eprocurement.gruppofs.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0
- },
- {
   "cig": "BDFAAA7754",
   "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125902",
   "piattaforma": "piattaforma.asmecomm.it",
@@ -208,12 +184,37 @@
   "file": 13
  },
  {
-  "cig": "BDF223E59C",
-  "url": "https://appalti.ater.umbria.it/PortaleAppalti/it/procedure/codice/G01927",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "esito": "ok",
-  "metodo": "diretto+pagina",
-  "file": 17
+  "cig": "BDF68F50AF",
+  "url": "https://www.ats-brianza.it",
+  "piattaforma": "www.ats-brianza.it",
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0
+ },
+ {
+  "cig": "BCEC107BE9",
+  "url": "https://www.ariaspa.it/wps/portal/Aria/",
+  "piattaforma": "www.ariaspa.it",
+  "esito": "nessun file trovato",
+  "metodo": "browser-sintel",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0
+ },
+ {
+  "cig": "BDF018EC1C",
+  "url": "http://eprocurement.gruppofs.it",
+  "piattaforma": "eprocurement.gruppofs.it",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0
  },
  {
   "cig": "BDF018FCEF",
@@ -222,6 +223,9 @@
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
   "lotto_di": "BDF018EC1C"
  },
  {
@@ -231,6 +235,9 @@
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
   "lotto_di": "BDF018EC1C"
  }
 ]

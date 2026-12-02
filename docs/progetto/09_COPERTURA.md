@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 02/12/2026 06:12 · 24 giorni · 699 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 02/12/2026 09:47 · 24 giorni · 699 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 475 su 699 (68%)**
 - Sulle gare con documenti pubblici (escluse 32 a inviti): **71%**
@@ -10,8 +10,8 @@ Ultimo aggiornamento: 02/12/2026 06:12 · 24 giorni · 699 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 475 |
-| nessun file trovato | 105 |
-| bloccata | 70 |
+| nessun file trovato | 104 |
+| bloccata | 71 |
 | documenti riservati agli invitati | 32 |
 | sito non raggiungibile ora | 10 |
 | sito con certificato non valido | 2 |
@@ -34,7 +34,7 @@ Ultimo aggiornamento: 02/12/2026 06:12 · 24 giorni · 699 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 43 | 55 | nessun file trovato 27, bloccata 19, sito non raggiungibile ora 7, documenti riservati agli invitati 2 |
+| Traspare | 43 | 55 | nessun file trovato 26, bloccata 20, sito non raggiungibile ora 7, documenti riservati agli invitati 2 |
 | TuttoGare | 61 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
 | www.acquistinretepa.it | 2 | 16 | nessun file trovato 16 |
@@ -91,7 +91,7 @@ Ultimo aggiornamento: 02/12/2026 06:12 · 24 giorni · 699 gare di lavori (bandi
 | 2026/11/30 | BE04798A6F | www.arca.regione.lombardia.it | nessun file trovato | https://www.arca.regione.lombardia.it/wps/portal/ARCA/Home/e-procurement/piattaforma-sinte |
 | 2026/11/30 | BE045D12F7 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
 | 2026/11/27 | BE029B0C80 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/29cade40f39ca284 |
-| 2026/11/27 | BE0194E782 | Traspare | nessun file trovato | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
+| 2026/11/27 | BE0194E782 | Traspare | bloccata (URLError) | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
 | 2026/11/27 | BE00789D8C | sac3.halleysac.it | sito non raggiungibile ora (riprovo) | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
