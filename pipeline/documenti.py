@@ -900,6 +900,8 @@ def _gara(cig, url, titolo=""):
     if not elementi:
         return "nessun file trovato", metodo, []
     files, t0 = [], time.time()
+    # link a cartelle cloud messi direttamente nella pagina della gara (es. "Progetto esecutivo" -> Nextcloud della Provincia)
+    PAGINA_CLOUD[:] = [el[1] for el in elementi if el[0] != "file" and CONDIVISI.match(el[1] or "")]
     for el in sorted(elementi, key=_priorita):
         if len(files) >= MAX_FILES or time.time() - t0 > 480:
             break
@@ -1076,6 +1078,27 @@ CONDIVISI = re.compile(r"https?://[^\s\"'<>]+/files/public/link/(?:access|downlo
                        r"https?://drive\.google\.com/[^\s\"'<>]+|https?://(?:[\w-]+\.)?sharepoint\.com/[^\s\"'<>]+", re.I)
 
 
+PAGINA_CLOUD = []
+
+
+def cloud_diretto(u):
+    """URL di download diretto di un link di condivisione cloud (Carbonio, Nextcloud/ownCloud, Dropbox, Google Drive)."""
+    u = u.rstrip(".,;)")
+    if "/files/public/link/access/" in u or "/files/public/link/download/" in u:   # webmail Carbonio dell'ente
+        return u
+    if "/s/" in u and "drive.google" not in u:            # Nextcloud / ownCloud: cartella o file condiviso
+        return u.split("?")[0].rstrip("/") + "/download"
+    if "dropbox.com" in u:
+        return re.sub(r"([?&])dl=0", r"\1dl=1", u) if "dl=" in u else u + ("&" if "?" in u else "?") + "dl=1"
+    if "drive.google.com" in u and "/folders/" in u:
+        m = re.search(r"/folders/([\w-]{20,})", u)
+        return f"https://drive.google.com/embeddedfolderview?id={m.group(1)}" if m else None
+    if "drive.google.com" in u:
+        m = re.search(r"/d/([\w-]{20,})|id=([\w-]{20,})", u)
+        return f"https://drive.google.com/uc?export=download&id={m.group(1) or m.group(2)}" if m else None
+    return None
+
+
 def link_esterni(files, anche_pagine=True):
     """Il progetto è spesso su un cloud dell'ente (Nextcloud/ownCloud, Google Drive, Dropbox) indicato in un PDF:
     trova quei link nei documenti piccoli e restituisce gli URL di download diretto."""
@@ -1099,21 +1122,9 @@ def link_esterni(files, anche_pagine=True):
         # link spezzati su due righe nel PDF ("...access/pev7QtLP2Q\n   k0UEslgjz2TU6ew...")
         t = re.sub(r"(/files/public/link/(?:access|download)/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
         for u in CONDIVISI.findall(t.replace("\n", " ")):
-            u = u.rstrip(".,;)")
-            if "/files/public/link/access/" in u or "/files/public/link/download/" in u:   # webmail Carbonio dell'ente
-                out.append(u)
-            elif "/s/" in u and "drive.google" not in u:            # Nextcloud / ownCloud: cartella o file condiviso
-                out.append(u.split("?")[0].rstrip("/") + "/download")
-            elif "dropbox.com" in u:
-                out.append(re.sub(r"([?&])dl=0", r"\1dl=1", u) if "dl=" in u else u + ("&" if "?" in u else "?") + "dl=1")
-            elif "drive.google.com" in u and "/folders/" in u:
-                m = re.search(r"/folders/([\w-]{20,})", u)
-                if m:
-                    out.append(f"https://drive.google.com/embeddedfolderview?id={m.group(1)}")
-            elif "drive.google.com" in u:
-                m = re.search(r"/d/([\w-]{20,})|id=([\w-]{20,})", u)
-                if m and "/folders/" not in u:
-                    out.append(f"https://drive.google.com/uc?export=download&id={m.group(1) or m.group(2)}")
+            d = cloud_diretto(u)
+            if d:
+                out.append(d)
         for u in (PAGINE_PROGETTO.findall(t.replace("\n", " ")) if anche_pagine else []):
             u = (u[1] if isinstance(u, tuple) else u).rstrip(".,;)»”\"'")
             pu = urlparse(u)
@@ -1272,7 +1283,12 @@ def una(url, cart, cig="", titolo=""):
     files = senza_doppi(files)
     # progetto su cloud esterno (link dentro un PDF di gara)
     # le pagine generiche dell'ente le seguo solo se il computo non c'è già (costano tempo)
-    esterni, presi = link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files)), 0
+    cloud_pagina = list(dict.fromkeys(PAGINA_CLOUD + [u for u in lettori.ELENCATI if CONDIVISI.match(u or "")]))
+    esterni = [d for d in map(cloud_diretto, cloud_pagina) if d] + \
+        link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files))
+    esterni, presi = list(dict.fromkeys(esterni)), 0
+    if cloud_pagina:
+        print(f"[cloud] link cloud nella pagina della gara: {cloud_pagina[:3]}", file=sys.stderr)
     for u in esterni:
         if "/files/public/link/access/" in u:          # webmail Carbonio dell'ente
             try:
