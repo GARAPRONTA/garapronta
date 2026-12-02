@@ -818,5 +818,178 @@
     ]
    }
   ]
+ },
+ "BE098C791C": {
+  "ok": [
+   {
+    "testo": "Cappotto: pannelli EPS da 10 cm con λD ≤ 0,031 W/mK su 2.472 m², uguali nella relazione tecnica e nel computo.",
+    "citazioni": [
+     {
+      "doc": "Relazione Tecnica Progetto Esecutivo Scuola_Campo_Coni Rev Defini",
+      "testo": "coibentare con pannelli in EPS da 10 cm di spessore è pari a 2.472 m2"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "testo": "UNI EN 13163; conducibilità termica λD ≤ 0,031 W/mK;"
+     }
+    ]
+   },
+   {
+    "testo": "Oneri della sicurezza: 82.486,45 € sia nel disciplinare sia nel computo, e la stima dei costi della sicurezza torna esatta a quella cifra.",
+    "citazioni": [
+     {
+      "doc": "def.disciplinare.lavori.frosinone",
+      "testo": "Gli oneri della sicurezza, pari a € 82.486,45, non sono soggetti a"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "testo": "ONERI DELLA SICUREZZA NON SOGGETTI A RIBASSO"
+     }
+    ]
+   },
+   {
+    "testo": "Durata: 201 giorni naturali e consecutivi nel disciplinare, 201 giorni (29 settimane) nel capitolato e nel cronoprogramma.",
+    "citazioni": [
+     {
+      "doc": "def.disciplinare.lavori.frosinone",
+      "testo": "La durata dei lavori è di 201 giorni naturali e consecutivi"
+     },
+     {
+      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni",
+      "testo": "29 settimane come si evince dal cronoprogramma."
+     }
+    ]
+   },
+   {
+    "testo": "Fotovoltaico: 48 moduli monocristallini da 410 W (19,6 kWp) nella relazione dell'impianto e nel computo.",
+    "citazioni": [
+     {
+      "doc": "Relazione Tecnica Impianto Fotovoltaico Scuola Campo Coni",
+      "testo": "Il progetto prevede l’installazione di 48 pannelli fotovoltaici in silicio monocristallino"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "testo": "Pannelli FV di potenza 410 W in silicio monocristallino"
+     }
+    ]
+   }
+  ],
+  "chiarire": [
+   {
+    "titolo": "XPS in copertura: λ 0,030-0,031 nel progetto, 0,035 nel computo",
+    "dettaglio": "La relazione tecnica (e la relazione CAM) calcolano la trasmittanza della copertura con un XPS di conducibilità 0,030-0,031 W/mK e arrivano a U ≈ 0,237-0,239 W/m²K, appena sotto il limite di 0,24. Le due voci XPS del computo (1.110 m² da 3 cm più 7 cm aggiuntivi) pagano invece un XPS a λ = 0,035 W/mK: rifacendo il conto, U sale a circa 0,26-0,27 W/m²K, oltre il limite. Un pannello a λ 0,031 costa di più di quello computato, e la DL potrebbe chiederlo comunque.",
+    "domanda": "La relazione tecnica prevede per l'isolamento della copertura pannelli XPS con λD nell'intervallo 0,030-0,031 W/mK, mentre le voci del computo metrico A11.01.002.f.01 e A11.01.002.f.02 indicano una conducibilità termica di 0,035 W/m°K. Si chiede quale prodotto debba essere fornito e, se dovesse rispettare il valore di 0,030-0,031 W/mK, con quale prezzo sarà compensato.",
+    "citazioni": [
+     {
+      "doc": "Relazione Tecnica Progetto Esecutivo Scuola_Campo_Coni Rev Defini",
+      "dove": "Relazione tecnica, isolamento della copertura",
+      "testo": "λD nell’intervallo 0,030-0,031 W/mK"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "dove": "Computo metrico, voce A11.01.002.f.02",
+      "testo": "conducibilità termica Lamda = 0,035 W/m°K"
+     }
+    ]
+   },
+   {
+    "titolo": "Ponteggio pagato per 3 mesi su un cantiere di 201 giorni",
+    "dettaglio": "Il ponteggio sui 2.472 m² di facciata è pagato solo negli oneri della sicurezza: primo mese (18,32 €/m², 45.287,04 €) più 2 mesi successivi (4.944 m²×mese a 5,45 €, 26.944,80 €). Il cronoprogramma monta il ponteggio all'inizio e lo smonta alla fine, su 201 giorni (circa 6,5 mesi), e la stessa stima calcola box e segnaletica su 8 mesi. Ogni mese in più di noleggio vale circa 13.470 € (2.472 m² × 5,45 €) che oggi non risultano previsti.",
+    "domanda": "La stima dei costi della sicurezza (voci S01.01.003.03) prevede il noleggio del ponteggio sui 2.472 m² per il primo mese e per due mesi successivi, mentre la durata contrattuale è di 201 giorni e il cronoprogramma prevede lo smontaggio del ponteggio tra le attività finali; le altre voci della stessa stima considerano una durata del cantiere di 8 mesi. Si chiede di chiarire con quale durata sia stato stimato il ponteggio e come saranno compensati gli eventuali mesi di noleggio ulteriori.",
+    "citazioni": [
+     {
+      "doc": "RSIC_05-01.pdf",
+      "dove": "Stima costi della sicurezza, voce 1",
+      "testo": "materiali, per il primo mese o frazione."
+     },
+     {
+      "doc": "RSIC_05-01.pdf",
+      "dove": "Stima costi della sicurezza, voce 2",
+      "testo": "prospetto del ponteggio.Noleggio per ogni mese"
+     },
+     {
+      "doc": "RSIC_05-01.pdf",
+      "dove": "Stima costi della sicurezza, segnaletica",
+      "testo": "N.3 durata cantiere 8 mesi"
+     },
+     {
+      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni",
+      "dove": "Capitolato speciale, tempo utile",
+      "testo": "29 settimane come si evince dal cronoprogramma."
+     }
+    ]
+   },
+   {
+    "titolo": "Infissi: posa a toppa sul vecchio telaio o telaio rimosso?",
+    "dettaglio": "La relazione prevede che i nuovi serramenti (337,50 m²) appoggino sul vecchio telaio, rifinito all'esterno con un profilo in PVC. Il computo invece paga lo smontaggio compreso telaio e controtelaio, mentre la voce del nuovo serramento esclude espressamente controtelaio, trasporto e tiro ai piani, che nessun'altra voce paga. Nessuna voce paga nemmeno il profilo di finitura in PVC. Con il telaio rimosso, controtelaio e tiro restano a carico dell'impresa senza prezzo.",
+    "domanda": "La relazione tecnica prevede la posa dei nuovi serramenti in appoggio sul telaio esistente, rifinito con un profilo in PVC, mentre il computo metrico paga lo smontaggio degli infissi compreso telaio e controtelaio (voce A 3.02.27) e la voce del nuovo serramento (16.02.2.c) esclude il controtelaio, il trasporto e il tiro ai piani. Si chiede di chiarire se il telaio esistente debba essere mantenuto o rimosso e, in questo secondo caso, con quale voce siano compensati la fornitura del controtelaio, il trasporto e il tiro ai piani.",
+    "citazioni": [
+     {
+      "doc": "Relazione Tecnica Progetto Esecutivo Scuola_Campo_Coni Rev Defini",
+      "dove": "Relazione tecnica, serramenti",
+      "testo": "appoggio sul telaio sul lato interno e verrà rifinito esternamente con un profilo in pvc a copertura del vecchio"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "dove": "Computo metrico, voce A 3.02.27",
+      "testo": "inclusa l'eventuale parte vetrata, compreso telaio, controtelaio"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "dove": "Computo metrico, voce 16.02.2.c",
+      "testo": "escluso il controtelaio, il trasporto e il tiro"
+     }
+    ]
+   },
+   {
+    "titolo": "Spicconatura intonaci e scossaline/gronde senza voce nel computo",
+    "dettaglio": "Il cronoprogramma e il PSC prevedono la spicconatura degli intonaci esterni a vivo di muro (10 giorni) prima del cappotto, e il montaggio di scossaline e canali di gronda (14 giorni) dopo il rifacimento della copertura; anche il capitolato parla di rifiuti dalla spicconatura delle superfici esterne. Nel computo non c'è nessuna voce di spicconatura, di intonaco, di scossaline o di gronde: la voce del cappotto comprende solo la preparazione del fondo. Sui 2.472 m² di facciata la sola spicconatura è un costo importante.",
+    "domanda": "Il cronoprogramma, il piano di sicurezza e coordinamento e il capitolato speciale prevedono la spicconatura degli intonaci esterni a vivo di muro e il montaggio di scossaline e canali di gronda, ma il computo metrico non contiene voci per tali lavorazioni. Si chiede se esse siano effettivamente da eseguire e, in caso affermativo, in quali voci siano comprese o come saranno compensate.",
+    "citazioni": [
+     {
+      "doc": "Cronoprogramma Lavori Scuola Campo Coni",
+      "dove": "Cronoprogramma",
+      "testo": "Spicconatura di intonaci esterni a vivo di muro"
+     },
+     {
+      "doc": "Cronoprogramma Lavori Scuola Campo Coni",
+      "dove": "Cronoprogramma",
+      "testo": "Montaggio di scossaline e canali di gronda"
+     },
+     {
+      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni",
+      "dove": "Capitolato speciale, gestione dei rifiuti",
+      "testo": "derivanti dallo spicconatura delle superfici esterne"
+     }
+    ],
+    "assente_nel_computo": [
+     "spiccon",
+     "scossalin",
+     "gronda"
+    ]
+   },
+   {
+    "titolo": "Infissi e cappotto (ciascuno circa il 30%) tutti dentro OG1",
+    "dettaglio": "Il disciplinare indica solo OG1 prevalente e, come scorporabili, OS28 e OG9, che giustifica perché sotto il 10% e i 150.000 €. Nel computo però la sola sezione infissi e tapparelle (serramenti in PVC, tipica OS6) e il cappotto (tipico OS7) valgono ciascuno quasi un terzo dei lavori, e superano entrambe le soglie. Per chi partecipa cambia la qualificazione richiesta e la possibilità di subappaltare o associarsi.",
+    "domanda": "Il disciplinare individua come categorie scorporabili solo OS28 e OG9, mentre le lavorazioni della sezione 'Infissi e tapparelle' e il sistema a cappotto del computo metrico superano ciascuna il 10% dell'importo dei lavori e 150.000 euro. Si chiede di confermare che tali lavorazioni siano interamente ricomprese nella categoria prevalente OG1 e che non debbano essere indicate come categorie scorporabili (ad esempio OS6 e OS7).",
+    "citazioni": [
+     {
+      "doc": "def.disciplinare.lavori.frosinone",
+      "dove": "Disciplinare, qualificazione",
+      "testo": "Poiché ciascuna delle predette categorie è di importo inferiore sia al 10% dell’importo complessivo dell’appalto"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "dove": "Computo metrico, riepilogo",
+      "testo": "CATEGORIA OG1: Edifici civili ed industriali"
+     },
+     {
+      "doc": "CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi",
+      "dove": "Computo metrico, sezione infissi",
+      "testo": "Serramento realizzato con profilati in PVC verniciato bianco RAL 9010"
+     }
+    ]
+   }
+  ]
  }
 }
