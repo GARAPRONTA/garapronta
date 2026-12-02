@@ -101,7 +101,9 @@ def link_file(html, base):
         m = re.search(r"actionPath=(/ExtStr2)?/do/FrontEnd/DocDig/downloadDocumentoPubblico\.action.*?[?&]id=(\d+)", u)
         if m:
             radice = u.split("/it/ppgare_detail.wp")[0].split("/ppgare_detail.wp")[0]
-            u = f"{radice}/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?id={m.group(2)}"
+            cod = re.search(r"codice=([A-Za-z0-9_-]+)", base + " " + " ".join(trovati))
+            u = (f"{radice}/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?"
+                 + (f"codice={cod.group(1)}&" if cod else "") + f"id={m.group(2)}&idprg=")
         if u not in visti and urlparse(u).scheme in ("http", "https"):
             visti.add(u)
             out.append(u)
