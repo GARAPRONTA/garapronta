@@ -277,7 +277,7 @@ def tipo_da_testo(tipo, testo):
     testa2 = testo[:800]          # solo il frontespizio: un modulo che "cita" il disciplinare non è il disciplinare
     if re.search(r"\bmod(\.|ello)\s*\w|elenco\s+(degli\s+)?elaborati|dichiarazion|fac.?simile|schema\s+di\s+(domanda|offerta)", testa2, re.I):
         return tipo
-    for t, rx in (("disciplinare", r"disciplinare\s+di\s+gara"), ("bando", r"bando\s+di\s+gara|bando[-\s]+disciplinare"),
+    for t, rx in (("disciplinare", r"disciplinare\s+di\s+gara"), ("bando", r"bando\s+di\s+gara|bando[-\s]+disciplinare|riepilogo\s+dati\s+principali"),
                   ("lettera_invito", r"lettera\s+(di\s+)?invito"), ("capitolato", r"capitolato\s+speciale"),
                   ("relazione", r"relazione\s+(tecnica|generale|illustrativa|descrittiva)")):
         if re.search(rx, testa2, re.I):
