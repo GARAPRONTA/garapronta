@@ -43,7 +43,13 @@ jobs:
           for sc in re.findall(r'<script[^>]+src="([^"]+)"', t):
               print("SCRIPT:", sc)
           fr = "https://appalti.comune.pescara.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/DocDig/downloadDocumentoPubblico.action&currentFrame=7&id=63039&idprg="
+          csrf = re.search(r"_csrf', '([A-Z0-9]+)'", t)
+          fr += "&codice=G01676&ext=&_csrf=" + (csrf.group(1) if csrf else "")
           r3 = D._get(fr)
+          c3 = r3[2].decode("utf-8", "ignore")
+          print("CAPTCHA:", "captcha" in c3.lower(), "| testo:", re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style).*?</\1>|<[^>]+>", " ", c3))[-2500:])
+          for m in re.finditer(r'<(a|form|input|button)[^>]*>', c3):
+              if re.search(r"download|scarica|captcha|submit|action", m.group(0), re.I): print("EL:", m.group(0)[:300])
           print("FRAME:", r3[0], r3[1].get("content-type"), r3[1].get("content-disposition"), r3[2][:12], len(r3[2]))
           for l in ls[:1]:
               r2 = D._get(l)
