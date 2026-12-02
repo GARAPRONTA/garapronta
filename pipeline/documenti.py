@@ -784,10 +784,9 @@ def digitalpa_pubblicazioni(url):
     if not m:
         return []
     radice, ide = m.group(1), m.group(2)
-    st, hd, body, _ = _get(f"{radice}/tender/publications/{ide}")
-    if st != 200:
-        return []
-    mm = re.search(rb'<dms-tender-fe-list[^>]*\bdocs="([A-Za-z0-9+/=]+)"', body)
+    st, hd, body, fin = _get(f"{radice}/tender/publications/{ide}")
+    mm = re.search(rb'<dms-tender-fe-list[^>]*?\bdocs=["\']([A-Za-z0-9+/=]+)', body)
+    print(f"[digitalpa] pubblicazioni {ide}: http {st}, {len(body)} byte, elenco {'sì' if mm else 'no'} ({fin[:80]})", file=sys.stderr)
     if not mm:
         return []
     import base64
@@ -806,6 +805,7 @@ def digitalpa_pubblicazioni(url):
         except Exception as e:
             print(f"[digitalpa] {nome} non scaricato: {e!r}"[:160], file=sys.stderr)
     lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + links))
+    print(f"[digitalpa] {len(docs)} documenti pubblicati, {len(files)} scaricati: " + ", ".join(n for n, _ in files)[:300], file=sys.stderr)
     return files
 
 
@@ -1492,7 +1492,7 @@ def main():
                                capture_output=True, text=True, timeout=720)
             ris = json.loads((r.stdout.strip().splitlines() or ["{}"])[-1] or "{}") or {"esito": "errore", "metodo": "-", "file": 0}
             for riga in (r.stderr or "").splitlines():          # avvisi utili (RAR non aperti, progetto su cloud)
-                if riga.startswith(("[rar]", "[cloud]")):
+                if riga.startswith(("[rar]", "[cloud]", "[digitalpa]")):
                     print(f"        {cig} {riga[:200]}", flush=True)
         except subprocess.TimeoutExpired:
             ris = {"esito": "troppo lenta", "metodo": "-", "file": 0}
