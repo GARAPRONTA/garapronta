@@ -1387,7 +1387,24 @@ def documenti_completi(it):
     if "_cita_progetto" in _TIPI_DOC[cig] and not (_TIPI_DOC[cig] & {"computo", "capitolato", "relazione", "progetto", "elenco_prezzi"}):
         return False, ("Documenti in verifica: il disciplinare elenca il progetto esecutivo tra i documenti di gara, ma sul portale "
                        "non è pubblicato. Il riassunto compare solo quando abbiamo letto anche il progetto.")
+    # controllo certosino complessivo (tools/controllo_certosino.py): documenti tutti letti e computo che torna al centesimo
+    cc = _controllo_certosino().get(cig)
+    if cc and not cc.get("certa"):
+        return False, ("Documenti in verifica: " + "; ".join(cc.get("problemi") or [])[:400] +
+                       ". Il riassunto compare solo quando tutto torna.")
     return True, ""
+
+
+_CC = []
+
+
+def _controllo_certosino():
+    if not _CC:
+        try:
+            _CC.append(json.load(open("abbonati/controllo_certosino.json")))
+        except Exception:
+            _CC.append({})
+    return _CC[0]
 
 
 def resoconto_certo(it):

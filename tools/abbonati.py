@@ -125,7 +125,7 @@ def documenti():
     for cig, x in out.items():
         if x["documenti"].startswith(NON_RIPROVARE):
             continue
-        if x["documenti"] != "ok" or x["parziale"] or not x["computo"]:
+        if os.environ.get("TUTTE") or x["documenti"] != "ok" or x["parziale"] or not x["computo"]:   # TUTTE=1: si riscaricano tutte
             da_fare[x["giorno"]].append(cig)
     for giorno, cigs in sorted(da_fare.items()):
         d = datetime.strptime(giorno, "%Y/%m/%d").strftime("%d/%m/%Y")

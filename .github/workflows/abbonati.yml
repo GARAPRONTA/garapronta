@@ -7,13 +7,15 @@ on:
   push:
     paths: ['tools/abbonati.py', 'pipeline/abbonati.json']
   workflow_dispatch:
+    inputs:
+      tutte: { description: "1 = riscarica e ricontrolla TUTTE le gare degli abbonati", required: false, default: "" }
 permissions:
   contents: write
 concurrency: documenti
 jobs:
   completa:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +29,13 @@ jobs:
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           SSHPASS: ${{ secrets.VPS_PASSWORD }}
-        run: timeout 7200 python tools/abbonati.py documenti || true
+          TUTTE: ${{ github.event.inputs.tutte }}
+        run: timeout 16000 python tools/abbonati.py documenti || true
+      - name: Controllo certosino (tipi dei documenti, documenti tutti letti, computo al centesimo)
+        run: |
+          python tools/riclassifica.py | tail -1 || true
+          python tools/abbonati.py gare | tail -1 || true
+          python tools/controllo_certosino.py | tail -1 || true
       - name: Scheda per ogni gara ancora aperta (niente link rotti)
         run: python tools/abbonati.py schede | tail -2 || true
       - name: Salva

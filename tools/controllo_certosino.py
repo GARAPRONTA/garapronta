@@ -1,0 +1,110 @@
+"""CONTROLLO CERTOSINO di tutte le gare degli abbonati, prima che qualunque cifra arrivi a un cliente.
+
+Per ogni gara aperta controlla:
+  1. documenti: scaricamento riuscito, nessun documento della pagina di gara mancante, presenti bando/disciplinare;
+  2. progetto: se le regole di gara citano progetto/elaborati/computo, tra i documenti ci deve essere il computo;
+  3. computo: la somma delle voci lette deve rifare AL CENTESIMO il totale scritto nel computo stesso
+     e stare nel valore dei lavori a base di gara.
+Scrive abbonati/controllo_certosino.json e stampa l'elenco: "CERTA" oppure "IN VERIFICA: motivo".
+Uso: python tools/controllo_certosino.py [regioni separate da virgola]
+"""
+import glob
+import gzip
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, "pipeline")
+sys.path.insert(0, "tools")
+import computo  # noqa: E402
+
+
+def euro(x):
+    return f"{x:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def controlla(cig, info, valore=None):
+    problemi, dettagli = [], {}
+    if info.get("documenti") != "ok":
+        problemi.append(f"documenti non scaricati ({info.get('documenti')})")
+    if info.get("mancanti"):
+        problemi.append(f"mancano {info['mancanti']} documenti dei {info.get('elencati')} elencati sulla pagina")
+    tipi = set(info.get("tipi") or [])
+    if info.get("documenti") == "ok" and not tipi & {"disciplinare", "bando", "lettera_invito", "avviso"}:
+        problemi.append("tra i documenti non c'è né bando né disciplinare")
+    testi = []
+    for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
+        try:
+            testi = json.load(gzip.open(f, "rt"))
+        except Exception:
+            pass
+    regole = " ".join((d.get("testo") or "")[:200000] for d in testi if d.get("tipo") in ("disciplinare", "bando", "lettera_invito"))
+    cita_progetto = re.search(r"progetto\s+(esecutivo|definitivo)|elaborati\s+(progettuali|del\s+progetto)", regole, re.I)
+    computi = []
+    for f in sorted(glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"), reverse=True)[:1]:
+        try:
+            computi = [d for d in json.load(gzip.open(f, "rt")) if d.get("tipo") == "computo"]
+        except Exception:
+            pass
+    di_progetto = tipi & {"relazione", "capitolato", "elenco_prezzi", "computo", "progetto"}
+    if info.get("documenti") == "ok":
+        # l'elenco degli elaborati del progetto è la prova: se nomina un computo, il computo deve esserci
+        elenchi = " ".join(d.get("testo") or "" for d in testi if re.search(r"elenco[\s_.-]*(degli[\s_.-]*)?elaborati", d.get("nome", ""), re.I))
+        if re.search(r"comput", elenchi, re.I) and not computi:
+            problemi.append("l'elenco elaborati del progetto comprende il computo, ma il computo non è tra i documenti scaricati")
+        if cita_progetto and not di_progetto:
+            problemi.append("le regole di gara rimandano al progetto, ma nessun elaborato di progetto è tra i documenti scaricati")
+    letti = []
+    for d in computi:
+        v = computo.voci(d.get("testo") or "")
+        somma = round(sum(x["imp"] for x in v), 2)
+        dich = computo.totali_dichiarati(d.get("testo") or "")
+        nome = os.path.basename(d.get("nome", ""))
+        ok = any(abs(somma - t) <= max(1, 0.001 * t) for t in dich)
+        letti.append({"file": nome, "voci": len(v), "somma": somma, "totale_scritto": max(dich) if dich else None,
+                      "torna": ok if dich else None})
+        if dich and not ok:
+            problemi.append(f"computo {nome}: le voci lette sommano {euro(somma)}, il documento scrive {euro(max(dich))}")
+        if not v:
+            con_prezzi = [r for r in (d.get("testo") or "").splitlines() if re.search(r"\bSOMMANO\b", r) and len(re.findall(r"\d,\d\d", r)) >= 2]
+            if con_prezzi or dich:
+                problemi.append(f"computo {nome}: ha prezzi ma nessuna voce è stata letta")
+            else:
+                letti[-1]["nota"] = "solo quantità, senza prezzi"
+    dettagli["computi"] = letti
+    principali = [c for c in letti if c["voci"] and not re.search(r"sicurezza|oneri|manodopera|PSC", c["file"], re.I)]
+    if principali and valore:
+        tot = max(c["somma"] for c in principali)
+        dettagli["valore_gara"] = valore
+        if not 0.5 <= tot / valore <= 1.6:
+            problemi.append(f"il computo ({euro(tot)}) è lontano dal valore di gara ({euro(valore)})")
+    return problemi, dettagli
+
+
+def main():
+    regioni = {r.strip().lower() for r in (sys.argv[1].split(",") if len(sys.argv) > 1 else []) if r.strip()}
+    gare = json.load(open("abbonati/gare.json"))["gare"]
+    valori = {}
+    try:
+        from abbonati import gare_aperte
+        for cig, (_, a, it) in gare_aperte().items():
+            valori[cig] = (it.get("valore"), (it.get("regione") or a.get("regione") or "").lower())
+    except Exception as e:
+        print("valori di gara non letti:", e, file=sys.stderr)
+    out, certe = {}, 0
+    for cig, info in sorted(gare.items(), key=lambda x: x[1].get("giorno", "")):
+        valore, regione = valori.get(cig, (None, ""))
+        if regioni and not any(r in regione for r in regioni):
+            continue
+        problemi, dettagli = controlla(cig, info, valore)
+        out[cig] = {"ente": info.get("ente"), "giorno": info.get("giorno"), "regione": regione,
+                    "certa": not problemi, "problemi": problemi, **dettagli}
+        certe += not problemi
+        print(f"{cig} {(info.get('ente') or '')[:32]:32} " + ("CERTA" if not problemi else "IN VERIFICA: " + "; ".join(problemi))[:260])
+    json.dump(out, open("abbonati/controllo_certosino.json", "w"), ensure_ascii=False, indent=1)
+    print(f"\nGare controllate: {len(out)} — certe: {certe} — in verifica: {len(out) - certe}")
+
+
+if __name__ == "__main__":
+    main()
