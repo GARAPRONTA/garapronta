@@ -1009,7 +1009,7 @@ def salva_gara(files, cart):
     return docs
 
 
-CONDIVISI = re.compile(r"https?://[^\s\"'<>]+/files/public/link/access/[A-Za-z0-9]{12,}|https?://[^\s\"'<>]*?(?:/index\.php)?/s/[A-Za-z0-9]{8,}|https?://(?:www\.)?dropbox\.com/[^\s\"'<>]+|"
+CONDIVISI = re.compile(r"https?://[^\s\"'<>]+/files/public/link/(?:access|download)/[A-Za-z0-9]{12,}|https?://[^\s\"'<>]*?(?:/index\.php)?/s/[A-Za-z0-9]{8,}|https?://(?:www\.)?dropbox\.com/[^\s\"'<>]+|"
                        r"https?://drive\.google\.com/[^\s\"'<>]+|https?://(?:[\w-]+\.)?sharepoint\.com/[^\s\"'<>]+", re.I)
 
 
@@ -1034,10 +1034,10 @@ def link_esterni(files, anche_pagine=True):
             except Exception:
                 pass
         # link spezzati su due righe nel PDF ("...access/pev7QtLP2Q\n   k0UEslgjz2TU6ew...")
-        t = re.sub(r"(/files/public/link/access/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
+        t = re.sub(r"(/files/public/link/(?:access|download)/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
         for u in CONDIVISI.findall(t.replace("\n", " ")):
             u = u.rstrip(".,;)")
-            if "/files/public/link/access/" in u:                  # condivisione della webmail dell'ente (Open-Xchange)
+            if "/files/public/link/access/" in u or "/files/public/link/download/" in u:   # webmail Carbonio dell'ente
                 out.append(u)
             elif "/s/" in u and "drive.google" not in u:            # Nextcloud / ownCloud: cartella o file condiviso
                 out.append(u.split("?")[0].rstrip("/") + "/download")
