@@ -11,7 +11,7 @@ on:
       tutte: { description: "1 = riscarica e ricontrolla TUTTE le gare degli abbonati", required: false, default: "" }
 permissions:
   contents: write
-concurrency: documenti
+concurrency: { group: "${{ github.event.inputs.tutte == '1' && 'abbonati-tutte' || 'documenti' }}", cancel-in-progress: false }
 jobs:
   completa:
     runs-on: ubuntu-latest
