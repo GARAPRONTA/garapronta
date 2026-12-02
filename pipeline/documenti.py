@@ -190,7 +190,7 @@ def testo_da(nome, data):
             f.write(data)
         r = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", f.name, "-"], capture_output=True, timeout=120)
         testo = r.stdout.decode("utf-8", "ignore")
-        if len(testo.strip()) < 300 and tipo_doc(nome) not in ("progetto", "modulistica"):
+        if len(testo.strip()) < 300 and tipo_doc(nome) not in ("progetto", "modulistica") and not _grafico(nome):
             testo = ocr_pdf(f.name) or testo      # PDF scansionato: lo leggo con l'OCR
         os.unlink(f.name)
         return "pdf", testo
@@ -965,8 +965,13 @@ SCRITTI = re.compile(r"comput|prezz|stima|capitolat|\bcsa\b|relazion|quadro.?eco
 
 
 def _utile(nome):
+    """REGOLA IMPERATIVA: ogni documento della gara si legge, tavole grafiche comprese (solo il formato decide)."""
+    return os.path.basename(nome).lower().endswith(UTILI)
+
+
+def _grafico(nome):
     b = os.path.basename(nome)
-    return b.lower().endswith(UTILI) and (not GRAFICI.search(b) or bool(SCRITTI.search(b)))
+    return bool(GRAFICI.search(b)) and not SCRITTI.search(b)
 
 
 def sbusta_p7m(data):
@@ -1017,9 +1022,9 @@ def espandi(files, livello=0):
         try:
             if arch == "zip":
                 with zipfile.ZipFile(io.BytesIO(data)) as z:
-                    for i in z.infolist()[:200]:
+                    for i in sorted(z.infolist()[:400], key=lambda i: _grafico(i.filename)):     # prima i documenti scritti, poi le tavole
                         lim = MAX_ARCH if i.filename.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE
-                        if not i.is_dir() and i.file_size < lim and _utile(i.filename) and len(interni) < 60:
+                        if not i.is_dir() and i.file_size < lim and _utile(i.filename) and len(interni) < 150:
                             interni.append((i.filename, z.read(i)))
                         elif not i.is_dir():
                             NON_LETTI.append(f"{os.path.basename(nome)}/{i.filename}")
@@ -1040,9 +1045,9 @@ def espandi(files, livello=0):
                                 break
                         else:
                             print(f"[rar] non riesco ad aprire {nome[:80]} ({len(data)//1024} KB)", file=sys.stderr)
-                    for root, _, fs in os.walk(f"{d}/x"):
-                        for f in fs:
-                            if _utile(f) and len(interni) < 40:
+                    tutti = sorted(((root, f) for root, _, fs in os.walk(f"{d}/x") for f in fs), key=lambda rf: _grafico(rf[1]))
+                    for root, f in tutti:
+                            if _utile(f) and len(interni) < 150:
                                 p = os.path.join(root, f)
                                 if os.path.getsize(p) < (MAX_ARCH if f.lower().endswith((".zip", ".7z", ".rar")) else MAX_FILE):
                                     interni.append((os.path.relpath(p, f"{d}/x"), open(p, "rb").read()))
