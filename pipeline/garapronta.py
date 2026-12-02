@@ -1044,7 +1044,7 @@ def scheda(a, it, soa, tipo):
 {oggetto}{cosa}<table role="presentation" cellpadding="0" cellspacing="0"><tr>
 <td style="font-size:26px;font-weight:700;letter-spacing:-.03em;color:{INK};padding-right:14px">{euro(it.get('valore'))}</td>
 <td style="font-size:12px;color:{INK2}">{html.escape(cats)}</td></tr></table>
-<div style="margin-top:12px">{badge} &nbsp;{scad_pill(it.get('scadenza') or a.get('scadenza'))}{(' &nbsp;' + pill('Regione vicina · ' + html.escape(regione(it) or ''), INK2, '#f0f0f3')) if it.get('_zona') == 'vicina' else ''}</div>
+<div style="margin-top:12px">{badge} &nbsp;{scad_pill(scad_di(it, a))}{(' &nbsp;' + pill('Regione vicina · ' + html.escape(regione(it) or ''), INK2, '#f0f0f3')) if it.get('_zona') == 'vicina' else ''}</div>
 {rib}
 {rib_comp}
 {breve}
@@ -2162,7 +2162,7 @@ def _scadenza(cig, giorno):
                     if not it.get("cig"):
                         continue
                     try:
-                        d = datetime.fromisoformat(s.replace("Z", "+00:00")).date() if s else None
+                        d = giorni_a(s)[0].date() if s else None      # in ora italiana
                     except Exception:
                         d = None
                     _SCAD[giorno][it["cig"]] = (d, it.get("descr") or a.get("titolo") or "", it.get("valore"))
