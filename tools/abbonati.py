@@ -88,6 +88,10 @@ def gare():
     for p in profili():
         avvisi = [a for l in per_giorno.values() for a in l]
         b, i, _, _ = g.per_iscritto(avvisi, p)
+        # giorno per giorno, come nella mail: entrano anche le gare delle regioni vicine che la mail di quel giorno ha mandato
+        for l in per_giorno.values():
+            bg, ig, _, _ = g.per_iscritto(l, p)
+            b, i = b + bg, i + ig
         soa = set(p["soa"])
         cercano = [(a, it) for a in avvisi for it in a["items"] if it.get("cat") and g.prevalente(it) not in soa
                    and soa & set(it["cat"]) and g.regione(it) in g.regioni_di(p)]
