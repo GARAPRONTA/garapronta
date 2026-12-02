@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T10:44:41.250665+00:00",
+ "aggiornato": "2026-12-02T10:50:36.410278+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -217,7 +217,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 43
   },
   "BD99015E06": {
    "giorno": "2026/11/03",
@@ -264,7 +264,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 5
   },
   "BDAF757614": {
    "giorno": "2026/11/09",
@@ -337,14 +337,19 @@
    "documenti": "ok",
    "tipi": [
     "altro",
+    "bando",
+    "capitolato",
     "dgue",
+    "disciplinare",
     "elenco_prezzi",
-    "modulistica"
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": true,
+   "parziale": false,
    "mancanti": 0,
    "elencati": null
   },
@@ -402,15 +407,21 @@
    "documenti": "ok",
    "tipi": [
     "altro",
+    "bando",
+    "capitolato",
     "computo",
-    "elenco_prezzi"
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 1
   },
   "BD9C91BCAD": {
    "giorno": "2026/11/03",
@@ -457,9 +468,9 @@
    "computo": false,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": null
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 8
   },
   "BDE4A6239E": {
    "giorno": "2026/11/20",
@@ -506,9 +517,9 @@
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": null
+   "parziale": true,
+   "mancanti": 6,
+   "elencati": 15
   },
   "BC9F6F206E": {
    "giorno": "2026/08/06",
@@ -2519,7 +2530,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 4
   },
   "BDDA24150F": {
    "giorno": "2026/11/19",
@@ -2606,7 +2617,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 5
   },
   "BDE53B7714": {
    "giorno": "2026/11/20",
