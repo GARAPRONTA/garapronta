@@ -1098,9 +1098,10 @@ def salva_gara(files, cart):
     quota = [0] * len(docs)
     for i, x in enumerate(docs):
         if x["tipo"] in TETTO:
-            quota[i] = min(len(x["testo"]), TETTO[x["tipo"]], budget)
+            quota[i] = min(len(x["testo"]), budget)     # interi: il TETTO conta solo come priorità, mai come taglio
             budget -= quota[i]
-    resto = [i for i, x in enumerate(docs) if x["tipo"] not in TETTO and x["testo"]]
+    # dal più corto al più lungo: la divisione del budget non taglia mai un documento grande se la gara sta nel totale
+    resto = sorted((i for i, x in enumerate(docs) if x["tipo"] not in TETTO and x["testo"]), key=lambda i: len(docs[i]["testo"]))
     for n, i in enumerate(resto):
         quota[i] = min(len(docs[i]["testo"]), budget // max(1, len(resto) - n))     # REGOLA: ogni documento si salva intero
         budget -= quota[i]
