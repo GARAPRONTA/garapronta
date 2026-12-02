@@ -273,6 +273,15 @@ def tipo_da_testo(tipo, testo):
         return "computo"
     if re.search(r"elenco\s+(dei\s+)?prezzi", testa, re.I) and (importi >= 3 or re.search(r"\beuro\s+[a-z]", testo[:20000], re.I)):
         return "elenco_prezzi"
+    # documenti che regolano la gara con nomi in codice ("su.38624.2026.prot.pdf"): li riconosco dalla prima pagina
+    testa2 = testo[:800]          # solo il frontespizio: un modulo che "cita" il disciplinare non è il disciplinare
+    if re.search(r"\bmod(\.|ello)\s*\w|elenco\s+(degli\s+)?elaborati|dichiarazion|fac.?simile|schema\s+di\s+(domanda|offerta)", testa2, re.I):
+        return tipo
+    for t, rx in (("disciplinare", r"disciplinare\s+di\s+gara"), ("bando", r"bando\s+di\s+gara|bando[-\s]+disciplinare"),
+                  ("lettera_invito", r"lettera\s+(di\s+)?invito"), ("capitolato", r"capitolato\s+speciale"),
+                  ("relazione", r"relazione\s+(tecnica|generale|illustrativa|descrittiva)")):
+        if re.search(rx, testa2, re.I):
+            return t
     return tipo
 
 
