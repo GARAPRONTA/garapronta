@@ -1821,7 +1821,7 @@ def pagina_gara(a, it, tipo):
         rischio = sorted([r for r in pes if r["diff"] <= -5], key=lambda r: r["diff"])[:4]
         buone = sorted([r for r in pes if r["diff"] >= 5], key=lambda r: -r["imp"])[:3]
         np_bassi = [r for r in el if (r["np"] or not r["fonte"]) and r.get("simili") and r["prezzo"]
-                    and r["simili"][0]["prezzo"] and r["prezzo"] < 0.85 * r["simili"][0]["prezzo"] and r["simili"][0]["sim"] >= 0.3]
+                    and r["simili"][0]["prezzo"] and r["prezzo"] and r["prezzo"] > 0 and r["prezzo"] < 0.85 * r["simili"][0]["prezzo"] and r["simili"][0]["sim"] >= 0.3]
         nota_rischi = ""
         if rischio or buone or np_bassi:
             li = "".join(f'<li><b>{e(nome_voce(r["descr"]))}</b> ({virgola(round(r["imp"] / ac["totale"] * 100, 1))}% dell\'importo): pagata '

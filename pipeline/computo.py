@@ -8,7 +8,7 @@ import re
 from collections import Counter
 
 NUM = r"\d{1,3}(?:[´'.’]\d{3})+(?:,\d+)?|\d+(?:,\d+)?"     # prima le migliaia col punto (1.286,21), poi i numeri semplici (1286,21)
-SOMMANO = re.compile(r"SOMMANO\s*\.*\s*(?P<um>[^\d\s][^\s]{0,12})?\s+(?P<n>(?:(?:" + NUM + r")\s+){1,4}(?:" + NUM + r"))\s*$", re.I)
+SOMMANO = re.compile(r"SOMMANO\s*\.*\s*(?P<um>a\s+corpo|[^\d\s][^\s]{0,12}(?:\s+(?:x|per|\*)\s+[^\d\s][^\s]{0,8})?)?\s+(?P<n>(?:-?(?:" + NUM + r")\s+){1,4}-?(?:" + NUM + r"))\s*$", re.I)
 INIZIO = re.compile(r"^\s{0,4}(\d{1,4}(?:\s*/\s*\d{1,4})?)\s{2,}(?=\S)")
 CODICE = re.compile(r"^[A-Z0-9][A-Za-z0-9_.\-/]*$")
 PREFISSO = re.compile(r"^([A-Z]{2,6})[_.\- ]?(\d{2})(?:[_.\-]|\b)")
@@ -41,7 +41,7 @@ def voci(testo):
         if not m:
             blocco.append(r)
             continue
-        numeri = [num(x) for x in re.findall(NUM, m.group("n"))]
+        numeri = [num(x) for x in re.findall(r"-?(?:" + NUM + r")", m.group("n"))]
         numeri = [x for x in numeri if x is not None]
         if len(numeri) < 2:
             blocco = []
@@ -82,7 +82,8 @@ def voci(testo):
         out.append({"cod": cod, "descr": d[:500], "um": (m.group("um") or "").strip(), "qta": qta, "prezzo": prezzo, "imp": imp})
         blocco = []
     # scarta righe senza importo plausibile
-    out = [v for v in out if v["imp"] and v["imp"] > 0]
+    out = [v for v in out if v["imp"] and (v["imp"] > 0 or (v["prezzo"] is not None and v["prezzo"] < 0 and v["qta"]
+                                                    and abs(v["qta"] * v["prezzo"] - v["imp"]) <= 0.05))]   # anche detrazioni/arrotondamenti
     # la lettura a tabella solo per i fogli di calcolo: sui PDF di PriMus scambierebbe le righe di misura per voci
     return out if len(out) >= 3 or not testo.startswith(FOGLIO) else (voci_tabella(testo) or out)
 
