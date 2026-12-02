@@ -1218,8 +1218,8 @@ def una(url, cart, cig="", titolo=""):
         esito, metodo, files = gara(cig, url, titolo)
     except Exception as e:
         esito, metodo, files = f"errore {type(e).__name__}", "diretto", []
+    scaricati_pagina = len(files)          # prima di togliere i doppioni: lo stesso file elencato due volte conta come scaricato
     files = senza_doppi(files)
-    scaricati_pagina = len(files)
     # progetto su cloud esterno (link dentro un PDF di gara)
     # le pagine generiche dell'ente le seguo solo se il computo non c'è già (costano tempo)
     esterni, presi = link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files)), 0
