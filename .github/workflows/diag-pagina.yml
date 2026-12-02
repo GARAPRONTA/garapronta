@@ -30,6 +30,10 @@ jobs:
               testo = re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()
               if re.search(r"download|documento|allegat|lotto|comunicaz|avvis|chiarim|bando|disciplin|capitol|progett", m.group(1) + testo, re.I):
                   print("A:", testo[:110], "->", html.unescape(m.group(1))[:200])
+          for m in re.finditer(r'<a[^>]+href="#"[^>]*>.*?</a>', t, re.S):
+              print("GREZZO:", re.sub(r"\s+", " ", m.group(0))[:600])
+          i0 = t.find("Disciplinare di gara (All. 3)")
+          print("INTORNO:", re.sub(r"\s+", " ", t[i0-1500:i0+300]))
           corpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", t)))
           i = corpo.find("Dettaglio")
           for k in range(max(0, i), min(len(corpo), i + 8000), 400):
