@@ -1583,8 +1583,8 @@ def blocco_concorrenza(co, rq):
                 f'Vincitori molto diversi ({co["diversi"]} imprese su {co["n"]} gare): il mercato è aperto.'
                 if co.get("diversi", 0) >= co["n"] * 0.7 else "")
         dove = ("di " + e(co["dove"])) if co["livello"] == "E" else e(co["dove"])
-        pezzi.append(f'<h2>Contro chi giochi</h2><p class="uff">Ultimi 3 anni, gare {e(co["cat"])} {dove}: <b>{co["n"]} gare</b>'
-                     + (f', di solito arrivano <b>{int(co["off"])} offerte</b>' if co.get("off") else "") + '.</p>'
+        pezzi.append(f'<h2>Contro chi giochi</h2><p class="uff">Ultimi 3 anni, gare {e(co["cat"])} {dove}: <b>{co["n"]} gare</b> di ogni procedura'
+                     + (f', di solito arrivano <b>{int(co["off"])} offerte</b> (comprese le negoziate, dove offrono solo i pochi invitati: per le gare uguali a questa vale il numero indicato sopra nelle gare gemelle)' if co.get("off") else "") + '.</p>'
                      + (f'<p style="margin-top:6px">{e(giud)}</p>' if giud else "")
                      + (f'<p class="uff" style="margin-top:8px">Chi ha vinto più spesso:</p>'
                         f'<ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{li}</ul>' if li else ""))
