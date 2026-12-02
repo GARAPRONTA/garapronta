@@ -101,9 +101,8 @@ def link_file(html, base):
         m = re.search(r"actionPath=(/ExtStr2)?/do/FrontEnd/DocDig/downloadDocumentoPubblico\.action.*?[?&]id=(\d+)", u)
         if m:
             radice = u.split("/it/ppgare_detail.wp")[0].split("/ppgare_detail.wp")[0]
-            cod = re.search(r"codice=([A-Za-z0-9_-]+)", base + " " + " ".join(trovati))
-            u = (f"{radice}/do/FrontEnd/DocDig/downloadDocumentoPubblico.action?"
-                 + (f"codice={cod.group(1)}&" if cod else "") + f"id={m.group(2)}&idprg=")
+            # è il link "Scarica il documento di origine" della pagina con le firme (pos=1: il PDF senza la busta della firma)
+            u = f"{radice}/do/FrontEnd/FirmaDigitale/downloadDocumentoPubblico.action?id={m.group(2)}&idprg=PG&pos=1&uuid="
         if u not in visti and urlparse(u).scheme in ("http", "https"):
             visti.add(u)
             out.append(u)
