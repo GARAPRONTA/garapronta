@@ -17,8 +17,9 @@ jobs:
           import re, html, documenti as D
           u = "${{ inputs.url }}"
           ct, b, fin = None, None, None
-          r = D.apri(u)
-          b = r[1] if isinstance(r, tuple) else r
+          r = D._get(u)
+          print("TIPO RISPOSTA:", type(r))
+          b = r[-1] if isinstance(r, tuple) else (r.read() if hasattr(r, "read") else r)
           t = b.decode("utf-8", "ignore") if isinstance(b, bytes) else str(b)
           print("URL FINALE:", r[0] if isinstance(r, tuple) else "?", "BYTE:", len(t))
           for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
