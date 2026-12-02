@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T11:18:04.403343+00:00",
+ "aggiornato": "2026-12-02T11:37:29.512194+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -174,29 +174,6 @@
    "mancanti": 0,
    "elencati": null
   },
-  "BD98FF7547": {
-   "giorno": "2026/11/03",
-   "ente": "Societa' Abruzzese per Servizio Idrico Integrato Spa - In Breve S.a.s.i. - S.p.a.",
-   "titolo": "FSC 2021-2027. Intervento “Razionalizzazione del sistema depurativo e adeguamento strutturale, impiantistico e tecnologi",
-   "link": "https://gare.sasispa.it/gare/dettaglio.php?codice=133",
-   "abbonati": [
-    "00651720666"
-   ],
-   "documenti": "ok",
-   "tipi": [
-    "altro",
-    "avviso",
-    "bando",
-    "disciplinare",
-    "modulistica"
-   ],
-   "computo": false,
-   "cosa_si_fa": true,
-   "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
-   "elencati": 19
-  },
   "BDD6647689": {
    "giorno": "2026/11/18",
    "ente": "Comune di Pontecorvo",
@@ -212,37 +189,11 @@
     "elenco_prezzi"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
    "parziale": true,
    "mancanti": 0,
    "elencati": 43
-  },
-  "BD99015E06": {
-   "giorno": "2026/11/03",
-   "ente": "Societa' Abruzzese per Servizio Idrico Integrato Spa - In Breve S.a.s.i. - S.p.a.",
-   "titolo": "FSC 2021-2027. Intervento “Razionalizzazione del sistema depurativo e adeguamento strutturale, impiantistico e tecnologi",
-   "link": "https://gare.sasispa.it/gare/dettaglio.php?codice=134",
-   "abbonati": [
-    "00651720666"
-   ],
-   "documenti": "ok",
-   "tipi": [
-    "altro",
-    "avviso",
-    "bando",
-    "capitolato",
-    "computo",
-    "elenco_prezzi",
-    "modulistica",
-    "relazione"
-   ],
-   "computo": true,
-   "cosa_si_fa": false,
-   "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": null
   },
   "BDD1E45A50": {
    "giorno": "2026/11/17",
@@ -339,17 +290,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "mai provati",
    "tipi": [
     "altro",
+    "bando",
+    "capitolato",
     "dgue",
+    "disciplinare",
     "elenco_prezzi",
-    "modulistica"
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
    "computo": true,
    "cosa_si_fa": true,
    "scheda": true,
-   "parziale": true,
+   "parziale": false,
    "mancanti": 0,
    "elencati": null
   },
@@ -378,7 +334,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "mai provati",
    "tipi": [
     "altro",
     "capitolato",
@@ -390,7 +346,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -417,7 +373,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -462,14 +418,15 @@
    "tipi": [
     "altro",
     "bando",
+    "capitolato",
     "disciplinare",
     "modulistica"
    ],
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
+   "parziale": false,
+   "mancanti": 0,
    "elencati": 8
   },
   "BDE4A6239E": {
@@ -519,7 +476,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": null
+   "elencati": 15
   },
   "BC9F6F206E": {
    "giorno": "2026/08/06",
@@ -1623,25 +1580,6 @@
    "mancanti": 0,
    "elencati": null
   },
-  "BDCEF46207": {
-   "giorno": "2026/11/17",
-   "ente": "Provincia di Pistoia",
-   "titolo": "CONSOLIDAMENTO OPERE DI SOSTEGNO INFRASTRUTTURA STRADALE IN ADIACENZA AL RIO DI CASELLI E ADEGUAMENTO ATTRAVERSAMENTO ST",
-   "link": "https://provincia.pistoia.it/gara/2026/11/procedura-aperta-su-start-consolidamento-opere-di-sostegno-infrastruttura-stradale",
-   "abbonati": [
-    "00651720666"
-   ],
-   "documenti": "ok",
-   "tipi": [
-    "altro"
-   ],
-   "computo": false,
-   "cosa_si_fa": false,
-   "scheda": true,
-   "parziale": true,
-   "mancanti": 0,
-   "elencati": 2
-  },
   "BDD25D8A6D": {
    "giorno": "2026/11/17",
    "ente": "Comune di Cortona",
@@ -2237,7 +2175,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "bloccata (START non raggiungibile: URLError)",
    "tipi": [
     "altro",
     "disciplinare",
@@ -2258,7 +2196,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "bloccata (HTTP 403)",
    "tipi": [
     "altro",
     "bando"
@@ -2278,7 +2216,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "ok",
    "tipi": [
     "altro",
     "bando",
@@ -2325,7 +2263,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "ok",
    "tipi": [
     "altro",
     "capitolato",
@@ -2348,7 +2286,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "bloccata (HTTP 403)",
    "tipi": [
     "altro",
     "bando",
@@ -2370,7 +2308,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "mai provati",
+   "documenti": "ok",
    "tipi": [
     "altro",
     "bando",
@@ -2541,7 +2479,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "mai provati",
    "tipi": [
     "altro",
     "avviso",
@@ -2549,7 +2487,7 @@
     "computo"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -2792,7 +2730,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -2836,7 +2774,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": true,
+   "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
