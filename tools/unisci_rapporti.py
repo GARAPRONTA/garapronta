@@ -2,7 +2,7 @@
 
 Due processi che girano insieme (giro degli abbonati e ripresa di una singola gara) scrivono lo stesso registro: senza
 unione l'ultimo che arriva cancella le righe dell'altro e le gare tornano "mai provati" pur avendo i documenti.
-Regola: per ogni gara si tiene la riga migliore (documenti ok, meno documenti mancanti, più file); nessuna riga si perde.
+Regola: per ogni gara si tiene la riga migliore (documenti ok, meno documenti mancanti; a parità la più recente); nessuna riga si perde.
 Uso: python tools/unisci_rapporti.py  (dopo git fetch origin main, prima del commit)
 """
 import json
@@ -10,7 +10,7 @@ import subprocess
 
 
 def _bonta(r):
-    return (r.get("esito") == "ok", -(r.get("mancanti") or 0), r.get("file") or 0)
+    return (r.get("esito") == "ok", -(r.get("mancanti") or 0))      # a parità vince la riga più recente (quella locale)
 
 
 def unisci(remoto, locale):
