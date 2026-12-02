@@ -29,6 +29,11 @@ jobs:
                   hr = a.get_attribute("href") or ""
                   if t or "download" in hr.lower():
                       print("LINK:", t[:100], "->", hr[:160])
-              print("TESTO:", re.sub(r"\s+", " ", pg.inner_text("body"))[:4000])
+              t = re.sub(r"\s+", " ", pg.inner_text("body"))
+              i = t.find("Sezione contenuti")
+              for k in range(max(0, i), min(len(t), i + 12000), 400):
+                  print("TESTO:", t[k:k+400])
+              for a in pg.query_selector_all("#mainarea a, .main a, a[href*='download'], a[href*='Documento']"):
+                  print("MAIN:", (a.inner_text() or "").strip()[:100], "->", (a.get_attribute("href") or "")[:200])
               b.close()
           PY
