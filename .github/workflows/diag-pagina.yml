@@ -38,7 +38,14 @@ jobs:
           ls = lettori.link_file(t, u)
           print("LINK_FILE:", len(ls))
           for l in ls: print("LF:", l)
-          for l in ls[:3]:
+          j = t.find("function onDownloadSignedDoc")
+          print("JS:", re.sub(r"\s+", " ", t[j:j+1500]) if j >= 0 else "non nella pagina")
+          for sc in re.findall(r'<script[^>]+src="([^"]+)"', t):
+              print("SCRIPT:", sc)
+          fr = "https://appalti.comune.pescara.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=/ExtStr2/do/FrontEnd/DocDig/downloadDocumentoPubblico.action&currentFrame=7&id=63039&idprg="
+          r3 = D._get(fr)
+          print("FRAME:", r3[0], r3[1].get("content-type"), r3[1].get("content-disposition"), r3[2][:12], len(r3[2]))
+          for l in ls[:1]:
               r2 = D._get(l)
               print("GET:", l[-60:], r2[0], r2[1].get("content-type"), r2[1].get("content-disposition"), r2[2][:12])
           corpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", t)))
