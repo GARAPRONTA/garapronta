@@ -19,13 +19,13 @@ jobs:
           ct, b, fin = None, None, None
           for _ in range(4):           # la piattaforma risponde con l'indirizzo vero: lo seguo nella stessa sessione
               r = D._get(u)
-              b = r[-1] if isinstance(r, tuple) else r
+              b = r[2]; print("STATO:", r[0], "URL:", r[3])
               tt = (b.decode("utf-8", "ignore") if isinstance(b, bytes) else str(b)).strip()
               if len(tt) < 400 and tt.startswith("http"):
                   D._referer[0] = u; u = tt; print("SEGUO:", u); continue
               break
           t = b.decode("utf-8", "ignore") if isinstance(b, bytes) else str(b)
-          print("URL FINALE:", r[0] if isinstance(r, tuple) else "?", "BYTE:", len(t))
+          print("URL FINALE:", r[3], "BYTE:", len(t))
           for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
               testo = re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()
               if re.search(r"download|documento|allegat|lotto|comunicaz|avvis|chiarim|bando|disciplin|capitol|progett", m.group(1) + testo, re.I):
