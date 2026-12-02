@@ -43,7 +43,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
 <table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OG 8</b> · prevalente</td><td style="text-align:right">575.344 €</td><td style="text-align:right">II</td></tr></table>
 <p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
-<table style="margin-top:10px"><tr><th>Garanzia provvisoria</th><td>2% dell'importo (circa 11.507 €)</td></tr></table>
+<table style="margin-top:10px"><tr><th>Sopralluogo</th><td>non obbligatorio</td></tr><tr><th>Garanzia provvisoria</th><td>1% dell'importo (circa 5.753 €)</td></tr></table>
 <script>
 (function(){
 var D={"tot": 575344.43, "cats": [{"c": "OG8", "imp": 575344.43, "r": "prevalente"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
@@ -78,7 +78,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270107T130000"}],T="Pr
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE0A810639.ics";a.click();}
 </script>
-<h2>Il cantiere</h2><p class="uff">Durata dei lavori, penale e anticipazione non risultano nei documenti scaricati: chiedile alla stazione appaltante prima di fare l'offerta.</p>
+<h2>Il cantiere</h2><table><tr><th>Anticipazione</th><td>20% del contratto · circa 115.069 € all'avvio dei lavori</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">21,89%</div><p class="uff">Ribasso mediano di 31 gare OG8 tra 150.000 € e 1 milione in Abruzzo (2023-2025). Metà delle gare tra <b>6,69%</b> e <b>24,08%</b> · 31 gare · in media 13 offerte.</p>
@@ -88,7 +88,7 @@ L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjec
 <p class="f" style="text-align:left;margin-top:8px">I prezzi dei prezzari comprendono le spese generali (13-17%) e l'utile d'impresa (10%) previsti dall'allegato I.7 del codice: il ribasso limite è il punto in cui l'utile si azzera. Calcolo fatto supponendo che i prezzi del progetto siano quelli del prezzario regionale. Non è un consiglio d'offerta: se compri i materiali sotto prezzario o hai squadre più produttive, il tuo limite è più alto.</p>
 <p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>
 
-<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2><p class="uff">Accordo quadro: abbiamo letto 10 documenti e il computo metrico non c&#x27;è, perché i singoli lavori si definiscono dopo, con contratti applicativi. Per l&#x27;offerta contano l&#x27;elenco prezzi e il capitolato.</p></div>
+<div class="card" id="computo"><h2 style="margin-top:0;color:#007aff">Analisi del computo metrico</h2><p class="uff">Il computo metrico è tra i documenti di gara ma non si lascia leggere voce per voce (probabilmente è una scansione o una tabella in un formato non standard). Aprilo dal link ai documenti: lo ricontrolliamo ogni notte.</p></div>
 
 
 <div class="card"><table>
