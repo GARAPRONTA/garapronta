@@ -8,32 +8,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: Link e titoli della pagina (anche dopo il JavaScript)
+      - name: Pagina come la vede il programma dei documenti
         run: |
-          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
-          python - <<'PY'
-          import re
-          from playwright.sync_api import sync_playwright
+          cd pipeline && python - <<'PY'
+          import re, html, documenti as D
           u = "${{ inputs.url }}"
-          with sync_playwright() as p:
-              b = p.chromium.launch(); pg = b.new_page(user_agent="GaraPronta (avvisi di gara per imprese edili)")
-              pg.goto(u, wait_until="networkidle", timeout=90000)
-              print("TITOLO:", pg.title())
-              for h in pg.query_selector_all("h1,h2,h3,h4,legend,.titolo,.title"):
-                  t = h.inner_text().strip()
-                  if t: print("SEZ:", t[:120])
-              for a in pg.query_selector_all("a"):
-                  t = (a.inner_text() or "").strip().replace("\n", " ")
-                  hr = a.get_attribute("href") or ""
-                  if t or "download" in hr.lower():
-                      print("LINK:", t[:100], "->", hr[:160])
-              t = re.sub(r"\s+", " ", pg.inner_text("body"))
-              i = t.find("Sezione contenuti")
-              for k in range(max(0, i), min(len(t), i + 12000), 400):
-                  print("TESTO:", t[k:k+400])
-              for a in pg.query_selector_all("#mainarea a, .main a, a[href*='download'], a[href*='Documento']"):
-                  print("MAIN:", (a.inner_text() or "").strip()[:100], "->", (a.get_attribute("href") or "")[:200])
-              b.close()
+          ct, b, fin = None, None, None
+          r = D.apri(u)
+          b = r[1] if isinstance(r, tuple) else r
+          t = b.decode("utf-8", "ignore") if isinstance(b, bytes) else str(b)
+          print("URL FINALE:", r[0] if isinstance(r, tuple) else "?", "BYTE:", len(t))
+          for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
+              testo = re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()
+              if re.search(r"download|documento|allegat|lotto|comunicaz|avvis|chiarim|bando|disciplin|capitol|progett", m.group(1) + testo, re.I):
+                  print("A:", testo[:110], "->", html.unescape(m.group(1))[:200])
+          corpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", t)))
+          i = corpo.find("Dettaglio")
+          for k in range(max(0, i), min(len(corpo), i + 8000), 400):
+              print("T:", corpo[k:k+400])
           PY
