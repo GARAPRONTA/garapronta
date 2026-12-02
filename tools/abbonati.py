@@ -5,7 +5,7 @@ nelle sue categorie e regioni (anche dove la sua categoria è secondaria), e per
   python tools/abbonati.py documenti   -> riprova i documenti mancanti, falliti o parziali (pipeline/documenti.py, giorno per giorno)
   python tools/abbonati.py schede      -> scheda web per OGNI gara di lavori ancora aperta in Italia (niente link rotti)
 """
-import glob, gzip, json, os, re, subprocess, sys
+import glob, gzip, html, json, os, re, subprocess, sys
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 sys.path.insert(0, "pipeline")
@@ -180,6 +180,27 @@ def schede():
         except Exception as ex:
             print("  schede", giorno, ex, flush=True)
     print("Schede delle gare aperte scritte:", n)
+    avvisa_chiuse()
+
+
+def avvisa_chiuse():
+    """Scheda di una gara che il portale dà per annullata/revocata/aggiudicata: avviso in testa, così nessuno la crede aperta."""
+    g.esito_documenti({"cig": ""})
+    k = 0
+    for cig, r in g._RAPPORTI.items():
+        f = f"g/{cig}.html"
+        if cig == "_" or not os.path.exists(f) or not g.chiusa_sul_portale({"cig": cig}):
+            continue
+        h = open(f, encoding="utf-8").read()
+        if 'id="gara-chiusa"' in h:
+            continue
+        avviso = ('<div id="gara-chiusa" style="background:#b91c1c;color:#fff;padding:14px 18px;font:600 16px/1.4 system-ui,sans-serif">'
+                  f'Gara non più aperta. Sul portale dell\'ente risulta: {html.escape(r.get("stato_portale") or "")}. '
+                  'Le informazioni sotto sono solo per memoria.</div>')
+        h = re.sub(r"(<body[^>]*>)", r"\1" + avviso.replace("\\", "\\\\"), h, count=1)
+        open(f, "w", encoding="utf-8").write(h)
+        k += 1
+    print("Schede di gare chiuse sul portale con avviso:", k)
 
 
 if __name__ == "__main__":
