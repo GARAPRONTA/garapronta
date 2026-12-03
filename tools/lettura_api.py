@@ -102,7 +102,7 @@ def parti(cig):
 def costo(usage, modello):
     pi, po = PREZZO[modello]
     i = usage.get("input_tokens", 0) + usage.get("cache_read_input_tokens", 0) + usage.get("cache_creation_input_tokens", 0)
-    o = usage.get("output_tokens", 0)
+    o = usage.get("output_tokens", 0)   # comprende il ragionamento interno (pagato come uscita)
     return i, o, i / 1e6 * pi + o / 1e6 * po
 
 
@@ -111,7 +111,7 @@ def main(cigs):
     for c in cigs:
         print(f"{c}: {len(P[c])} parti, {sum(map(len, P[c])):,} caratteri", flush=True)
     rich = [{"custom_id": f"{c}-{i:03d}", "params": {
-        "model": LETTORE, "max_tokens": 8000, "system": SYS_LETTORE,
+        "model": LETTORE, "max_tokens": 32000, "system": SYS_LETTORE,
         "messages": [{"role": "user", "content": f"Gara CIG {c}, parte {i + 1} di {len(P[c])}.\n\n{t}"}]}}
         for c in cigs for i, t in enumerate(P[c])]
     R = batch(rich, "lettura")
@@ -123,6 +123,7 @@ def main(cigs):
             t, u, stop = R.get(f"{c}-{i:03d}", (None, {}, "assente"))
             if t is None or stop == "max_tokens":
                 conti[c]["parti_fallite"] += 1
+            conti[c]["ragionamento_lettura"] = conti[c].get("ragionamento_lettura", 0) + (u.get("output_tokens_details") or {}).get("thinking_tokens", 0)
             i_, o_, e_ = costo(u, LETTORE)
             conti[c]["lettura"] = [conti[c]["lettura"][0] + i_, conti[c]["lettura"][1] + o_, conti[c]["lettura"][2] + e_]
             sez.append(f"## parte_{i + 1:03d}" + (f" [ATTENZIONE: {stop}]" if stop != "end_turn" else "") + f"\n{t or ''}")
