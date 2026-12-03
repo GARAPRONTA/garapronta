@@ -1,0 +1,364 @@
+{
+ "cig": "BDC558E7B9",
+ "pubblicata": "2026-11-13",
+ "anac": {
+  "importo": 43800,
+  "scadenza": "2026-12-06"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 43.800,00 € = 43.800,00 € (bando/disciplinare); coincide con il valore ANAC (43.800,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "DISCORDE",
+   "testo": "Scadenza nei documenti 09/12/2026, su ANAC 06/12/2026: verificare rettifiche sul portale."
+  },
+  {
+   "tipo": "data",
+   "esito": "IMPOSSIBILE",
+   "testo": "scadenza_quesiti: 24/11/2026 è già passata (refuso? pubblicata il 13/11/2026)."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (6 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "43.800,00 € = 43.800,00 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Base d'appalto 306.600,00 + IVA (7 lotti da 43.800,00) e progetto complessivo 400.000,00 confermati dai contesti. Il valore stimato di 827.820,00 è una base di calcolo diversa (include opzioni di proroga, rinnovo e quinto d'obbligo), non una contraddizione."
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica 296.800,00 a misura soggetti a ribasso, ma 296.800 + 9.800 = 306.600, quindi 296.800 comprende la manodopera. La dicitura 'al netto di manodopera' nel valore non è confermata. Inoltre il disciplinare cita 42.400,00 invece di 42.218,82 per la manodopera."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "42.218,82 è confermato (disciplinare e determina; 6.031,26 per lotto), ma il disciplinare cita 42.400,00 nella sezione sull'offerta economica. Inoltre la manodopera non è 'non soggetta a ribasso' in senso stretto: il ribasso si applica a un importo comprensivo della manodopera, che però non è ribassabile (Modello B). Da chiarire."
+   },
+   "oneri_sicurezza": {
+    "esito": "dubbio",
+    "nota": "9.800,00 totali (1.400 per lotto) confermati da disciplinare, determina e relazione. Il capitolato riporta 1.500,00. Le affermazioni su giustificazioni e ITACA non sono supportate dai contesti."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Contratto a misura confermato dal disciplinare e dal capitolato."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "Durata di 1 anno confermata. La decorrenza varia (stipula dell'accordo, contratto del lotto, consegna lavori) ma non cambia la durata. Proroga e rinnovo sono incoerenti tra documenti (vedi contraddizioni). Il DVR cita 3 anni."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Categoria OG3 prevalente, 43.800,00 per lotto, subappaltabile confermata. La classifica non è indicata in modo leggibile nel contesto (colonna 'Classifica' con 'SI' nella tabella); va chiarita."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo confermato da disciplinare e determina. Resta incoerente il tipo di procedura (aperta/negoziata)."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio, in proprio, a pena di esclusione, secondo il disciplinare. Il manuale operativo prevede genericamente la richiesta via piattaforma 'se prevista'; non è una vera contraddizione."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "06/12/2026 ore 10:00 e prima seduta 09/12/2026 ore 09:15 confermate. Mancano 3 giorni: scadenza imminente."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Termine quesiti 24/11/2026 ore 11:00 già scaduto (oggi 3/12/2026). Le risposte devono essere pubblicate almeno 6 giorni prima della scadenza, cioè entro il 30/11. L'indicazione 'almeno 12 giorni prima' non è confermata dai contesti."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria non dovuta nel disciplinare, 2% nel capitolato (discordanza). Le altre affermazioni (10 giorni, massimale 5%) non sono verificabili dai contesti riportati."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Avellino/SUA. Il RUP è l'ing. Francesco della Sala; l'ing. Francesco Carro è il Responsabile del Procedimento di gara presso la SUA (due ruoli diversi). La 'contraddizione' sul RUP non è confermata."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "La determina indica il ricorso al TAR Campania – Salerno. Questo è un rimedio giurisdizionale contro la determina, non un foro contrattuale. Il foro per le controversie non è indicato nei contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto ammesso se indicato in offerta; OG3 entro il 49,99%. Le altre affermazioni (20% PMI, cascata) non sono verificabili dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Tipo di procedura (disciplinare)",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare parla di 'procedura negoziata' e di 'procedura aperta' nella stessa premessa. Il resto dell'atto (titolo, criterio, termini, apertura a tutti) indica la procedura aperta.",
+    "perche_conta": "Incide su chi può partecipare e sul fatto che serva un invito.",
+    "domanda_alla_stazione_appaltante": "Confermate che la procedura è aperta a tutti gli operatori e che 'negoziata' è un refuso?"
+   },
+   {
+    "titolo": "Tipo di procedura (determina e inviti)",
+    "esito": "vera_rilevante",
+    "motivo": "La determina prevede la procedura aperta ma poi parla di operatori da invitare alla procedura negoziata, individuati dal RUP dall'Albo.",
+    "perche_conta": "Se vi fosse invito, chi non è invitato non potrebbe partecipare.",
+    "domanda_alla_stazione_appaltante": "Gli inviti dell'Albo si applicano a questa gara o riguardano un'altra procedura? Qualunque operatore qualificato può presentare offerta?"
+   },
+   {
+    "titolo": "Importo complessivo dell'accordo quadro",
+    "esito": "falsa",
+    "motivo": "827.820,00 è il valore globale stimato ex art. 14 (include proroga, rinnovo, quinto); 306.600,00 è la base d'appalto. Basi di calcolo diverse, e il capitolato lo spiega.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo per lotto",
+    "esito": "falsa",
+    "motivo": "43.800,00 è l'importo lavori; 57.142,86 è il totale del quadro economico (con somme a disposizione). Cose diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri di sicurezza non soggetti a ribasso",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare, determina, relazione e DVR indicano 1.400,00 per lotto (9.800 totali); il capitolato indica 1.500,00.",
+    "perche_conta": "Gli oneri non sono ribassabili: incidono sull'importo e sulla composizione dell'offerta.",
+    "domanda_alla_stazione_appaltante": "Gli oneri di sicurezza per lotto sono 1.400,00 o 1.500,00?"
+   },
+   {
+    "titolo": "Importo lavori soggetti a ribasso e manodopera",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica 42.400,00 per la manodopera nell'offerta economica e 42.218,82 nella sezione importi (confermato anche dalla determina).",
+    "perche_conta": "La manodopera va indicata nel Modello B; un importo errato può causare anomalie o esclusione.",
+    "domanda_alla_stazione_appaltante": "Il costo della manodopera da considerare è 42.218,82 (6.031,26 per lotto) o 42.400,00?"
+   },
+   {
+    "titolo": "Decorrenza della durata dell'accordo quadro",
+    "esito": "vera_minore",
+    "motivo": "Stipula dell'accordo, contratto di lotto o consegna dei lavori: sfumature diverse ma la durata resta di 1 anno.",
+    "perche_conta": "Incide poco sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Da quale momento decorre l'anno di durata?"
+   },
+   {
+    "titolo": "Durata nel DVR",
+    "esito": "vera_minore",
+    "motivo": "Il DVR dice 3 anni nel paragrafo generale e 12 mesi nello stesso paragrafo per i contratti specifici; documento di sicurezza con errori evidenti.",
+    "perche_conta": "La durata di riferimento è quella del disciplinare (1 anno).",
+    "domanda_alla_stazione_appaltante": "Il DVR va aggiornato alla durata di 1 anno?"
+   },
+   {
+    "titolo": "Durata massima con proroga e rinnovo",
+    "esito": "vera_rilevante",
+    "motivo": "La determina prevede 1 anno prorogabile di 12 mesi (max 4 anni); il capitolato proroga di 6 mesi e rinnovo di 12.",
+    "perche_conta": "Cambia la durata potenziale del vincolo e il valore del contratto.",
+    "domanda_alla_stazione_appaltante": "Quali sono la durata della proroga e del rinnovo e la durata massima complessiva?"
+   },
+   {
+    "titolo": "Durata della proroga nel disciplinare",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare riporta 'dodici sei mesi', incoerente; il capitolato dice sei mesi.",
+    "perche_conta": "Cambia la durata del vincolo.",
+    "domanda_alla_stazione_appaltante": "La proroga è di sei o dodici mesi?"
+   },
+   {
+    "titolo": "Importo dell'opzione di proroga",
+    "esito": "vera_minore",
+    "motivo": "153.3000,00 è un evidente refuso di 153.300,00 (confermato anche dalla tabella e dal 50% di 306.600).",
+    "perche_conta": "Nessun effetto sostanziale.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di lotti per il rinnovo",
+    "esito": "vera_minore",
+    "motivo": "Il rinnovo cita 'tutti e 4 i lotti' ma l'importo 306.600,00 corrisponde a 7 lotti: refuso evidente.",
+    "perche_conta": "Chiarire solo per l'opzione di rinnovo.",
+    "domanda_alla_stazione_appaltante": "Il rinnovo riguarda tutti e 7 i lotti?"
+   },
+   {
+    "titolo": "Termine per la stipula del contratto",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica sia 30 sia 60 giorni dall'aggiudicazione.",
+    "perche_conta": "Incide sui tempi per garanzia definitiva e organizzazione.",
+    "domanda_alla_stazione_appaltante": "Il termine di stipula è 30 o 60 giorni?"
+   },
+   {
+    "titolo": "Validità dell'offerta",
+    "esito": "vera_rilevante",
+    "motivo": "3 mesi dall'invio del bando (che peraltro è la durata del procedimento), 180 giorni nel Modello B (che cita l'art. 32 del vecchio D.Lgs. 50/2016).",
+    "perche_conta": "Il Modello B impegna a 180 giorni: vincolo più lungo.",
+    "domanda_alla_stazione_appaltante": "Qual è il periodo di validità dell'offerta richiesto?"
+   },
+   {
+    "titolo": "Soglia di anomalia: superiore o pari o superiore",
+    "esito": "vera_rilevante",
+    "motivo": "Due formule diverse per l'esclusione automatica ('superiore' / 'pari o superiore') e arrotondamento alla quarta o terza cifra decimale.",
+    "perche_conta": "Può decidere esclusione o aggiudicazione al limite.",
+    "domanda_alla_stazione_appaltante": "Sono esclusi i ribassi superiori o pari/superiori alla soglia? Arrotondamento a terza o quarta cifra?"
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare: non dovuta; capitolato: 2% del prezzo base.",
+    "perche_conta": "Incide su costi e ammissione.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è dovuta?"
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Sono voci di documenti diversi (quadro economico, impegno di spesa della stazione appaltante), non l'importo a carico del concorrente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Incentivi per funzioni tecniche",
+    "esito": "falsa",
+    "motivo": "Importi diversi riferiti a basi diverse (per lotto, totale, solo fase di affidamento); spese interne della stazione appaltante.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero e codifica dei lotti nella determina",
+    "esito": "falsa",
+    "motivo": "I contesti mostrano i lotti 1-7 completi nella determina; il lotto 6 è in sequenza, nessuna mancanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codifica dei sottoambiti",
+    "esito": "vera_minore",
+    "motivo": "Sigle S.01 (capitolato) e O.01 (atti): discordanza solo di etichetta.",
+    "perche_conta": "Solo identificazione dei lotti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Responsabile Unico del Progetto",
+    "esito": "falsa",
+    "motivo": "Il disciplinare indica della Sala come RUP e Carro come RdP di gara, ruoli diversi. La citazione della relazione non è stata ritrovata, ma conferma comunque della Sala come RUP.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Prezziario di riferimento",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato cita il prezziario regionale Campania 2026 in un punto e 2025 in un altro.",
+    "perche_conta": "Il ribasso si applica all'elenco prezzi: cambia i prezzi unitari.",
+    "domanda_alla_stazione_appaltante": "L'elenco prezzi deriva dal prezziario Campania 2025 o 2026?"
+   },
+   {
+    "titolo": "Attività oggetto dell'accordo (DVR e domanda)",
+    "esito": "vera_minore",
+    "motivo": "Il DVR cita lo sfalcio erba, la domanda il trattamento antighiaccio; il DVR è un documento con residui di altri appalti.",
+    "perche_conta": "Chiarire se lo sfalcio rientra nelle attività.",
+    "domanda_alla_stazione_appaltante": "Lo sfalcio erba è compreso nelle prestazioni?"
+   },
+   {
+    "titolo": "Fornitura dei prodotti antigelo (sale)",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato prevede la fornitura da parte della stazione appaltante, e in caso di necessità dell'appaltatore al prezzo di elenco: regime complementare, non contraddittorio.",
+    "perche_conta": "Prevedere la possibile fornitura nei costi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di innesco dello sgombero neve",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato indica 3-5 cm in un punto e 5 cm in un altro.",
+    "perche_conta": "Incide sul numero di interventi e sui costi.",
+    "domanda_alla_stazione_appaltante": "La soglia è 3-5 cm o 5 cm?"
+   },
+   {
+    "titolo": "Larghezza minima delle lame sgombraneve",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato: 2,40 m; determina: 280 cm.",
+    "perche_conta": "Incide sui mezzi da disporre/noleggiare.",
+    "domanda_alla_stazione_appaltante": "La larghezza minima è 2,40 m o 2,80 m?"
+   },
+   {
+    "titolo": "Percentuale di assunzioni femminili",
+    "esito": "vera_rilevante",
+    "motivo": "La determina fissa il 15% per le assunzioni femminili, la domanda il 30%.",
+    "perche_conta": "Obbligo vincolante che pesa sull'impresa.",
+    "domanda_alla_stazione_appaltante": "La quota di assunzioni femminili è 15% o 30%?"
+   },
+   {
+    "titolo": "Modalità di firma e marca temporale della procedura telematica",
+    "esito": "vera_minore",
+    "motivo": "Il manuale dice 'No Time Stamp' ma una frase (francese) cita archivi 'horodatées'.",
+    "perche_conta": "Verificare la modalità di firma sulla piattaforma.",
+    "domanda_alla_stazione_appaltante": "È richiesta la marca temporale?"
+   },
+   {
+    "titolo": "Sopralluogo: obbligatorio in proprio o richiesto via piattaforma",
+    "esito": "falsa",
+    "motivo": "Il manuale descrive la funzione solo se prevista dalla gara; il disciplinare prevede il sopralluogo in proprio senza richiesta.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Avvalimento: riferimento normativo",
+    "esito": "vera_minore",
+    "motivo": "Il Modello 3 cita il D.Lgs. 36/2016 (abrogato) invece del 36/2023; la seconda citazione non è stata ritrovata.",
+    "perche_conta": "Refuso nel modello.",
+    "domanda_alla_stazione_appaltante": "Il Modello 3 va riferito al D.Lgs. 36/2023?"
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "CIG della gara e lotto corrispondente",
+    "esito": "tenere",
+    "motivo": "Il CIG BDC558E7B9 corrisponde al lotto 6 (confermato); utile precisarlo all'impresa, non è una discordanza."
+   },
+   {
+    "titolo": "Lotto 7 non esplicitato nel disciplinare",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata; il lotto 7 ha il CIG BDC558F88C nel disciplinare."
+   },
+   {
+    "titolo": "Quinto d'obbligo rispetto alla capienza",
+    "esito": "tenere",
+    "motivo": "Il disciplinare dice che opera di regola entro la capienza; il capitolato indica un quinto di 61.320 incluso nel valore stimato. Va chiarito se si può superare la capienza."
+   },
+   {
+    "titolo": "Categoria SOA e classifica non compilate",
+    "esito": "tenere",
+    "motivo": "La classifica OG3 non è chiaramente indicata; il modello è un modulo da compilare. Verificare la classifica richiesta."
+   },
+   {
+    "titolo": "Importi mancanti nel DVR",
+    "esito": "scartare",
+    "motivo": "Campi vuoti in un modello DVR: non rilevanti per l'offerta."
+   },
+   {
+    "titolo": "Refuso nel DVR (Ateneo)",
+    "esito": "scartare",
+    "motivo": "Refuso evidente di un DVR copiato da altro cantiere; nessun effetto sull'offerta."
+   },
+   {
+    "titolo": "Termini dei quesiti per la procedura negoziata",
+    "esito": "scartare",
+    "motivo": "Il manuale rinvia ai termini di gara, che il disciplinare indica (24/11/2026)."
+   },
+   {
+    "titolo": "Documento A non allegato",
+    "esito": "scartare",
+    "motivo": "Indicazioni interne dal dirigente alla SUA; non incide sull'offerta."
+   },
+   {
+    "titolo": "Opzioni White List e dichiarazioni anti-pantouflage",
+    "esito": "scartare",
+    "motivo": "Normali opzioni di un modulo dichiarativo, nessuna discordanza."
+   }
+  ],
+  "segnalazioni": [
+   "Il termine per i chiarimenti (24/11/2026) è già scaduto; la scadenza delle offerte è il 06/12/2026 ore 10:00, tra 3 giorni.",
+   "Il Modello B richiama l'art. 32 c.4 del D.Lgs. 50/2016 (abrogato) e il Modello 3 l'art. 104 del D.Lgs. 36/2016: riferimenti normativi non aggiornati.",
+   "Il disciplinare riporta 'dodici sei mesi' per la proroga e '3 (TRE) mesi' per la durata del procedimento: possibili refusi.",
+   "Il capitolato riporta '153.3000,00' e 'prezzari0', e il disciplinare 'procedura negoziata': refusi da correggere.",
+   "Le citazioni su RUP della relazione, 'Lotto 7' e l'art. 104 del Modello 3 (2023) non sono state ritrovate: non usare quei punti per sostenere discordanze."
+  ]
+ }
+}

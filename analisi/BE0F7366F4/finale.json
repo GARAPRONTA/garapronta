@@ -1,0 +1,314 @@
+{
+ "cig": "BE0F7366F4",
+ "pubblicata": "2026-12-02",
+ "anac": {
+  "importo": 239967,
+  "scadenza": "2026-12-17"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 239.967,14 € = 239.967,14 € (bando/disciplinare); coincide con il valore ANAC (239.967,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: Prot_Int 0073760 del 03-11-2026 - Documento E03_PNRR - Computo Metrico Estimativo.pdf.p7m.p7m 166.255,07 €"
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Base del ribasso (importo soggetto a ribasso): 239.967,14 € = 172.877,27 € + 11.965,77 € + 55.124,10 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo della manodopera nel quadro incidenza: 58.928,10 € = 55.124,10 € + 3.804,00 € (Prot_Int 0073760 del 03-11-2026 - Documento E06_PNRR - Quadr): è la somma delle parti, non una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 17/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 17/12/2026 (giovedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (3 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "239.967,14 € = 239.967,14 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Bando e CSA concordano su € 239.967,14 (di cui sicurezza 11.965,77). Il totale di 400.000,00 è il quadro economico complessivo (A+B), non la base di gara. Il valore € 292.759,91 del CSA è l'importo con IVA, diverso dal dato."
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "Base del ribasso non univoca: il bando indica 172.877,27 come 'di cui' lavori a misura, il CSA 239.967,14. Il contesto del CSA è ambiguo e la relazione/computo citano 228.001,37."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 55.124,10 confermato da bando e CSA, non soggetta a ribasso. Il valore 58.928,10 del quadro incidenza è un totale diverso (include sicurezza?) e va chiarito; la posizione rispetto alla base di ribasso è dubbia."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 11.965,77 confermato da bando, CSA e computo. Il quadro incidenza sicurezza (11.547,19) è difforme, ma il dato di gara è coerente."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Bando e CSA: appalto a misura. La formula generica del CSA (misura, peso, corpo) è testo standard."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "90 giorni naturali e consecutivi dalla consegna, concordi in bando e CSA."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OS8 class. I prevalente 154.749,81; OG1 85.217,33 scorporabile, con possibilità di subappalto qualificante o attestazione SOA. Somma = 239.967,14."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con inversione procedimentale; 'massimo ribasso' del CSA è terminologia equivalente."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Nessun obbligo di sopralluogo emerge dai contesti; il Modello A richiede solo dichiarazione di conoscenza dei luoghi. Da confermare."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "17/12/2026 ore 15.00, ancora futura rispetto a oggi (3/12/2026)."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti entro l'11/12/2026, risposte entro il 15/12/2026, entrambe future."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria 1% (bando) vs 2% (CSA, citazione non ritrovata); definitiva 5% (bando) vs 10% (CSA). Prevale il bando, ma va chiarito."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Provincia di Caserta è il committente. Il riferimento al Comune di Marcianise riguarda la sede dell'intervento (intestazione dell'elenco prezzi), mentre sul RUP c'è discordanza (Madonna vs Vallone)."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR per la procedura di gara, confermato dal bando."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Art. 119; obbligo di indicare le prestazioni in offerta, altrimenti vietato; limiti sulla prevalente. Il CSA è coerente."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Base del ribasso (importo soggetto a ribasso)",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando riporta 172.877,27 come 'di cui' lavori a misura (239.967,14 − 55.124,10 − 11.965,77 = 172.877,27), mentre il CSA parla di 239.967,14 a cui applicare il ribasso. Il computo ha 228.001,37 per le lavorazioni. Sono basi di calcolo diverse e non è chiaro su quale si applichi il ribasso.",
+    "perche_conta": "Il ribasso offerto e lo sconto di riferimento per l'anomalia (24,730%) cambiano l'importo dell'offerta; un errore può comportare esclusione.",
+    "domanda_alla_stazione_appaltante": "Su quale importo va applicato il ribasso (172.877,27, 228.001,37 o 239.967,14) e come si compone l'importo dell'offerta con manodopera e sicurezza?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "239.967,14 € = 172.877,27 € + 11.965,77 € + 55.124,10 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Posizione della manodopera rispetto al ribasso",
+    "esito": "vera_minore",
+    "motivo": "Il bando dice che la manodopera è scorporata e non ribassabile, e che per comodità il ribasso si applica a un importo comprensivo della manodopera, ribadendo che questa non è soggetta a ribasso. Sono coerenti (metodo del bando tipo ANAC).",
+    "perche_conta": "Il tema rilevante è la base di ribasso, già trattata nella voce dedicata.",
+    "domanda_alla_stazione_appaltante": "Confermare che il ribasso si calcola su importo comprensivo di manodopera ma che quest'ultima non è ribassata."
+   },
+   {
+    "titolo": "Importo della manodopera nel quadro incidenza",
+    "esito": "vera_minore",
+    "motivo": "Il totale 55.124,10 è riferito alle lavorazioni (su 229.481,54), mentre 58.928,10 è il totale per categorie su 239.967,14: la differenza è 3.804,00, cioè la manodopera contenuta nella sicurezza speciale, dichiarata nello stesso quadro. Sono basi diverse.",
+    "perche_conta": "Il costo di manodopera dichiarato dalla stazione appaltante resta 55.124,10; effetto marginale sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Confermare che il costo della manodopera da non ribassare è 55.124,10 e non 58.928,10.",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "58.928,10 € = 55.124,10 € + 3.804,00 € (Prot_Int 0073760 del 03-11-2026 - Documento E06_PNRR - Quadr): è la somma delle parti, non una discordanza."
+   },
+   {
+    "titolo": "Totale a misura nel computo",
+    "esito": "falsa",
+    "motivo": "229.481,54 è il totale parziale delle voci a misura (con riporto) mentre 228.001,37 è il totale lavorazioni a misura nel riepilogo. Le basi sono diverse (differenza 1.480,17 pari alla sicurezza ordinaria), quindi non è lo stesso dato.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Criterio di aggiudicazione (terminologia)",
+    "esito": "falsa",
+    "motivo": "'Minor prezzo' e 'massimo ribasso' indicano lo stesso criterio.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente / stazione appaltante",
+    "esito": "falsa",
+    "motivo": "Il Comune di Marcianise nel CSA compare nell'intestazione dell'elenco prezzi come luogo dell'intervento, non come committente; committente è la Provincia di Caserta (Settore Edilizia per il progetto).",
+    "perche_conta": "Nessun effetto sul committente.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP",
+    "esito": "falsa",
+    "motivo": "La citazione del progetto (Lorenzo Vallone) non è stata ritrovata negli originali; altri contesti dei grafici riportano 'Ing. Lorenzo Vallone' come RUP, ma la contraddizione non è confermata dalla citazione stessa.",
+    "perche_conta": "Non confermabile dai contesti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "falsa",
+    "motivo": "La citazione del CSA (2%) non è stata ritrovata negli originali, quindi la discordanza non è confermata dal contesto.",
+    "perche_conta": "Il bando fissa 1%; vale quanto previsto dal bando.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando richiede il 5% dell'importo contrattuale, il CSA il 10% (con alternativa non risolta).",
+    "perche_conta": "Cambia il costo della fideiussione e la liquidità richiesta alla stipula.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva è il 5% (bando) o il 10% (CSA)?"
+   },
+   {
+    "titolo": "Penali di ritardo (due versioni nel CSA)",
+    "esito": "falsa",
+    "motivo": "Le due penali riguardano fattispecie diverse: la prima il ritardo nell'esecuzione (0,5–1,5‰, tetto 10%), la seconda le penali per obblighi PNRR di pari opportunità/inclusione (0,6–1‰, tetto 20%).",
+    "perche_conta": "Il valore effettivo resta da definire per i segnaposto non compilati (vedi da_chiarire).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "I 18,00 € sono il contributo a carico dell'operatore, i 250,00 € sono la voce del quadro economico a carico della stazione appaltante; la citazione del quadro economico non è stata ritrovata.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sicurezza di fase e totale sicurezza",
+    "esito": "vera_rilevante",
+    "motivo": "Il computo riporta sicurezza di fase 1.480,17 e totale 11.965,77, mentre il quadro incidenza sicurezza riporta 1.061,59 e 11.547,19. Gli importi sono discordanti (differenza 418,58) e la sicurezza speciale coincide (10.485,60).",
+    "perche_conta": "Gli oneri della sicurezza non sono ribassabili e vanno indicati correttamente in offerta.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo definitivo della sicurezza: 11.965,77 (bando/computo) o 11.547,19 (quadro incidenza)?"
+   },
+   {
+    "titolo": "Totale sicurezza nel quadro incidenza",
+    "esito": "falsa",
+    "motivo": "Duplicato della voce precedente: stessa discordanza 11.965,77 vs 11.547,19.",
+    "perche_conta": "Già trattata.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto e sede dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "Gli elaborati grafici riportano 'Liceo A.Diaz in Caserta' mentre bando e altri elaborati indicano il Liceo Quercia di Marcianise; è un refuso evidente del titolo, nello stesso documento compare 'Istituto F.Quercia di Marcianise'.",
+    "perche_conta": "Nessun effetto sull'offerta, ma conviene farlo correggere.",
+    "domanda_alla_stazione_appaltante": "Confermare che i grafici si riferiscono al Liceo Quercia di Marcianise."
+   },
+   {
+    "titolo": "Superficie della copertura",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione CAM indica 2.375,00 mq, la relazione DNSH 3.373,84 mq (coerente col computo, che include i risvolti). Le quantità differiscono.",
+    "perche_conta": "Incide sulle quantità di membrana EPDM e sul prezzo.",
+    "domanda_alla_stazione_appaltante": "La superficie di intervento è 2.375,00 mq o 3.373,84 mq (con risvolti)?"
+   },
+   {
+    "titolo": "Superficie dei teli antipolvere / ponteggio protetto",
+    "esito": "vera_minore",
+    "motivo": "CAM indica 300 mq alla voce 13, DNSH e computo 170 mq. Incidenza economica modesta.",
+    "perche_conta": "Piccola variazione di quantità per lavorazione accessoria.",
+    "domanda_alla_stazione_appaltante": "Quanti mq di teli antipolvere sono previsti (170 o 300)?"
+   },
+   {
+    "titolo": "Canali di gronda / discendenti da rimuovere",
+    "esito": "vera_minore",
+    "motivo": "Il computo ha 263,45 ml in voce 1, ma la voce 2 rimanda a 261,45 ml con formula basata su 263,45: probabile refuso di 2 ml.",
+    "perche_conta": "Effetto trascurabile.",
+    "domanda_alla_stazione_appaltante": "Confermare la quantità di 263,45 ml."
+   },
+   {
+    "titolo": "Destino dei 12 moduli fotovoltaici",
+    "esito": "vera_rilevante",
+    "motivo": "La CAM prevede il conferimento a RAEE (smaltimento), la DNSH rimozione temporanea e riposizionamento; il computo prevede smontaggio e smaltimento.",
+    "perche_conta": "Cambia la lavorazione, i costi (riposizionamento vs smaltimento) e le responsabilità.",
+    "domanda_alla_stazione_appaltante": "I 12 moduli fotovoltaici vanno smaltiti come RAEE o rimossi e riposizionati?"
+   },
+   {
+    "titolo": "Livello di esposizione al rumore (addetto pulitura intonaci)",
+    "esito": "falsa",
+    "motivo": "La citazione non è stata ritrovata negli originali; l'altro contesto riporta solo l'elenco delle schede.",
+    "perche_conta": "Non confermabile.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Base del ribasso e manodopera da confermare",
+    "esito": "tenere",
+    "motivo": "Serve chiarire la base di calcolo del ribasso; il contesto sulla manodopera nella sicurezza (3.804,00) è utile."
+   },
+   {
+    "titolo": "Segnaposto non compilati nel CSA",
+    "esito": "tenere",
+    "motivo": "Il contesto conferma segnaposto $MANUAL$ (es. numero dipendenti); penali e altri valori non compilati incidono sul rischio."
+   },
+   {
+    "titolo": "Imposta di bollo: 16 € su offerta, 120 € alla stipula",
+    "esito": "scartare",
+    "motivo": "Sono imposte diverse (offerta con F23 vs stipula); i contesti le confermano coerenti."
+   },
+   {
+    "titolo": "Allegato B (stima sicurezza) non letto",
+    "esito": "scartare",
+    "motivo": "Il contesto cita solo l'allegato come elaborato del PSC; nessuna incongruenza."
+   },
+   {
+    "titolo": "Computo metrico incompleto",
+    "esito": "tenere",
+    "motivo": "La voce 11 NP.04 nel computo appare senza quantità; verificare che il computo sia completo."
+   },
+   {
+    "titolo": "PSC preliminare e quadro economico",
+    "esito": "tenere",
+    "motivo": "Il PSC è definito propedeutico, con il piano esecutivo previsto in seguito; incide sui costi di sicurezza."
+   },
+   {
+    "titolo": "Clausole del bando troncate o con riferimenti mancanti",
+    "esito": "scartare",
+    "motivo": "I contesti mostrano riferimenti completi (art. 67 D.Lgs 169/2011, art. 1 c. 4 Allegato II.3); non ci sono mancanze."
+   },
+   {
+    "titolo": "Subappalto e obbligo di indicazione",
+    "esito": "scartare",
+    "motivo": "Bando e CSA sono compatibili: il CSA rinvia al Codice e il bando fissa l'obbligo di indicazione in offerta."
+   },
+   {
+    "titolo": "Contenuto della clausola di avvalimento per le imprese",
+    "esito": "scartare",
+    "motivo": "Il contesto indica solo il divieto di avvalimento per White List; nessuna contraddizione."
+   },
+   {
+    "titolo": "Sopralluogo e accettazione dei chiarimenti",
+    "esito": "scartare",
+    "motivo": "Dai contesti non emerge alcun obbligo di sopralluogo; la presa visione dei chiarimenti è una dichiarazione standard."
+   },
+   {
+    "titolo": "Trasporto e smaltimento RAEE dei moduli fotovoltaici",
+    "esito": "tenere",
+    "motivo": "Utile per la verifica sulla destinazione dei moduli e sull'iscrizione all'Albo gestori ambientali."
+   }
+  ],
+  "segnalazioni": [
+   "Le citazioni del CSA sulla garanzia provvisoria (2%), del contributo ANAC nel quadro economico, del RUP nei grafici, della penale $MANUAL$ e del rumore nel PSC non sono state ritrovate negli originali: non confermate.",
+   "La determina a contrarre n. 2454 è datata 20-11-2026, successiva ai documenti di progetto del 27-29/10 e 03-11/2026: verificare la coerenza delle date.",
+   "Il quadro economico del bando riporta 'IA' e 'assa Autorit di iilanza' (caratteri corrotti): estrazione testuale imperfetta, da non considerare come errore sulle cifre."
+  ]
+ }
+}

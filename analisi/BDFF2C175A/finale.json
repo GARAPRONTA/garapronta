@@ -1,0 +1,330 @@
+{
+ "cig": "BDFF2C175A",
+ "pubblicata": "2026-11-27",
+ "anac": {
+  "importo": 749970,
+  "scadenza": "2026-12-30"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 749.970,13 € = 749.970,13 € (bando/disciplinare); coincide con il valore ANAC (749.970,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo complessivo dell'appalto: 749.970,13 contro 900.000,00: 900.000,00 € = 749.970,13 € + 150.029,87 € (03 - QUADRO TECNICO ECONOMICO.pdf.p7m): è la somma delle parti, non una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 30/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 30/12/2026 (mercoledì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (6 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "749.970,13 € = 749.970,13 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Base di gara € 749.970,13 (740.970,13 a ribasso + 9.000,00 sicurezza) confermata da bando e disciplinare. I € 900.000,00 sono il costo complessivo dell'intervento comprensivo di somme a disposizione (150.029,87). Il CSA usa 900.000 impropriamente come importo dell'appalto."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 740.970,13 confermato dal disciplinare. Il contesto del modello di offerta conferma solo il ribasso percentuale con max tre decimali; la ripartizione tra canone a corpo e misura è confermata dal disciplinare e dal bando."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 111.145,52 (15,00%) compreso nell'importo a base di gara e soggetto a ribasso, art. 41 c.14 del Codice; confermato."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 9.000,00 non soggetti a ribasso, confermati. La voce E.8.1 a € 0,00 riguarda le spese tecniche (progettazione/CSP), non gli oneri di sicurezza dei lavori: non è una contraddizione."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Corpo per la manutenzione ordinaria (canone € 252.000,00), misura per la straordinaria. Il CSA dice 'a corpo e misura', coerente."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Disciplinare, bando e CSA art. 16 indicano 3 anni dalla consegna; il CSA art. 9 dice 'due anni'. Prevale il triennio, ma il refuso va chiarito. Proroga tecnica max 6 mesi confermata."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 classifica III, prevalente 100% € 749.970,13, confermata da disciplinare e CSA."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV con miglior rapporto qualità/prezzo, PAD Appalti&Contratti di Maggioli: confermato."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Il disciplinare dice espressamente che NON è obbligatorio. Il CSA art. 7 parla di sopralluoghi/verifiche autonome come onere del concorrente, non come sopralluogo obbligatorio con attestato: non è una vera contraddizione."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Ore 12:00 del 30 dicembre 2026, futura rispetto a oggi (3 dicembre 2026). Nessuna rettifica risulta."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti almeno 5 giorni prima della scadenza (entro il 25 dicembre 2026); risposte almeno 4 giorni prima. Conviene inviare i quesiti con largo anticipo."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria 2% = € 14.999,40 confermata (2% di 749.970,13). Per la definitiva il disciplinare rinvia all'art. 117, il CSA indica il 10% con aumenti: nel concreto sono coerenti. Altri dettagli (180 giorni, riduzioni, polizze) non verificabili dai contesti riportati."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Mugnano di Napoli, III Settore LLPP, RUP ing. Domenico Marrazzo, CIG/CUP/CUI confermati dal disciplinare."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Campania per la procedura di gara, Foro di Napoli Nord per le controversie contrattuali: ambiti distinti, confermati."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare conferma il divieto in caso di mancata indicazione e il divieto di subappalto integrale/prevalente. Non risulta dai contesti l'obbligo di subappalto del 20% alle PMI. Il CSA art. 49 impone esecuzione in proprio degli interventi di manutenzione: da chiarire."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo complessivo dell'appalto: 749.970,13 contro 900.000,00",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA (art. 1.1 e quadro economico) chiama 900.000,00 'importo complessivo dei lavori ed oneri compresi nell'appalto', mentre bando e disciplinare indicano 749.970,13 come base di gara e 900.000 solo come costo dell'intervento con somme a disposizione. Lo stesso CSA, nella riga successiva, indica 749.970,13 per le lavorazioni.",
+    "perche_conta": "Incide sulla base di calcolo del prezzo, della garanzia provvisoria e delle soglie. La base corretta è con ogni probabilità 749.970,13, ma il CSA è ambiguo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'importo a base di gara è € 749.970,13 (di cui 9.000,00 di sicurezza) e che i € 900.000,00 sono il costo complessivo dell'intervento comprensivo delle somme a disposizione?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "900.000,00 € = 749.970,13 € + 150.029,87 € (03 - QUADRO TECNICO ECONOMICO.pdf.p7m): è la somma delle parti, non una discordanza."
+   },
+   {
+    "titolo": "Importo complessivo CSA art. 9: 500.000,00 contro 900.000,00 (art. 11)",
+    "esito": "vera_rilevante",
+    "motivo": "L'art. 9 del CSA indica € 500.000,00 escluso IVA per due anni, in contrasto con tutti gli altri importi (749.970,13 e 900.000,00). Non è riconducibile a una diversa base di calcolo: la somma delle voci dello stesso articolo dà 740.970,13 + 9.000,00.",
+    "perche_conta": "Cifra errata (probabile refuso residuo di altro appalto) che riguarda importo e durata. Genera incertezza sulla base d'offerta.",
+    "domanda_alla_stazione_appaltante": "L'importo di € 500.000,00 e la durata di due anni dell'art. 9 del CSA sono refusi? Si conferma che vale l'importo di € 749.970,13 per tre anni?"
+   },
+   {
+    "titolo": "Totale lavori: 740.970,13 contro 749.970,13 nel CSA",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato: 740.970,13 è l'importo soggetto a ribasso, 749.970,13 comprende i 9.000,00 di oneri di sicurezza. Lo stesso art. 9 aggiunge infatti 'oltre oneri per la sicurezza € 9.000,00'.",
+    "perche_conta": "Nessun impatto: importo con e senza sicurezza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata: 2 anni contro 3 anni",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA art. 9 dice due anni, mentre l'art. 16 del CSA, il disciplinare e il bando dicono tre anni; il canone di manutenzione ordinaria è calcolato su 36 mesi.",
+    "perche_conta": "Cambia la durata del contratto e la programmazione delle risorse e dei costi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la durata dell'appalto è di tre anni dalla consegna dei lavori e che il riferimento a due anni nell'art. 9 del CSA è un refuso?"
+   },
+   {
+    "titolo": "Punteggio massimo dell'offerta economica: 20 contro 10",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare assegna 20 punti all'offerta economica (80 alla tecnica); il CSA indica un massimo di 10.",
+    "perche_conta": "Cambia il peso del ribasso nella strategia d'offerta e il rapporto con l'offerta tecnica.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il punteggio massimo dell'offerta economica è 20 punti (tecnica 80) come da disciplinare e che il CSA va letto in questo senso?"
+   },
+   {
+    "titolo": "Formula di calcolo del prezzo diversa",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare usa Ci = Ai/Amax (interpolazione lineare sul ribasso) mentre il CSA indica Pi = Ri × Pmax/Rmax: sono matematicamente equivalenti una volta moltiplicato Ci per il punteggio massimo, ma il CSA e il disciplinare differiscono nel punteggio massimo (vedi voce precedente).",
+    "perche_conta": "La formula è sostanzialmente la stessa (proporzionale al miglior ribasso); l'effetto pratico dipende dal punteggio massimo. Va comunque allineata la lettura.",
+    "domanda_alla_stazione_appaltante": "Si conferma che vale la formula del disciplinare (par. 18.3) con punteggio massimo 20?"
+   },
+   {
+    "titolo": "Riparametrazione dei punteggi: sempre nel disciplinare, condizionata nel CSA",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare rinvia al par. 18.4 per la riparametrazione, il CSA la prevede solo se nessun concorrente ottiene il punteggio pieno. Sono formulazioni diverse ma il disciplinare prevale come lex specialis.",
+    "perche_conta": "Incide poco sull'offerta; riguarda la valutazione tecnica.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la riparametrazione segue il par. 18.4 del disciplinare?"
+   },
+   {
+    "titolo": "Sopralluogo: non obbligatorio contro obbligatorio",
+    "esito": "falsa",
+    "motivo": "Il disciplinare dice chiaramente che il sopralluogo non è obbligatorio. Il passo del CSA citato riguarda un onere generico di verifiche autonome, non un sopralluogo obbligatorio. Gli altri riferimenti (art. 7, art. 43, modello) non risultano dai contesti.",
+    "perche_conta": "Nessun requisito di ammissione aggiuntivo dimostrato dai contesti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri di sicurezza: 9.000,00 contro 0,00 nel quadro economico",
+    "esito": "falsa",
+    "motivo": "La voce E.8.1 (€ 0,00) riguarda le spese tecniche di progettazione e coordinamento sicurezza, compensate con altro finanziamento, non gli oneri di sicurezza dei lavori (voce B, € 9.000,00).",
+    "perche_conta": "Nessun impatto: cose diverse.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del Protocollo di legalità: 30/08/2007 contro 11/09/2007",
+    "esito": "vera_minore",
+    "motivo": "Due date e soggetti diversi (Comune di Napoli il 30/08/2007, Comune di Mugnano il 11/09/2007) per il protocollo di legalità. Probabile errore di richiamo, senza effetto sull'offerta.",
+    "perche_conta": "Il concorrente dichiara comunque di accettare il protocollo; effetto trascurabile.",
+    "domanda_alla_stazione_appaltante": "Quale protocollo di legalità è applicabile (data e soggetti firmatari)?"
+   },
+   {
+    "titolo": "Soglia dei pagamenti tracciati: 3.000 euro contro 30.000 euro",
+    "esito": "vera_rilevante",
+    "motivo": "Il testo del protocollo impone bonifico su conto dedicato per pagamenti superiori a 3.000 euro, mentre la clausola 8 della dichiarazione da sottoscrivere indica 30.000 euro.",
+    "perche_conta": "Cambia l'obbligo operativo di tracciabilità, con penale del 10% per ogni movimentazione irregolare.",
+    "domanda_alla_stazione_appaltante": "Qual è la soglia vincolante per i pagamenti tracciati: 3.000 o 30.000 euro? La dichiarazione va corretta?"
+   },
+   {
+    "titolo": "Codice CCNL edilizia: F012 contro F011",
+    "esito": "vera_minore",
+    "motivo": "Il codice CCNL Edilizia è F012 nel CSA (e nel disciplinare, secondo gli appunti), F011 nel modello di dichiarazione di equivalenza. Si tratta di un refuso sul codice, lo stesso settore.",
+    "perche_conta": "Può creare confusione nella dichiarazione di equivalenza se si applica un CCNL diverso.",
+    "domanda_alla_stazione_appaltante": "Qual è il codice CCNL corretto per il settore Edilizia (F012 o F011)?"
+   },
+   {
+    "titolo": "Contributo ANAC: 77,00 euro contro 410,00 euro nel quadro economico",
+    "esito": "falsa",
+    "motivo": "Il disciplinare indica il contributo dovuto dai concorrenti (€ 77,00); il quadro economico (€ 410,00) è una voce di spesa della stazione appaltante per pubblicità e contributo ANAC, oneri fiscali compresi.",
+    "perche_conta": "Nessun impatto: basi diverse.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente: TAR Campania contro Foro di Napoli Nord",
+    "esito": "falsa",
+    "motivo": "Ambiti diversi: TAR per la procedura di gara, Foro di Napoli Nord per le controversie di esecuzione del contratto.",
+    "perche_conta": "Nessuna contraddizione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fasi minime dei motori delle macchine operatrici: date diverse",
+    "esito": "vera_minore",
+    "motivo": "L'art. 67.1 indica fase III A dal gennaio 2022, l'art. 68.2 dal gennaio 2024, con scadenze successive diverse (fase IV 2024/2026, V 2026/2028). Sono date già passate o prossime, con effetto limitato.",
+    "perche_conta": "Il requisito più severo (fase IV già dal 2026) è comunque quello da rispettare in cantiere.",
+    "domanda_alla_stazione_appaltante": "Quale fase minima dei motori va rispettata oggi in cantiere?"
+   },
+   {
+    "titolo": "Rullo compressore: 6/8 t contro 16 t",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione tecnica richiede rulli di almeno 6/8 tonnellate (strati di conglomerato), il CSA richiede 16 tonnellate per la cilindratura della massicciata. Possono riferirsi a lavorazioni diverse, ma la differenza incide sui mezzi da prevedere.",
+    "perche_conta": "Cambia la dotazione di mezzi e i costi di noleggio/ammortamento.",
+    "domanda_alla_stazione_appaltante": "Il rullo da 16 t vale solo per la cilindratura della massicciata, mentre per i conglomerati bituminosi basta 6/8 t?"
+   },
+   {
+    "titolo": "Vibrazioni corpo intero (WBV) per la stessa voce del PSC",
+    "esito": "vera_minore",
+    "motivo": "Il PSC riporta due fasce WBV per due diversi elenchi di macchine (autocarri, ecc. sotto 0,5; rullo, escavatori, ecc. tra 0,5 e 1): sono macchine diverse, non c'è contraddizione sostanziale.",
+    "perche_conta": "Dettaglio di PSC senza effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Esposizione al rumore della scarificatrice: 79 dB(A) contro 78 dB(A)",
+    "esito": "falsa",
+    "motivo": "79 è il livello LA,eq effettivo della singola fase (fresa) mentre 78 è il LEX,8h giornaliero complessivo: grandezze diverse.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Esposizione al rumore della verniciatrice: 75 dB(A) contro 74 dB(A)",
+    "esito": "falsa",
+    "motivo": "Il contesto del 75 riguarda l'escavatore con martello demolitore, non la verniciatrice: non è lo stesso dato.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Norma di riferimento per barriere e parapetti sui ponti",
+    "esito": "falsa",
+    "motivo": "Barriere e parapetti sono elementi diversi con norme diverse (D.M. 2008 per barriere, NTC 2018 per parapetti): non è una contraddizione dimostrata.",
+    "perche_conta": "Dettaglio tecnico senza effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Rettifiche dalla pagina della gara sul portale",
+    "esito": "scartare",
+    "motivo": "Nessuna rettifica risulta; non è un'incongruenza dei documenti."
+   },
+   {
+    "titolo": "Importo di riferimento per la garanzia provvisoria",
+    "esito": "tenere",
+    "motivo": "Il disciplinare fissa € 14.999,40 (2% di 749.970,13), il CSA parla di 2% dell'importo a base d'asta, ambiguo vista la presenza dei 900.000. Conviene confermare l'importo."
+   },
+   {
+    "titolo": "Procedura: art. 36 o art. 108 del Codice",
+    "esito": "scartare",
+    "motivo": "Citazioni non ritrovate negli originali: non verificabile."
+   },
+   {
+    "titolo": "Elenco delle cause di esclusione dell'offerta non riportato",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra che l'elenco è riportato (mancata separazione offerta economica/tecnica, offerte parziali, ecc.): segnalazione non fondata."
+   },
+   {
+    "titolo": "Composizione della commissione giudicatrice non compilata",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta 'n. 3 membri': il numero è compilato."
+   },
+   {
+    "titolo": "CIG lasciato in bianco nel CSA",
+    "esito": "tenere",
+    "motivo": "Il CSA ha CIG e CUP in bianco; nessun effetto, ma è bene saperlo; il CIG valido è BDFF2C175A (disciplinare)."
+   },
+   {
+    "titolo": "Clausola di revisione prezzi incompleta",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra la frase completa: 'si applicano le disposizioni di cui all'art. 60 del D.Lgs. 36/2023'."
+   },
+   {
+    "titolo": "Riferimento articolo non trovato nel CSA",
+    "esito": "tenere",
+    "motivo": "Nel CSA c'è un rinvio rotto ('Riferimento articolo non trovato') nella clausola sulla risoluzione per ritardo nei pagamenti: il riferimento è da chiarire."
+   },
+   {
+    "titolo": "Costi aziendali della sicurezza da indicare in offerta non compilati",
+    "esito": "scartare",
+    "motivo": "Il modello è un modulo da compilare dal concorrente: gli spazi vuoti sono normali."
+   },
+   {
+    "titolo": "Modalità di pagamento dell'imposta di bollo",
+    "esito": "scartare",
+    "motivo": "Il disciplinare prevede modalità alternative consentite, non contraddittorie."
+   },
+   {
+    "titolo": "Cauzione definitiva: art. 117 contro 10% del CSA",
+    "esito": "scartare",
+    "motivo": "Il 10% è la misura base dell'art. 117, coerente con il rinvio del disciplinare."
+   },
+   {
+    "titolo": "Subappalto e obbligo di esecuzione diretta",
+    "esito": "tenere",
+    "motivo": "L'art. 49 del CSA impone esecuzione in proprio, il disciplinare ammette il subappalto nei limiti di legge: va chiarito."
+   },
+   {
+    "titolo": "Durate del PSC non utilizzabili per il cronoprogramma",
+    "esito": "scartare",
+    "motivo": "Le durate 1 giorno sono segnaposto del software; la durata presunta è 1095 giorni (non vuota), coerente con il triennio."
+   },
+   {
+    "titolo": "Parti del CSA mancanti nel testo acquisito",
+    "esito": "scartare",
+    "motivo": "Limite dell'acquisizione, non incongruenza della gara."
+   },
+   {
+    "titolo": "Quantità e documenti di progetto non acquisiti",
+    "esito": "tenere",
+    "motivo": "Computo metrico ed elenco prezzi non sono disponibili: il concorrente non può verificare le quantità e deve consultare tali elaborati prima di offrire."
+   }
+  ],
+  "segnalazioni": [
+   "Il CSA art. 9 riporta € 500.000,00 e due anni: cifre incompatibili con il resto della documentazione, probabili residui di altro appalto.",
+   "Il disciplinare riporta una nota sul 'costo complessivo dell'intervento' di € 900.000,00, mentre il CSA lo qualifica come importo dell'appalto: attenzione a non usare 900.000 come base.",
+   "Il CSA richiama la fase III A dei motori da gennaio 2022/2024 e la fase IV dal 2026: la scadenza prevista di fase IV è già in vigore, occorre considerare la fase minima più restrittiva.",
+   "Il termine ultimo dei quesiti (5 giorni prima della scadenza) cade il 25 dicembre 2026, giorno festivo: conviene inviare i chiarimenti molto prima."
+  ]
+ }
+}

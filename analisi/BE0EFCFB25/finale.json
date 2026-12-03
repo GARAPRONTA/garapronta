@@ -1,0 +1,307 @@
+{
+ "cig": "BE0EFCFB25",
+ "pubblicata": "2026-12-02",
+ "anac": {
+  "importo": 300000,
+  "scadenza": "2026-12-17"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 299.999,50 € = 299.999,50 € (bando/disciplinare); coincide con il valore ANAC (300.000,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 17/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 17/12/2026 (giovedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (3 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "299.999,50 € = 299.999,50 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 299.999,50 risulta dal bando, con lavori € 278.547,64 e sicurezza € 21.451,86. Il quadro economico da € 500.000,00 comprende le somme a disposizione. Il dato IVA del CSA (€ 366.000) è un'altra base di calcolo e va chiarito."
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "Il bando riporta € 278.547,64 comprensivo di manodopera. Il CSA parla di € 300.000,00 più manodopera. La base su cui applicare il ribasso è incerta. La frase sul divieto di offerte alla pari o in aumento e sui 4 decimali è confermata."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 75.722,28 è confermato nel bando e nel quadro manodopera. Il dato sulla quota di € 7.384,78 contenuta nella sicurezza è confermato, ma resta da chiarire come si rapporta al resto."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 21.451,86, con sicurezza di fase € 1.832,69 e speciale € 19.619,17, è confermato dal bando e dal CME. L'obbligo di indicare in offerta gli oneri aziendali non è verificabile dai contesti forniti."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "L'appalto a misura con offerta a unico ribasso e i lavori a corpo pari a € 0,00 sono confermati. Il dato su € 300.000,00 secondo il CSA non è verificato nei contesti, e l'importo dei lavori a misura varia tra i documenti."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "I 100 giorni dal verbale di consegna e il termine del 30 aprile 2027 sono confermati. Il termine di 45 giorni dalla registrazione della Corte dei conti non è verificato nei contesti forniti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OS8 classifica I con € 188.297,51 (62,77%) e OG1 classifica I con € 111.701,99 (37,23%) sono confermate. Gli importi, le percentuali e le classifiche sono confermati dalla tabella. Il contesto non indica quale sia la prevalente, né la qualificazione obbligatoria, che si ricava solo dalla tabella del bando."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Prezzo più basso con inversione procedimentale e metodo C confermati. Il richiamo all'OEPV nel CSA è una clausola generica."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Nessuna informazione nei documenti. Verificare sugli atti completi."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Il termine delle ore 12.00 del 17/12/2026 e la prima seduta del 17/12/2026 alle 15:30 sono confermati."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Termine 11/12/2026 e risposte entro il 14/12/2026 confermati, solo tramite PAD."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria all'1%, definitiva al 5% e 180 giorni di efficacia sono confermate. Il contesto sulla polizza CAR non è fornito. Il CSA prevede riduzioni del 30%, in contrasto con il bando."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Caserta. Il RUP Ing. Paolo Madonna e il Responsabile di Fase Dott. Alessio Rossi sono confermati. Il Settore (Gare e Appalti o Edilizia) varia tra i documenti ma il committente è lo stesso ente."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Il TAR è competente per la gara. La clausola compromissoria con rinuncia entro 20 giorni è riportata nel CSA."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto vietato in assenza di indicazione, divieto per la prevalente e subappalto qualificante nel DGUE confermati. Le soglie del 2% o di € 100.000 non sono verificabili dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Base su cui applicare il ribasso d’asta",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando applica il ribasso a € 278.547,64 comprensivo di manodopera, mentre il CSA indica lavori a misura € 300.000,00 più manodopera € 75.722,28. Le basi differiscono.",
+    "perche_conta": "Cambia la base di calcolo del ribasso e quindi il prezzo offerto.",
+    "domanda_alla_stazione_appaltante": "Si chiede conferma dell'importo esatto su cui applicare il ribasso e se la manodopera sia inclusa o esclusa."
+   },
+   {
+    "titolo": "Importo dei lavori a misura",
+    "esito": "vera_rilevante",
+    "motivo": "I documenti riportano € 278.547,64, € 280.380,33 e € 300.000,00 per i lavori. La differenza di € 1.832,69 tra 280.380,33 e 278.547,64 coincide con la sicurezza di fase, e 19.619,17 con la speciale; l'importo non è omogeneo.",
+    "perche_conta": "Incide sulla base d'asta e sulla quantificazione dell'offerta.",
+    "domanda_alla_stazione_appaltante": "Quale importo dei lavori a misura è da considerare vincolante?"
+   },
+   {
+    "titolo": "Importo lavori nella relazione DNSH e nel quadro manodopera",
+    "esito": "falsa",
+    "motivo": "299.999,50 è l'importo totale con sicurezza, mentre 280.380,33 è il totale delle sole lavorazioni a misura incluse le voci di sicurezza speciale. Non sono lo stesso dato; la questione è già coperta dalla discordanza sull'importo dei lavori.",
+    "perche_conta": "Non aggiunge un'incongruenza autonoma.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Committente: settore diverso",
+    "esito": "vera_minore",
+    "motivo": "Il committente è sempre la Provincia di Caserta; cambia solo il settore indicato (Gare e Appalti nel bando, Edilizia negli elaborati).",
+    "perche_conta": "Non cambia l'offerta.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Oggetto dell’intervento",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando indica interventi antincendio e messa in sicurezza del Liceo Amaldi, mentre gli elaborati descrivono la manutenzione straordinaria del manto di copertura dell'I.S.I.S.S. Amaldi-Nevio. Cambia la natura delle lavorazioni.",
+    "perche_conta": "Le lavorazioni da prezzare e le categorie possono essere diverse.",
+    "domanda_alla_stazione_appaltante": "Qual è l'oggetto effettivo dell'appalto e quali elaborati sono vincolanti?"
+   },
+   {
+    "titolo": "Tipo di procedura",
+    "esito": "vera_minore",
+    "motivo": "Il bando è una procedura aperta. Il Modello A e il bollo F23 usano formule da procedura negoziata, verosimilmente riciclate da modelli standard.",
+    "perche_conta": "Non cambia l'offerta, ma il bollo è già pre-compilato.",
+    "domanda_alla_stazione_appaltante": "Si può confermare che la procedura è aperta e che il modello di bollo è corretto?"
+   },
+   {
+    "titolo": "Criterio di aggiudicazione",
+    "esito": "vera_minore",
+    "motivo": "Il passaggio del CSA sull'OEPV è una clausola generica ('nel caso di appalti aggiudicati con OEPV'), non un criterio per questa gara.",
+    "perche_conta": "Il criterio resta il prezzo più basso.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Riduzione della garanzia definitiva",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando esclude le riduzioni dell'art. 106 c. 8, mentre il CSA prevede una riduzione del 30% (riferita alla garanzia provvisoria). Le regole differiscono.",
+    "perche_conta": "Cambia l'importo delle garanzie da presentare.",
+    "domanda_alla_stazione_appaltante": "Si applicano o no le riduzioni per certificazione di qualità alle garanzie?"
+   },
+   {
+    "titolo": "Termine per la relazione sul personale (15 dipendenti)",
+    "esito": "falsa",
+    "motivo": "Il bando riguarda l'esclusione per omissioni in precedenti contratti, mentre il CSA riguarda l'obbligo di relazione successivo alla conclusione. Sono obblighi diversi.",
+    "perche_conta": "Non c'è contrasto.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Autonomia batterie di emergenza",
+    "esito": "falsa",
+    "motivo": "Sono due apparecchiature diverse: la centrale rivelatori (30 ore) e la centrale di rivelazione ed estinzione (72 ore).",
+    "perche_conta": "Non è la stessa cosa.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Quantità membrana EPDM",
+    "esito": "vera_minore",
+    "motivo": "La voce 4 richiama la voce 2 con 2.867,43 mq ma è misurata a 2.833,39 mq; il prezzo di 36,76 €/mq è calcolato sulla quantità minore. Nota: 14,22 € ×2.867,43 corrisponde alla voce 2 diversa (voce 2 e voce 4 sono voci distinte).",
+    "perche_conta": "Differenza limitata, ma da chiarire per le quantità a misura.",
+    "domanda_alla_stazione_appaltante": "Quale quantità è corretta per la membrana EPDM?"
+   },
+   {
+    "titolo": "Totali del computo metrico",
+    "esito": "vera_rilevante",
+    "motivo": "Il totale della sezione Copertura (197.331,25) non coincide con i subtotali; la differenza non è spiegata dai contesti.",
+    "perche_conta": "Può cambiare l'importo dei lavori e il prezzo offerto.",
+    "domanda_alla_stazione_appaltante": "Quali totali del computo sono corretti?"
+   },
+   {
+    "titolo": "Totale Scale di emergenza",
+    "esito": "vera_rilevante",
+    "motivo": "Il totale dichiarato è 34.354,84, mentre il contesto non permette di ricostruire la somma delle voci; il totale di sezione appare incoerente con le singole voci.",
+    "perche_conta": "Incide sulla somma del computo.",
+    "domanda_alla_stazione_appaltante": "Qual è il totale corretto per le Scale di emergenza?"
+   },
+   {
+    "titolo": "Totale Avvallamento",
+    "esito": "vera_rilevante",
+    "motivo": "Il totale della sezione è 23.646,18, mentre il totale delle opere edili è 22.526,58; la differenza di € 1.119,60 non è spiegata dal contesto (potrebbero esserci altre voci, es. demolizioni).",
+    "perche_conta": "Incide sull'importo dei lavori.",
+    "domanda_alla_stazione_appaltante": "Qual è il totale corretto per Avvallamento?"
+   },
+   {
+    "titolo": "Manodopera contenuta nella sicurezza",
+    "esito": "vera_minore",
+    "motivo": "Il quadro dichiara che la manodopera di € 7.384,78 nei costi della sicurezza è esclusa dal quadro (€ 75.722,28), quindi non c'è doppio conteggio. È una precisazione, non una contraddizione.",
+    "perche_conta": "Utile per il calcolo dei costi della manodopera.",
+    "domanda_alla_stazione_appaltante": "Si chiede conferma che la manodopera da indicare in offerta sia € 75.722,28."
+   },
+   {
+    "titolo": "Contributo ANAC e tasse",
+    "esito": "falsa",
+    "motivo": "Sono voci diverse: contributo ANAC a carico del concorrente, tassa Autorità di vigilanza nel quadro economico, bollo dell'offerta.",
+    "perche_conta": "Non sono lo stesso dato.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Prezzario di riferimento",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA richiama il prezzario regionale al 31 luglio 2022 (valido fino al 31 marzo 2023), mentre l'elenco prezzi usa il Prezzario Campania 2026. Il riferimento del CSA è probabilmente un testo standard non aggiornato.",
+    "perche_conta": "Incide sui prezzi contabilizzati e sulla revisione.",
+    "domanda_alla_stazione_appaltante": "Quale prezzario si applica per la contabilizzazione?"
+   },
+   {
+    "titolo": "Quadro economico e importo lavori",
+    "esito": "vera_rilevante",
+    "motivo": "Il quadro economico ha lavori € 278.547,64; la modulistica ha € 280.380,33. Sono due importi diversi, già rilevati sopra.",
+    "perche_conta": "Incide sulla base d'asta.",
+    "domanda_alla_stazione_appaltante": "Quale importo dei lavori è corretto?"
+   },
+   {
+    "titolo": "Esito movimentazione ad alta frequenza",
+    "esito": "falsa",
+    "motivo": "Le valutazioni riguardano mansioni diverse e non sono messe a confronto.",
+    "perche_conta": "Non c'è contraddizione sulla stessa mansione.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Base d’asta reale da ribassare",
+    "esito": "tenere",
+    "motivo": "I due importi sono confermati nei contesti e la base non è univoca."
+   },
+   {
+    "titolo": "Sopralluogo",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione e nessuna indicazione di un obbligo."
+   },
+   {
+    "titolo": "Importo IVA inclusa",
+    "esito": "tenere",
+    "motivo": "Il CSA riporta un importo IVA di € 366.000 con i lavori a € 300.000; la base per le garanzie va chiarita."
+   },
+   {
+    "titolo": "Subappalto OG1 subappalto qualificante",
+    "esito": "tenere",
+    "motivo": "Il bando richiede il subappalto qualificante, il CSA parla di subappalto autorizzato; serve chiarire come si applica."
+   },
+   {
+    "titolo": "Soccorso istruttorio su pagamento ANAC",
+    "esito": "scartare",
+    "motivo": "Il bando indica espressamente la sanabilità, anche se non pagato entro la scadenza."
+   },
+   {
+    "titolo": "Placeholder non compilati nel CSA",
+    "esito": "tenere",
+    "motivo": "Restano campi non compilati ($MANUAL$) su inizio lavori e indice revisionale."
+   },
+   {
+    "titolo": "Valori mancanti nella parte antincendio",
+    "esito": "tenere",
+    "motivo": "Campi non compilati su centrale ed estintori, rilevanti per l'offerta."
+   },
+   {
+    "titolo": "Relazione CAM incompleta",
+    "esito": "scartare",
+    "motivo": "Riguarda la documentazione progettuale e non incide sull'offerta."
+   },
+   {
+    "titolo": "Verifica DNSH preliminare",
+    "esito": "scartare",
+    "motivo": "È una dichiarazione di stato della verifica, non un problema per l'offerta."
+   },
+   {
+    "titolo": "Coordinamento PSC non completato",
+    "esito": "tenere",
+    "motivo": "Restano fasi da coordinare, rilevanti per la sicurezza di cantiere."
+   },
+   {
+    "titolo": "Quadro incidenza manodopera Tav.06",
+    "esito": "scartare",
+    "motivo": "Citazione generica dell'elenco elaborati, non rilevante."
+   },
+   {
+    "titolo": "Caldaie e rischio climatico da confermare",
+    "esito": "scartare",
+    "motivo": "Riguarda la verifica DNSH, non l'offerta."
+   },
+   {
+    "titolo": "Protocollo di intesa e CCNL da confrontare",
+    "esito": "scartare",
+    "motivo": "È un normale modulo da compilare, non un'incongruenza."
+   }
+  ],
+  "segnalazioni": [
+   "La citazione del bando sul metodo C per l'esclusione automatica non è stata ritrovata negli originali, ma il metodo C è confermato dall'intestazione del bando.",
+   "La citazione 'Costo della manodopera risultante dal CME € 75.722,28' non è stata ritrovata nel contesto indicato, ma l'importo è presente in un altro passaggio della dichiarazione CCNL.",
+   "La somma di € 278.547,64 e € 21.451,86 dà € 299.999,50, quindi il quadro del bando è coerente; l'affermazione secondo cui la somma con gli oneri non dà € 299.999,50 non è confermata.",
+   "Il bando richiama l'importo di € 299.999,50 per un appalto sotto soglia con riduzione dei termini: nessuna data risulta già passata rispetto al 3 dicembre 2026 (scadenza 17/12/2026).",
+   "Il CSA riporta il valore di € 366.000 con IVA e € 300.000 di lavori: il rapporto 22% è coerente, ma la cifra va allineata ai € 299.999,50 del bando."
+  ]
+ }
+}

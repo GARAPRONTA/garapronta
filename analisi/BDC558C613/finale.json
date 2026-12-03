@@ -1,0 +1,423 @@
+{
+ "cig": "BDC558C613",
+ "pubblicata": "2026-11-13",
+ "anac": {
+  "importo": 43800,
+  "scadenza": "2026-12-06"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 43.800,00 € = 43.800,00 € (bando/disciplinare); coincide con il valore ANAC (43.800,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "DISCORDE",
+   "testo": "Scadenza nei documenti 09/12/2026, su ANAC 06/12/2026: verificare rettifiche sul portale."
+  },
+  {
+   "tipo": "data",
+   "esito": "IMPOSSIBILE",
+   "testo": "scadenza_quesiti: 24/11/2026 è già passata (refuso? pubblicata il 13/11/2026)."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (6 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "43.800,00 € = 43.800,00 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "risolto_dal_codice",
+    "nota": "Base d'appalto € 306.600,00 + IVA confermata (bando e determina). Gli € 400.000,00 sono il costo complessivo di progetto (quadro economico con somme a disposizione e IVA), non lo stesso dato. € 827.820,00 è il valore globale stimato con opzioni ex art. 14, non la base di gara. Il bando riporta inoltre un valore stimato di € 109.500,00, che si riferisce a un'altra base di calcolo e va chiarito.",
+    "valore_codice": "43.800,00 € = 43.800,00 €"
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "€ 296.800,00 confermato dal bando. L'indicazione per cui la manodopera sarebbe inclusa nei lavori a ribasso e insieme non ribassabile va chiarita. Nel bando compare anche un totale di € 42.400,00 nel passaggio sull'offerta economica. Resta valida la regola che in caso di discordanza prevale il ribasso in lettere."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "€ 42.218,82 confermato da bando e determina (€ 6.031,26 per lotto). Il bando cita anche € 42.400,00 nel passaggio sull'offerta economica."
+   },
+   "oneri_sicurezza": {
+    "esito": "dubbio",
+    "nota": "€ 9.800,00 totali (€ 1.400,00 per lotto) confermato da bando, determina, relazione e DVR. Il capitolato cita € 1.500,00 nel passaggio sul PSC."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "Il corrispettivo a misura è confermato. Sulla revisione prezzi il bando la ammette ex art. 60, mentre il testo del capitolato riportato nella determina la esclude salvo clausole chiare."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "Durata di 1 anno confermata da bando e capitolato. La decorrenza è dalla sottoscrizione dell'accordo quadro, ma la relazione cita anche la consegna lavori. Proroga e rinnovo sono incoerenti tra i documenti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OG3 prevalente confermata. La classifica non è indicata: il bando rinvia ai requisiti dell'art. 28 All. II.12 per importi sotto € 150.000."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo ex artt. 71 e 107 c.3 confermato. Aggiudicazione anche con una sola offerta valida confermata. Resta una discordanza sulla soglia di esclusione automatica (superiore / pari o superiore)."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio e causa di esclusione se non effettuato. Si esegue in proprio con dichiarazione, senza attestazione della stazione appaltante. Il manuale della piattaforma parla di richiesta e attestato, in contrasto con il bando."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Scadenza 06/12/2026 ore 10:00, tra 3 giorni rispetto a oggi (03/12/2026). Il termine è imminente. I '3 mesi' si riferiscono alla durata del procedimento, non alla scadenza."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Il termine 24/11/2026 ore 11:00 è confermato ma è già scaduto. Non è più possibile presentare chiarimenti."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria: il bando dice non dovuta, il capitolato la fissa al 2%. Garanzia definitiva entro 10 giorni dalla richiesta confermata."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "SUA della Provincia di Avellino confermata. Per il RUP il bando indica 'ing. Francesco della Sala' nella sezione RUP e 'ing. Francesco Carro' come RdP della SUA: sono ruoli diversi (RUP presso il servizio delegante, RdP presso la SUA), quindi non c'è contraddizione. Il dato in scheda va corretto: RUP Della Sala, RdP Carro."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il TAR Campania – Salerno è citato nella determina per i ricorsi contro la determina stessa, non come foro del contratto. Il foro contrattuale non è indicato. Accordo bonario tra 5% e 15% confermato."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Limite 49,99% sulla categoria OG3, autorizzazione preventiva, indicazione obbligatoria in offerta (altrimenti vietato) e quota del 20% a PMI confermati dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Tipo di procedura: negoziata o aperta",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando dice 'procedura negoziata' nella frase iniziale e 'procedura aperta' subito dopo. La determina è aperta nel dispositivo ma richiama inviti individuati dal RUP.",
+    "perche_conta": "Cambia chi può partecipare. Se fosse negoziata, solo gli invitati potrebbero presentare offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la procedura è aperta a tutti gli operatori iscritti alla piattaforma e non è necessario un invito?"
+   },
+   {
+    "titolo": "Tipo di procedura nella determina",
+    "esito": "vera_minore",
+    "motivo": "Residuo di testo negoziato nelle premesse. Il dispositivo e il bando prevalentemente indicano procedura aperta. Stesso tema della contraddizione precedente.",
+    "perche_conta": "Dà ulteriore ragione per chiedere conferma sul tipo di procedura.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il riferimento alla procedura negoziata nella determina è un refuso?"
+   },
+   {
+    "titolo": "Importo complessivo dell'intervento",
+    "esito": "falsa",
+    "motivo": "€ 306.600,00 è la base d'appalto, € 400.000,00 è il costo totale di progetto comprensivo di IVA e somme a disposizione. Sono basi di calcolo diverse.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Importo dell'accordo nella determina (refuso)",
+    "esito": "vera_minore",
+    "motivo": "'€ 400.00,00' è un refuso di battitura rispetto a € 400.000,00.",
+    "perche_conta": "Non incide sull'offerta, riguarda la copertura finanziaria.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Importo della manodopera",
+    "esito": "vera_rilevante",
+    "motivo": "€ 42.218,82 nel bando e nella determina, € 42.400,00 nel passaggio sull'offerta economica del bando.",
+    "perche_conta": "La manodopera non è ribassabile e va indicata nel modulo offerta. Un importo discordante può generare errori nell'offerta.",
+    "domanda_alla_stazione_appaltante": "Il costo della manodopera da considerare è € 42.218,82 totale (€ 6.031,26 per lotto)? Il valore € 42.400,00 è un refuso?"
+   },
+   {
+    "titolo": "Manodopera compresa o no nei lavori a ribasso",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando indica i lavori a ribasso di € 296.800,00 'di cui' manodopera, mentre dice che la manodopera non è ribassabile. Il quadro economico, con lavori € 43.800,00 inclusi oneri e manodopera, spiega la struttura ma la formulazione è ambigua.",
+    "perche_conta": "Incide sulla base su cui si applica il ribasso e sul calcolo dell'offerta.",
+    "domanda_alla_stazione_appaltante": "Il ribasso va applicato ai prezzi dell'elenco, con costi della manodopera e oneri di sicurezza non ribassabili? Su quale importo?"
+   },
+   {
+    "titolo": "Oneri della sicurezza per lotto",
+    "esito": "vera_minore",
+    "motivo": "€ 1.400,00 per lotto (€ 9.800,00 totali) in bando, determina, relazione, DVR. Il capitolato cita € 1.500,00 in un modulo tipo.",
+    "perche_conta": "Gli oneri non sono ribassabili e il valore corretto è quello del bando, ma conviene confermarlo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che gli oneri di sicurezza sono € 1.400,00 per lotto (€ 9.800,00 totali)?"
+   },
+   {
+    "titolo": "Decorrenza della durata",
+    "esito": "vera_minore",
+    "motivo": "Bando e capitolato: dalla sottoscrizione. La relazione: dalla stipula, poi dalla consegna dei lavori (periodo ipotizzato per il servizio).",
+    "perche_conta": "Pochi effetti, perché l'accordo si estingue comunque a 12 mesi o a esaurimento della capienza.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la durata decorre dalla sottoscrizione dell'accordo quadro per ciascun lotto?"
+   },
+   {
+    "titolo": "Durata complessiva dell'accordo quadro",
+    "esito": "vera_minore",
+    "motivo": "Il DVR indica 3 anni in un passaggio e 12 mesi nel successivo. Bando, capitolato e relazione dicono 1 anno.",
+    "perche_conta": "Il DVR è documento di sicurezza e il refuso non cambia la durata contrattuale.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la durata è di 1 anno e che il 'tre anni' nel DVR è un refuso?"
+   },
+   {
+    "titolo": "Proroga e rinnovo",
+    "esito": "vera_rilevante",
+    "motivo": "Proroga: 6 mesi nel capitolato, 'dodici sei mesi' nel bando, 12 mesi nella determina. Rinnovo di 12 mesi nel capitolato. Durata massima fino a 4 anni nella determina.",
+    "perche_conta": "Influisce su durata dell'impegno, valore stimato e prezzi bloccati.",
+    "domanda_alla_stazione_appaltante": "Qual è la durata della proroga (6 o 12 mesi) e si prevede un rinnovo? Qual è la durata massima complessiva?"
+   },
+   {
+    "titolo": "Proroga del bando: testo incompleto",
+    "esito": "vera_minore",
+    "motivo": "Lo stesso refuso 'dodici sei mesi' del punto precedente, assorbito in quella contraddizione.",
+    "perche_conta": "Vedi voce Proroga e rinnovo.",
+    "domanda_alla_stazione_appaltante": "Vedi domanda su proroga e rinnovo."
+   },
+   {
+    "titolo": "Numero di lotti nell'opzione di rinnovo",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato cita 'tutti e 4 i lotti' mentre i lotti sono 7. L'importo € 306.600,00 corrisponde a 7 lotti: refuso.",
+    "perche_conta": "Non cambia l'offerta, riguarda il valore dell'opzione.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il riferimento ai 4 lotti è un refuso e che sono 7?"
+   },
+   {
+    "titolo": "Importo dell'opzione di proroga",
+    "esito": "vera_minore",
+    "motivo": "'€ 153.3000,00' è un refuso di € 153.300,00, confermato dal riepilogo.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Prezzario di riferimento",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato cita il Prezzario regionale Campania 2026 e, in un altro articolo, il Prezzario regionale 2025 più ANAS.",
+    "perche_conta": "Il prezzario determina i prezzi unitari su cui si applica il ribasso, quindi il prezzo dell'offerta.",
+    "domanda_alla_stazione_appaltante": "Quale prezzario (Regione Campania 2025 o 2026) e quale edizione ANAS si applica all'elenco prezzi?"
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Importi riferiti a voci diverse: € 35,00 per lotto nel quadro economico (spese di gara e contributo), € 245,00 e € 250,00 per il contributo totale in atti diversi. Sono basi di calcolo diverse, a carico della stazione appaltante.",
+    "perche_conta": "Non incide sull'offerta delle imprese.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Incentivi per funzioni tecniche",
+    "esito": "falsa",
+    "motivo": "€ 6.653,22 è l'incentivo complessivo, € 950,46 la quota per lotto del quadro economico, € 735,84 solo la quota SUA per la fase di affidamento. Voci diverse.",
+    "perche_conta": "Voci interne all'ente, senza effetti sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Numero di lotti nella determina",
+    "esito": "falsa",
+    "motivo": "Il contesto mostra elencati tutti e 7 i lotti sia nelle premesse sia nella tabella (lotto 3 e lotto 7 inclusi). Lo spezzone del dispositivo è solo troncato.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Determinazione di impegno delle somme",
+    "esito": "falsa",
+    "motivo": "Il contesto conferma la n. 1094 del 28/10/2026 integrata dalla n. 1136 del 09/11/2026: sono due atti coerenti. La seconda citazione non è stata ritrovata.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Documento di gara approvato",
+    "esito": "vera_minore",
+    "motivo": "L'atto approva lo schema di 'lettera di invito' (residuo di modello) e lo schema di bando-disciplinare.",
+    "perche_conta": "Il documento di gara è il bando-disciplinare. Il riferimento alla lettera di invito è un refuso, correlato alla questione procedura aperta/negoziata.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il documento di gara è il bando-disciplinare (procedura aperta)?"
+   },
+   {
+    "titolo": "Marcatura temporale delle offerte",
+    "esito": "vera_minore",
+    "motivo": "Il manuale dice 'senza marcatura' nella testata e 'horodatées' nel testo; è un manuale generico della piattaforma. Per gli archivi vale il bando (firma digitale entro il termine).",
+    "perche_conta": "Impatto operativo minimo: la firma digitale deve essere apposta entro la scadenza.",
+    "domanda_alla_stazione_appaltante": "È richiesta la marcatura temporale degli archivi o è sufficiente la firma digitale?"
+   },
+   {
+    "titolo": "Soglia di esclusione automatica",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando esclude offerte con ribasso 'superiore' alla soglia in un punto e 'pari o superiore' in un altro. Differiscono anche gli arrotondamenti (quarta e terza cifra decimale).",
+    "perche_conta": "Un'offerta con ribasso esattamente uguale alla soglia può essere esclusa o meno. Incide sulla strategia di ribasso.",
+    "domanda_alla_stazione_appaltante": "L'esclusione automatica scatta per ribasso superiore o pari/superiore alla soglia? L'arrotondamento è alla terza o alla quarta cifra?"
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando dice non dovuta ex art. 53 c.1; il capitolato prevede il 2% del prezzo base.",
+    "perche_conta": "Se fosse dovuta, l'offerta senza garanzia verrebbe esclusa. Il bando di gara prevale ma va chiarito.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la garanzia provvisoria non è dovuta, come da bando?"
+   },
+   {
+    "titolo": "Termine di stipula del contratto",
+    "esito": "vera_minore",
+    "motivo": "30 giorni dall'aggiudicazione nel bando; 60 giorni dall'efficacia nel capitolato (salvo diverso termine del bando).",
+    "perche_conta": "Il capitolato rinvia al bando per termini diversi, quindi vale il bando. Impatto limitato.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il termine di stipula è di 30 giorni?"
+   },
+   {
+    "titolo": "Scadenza offerte",
+    "esito": "falsa",
+    "motivo": "I 3 mesi riguardano la durata del procedimento ex art. 83, non il termine di presentazione, che è il 06/12/2026 ore 10:00. Sono due dati diversi.",
+    "perche_conta": "Nessun effetto, ma la scadenza è tra 3 giorni.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Responsabile Unico del Progetto",
+    "esito": "falsa",
+    "motivo": "Il bando distingue RUP (ing. Francesco Della Sala, servizio delegante) e Responsabile del Procedimento di gara presso la SUA (ing. Francesco Carro). La relazione conferma Della Sala come RUP. Ruoli diversi, nessuna contraddizione.",
+    "perche_conta": "Nessun effetto; la scheda deve però indicare correttamente i due ruoli.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Indirizzo della SUA",
+    "esito": "vera_minore",
+    "motivo": "Piazza Libertà nel bando e Corso Vittorio Emanuele n. 42 nel DGUE, con email diverse. Le offerte sono telematiche.",
+    "perche_conta": "Irrilevante: tutto avviene via piattaforma e PEC.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   },
+   {
+    "titolo": "Quota occupazione femminile",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando richiede il 30% di assunzioni femminili, la determina motivatamente il 15% (giovanile 30%).",
+    "perche_conta": "È un obbligo contrattuale a pena di inadempimento: l'impresa deve sapere quale quota assumere.",
+    "domanda_alla_stazione_appaltante": "La quota di occupazione femminile è 15% (determina) o 30% (bando)?"
+   },
+   {
+    "titolo": "Revisione prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando ammette la revisione ex art. 60 c.1 (variazione superiore al 5%, 80%); il capitolato dichiara i prezzi fissi e invariabili e la esclude se non prevista da clausole chiare.",
+    "perche_conta": "Incide sul rischio di aumento dei costi (carburante, sale, materiali) per un contratto di 12 mesi.",
+    "domanda_alla_stazione_appaltante": "Si applica la revisione prezzi ex art. 60 come nel bando? Il capitolato è da intendersi derogato?"
+   },
+   {
+    "titolo": "Spessore neve per l'avvio dello sgombero",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato: soglia 3-5 cm; determina: 5 cm. Il testo della determina riporta il capitolato, quindi i documenti si contraddicono.",
+    "perche_conta": "Determina il numero di interventi, quindi costi e compensi.",
+    "domanda_alla_stazione_appaltante": "Lo sgombero parte a 3 cm, 5 cm o su ordine della DL?"
+   },
+   {
+    "titolo": "Larghezza della lama neve",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato: lama minima 2,40 m; determina: minima 280 cm.",
+    "perche_conta": "È un requisito di dotazione dei mezzi che l'impresa deve possedere alla presentazione.",
+    "domanda_alla_stazione_appaltante": "Qual è la larghezza minima della lama: 2,40 m o 2,80 m?"
+   },
+   {
+    "titolo": "Riferimento normativo dell'avvalimento",
+    "esito": "vera_minore",
+    "motivo": "Il modello cita l'art. 104 del D.Lgs. 36/2016 (abrogato) invece del 36/2023. La seconda citazione non è stata ritrovata.",
+    "perche_conta": "Refuso nel modello, il riferimento corretto è il Codice vigente.",
+    "domanda_alla_stazione_appaltante": "Nessuna."
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Valore stimato complessivo € 109.500,00",
+    "esito": "tenere",
+    "motivo": "Il bando indica € 109.500,00 ex art. 14 con opzioni € 43.800,00 e modifiche € 21.900,00, riferiti a un solo lotto (€ 43.800,00 × 2,5); non è coerente con € 827.820,00 del capitolato. Va chiarito."
+   },
+   {
+    "titolo": "Sottoambiti S.06 e altri",
+    "esito": "scartare",
+    "motivo": "Elenco di sottoambiti dell'Ambito Sud con km, senza contraddizioni."
+   },
+   {
+    "titolo": "Categoria scorporabile nella domanda di partecipazione",
+    "esito": "scartare",
+    "motivo": "Campo vuoto di un modello; non c'è categoria scorporabile."
+   },
+   {
+    "titolo": "Requisiti OG3 e subappalto",
+    "esito": "scartare",
+    "motivo": "I due passaggi sono coerenti: OG3 prevalente, subappalto entro il 49,99%."
+   },
+   {
+    "titolo": "Subappalto di categorie scorporabili nella determina",
+    "esito": "scartare",
+    "motivo": "Il testo duplicato della determina riguarda categorie scorporabili che non ci sono. Nessun effetto."
+   },
+   {
+    "titolo": "Subappalto nel DGUE e nella domanda",
+    "esito": "scartare",
+    "motivo": "Sono campi di modulistica standard."
+   },
+   {
+    "titolo": "Criterio del minor prezzo",
+    "esito": "scartare",
+    "motivo": "Bando e determina sono coerenti."
+   },
+   {
+    "titolo": "Termini della piattaforma per sopralluogo e firma",
+    "esito": "tenere",
+    "motivo": "Il manuale parla di richiesta e attestato di sopralluogo via piattaforma, mentre il bando dice che non c'è attestazione. Chiarire come dimostrare il sopralluogo."
+   },
+   {
+    "titolo": "Termine di firma digitale",
+    "esito": "scartare",
+    "motivo": "Il manuale generico rinvia ai termini di gara."
+   },
+   {
+    "titolo": "Costi aziendali sicurezza e manodopera nel Modello B",
+    "esito": "scartare",
+    "motivo": "Sono campi del modulo, coerenti con l'art. 108 c.9 e l'art. 41 c.14."
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "scartare",
+    "motivo": "Dato coerente con l'art. 117."
+   },
+   {
+    "titolo": "Importo presunto lavori vuoto nel DVR",
+    "esito": "scartare",
+    "motivo": "Campo vuoto del DVR, già valorizzato altrove."
+   },
+   {
+    "titolo": "Sottoservizi e pianeggiante nel DVR",
+    "esito": "scartare",
+    "motivo": "Il DVR contiene testi generici di un altro tipo di cantiere (area urbana, Ateneo, autogrù). Non incide sull'offerta."
+   },
+   {
+    "titolo": "Lavori urgenti nel DVR",
+    "esito": "scartare",
+    "motivo": "Descrizione operativa senza contraddizioni."
+   },
+   {
+    "titolo": "Durata nel DVR e domanda",
+    "esito": "scartare",
+    "motivo": "Già trattato nella contraddizione sulla durata complessiva."
+   },
+   {
+    "titolo": "Lotto 7 e CIG",
+    "esito": "scartare",
+    "motivo": "Il CIG del lotto 4 è BDC558C613 e i 7 CIG sono elencati nel bando. La citazione 'Lotto 7' non è stata ritrovata."
+   },
+   {
+    "titolo": "Fatturato e assicurazione nel DGUE",
+    "esito": "scartare",
+    "motivo": "Campi standard del DGUE. La seconda citazione non è stata ritrovata."
+   },
+   {
+    "titolo": "Nuovi prezzi",
+    "esito": "scartare",
+    "motivo": "Procedura ordinaria per nuovi prezzi."
+   },
+   {
+    "titolo": "Sostituzione dell'ausiliario",
+    "esito": "scartare",
+    "motivo": "Disciplina ordinaria di avvalimento."
+   }
+  ],
+  "segnalazioni": [
+   "Il termine per i chiarimenti (24/11/2026) è già scaduto e non si possono più presentare quesiti. La scadenza delle offerte (06/12/2026 ore 10:00) è tra 3 giorni: la tempistica di firma digitale e invio è molto stretta.",
+   "Nel bando la quota di opzioni e il valore stimato (€ 109.500,00) non concordano con il capitolato (€ 827.820,00): verificare cosa si intende come valore dell'appalto per i requisiti.",
+   "Refusi su cifre: '€ 400.00,00' nella determina e '€ 153.3000,00' nel capitolato.",
+   "Il bando ripete due volte la frase sull'aggiudicazione con offerta unica valida, e riporta 'tutti e 4 i lotti' invece di 7 nel capitolato: indicano un testo copiato da altri modelli.",
+   "Il DVR contiene riferimenti non pertinenti (Ateneo, autogrù, area urbana pianeggiante, 'concessione edilizia', durata di tre anni) e va verificato prima di usarlo per il cantiere.",
+   "Il bando richiama 'lettera di invito' e 'procedura negoziata', residui di un modello diverso."
+  ]
+ }
+}

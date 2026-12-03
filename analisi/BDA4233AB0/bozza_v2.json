@@ -1,0 +1,921 @@
+```json
+{
+  "importo_totale": {
+    "valore": "Totale progetto 780.000,00 € IVA inclusa (701.300,54 € IVA esclusa secondo disciplinare e specificazione PEF; 698.896,77 € secondo relazione generale PFTE). Lavori a base di gara 552.920,86 €. Valore stimato della concessione 683.423,13 € IVA esclusa per 6 anni. Nessuna rettifica da portale presente negli appunti.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "TOTALE PROGETTO [A + B] (IVA INCLUSA) 780 000,00 €"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A) TOTALE IMPORTO LAVORI A BASE DI GARA 552 920,86 €"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Lavori a misura 399.047,33 € soggetti a ribasso (quadro economico A.1). Oneri della sicurezza e manodopera non soggetti a ribasso. Il modello di offerta economica indica una base di 538.348,97 €: valore da verificare.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A.1 Lavori a misura 399 047,33 €"},
+      {"doc": "offerta.economica.doc", "testo": "a.1) Importo Lavori a base di gara: € 538.348,97 (di cui Costi della manodopera € 139.301,64)"}
+    ]
+  },
+  "manodopera": {
+    "valore": "139.301,64 € (25,194%), non soggetta a ribasso ai sensi dell'art. 14 D.Lgs 36/2023, determinata analiticamente dalle percentuali di incidenza delle voci di prezzario.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A.3 Oneri per la Mano d'Opera 139 301,64 €"},
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "139.301,64 € di costo della manodopera (25,194%), non soggetti a ribasso;"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "14.571,89 € non soggetti a ribasso (disciplinare, quadro economico, relazione di calcolo, PSC). Il computo riporta la supercategoria 001 Sicurezza per 6.460,35 €: discordanza da verificare.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A.2 Oneri per la Sicurezza (NON soggetti a ribasso) 14 571,89 €"},
+      {"doc": "pfte.pef.zip/PFTE ok/02 - COMPUTO METRICO ESTIMATIVO.pdf", "testo": "001 Sicurezza 6´460,35"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura: nessuna lavorazione a corpo salvo diversa previsione; le quantità di progetto sono indicative e non costituiscono titolo al pagamento. Lavori a misura A.1 pari a 399.047,33 €.",
+    "citazioni": [
+      {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "Nessuna lavorazione è valutata a corpo, salvo diversa espressa previsione dell’elenco prezzi."},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A.1 Lavori a misura 399 047,33 €"}
+    ]
+  },
+  "durata": {
+    "valore": "Concessione di 6 anni (bando, disciplinare, specificazione del servizio). Lavori stimati in 52 settimane (12 mesi) nel cronoprogramma; ultimazione e collaudo indicati entro il 2028 nella relazione generale. Bozza di convenzione con durata non compilata.",
+    "citazioni": [
+      {"doc": "bando.pdf.p7m", "testo": "Durata lavori: come da cronoprogramma - La durata contratto anni 6 (sei)."},
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Ultimazione e collaudo entro il 2028"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "non indicato nei documenti",
+    "citazioni": []
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG1 classifica II prevalente (491.850,75 €, 88,95%), subappaltabile al 49,99%; OG9 classifica II scorporabile (61.070,11 €, 11,05%), subappaltabile al 100%. Attestazione SOA in corso di validità. Il modello A indica invece OG1 classifica V: discordanza da verificare.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "OG1 II SI 491.850,75 88,95 Prevalente 49,99"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "OG9 II.12 al D.Lgs. 61.070,11 11,05 Scorporabile 100%"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso solo se indicato in offerta; integrale o prevalente esecuzione non subappaltabile. Lavorazioni di risanamento, compositi e impermeabilizzazione, se subappaltate, affidate a operatori con esperienza specifica. Responsabilità solidale aggiudicatario e subappaltatore.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "In caso di mancata indicazione il subappalto è vietato. Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto nonché la prevalente esecuzione delle medesime."},
+      {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "Le lavorazioni di risanamento strutturale del calcestruzzo armato, di rinforzo con materiali compositi e di impermeabilizzazione della copertura, ove subappaltate, sono affidate a operatori in possesso di documentata esperienza specifica"}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, procedura aperta telematica. Punteggio tecnico 80, economico 20. Nessuna riparametrazione dei punteggi.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "da aggiudicarsi sulla base del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità-prezzo"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "PUNTEGGIO TECNICO (𝑃𝑡) 80 PUNTEGGIO ECONOMICO (𝑃𝑒) 20 TOTALE (𝑃𝑇𝑂𝑇) 100"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Tecnico 80 punti: B1 25 (sub 5/3/5/12), B2 15 (10/3/2), B3 25 (5/15/5), B4 15 (8/2/5); coefficienti 0-1 medi dei commissari. Economico 20: formula Pan = 10 x PMin / POff per il prezzo lavori; canone annuo C.2 pari a 10 punti. Il punteggio di C.1 non compare nel testo. Parità: sorteggio.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Pan = 10 x PMin / POff"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "C.2 canone di concessione (IVA esclusa) che il concessionario 10 corrisponderà alla Stazione Appaltante."}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Verifica di anomalia con giustificazioni allegate in offerta; termine per le spiegazioni non superiore a 15 giorni dal ricevimento della richiesta. Garanzia provvisoria a pena di esclusione. Mancata costituzione dei documenti richiesti (busta A, ANAC) comporta esclusione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A tal fine, assegna un termine non superiore a quindici giorni dal ricevimento della richiesta."},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "L’Offerta deve essere corredata, a pena esclusione, da una garanzia provvisoria, ai sensi dall’art. 106, comma 1 del Codice, pari al 2% (due per cento)"}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Obbligatorio per il bando (par. 14 disciplinare); mancata effettuazione causa di esclusione. Giorno concordabile con l'ufficio tecnico comunale; attestazione in busta A. La bozza di convenzione non prevede sopralluogo di gara.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."},
+      {"doc": "bando.pdf.p7m", "testo": "III.2.6) Sopralluogo – obbligatorio - CFR par. 14 del Disciplinare di gara"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Termine di ricevimento offerte 04/12/2026 ore 12:00, a pena di irricevibilità. Prima seduta pubblica virtuale 05/12/2026 ore 10:00; eventuale rinvio comunicato via piattaforma.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "L’offerta deve pervenire entro e non oltre le ore 12:00 del giorno 04/12/2026 a pena di irricevibilità.."},
+      {"doc": "bando.pdf.p7m", "testo": "IV.3.2) Termine per il ricevimento delle offerte 04/12/2026 ore 12:00"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Richiesta chiarimenti entro 27/11/2026 ore 23:59 (bando); il disciplinare richiede di inoltrarli almeno 6 giorni prima della scadenza offerte. Risposte pubblicate almeno 4 giorni prima della scadenza.",
+    "citazioni": [
+      {"doc": "bando.pdf.p7m", "testo": "IV.3.1) Termine ultimo per la richiesta di chiarimenti 27/11/2026 ore 23:59"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Le risposte alle richieste di chiarimenti presentate in tempo utile verranno fornite almeno 4 giorni prima della scadenza del termine"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 2% (art. 106 c.1), validità 180 giorni; riduzioni 35% (certificazione qualità) e 65% (MPMI), non cumulabili; in RTI presentata dalla mandataria. Definitiva intestata al Comune fino a collaudo/regolare esecuzione, con reintegro. Cauzione penali gestione 10% del costo annuo operativo; polizza CAR 500.000 €. Impegno cauzionale New Energy: 2,5% dell'investimento.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "avere validità per 180 giorni dalla data di presentazione dell’offerta;"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "b) riduzione del 65% in caso di partecipazione di micro, piccole e medie imprese"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Contributo pubblico 700.000 € erogato in quattro tranche dal quarto mese successivo alla pubblicazione in G.U. SAL al raggiungimento dell'importo stabilito, previo DURC; saldo dopo collaudo o CRE e garanzia. Nella concessione nessun corrispettivo pubblico: ricavi solo da utenza.",
+    "citazioni": [
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Erogazione dal quarto mese successivo alla pubblicazione in G.U., su risorse 2025–2028, in quattro tranche"},
+      {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "I pagamenti in acconto avvengono mediante stati di avanzamento emessi al raggiungimento dell’importo stabilito nel contratto, previa acquisizione della documentazione di regolarità contributiva"}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera; complessivamente non oltre 10% dell'importo contrattuale; penali anche per termini intermedi vincolanti. Ambientali: penale per frazione non separata e per quota di recupero mancante. Concessione: penale per ritardo progettazione 0,01‰ mensile (cap 0,5%), 150 € per ogni utilizzo gratuito non autorizzato, oltre 10% dei proventi annui è grave inadempimento.",
+    "citazioni": [
+      {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "L’ammontare complessivo delle penali non può superare il dieci per cento dell’importo contrattuale"},
+      {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "comporta l'applicazione di una penale di € 150,00 per ciascun evento, oltre alla restituzione delle somme eventualmente percepite."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC a carico dei concorrenti 77,00 € (delibera ANAC 524 del 22/12/2025), a pena di esclusione; copia della ricevuta in busta A. Il quadro economico della SA prevede invece 410,00 € di contributo ANAC: discordanza da verificare. Imposta di bollo 16,00 € tramite @e.bollo o marca.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "per un importo pari a € 77,00 secondo le modalità di cui alla delibera ANAC n. 524 del 22 dicembre 2025"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Copia ricevuta pagamento contributo ANAC"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Partecipazione in forma singola o associata (art. 65 Codice); requisiti generali artt. 94-95; avvalimento non ammesso per requisiti generali e idoneità professionale; progettista indicato nominalmente nel DGUE; dichiarazione sui professionisti della progettazione; per concordato con continuità avvalimento sempre necessario.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Gli Operatori Economici, anche stabiliti in altri Stati membri, possono partecipare alla presente gara in forma singola o associata, secondo le disposizioni dell’art. 65 del Codice"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Non è consentito l’avvalimento per la dimostrazione dei requisiti generali di cui agli articoli 94 e 95 del Codice e di idoneità professionale"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta esclusivamente sulla piattaforma ASMECOMM in buste A, B, C; formati PDF, P7m, Zip, 7.Zip, RaR; domanda firmata dal legale rappresentante o procuratore; offerta vincolante 180 giorni. Busta B: relazione max 40 facciate. Busta C: costi sicurezza interna e manodopera, canone annuo. Non sono indicate imprese invitate (procedura aperta).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "L’offerta e tutta la documentazione richiesta devono essere presentate esclusivamente sulla Piattaforma “ASMECOMM”"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "L’offerta vincola l’Operatore Economico per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Concessione mediante project financing: progettazione esecutiva, riqualificazione di Piazza Belvedere del Mosaico e del Miele (copertura del fabbricato pubblico su due seminterrati, costruito nel 1960), risanamento strutturale, cappotto, serramenti, pompe di calore, fotovoltaico 8,245 kWp su tettoia, accumulo 14 kWh, bike sharing, gestione. Lotto unico. CUP G54H23000540008.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "per l’affidamento in CONCESSIONE MEDIANTE PROJECT FINANCING DELLA PROGETTAZIONE ESECUTIVA, REALIZZAZIONE DEI LAVORI DI RIQUALIFICAZIONE E MANUTENZIONE DI IMMOBILE ESISTENTE, E GESTIONE DEL FABBRICATO"},
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "L’intervento riguarda la riqualificazione della Piazza Belvedere del Mosaico e del Miele e l’efficientamento energetico del fabbricato pubblico sottostante"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Superficie netta calpestabile 395,00 m² (14 ambienti, 6 zone); copertura 256,13 m²; risanamento pilastri 121,94 m²; rinforzo travi FRP 93,18 m²; controparete E1 148,50 m²; cappotto E2 176,26 m² netti; 14 serramenti per 43,01 m; pompe di calore 18 kW; fotovoltaico 8,245 kWp (17 moduli); cavidotto 40 m; cavedio 24 m; tettoia 58,24 m²; bike sharing 2 postazioni, 14 stalli, 10 e-bike.",
+    "citazioni": [
+      {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Superficie netta calpestabile 211,10 mq 183,90 mq 395,00 mq"},
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "F1 Campo fotovoltaico su tettoia del parcheggio 8,245 kWp (17 moduli)"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Da acquisire: verifica preventiva dell'interesse archeologico (art. 4 D.Lgs 42/2004, pendente, può escludere la postazione di Monte Pallano); vincolo paesaggistico da accertare (tettoia su «Belvedere», balaustra); titolo edilizio DPR 380/2001; deposito sismico NTC 2018 § 8.4.3; titolo di disponibilità area parcheggio SP216; occupazione suolo pubblico; deroga acustica; convenzione Ministero Interno entro 31/12/2026; DM 37/2008 e certificazione F-gas a fine lavori.",
+    "citazioni": [
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "rendono necessaria la verifica preventiva dell’interesse archeologico ai sensi dell’art. 4 del D.Lgs 42/2004"},
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Sottoscrizione della D.M. 24 dicembre 2025 entro il 31/12/2026"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Cantiere su copertura di edificio in esercizio, su spazio pubblico in ambito urbano; sottoservizi non mappati (attraversamenti completamente a mano); cavedio 24 m con ripristino stradale; fruizione pubblica e percorsi alternativi; assenza di area di stoccaggio, consegne a piccoli lotti, elevatore unico, materiali di risulta entro 300 m; zona sismica 2; carico permanente circa 645 kg/m²; infiltrazioni attive: isolamenti e finiture vietati prima del verbale di assenza; sequenza fasi obbligata; stagionalità (minimo 5 °C).",
+    "citazioni": [
+      {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "la cantierizzazione prevede recinzione, delimitazione, percorsi alternativi e fasi compatibili con l’accessibilità dell’immobile ove mantenuto in esercizio."},
+      {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "L’esecuzione di isolamenti termici o di finiture in presenza di infiltrazione attiva costituisce vizio dell’opera."}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Tornareccio (CH), Via del Carmine 8, 66046, C.F. 81001210699, P.IVA 00636960692. Responsabile del Progetto: Geom. Michele Mastrovincenzo. Concedente rappresentato da dirigente di settore (nominativo non compilato nella bozza).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Il Responsabile del Progetto, nominato dalla Stazione Appaltante ai sensi dell’art. 15, comma 1 del Codice, è il Geom. Michele Mastrovincenzo."},
+      {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Comune di Tornareccio (CH), Via del Carmine 8, 66046 — C.F. 81001210699 — P.IVA 00636960692"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Controversie di gara: Tribunale Amministrativo Regionale di Pescara. Controversie contrattuali: Foro di Lanciano (CH), esclusa la compromissione in arbitri.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Pescara;"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Per le controversie derivanti dal contratto è competente il Foro di Lanciano (CH), rimanendo espressamente esclusa la compromissione in arbitri."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Finanziamento 700.000 € (contributo pubblico per piccoli Comuni, riferimento normativo discordante) più 80.000 € di cofinanziamento del promotore. Rimborso spese proposta 17.532,51 € + IVA a carico dell'aggiudicatario, dichiarazione a pena di esclusione per concorrenti diversi dal promotore. Prelazione del promotore disapplicata. PEF asseverato (TIR 5,16%; pareggio a flessione proventi 18,5%). Nessun canone di disponibilità; gestione e manutenzione a carico del concessionario. Proposte migliorative senza oneri per il Comune.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "€ 80.000,00 mediante cofinanziamento del soggetto promotore del progetto di finanza;"},
+      {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A pena di esclusione dalla gara, i concorrenti diversi dal proponente originario devono allegare all'offerta economica una DICHIARAZIONE DI IMPEGNO A RIMBORSARE"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Contributo ANAC: 77,00 € contro 410,00 €",
+      "dettaglio": "Il disciplinare fissa il contributo a carico dei concorrenti a 77,00 €, mentre il quadro economico della SA riporta 410,00 € come voce di spesa. Possibile differenza di natura, da verificare sugli originali.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "per un importo pari a € 77,00 secondo le modalità di cui alla delibera ANAC n. 524 del 22 dicembre 2025"},
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "B.10a Contributo ANAC 410,00 €"}
+      ]
+    },
+    {
+      "titolo": "Importo netto IVA del progetto: 701.300,54 € contro 698.896,77 €",
+      "dettaglio": "La specificazione del servizio e il disciplinare indicano 701.300,54 € al netto IVA; la relazione generale PFTE indica 698.896,77 € al netto dell'imposta.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "L'investimento complessivo è pari a 780.000,00 € IVA inclusa, corrispondenti a 701.300,54 € al netto dell'IVA (IVA 78.699,46 €)"},
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "totale di progetto 780.000,00 € compresa I.V.A., pari a 698.896,77 € al netto dell’imposta."}
+      ]
+    },
+    {
+      "titolo": "Investimento netto IVA: 701.300,54 € contro 701.301 €",
+      "dettaglio": "La specificazione indica 701.300,54 € netto IVA; l'asseverazione PEF arrotonda a 701.301 € oltre IVA.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "L'investimento complessivo è pari a 780.000,00 € IVA inclusa, corrispondenti a 701.300,54 € al netto dell'IVA"},
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "L'ammontare stimato dell'investimento dei lavori ammonta ad euro 701.301 oltre IVA a norma di legge."}
+      ]
+    },
+    {
+      "titolo": "Importo dei lavori soggetto a ribasso: tre valori diversi",
+      "dettaglio": "Il quadro economico A.1 indica 399.047,33 € di lavori a misura; il modello di offerta economica indica una base di 538.348,97 €; l'importo complessivo lavori è 552.920,86 €. La differenza dipende dalla definizione delle voci escluse dal ribasso.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "A.1 Lavori a misura 399 047,33 €"},
+        {"doc": "offerta.economica.doc", "testo": "a.1) Importo Lavori a base di gara: € 538.348,97 (di cui Costi della manodopera € 139.301,64)"}
+      ]
+    },
+    {
+      "titolo": "Lavori a misura: 552.920,86 € nel computo contro 399.047,33 € nel quadro economico",
+      "dettaglio": "Il riepilogo di computo totalizza 552.920,86 € a misura; il quadro economico A.1 riporta 399.047,33 € di lavori a misura, con manodopera e sicurezza separate.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/05 - INCIDENZA MANODOPERA.pdf", "testo": "M LAVORI A MISURA euro 552´920,86 139´301,64 25,194"},
+        {"doc": "pfte.pef.zip/PFTE ok/08 - QUADRO ECONOMICO GENERALE.pdf", "testo": "A.1 Lavori a misura 399 047,33 €"}
+      ]
+    },
+    {
+      "titolo": "Oneri della sicurezza: 6.460,35 € contro 14.571,89 €",
+      "dettaglio": "Il computo riporta 6.460,35 € nella supercategoria 001; il quadro economico, il disciplinare e la relazione di calcolo riportano 14.571,89 € non soggetti a ribasso.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/02 - COMPUTO METRICO ESTIMATIVO.pdf", "testo": "001 Sicurezza 6´460,35"},
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "di cui oneri della sicurezza € 14.571,89 e manodopera € 139.301,64, non soggetti a ribasso"}
+      ]
+    },
+    {
+      "titolo": "Oneri per la sicurezza nel PEF: 139.302 € contro 14.572 €",
+      "dettaglio": "Il PEF riporta una voce Oneri per la sicurezza (A) da 139.302 €, mentre il computo totalizza 14.571,89 € di oneri; la voce del PEF sembra coincidere con la manodopera.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "Oneri per la sicurezza (A) 139.302 - -"},
+        {"doc": "pfte.pef.zip/PFTE ok/06 - ONERI DI SICUREZZA.pdf", "testo": "TOTALE euro 552´920,86 14´571,89 2,635"}
+      ]
+    },
+    {
+      "titolo": "Riferimento normativo del contributo pubblico",
+      "dettaglio": "Il disciplinare cita un DM Interno-MEF del 17/04/2024; la relazione PFTE cita il DM 24/12/2025 e il DPCM 16/05/2022; il cronoprogramma cita il DPCM 167 del 19/07/2022. Da verificare sull'atto di concessione.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "DM Ministero dell’interno di concerto con Ministero dell’economia e delle Finanze del 17/04/2024."},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Finanziamento: contributo a fondo perduto D.P.C.M. 167 del 19/07/2022), Fondo piccoli Comuni L. 158/2017 — 700.000,00 euro"}
+      ]
+    },
+    {
+      "titolo": "Data e natura del provvedimento di contributo",
+      "dettaglio": "Il cronoprogramma cita il DPCM del 19/07/2022 nella premessa e il DPCM del 16 maggio 2022 per la rendicontazione; il contributo è poi qualificato come L. 16 maggio 2022 nel capitolato.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Termine della rendicontazione del contributo D.P.C.M. 16 maggio 2022."},
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "di cui alla L. 16 maggio 2022, per 700.000,00 €"}
+      ]
+    },
+    {
+      "titolo": "Procedura: aperta telematica o negoziata",
+      "dettaglio": "Il bando indica una procedura aperta telematica ai sensi dell'art. 71; il cronoprogramma fa riferimento a una procedura negoziata ex art. 50 come quella consentita per l'importo.",
+      "citazioni": [
+        {"doc": "bando.pdf.p7m", "testo": "Procedura aperta telematica ai sensi dell’articolo 71 del D.Lgs.n.36/2023"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "La procedura negoziata di cui all’art. 50 del D.Lgs 36/2023 è quella consentita per l’importo dei lavori in questione"}
+      ]
+    },
+    {
+      "titolo": "Natura dell'affidamento: concessione o appalto",
+      "dettaglio": "Disciplinare e bando parlano di concessione con project financing; il capitolato parla di appalto di lavori; la relazione generale di sola esecuzione dei lavori.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "per l’affidamento in CONCESSIONE MEDIANTE PROJECT FINANCING DELLA PROGETTAZIONE ESECUTIVA, REALIZZAZIONE DEI LAVORI DI RIQUALIFICAZIONE E MANUTENZIONE DI IMMOBILE ESISTENTE, E GESTIONE DEL FABBRICATO"},
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "L’affidamento avviene mediante appalto di lavori ai sensi del D.Lgs 36/2023, con il Comune di"}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria: 2% contro impegno cauzionale 2,5%",
+      "dettaglio": "Il disciplinare richiede una garanzia provvisoria pari al 2% dell'importo a base d'asta; l'impegno del promotore indica una garanzia pari al 2,5% dell'investimento iniziale per la fase di gara, con base di calcolo non quantificata.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "L’Offerta deve essere corredata, a pena esclusione, da una garanzia provvisoria, ai sensi dall’art. 106, comma 1 del Codice, pari al 2% (due per cento)"},
+        {"doc": "pfte.pef.zip/PFTE ok/22 - IMPEGNO CAUZIONALE.pdf", "testo": "New Energy SRL si impegna a fornire la garanzia assicurativa per importo pari al 2,5% dell’investimento inziale per la fase di gara."}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo: obbligatorio nel bando, assente nella bozza di convenzione",
+      "dettaglio": "Il disciplinare rende il sopralluogo obbligatorio a pena di esclusione; la bozza di convenzione non indica alcun sopralluogo e prevede solo la conoscenza dei luoghi a posteriori.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."},
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "aver posto in essere le attività finalizzate ad acquisire la conoscenza dello stato di fatto e di diritto dei luoghi interessati dalla Concessione."}
+      ]
+    },
+    {
+      "titolo": "Durata dei lavori: 52 settimane contro somma delle fasi di 121 settimane",
+      "dettaglio": "Il cronoprogramma dichiara 52 settimane (12 mesi) come durata complessiva, ma la somma aritmetica delle durate di fase è di 121 settimane; il tempo utile contrattuale non è ancora determinato.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "La somma aritmetica delle durate di fase (121 settimane) è superiore alla durata complessiva (52 settimane)"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "La durata dei lavori è stimata in 52 settimane (12 mesi)."}
+      ]
+    },
+    {
+      "titolo": "Decorrenza della durata della concessione",
+      "dettaglio": "La bozza prevede la durata decorrente dal collaudo delle opere ma altrove dalla stipula del contratto.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "decorrenti dalla data di avvenuto collaudo delle opere."},
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "La durata del Contratto decorre dal dalle stipula del presente contratto."}
+      ]
+    },
+    {
+      "titolo": "Diritto d'uso dell'immobile: dall'inizio o dopo la gestione",
+      "dettaglio": "La bozza attribuisce al concessionario il diritto d'uso di tutta la struttura, ma altrove solo dopo l'avvio della gestione.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "Il concessionario possiede il diritto d'uso di tutta la struttura"},
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "Una volta avviata la gestione e per tutta la durata della Concessione spetterà al Concessionario il diritto d'uso dei beni immobili"}
+      ]
+    },
+    {
+      "titolo": "Categoria OG1: classifica II contro classifica V",
+      "dettaglio": "Il disciplinare richiede OG1 in classifica II prevalente; il modello A-domanda richiede l'attestazione SOA per progettazione e costruzione OG1 classifica V.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "OG1 II SI 491.850,75 88,95 Prevalente 49,99"},
+        {"doc": "pfte.pef.zip/PFTE ok/Modello A-DOMANDA DI PARTECIPAZIONE", "testo": "Di essere in possesso dell'attestazione SOA per prestazioni di progettazione e costruzione nella categoria OG1 per la classifica V"}
+      ]
+    },
+    {
+      "titolo": "Riscatto del bene e trasferimento gratuito",
+      "dettaglio": "La specificazione prevede il trasferimento gratuito di beni a fine concessione; il PEF prevede un riscatto del bene nel 2036 all'1%, incoerente con la durata di 6 anni.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "Alla scadenza tutti i beni realizzati, comprese le biciclette e i sistemi di accumulo, sono trasferiti all'Amministrazione in stato di efficienza e privi di gravami, senza corrispettivo."},
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "Riscatto del bene: anno, %, € 2036 1%"}
+      ]
+    },
+    {
+      "titolo": "Margine operativo di 22.000 €: prima o dopo le imposte",
+      "dettaglio": "Nella tabella il margine è prima delle imposte (−6.752 €), nel testo è descritto come già al netto delle imposte.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "Margine operativo della gestione +22.000 €"},
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "Il margine operativo di 22.000 €, al netto delle imposte, consente il recupero integrale del capitale proprio investito"}
+      ]
+    },
+    {
+      "titolo": "Debito bancario: assente nel testo, 333 € nel PEF",
+      "dettaglio": "La specificazione esclude debito bancario, mentre il PEF riporta debiti verso banche di 333 € nel 2028.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "L'apporto non è assistito da debito bancario e non genera alcun obbligo di pagamento a carico dell'Amministrazione."},
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "Debiti verso Banche € 0 333 0 0 0 0 0"}
+      ]
+    },
+    {
+      "titolo": "Superficie dell'edificio: 395,00 m² contro 380,00 m²",
+      "dettaglio": "Il cronoprogramma e le specificazioni usano 395,00 m² netti calpestabili; l'APE e la relazione di sostenibilità usano 380,00 m² di superficie utile riscaldata.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "superficie netta calpestabile complessiva di 395,00 mq su due livelli seminterrati,"},
+        {"doc": "pfte.pef.zip/PFTE ok/11 - APE ANTE INTERVENTO.pdf", "testo": "Superficie utile riscaldata (m²) : 380,00"}
+      ]
+    },
+    {
+      "titolo": "Superficie della copertura demolita: 256,13 m² contro circa 250 m²",
+      "dettaglio": "Il quadro grafico indica circa 250 m²; la relazione CAM e il capitolato indicano 256,13 m²; la diagnosi energetica usa 250,00 m² per l'isolamento in estradosso.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/28 - RELAZIONE CAM.pdf", "testo": "demolizione della pavimentazione e degli strati di finitura della copertura su 256,13 mq"},
+        {"doc": "pfte.pef.zip/PFTE ok/10 - ELABORATI GRAFICI STATO DI PROGETTO.pdf", "testo": "Demolizione della pavimentazione esistente e degli strati di finitura della copertura ca. 250 mq"}
+      ]
+    },
+    {
+      "titolo": "Pompe di calore: 2 × 12 kW contro 2 × 9 kW; cascata contro canalizzata",
+      "dettaglio": "La diagnosi energetica indica 2 unità da 12 kW (24 kW); il cronoprogramma e il capitolato 2 × 9 kW (18 kW); gli elaborati grafici riportano una pompa canalizzata nel locale termico.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/13 - DIAGNOSI ENERGETICA.pdf", "testo": "2 unità da 12 kW in"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Installazione di due pompe di calore elettriche aria/acqua in cascata, versione split, da 9 kW cadauna per complessivi 18 kW"}
+      ]
+    },
+    {
+      "titolo": "Serramenti: 14 contro 12 sulle facciate libere",
+      "dettaglio": "Il calcolo dei ponti termici e la relazione generale parlano di 12 serramenti sulle facciate libere; altri passaggi di 14 serramenti.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Il progetto presenta 12 serramenti sulle facciate libere"},
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Sostituzione dei 14 serramenti con alluminio a taglio termico e vetro basso-emissivo"}
+      ]
+    },
+    {
+      "titolo": "Serramenti: 14 unità con 43,01 m contro 38,26 m²",
+      "dettaglio": "La diagnosi indica 38,26 m² di serramenti; il cronoprogramma indica 43,01 m (unità di misura diversa).",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/13 - DIAGNOSI ENERGETICA.pdf", "testo": "E4 Sostituzione integrale dei serramenti: alluminio a taglio n. 14 — 38,26 m²"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "E4, 14 infissi per 43,01 m"}
+      ]
+    },
+    {
+      "titolo": "Sviluppo infissi: somma dei piani non coincide con il totale",
+      "dettaglio": "Le lunghezze per piano (10,70 m e 10,81 m) sommano 21,51 m, non 43,01 m.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Infissi 7 (10,70 m) 7 (10,81 m) 14 (43,01 m)"},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "E4 Sostituzione infissi in 14 infissi, 43,01 m"}
+      ]
+    },
+    {
+      "titolo": "Superficie del cappotto E2",
+      "dettaglio": "Il quadro grafico riporta 171,50 m² (DE) e 176,26 m² netti (RG); la diagnosi energetica indica 171,50 m²; il cronoprogramma riporta 185,50 m² lordi / 176,26 m² netti.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Superficie 171,50 m² (DE) / 176,26 m² idem"},
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Isolamento a cappotto sulle facciate libere (netto) 176,26"}
+      ]
+    },
+    {
+      "titolo": "Superficie della copertura E3",
+      "dettaglio": "Il calcolo DE riporta 250,00 m² mentre il calcolo RG include rampa e gradinata per 256,13 m².",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Superficie 250,00 m² (superficie idem disperdente, DE)"},
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "256,13 m² di intervento comprensivi di rampa e gradinata (RG)"}
+      ]
+    },
+    {
+      "titolo": "Superficie della controparete E1",
+      "dettaglio": "Il RG indica 148,50 m², il DE § 3 indica 148,60 m².",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "E1 Controparete isolante interna 148,50"},
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Parete 148,60 1,587 0,335 235,83 49,78"}
+      ]
+    },
+    {
+      "titolo": "Potenza fotovoltaica: 4,97 kWp contro 8,245 kWp",
+      "dettaglio": "Il calcolo S/K maggiorato indica 4,97 kWp; il progetto prevede 8,245 kWp su 17 moduli.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Potenza determinata con P = 4,97 kWp"},
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Potenza fotovoltaica prevista 8,245 kWp"}
+      ]
+    },
+    {
+      "titolo": "Spessore isolante di copertura: 16 cm contro non determinato",
+      "dettaglio": "Il capitolato speciale prescrive uno spessore complessivo di 16 cm; il capitolato tecnico lo dichiara non determinato, da confermare con verifica di trasmittanza.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "per uno spessore complessivo di 16 cm."},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "La verifica è consegnata alla direzione dei lavori e approvata prima dell’approvvigionamento dei materiali isolanti."}
+      ]
+    },
+    {
+      "titolo": "Piastra pavimentata: 228,51 m² contro impronta di 225,99 m²",
+      "dettaglio": "La piastra dichiarata non coincide con l'impronta geometrica (21,18 × 10,67 m); scarto di 2,52 m².",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "piastra pavimentata 228,51 mq a fronte di un’impronta di 21,18 × 10,67 = 225,99 mq."},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "La coincidenza è dimostrata."}
+      ]
+    },
+    {
+      "titolo": "Numero di terminali di climatizzazione: 16 contro 12",
+      "dettaglio": "Il capitolato elenca 16 allacci per terminali, mentre la configurazione prevede dodici ventilconvettori.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Allacci per terminali di climatizzazione 16"},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Dodici ventilconvettori a vista in posizione verticale"}
+      ]
+    },
+    {
+      "titolo": "Numero di serramenti delle facciate libere nei ponti termici: 12 contro 14",
+      "dettaglio": "Il calcolo dei ponti termici usa 12 serramenti, altri passaggi 14 serramenti.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "40,80 m di sviluppo complessivo di davanzali, spalle e architravi sui 12 serramenti delle facciate libere;"},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "limita strutturalmente l’apporto di luce naturale ai soli 14 serramenti delle facciate libere"}
+      ]
+    },
+    {
+      "titolo": "Ponteggio: 432 m² contro 456 m²",
+      "dettaglio": "Il cronoprogramma riporta ponteggio 432 m² per 9 mesi; il computo oneri di sicurezza riporta 456 m².",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Ponteggio con 432,00 mq 9 mesi M2–M10"},
+        {"doc": "pfte.pef.zip/PFTE ok/06 - ONERI DI SICUREZZA.pdf", "testo": "SOMMANO mq 456,00 17,60 8´025,60 332,88 4,148"}
+      ]
+    },
+    {
+      "titolo": "Durata di nolo della recinzione: 12 mesi contro 9 mesi",
+      "dettaglio": "Il cronoprogramma prevede la recinzione per 12 mesi; il computo di sicurezza calcola un nolo di 1 mese più 8 mesi (1.152 m²/mese), cioè 9 mesi.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Recinzione di 144,00 mq 12 mesi M1–M12, l’intera durata dei lavori"},
+        {"doc": "pfte.pef.zip/PFTE ok/06 - ONERI DI SICUREZZA.pdf", "testo": "SOMMANO m²/mese 1´152,00 0,48 552,96 0,00"}
+      ]
+    },
+    {
+      "titolo": "Durata dell'occupazione del suolo: 12 mesi contro 11 mesi di nolo recinzione",
+      "dettaglio": "Il PSC indica occupazione per 12 mesi; il computo della recinzione dà circa 11 mesi complessivi (3 mesi più 8 mesi).",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/27 - PRIME INDICAZIONI PER LA STESURA DEI PIANI DI SICUREZZA.pdf", "testo": "Concessione di occupazione di suolo pubblico per l’intera durata prevista (12 mesi), con eventuale proroga."},
+        {"doc": "pfte.pef.zip/PFTE ok/05 - INCIDENZA MANODOPERA.pdf", "testo": "Montaggio e nolo peri primi 3 mesi contreso smontaggio a lavori ultimati"}
+      ]
+    },
+    {
+      "titolo": "Quota di riferimento del sito: 630 m s.l.m. contro 644,40 m s.l.m.",
+      "dettaglio": "Il capitolato indica 630 m s.l.m.; la quota assoluta della piazza (0,00) è 644,40 m. Possibili riferimenti diversi, da verificare.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "quota 630 m s.l.m., zona climatica E, 2.141 gradi giorno"},
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "la quota 0,00 corrisponde alla quota assoluta 644,40"}
+      ]
+    },
+    {
+      "titolo": "Dimensioni della tettoia: 10,40 × 5,60 m contro 10,40 × 5,40 m",
+      "dettaglio": "La relazione generale e il capitolato indicano 10,40 × 5,60 m (58,24 m²); gli elaborati grafici di stato di progetto indicano 10,40 × 5,40 m.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "P1 Tettoia fotovoltaica su parcheggio, 10,40 × 5,60 m 58,24 mq"},
+        {"doc": "pfte.pef.zip/PFTE ok/10 - ELABORATI GRAFICI STATO DI PROGETTO.pdf", "testo": "Tettoia metallica in acciaio zincato a caldo, 10,40 x 5,40 m, falda unica inclinata 10 gradi verso sud"}
+      ]
+    },
+    {
+      "titolo": "Pilastri della tettoia: 200 × 200 mm contro 20 × 20",
+      "dettaglio": "Il capitolato prevede sei pilastri 200 × 200 mm; gli elaborati grafici indicano pilastri 20 × 20 su sei plinti.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Sei pilastri in tubolare quadro 200 × 200 mm su plinti di fondazione; tre portali trasversali; arcarecci longitudinali"},
+        {"doc": "pfte.pef.zip/PFTE ok/10 - ELABORATI GRAFICI STATO DI PROGETTO.pdf", "testo": "Pilastri 20 x 20 su plinti di fondazione n. 6, allineati ai divisori degli stalli"}
+      ]
+    },
+    {
+      "titolo": "Bike sharing: 6 biciclette contro 10 biciclette",
+      "dettaglio": "Gli elaborati grafici riportano una rastrelliera per 6 biciclette; la specificazione e il capitolato riportano 14 stalli e 10 e-bike.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/10 - ELABORATI GRAFICI STATO DI PROGETTO.pdf", "testo": "Rastrelliera per n. 6 biciclette con n. 2 punti di ricarica per e-bike"},
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "2 postazioni, 14 stalli, 10 e-bike"}
+      ]
+    },
+    {
+      "titolo": "Denominazione dell'intervento non uniforme",
+      "dettaglio": "Il PEF e gli elaborati indicano denominazioni diverse (Piazza Belvedere e Monumento ai Caduti; Piazza Belvedere del Mosaico e del Miele).",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/10 - ELABORATI GRAFICI STATO DI PROGETTO.pdf", "testo": "Riqualificazione della Piazza Belvedere e del Monumento ai Caduti"},
+        {"doc": "pfte.pef.zip/PFTE ok/25 - PIANO ECONOMICO FINANZIARIO - RELAZIONE rev 1.3.pdf", "testo": "intervento di riqualificazione della Piazza Belvedere del Mosaico e del Miele"}
+      ]
+    },
+    {
+      "titolo": "Demolizione pavimentazione: 256,13 m² contro circa 250 m² (copia di voce)",
+      "dettaglio": "Già segnalata: il PEF e la relazione CAM indicano superfici diverse per la pavimentazione demolita, con ricadute sui costi.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/28 - RELAZIONE CAM.pdf", "testo": "demolizione della pavimentazione e degli strati di finitura della copertura su 256,13 mq"},
+        {"doc": "pfte.pef.zip/PFTE ok/10 - ELABORATI GRAFICI STATO DI PROGETTO.pdf", "testo": "Demolizione della pavimentazione esistente e degli strati di finitura della copertura ca. 250 mq"}
+      ]
+    },
+    {
+      "titolo": "Prestazioni tecniche B.8: importi del quadro economico diversi dai corrispettivi D.M. 17/06/2016",
+      "dettaglio": "Il B.8.1 PFTE è iscritto per 9.341,16 € contro un corrispettivo determinato di 12.586,34 €; il B.8.2 è iscritto per 17.334,07 € contro 21.725,31 €; il B.8.4 per 34.221,48 € contro 35.265,93 €; il B.8.3 per 18.356,97 € contro 18.354,54 €.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "€ 9.341,16"},
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "CORRISPETTIVO DETERMINATO AI SENSI DEL D.M. 17/06/2016 12.586,34"}
+      ]
+    },
+    {
+      "titolo": "Totale voce B.8 e totale B.8+B.9 non coincidenti con il quadro economico",
+      "dettaglio": "La somma dei sotto-voci di B.8 vale 100.797,08 €, il quadro riporta 100.797,04 €; la somma aritmetica di B.8 e B.9 vale 112.811,00 €, il quadro riporta 112.810,95 €.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "La somma delle voci B.8.1 ÷ B.8.6 vale € 100.797,08"},
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "dei € 100.797,04 iscritti alla voce B.8 del quadro economico"}
+      ]
+    },
+    {
+      "titolo": "Incidenza prestazioni tecniche e corrispettivo parametrico",
+      "dettaglio": "Il corrispettivo parametrico (124.155,19 €) differisce dall'importo iscritto (112.810,95 €), con scostamento del −9,1%.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "TOTALE PRESTAZIONI TECNICHE (B.8 + B.9) 124.155,19 112.810,95 -9,1%"},
+        {"doc": "pfte.pef.zip/PFTE ok/04 - CALCOLO COMPETENZE TECNICHE.pdf", "testo": "l’incidenza sul totale del progetto (€ 780.000,00) è pari al 18,35%."}
+      ]
+    },
+    {
+      "titolo": "Cavidotto stradale e prezzo di applicazione",
+      "dettaglio": "Il prezzo di applicazione del cavidotto stradale per linee FV (794,27 €/ml) non trova una voce corrispondente nel computo di categoria.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/03 - ANALISI PREZZI.pdf", "testo": "PREZZO DI APPLICAZIONE UNITARIO (Posa e supporti) € 794.27"},
+        {"doc": "pfte.pef.zip/PFTE ok/05 - INCIDENZA MANODOPERA.pdf", "testo": "SOMMANO m 10,50 592,32 6´219,36 932,90 15,000"}
+      ]
+    },
+    {
+      "titolo": "Prezzo del giunto strutturale impermeabile: 536,29 €/ml contro 592,32 €/ml",
+      "dettaglio": "Nell'analisi prezzi il giunto ha prezzo di applicazione 536,29 €/ml; nel computo 592,32 €/ml.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/03 - ANALISI PREZZI.pdf", "testo": "PREZZO DI APPLICAZIONE UNITARIO (Posa e supporti) € 536.29"},
+        {"doc": "pfte.pef.zip/PFTE ok/05 - INCIDENZA MANODOPERA.pdf", "testo": "SOMMANO m 10,50 592,32 6´219,36 932,90 15,000"}
+      ]
+    },
+    {
+      "titolo": "Strato finale del manto stradale del cavedio: porfido 3 cm contro binder 4 cm",
+      "dettaglio": "Il computo indica strato di porfido da 3 cm; l'analisi prezzi indica binder da 4 cm e tappeto di usura da 3 cm.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/05 - INCIDENZA MANODOPERA.pdf", "testo": "il rifacimento del manto stradale con strato di Porfido (3 cm) e tappeto di usura (3 cm)"},
+        {"doc": "pfte.pef.zip/PFTE ok/03 - ANALISI PREZZI.pdf", "testo": "il rifacimento del manto stradale con strato di binder (4 cm) e tappeto di usura (3 cm) rullato."}
+      ]
+    },
+    {
+      "titolo": "Esalatori di copertura: presenti nell'analisi prezzi, esclusi dal cronoprogramma",
+      "dettaglio": "L'analisi prezzi include un esalatore di vapore; il cronoprogramma esclude barriere al vapore ed esalatori.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/03 - ANALISI PREZZI.pdf", "testo": "Fornitura e posa in opera di esalatore di vapore (sfiato antiumidità)"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Non sono previsti barriera al vapore né esalatori, per le motivazioni esposte al § 6.3 della relazione generale."}
+      ]
+    },
+    {
+      "titolo": "Oneri della sicurezza: stima analitica e quantità non definitive",
+      "dettaglio": "Il computo totalizza 14.571,89 € di incidenza sicurezza; la supercategoria 001 vale 6.460,35 €; il PSC dichiara 30.363,02 € come minimo, con 10.013,29 € soggetti a esito delle puntellazioni.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/06 - ONERI DI SICUREZZA.pdf", "testo": "Parziale LAVORI A MISURA euro 552´920,86 14´571,89 2,635"},
+        {"doc": "pfte.pef.zip/PFTE ok/27 - PRIME INDICAZIONI PER LA STESURA DEI PIANI DI SICUREZZA.pdf", "testo": "L’importo di 30.363,02 € è un minimo, non un risultato."}
+      ]
+    },
+    {
+      "titolo": "Sviluppo del cavedio: 24,00 m computati contro sviluppo non accertato",
+      "dettaglio": "Il computo e le relazioni usano 24,00 m; altri documenti precisano che lo sviluppo non è rilevato e va accertato con videoispezione, con possibili effetti su costi e percorso critico.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Lo sviluppo assunto in fase di fattibilità è di 24,00 m e non è un dato rilevato."},
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "Lo sviluppo effettivo è da confermare con rilievo e videoispezione."}
+      ]
+    },
+    {
+      "titolo": "Stato dello sviluppo del cavedio: accertato o non accertato",
+      "dettaglio": "Nel piano di manutenzione lo sviluppo è da confermare in A.12, risulta accertato in fase 0 in un passaggio di B.12 e non accertato in un altro passaggio di B.12.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "Lo sviluppo effettivo è da confermare con rilievo e videoispezione."},
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "aggiornamento del tracciato rilevato, che oggi non è accertato."}
+      ]
+    },
+    {
+      "titolo": "Stalli e postazioni bike sharing: fissaggi alla pavimentazione",
+      "dettaglio": "Il piano di manutenzione vieta ancoraggi passanti degli stalli sulla piazza; il computo prevede la portabiciclette modulare con pensilina. Da coordinare con la verifica di cui sopra.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "Non ancorare o vincolare gli stalli alla pavimentazione della piazza con fissaggi passanti."},
+        {"doc": "pfte.pef.zip/PFTE ok/02 - COMPUTO METRICO ESTIMATIVO.pdf", "testo": "Compreso acquisto e-bike"}
+      ]
+    },
+    {
+      "titolo": "Contenuto di formazione dell'offerta: esclusione della busta A e della busta B",
+      "dettaglio": "Il disciplinare vieta qualsiasi indicazione diretta o indiretta dell'offerta economica nella busta A e nella busta B; il modello A.6 richiede di allegare la dichiarazione di rimborso spese all'offerta economica. Da verificare la collocazione del documento.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "deve essere priva, a pena di esclusione dalla gara, di qualsivoglia indicazione (diretta e/o indiretta) all’Offerta Economica."},
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "dichiarazione impegno al rimborso spese per la predisposizione della proposta"}
+      ]
+    },
+    {
+      "titolo": "Bozza di convenzione: importi e durate non compilati",
+      "dettaglio": "Importo stimato delle opere, spese di progettazione, durata della concessione, termini di progettazione ed approvazione e cauzione definitiva risultano non compilati nella bozza allegata.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "l'importo stimato delle Opere di Progetto ammonta ad euro € inclusi gli oneri per la sicurezza, al netto dell'IVA nella misura di Legge."},
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "La presente Concessione ha una durata di ___________ (________) anni, decorrenti dalla data di avvenuto collaudo delle opere."}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "titolo": "Punteggio del prezzo lavori (C.1) non indicato",
+      "dettaglio": "La tabella economica assegna 10 punti al canone (C.2) ma non indica il punteggio del prezzo lavori (C.1), pur essendo il totale economico 20. Chiarire come sono ripartiti i 20 punti.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "C.2 canone di concessione (IVA esclusa) che il concessionario 10 corrisponderà alla Stazione Appaltante."},
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Pan = 10 x PMin / POff"}
+      ]
+    },
+    {
+      "titolo": "Valore stimato della concessione e investimento",
+      "dettaglio": "Il valore della concessione (683.423,13 € IVA esclusa per 6 anni) non coincide con l'investimento al netto IVA (701.300,54 €); criterio di calcolo da chiarire per la formulazione dell'offerta.",
+      "citazioni": [
+        {"doc": "bando.pdf.p7m", "testo": "II.2.1) Valore della concessione: € 683.423,13"},
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "è di € 683.423,13 (euro seicentottantatremilaquattrocentoventitre/13)"}
+      ]
+    },
+    {
+      "titolo": "Canone di concessione annuo da offrire",
+      "dettaglio": "Il canone annuo IVA esclusa è offerto dal concorrente, senza base minima, senza indicazione di range; chiarire eventuali limiti e modalità di versamento.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Importo del canone di concessione annuo (IVA esclusa) che il concessionario corrisponderà alla Stazione Appaltante."},
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "busta C: offerta economica = prezzo lavori inferiore a base d'asta e canone di concessione annuo IVA esclusa"}
+      ]
+    },
+    {
+      "titolo": "Rimborso spese della proposta e trattenute",
+      "dettaglio": "L'importo di 17.532,51 € + IVA va pagato dall'aggiudicatario al promotore entro 15 giorni, con trattenute sui corrispettivi in caso di mancato pagamento. Verificare eventuali rischi di cassa e l'impatto sul PEF.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Tale importo è quantificato in Euro 17.532,51 (diciassettemilacinquecentotrentadue/51), oltre IVA e ulteriori oneri di legge"},
+        {"doc": "pfte.pef.zip/PFTE ok/Modello A.6-DICHIARAZIONE DI IMPEGNO AL RIMBORSO DELLE SPESE DEL", "testo": "entro e non oltre il termine perentorio di 15 (quindici) giorni decorrenti dalla data di comunicazione dell'aggiudicazione definitiva ed efficace della concessione"}
+      ]
+    },
+    {
+      "titolo": "Prelazione del promotore",
+      "dettaglio": "Il diritto di prelazione del promotore è disapplicato; verificare cosa significhi per il calcolo dell'offerta e per l'eventuale allineamento economico.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Nessun subentro automatizzato o facoltà di allineamento economico sarà concesso al promotore all'esito della valutazione delle offerte."}
+      ]
+    },
+    {
+      "titolo": "Soccorso istruttorio e requisiti",
+      "dettaglio": "Il mancato possesso dei requisiti non è sanabile con soccorso istruttorio; i termini di integrazione documentale (5-10 giorni) vanno verificati sul testo integrale.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "il mancato possesso dei prescritti requisiti di partecipazione non è sanabile mediante soccorso istruttorio e determina l’esclusione dalla procedura di gara;"}
+      ]
+    },
+    {
+      "titolo": "Costi della sicurezza interna e manodopera in busta C",
+      "dettaglio": "Vanno indicati a pena di esclusione i costi interni per la sicurezza e i costi della manodopera; non si trova nel testo il valore da inserire né la modalità di calcolo.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "il concorrente deve indicare i costi interni per la sicurezza del lavoro e i costi della manodopera di cui all’art. 108, comma 9 del D.Lgs. n. 36/2023 s.m.i., a pena di esclusione dalla procedura di gara."}
+      ]
+    },
+    {
+      "titolo": "Tempi di stipula del contratto",
+      "dettaglio": "La stipula non può avvenire prima di 35 giorni dall'ultima comunicazione e deve avvenire entro 60 giorni dall'aggiudicazione; con scadenza offerte il 04/12/2026 la finestra è stretta rispetto al termine del 31/12/2026.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Il contratto è stipulato non prima di 35 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di aggiudicazione e comunque entro 60 giorni dall’aggiudicazione"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Il contributo di cui al D.P.C.M. 16 maggio 2022 prevede l’affidamento dei lavori entro il 31 dicembre 2026."}
+      ]
+    },
+    {
+      "titolo": "Ultimazione e collaudo entro il 2028 rispetto alla durata lavori",
+      "dettaglio": "La relazione generale indica ultimazione e collaudo entro il 2028; il cronoprogramma stima 12 mesi di lavori dall'affidamento. Chiarire il termine utile e la sua decorrenza.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Ultimazione e collaudo entro il 2028"},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "La durata dei lavori è stimata in 52 settimane (12 mesi)."}
+      ]
+    },
+    {
+      "titolo": "Progettazione esecutiva a carico dell'affidatario",
+      "dettaglio": "Se i lavori sono affidati sul PFTE, la progettazione esecutiva, la verifica e la validazione sono a carico dell'affidatario, con rischi di tempi e costi da considerare nell'offerta.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Ove i lavori siano affidati sulla base del presente PFTE, con progettazione esecutiva a carico dell'affidatario, la fase P4 si colloca dopo l'affidamento."},
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "Il Concessionario si impegna ad eseguire, a propria cura e spese, il progetto esecutivo dell'opera, redatto in conformità al D.Lgs. 36/2023"}
+      ]
+    },
+    {
+      "titolo": "Indagini di fase 0 non ancora disponibili",
+      "dettaglio": "Le indagini (calcestruzzo, carbonatazione, stratigrafie, videoispezione) condizionano dimensionamento delle puntellazioni, estensione delle demolizioni e costi: non disponibili nel fascicolo.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/27 - PRIME INDICAZIONI PER LA STESURA DEI PIANI DI SICUREZZA.pdf", "testo": "dalla quale dipendono il dimensionamento delle puntellazioni, l'estensione reale delle demolizioni e la classificazione degli ambienti confinati."},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "Anticipare le indagini della fase 0 alla fase di progettazione esecutiva, prima della determinazione del tempo utile contrattuale."}
+      ]
+    },
+    {
+      "titolo": "Verifica archeologica e postazione di Monte Pallano",
+      "dettaglio": "L'esito della verifica preventiva dell'interesse archeologico può escludere la postazione di bike sharing di Monte Pallano; la postazione non è eseguibile senza esito favorevole delle verifiche di allaccio e archeologiche.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Esito della verifica preventiva dell’interesse archeologico su Monte Pallano può incidere sulla localizzazione della postazione"},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "L’esito può incidere sulle lavorazioni di scavo e sulla postazione di Monte Pallano."}
+      ]
+    },
+    {
+      "titolo": "Vincolo paesaggistico sulla tettoia e sulla balaustra",
+      "dettaglio": "Il vincolo paesaggistico non è ancora accertato; l'esito può modificare configurazione, materiali e tempi di autorizzazione.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "Il vincolo paesaggistico è da accertare, con riferimento alla realizzazione di una tettoia di 58,24 mq su spazio denominato «Belvedere» e alla sostituzione della balaustra."},
+        {"doc": "pfte.pef.zip/PFTE ok/16 - CRONOPROGRAMMA.pdf", "testo": "L'assoggettabilità è da accertare. Rilevano la tettoia di 58,24 mq realizzata su spazio denominato «Belvedere» e la sostituzione della balaustra."}
+      ]
+    },
+    {
+      "titolo": "Cavidotto e lunghezza da confermare",
+      "dettaglio": "Il cavidotto verso il locale centralina (40,00 m) è computato ma da confermare con rilievo strumentale; incide su costi e interferenze.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "Cavidotto interrato verso il locale centralina 40,00 m, da confermare con rilievo strumentale"},
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "il cavidotto interrato verso il locale centralina, computato su 40,00 m, è posato su scavo con nastro di segnalazione e pozzetti di ispezione, con sviluppo effettivo accertato in corso d’opera."}
+      ]
+    },
+    {
+      "titolo": "Sottoservizi non mappati e contaminazione del sottosuolo",
+      "dettaglio": "Il rinvenimento di sottoservizi non mappati e la contaminazione non nota sono a carico dell'Amministrazione o dell'operatore secondo la matrice dei rischi; allocazione da chiarire nel contratto.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/20 - MATRICE DEI RISCHI.pdf", "testo": "Rinvenimento di sottoservizi non mappati in corrispondenza del cavedio e delle opere stradali"},
+        {"doc": "pfte.pef.zip/PFTE ok/20 - MATRICE DEI RISCHI.pdf", "testo": "Onere a carico dell’Amministrazione"}
+      ]
+    },
+    {
+      "titolo": "Manutenzione straordinaria dell'immobile non assegnata",
+      "dettaglio": "La bozza di convenzione lascia in bianco il soggetto competente per la manutenzione straordinaria; da definire prima dell'offerta.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "Resta inteso che la manutenzione straordinaria dell'immobile spetta al ______________________."}
+      ]
+    },
+    {
+      "titolo": "Cauzione definitiva della concessione non compilata",
+      "dettaglio": "Banca, importo e data della fideiussione definitiva (art. 117) sono in bianco nella bozza; occorre definire importo e forma.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "cauzione definitiva costituita ai sensi dell'art. 117 del D.Lgs. n. 36/2023 e s.m.i consistente in una fideiussione rilasciata da…..in data …… pari ad €……… a tutela dell'Amministrazione"},
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "Cauzione di cui all'art. 193 comma 15 ultimo periodo, nella misura del 10% del costo annuo medio operativo di esercizio"}
+      ]
+    },
+    {
+      "titolo": "Soglia di tolleranza per il ritardo nella progettazione",
+      "dettaglio": "Il numero di giorni di tolleranza prima della penale sulla progettazione non è compilato nella bozza.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "se il Concessionario ritardi per un periodo superiore a _________ giorni, per cause a lui imputabili, la consegna della progettazione"}
+      ]
+    },
+    {
+      "titolo": "Monitoraggio del contributo e revoca",
+      "dettaglio": "Il mancato utilizzo dei sistemi di monitoraggio costituisce autonoma causa di revoca del contributo; occorre definire obblighi e responsabilità del gestore.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "Il mancato utilizzo dei sistemi di monitoraggio costituisce autonoma causa di revoca del contributo pubblico"},
+        {"doc": "pfte.pef.zip/PFTE ok/20 - MATRICE DEI RISCHI.pdf", "testo": "Autonoma causa di revoca del contributo"}
+      ]
+    },
+    {
+      "titolo": "Conto Termico 3.0 presente nel PEF senza importi",
+      "dettaglio": "Il PEF inserisce l'incentivo Conto Termico 3.0 senza importi e senza riferimento nella specificazione del servizio; chiarire se è incluso nei ricavi.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "Incentivo Conto Termico 3.0"},
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "Nessun obbligo di pagamento grava sull'Amministrazione."}
+      ]
+    },
+    {
+      "titolo": "Asseverazione del PEF: sede e data",
+      "dettaglio": "L'asseverazione è datata Torino 27 ottobre 2026 mentre il proponente risulta avere sede a Milano; chiarire quale documento sia definitivo.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "Torino li 27 Ottobre 2026"},
+        {"doc": "pfte.pef.zip/PFTE ok/20261022001 Asseverazione PEF New Energy Srl - Comune di Tornareccio.pdf", "testo": "La Società si assume pertanto ogni responsabilità circa la veridicità dei suddetti dati"}
+      ]
+    },
+    {
+      "titolo": "Classe BACS: classe A dichiarata contro classe minima B",
+      "dettaglio": "La relazione dichiara il passaggio alla classe A; il CAM richiede una classe non inferiore a B; la classe minima prescritta dalla stazione appaltante non è determinata nel capitolato.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/32 - RELAZIONE TECNICA D.LGS 192-2005.pdf", "testo": "Il progetto dichiara il passaggio dalla classe C alla classe A, con telegestione."},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "La classe minima richiesta è determinata dalla stazione appaltante sulla base della relazione tecnica ex D.Lgs 192/2005 e del bilancio energetico."}
+      ]
+    },
+    {
+      "titolo": "Notifica preliminare e uomini-giorno",
+      "dettaglio": "La notifica preliminare è verosimilmente dovuta per superamento dei 200 uomini-giorno, da verificare sul cronoprogramma esecutivo; incide sugli adempimenti del committente.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/27 - PRIME INDICAZIONI PER LA STESURA DEI PIANI DI SICUREZZA.pdf", "testo": "l'obbligo ricorre sia per la presenza di più imprese, sia — verosimilmente — per il superamento dei 200 uomini-giorno, da verificare sul cronoprogramma esecutivo."}
+      ]
+    },
+    {
+      "titolo": "Rischio di sfondellamento e portanza del solaio",
+      "dettaglio": "La verifica strutturale del solaio di copertura per il nuovo carico (645 kg/m²) è prerequisito per le lavorazioni; l'esito può comportare riduzione del carico o incremento dei costi.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/01 - RELAZIONE GENERALE.pdf", "testo": "L’incremento di carico permanente sulla copertura, conseguente al nuovo pacchetto e al carico di area ad affollamento, richiede verifica del solaio esistente."},
+        {"doc": "pfte.pef.zip/PFTE ok/18 - CAPITOLATO TECNICO PRESTAZIONALE.pdf", "testo": "da completare prima dell’avvio delle lavorazioni strutturali."}
+      ]
+    },
+    {
+      "titolo": "Esito negativo della verifica solaio: alternativa di alleggerimento",
+      "dettaglio": "In caso di esito negativo, la relazione indica una soluzione alternativa con riduzione del carico permanente di circa 240 kg/m²; da definire chi ne sostiene i costi.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/29 - RELAZIONE DI SOSTENIBILITA' DELL'OPERA.pdf", "testo": "in caso di esito negativo della verifica strutturale sul solaio di copertura, con riduzione del carico permanente portato stimata in circa 240 kg/m²"},
+        {"doc": "pfte.pef.zip/PFTE ok/20 - MATRICE DEI RISCHI.pdf", "testo": "Verifica preliminare a carico dell’operatore economico nell’ambito della progettazione esecutiva (M1)"}
+      ]
+    },
+    {
+      "titolo": "Piano di manutenzione: costi parametrici e base non contrattuale",
+      "dettaglio": "Il costo annuo di manutenzione (8.900 €/anno, 17.100 € in sei anni a carico AC) è parametrico e non costituisce base contrattuale; stima esclusiva di manutenzione a guasto e vettori.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "Stima non base per alcuna obbligazione contrattuale"},
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "Non comprende la manutenzione straordinaria a guasto, le sostituzioni di fine vita dei beni durevoli, la fornitura dei vettori energetici"}
+      ]
+    },
+    {
+      "titolo": "Accesso e lavori con rischio di caduta e spazio confinato",
+      "dettaglio": "Il cavedio è da assumere come ambiente confinato; le imprese devono possedere requisiti D.P.R. 177/2011; il costo di tali procedure non è quantificato.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/27 - PRIME INDICAZIONI PER LA STESURA DEI PIANI DI SICUREZZA.pdf", "testo": "Il cavedio è da assumere in via cautelativa come ambiente confinato salvo diversa risultanza motivata."},
+        {"doc": "pfte.pef.zip/PFTE ok/26 - PIANO PRELIMINARE DI MANUTENZIONE DELL'OPERA.pdf", "testo": "Non accedere al cavedio, per nessuna ragione, senza autorizzazione, procedura e attrezzature per ambienti confinati."}
+      ]
+    },
+    {
+      "titolo": "Gestione del bike sharing e servizi accessori",
+      "dettaglio": "Proprietà delle biciclette, manutenzione meccanica, batterie, connettività e responsabilità per furto e vandalismo non sono definite; vanno allocate nella procedura dei servizi accessori.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/29 - RELAZIONE DI SOSTENIBILITA' DELL'OPERA.pdf", "testo": "restano da definire nella procedura di affidamento dei servizi accessori: proprietà delle biciclette, manutenzione meccanica, redistribuzione fra le due postazioni,"},
+        {"doc": "pfte.pef.zip/PFTE ok/15 - CAPITOLATO SPECIALE D'APPALTO.pdf", "testo": "Le prestazioni di conduzione e manutenzione del servizio di mobilità ciclistica non rientrano nel presente appalto"}
+      ]
+    },
+    {
+      "titolo": "Gestione con utilizzi gratuiti e rischio di domanda",
+      "dettaglio": "Utilizzi gratuiti per il Comune senza limiti di numero, senza riequilibrio economico: l'impatto sui proventi (96.000 € in sei anni) ricade sul concessionario; il PEF pareggia con flessione dei proventi del 18,5%.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "costituisce parte integrante del rischio di domanda assunto dal concessionario, senza diritto a riequilibrio, proroga o indennizzo."},
+        {"doc": "pfte.pef.zip/PFTE ok/25 - PIANO ECONOMICO FINANZIARIO - RELAZIONE rev 1.3.pdf", "testo": "Il pareggio del cash flow cumulato si colloca intorno a una flessione dei proventi del 18,5%."}
+      ]
+    },
+    {
+      "titolo": "Equilibrio economico e rischio di disponibilità",
+      "dettaglio": "La remunerazione deriva solo dai proventi di gestione, senza ricavo minimo garantito né corrispettivo pubblico: rischio di domanda integrale; il PEF dipende dal rilascio delle autorizzazioni nei tempi previsti.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "l'Amministrazione non garantisce alcun ricavo minimo e non riconosce alcuna integrazione."},
+        {"doc": "pfte.pef.zip/PFTE ok/25 - PIANO ECONOMICO FINANZIARIO - RELAZIONE rev 1.3.pdf", "testo": "il rilascio delle autorizzazioni e dei nulla osta necessari"}
+      ]
+    },
+    {
+      "titolo": "Rinuncia del concessionario e bonifica dell'area",
+      "dettaglio": "Il concessionario può recedere se non concesse le autorizzazioni o se il Comune non bonifica l'area; condizioni e rimborsi da chiarire.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "qualora non siano concesse le autorizzazioni e le licenze di legge per la costruzione e qualora, prima dell'esecuzione dell'opera, l'Amministrazione Comunale non provveda alla bonifica dell'area"}
+      ]
+    },
+    {
+      "titolo": "Oneri di cessazione anticipata",
+      "dettaglio": "In caso di cessazione anticipata per causa non imputabile al concessionario, il Concedente paga il valore non ammortizzato delle opere oltre interessi; importo e base di calcolo non determinati.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "il concedente dovrà corrispondere comunque un importo pari al valore delle opere, oltre interessi, non ancora ammortizzato"}
+      ]
+    },
+    {
+      "titolo": "Riscatto e riferimenti normativi discordanti",
+      "dettaglio": "La bozza richiama la disciplina del D.Lgs 36/2023 in vigore al momento del bando e il PEF richiama l'art. 193 come sostituito dal D.Lgs 209/2024: verificare la norma applicabile e i riferimenti del bando, rimasti incompleti nella bozza ('articolo [•] del Bando').",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "ai sensi dell’articolo [•] del Bando di Gara e dell’articolo 194 del Codice, è stata costituita la"},
+        {"doc": "pfte.pef.zip/PFTE ok/30 - SPECIFICAZIONE LAVORI SERVIZIO E GESTIONE rev 1.2.pdf", "testo": "Procedura Finanza di progetto — art. 193 D.Lgs 36/2023, come integralmente sostituito dall'art. 57 del D.Lgs 209/2024"}
+      ]
+    },
+    {
+      "titolo": "Garanzia d'area e compatibilità urbanistica",
+      "dettaglio": "Il Concedente garantisce la compatibilità urbanistica e ambientale dell'area, ma le autorizzazioni (archeologica, paesaggistica, sismica) non sono ancora concluse; chiarire il rischio residuo.",
+      "citazioni": [
+        {"doc": "pfte.pef.zip/PFTE ok/17 - BOZZA DI CONVENZIONE.pdf", "testo": "Il Concedente garantisce che l'Area d'intervento posta a disposizione del Concessionario per la realizzazione delle Opere di Progetto è compatibile, sotto il profilo urbanistico e ambientale"},
+        {"doc": "pfte.pef.zip/PFTE ok/27 - PRIME INDICAZIONI PER LA STESURA DEI PIANI DI SICUREZZA.pdf", "testo": "La verifica preventiva dell’interesse archeologico e l’accertamento del vincolo paesaggistico (tettoia di 58,24 mq su spazio denominato «Belvedere», sostituzione della balaustra) non sono conclusi."}
+      ]
+    },
+    {
+      "titolo": "Assenza di rettifiche da portale",
+      "dettaglio": "Negli appunti non è presente alcuna pagina di rettifica o comunicazione dalla pagina della gara sul portale: i valori riportati derivano esclusivamente da bando, disciplinare e allegati. Verificare sul portale prima dell'offerta.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "Nessuna riparametrazione dei punteggi"},
+        {"doc": "disciplinare.di.gara.pdf.p7m", "testo": "La commissione NON procederà alla riparametrazione dei punteggi."}
+      ]
+    }
+  ]
+}
+```

@@ -1,0 +1,590 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 812.000,00 complessivo al netto IVA (A+B): A) lavori € 796.710,81, di cui A.1 soggetti a ribasso € 676.713,64 e manodopera € 119.997,17; B) oneri sicurezza € 15.289,19. Quadro economico di progetto: € 1.011.912,00 (somme a disposizione incluse).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "A) + B) Importo complessivo € 812.000,00"},
+      {"doc": "progetto.esecutivo.zip/02_ Quadro Economico.pdf", "testo": "Totale € 1.011.912,00"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Il disciplinare indica € 676.713,64 come importo soggetto a ribasso; il CSA e il disciplinare (offerta economica) fanno riferimento al ribasso sull'importo di € 796.710,81 (colonna a). Base del ribasso non univoca: vedi contraddizioni.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "A.1) importo dei lavori soggetti a ribasso € 676.713,64"},
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "L’im p orto contrattua le corrisponde all’im p orto de i lavori di cui alla colonn a a), al q uale deve essere ap plicato il ribasso o fferto da ll’ag giud icatario"}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 119.997,17 (stima stazione appaltante, 14,778% dell'importo, art. 108 c.9 D.Lgs. 36/2023). Il disciplinare cita anche € 92.589,22 nell'offerta economica. Costi manodopera scorporati o soggetti a ribasso: non univoco.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "A.2) Costi della MANODOPERA soggetti a ribasso € 119.997,17"},
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "L’im p orto della m ano dop era, ind ivid uato sull’im porto a base di g ara ai se nsi de ll’art. 1 08 co m m a 9 d el D .Lgs. n .36/202 3, a m m onta ad € 119.997,17"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 15.289,19 oneri sicurezza da interferenze, non soggetti a ribasso (disciplinare, CSA, quadro economico, computo sicurezza). L'incidenza sicurezza (elaborato 11) riporta invece € 4.610,92: contraddizione da verificare.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "B) Oneri per la sicurezza da interferenze non soggetti a ribasso. € 15.289,19"},
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "L’im p orto delle spese relative ai provvedim e nti p er la s icurezza del can tiere (S C S : S pese C o m p lessive di S icurezza), già incluse n elle cifre so pra ind icate, am m onta a d € 15289,19"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura: lavori a misura € 812.000,00 (CSA; a corpo € 0). Il CSA contiene però anche una clausola su prezzi globali e forfettari (contraddizione). Il CME di offerta deve avere importo totale pari all'importo a base di gara ribassato.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "b) Lavori e prestazion i a m isura 812.000,00"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Computo Metrico Estimativo (il documento dovrà riportare un importo totale pari all’importo a base di gara ribassato)."}
+    ]
+  },
+  "durata": {
+    "valore": "200 giorni naturali consecutivi decorrenti dal verbale di consegna dei lavori (escluse opzioni). Consegna non oltre 45 giorni dalla registrazione alla Corte dei conti del decreto di approvazione. Cronoprogramma: inizio 18/01/2027, fine 05/08/2027. Procedimento massimo 9 mesi dal bando.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La durata dell’appalto (escluse le eventuali opzioni) è di 200 giorni decorrenti dalla data di consegna dei lavori."},
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "non oltre 45 giorni da la data di registrazione alla Corte dei conti del decreto di approvazione del contratto"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Nessun accordo quadro. Il bando indica nessuna opzione/rinnovo, mentre lo schema di contratto prevede un'opzione per lavori ulteriori (art. 1331 c.c.) con importo massimo e durata non compilati: contraddizione.",
+    "citazioni": [
+      {"doc": "bando.di.gara.signed.pdf", "testo": "II.2.2) Opzioni/rinnovo: nessuno opzione e/o rinnovo."},
+      {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "In caso di esercizio dell’opzione, l'appaltatore e obbligato ad eseguire gli ulteriori lavori disposti dalla stazione appaltante"}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG3 prevalente, classe III, € 667.625,97 (82,22%), qualificazione obbligatoria, subappaltabile nei limiti di legge; OG1 scorporabile, classe I, € 104.912,47 (12,92%); OG6 scorporabile, classe I, € 24.172,37 (2,98%); non obbligatoria la qualificazione per OG1 e OG6. Il CSA cita anche la categoria OS 12-A nei collaudi.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "OPERE OG3 SI 667.625,97 III 82,22 Prevalente Nei limiti di legge"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Attestazione SOA per la categoria: OG3 Classe III o superiore."}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso solo se indicato in offerta (prestazioni da subappaltare); altrimenti vietato. Integrale esecuzione non subappaltabile. Aggiudicatario e subappaltatore responsabili in solido. Da CSA: autorizzazione entro 30 giorni (silenzio-assenso), PMI 20% minimo, costi sicurezza e manodopera senza ribasso.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il concorrente indica le prestazioni che intende subappaltare o concedere in cottimo. In caso di mancata indicazione il subappalto è vietato."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto."}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa sul miglior rapporto qualità/prezzo, procedura aperta telematica (art. 71 D.Lgs. 36/2023). Commissione di 3 membri nominata dopo la scadenza delle offerte. Aggiudicazione anche con unica offerta valida.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "con il criterio dell’offerta economicamente più vantaggiosa sulla base del miglior rapporto qualità/prezzo."},
+      {"doc": "determina.a.contrarre.pdf", "testo": "di stabilire che si procederà all’aggiudicazione anche in caso di un’unica offerta valida,"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Tecnica 90 (A1 peso 40, A2 25, A3 15, A4 5, A5 5), economica 10 (B prezzo), totale 100; nessuna soglia di sbarramento. Formula quadratica con α = 0,2; coefficienti discrezionali da 0 a 1. Pari punteggio: miglioria sul prezzo entro 5 giorni. Formula di riparametrazione assente nel testo.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Offerta tecnica 90 Offerta economica 10 TOTALE 100"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "α = 0,2"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Cause dell'art. 94 D.Lgs. 36/2023 di esclusione automatica; esclusione per offerte condizionate o indeterminate. Verifica anomalia facoltativa, anche sui costi della manodopera, con termine massimo 15 giorni; in caso di esito negativo esclusione, segnalazione ANAC, incameramento della garanzia provvisoria.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La stazione appaltante si riserva la facoltà di sottoporre a verifica un’offerta che, in base anche ad altri ad elementi, ivi inclusi i costi della manodopera, appaia anormalmente bassa."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Obbligatorio, a pena di esclusione. Richiesta entro l'11/12/2026 via PEC a operativo@pec.comune.castelvenere.bn.it (bando: ore 23:59). Data, ora e luogo comunicati con almeno 1 giorno di anticipo; un delegato non può ricevere incarico da più concorrenti.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il sopralluogo è obbligatorio. La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La richiesta di sopralluogo deve essere presentata entro il 11/12/2026 tramite PEC all’indirizzo"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "21/12/2026 ore 12:00, a pena di irricevibilità (disciplinare e bando concordi). Sulla piattaforma le offerte caricate dalle 12:00:01 sono considerate tardive.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’offerta deve pervenire entro e non oltre il 21/12/2026 alle ore 12:00 a pena di irricevibilità."},
+      {"doc": "bando.di.gara.signed.pdf", "testo": "Data 21/12/2026 Ora locale 12:00."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Richieste di chiarimento entro il 16/12/2026 ore 12:00 (disciplinare e bando). Quesiti da inoltrare almeno 5 giorni prima della scadenza offerte; risposte almeno 3 giorni prima della scadenza offerte.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Le richieste devono avvenire entro il 16/12/2026 Ora locale 12:00."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "da inoltrare almeno 5 giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Provvisoria 2% = € 16.240,00 a pena di esclusione, validità 180 giorni; riduzioni 30% (ISO 9000) e 50% (MPMI, non cumulabili). Definitiva ex art. 117 Codice: percentuale in contraddizione (CSA 10% / 5%; schema non compilato). CSA: polizza CAR, RC, decennale postuma.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "pari al 2% del valore complessivo dell’appalto e precisamente di importo pari ad € 16.240,00"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "d) avere validità per 180 giorni dalla data di presentazione dell’offerta;"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% del contratto (CSA e schema), subordinata a stipula e garanzia fideiussoria; acconti a SAL ogni € 80.000 netti, pagamento entro 30 giorni (concordabili fino a 60); ritenuta 0,50%; saldo entro 30 giorni dal collaudo positivo. Bando: revisione prezzi come da disciplinare e CSA.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "è dovuta all’appaltatore una somma, a titolo di anticipazione, pari al 20% (venti per cento) dell’importo del contratto"},
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "ogni qual volta il suo credito, al netto del ribasso d'asta e delle prescritte ritenute, raggiunga la cifra di 80.000,00 Euro."}
+    ]
+  },
+  "penali": {
+    "valore": "CSA: ritardo giornaliero tra 0,5‰ e 1,5‰ dell'ammontare netto, tetto complessivo 10%; l'importo fisso 1‰ è non compilato. Schema di contratto: penale giornaliera 1‰ con massimo 10%; penale 10% per informativa interdittiva successiva. Disciplinare richiama art. 18 CSA.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "compresa tra lo 0,5‰ e l'1,5 ‰ dell'ammontare netto contrattuale, da determinare in relazione all'entità delle conseguenze legate al ritardo, e non possono comunque superare, complessivamente, il 10% di detto ammontare netto contrattuale"},
+      {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "si applica una penale giornaliera pari all'1 per mille (0,1%) dell'importo netto contrattuale"}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 90,00 secondo delibera ANAC n. 524 del 22/12/2025; mancata regolarizzazione comporta inammissibilità. Imposta di bollo € 16,00 (F24, @e.bollo o marca). La determina indica invece contributo ANAC di € 410,00 a carico del Comune: contraddizione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "per un importo pari a € 90,00 (novanta/00 euro) secondo le modalità di cui alla delibera ANAC n."},
+      {"doc": "determina.a.contrarre.pdf", "testo": "resta a carico del Comune di Castelvenere il contributo ANAC, pari ad € 410,00;"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Iscrizione CCIAA/Registro Imprese o Albo artigiani; attestazione SOA obbligatoria per lavori ≥ € 150.000 (a pena di esclusione). Avvalimento non ammesso per requisiti di ordine generale e iscrizione CCIAA; ausiliaria e concorrente non possono partecipare entrambe. RTI: mandataria con requisiti; imprese non qualificate max 20%.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla Camera di commercio."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "attestazione, rilasciata da società organismo di attestazione (SOA) regolarmente autorizzata, in corso di validità"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Procedura aperta (nessuna impresa invitata), interamente telematica su Tutto Gare di ASMECOMM. Busta A (documentazione amministrativa: DGUE, Allegato A, Allegato C), Busta B (offerta tecnica senza prezzi, firmata da tecnico abilitato e legale rappresentante), Busta C (ribasso complessivo %, fino a 3 decimali).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La presente procedura aperta è interamente svolta tramite la piattaforma telematica Tutto Gare di ASMECOMM"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il RIBASSO COMPLESSIVO PERCENTUALE, al netto di Iva, nonché degli oneri per la sicurezza dovuti a rischi da interferenze."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Riammagliamento della viabilità a servizio della stazione ferroviaria Castelvenere-Solopaca, con adeguamento e ripristino funzionale delle strade di collegamento al centro urbano. Lavorazioni: stradali OG3, opere d'arte in c.a. OG1, reti idriche OG6. CPV 45233140-2. Lotto unico.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "RIAMMAGLIAMENTO DELLA VIABILITÀ A SERVIZIO DELLA STAZIONE FERROVIARIA CASTELVENERE-SOLOPACA"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’appalto è costituito da un unico lotto poiché tutte le prestazioni, opere riferite ai lavori in questione sono strettamente correlate tra loro"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Lunghezze da relazione: Via Caselle ~750 ml, Via Sannitica ~980 ml (tavola OCR: 950 ml e 755 ml, contraddizione). Stato di fatto: Via Scavi 725 ml, Via F. Tosto 150 ml, Via C. Colombo 300 ml, Viale Verdi 350 ml. Tappetino Via Sannitica 22.320 mq/cm; demolizione soletta fosso 142 mc; travetti c.a.p. 320 mq.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "Tale tratto, di lunghezza complessiva pari a circa 750 ml,"},
+      {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "Tale tratto, di lunghezza complessiva pari a circa 980 mt."}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Interventi in gran parte su sedi stradali esistenti; non è necessario acquisire suolo privato (nessun esproprio). La committente ha richiesto i permessi urbanistico-edilizi. L'impresa deve ottenere approvazione DL e consenso di autorità e privati per occupazioni e demolizioni; segnaletica conforme al D.M. 10/07/2002.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "Si precisa che gli interventi, per la maggior parte, trovano ubicazione nelle sedi stradali attualmente esistenti"},
+      {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "la C o m m itte nte ha provv eduto a rich ied ere i neces sari p erm essi in m ateria urban istica - ed ilizia e q uanto altro alle A utorità com p ete n ti"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Luogo di esecuzione Castelvenere (NUTS ITF32). Cantiere stradale in centro urbano: traffico da gestire con piano di deviazione, accessi e passi carrabili da garantire, continuità di reti acqua/gas/fognature, abbattimento alberi vicino a un'abitazione, rimozione pesa pubblica, interruzioni da segnalare anche di notte, presenza di scuole.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il luogo di svolgimento del lavoro è Castelvenere, codice NUTS ITF32."},
+      {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "I rischi sono quelli del traffico automobilistico che va gestito con piano di deviazione opportuni"}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Castelvenere (BN), Piazza Municipio n.1, CAP 82037. RUP Ing. Roberta Cotugno (decisione a contrarre n. 175 del 10/11/2026). Direttore dei lavori Ing. Pasquale Di Santo (numero di iscrizione all'albo non compilato). RUP e committente indicati in modo diverso in alcuni documenti.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Con atto n. 175 del 10/11/2026 questa Amministrazione ha deciso di affidare i lavori"},
+      {"doc": "bando.di.gara.signed.pdf", "testo": "Comune di Castelvenere, Piazza Municipio n.1, CAP 82037, Castelvenere (BN)."}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Disciplinare: competente il Tribunale Amministrativo Regionale di Napoli. Schema di contratto: foro di Benevento (contraddizione). CSA: clausola compromissoria (arbitrato) solo se autorizzata e accettata dall'appaltatore, in alternativa arbitri o giudice ordinario.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Napoli."},
+      {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "sono deferite alla cognizione del giudice del luogo ove il contratto e stato stipulato, ossia al Foro di Benevento"}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "CCNL settore edile e tutela dei lavoratori anche in subappalto; finanziamento FSC 2021-2027 € 1.011.912,00; CUP B17H24004110002 (vedi contraddizioni); CIG BDD14B562A da verificare (campo vuoto nel CSA); stipula non prima di 35 giorni e entro 60 dall'aggiudicazione; tracciabilità a pena di nullità.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’aggiudicatario è tenuto a garantire l’applicazione del contratto collettivo nazionale e territoriale"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il contratto è stipulato non prima di 35 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di aggiudicazione e comunque entro 60 giorni dall’aggiudicazione"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo della manodopera",
+      "dettaglio": "Il disciplinare indica € 119.997,17 nella tabella e nella premessa, ma nell'offerta economica € 92.589,22 come costo stimato in sede di progettazione.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "A.2) Costi della MANODOPERA soggetti a ribasso € 119.997,17"},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "I COSTI DELLA MANODOPERA stimati in sede di “progettazione” sono pari ad € 92.589,22 oltre IVA"}
+      ]
+    },
+    {
+      "titolo": "Manodopera scorporata o soggetta a ribasso",
+      "dettaglio": "Il CSA scorpora i costi di manodopera e sicurezza dall'importo assoggettato al ribasso; il disciplinare dice invece che i costi della manodopera sono soggetti al ribasso.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "i costi della manodopera e della sicurezza sono scorporati dall’importo assoggettato al ribasso."},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "I costi della manodopera sono soggetti al ribasso."}
+      ]
+    },
+    {
+      "titolo": "Base del ribasso",
+      "dettaglio": "Il disciplinare indica i lavori soggetti a ribasso in € 676.713,64, ma poi prevede che il ribasso sia effettuato su € 796.710,81 (voce A).",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "A.1) importo dei lavori soggetti a ribasso € 676.713,64"},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il ribasso complessivo sarà quindi effettuato sull’importo pari ad € 796.710,81 (VOCE “A”)"}
+      ]
+    },
+    {
+      "titolo": "Importo dell'appalto rispetto al costo complessivo del progetto",
+      "dettaglio": "Il bando e il computo indicano € 812.000,00 come importo dell'appalto; la relazione, il finanziamento e la determina indicano € 1.011.912,00 come costo complessivo. Differenza da verificare nel quadro economico (somme a disposizione).",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "II.2.1) Quantitativo o entità totale dell’appalto: € 812.000,00 oltre IVA."},
+        {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "risulta pari a €. 1.011.912,00"},
+        {"doc": "determina.a.contrarre.pdf", "testo": "dal quale si evince che il costo complessivo dell'intervento in oggetto è di Euro 1.011.912,00;"}
+      ]
+    },
+    {
+      "titolo": "Suddivisione in lotti",
+      "dettaglio": "Il bando dichiara che l'appalto non è suddiviso in lotti, mentre il disciplinare fa riferimento all'importo a base d'asta per ogni singolo lotto.",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "Questo appalto NON è suddiviso in lotti."},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "l’importo posto a base d’asta per ogni singolo lotto."}
+      ]
+    },
+    {
+      "titolo": "IVA sui lavori",
+      "dettaglio": "Il quadro economico applica IVA al 10% sui lavori (€ 81.200,00); lo schema di contratto indica importi al netto IVA del 22%.",
+      "citazioni": [
+        {"doc": "dgc.approvazione.progetto.esecutivo.pdf", "testo": "B6 I.V.A. sui lavori (10%) € 81.200,00"},
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "L’importo contrattuale e dell'opzione sono al netto dell’ l.V.A. del 22%"}
+      ]
+    },
+    {
+      "titolo": "Oneri per la sicurezza",
+      "dettaglio": "Il disciplinare, il CSA e il quadro economico indicano € 15.289,19; l'incidenza sicurezza (elaborato 11) indica € 4.610,92 (0,5678%).",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "B) Oneri per la sicurezza da interferenze non soggetti a ribasso. € 15.289,19"},
+        {"doc": "progetto.esecutivo.zip/11_ Incidenza Sicurezza.pdf", "testo": "T O T A L E eur 812000,00 4610,92 0,5678"}
+      ]
+    },
+    {
+      "titolo": "Forma dell'appalto: a misura o a corpo",
+      "dettaglio": "Il CSA indica lavori a misura per € 812.000,00 ma contiene anche una clausola secondo cui tutte le opere sono compensate a prezzi globali e forfettari.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "b) Lavori e prestazion i a m isura 812.000,00"},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "T utte le o pere ogg etto de l presente A p pa lto verran n o com p ensate sulla b ase di prezzi globa li e forfettari"}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria",
+      "dettaglio": "Il CSA indica due percentuali incompatibili nello stesso articolo: 2% per appalti sopra soglia e 1% per appalti sotto soglia. Il disciplinare fissa il 2% (€ 16.240,00).",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "e pertan to la g aranzia pro vvisoria - art. 1, d el codice - è pari al 2% del valore com p lessivo d e l presente a ppa lto."},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "la garanzia provvisoria - art. 1 , de l co dice - è pari al 1% d el valore com plessivo de l presente a ppa lto"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva",
+      "dettaglio": "Il CSA riporta sia il 10% (appalti sopra soglia) sia il 5% (appalti sotto soglia) senza indicare quale vale per la gara. Lo schema di contratto lascia la percentuale in bianco.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "ed è pari a l 1 0% d ell'im porto contrattua le"},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "ed è p ari a l 5% de ll'im porto co ntrattuale"}
+      ]
+    },
+    {
+      "titolo": "Tolleranza sul tenore di bitume",
+      "dettaglio": "Il CSA indica una tolleranza di ±0,2% sul tenore di bitume, ma la detrazione scatta oltre lo 0,3%.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "entro un intervallo di + o - 0,2% , com u nqu e co m presa fra 5,0 - 5,5%"},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "oltre la tolleranz a de llo 0,3%"}
+      ]
+    },
+    {
+      "titolo": "Vuoti residui",
+      "dettaglio": "Il CSA indica vuoti residui tra 4% e 8% a rullatura terminata, ma nei controlli una soglia superiore al 13%.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "Il vo lum e de i vuoti residu i a rullatura term inata dovrà e ssere com preso tra 4% e 8 %"},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "dovrà essere superiore al 13%"}
+      ]
+    },
+    {
+      "titolo": "Opzioni e rinnovi",
+      "dettaglio": "Il bando esclude opzioni e rinnovi; lo schema di contratto prevede un'opzione per lavori ulteriori con importo e durata non compilati.",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "II.2.2) Opzioni/rinnovo: nessuno opzione e/o rinnovo."},
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "costituisce opzione ai sensi dell’art. 1331 del Codice Civile."}
+      ]
+    },
+    {
+      "titolo": "Importo contributo ANAC",
+      "dettaglio": "Il disciplinare indica un contributo ANAC di € 90,00; la determina indica € 410,00 a carico del Comune.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "per un importo pari a € 90,00 (novanta/00 euro) secondo le modalità di cui alla delibera ANAC n."},
+        {"doc": "determina.a.contrarre.pdf", "testo": "resta a carico del Comune di Castelvenere il contributo ANAC, pari ad € 410,00;"}
+      ]
+    },
+    {
+      "titolo": "RUP",
+      "dettaglio": "Gli atti di gara indicano l'Ing. Roberta Cotugno come RUP; la delibera di approvazione del progetto indica invece come RUP un codice (BBD016018C).",
+      "citazioni": [
+        {"doc": "dgc.approvazione.progetto.esecutivo.pdf", "testo": "individuato quale Responsabile Unico del Progetto l'Ing. BBD016018C"},
+        {"doc": "dgc.approvazione.progetto.esecutivo.pdf", "testo": "Dato atto che il RUP dell'intervento è l’Ing. Roberta Cotugno, Responsabile dell'Area Tecnica del Comune di Castelvenere"}
+      ]
+    },
+    {
+      "titolo": "CUP di progetto",
+      "dettaglio": "Il CUP compare come B17H24004110002 nella relazione, ma come BBD016018C nello schema di contratto e nella determina n. 92, e come B17B24004110002 nella planimetria di via Aia Fabbricata. Il CUP sulle tavole 8.4 e 8.7 è illeggibile.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "- CUP: BBD016018C."},
+        {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "CUP: B17H24004110002, CIG:"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza di via Sannitica",
+      "dettaglio": "La relazione indica circa 980 metri; la tavola 8.2 (testo OCR, nome parzialmente illeggibile) indica 950 ml.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "Tale tratto, di lunghezza complessiva pari a circa 980 mt."},
+        {"doc": "progetto.esecutivo.zip/8.2 progetto Via Sannitica, Via Caselle, Via delle Cantine.pdf", "testo": "- Via Sennltfca 950 ml"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza di via Caselle",
+      "dettaglio": "La relazione indica circa 750 ml; la tavola 8.2 indica 755 ml.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "Tale tratto, di lunghezza complessiva pari a circa 750 ml,"},
+        {"doc": "progetto.esecutivo.zip/8.2 progetto Via Sannitica, Via Caselle, Via delle Cantine.pdf", "testo": "- Via Caselle 755 ml"}
+      ]
+    },
+    {
+      "titolo": "Committente nel PSC e nell'elenco prezzi",
+      "dettaglio": "Lo schema di contratto indica il Comune di Castelvenere; il PSC riporta come ragione sociale 'VIA SANNITICA' (probabile errore); l'elenco prezzi riporta anche l'intestazione Provincia di Benevento.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "Il Comune di Castelvenere verificherà, in occasione di ogni pagamento"},
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "Ragione sociale: VIA SANNITICA"}
+      ]
+    },
+    {
+      "titolo": "Intestazione del committente nell'elenco prezzi",
+      "dettaglio": "L'elenco prezzi riporta sia la Provincia di Benevento sia il Comune di Castelvenere.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/12_Elenco prezzi.pdf", "testo": "PROVINCIA DI BENEVENTO"},
+        {"doc": "progetto.esecutivo.zip/12_Elenco prezzi.pdf", "testo": "COMUNE DI CASTELVENERE"}
+      ]
+    },
+    {
+      "titolo": "Natura dell'intervento: nuova opera o strade esistenti",
+      "dettaglio": "Il piano di manutenzione qualifica l'intervento come nuova opera (infrastrutture viarie e reti); la relazione e il fascicolo parlano di interventi su strade esistenti.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/15_Piano di manutenzione.pdf", "testo": "N° 1 -Nuova Opera- Su_001 Infrastrutture viarie N° 1 -Nuova Opera- Su_002 Reti tecnologiche"},
+        {"doc": "progetto.esecutivo.zip/04_Fascicolo dell'opera.pdf", "testo": "Si tratta di un opera che prevede interventi su strade esistenti e comunali."}
+      ]
+    },
+    {
+      "titolo": "Revisione prezzi",
+      "dettaglio": "Il disciplinare prevede revisione solo oltre il 10% e per la metà; il CSA prevede compensazione oltre il 3% (90%) e in altro punto esclude ogni revisione.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "saranno valutate, sulla base dei prezzari predisposti dalle regioni e dalle province autonome territorialmente competenti, solo per l’eccedenza rispetto al dieci per cento"},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "superiore a l 3% rispetto al prezzo de ll'im porto com plessivo, si da luo go a co m pensaz ion i"}
+      ]
+    },
+    {
+      "titolo": "Foro competente",
+      "dettaglio": "Il disciplinare attribuisce la competenza al TAR di Napoli; lo schema di contratto attribuisce il foro di Benevento; il CSA prevede arbitrato come possibilità.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Napoli."},
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "sono deferite alla cognizione del giudice del luogo ove il contratto e stato stipulato, ossia al Foro di Benevento"}
+      ]
+    },
+    {
+      "titolo": "Quantità trasferimento utenze",
+      "dettaglio": "Il computo metrico indica 15 e 16 utenze a corpo (totale 31), mentre l'incidenza della manodopera riporta 41 utenze.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/9_ Computo Metrico.pdf", "testo": "SOMMANO a corpo 15,00 900,00 13500,00"},
+        {"doc": "progetto.esecutivo.zip/10_ Incidenza manodopera.pdf", "testo": "SOMMANO a corpo 41,00 900,00 36900,00 0,00"}
+      ]
+    },
+    {
+      "titolo": "Estirpazione ceppaie",
+      "dettaglio": "Il computo metrico indica 7 ceppaie in via Sannitica; l'incidenza della manodopera indica 12 ceppaie.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/9_ Computo Metrico.pdf", "testo": "SOMMANO cad 7,00 169,13 1183,91"},
+        {"doc": "progetto.esecutivo.zip/10_ Incidenza manodopera.pdf", "testo": "SOMMANO cad 12,00 169,13 2029,56 0,00"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza tubazione PE 100",
+      "dettaglio": "Il computo metrico indica 200 m di tubazione PE 100 DN40; l'incidenza della manodopera indica 350 m per la stessa voce.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/9_ Computo Metrico.pdf", "testo": "SOMMANO m 200,00 7,92 1584,00"},
+        {"doc": "progetto.esecutivo.zip/10_ Incidenza manodopera.pdf", "testo": "SOMMANO m 350,00 7,92 2772,00 0,00"}
+      ]
+    },
+    {
+      "titolo": "Livello di rumore della scarificatrice",
+      "dettaglio": "Nella scheda N.7 il LEX è 93,0 dB(A); nel riepilogo LEX,8h è 78,0 dB(A). Non è chiaro quale sia il valore effettivo.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "LEX 93.0"},
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "Scarificatrice LEX,8h 78.0 100.0 no no"}
+      ]
+    },
+    {
+      "titolo": "Durata posa conduttura idrica",
+      "dettaglio": "L'interferenza 10 la indica dal 1° al 73° giorno per 10 giorni lavorativi; il cronoprogramma del PSC la dà per 25 giorni (13°-45° g).",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "Le lavorazioni su elencate sono eseguite rispettivamente dal 1° g al 73° g per 10 giorni lavorativi, e dal 13° g al 45° g"},
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "Posa di conduttura idrica in materie plastiche 25 g Z2 25"}
+      ]
+    },
+    {
+      "titolo": "Categoria SOA citata nei collaudi",
+      "dettaglio": "Le categorie di gara sono OG3, OG1 e OG6, ma il CSA limita la documentazione dei collaudi alla categoria OS 12-A.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "OPERE OG3 SI 667.625,97 III 82,22 Prevalente Nei limiti di legge"},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "lim itata m ente ai lavori relativ i alla categoria O S 12-A"}
+      ]
+    },
+    {
+      "titolo": "Oggetto dei lavori nel modulo tracciabilità",
+      "dettaglio": "Il modulo di tracciabilità dei flussi indica lavori di ristrutturazione della rete idrica comunale, diversi dall'oggetto della gara (riammagliamento viabilità).",
+      "citazioni": [
+        {"doc": "allegato.c.modello.dichiarazione.fluissi.finanziari.docx", "testo": "in relazione all’affidamento dei LAVORI DI “RISTRUTTURAZIONE DELLA RETE IDRICA COMUNALE”."},
+        {"doc": "allegato.a.istanza.di.partecipazione.e.dichiarazioni.integrative.doc", "testo": "GARA A PROCEDURA TELEMATICA APERTA PER L’APPALTO DEI LAVORI DI \"RIAMMAGLIAMENTO DELLA VIABILITÀ A SERVIZIO DELLA STAZIONE FERROVIARIA\""}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "CIG non indicato nel progetto",
+      "dettaglio": "Il CIG è indicato come BDD14B562A nella gara, ma nel CSA e nel computo il campo CIG è vuoto e la determina prevede che venga acquisito tramite BDNCP. Verificare il codice da riportare nei documenti.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "A i fin i de ll'art. 5 de lla L136 /20 10 e il C od ice ide ntificativo de lla gara (C IG ) relativo all’intervento è:"},
+        {"doc": "determina.a.contrarre.pdf", "testo": "il Codice Identificativo di Gara (CIG), verrà acquisito attraverso la Banca dati nazionale dei contratti pubblici"}
+      ]
+    },
+    {
+      "titolo": "Formula di riparametrazione assente",
+      "dettaglio": "Il punto 18.4 del disciplinare si interrompe con 'La riparametrazione:' senza formula. Chiedere chiarimenti sul metodo.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La riparametrazione:"}
+      ]
+    },
+    {
+      "titolo": "Orario del sopralluogo",
+      "dettaglio": "Il disciplinare fissa la scadenza della richiesta di sopralluogo al 11/12/2026 senza indicare l'ora; il bando indica le 23:59.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La richiesta di sopralluogo deve essere presentata entro il 11/12/2026 tramite PEC all’indirizzo"},
+        {"doc": "bando.di.gara.signed.pdf", "testo": "Data 11/12/2026 Ora locale 23:59."}
+      ]
+    },
+    {
+      "titolo": "Cumulabilità delle riduzioni della garanzia provvisoria",
+      "dettaglio": "Il disciplinare dichiara non cumulabili le riduzioni 30% e 50%; il CSA ammette una riduzione del 10% cumulabile e fino al 20% con certificazioni. Verificare quale regime vale.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Riduzione del 30% in caso di possesso della certificazione di qualità conforme alle norme europee della serie UNI CEI ISO 9000."},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "L'im p orto della gara nzia e de l suo eventua le rinn ovo è ridotto de l 10%, c um u la bile"}
+      ]
+    },
+    {
+      "titolo": "Campi vuoti nello schema di contratto",
+      "dettaglio": "Importo contrattuale netto, ribasso, quote di lavori/manodopera/sicurezza, percentuale della cauzione definitiva, massimale RC e importo dell'opzione non sono compilati.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "L'importo contrattuale netto minimo ammonta a € (Euro ......................................... ), ribasso del"},
+        {"doc": "progetto.esecutivo.zip/14_Schema di contratto.pdf", "testo": "pari al ..........% ( .......... virgola ............. per cento) dell’importo del presente contratto"}
+      ]
+    },
+    {
+      "titolo": "Penale giornaliera non determinata nel CSA",
+      "dettaglio": "Nel CSA la penale per ritardo è 1‰ dell'importo netto contrattuale oppure un importo in euro non compilato; manca quindi l'importo fisso da applicare.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "pena le per ogni giorno di ritardo d i 1 .‰ dell'importo netto contrattuale ovvero nella misura di € .................... "}
+      ]
+    },
+    {
+      "titolo": "Direttore dei lavori: iscrizione all'albo",
+      "dettaglio": "Il CSA indica l'Ing. Pasquale Di Santo come direttore dei lavori ma il numero di iscrizione all'albo non è compilato.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "di aver affidato l'incarico della Direzione dei Lavori all'Ing. Pasquale Di Santo iscritto all'ordine degli Ingegneri della provincia di Benevneto al n."}
+      ]
+    },
+    {
+      "titolo": "Avvalimento: incongruenza tra domanda e disciplinare",
+      "dettaglio": "L'allegato A prevede avvalimento 'per requisiti mancanti' secondo il disciplinare, ma il disciplinare esclude l'avvalimento per requisiti di ordine generale e di iscrizione CCIAA. Chiarire l'ambito consentito.",
+      "citazioni": [
+        {"doc": "allegato.a.istanza.di.partecipazione.e.dichiarazioni.integrative.doc", "testo": "come da apposita documentazione allegata in osservanza di quanto prescritto dal Disciplinare di Gara"},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla Camera di commercio."}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo: obbligatorietà e dichiarazione in domanda",
+      "dettaglio": "Il disciplinare rende il sopralluogo obbligatorio; la domanda chiede di dichiarare di essersi recato sul luogo; il PSC indica sopralluogo non obbligatorio per consultazione. Verificare modalità di prova.",
+      "citazioni": [
+        {"doc": "allegato.a.istanza.di.partecipazione.e.dichiarazioni.integrative.doc", "testo": "di essersi recato sul luogo di esecuzione dei lavori"},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il sopralluogo è obbligatorio. La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."}
+      ]
+    },
+    {
+      "titolo": "Ambito dei lavori: manto d'usura o riammagliamento completo",
+      "dettaglio": "Il PSC e il fascicolo descrivono il lavoro come rifacimento del manto d'usura, mentre il progetto include anche acquedotto, cunette, pozzetti e fognature. Scope da confermare.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "Lavori di rifacimento del manto d'usura stradale - Pag."},
+        {"doc": "progetto.esecutivo.zip/04_Fascicolo dell'opera.pdf", "testo": "In alcune zone sarà ripristinata la condotta dell'acquadetto ammalorata e rifatti i pozzett idi allaccio delle utenze."}
+      ]
+    },
+    {
+      "titolo": "Requisiti CAM non riportati nel CSA",
+      "dettaglio": "Il piano di manutenzione impone CAM su contenuto di materia riciclata, prestazioni acustiche dei manti e prove CPX da eseguire 4-12 settimane dopo l'apertura al traffico; non sono chiari gli obblighi economici e di verifica a carico dell'impresa.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/15_Piano di manutenzione.pdf", "testo": "Il progetto di nuova costruzione di strade prevede l’impiego di prodotti da costruzione con un contenuto minimo di materia recuperata, riciclata o di sottoprodotti, riferito al peso del prodotto finito"},
+        {"doc": "progetto.esecutivo.zip/15_Piano di manutenzione.pdf", "testo": "Le prove vengono effettuate non prima di 4 settimane e non oltre 12 settimane dall’apertura al traffico del tratto di pavimentazione"}
+      ]
+    },
+    {
+      "titolo": "Abbattimento alberi vicino a un'abitazione",
+      "dettaglio": "Il progetto prevede abbattimenti di alberi nelle vicinanze di una casa privata; non sono indicate le autorizzazioni né le modalità di accordo con il proprietario.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/01_Relazione generale illustrativa.pdf", "testo": "abbattimenti di alberi nelle vicinanze della casa di Carlo Donato e ripristino marciapiede;"}
+      ]
+    },
+    {
+      "titolo": "Clausole sociali con dati non compilati",
+      "dettaglio": "Nel CSA l'obiettivo di pari opportunità dell'aggiudicatario è lasciato in bianco e la quota di assunzioni giovanili/femminili e il numero di dipendenti non sono compilati.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "l'aggiudicatario si impegna a ...................."},
+        {"doc": "progetto.esecutivo.zip/13_Capitolato speciale d'appalto.pdf", "testo": "di riservare sia all'occupazione giovanile che all'occupazione femminile una quota di assunzioni pari ad almeno il 30%"}
+      ]
+    },
+    {
+      "titolo": "Sedute pubbliche non garantite",
+      "dettaglio": "La stazione appaltante può non comunicare ai concorrenti la pubblicità delle sedute di gara. Chiedere conferma delle modalità di partecipazione alle sedute.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Pertanto, la stazione appaltante si riserva la possibilità di non dare alcuna comunicazione ai concorrenti circa la pubblicità delle sedute."}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC e opzioni",
+      "dettaglio": "Il contributo ANAC è calcolato sul valore stimato comprensivo delle opzioni; il bando esclude opzioni. Verificare il valore su cui calcolare il contributo.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L'importo del contributo è calcolato sul valore stimato d'appalto comprensivo delle eventuali opzioni contrattuali"},
+        {"doc": "bando.di.gara.signed.pdf", "testo": "II.2.2) Opzioni/rinnovo: nessuno opzione e/o rinnovo."}
+      ]
+    },
+    {
+      "titolo": "Quadro economico: riferimento normativo dell'incentivo",
+      "dettaglio": "La voce B1 cita un incentivo ex D.Lgs. 36/2013 (2%, € 16.240,00), mentre le norme di gara richiamano il D.Lgs. 36/2023. Verificare il riferimento e l'importo.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/02_ Quadro Economico.pdf", "testo": "B1 Incentivo ex art. 45 D.Lgs. n. 36/2013 (2 %) € 16.240,00"}
+      ]
+    },
+    {
+      "titolo": "Voci dell'elenco prezzi non coerenti con le lavorazioni stradali",
+      "dettaglio": "Molte voci (tubazioni PE, alberi, monoblocchi, marmo, recinzioni) non sembrano coerenti con le lavorazioni stradali del CSA. Verificare la pertinenza delle voci alla gara.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/12_Elenco prezzi.pdf", "testo": "eur (sette/92) m 7,92"},
+        {"doc": "progetto.esecutivo.zip/12_Elenco prezzi.pdf", "testo": "eur (quattro/17) ml 4,17"}
+      ]
+    },
+    {
+      "titolo": "Fasi e interferenze del PSC",
+      "dettaglio": "Il PSC contiene residui di modello non compilati e parti con dati da completare (numeri di emergenza, addetti, modalità di cooperazione tra imprese).",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "$CANCELLARE$"},
+        {"doc": "progetto.esecutivo.zip/16_Piano di sicurezza e coordinamento.pdf", "testo": "Comando Vvf chiamate per soccorso: tel."}
+      ]
+    },
+    {
+      "titolo": "Schede di fascicolo non stampate",
+      "dettaglio": "Le schede III-1, III-2 e III-3 del fascicolo dell'opera non sono state stampate perché non sono stati indicati elaborati tecnici; il fascicolo risulta incompleto.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/04_Fascicolo dell'opera.pdf", "testo": "Le schede III-1, III-2 e III-3 non sono state stampate perché all'interno del fascicolo non sono stati indicati elaborati tecnici."}
+      ]
+    }
+  ]
+}
+```

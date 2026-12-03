@@ -1,0 +1,473 @@
+```json
+{
+  "importo_totale": {
+    "valore": "Lavori a base di gara: € 2.097.254,04 al netto oneri sicurezza (voce A); A+B € 2.169.639,21 comprensivi oneri. Finanziamento PR FESR € 2.900.000,00 IVA inclusa (bando); totale QTE € 3.000.000,00. Discordanze in contraddizioni.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "A) + B) Importo totale € 2.169.639,21"},
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "A) Importo dell’appalto al netto degli oneri per la sicurezza, di cui: € 2.097.254,04"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Ribasso unico percentuale sull'importo a misura di € 2.097.254,04, al netto di IVA e oneri sicurezza non soggetti a ribasso; ribasso con massimo 3 decimali, offerto in piattaforma.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "da applicare all’importo di € 2.097.254,04, al netto di IVA e degli oneri della sicurezza non soggetti a ribasso"},
+      {"doc": "allegato.h.offerta.economica.temporale.docx", "testo": "Ribasso percentuale offerto (max 3 decimali)"}
+    ]
+  },
+  "manodopera": {
+    "valore": "Costo manodopera stimato dalla stazione appaltante € 392.759,66, compreso nell'importo a ribasso (QTE A.4.3, offerta). Altro valore di € 415.070,31 nel bando (vedi contraddizioni). Offerente indica i propri costi separatamente; se inferiori, verifica di congruità.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "A.2) Costi della MANODOPERA € 392.759,66"},
+      {"doc": "allegato.h.offerta.economica.temporale.docx", "testo": "La Stazione appaltante ha stimato i costi della manodopera in € 392.759,66, compresi nell’importo di € 2.097.254,04 sul quale è applicato il ribasso complessivo."}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "Oneri sicurezza non soggetti a ribasso € 72.385,17 (bando e QTE), di cui sicurezza speciale € 58.448,01 e oneri compresi nei prezzi € 13.937,16. Valori discordanti in altri documenti (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "B) Costi della sicurezza non soggetti a ribasso. € 72.385,17"},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "A.4) Oneri della Sicurezza € 72.385,17"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto contabilizzato a misura con ribasso unico percentuale (bando e art. 3 capitolato). Discordanze: tabella capitolato art. 2 e voce QTE A.2 'a corpo'.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Il presente appalto è contabilizzato a misura, con offerta mediante ribasso unico percentuale."},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "Il contratto è stipulato “A misura” ai sensi dell'articolo 43, comma 7 del D.P.R."}
+    ]
+  },
+  "durata": {
+    "valore": "365 giorni naturali consecutivi dal verbale di consegna (bando, schema contratto); capitolato dal verbale di inizio lavori; consegna entro 45 giorni dalla stipula. Offerta tempo: ribasso max 30% (minimo 255 giorni).",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "La durata dell’esecuzione dei lavori è fissata in giorni 365 trecentosessantacinque, naturali consecutivi"},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "il RIBASSO PERCENTUALE OFFERTO SUL TEMPO stimato per l’esecuzione dei lavori di cui al punto 3.1 del disciplinare di gara (max -30% del totale previsto in progetto);"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Non indicato nei documenti come accordo quadro. Il bando richiede il deposito dei contratti continuativi di cooperazione, servizio e fornitura ex art. 119, comma 3, lett. d), prima o alla stipula.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "i contratti continuativi di cooperazione, servizio e/o fornitura di cui all’articolo 119, comma 3, lett. d) del Codice."}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OS21 prevalente (€ 1.206.844,49, cl. III bis, 55,62%) qualificazione obbligatoria; OG3 scorporabile (€ 880.069,41, cl. III, 40,57%) obbligatoria; OG10 (€ 34.137,93) e OG6 (€ 48.587,38) non obbligatorie, scorporabili. Capitolato e allegato A indicano diversamente (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Speciali OS21 SI € 1.206.844,49 III bis 55,62 % Prevalente"},
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Strade, autostrade, ponti, viadotti, ferrovie, 0G3 SI € 880.069,41 III 40,57 % Scorporabile"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso ai sensi art. 119 D.Lgs. 36/2023; in caso di mancata indicazione vietato; vietato integrale o prevalente esecuzione; quota minima 20% a PMI; capitolato max 30% e terna obbligatoria in offerta; pagamento diretto; responsabilità solidale.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "È obbligatoria l'indicazione della terna di subappaltatori in sede di offerta"}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo; punteggio tecnico 85, tempo 5, economico 10; proposta di aggiudicazione al migliore offerente dopo verifiche.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior"},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "TOTALE PUNTEGGI TECNICI 85"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Tecnico 85 punti (criteri discrezionali 1-6 con coefficiente 0-1 e criterio tabellare 7 parità di genere 2 punti); tempo 5 punti; economico 10 punti. Formula interpolazione lineare Ci = (Ra/Rmax); Rmax tempo entro limite 30%.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "calcolato tramite la Formula con interpolazione lineare: Ci = (Ra/Rmax)"},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "OFFERTA TEMPORALE 5"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Cause art. 94 di esclusione automatica; art. 95 accertate con contraddittorio; esclusi operatori oltre 50 dipendenti senza rapporto personale; offerte condizionate o alternative escluse; anomalie art. 110, giustificazioni max 15 giorni; self-cleaning ammesso.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "A tal fine, assegna un termine non superiore a quindici giorni dal ricevimento della richiesta."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Sopralluogo obbligatorio e assistito; richiesta tramite piattaforma entro 22/11/2026 12:00:00; attestazione Allegato C controfirmata dal Comune; mancanza rende l'offerta inammissibile; un delegato non può ricevere incarico da più concorrenti.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "Il sopralluogo sui luoghi oggetto dell’intervento è obbligatorio e assistito."},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "TRAMITE PIATTAFORMA – SEZIONE SOPRALLUOGO 22/11/2026 12:00:00"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Caricamento offerta telematica entro 06/12/2026 12:00:00 (pena irricevibilità); apertura busta amministrativa in seduta pubblica 07/12/2026 09:00:00 su piattaforma ZOOM.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "06/12/2026 12:00:00"},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "07/12/2026 09:00:00"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Termine ultimo per richiesta chiarimenti 29/11/2026 12:00:00; risposte fornite almeno 6 giorni prima della scadenza offerte.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "TERMINE ULTIMO PER LA RICHIESTA DI CHIARIMENTI 29/11/2026 12:00:00"},
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno 6 giorni prima"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 2% pari a € 43.392,78, validità 180 giorni, riduzioni previste; definitiva 10% dell'importo contrattuale (art. 117); RC con massimale 5% della somma assicurata (min 500.000, max 5.000.000); polizza almeno 10 giorni prima della consegna.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "garanzia provvisoria pari al 2% del valore complessivo dell’appalto e precisamente di importo pari ad € 43.392,78"},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "pari al 10 per cento dell'importo contrattuale e tale obbligazione è indicata negli atti"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% del valore contrattuale entro 15 giorni dall'inizio lavori, con garanzia; acconti ogni 10% dell'importo contrattuale; ritenuta 0,50%; certificato entro 30 giorni; conto finale entro 15 giorni dall'ultimazione; saldo con fideiussione, pagamento entro 30 giorni.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "all’appaltatore è concessa un’anticipazione pari al 20 per cento, calcolato sul valore del contratto di appalto da corrispondere entro quindici giorni dall’effettivo inizio dei lavori."},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "La Stazione appaltante provvede a corrispondere l’importo del certificato di pagamento entro i successivi 30 (trenta) giorni"}
+    ]
+  },
+  "penali": {
+    "valore": "Penale 0,30 per mille dell'importo contrattuale per ogni giorno naturale di ritardo; tetto complessivo 10% dell'importo contrattuale, oltre si applica la risoluzione. Importo in euro non compilato nello schema.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "pari allo 0,30 per mille dell’importo contrattuale."},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "non può superare il 10% (dieci per cento) dell’importo contrattuale, altrimenti si applica l’Art. 20"}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 165,00 per la fascia di importo (bando); imposta di bollo € 16,00 sulla domanda. Il QTE indica contributo ANAC € 910,00 (vedi contraddizioni). Spese di pubblicazione GU a carico dell'appaltatore entro 60 giorni.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "pari a € 165,00 per la presente fascia di importo"},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Partecipazione in forma singola o associata; qualificazione obbligatoria per lavori ≥ 150.000 euro; iscrizione white list pena esclusione se attività a rischio; regolarità L. 68/1999 al momento dell'offerta; patente a crediti o esenzione SOA ≥ III; iscrizione CCIAA; divieto pantouflage.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Gli operatori economici possono partecipare alla presente gara in forma singola o associata."},
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "gli operatori economici devono possedere, pena l’esclusione dalla gara, l’iscrizione nell’elenco"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Procedura aperta interamente telematica (piattaforma asmecomm), accesso previo identificazione. Busta A: Allegato A domanda e dichiarazioni, DGUE, garanzia, contributo ANAC. Busta B: offerta tecnica senza prezzi, Allegato G riservatezza. Allegato B dopo aggiudicazione; Allegati C, D, E, F, G secondo il caso.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "La presente procedura aperta è interamente svolta tramite la piattaforma telematica accessibile all’indirizzo"},
+      {"doc": "allegato.a.domanda.e.dichiarazioni.integrate.docx", "testo": "Da inserire nella Busta A – Documentazione amministrativa."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Realizzazione della variante di collegamento alle strade S.R.488c e S.S.166 e rammaglio alla Fondovalle Calore e all'area industriale, Comune di Castel San Lorenzo (SA), in tre tratti (Pianella, Galdo, Vigna della Corte/San Cosma): contenimento, sede stradale, fognatura, pubblica illuminazione, barriere, segnaletica. Finanziamento PR FESR (bando) e FSC (relazione).",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "affidare i lavori di “REALIZZAZIONE DELLA VARIANTE DI COLLEGAMENTO ALLE STRADE S.R.488C E S.S.166 E RAMMAGLIO ALLA"},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/REL 1.0 Relazione Generale.pdf", "testo": "mediante finanziamento con risorse FSC 2014/2020 di cui alla delibera Cipe 54/2016"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Lunghezza complessiva circa 1,3 km, sezione 6,00 m; Tratto 1 Pianella ex novo ~402 m; Tratto 2 Galdo ~363 m e 231 m; Tratto 3 ex novo ~310 m; barriere H2 595 ml; gabbioni 1.740,38 mc; cls fondazione 1.015,16 mc; acciaio B450C 144.984 kg; binder 28.712,55 mq; usura 30.190,44 mq; alberi 20 cad.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/REL 1.0 Relazione Generale.pdf", "testo": "con sezione stradale di 6,00m, per una lunghezza complessiva di circa 1,3 km."},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.0 Computo metrico estimativo - rev2026.pdf", "testo": "SOMMANO ml 595,00 269,35 160´263,25"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Area esterna al Parco Cilento e Vallo di Diano, qualificata area contigua; impianti (DM 37/2008) solo da imprese abilitate; permessi e oneri per chiusura strade urbane a carico appaltatore; taglio alberi e demolizioni; oneri discarica € 25.000,00 nelle somme a disposizione; emissione verso l'alto solo con autorizzazione.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/REL 1.0 Relazione Generale.pdf", "testo": "l’area di intervento risulta esterna al Parco nazionale del Cilento e Vallo di Diano P.N.C.V.D. ed è qualificata area contigua al parco."},
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "l'esecuzione dovrà essere affidata esclusivamente a imprese abilitate ai sensi dell'art."}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Rischio frana (PSAI), zona sismica 2, studio geologico di compatibilità per i nuovi tratti; accessi a terreni privati da risolvere; nessuna interferenza con rete idrica e illuminazione esistenti; sicurezza: scavi, traffico, sospensione per nebbia o neve; aree SIC/ZPS nel territorio.",
+    "citazioni": [
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/REL 1.0 Relazione Generale.pdf", "testo": "il territorio comunale di Castel San Lorenzo ricade in zona sismica 2 – sismicità media"},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/REL 1.0 Relazione Generale.pdf", "testo": "Costituiscono interferenza alcuni accessi dalla strada a terreni privati."}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Castel San Lorenzo (SA), Via Luigi Salerno 2, PEC comune.castelsanlorenzo@pec.it (PEC discordante). RUP indicato come Ing. Vito Brenca nel bando e come Geom. Giuseppe Peduto in altro punto. Persona di riferimento Giuseppe Scorza.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "Il RUP del Comune di Castel San Lorenzo è:"},
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "Il RUP della SA Qualificata COMUNE DI CASTEL SAN LORENZO"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Controversie di gara: Tribunale Amministrativo Regionale di Salerno (bando). Controversie contrattuali: arbitrato con collegio di tre membri nominato dalla Camera arbitrale ANAC, sede presso ANAC, accordo bonario se riserve 5-15%.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Salerno."},
+      {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "La sede del collegio arbitrale sarà Presso la sede della camera arbitrale (ANAC)."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Clausola sociale: 30% occupazione giovanile e 30% femminile, pena esclusione. CCNL edile F012 (F015/F018 equivalenti). Revisione prezzi incoerente tra documenti. Avvalimento solo OG3/OS21. CAM obbligatori. Ausiliario sostituibile entro 5 o 10 giorni. Finanziamento e CUP/CIG da verificare.",
+    "citazioni": [
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "una quota pari al 30% delle assunzioni necessarie di occupazione giovanile"},
+      {"doc": "bando.disciplinare.strada.pdf", "testo": "la Stazione appaltante individua quale CCNL di riferimento quello del settore delle imprese edili e affini, codice CNEL F012."}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo su cui si applica il ribasso",
+      "dettaglio": "Il bando indica il ribasso applicato sull'importo A+B (€ 2.169.639,21) in un passaggio e sull'importo netto oneri (€ 2.097.254,04) in un altro. Verificare sugli originali.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "l’importo sul quale la piattaforma applica il ribasso complessivo è pari a € 2.169.639,21"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Il ribasso percentuale complessivo è calcolato sull’importo di € 2.097.254,04"}
+      ]
+    },
+    {
+      "titolo": "Costi della manodopera",
+      "dettaglio": "Lo stesso dato di stima manodopera compare con € 392.759,66 e con € 415.070,31.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "A.2) Costi della MANODOPERA € 392.759,66"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "stimati dalla Stazione appaltante in € 415.070,31"}
+      ]
+    },
+    {
+      "titolo": "Oneri della sicurezza non soggetti a ribasso",
+      "dettaglio": "Gli oneri non soggetti a ribasso risultano € 72.385,17 in un punto e € 7.208,13 in un altro.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "B) Costi della sicurezza non soggetti a ribasso. € 72.385,17"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Gli oneri della sicurezza, pari a € 7.208,13, non sono soggetti a ribasso."}
+      ]
+    },
+    {
+      "titolo": "Oneri sicurezza nel QTE, nel computo SIC e nel capitolato",
+      "dettaglio": "Il QTE indica € 72.385,17; il computo SIC 3.0 riporta € 13.937,16 come colonna costo incidenza; il capitolato riporta sicurezza speciale € 0,00.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "A.4) Oneri della Sicurezza € 72.385,17"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/SIC 3.0 Stima incidenza sicurezza - rev2026.pdf", "testo": "T O T A L E euro 2´111´191,20 13´937,16 0,660"}
+      ]
+    },
+    {
+      "titolo": "Importo lavori: voce A.1 del QTE e voce A netta del bando",
+      "dettaglio": "La voce A.1 del QTE (comprensiva di sicurezza) è € 2.169.639,21 mentre la voce A netta del bando è € 2.097.254,04.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "A.1) importo dei lavori € 2.169.639,21"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "A) Importo dell’appalto al netto degli oneri per la sicurezza, di cui: € 2.097.254,04"}
+      ]
+    },
+    {
+      "titolo": "Importo lavori: QTE/SIC contro computo metrico",
+      "dettaglio": "Il QTE riporta lavori a misura e sicurezza € 2.169.639,21, il SIC 1.0 riporta € 2.169.635,52, il computo totale riporta € 2.111.191,20.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "A.1) Lavori da computo metrico a misura lavori e sicurezza speciale € 2.169.639,21"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.0 Computo metrico estimativo - rev2026.pdf", "testo": "T O T A L E euro 2´111´191,20"}
+      ]
+    },
+    {
+      "titolo": "Importo del finanziamento",
+      "dettaglio": "Il bando indica finanziamento ammesso € 2.900.000,00 IVA inclusa; il QTE indica € 3.000.000,00 richiesti a finanziamento.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "per un importo € 2.900.000,00 iva inclusa al 10%."},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "TOTALE COMPLESSIVO RICHIESTO A FINANZIAMENTO A.1)+B) € 3.000.000,00"}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC",
+      "dettaglio": "Il bando indica contributo ANAC € 165,00; il QTE indica € 910,00.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "pari a € 165,00 per la presente fascia di importo"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "B.13) Contributo anac € 910,00"}
+      ]
+    },
+    {
+      "titolo": "Tipo di contratto: a misura o a corpo",
+      "dettaglio": "L'art. 3 del capitolato e il bando indicano a misura; la tabella dell'art. 2 del capitolato e la voce QTE A.2 indicano a corpo.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "Contratto A misura"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "1 Lavori (L) A Corpo €"}
+      ]
+    },
+    {
+      "titolo": "Voce QTE a corpo contro bando a misura",
+      "dettaglio": "Il QTE A.2 è 'Lavori a corpo' senza importo mentre il bando dichiara appalto a misura.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "A.2) Lavori a corpo"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Il presente appalto è contabilizzato a misura, con offerta mediante ribasso unico percentuale."}
+      ]
+    },
+    {
+      "titolo": "Normativa di riferimento",
+      "dettaglio": "Il disciplinare cita il D.Lgs. 36/2023, il capitolato cita il D.Lgs. 50/2016.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "18, comma 3, del D.Lgs. 36/2023"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "Codice dei contratti: il D. 50 del 18 Aprile 2016;"}
+      ]
+    },
+    {
+      "titolo": "Categoria prevalente",
+      "dettaglio": "Il bando indica OS21 prevalente; il capitolato indica OG3 prevalente e nessuna scorporabile; il computo indica OS21 come lavorazione di maggior importo.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Speciali OS21 SI € 1.206.844,49 III bis 55,62 % Prevalente"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "I lavori sono riconducibili alla categoria prevalente di opere OG3."}
+      ]
+    },
+    {
+      "titolo": "Categoria SOA richiesta nella domanda",
+      "dettaglio": "L'allegato A richiede OG1, mentre il bando richiede OG3 e OS21.",
+      "citazioni": [
+        {"doc": "allegato.a.domanda.e.dichiarazioni.integrate.docx", "testo": "di essere in possesso di attestazione SOA in corso di validità per la categoria OG1 in classifica adeguata all’importo dei lavori"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Speciali OS21 SI € 1.206.844,49 III bis 55,62 % Prevalente"}
+      ]
+    },
+    {
+      "titolo": "Durata: consegna o inizio lavori",
+      "dettaglio": "Il bando e lo schema decorrono dal verbale di consegna; il capitolato decorre dal verbale di inizio lavori. Il cronoprogramma indica giorni lavorativi, il bando giorni naturali.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "La durata dell’esecuzione dei lavori è fissata in giorni 365 trecentosessantacinque, naturali consecutivi"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "Il termine per l'ultimazione dei lavori è pari a 365 giorni naturali consecutivi dalla data riportata nel verbale di inizio lavori."}
+      ]
+    },
+    {
+      "titolo": "Durata cronoprogramma: giorni lavorativi o naturali",
+      "dettaglio": "Il cronoprogramma totalizza 365 giorni lavorativi, mentre il contratto prevede 365 giorni naturali consecutivi.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 4.0 Cronoprogramma.pdf", "testo": "TOTALE GIORNI LAVORATIVI 365"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "entro il termine di 365 giorni naturali consecutivi decorrenti dalla data del verbale di consegna dei lavori."}
+      ]
+    },
+    {
+      "titolo": "Durata base per la formula di controllo offerta tempo",
+      "dettaglio": "Il quadro riporta 365 giorni, la formula di controllo usa 366 giorni.",
+      "citazioni": [
+        {"doc": "allegato.h.offerta.economica.temporale.docx", "testo": "Durata prevista dal progetto 365 giorni naturali e consecutivi"},
+        {"doc": "allegato.h.offerta.economica.temporale.docx", "testo": "Formula di controllo: durata offerta = 366 × (1 − riduzione temporale/100)."}
+      ]
+    },
+    {
+      "titolo": "Durata minima con riduzione 30%",
+      "dettaglio": "Il testo indica 255 giorni, la formula con base 366 darebbe 256,2 giorni.",
+      "citazioni": [
+        {"doc": "allegato.h.offerta.economica.temporale.docx", "testo": "Per la riduzione massima del 30%, la durata corrispondente è 255 giorni."},
+        {"doc": "allegato.h.offerta.economica.temporale.docx", "testo": "Formula di controllo: durata offerta = 366 × (1 − riduzione temporale/100)."}
+      ]
+    },
+    {
+      "titolo": "Revisione prezzi",
+      "dettaglio": "Il bando prevede aggiornamento al 90% oltre il 3%; lo schema esclude ogni revisione; il capitolato valuta solo oltre il 10% e per metà.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "i prezzi sono aggiornati, nella misura del 90 % del valore eccedente la variazione del 3 per cento"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "E' esclusa qualsiasi revisione dei prezzi, ai sensi dell'articolo 106 comma 1 lettera a) del codice dei contratti"}
+      ]
+    },
+    {
+      "titolo": "Termine sostituzione ausiliario",
+      "dettaglio": "Il bando indica 5 giorni in un punto e 10 giorni in un altro.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "il concorrente sostituisce l’ausiliario entro 5 (cinque) giorni decorrenti dal ricevimento della richiesta"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "L’operatore economico può indicare un altro ausiliario nel termine di dieci giorni, pena"}
+      ]
+    },
+    {
+      "titolo": "PEC della stazione appaltante",
+      "dettaglio": "Due indirizzi PEC diversi per lo stesso ente.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Indirizzo pec: comune.castelsanlorenzo@pec.comune.it"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Indirizzo pec: comune.castelsanlorenzo@pec.it"}
+      ]
+    },
+    {
+      "titolo": "RUP",
+      "dettaglio": "Il bando indica come RUP l'Ing. Vito Brenca e in altro punto il Geom. Giuseppe Peduto.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Il RUP del Comune di Castel San Lorenzo è:"},
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "Geom. Giuseppe Peduto"}
+      ]
+    },
+    {
+      "titolo": "Ruolo di Giuseppe Scorza",
+      "dettaglio": "Scorza è indicato come Assessore in un elaborato e come Progettista UTC in un altro; nel fascicolo è persona di riferimento del committente, nel SIC è Sindaco.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/PRO 1.0 Planimetria Generale Stato di fatto.pdf", "testo": "L'Ass. Giuseppe SCORZA"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/PRO 2.1 Planimetria Dettagliata TRATTO 1.pdf", "testo": "Giuseppe SCORZA Il Progettista UTC Ing."}
+      ]
+    },
+    {
+      "titolo": "Denominazione della strada",
+      "dettaglio": "La strada compare come S.R.488 in alcuni documenti e come S.R.488c in altri.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 9.0 Q.T.E - rev2026.pdf", "testo": "REALIZZAZIONE DELLA VARIANTE DI COLLEGAMENTO ALLE STRADE S.R.488 E S.S.166 E RAMMAGLIO"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.1 Computo metrico Sicurezza - rev2026.pdf", "testo": "STRADE S.R.488c E S.S.166 E RAMMAGLIO ALLA FONDOVALLE"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza Tratto 3 Vigna della Corte / San Cosma",
+      "dettaglio": "La relazione indica circa 310 m; il computo riporta 350,06 m in più voci.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/REL 1.0 Relazione Generale.pdf", "testo": "mediante una strada di lunghezza pari a circa 310m"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.0 Computo metrico estimativo - rev2026.pdf", "testo": "Tratto 3 - Vigna della Corte / San Cosma 350,06 350,06"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza Galdo",
+      "dettaglio": "Nel computo estimativo la lunghezza Galdo compare come 230,72 m in alcune voci e 496,68 m in altre.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.0 Computo metrico estimativo - rev2026.pdf", "testo": "Galdo 496,68 0,500 0,150 37,25"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.0 Computo metrico estimativo - rev2026.pdf", "testo": "Galdo 0,80 230,72 6,000 0,300 332,24"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza Pianella",
+      "dettaglio": "Il computo sicurezza riporta 402,32 m, il computo estimativo 402,36 m.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.1 Computo metrico Sicurezza - rev2026.pdf", "testo": "Pianella 2,00 402,32 804,64"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 1.0 Computo metrico estimativo - rev2026.pdf", "testo": "Pianella 0,80 402,36 8,000 0,300 772,53"}
+      ]
+    },
+    {
+      "titolo": "Bitume dello strato di usura",
+      "dettaglio": "Il capitolato indica bitume 4,0-5,0% (fuso), l'elenco prezzi richiede minimo 5%.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "% di bitume 4,0-5,0 4,5-5,5 4,8-5,8 5,0-6, 0 5,2-6,2"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 2.0 Elenco prezzi unitari - rev2026.pdf", "testo": "con bitume in quantità non inferiore al 5% del peso degli inerti"}
+      ]
+    },
+    {
+      "titolo": "Los Angeles dello strato di usura",
+      "dettaglio": "L'elenco prezzi richiede LA 20%, il capitolato indica limite ≤25.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "Los Angeles1 uni en 1097-2 % ≤40 ≤ 40 ≤ 25"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 2.0 Elenco prezzi unitari - rev2026.pdf", "testo": "perdita di peso alla prova Los Angeles (CRN BU n° 34) 20%"}
+      ]
+    },
+    {
+      "titolo": "Dosaggio dell'emulsione di ancoraggio",
+      "dettaglio": "Il capitolato richiede almeno 1 kg/m2 di bitume residuo; l'elenco prezzi 0,7 kg/m2 di emulsione al 55%.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "un dosaggio di bitume residuo pari ad almeno 1 kg/m2"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 2.0 Elenco prezzi unitari - rev2026.pdf", "testo": "in ragione di 0,7 kg/m² di emulsione bituminosa al 55%"}
+      ]
+    },
+    {
+      "titolo": "Tipo di tubazione PE",
+      "dettaglio": "Il capitolato riferisce il PE a fognature in pressione; l'elenco prezzi a condotte di scarico non in pressione.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "I tubi di polietilene (PE) per fognature in pressione devono utilizzarsi alle seguenti condizioni"},
+        {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 2.0 Elenco prezzi unitari - rev2026.pdf", "testo": "Tubazione corrugata a doppia parete in PE per condotte di scarico interrate non in pressione a norma EN 13476-3 (tipo B)"}
+      ]
+    },
+    {
+      "titolo": "CUP della gara nell'Allegato A e nell'Allegato B",
+      "dettaglio": "L'Allegato A riporta CUP C57H23001830002; l'Allegato B riporta come CUP il codice BD9F0766D6 (identificativo CIG).",
+      "citazioni": [
+        {"doc": "allegato.a.domanda.e.dichiarazioni.integrate.docx", "testo": "CUP: C57H23001830002 – CIG: BD9F0766D6"},
+        {"doc": "allegato.b.tracciabilita.flussi.finanziari.docx", "testo": "ALL’AREA INDUSTRIALE CUP: BD9F0766D6"}
+      ]
+    },
+    {
+      "titolo": "CIG nel bando e nell'Allegato A",
+      "dettaglio": "Il bando riporta il campo CIG vuoto; l'Allegato A riporta CIG BD9F0766D6.",
+      "citazioni": [
+        {"doc": "bando.disciplinare.strada.pdf", "testo": "CUP: C57H23001830002 – CUI: L00785180654202200010 – CIG:"},
+        {"doc": "allegato.a.domanda.e.dichiarazioni.integrate.docx", "testo": "BD9F0766D6"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {"punto": "Classifica SOA richiesta per OS21/OG3: il capitolato lascia la classifica in bianco; il bando indica III bis e III.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "per la quale è richiesta la classifica________"}]},
+    {"punto": "Terna dei subappaltatori obbligatoria in offerta (capitolato), non riportata nel bando: verificare quale norma prevale.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "È obbligatoria l'indicazione della terna di subappaltatori in sede di offerta"}]},
+    {"punto": "CIG nel capitolato non compilato; Allegato B riporta un ulteriore codice H47H24000910002 prima della dicitura CIG vuota.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 8.0 Capitolato speciale d'appalto.pdf", "testo": "Codice Identificativo Gara (CIG) ________________"}, {"doc": "allegato.b.tracciabilita.flussi.finanziari.docx", "testo": "H47H24000910002 – CIG: ______________________________"}]},
+    {"punto": "Importo penale in euro non compilato nello schema di contratto.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "viene applicata una penale pari allo 0,30 per mille (€ __________) dell'importo contrattuale."}]},
+    {"punto": "Oneri non soggetti a ribasso e sicurezza speciale non compilati nello schema di contratto; sicurezza speciale a 0,00 nel capitolato.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "b. € _______________ Sicurezza speciale per l'attuazione dei piani di sicurezza"}]},
+    {"punto": "Massimale della polizza RC non indicato nello schema di contratto.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "per un importo pari a € _____________ ."}]},
+    {"punto": "Ribasso contrattuale da applicare: percentuale non compilata nello schema di contratto.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "Il ribasso contrattuale sarà applicato all' Elenco dei prezzi unitari del progetto esecutivo che è parte integrante del contratto."}]},
+    {"punto": "Data di fine lavori non indicata nel fascicolo; durata presunta non compilata nel PSC.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 6.0 Fascicolo dell'Opera.pdf", "testo": "Fine lavori:"}, {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/SIC 1.0 Piano Sicurezza e Coordinamento.pdf", "testo": "Durata in giorni (presunta):"}]},
+    {"punto": "Voce di elenco prezzi NP01 (paletto) descritta ma senza prezzo unitario nel testo; prezzo cad 81,37 da verificare.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 2.0 Elenco prezzi unitari - rev2026.pdf", "testo": "Fornitura e posa in opera di paletto di sostegno diametro 60 e altezza fuori terra 2.30 m zincato a caldo"}]},
+    {"punto": "Data di validità del DURC e garanzie: date e numeri da compilare nello schema di contratto.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "è stato acquisito il Documento unico di regolarità contributiva in data _________"}]},
+    {"punto": "Foro: TAR Salerno per la gara e arbitrato ANAC per il contratto; verificare quale sede e quali termini applicare alle controversie.", "citazioni": [{"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Salerno."}, {"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "sarà demandata al collegio arbitrale composto da tre membri nominati dalla camera arbitrale istituita presso l'ANAC."}]},
+    {"punto": "Clausola sociale con pena di esclusione (30% giovanile e 30% femminile): verificare modalità di impegno e di prova.", "citazioni": [{"doc": "bando.disciplinare.strada.pdf.p7m", "testo": "di assicurare all’occupazione giovanile una quota di 30 % e a quella femminile una quota di 30 %"}]},
+    {"punto": "Garanzia definitiva e garanzia di saldo: rispetto di 32 mesi e svincolo secondo CSA e art. 103 da verificare nella fase di costituzione.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "deve essere aumentato degli interessi legali calcolati per un biennio, con scadenza non inferiore a 32 trentadue mesi dalla data di ultimazione dei lavori."}]},
+    {"punto": "Prezzi per lavorazioni in assenza di accordo ridotti del 20 per cento: da considerare nella formulazione dell'offerta.", "citazioni": [{"doc": "progetto.esecutivo.aggiornato.con.i.prezzi.rar/ECA 7.0 Schema di contratto.pdf", "testo": "ridotti del 20 per cento, comunque ammessi nella contabilità"}]}
+  ]
+}
+```

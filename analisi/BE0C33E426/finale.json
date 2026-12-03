@@ -1,0 +1,360 @@
+{
+ "cig": "BE0C33E426",
+ "pubblicata": "2026-12-01",
+ "anac": {
+  "importo": 2704000,
+  "scadenza": "2027-01-04"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 2.704.000,00 €."
+  }
+ ],
+ "correzioni": {},
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "dubbio",
+    "nota": "Lavori € 2.704.000,00 (2.600.000 a ribasso + 104.000 sicurezza) confermati dalla relazione. Il regime IVA è contraddittorio tra relazione (oltre IVA) e capitolato (nella stessa frase 'compreso... ed IVA come per legge', poi 'oltre iva'). Il valore € 3.350.100,00 è il totale del quadro economico con IVA e somme a disposizione, non l'importo dei lavori: va indicato come tale, non come alternativa all'importo massimo."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 2.600.000,00 soggetti a ribasso confermati dalla relazione. Il ribasso unico sul Prezzario Toscana 2026 è confermato dal capitolato (art. 6)."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "13,77% confermato, dato indicativo ai sensi dell'art. 41 commi 13 e 14."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 104.000,00 non soggetti a ribasso confermati. Il capitolato prevede che siano calcolati di volta in volta nei singoli interventi."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Compenso a misura con prezzi a base di gara al netto del ribasso; contabilizzazione sul Prezzario vigente all'approvazione della perizia confermate dai contesti."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "1.460 giorni dal verbale di consegna lavori e comunque fino all'importo contrattuale (relazione). Il PSC in un punto fa decorrere i 48 mesi dalla stipula. Le altre parti (45 giorni per la consegna, risoluzione a scadenza) non sono verificabili dai contesti forniti, salvo la risoluzione alla scadenza confermata."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 classifica IV confermata dalla determina e dal capitolato; incremento di un quinto confermato."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV, miglior rapporto qualità/prezzo, art. 108 D.Lgs. 36/2023 confermato. 80 punti offerta tecnica, 20 economica."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non indicato nei documenti."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Non indicata nei documenti. Da verificare sul portale prima di decidere."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Non indicata nei documenti."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria 1% dell'importo complessivo dell'accordo quadro e definitiva 2% (aumentata se ribasso oltre 10%) confermate. Polizze CAR, furti/incendi, infortuni e garanzia per la rata di saldo non verificabili dai contesti forniti. Nella determina l'art. 53 è citato come 'D.Lgs. 36/2026' (refuso per 2023)."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Sesto Fiorentino, RUP Ing. Massimo Conti, domicilio presso il Palazzo Comunale confermati."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Firenze (schema di contratto) e esclusione dell'arbitrato confermati; il capitolato rimanda al Giudice Ordinario senza indicare il foro, coerentemente."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "La citazione sull'ammissibilità del subappalto (con riferimento 'art. 36/2023', verosimilmente errato) non è stata ritrovata negli originali. Confermato solo che costi di sicurezza e manodopera non sono ribassati ai subappaltatori e la responsabilità solidale dell'appaltatore."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "IVA sull'importo dei lavori",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione indica € 2.704.000,00 oltre IVA e prevede IVA 22% in somme a disposizione. Il capitolato (art. 3) nella stessa clausola dice 'compreso... oneri per la sicurezza ed IVA come per legge' e subito dopo 'oltre iva'. Il testo è ambiguo, in parte contraddittorio.",
+    "perche_conta": "Incide sulla base d'asta effettiva e sul prezzo dell'offerta se l'importo fosse inteso IVA compresa.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'importo di € 2.704.000,00 (di cui € 104.000,00 di oneri) è al netto di IVA, come nel quadro economico?"
+   },
+   {
+    "titolo": "Importo massimo dell'accordo quadro nel quadriennio",
+    "esito": "falsa",
+    "motivo": "€ 3.350.100,00 è il totale del quadro economico (lavori + IVA + incentivi + contributo ANAC) mentre € 2.704.000,00 è l'importo dei lavori. Sono basi di calcolo diverse, non lo stesso dato.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Natura della durata (presunta o massima)",
+    "esito": "vera_minore",
+    "motivo": "'Presunto' nella delibera di approvazione del progetto, 'massima' nella determina a contrarre; entrambe prevedono 48 mesi dalla consegna e comunque fino al raggiungimento dell'importo massimo. Prevale la determina e il capitolato.",
+    "perche_conta": "Non cambia l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Decorrenza dei 48 mesi: stipula o consegna",
+    "esito": "vera_minore",
+    "motivo": "Il PSC contiene due formulazioni diverse, ma la durata contrattuale decorre dalla consegna lavori (relazione, delibera, determina) e il primo passo del PSC stesso aggiunge 'salvo diversa previsione degli atti di gara'. Scarto di pochi giorni (consegna entro 45 giorni dalla stipula).",
+    "perche_conta": "Lieve effetto su durata e calcolo del PSC, non sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i 48 mesi decorrono dal verbale di consegna lavori e che il PSC va letto in tal senso?"
+   },
+   {
+    "titolo": "Oneri di sicurezza: importo fisso o da calcolare",
+    "esito": "vera_minore",
+    "motivo": "Non è una vera contraddizione: € 104.000,00 è l'importo stimato a base di gara non ribassabile, determinato in dettaglio nei singoli contratti attuativi, come dicono entrambi i documenti ('indicativi' e 'di volta in volta').",
+    "perche_conta": "Nessun effetto sul ribasso: non va applicato in nessun caso.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della delibera di approvazione del Prezzario Toscana 2026",
+    "esito": "vera_minore",
+    "motivo": "15 dicembre 2025 (capitolato) contro 11 dicembre 2025 (analisi prezzi): stessa DGR n. 1676, differisce la data. Il prezzario di riferimento è comunque lo stesso.",
+    "perche_conta": "Nessun effetto su prezzi o offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pubblica illuminazione: in o fuori dall'accordo",
+    "esito": "falsa",
+    "motivo": "La citazione della relazione CAM che escluderebbe l'illuminazione non è stata ritrovata negli originali; non si può confermare la contraddizione. Il PSC descrive solo la lavorazione di posa pali.",
+    "perche_conta": "Se l'illuminazione fosse esclusa o inclusa cambierebbero lavorazioni e requisiti, ma il contesto non lo dimostra.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice di comportamento dei dipendenti: riferimento deliberativo",
+    "esito": "vera_minore",
+    "motivo": "DGC 190/2022 nella determina contro DGC 4/2014 nello schema di contratto: probabile mancato aggiornamento dello schema, nessun effetto su prezzo o requisiti.",
+    "perche_conta": "Solo formale.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Protocollo d'intesa sindacale: atto e oggetto",
+    "esito": "vera_minore",
+    "motivo": "Riferimenti ad atti diversi (DGC 94/2026 e protocollo del 2018): probabile aggiornamento non riportato nello schema di contratto.",
+    "perche_conta": "Obbligo formale di rispettare il protocollo, senza effetti sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo dei parametri di valutazione",
+    "esito": "vera_minore",
+    "motivo": "Lo schema di contratto cita l'art. 95 comma 2 del vecchio Codice, residuo di modello; il criterio effettivo è l'art. 108 D.Lgs. 36/2023.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quinto punteggio sulle certificazioni",
+    "esito": "vera_rilevante",
+    "motivo": "Il testo indica la parità di genere, la tabella il rating di legalità come quinto punto, entrambi da 1 punto; non è chiaro quale sia premiato o se entrambi.",
+    "perche_conta": "Il punteggio tecnico (max 80) può cambiare l'esito; l'impresa deve sapere quale certificazione preparare.",
+    "domanda_alla_stazione_appaltante": "Il quinto punto della voce 'Certificazioni' è per la parità di genere o per il rating di legalità (o entrambi)?"
+   },
+   {
+    "titolo": "Numerazione del sub-criterio di coordinamento",
+    "esito": "falsa",
+    "motivo": "La citazione della tabella (1.3) non è stata ritrovata negli originali; non confermabile.",
+    "perche_conta": "Solo numerazione, comunque.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Stato dell'Allegato 1 (elenco strade)",
+    "esito": "vera_rilevante",
+    "motivo": "La scheda di verifica dà l'Allegato 1 senza osservazioni, ma la relazione di verifica dice che non è stato ritrasmesso perché mancano dati (strade non ancora prese in carico dall'Amministrazione). L'elenco può quindi essere incompleto.",
+    "perche_conta": "L'elenco strade definisce il perimetro dei lavori: strade mancanti o aggiunte successivamente cambiano quantità e rischio.",
+    "domanda_alla_stazione_appaltante": "L'Allegato 1 pubblicato è completo e definitivo? Le strade da urbanizzazioni non ultimate saranno incluse nell'accordo?"
+   },
+   {
+    "titolo": "Livello di rumore dell'operaio comune polivalente",
+    "esito": "falsa",
+    "motivo": "I contesti riguardano mezzi diversi (operatore autocarro 80 dB(A) e operatore dumper 85 dB(A)), non lo stesso dato.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rumore della verniciatrice segnaletica",
+    "esito": "falsa",
+    "motivo": "Le citazioni riguardano macchine diverse (escavatore con martello demolitore, 75,0, e finitrice, 74,0), non la verniciatrice.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Profondità di taglio della pavimentazione (AP_06)",
+    "esito": "falsa",
+    "motivo": "Il taglio a 15 cm è nella descrizione di un allacciamento fognario (voce di analisi diversa) e quello a 20 cm in un'altra analisi di scavo. Non sono la stessa voce.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Materiale di chiusura dello scavo (AP_06)",
+    "esito": "vera_minore",
+    "motivo": "La descrizione cita misto cementato per 20 cm mentre l'analisi calcola riempimento con materiale inerte. È una discordanza reale nella stessa voce di analisi, ma di entità contenuta sul prezzo.",
+    "perche_conta": "Possibile lieve differenza di costo e di esecuzione per il singolo articolo.",
+    "domanda_alla_stazione_appaltante": "Per l'articolo AP_06 il materiale di chiusura scavo è misto cementato o inerte?"
+   },
+   {
+    "titolo": "Tipo di laminato per segnaletica orizzontale",
+    "esito": "vera_minore",
+    "motivo": "Stesso codice TOS26_04.E07.003.001 descritto come elastoplastico in AP_08 e termoplastico in AP_09; il prezzo di riferimento è lo stesso codice di prezzario.",
+    "perche_conta": "Effetto limitato sul prezzo, ma incide sul materiale da fornire.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento alle Norme Tecniche per le Costruzioni",
+    "esito": "vera_minore",
+    "motivo": "Il D.M. 14/01/2008 è citato per leganti e sabbie, il D.M. 17/01/2018 nel richiamo generale; il primo è stato sostituito dal secondo. Refuso normativo.",
+    "perche_conta": "Prevale la norma vigente; nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Limite del rapporto Md'/Md",
+    "esito": "falsa",
+    "motivo": "Il limite generale 2,5 (prova di carico a doppio ciclo) e i valori 2,0/2,3 della tabella 11.8 sono riferiti a tipi di controllo e strati diversi (strati finiti di fondazione per traffico PP/P e M/L).",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tolleranza sulle misure di portanza Md",
+    "esito": "vera_minore",
+    "motivo": "10% nel par. 10.5.2.2 e 5% nel par. 11.6.4: probabilmente riferiti a strati o tipologie diverse delle specifiche tecniche; resta una possibile discordanza per i controlli in cantiere.",
+    "perche_conta": "Può incidere su accettazione di strati e penali, ma limitatamente.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tolleranza sul modulo Med (prove ad alto rendimento)",
+    "esito": "vera_minore",
+    "motivo": "20% nel par. 10.5.2.2 e 10% nel par. 11.6.4: capitoli distinti delle specifiche, stessa natura della discordanza precedente.",
+    "perche_conta": "Effetto limitato sui controlli di accettazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Valore BPN minimo di aderenza",
+    "esito": "falsa",
+    "motivo": "La citazione della tabella 14.11 (BPN ≥ 65) risulta ritrovata nel secondo contesto con la tabella, ma il confronto è tra parte generale e strato dense graded specifico: requisiti differenti per tipologie diverse.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Altezza di sabbia HS minima",
+    "esito": "falsa",
+    "motivo": "0,4 mm vale in generale, 0,5 mm per lo specifico strato dense graded: requisiti di strati diversi.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Estensione del controllo di aderenza",
+    "esito": "falsa",
+    "motivo": "Controllo al 50% in generale, su tutta l'estensione per lo strato dense graded: prescrizioni per tipologie di strato diverse.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di carenza di spessore per rimozione dello strato",
+    "esito": "falsa",
+    "motivo": "20% nella parte generale e 12,5% per lo strato dense graded: tipologie diverse.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia dei vuoti in opera per rimozione dello strato",
+    "esito": "falsa",
+    "motivo": "12% di vuoti assoluti contro 4% di vuoti in eccesso rispetto al previsto: basi di calcolo diverse.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Voce vuota 1",
+    "esito": "scartare",
+    "motivo": "Nessun titolo né contenuto."
+   },
+   {
+    "titolo": "Voce vuota 2",
+    "esito": "scartare",
+    "motivo": "Nessun titolo né contenuto."
+   },
+   {
+    "titolo": "CIG: BCDAC99DF5 nella relazione di verifica contro CIG BE0C33E426",
+    "esito": "tenere",
+    "motivo": "La relazione di verifica riporta un CIG diverso da quello della gara; la determina dice che il CIG sarà acquisito sulla piattaforma Start. Da verificare quale CIG sia valido per l'offerta."
+   },
+   {
+    "titolo": "CIG derivato e CUP in bianco nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Campi lasciati in bianco in uno schema di contratto: normale."
+   },
+   {
+    "titolo": "Distanza sede operativa: punteggio da 0 a 50 km",
+    "esito": "scartare",
+    "motivo": "Tabella coerente (fino a 15 km = 10, 15,1-30 = 7, 30,1-50 = 4, oltre 50 = 0). Nessuna anomalia."
+   },
+   {
+    "titolo": "Categoria prevalente OG3 classifica IV",
+    "esito": "scartare",
+    "motivo": "Dato già confermato, nessuna anomalia."
+   },
+   {
+    "titolo": "Responsabile dei lavori e CSP nel fascicolo dell'opera",
+    "esito": "scartare",
+    "motivo": "Stessa persona in più ruoli: possibile ma non rilevante per l'offerta."
+   },
+   {
+    "titolo": "Fascicolo dell'opera datato 10/11/2021",
+    "esito": "tenere",
+    "motivo": "Data del 2021 in un fascicolo per un progetto del 2026: probabile residuo di modello, documento non aggiornato."
+   },
+   {
+    "titolo": "Elenco allegati di gara",
+    "esito": "scartare",
+    "motivo": "Semplice elenco, nessuna anomalia."
+   },
+   {
+    "titolo": "Elenco strade: dati incompleti (colonne 0 0) e riferimenti a Calenzano",
+    "esito": "tenere",
+    "motivo": "Alcune strade hanno lunghezza e classe 0, e via delle Calandre è accessibile solo da Calenzano: da chiarire se rientrano nel perimetro. Collegato al problema dell'Allegato 1."
+   },
+   {
+    "titolo": "Autostrada del Sole nell'elenco strade",
+    "esito": "tenere",
+    "motivo": "L'autostrada non è strada comunale: da chiarire se sia effettivamente oggetto di manutenzione."
+   },
+   {
+    "titolo": "Voci a prezzo da indagine di mercato",
+    "esito": "scartare",
+    "motivo": "Prassi normale per voci non presenti nel prezzario."
+   },
+   {
+    "titolo": "Voci con esclusioni (chiusino, pezzi non compresi)",
+    "esito": "scartare",
+    "motivo": "Specificazioni tecniche normali."
+   },
+   {
+    "titolo": "Prodotto indicato con marchio 'o equivalente'",
+    "esito": "scartare",
+    "motivo": "Il marchio è accompagnato da 'o equivalente', ammesso dalla norma."
+   },
+   {
+    "titolo": "Numeri di emergenza nel PSC",
+    "esito": "scartare",
+    "motivo": "Nessuna anomalia rilevante."
+   },
+   {
+    "titolo": "Protocolli di legalità: Comune di Firenze/Città Metropolitana contro Prefettura 2019",
+    "esito": "tenere",
+    "motivo": "Il capitolato cita un protocollo di Firenze, lo schema l'intesa del 10 ottobre 2019 con la Prefettura: da verificare se siano lo stesso atto."
+   }
+  ],
+  "segnalazioni": [
+   "Citazioni non ritrovate negli originali: subappalto (Allegato 7), esclusione pubblica illuminazione (Allegato 8 Bis), numerazione sub-criterio 1.3 (Parametri_gara) e BPN Tabella 14.11 (parte citata). Le relative voci vanno verificate direttamente sui documenti.",
+   "Nella determina l'art. 53 è citato come 'D.Lgs. 36/2026' (refuso, deve essere 36/2023).",
+   "Il capitolato usa 'art. 36/2023' per il subappalto (se la citazione fosse confermata, riferimento sbagliato: l'art. è il 119).",
+   "Fascicolo dell'opera datato 10/11/2021, anteriore al progetto: probabile data non aggiornata.",
+   "Scadenza offerte, sopralluogo e quesiti non risultano dai documenti: verificarli sulla pagina della gara prima di procedere."
+  ]
+ }
+}

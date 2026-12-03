@@ -1,0 +1,252 @@
+{
+ "cig": "BDD8E030BE",
+ "pubblicata": "2026-11-18",
+ "anac": {
+  "importo": 5344434,
+  "scadenza": "2026-12-04"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 5.344.433,50 € = 5.344.433,50 € (bando/disciplinare); coincide con il valore ANAC (5.344.434,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 04/12/2026 (venerdì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (6 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "5.344.433,50 € = 5.344.433,50 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Base d'asta 5.344.433,50 € (lavori 4.903.150,00 + sicurezza 441.283,50) confermata dai contesti. Con ANAC 880 il totale è 5.345.313,50 € IVA esclusa e 6.521.088,87 € IVA inclusa. Il valore resta confermato; la discordanza sulle categorie dello schema è trattata a parte."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "4.903.150,00 € soggetti a ribasso. Il ribasso si applica ai prezzi dell'elenco prezzi, non al valore dell'accordo quadro."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "Stima di 2.476.090,75 € confermata. Bando e disciplinare divergono sulla ribassabilità, ma in pratica convergono: ribasso ammesso con giustificativi."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "441.283,50 € non soggetti a ribasso; contabilizzati a misura."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura, confermato da disciplinare, relazione e determina."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "Quadriennale, 1.461 giorni, confermata da bando, disciplinare, relazione e schema. L'art. 1 del capitolato dice triennale (refuso, vedi contraddizioni)."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OS23 IV bis (3.099.771,43 €) prevalente e OG1 IV scorporabile sono confermate. L'importo OG1 è 2.244.662,07 € nel disciplinare e 2.444.662,07 € nello schema. Solo il primo, sommato a OS23, fa 5.344.433,50 €."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con esclusione automatica delle offerte anomale (metodo A), confermato da bando e disciplinare."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non richiesto, confermato da disciplinare e determina."
+   },
+   "scadenza_offerte": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica il 04/12/2026 ore 09:00, cioè domani alla data odierna (3/12/2026). Il bando rinvia alla piattaforma. Nessuna rettifica di portale è presente: la scadenza va verificata subito sulla piattaforma."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Il termine per i quesiti (10 giorni prima della scadenza) è già scaduto, essendo la scadenza offerte il 04/12/2026. Anche le risposte (6 giorni prima) sono già dovute. Non è più possibile formulare quesiti."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Provvisoria 1% = 53.444,34 € e definitiva 5% confermate nei contesti. Il massimale RCT per contratto applicativo è 5.000.000 €."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Roma Capitale – Municipio VII, Direzione Tecnica, Piazza di Cinecittà 11; RUP Ottaviani confermato."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio, ricorso entro 30 giorni (art. 120 D.Lgs. 104/2010). La clausola dell'art. 39 dello schema non è leggibile."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Indicazione obbligatoria in offerta, altrimenti subappalto vietato; non subappaltabile l'integrale esecuzione né la prevalente esecuzione della categoria prevalente. La quota del 20% e il divieto di ulteriore subappalto non sono verificabili nei contesti riportati."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Contributo ANAC: 880 € nel quadro economico e 220 € nella sezione pagamento",
+    "esito": "falsa",
+    "motivo": "Sono due dati diversi. 880 € è il contributo dovuto dalla stazione appaltante, inserito nel quadro economico e impegnato con successivo provvedimento (determina, delibera 524/2025). 220 € è il contributo a carico dei concorrenti.",
+    "perche_conta": "L'impresa deve versare solo i 220 € come condizione di ammissibilità; gli 880 € non la riguardano.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine di ricezione delle offerte",
+    "esito": "vera_minore",
+    "motivo": "Il bando rinvia alla piattaforma; il disciplinare fissa il 04/12/2026 ore 09:00. Non è una vera contraddizione, ma un rinvio. Nessuna rettifica è presente.",
+    "perche_conta": "La scadenza è domani: l'offerta va caricata subito e la data va confermata sulla piattaforma.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il termine di presentazione delle offerte è il 04/12/2026 ore 09:00 come da disciplinare e piattaforma?"
+   },
+   {
+    "titolo": "Ribassabilità dei costi della manodopera",
+    "esito": "vera_minore",
+    "motivo": "Il bando dice costi 'non diminuibili salvo giustificativi', il disciplinare 'assoggettabili a ribasso'. Entrambi chiedono una dichiarazione giustificativa se il costo indicato è inferiore alla stima, quindi la sostanza coincide.",
+    "perche_conta": "Chi indica una manodopera inferiore a quella stimata deve allegare una giustificazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo del criterio di aggiudicazione",
+    "esito": "falsa",
+    "motivo": "Le citazioni non sono state ritrovate negli originali. Il bando richiama art. 71 e 108 c.3 e il disciplinare indica solo il minor prezzo: nessuna discordanza dimostrata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'Accordo Quadro: quadriennale o triennale",
+    "esito": "vera_rilevante",
+    "motivo": "L'art. 1 del capitolato parla di accordo quadro triennale, mentre copertina del capitolato, bando, disciplinare, relazione e schema indicano 4 anni (1.461 giorni). Probabile refuso nel capitolato.",
+    "perche_conta": "Incide sulla durata del vincolo, sul periodo di validità dei prezzi e sulla pianificazione dell'impresa.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la durata dell'Accordo Quadro è di 4 anni (1.461 giorni) e che il riferimento 'triennale' nell'art. 1 del capitolato è un refuso?"
+   },
+   {
+    "titolo": "Codice della categoria demolizioni: 0523 o OS23",
+    "esito": "vera_minore",
+    "motivo": "La tabella della relazione riporta 0523, evidente errore di lettura/OCR di OS23; i requisiti riportano OS23 IV bis.",
+    "perche_conta": "Nessun effetto: la categoria richiesta è OS23.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo della categoria OG1 scorporabile",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica 2.244.662,07 €, lo schema 2.444.662,07 €. Solo il primo, sommato a OS23, torna al totale di 5.344.433,50 € e al 42%.",
+    "perche_conta": "Incide sulla qualificazione OG1 richiesta, sul calcolo dei requisiti e sull'eventuale subappalto/scorporo.",
+    "domanda_alla_stazione_appaltante": "L'importo corretto della categoria OG1 è 2.244.662,07 € (disciplinare) o 2.444.662,07 € (schema di contratto)?"
+   },
+   {
+    "titolo": "Importo a base d'asta e somma delle categorie nello schema",
+    "esito": "vera_rilevante",
+    "motivo": "Nello schema OS23 + OG1 = 5.544.433,50 €, contro un totale dichiarato di 5.344.433,50 €. La causa è l'errore di 200.000 € sull'importo OG1.",
+    "perche_conta": "Stessa questione dell'importo OG1, con incoerenza sul totale dei lavori.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il totale resta 5.344.433,50 € e che l'importo OG1 nello schema è un refuso?"
+   },
+   {
+    "titolo": "Decorrenza dell'Accordo Quadro",
+    "esito": "vera_rilevante",
+    "motivo": "L'oggetto dello schema indica l'inizio dalla aggiudicazione definitiva, la durata dalla stipula del contratto (come bando e disciplinare).",
+    "perche_conta": "Incide sull'inizio e sulla fine del vincolo di 1.461 giorni.",
+    "domanda_alla_stazione_appaltante": "La decorrenza dei 1.461 giorni è dalla stipula del contratto di accordo quadro o dall'aggiudicazione definitiva?"
+   },
+   {
+    "titolo": "Forma di stipula del contratto",
+    "esito": "falsa",
+    "motivo": "Scrittura privata e forma scritta elettronica a pena di nullità non sono in contrasto: la scrittura privata può essere sottoscritta in modalità elettronica.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento al subappalto: D.Lgs. 36/2026 o 36/2023",
+    "esito": "vera_minore",
+    "motivo": "Il bando cita il D.Lgs. 36/2026, evidente refuso per 36/2023, citato correttamente nello schema.",
+    "perche_conta": "Nessun effetto pratico: la norma applicabile è l'art. 119 D.Lgs. 36/2023.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codici CER per ceramiche",
+    "esito": "falsa",
+    "motivo": "La citazione del capitolato non è stata ritrovata; i codici CER sono dichiarati esemplificativi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Orario del noleggio autovettura NP.03.2",
+    "esito": "vera_minore",
+    "motivo": "L'elenco prezzi indica 08:00-18:00 per la voce e l'analisi 08:00-17:00. Il prezzo di 189,75 €/giorno è riferito alla voce dell'elenco.",
+    "perche_conta": "Dettaglio di scarsa incidenza sul prezzo dell'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Prezzo NP.04 caratterizzazione rifiuti",
+    "esito": "vera_minore",
+    "motivo": "Il totale dell'analisi è 1.328,25 €, il prezzo applicato 1.328,29 €. Differenza di 0,04 €, probabile arrotondamento.",
+    "perche_conta": "Impatto trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Categorie richieste nel bando non compilate",
+    "esito": "scartare",
+    "motivo": "Il campo introduce la tabella con OS23 e OG1, quindi non è vuoto."
+   },
+   {
+    "titolo": "Data del protocollo della relazione tecnica",
+    "esito": "scartare",
+    "motivo": "Il timbro 2028 è un probabile errore di lettura/OCR; la relazione reca data 05/11/2026 e firma del 17/11/2026. Irrilevante per l'offerta."
+   },
+   {
+    "titolo": "Massimale RC verso terzi per Contratto Applicativo non indicato",
+    "esito": "scartare",
+    "motivo": "Il massimale è indicato: 5.000.000,00 €."
+   },
+   {
+    "titolo": "Importo delle penalità per trasgressioni non riportato",
+    "esito": "tenere",
+    "motivo": "L'importo delle penali (art. 27) non è nei contesti ed è rilevante per il rischio economico."
+   },
+   {
+    "titolo": "Sezione anticipazione e clausola subappalto dello schema non leggibili",
+    "esito": "scartare",
+    "motivo": "Il testo è illeggibile solo nel sommario; il subappalto (art. 23) è letto altrove e l'anticipazione è un dettaglio secondario."
+   },
+   {
+    "titolo": "Requisito dipendenti 15-50 e relazione sul personale",
+    "esito": "scartare",
+    "motivo": "Il testo è chiaro: l'esclusione vale solo per chi ha omesso la relazione nei 12 mesi precedenti."
+   },
+   {
+    "titolo": "Piano Sostitutivo della Sicurezza: condizioni non specificate",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata negli originali; il piano sostitutivo è previsto dalla legge."
+   },
+   {
+    "titolo": "Clausola di sicurezza non coerente con l'oggetto",
+    "esito": "scartare",
+    "motivo": "Il riferimento agli 'ospiti del Villaggio' è testo ereditato da altro modello; nessun effetto sull'offerta. Il riferimento ai seggi elettorali non è nel contesto."
+   },
+   {
+    "titolo": "Computo estimativo per categorie illeggibile",
+    "esito": "tenere",
+    "motivo": "La tabella per categorie con incidenza manodopera non è leggibile e va verificata sul file originale."
+   },
+   {
+    "titolo": "Adempimenti dell'aggiudicatario prima della stipula: testo troncato",
+    "esito": "tenere",
+    "motivo": "La previsione è troncata per interruzione di pagina; il contenuto va verificato nel documento originale."
+   }
+  ],
+  "segnalazioni": [
+   "Il termine di presentazione delle offerte (04/12/2026 ore 09:00) scade domani rispetto a oggi (3/12/2026): serve un'azione immediata.",
+   "Il termine per i quesiti (almeno 10 giorni prima della scadenza) è già trascorso: non è più possibile chiedere chiarimenti; le domande indicate nelle contraddizioni dovrebbero essere state poste prima.",
+   "Il disciplinare è dichiarato di 15 giorni dalla pubblicazione; la determina e la decisione a contrarre sono del 17/11/2026, la scadenza del 04/12 è coerente con 15-17 giorni.",
+   "Il bando cita il D.Lgs. 36/2026 (refuso per 36/2023).",
+   "Il timbro 'NOV, 2028' sulla relazione tecnica è probabilmente errore di lettura di 2026."
+  ]
+ }
+}

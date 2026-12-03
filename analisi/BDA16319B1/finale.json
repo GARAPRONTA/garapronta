@@ -1,0 +1,489 @@
+{
+ "cig": "BDA16319B1",
+ "pubblicata": "2026-11-05",
+ "anac": {
+  "importo": 247780,
+  "scadenza": "2026-12-07"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 247.779,64 € = 247.779,64 € (bando/disciplinare); coincide con il valore ANAC (247.780,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Oneri della sicurezza: 14.001,41 € contro 8.648,91 €: 181.627,10 € = 8.648,91 € + 172.978,19 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (11 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "247.779,64 € = 247.779,64 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "risolto_dal_codice",
+    "nota": "Il disciplinare riporta 181.627,10 € come importo lavori (A+B) e 247.779,64 € come investimento complessivo (QE), che comprende somme a disposizione e IVA: sono due basi diverse. Il bando 7.1 riporta 28.781.306,7 €, evidente refuso. La nota va chiarita: 247.779,64 € è l'investimento, non l'importo lavori.",
+    "valore_codice": "247.779,64 € = 247.779,64 €"
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "172.978,19 € confermato da disciplinare e QE. Lo schema di contratto segnala però che l'Elenco elaborati riporta 280.028,27 €, importo da allineare prima dell'approvazione definitiva."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "28.734,02 € (16,611%), non ribassabile salvo ragioni di organizzazione aziendale o condizioni fiscali/contributive di maggior favore. Confermato dal contesto del disciplinare."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "8.648,91 € confermato da QE, PSC e schema di contratto. La citazione del disciplinare non è stata ritrovata, ma il dato è confermato altrove. Il valore 14.001,41 € dell'Elenco elaborati è incoerente e da allineare."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "Computo: 172.978,54 € a misura; QE: 172.978,19 €, differenza di 0,35 €. La citazione sull'importo a corpo non è stata ritrovata. Il QE indica sistemazione esterna 25.000 € e il computo riporta voci a corpo. Il dato va verificato."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Concessione di 20 anni confermata (bando, disciplinare, PEF). Lavori in 24 mesi (disciplinare, PEF) contro 180 giorni del PSC. Il PEF cita anche 10 anni in un passaggio. La decorrenza dei 20 anni differisce tra bando e schema di contratto (durata e termine lavori nello schema lasciati in bianco). Concessioni funerarie a 90 anni: sono un dato distinto."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OG1 classifica I nel disciplinare, ma classifica III nella relazione tecnica preliminare (richiamo al DPR 207/2010, superato). Prevale il disciplinare; la classifica I copre 258.000 € e l'importo lavori è 181.627,10 €."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV con rapporto qualità/prezzo, 90 punti per l'offerta tecnica e 10 per quella economica, confermato dal bando. I punteggi dei singoli criteri non sono verificabili nei contesti."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare consente il sopralluogo di persona o a distanza, ma non è chiaro se sia obbligatorio. Il bando parla solo di presa visione del progetto sulla piattaforma."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Il termine è dato dal countdown e dalla scheda di dettaglio su TuttoGare, che prevalgono in caso di divergenza (il disciplinare lo dice espressamente). La data esatta non risulta dai contesti, quindi controllare la piattaforma."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti almeno 6 giorni prima della scadenza, risposte almeno 3 giorni prima. Confermato dal disciplinare."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "La garanzia provvisoria è 1% di 247.779,64 € = 2.477,80 € (corretto). La base è l'investimento, non l'importo lavori. Il massimale RC nella bozza ha un refuso (500.00,00). La garanzia definitiva è disciplinata in modo diverso: art. 117 sull'importo contrattuale nel disciplinare, 10% delle opere edili nella bozza di convenzione."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "CUC capofila Vastogirardi per il Comune di Sessano del Molise. Il disciplinare indica RUP geom. Angelo Rotolo. Il bando distingue Rotolo (RUP) da Tonino Bucci (responsabile del procedimento), quindi i ruoli vanno chiariti. La determina n. 79 è datata 2 novembre 2026, plausibile. La citazione 'RUP-Responsabile del Procedimento Tonino Bucci' non è stata ritrovata."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Campobasso, ricorso entro dieci giorni dalla comunicazione per le decisioni sull'accesso."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto vietato senza indicazione delle prestazioni, integrale vietato, quota 20% alle PMI salvo motivazione. Confermato dal contesto. Una citazione non è stata ritrovata, ma il contenuto è coerente con il resto."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo dell'appalto: lavori 181.627,10 € contro investimento 247.779,64 €",
+    "esito": "falsa",
+    "motivo": "Sono basi diverse: 181.627,10 € sono i lavori (A+B), 247.779,64 € è l'investimento complessivo con somme a disposizione e IVA (QE).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fatturato minimo: 10% dell'investimento o 1%",
+    "esito": "vera_rilevante",
+    "motivo": "10% di 247.779,64 € sono 24.777,96 €, non 2.477,96 €: la cifra indicata è l'1%. Probabile refuso di una cifra, ma non si sa quale valga.",
+    "perche_conta": "Il requisito di fatturato cambia di dieci volte e può escludere o ammettere il concorrente.",
+    "domanda_alla_stazione_appaltante": "Il fatturato minimo è 24.777,96 € (10%) o 2.477,96 €?"
+   },
+   {
+    "titolo": "Servizi affini: 5% dell'investimento o 0,5%",
+    "esito": "vera_rilevante",
+    "motivo": "5% di 247.779,64 € sono 12.388,98 €, non 1.238,98 €. Anche il requisito d), 2% = 4.955,59 €, è coerente. Probabile refuso.",
+    "perche_conta": "Il requisito tecnico cambia di dieci volte e incide sull'ammissione.",
+    "domanda_alla_stazione_appaltante": "L'importo dei servizi affini richiesto è 12.388,98 € (5%) o 1.238,98 €?"
+   },
+   {
+    "titolo": "Garanzia provvisoria 2.477,80 € contro 2.477,96 €",
+    "esito": "falsa",
+    "motivo": "Sono dati diversi: 2.477,80 € è la garanzia (1% di 247.779,64 €), 2.477,96 € è il fatturato indicato, a sua volta errato. Non è la stessa grandezza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo complessivo nel bando: 28.781.306,7 € contro 247.779,64 €",
+    "esito": "vera_rilevante",
+    "motivo": "Il punto 7.1 del bando riporta un importo di quasi 28,8 milioni, incompatibile con l'investimento di 247.779,64 €. Evidente refuso, ma sull'importo dell'appalto.",
+    "perche_conta": "Può incidere su requisiti, contributo e garanzie.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'importo complessivo del punto 7.1 del bando è 247.779,64 €?"
+   },
+   {
+    "titolo": "Modalità di presentazione: bando contro disciplinare",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando dice che non è accettata la presentazione elettronica; il disciplinare impone il caricamento sulla piattaforma TuttoGare. Probabile clausola standard errata, ma la contraddizione riguarda le modalità di presentazione.",
+    "perche_conta": "Una modalità sbagliata può portare all'esclusione.",
+    "domanda_alla_stazione_appaltante": "Si conferma che le offerte vanno presentate solo telematicamente su TuttoGare, nonostante il punto 23 del bando?"
+   },
+   {
+    "titolo": "Termine di presentazione: 30 giorni o countdown piattaforma",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione: il bando e il disciplinare dicono entrambi 30 giorni, e il disciplinare precisa che vale la data del countdown della piattaforma.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lavori a misura: 172.978,54 € nel computo contro 172.978,19 € nel QE",
+    "esito": "vera_minore",
+    "motivo": "Differenza di 0,35 €, tra computo preliminare e QE. Incide poco sull'offerta.",
+    "perche_conta": "Il QE e il disciplinare usano 172.978,19 €.",
+    "domanda_alla_stazione_appaltante": "Si conferma 172.978,19 € come importo a base di gara?"
+   },
+   {
+    "titolo": "Lavori soggetti a ribasso: 280.028,27 € contro 172.978,19 €",
+    "esito": "vera_rilevante",
+    "motivo": "Lo schema di contratto segnala che l'Elenco elaborati riporta 280.028,27 € contro 172.978,19 € del QE. L'incoerenza non è ancora risolta.",
+    "perche_conta": "Cambia la base d'asta e il prezzo dell'offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la base di gara è 172.978,19 € e che l'Elenco elaborati va corretto?"
+   },
+   {
+    "titolo": "Oneri della sicurezza: 14.001,41 € contro 8.648,91 €",
+    "esito": "vera_rilevante",
+    "motivo": "Stessa incoerenza dell'Elenco elaborati: 14.001,41 € contro 8.648,91 €, che compare in QE, PSC e disciplinare.",
+    "perche_conta": "Gli oneri non sono ribassabili e incidono sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che gli oneri della sicurezza sono 8.648,91 €?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "181.627,10 € = 8.648,91 € + 172.978,19 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Categoria SOA OG1: classifica I contro classifica III",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede OG1 classifica I, la relazione tecnica preliminare classifica III. La relazione cita norme superate, quindi è un documento di scarso peso.",
+    "perche_conta": "Cambia il requisito di qualificazione.",
+    "domanda_alla_stazione_appaltante": "Si conferma OG1 classifica I come qualificazione richiesta?"
+   },
+   {
+    "titolo": "Numero di loculi: 84 contro 128",
+    "esito": "vera_minore",
+    "motivo": "Il PSC preliminare (84 loculi, cimitero di Isernia) è un documento residuo del progetto precedente. Gli atti attuali indicano 128 loculi.",
+    "perche_conta": "Il numero rilevante è 128, nel bando, nel PEF e nel QE.",
+    "domanda_alla_stazione_appaltante": "Si conferma 128 loculi e 90 ossari?"
+   },
+   {
+    "titolo": "Numero di loculi: 128 contro numero non definito (XXX)",
+    "esito": "vera_minore",
+    "motivo": "La relazione generale ha un segnaposto XXX, mentre bando, PEF e schema di contratto indicano 128. Il numero è chiaro altrove.",
+    "perche_conta": "Non cambia l'offerta, ma indica un documento da completare.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione: Isernia contro Sessano del Molise",
+    "esito": "vera_minore",
+    "motivo": "Il riferimento a Isernia è nel PSC preliminare, residuo di un progetto precedente. Tutti gli altri documenti indicano Sessano.",
+    "perche_conta": "Il luogo è chiaro: Sessano del Molise.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di progetto: PFTE contro progetto preliminare",
+    "esito": "vera_minore",
+    "motivo": "È una differenza di denominazione del livello di progettazione tra documenti.",
+    "perche_conta": "Non cambia l'offerta, ma va tenuta presente per la progettazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo: D.Lgs. 50/2016 contro D.Lgs. 36/2023",
+    "esito": "vera_minore",
+    "motivo": "La relazione tecnica cita norme abrogate, mentre gli atti di gara richiamano il D.Lgs. 36/2023, che si applica.",
+    "perche_conta": "Prevale il Codice vigente.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensioni minime loculi a tumulazione frontale",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione indica 2,30 × 0,78 m, il capitolato 2,25 × 0,75 m (minimi). Quindi i valori della relazione rispettano anche il capitolato, ma non è chiaro quale sia il vincolo contrattuale.",
+    "perche_conta": "Cambia le dimensioni dei manufatti e i costi di realizzazione.",
+    "domanda_alla_stazione_appaltante": "Quali sono le dimensioni minime vincolanti per i loculi a tumulazione frontale?"
+   },
+   {
+    "titolo": "Dimensioni dei loculi a tumulazione laterale",
+    "esito": "falsa",
+    "motivo": "Il capitolato indica un ingombro minimo generale e non distingue la tumulazione laterale. Non è una contraddizione dimostrata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipologia loculi: inumazione frontale contro tumulazione frontale",
+    "esito": "vera_minore",
+    "motivo": "'Inumazione frontale' nell'elenco allegati della bozza è un errore terminologico; gli altri atti dicono tumulazione frontale.",
+    "perche_conta": "Non incide sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Area di intervento: 30 m x 20 m contro 44 m x 10 m",
+    "esito": "vera_minore",
+    "motivo": "Dimensioni diverse dell'area (600 mq contro 440 mq) tra relazione e PSC preliminare, che è residuo.",
+    "perche_conta": "Può incidere sul layout; le tavole prevalgono.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pavimentazioni: masselli drenanti contro getto non drenante",
+    "esito": "vera_rilevante",
+    "motivo": "Il documento paesaggistico prescrive camminamenti in masselli drenanti, mentre il computo prevede pavimentazione in calcestruzzo.",
+    "perche_conta": "Cambia lavorazione e costo della sistemazione esterna (25.000 € a corpo).",
+    "domanda_alla_stazione_appaltante": "La sistemazione esterna va eseguita con masselli drenanti o con getto in calcestruzzo?"
+   },
+   {
+    "titolo": "Morfologia del sito: pendenza contro pianeggiante",
+    "esito": "vera_minore",
+    "motivo": "'Leggermente in pendenza' e 'quasi pianeggiante' sono descrizioni compatibili. Un altro documento indica pendenza inferiore al 3%.",
+    "perche_conta": "Impatto limitato su scavi e sbancamenti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata lavori: 24 mesi contro 180 giorni",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare e il PEF indicano 24 mesi per i lavori, il PSC 180 giorni dalla consegna.",
+    "perche_conta": "Cambia il cronoprogramma, le penali e i costi di cantiere.",
+    "domanda_alla_stazione_appaltante": "Il termine di esecuzione dei lavori è 24 mesi o 180 giorni?"
+   },
+   {
+    "titolo": "Durata del conto economico/PEF: 10 anni contro 20 anni",
+    "esito": "vera_minore",
+    "motivo": "Il PEF indica 20 anni ovunque come durata; la frase sui dieci anni è un residuo del testo standard.",
+    "perche_conta": "Il bando e il PEF concordano su 20 anni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata concessione funeraria: 90 anni contro 20 anni",
+    "esito": "falsa",
+    "motivo": "Sono dati diversi: 90 anni è la durata delle concessioni dei loculi agli utenti, 20 anni la durata della concessione di gestione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Decorrenza della concessione",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando fa decorrere i 20 anni dalla sottoscrizione del contratto (di cui 2 per i lavori), lo schema di contratto dal verbale di avvio della gestione, con durata in bianco.",
+    "perche_conta": "Cambia la durata effettiva della gestione e il recupero dell'investimento.",
+    "domanda_alla_stazione_appaltante": "I 20 anni decorrono dalla firma del contratto o dall'avvio della gestione, e comprendono i lavori?"
+   },
+   {
+    "titolo": "Investimento: 247.779,64 € nel testo contro 220.963,03 € nel QE",
+    "esito": "falsa",
+    "motivo": "220.963,03 € è l'investimento al netto di IVA (26.816,61 €), mentre 247.779,64 € è il totale con IVA. Non sono la stessa grandezza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Investimenti iniziali: 1.000 mila € contro 247.779,64 €",
+    "esito": "vera_minore",
+    "motivo": "Nel PEF la cifra di 1.000 mila euro è il fabbisogno finanziario iniziale, incoerente con il resto del piano. Probabile refuso o dato residuo.",
+    "perche_conta": "Non incide sull'offerta, ma segnala un PEF poco affidabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo del prestito: 150.000 € contro 250.000 €",
+    "esito": "vera_minore",
+    "motivo": "Incoerenza interna al PEF del promotore, senza effetto sulle condizioni di gara.",
+    "perche_conta": "Interessa il piano finanziario, non i requisiti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di intervento: nuova costruzione contro ristrutturazione",
+    "esito": "vera_minore",
+    "motivo": "Il PEF parla di ristrutturazione in un passaggio, ma l'oggetto (128 loculi e 90 ossari) è nuova costruzione. Testo standard residuo.",
+    "perche_conta": "Le lavorazioni sono chiare altrove.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "IVA sulle tariffe: 10% contro IVA di legge",
+    "esito": "vera_minore",
+    "motivo": "Il PEF applica il 10%, le condizioni generali dicono IVA a norma di legge. Non sono necessariamente contraddittori.",
+    "perche_conta": "Riguarda le tariffe agli utenti, non i lavori.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spese pubblicazioni e collaudi invertite; somme 02+03 diverse",
+    "esito": "vera_minore",
+    "motivo": "Le due versioni del QE hanno voci invertite e subtotali diversi (39.335,93 € contro 45.835,93 €), ma lo stesso totale di 247.779,64 €. Il totale non cambia.",
+    "perche_conta": "Non incide sul prezzo offerto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sommano voci 02+03: 39.335,93 € contro 45.835,93 €",
+    "esito": "vera_minore",
+    "motivo": "Stesso dato della voce precedente: il totale generale resta uguale.",
+    "perche_conta": "Non cambia l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sede del promotore: Pettoranello contro Forlì del Sannio",
+    "esito": "vera_minore",
+    "motivo": "Due sedi diverse indicate per Toto Costruzioni. Può dipendere da sede legale e operativa.",
+    "perche_conta": "Non incide sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Delibera ANAC: n. 22 contro n. 524",
+    "esito": "vera_rilevante",
+    "motivo": "Bando e disciplinare citano due delibere diverse con la stessa data, per il contributo ANAC, che è condizione di ammissibilità.",
+    "perche_conta": "Un pagamento errato può escludere l'offerta.",
+    "domanda_alla_stazione_appaltante": "Quale delibera ANAC regola il contributo e qual è l'importo dovuto?"
+   },
+   {
+    "titolo": "RUP: geom. Angelo Rotolo contro geom. Tonino Bucci",
+    "esito": "vera_minore",
+    "motivo": "Il bando distingue RUP (Rotolo) e Responsabile del Procedimento (Bucci). Il disciplinare indica Rotolo per entrambi i ruoli.",
+    "perche_conta": "Chi riceve comunicazioni e chiarimenti.",
+    "domanda_alla_stazione_appaltante": "Chi è il RUP e chi il responsabile del procedimento?"
+   },
+   {
+    "titolo": "Numero di decessi nel prossimo decennio: 250 contro 130",
+    "esito": "vera_minore",
+    "motivo": "Differenza nelle stime demografiche tra due relazioni, senza effetto sulla gara.",
+    "perche_conta": "Può incidere sulla sostenibilità del PEF, non sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva: art. 117 contro 10% opere edili",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare calcola la garanzia definitiva sull'importo contrattuale ex art. 117, la bozza di convenzione al 10% delle opere edili. Non è chiaro quale base valga.",
+    "perche_conta": "Cambia l'importo della garanzia da presentare alla stipula.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva va calcolata ai sensi dell'art. 117 sull'importo contrattuale o al 10% delle opere edili?"
+   },
+   {
+    "titolo": "Massimale RC verso terzi: formato incoerente",
+    "esito": "vera_minore",
+    "motivo": "'500.00,00' è un refuso evidente di 500.000,00 €, confermato nel resto della bozza.",
+    "perche_conta": "Il massimale è 500.000 €.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Designazione del collaudatore: Concedente contro Concessionario",
+    "esito": "vera_rilevante",
+    "motivo": "Nell'art. 13 il collaudatore è designato dal Concedente e incaricato dal Concessionario, ma altrove è designato dal Concessionario. Il ruolo cambia.",
+    "perche_conta": "Incide su costi, tempi e indipendenza del collaudo.",
+    "domanda_alla_stazione_appaltante": "Chi designa il collaudatore: il Concedente o il Concessionario?"
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Garanzia provvisoria sul valore dell'appalto",
+    "esito": "scartare",
+    "motivo": "1% di 247.779,64 € = 2.477,80 €, coerente. Il bando parla del valore del contratto, senza discordanza."
+   },
+   {
+    "titolo": "Spese di proposta: 2,5% contro 8.040,68 €",
+    "esito": "tenere",
+    "motivo": "Il 2,5% dell'investimento (220.963,03 € netto) sono circa 5.524 €, mentre il QE riporta 4.540,68 € e il PEF 8.040,68 €, superiore al limite del 2,5% indicato. Da chiarire."
+   },
+   {
+    "titolo": "Spese tecniche del promotore 31.002,04 €",
+    "esito": "scartare",
+    "motivo": "Importo recepito dal PEF, senza discordanza dimostrata nei contesti."
+   },
+   {
+    "titolo": "Quote assunzioni giovani e donne al 30% con testo da compilare",
+    "esito": "tenere",
+    "motivo": "Il disciplinare riporta '[indicare la quota percentuale scelta]', modello non compilato: serve chiarire la quota vincolante."
+   },
+   {
+    "titolo": "Operatori con oltre cinquanta dipendenti",
+    "esito": "scartare",
+    "motivo": "Clausola standard di legge, senza discordanza."
+   },
+   {
+    "titolo": "Data della prima sessione di gara non indicata",
+    "esito": "tenere",
+    "motivo": "Il disciplinare riporta 'giorno … alle ore …' non compilato. Va verificata la data sulla piattaforma."
+   },
+   {
+    "titolo": "Schema di contratto con valori da compilare",
+    "esito": "tenere",
+    "motivo": "Importi, durata concessione, termine lavori, tariffe, polizze e garanzie sono in bianco nello schema: l'impresa non conosce i valori contrattuali definitivi."
+   },
+   {
+    "titolo": "Tariffe da definire in schema di contratto",
+    "esito": "scartare",
+    "motivo": "Si riferisce all'offerta aggiudicataria e al PEF; già coperto dalla voce sullo schema."
+   },
+   {
+    "titolo": "Dati del PEF provvisori",
+    "esito": "scartare",
+    "motivo": "Il PEF dice che i dati sono provvisori in attesa del progetto esecutivo; nota informativa."
+   },
+   {
+    "titolo": "Loculi comuni nel PEF",
+    "esito": "scartare",
+    "motivo": "Nessuna discordanza."
+   },
+   {
+    "titolo": "Lapidi in marmo e dimensioni nel blocco loculi",
+    "esito": "scartare",
+    "motivo": "Dettagli tecnici coerenti, senza contraddizione."
+   },
+   {
+    "titolo": "Dimensioni del lotto 'XX m × XX m' nel contesto territoriale",
+    "esito": "scartare",
+    "motivo": "Segnaposto non compilato in un elaborato descrittivo, irrilevante per l'offerta."
+   },
+   {
+    "titolo": "Importo manodopera da stima dell'11/09/2026",
+    "esito": "scartare",
+    "motivo": "Data plausibile e già passata, nessuna discordanza."
+   },
+   {
+    "titolo": "Cronoprogramma dei lavori",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta solo il titolo dell'elaborato."
+   },
+   {
+    "titolo": "Dati mortalità nelle relazioni",
+    "esito": "scartare",
+    "motivo": "Già coperto dalla contraddizione sui decessi."
+   },
+   {
+    "titolo": "Titolo 'Ipotesi progettuale proposta'",
+    "esito": "scartare",
+    "motivo": "Solo un titolo di paragrafo."
+   },
+   {
+    "titolo": "Indice della bozza di convenzione (art. 21)",
+    "esito": "scartare",
+    "motivo": "Solo un indice."
+   },
+   {
+    "titolo": "Rinvio all'art. 39.1 nella bozza",
+    "esito": "tenere",
+    "motivo": "L'art. 20.2 rimanda all'art. 39.1, ma la bozza ha numerazione fino ad art. 26 o poco più: rimando errato da chiarire."
+   },
+   {
+    "titolo": "Sopralluogo",
+    "esito": "tenere",
+    "motivo": "Non è chiaro se sia obbligatorio; il bando non lo disciplina."
+   },
+   {
+    "titolo": "Polizze e massimali da definire",
+    "esito": "tenere",
+    "motivo": "Polizze e massimali sono da completare prima della stipula, ma l'impresa deve conoscerli per l'offerta."
+   }
+  ],
+  "segnalazioni": [
+   "Importo del bando 7.1 (28.781.306,7 €) evidentemente errato.",
+   "Requisiti di fatturato e servizi affini: cifre pari a un decimo di quanto indicato dalla percentuale (2.477,96 € contro 24.777,96 €; 1.238,98 € contro 12.388,98 €).",
+   "Determina a contrarre CUC n. 79 del 2 novembre 2026: data coerente, ma verificare che il termine di 30 giorni per le offerte non sia già scaduto (oggi è il 3 dicembre 2026).",
+   "Il PEF cita stati patrimoniali 2018-2027 e grafici dal 2021, anni incoerenti con una concessione che parte nel 2026: PEF con dati residui da un modello precedente.",
+   "Il PSC preliminare e la relazione tecnica citano norme abrogate (D.Lgs. 50/2016, DPR 207/2010) e il cimitero di Isernia: documenti residui di un progetto precedente.",
+   "Il disciplinare cita la delibera ANAC n. 22 del 22 dicembre 2025, il bando la n. 524: verificare il contributo dovuto (18 €).",
+   "La relazione tecnica richiama la classifica III con norme superate (DPR 34/2000)."
+  ]
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "cig": "BDDBE40F71",
+ "pubblicata": "2026-11-19",
+ "anac": {
+  "importo": 541360,
+  "scadenza": "2026-12-21"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 541.360,00 € = 541.360,00 € (bando/disciplinare); coincide con il valore ANAC (541.360,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 21/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 21/12/2026 (lunedì) uguale a quella ANAC."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "541.360,00 € = 541.360,00 €"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Base di gara € 541.360,00 (536.000 + 5.360) confermata dal disciplinare. I € 695.980,00 sono il totale dell'intervento con somme a disposizione, non l'importo dei lavori."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 536.000,00 a misura, soggetti a ribasso, confermati da disciplinare e schema."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 37.895,20 confermati dal disciplinare. L'indicazione in offerta dei costi della manodopera a pena di esclusione è confermata dallo schema (art. 108 c. 9). Il 7,00% è nello schema ma non nei contesti riportati."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 5.360,00 confermati. Non soggetti a ribasso e sommati all'importo contrattuale, come da schema."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Contratto a misura confermato da disciplinare e relazione."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica 1400 giorni o esaurimento dell'importo; la relazione indica 4 anni e il cronoprogramma arriva a dicembre 2030. Date non allineate: da chiarire."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3, II classifica, confermata dal disciplinare. Il modello di domanda lascia in bianco le categorie da dichiarare, quindi non c'è contrasto."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Prezzo più basso con esclusione automatica delle offerte anomale, Metodo A punto 2, confermato dal disciplinare."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non obbligatorio, effettuabile su richiesta al RUP."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "21/12/2026 ore 10.00; apertura offerte economiche lo stesso giorno alle ore 10.30. Date future rispetto a oggi (3/12/2026)."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "14/12/2026 ore 13.00, tramite piattaforma. Data futura."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria non richiesta; cauzione definitiva 5%; polizza da consegnare 10 giorni prima dell'avvio di ogni contratto applicativo. L'importo minimo RC di € 500.000 non è visibile nei contesti forniti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Ancona, sede in Strada di Passo Varano 19; procedura gestita dalla SUA Area Appalti e Contratti."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Arbitrato escluso; competente il giudice del luogo di stipula; accordo bonario ex art. 210."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "OG3 subappaltabile fino al 49,99%; cascata vietata; computo metrico richiesto. Il termine di 30 giorni per l'autorizzazione non compare nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo totale dell'appalto",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato: € 541.360,00 è l'importo dei lavori a base di gara; € 695.980,00 è il totale dell'intervento con somme a disposizione (QE).",
+    "perche_conta": "Per l'offerta vale solo la base di gara di € 541.360,00.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'accordo quadro",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare fissa 1400 giorni dalla stipula (circa 3,8 anni) o l'esaurimento dell'importo; la relazione parla di 4 anni. Il cronoprogramma prevede contratto a febbraio 2027 e ultimo contratto fino a dicembre 2030. Le durate non coincidono.",
+    "perche_conta": "Incide sull'impegno dell'impresa, sulla revisione prezzi, sulle garanzie e sulla pianificazione delle risorse.",
+    "domanda_alla_stazione_appaltante": "Qual è la durata contrattuale vincolante dell'accordo quadro: 1400 giorni dalla stipula o 4 anni? Il cronoprogramma fino a dicembre 2030 è indicativo?"
+   },
+   {
+    "titolo": "Durata: schema di accordo quadro e quadro economico",
+    "esito": "falsa",
+    "motivo": "Le annualità 2026-2029 del QE sono la ripartizione della spesa, non la durata contrattuale. Il riscontro sulla durata è già nella contraddizione precedente.",
+    "perche_conta": "Duplicato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore degli strati del misto granulare di fondazione",
+    "esito": "vera_rilevante",
+    "motivo": "Lo stesso capitolato dà uno spessore massimo di 20 cm per strato nella descrizione e 30 cm nelle modalità operative per la stesa del materiale.",
+    "perche_conta": "Cambia le modalità di esecuzione, i costi e i criteri di accettazione della lavorazione.",
+    "domanda_alla_stazione_appaltante": "Per la fondazione in misto granulare, lo spessore massimo finito per strato è 20 cm o 30 cm?"
+   },
+   {
+    "titolo": "Tolleranza di sagoma della pavimentazione",
+    "esito": "vera_minore",
+    "motivo": "La tolleranza generale vale salvo diversa disposizione degli articoli successivi; quella di 1 cm si riferisce alla fondazione. Relazione di norma/specifica, non vera contraddizione. Il valore 0,3 mm appare però molto rigido.",
+    "perche_conta": "Impatto limitato: per la fondazione prevale la disposizione specifica.",
+    "domanda_alla_stazione_appaltante": "La tolleranza di 0,3 mm su regolo da 4 m è da intendersi corretta, o è un refuso (es. 0,3 cm)?"
+   },
+   {
+    "titolo": "Resistenza caratteristica delle canalette prefabbricate",
+    "esito": "vera_minore",
+    "motivo": "Regola generale (Rck ≥ 300) e disposizione specifica per le canalette (≥ 250). La norma specifica prevale; resta una discrepanza sulla fornitura.",
+    "perche_conta": "Piccola differenza di costo della fornitura.",
+    "domanda_alla_stazione_appaltante": "Per le canalette prefabbricate vale Rck ≥ 250 o Rck ≥ 300?"
+   },
+   {
+    "titolo": "Diametro del filo dei gabbioni",
+    "esito": "falsa",
+    "motivo": "Sono prodotti diversi: terre rinforzate con rete e gabbioni (filo 2,7/3,7 mm) e gabbioni a scatola per gabbionate (filo 3,0 mm).",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Limite di velocità di vibrazione per scavi con esplosivo",
+    "esito": "vera_minore",
+    "motivo": "50 mm/s e 50 m/s sono unità diverse; 50 m/s è un evidente refuso.",
+    "perche_conta": "Il limite effettivo è 50 mm/s; effetto trascurabile sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Confermate che il limite di vibrazione per lo scavo in roccia senza mine è 50 mm/s?"
+   },
+   {
+    "titolo": "Rck del calcestruzzo per strutture stradali",
+    "esito": "falsa",
+    "motivo": "Sono due schede per due condizioni diverse (clima temperato Rck 40; clima rigido con sali disgelanti Rck 35 con aria inglobata); non sono lo stesso dato.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rapporto a/c, classe di resistenza e dosaggio minimo di cemento",
+    "esito": "falsa",
+    "motivo": "Anche qui si tratta di schede diverse per clima temperato e clima rigido; i valori sono coerenti con le rispettive classi di esposizione.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Prezzario di riferimento per nuovi prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "Lo stesso articolo cita il prezzario Regione Marche 2024 e poi l'edizione 2026 tra i prezzari ufficiali.",
+    "perche_conta": "Determina i prezzi dei nuovi prezzi in caso di varianti, con effetto economico sul contratto.",
+    "domanda_alla_stazione_appaltante": "Per la determinazione dei nuovi prezzi si applica il prezzario Regione Marche 2024 o 2026?"
+   },
+   {
+    "titolo": "Descrizione della categoria prevalente OG3",
+    "esito": "falsa",
+    "motivo": "Sono due diciture della stessa categoria OG3 (declaratoria completa vs. denominazione abbreviata); la categoria è la stessa.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione del settore committente",
+    "esito": "vera_minore",
+    "motivo": "Differenza di denominazione interna dello stesso Settore III (Viabilità).",
+    "perche_conta": "Non cambia nulla per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Qualifica del RUP",
+    "esito": "falsa",
+    "motivo": "I contesti mostrano per entrambi i documenti 'Ing. Monica Ulissi'; la discordanza 'Dott.' non è confermata.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Terminologia dei contratti applicativi",
+    "esito": "vera_minore",
+    "motivo": "Refuso terminologico ('Contratto Attuativo' vs 'Applicativo') nello schema, senza effetti sostanziali.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Subappalto: limite 49,99% e divieto di prevalente esecuzione",
+    "esito": "falsa",
+    "motivo": "Le due previsioni sono coerenti: divieto di prevalente esecuzione equivale al limite del 49,99%.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Numero di pagine del capitolato",
+    "esito": "scartare",
+    "motivo": "Dato non rilevante."
+   },
+   {
+    "titolo": "Cronoprogramma e finanziamento",
+    "esito": "tenere",
+    "motivo": "Il cronoprogramma prevede esecuzione fino a dicembre 2030, oltre il quadriennio 2026-2029 e oltre i 1400 giorni; da collegare alla durata."
+   },
+   {
+    "titolo": "Anticipazione del 20%",
+    "esito": "scartare",
+    "motivo": "Disciplinare e schema sono coerenti."
+   },
+   {
+    "titolo": "Modello domanda: classifiche SOA da compilare",
+    "esito": "scartare",
+    "motivo": "Campo da compilare dal concorrente, coerente con il disciplinare."
+   },
+   {
+    "titolo": "Soglia revisione prezzi del 3%",
+    "esito": "scartare",
+    "motivo": "Disciplinare e schema sono coerenti; nessuna contraddizione."
+   },
+   {
+    "titolo": "Esclusione automatica e soccorso istruttorio",
+    "esito": "scartare",
+    "motivo": "Temi diversi, non in conflitto."
+   },
+   {
+    "titolo": "Riferimenti a norme e prezzario BUR Umbria 2006 per la manodopera",
+    "esito": "tenere",
+    "motivo": "Riferimento a un prezzario dell'Umbria del 2006 per una gara marchigiana, probabile refuso residuo di altro progetto; non incide sul valore della manodopera ma va segnalato."
+   },
+   {
+    "titolo": "Campi lasciati in bianco nel capitolato (valori geotessile, spessore rinfianco)",
+    "esito": "tenere",
+    "motivo": "Valori da definire in fase progettuale o dalla DL; incompleti nel capitolato e potenzialmente rilevanti per prezzi e prestazioni."
+   },
+   {
+    "titolo": "Offerta basata sull'elenco prezzi e variazione dei km tra reparti",
+    "esito": "scartare",
+    "motivo": "Clausola ordinaria dell'accordo quadro."
+   },
+   {
+    "titolo": "Consorzi e avvalimento",
+    "esito": "scartare",
+    "motivo": "Informazioni normative generali, non discordanti."
+   }
+  ],
+  "segnalazioni": [
+   "Il capitolato e l'elenco prezzi riportano 'Data Red.: OTT 26 25' e firma datata 04.11.2026: la data di redazione è incoerente.",
+   "Il QE riportato nella determina mostra un 'TOTALE INTERVENTO 173.995,00', diverso da € 695.980,00: probabile estratto di un singolo anno o di una sezione, da verificare.",
+   "Il cronoprogramma prevede contratto a febbraio 2027 e conclusione a dicembre 2030, oltre i 1400 giorni dalla stipula.",
+   "Riferimento a un prezzario del BUR Umbria 2006 nello schema, incongruo con una gara marchigiana.",
+   "Il disciplinare cita la delibera ANAC n. 524 del 22/12/2025 e la delibera n. 183/2026: verificare che i riferimenti siano corretti."
+  ]
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "cig": "BDE81F501D",
+ "pubblicata": "2026-11-23",
+ "anac": {
+  "importo": 158747,
+  "scadenza": "2026-12-14"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 158.746,85 € = 158.746,85 € (bando/disciplinare); coincide con il valore ANAC (158.747,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: ar.06.computo.metrico.signed.pdf 210.000,00 €"
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Base di calcolo della garanzia provvisoria (disciplinare): 158.746,85 € = 76.066,06 € + 17.317,59 € + 65.363,20 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo dei lavori: 158.746,85 € = 65.363,20 € + 17.317,59 € + 76.066,06 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 15/12/2026, la pagina della gara oggi 14/12/2026 (18:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 14/12/2026 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "da verificare",
+   "testo": "Nei documenti compaiono sia OEPV (6) sia minor prezzo (1)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "158.746,85 € = 158.746,85 €",
+  "scadenza_offerte": "14/12/2026 ore 18:00 (pagina della gara, rettifiche comprese)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Il totale progetto di 210.000,00 € e i lavori di 158.746,85 € sono confermati dai contesti. Il quadro economico è coerente con l'IVA al 10% di 15.874,69 €. Il refuso '210.00,00' nel disciplinare è segnalato a parte."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "La base di 76.066,06 € è confermata da disciplinare, relazione, capitolato, schema e determina dell'Unione. Torna anche il calcolo 158.746,85 − 17.317,59 − 65.363,20 = 76.066,06. Il valore 76.066,66 della determina del Comune è un refuso. Il 76.066,06 € è il solo importo su cui si offre il ribasso."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "65.363,20 € è confermato in più documenti. Dai contesti non si verifica l'obbligo di indicarlo in offerta a pena di esclusione: il capitolato lo cita solo come componente dell'importo, quindi va controllato sulla modulistica."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "17.317,59 € (4.297,12 + 13.020,47) è confermato. Il 4.254,51 € del documento di stima costi sicurezza non è lo stesso dato (vedi contraddizioni)."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura con offerta a unico ribasso, confermato da capitolato e computo (a corpo 0,00 €). L'annotazione sul cancello a corpo da 3.959,44 € è coerente con l'elenco prezzi, ma il computo riporta comunque a corpo 0,00 €."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "260 giorni naturali e consecutivi, confermato ovunque. Il punto di decorrenza varia tra i documenti (inizio lavori / consegna lavori)."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OG1 classifica I è confermata dal disciplinare. Le cifre OG1 152.943,75 € e OG10 5.803,10 € derivano dal capitolato, ma la loro somma (158.746,85 €) include solo i lavori e non gli oneri. Nel capitolato non è chiaro se OG10 sia scorporabile obbligatoria o solo subappaltabile. Servono verifica sul bando e sui requisiti per OG10."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV con 80 punti tecnici e 20 economici, art. 108, confermata dal disciplinare. La determina CUC riporta il minor prezzo, ma prevale il disciplinare (vedi contraddizioni)."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio, con richiesta entro le ore 12:00 del 07/12/2026. La scadenza è imminente (4 giorni). I dettagli su deleghe e RTI non sono verificati dai contesti."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "14/12/2026 ore 18:00, prima seduta 15/12/2026 ore 10:30, confermate dal disciplinare e dalla determina dell'Unione. Il passaggio sull'esempio delle 12:00:01 non è confermato dai contesti."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti entro le ore 12:00 del 07/12/2026, confermato. L'indicazione delle risposte 'almeno quattro giorni prima' non è verificata dal contesto."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica il 2% su 158.746,85 €, cioè 3.175,00 €. Il capitolato indica l'1%: discordanza non risolta. Il 5% per la garanzia definitiva è confermato. La validità di 180 giorni non è verificata dai contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Toro come amministrazione aggiudicatrice, con gara espletata dalla CUC dell'Unione dei Comuni del Tappino, confermato. RUP: ing. Salvatore Manocchio."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Molise per la gara, Foro di Campobasso per il contratto (disciplinare). Lo schema rinvia all'Autorità giudiziaria competente, senza un foro."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Obbligo di indicare le parti da subappaltare in offerta e divieto di subappalto integrale o prevalente della categoria prevalente, confermati. Il 20% a PMI è confermato dal disciplinare. Gli altri dettagli (autorizzazione, responsabilità in solido) non sono verificati dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Criterio di aggiudicazione",
+    "esito": "vera_rilevante",
+    "motivo": "La determina CUC n. 127 richiama il minor prezzo per approvare il disciplinare, mentre il disciplinare e la determina del Comune adottano l'OEPV ex art. 108 (80 tecnica + 20 economica). Il disciplinare è l'atto di gara e prevale probabilmente, ma la discordanza nell'atto di indizione è sostanziale.",
+    "perche_conta": "Cambia la strategia di offerta: serve un'offerta tecnica migliorativa oppure basta il solo ribasso. Una gara indetta con il criterio sbagliato può essere contestata.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il criterio di aggiudicazione è l'OEPV ex art. 108, come nel disciplinare, e che il riferimento al minor prezzo nella determina CUC n. 127 è un refuso?"
+   },
+   {
+    "titolo": "Base di calcolo della garanzia provvisoria (disciplinare)",
+    "esito": "vera_rilevante",
+    "motivo": "Il quadro economico indica 76.066,06 € come base di gara (soggetta a ribasso), mentre la garanzia è calcolata sul 2% di 158.746,85 € (importo lavori complessivo). Sono due grandezze diverse, ma il disciplinare chiama 'importo a base di gara' sia l'una sia l'altra, e questo crea incertezza sulla cifra da garantire.",
+    "perche_conta": "La garanzia provvisoria è a pena di esclusione: una polizza di importo errato (3.175,00 € contro circa 1.521 €) può causare esclusione o un costo inutile.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria va calcolata sull'importo complessivo dei lavori (158.746,85 €, quindi 3.175,00 €) oppure sull'importo a base di gara soggetto a ribasso (76.066,06 €)?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "158.746,85 € = 76.066,06 € + 17.317,59 € + 65.363,20 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Garanzia provvisoria: percentuale (disciplinare 2% vs capitolato 1%)",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede il 2% (3.175,00 €), il capitolato l'1% del valore complessivo dell'appalto. Le due misure non coincidono.",
+    "perche_conta": "Incide sull'importo della polizza richiesta a pena di esclusione. In generale prevale il disciplinare, ma serve conferma.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la garanzia provvisoria è pari al 2% (3.175,00 €) come indicato nel disciplinare, e che l'1% del capitolato non si applica?"
+   },
+   {
+    "titolo": "Committente",
+    "esito": "falsa",
+    "motivo": "Il progetto indica come committente l'Amministrazione comunale di Toro, in linea con il disciplinare (amministrazione aggiudicatrice: Comune di Toro). L'Unione è la CUC che espleta la gara; il richiamo alla riservatezza dei dati non riguarda il committente.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Arrotondamento dei punteggi",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare descrive due modalità di arrotondamento: alla terza cifra decimale (per eccesso se la quarta è ≥5) e 'all'unità superiore' se la quarta cifra è ≥5. La seconda formulazione è letteralmente impropria, ma di fatto indica lo stesso criterio (tre decimali, quarta cifra ≥5 arrotonda per eccesso).",
+    "perche_conta": "Effetto trascurabile sui punteggi, ma può dare luogo a contestazioni su gare equilibrate.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'arrotondamento avviene alla terza cifra decimale, per eccesso se la quarta cifra è ≥5?"
+   },
+   {
+    "titolo": "Conformità ai CAM",
+    "esito": "vera_minore",
+    "motivo": "La relazione integrata del progettista segnala il contrasto del progetto (180 mq) con il principio CAM di efficienza del suolo, imposto dalla Soprintendenza. La relazione sulle migliorie, di fonte offerente (modello di esempio), dichiara la piena rispondenza ai CAM. Non sono lo stesso oggetto: l'una riguarda il progetto base, l'altra le migliorie.",
+    "perche_conta": "Non modifica prezzo o requisiti; chi offre migliorie deve però dichiarare i CAM per le proprie proposte.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Posizione dei manufatti rispetto alla zona H",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione sulla fascia cimiteriale colloca i manufatti a 63,27 m dal perimetro della zona H, mentre la relazione integrata li colloca 'all'interno della Zona H (rispetto cimiteriale)', e un altro passaggio dice che gli spazi appartengono alla zona H. Sono posizioni incompatibili.",
+    "perche_conta": "Se i manufatti ricadono nella fascia di rispetto servono deroghe e autorizzazioni: rischio di sospensioni, varianti o blocco dei lavori.",
+    "domanda_alla_stazione_appaltante": "I nuovi manufatti ricadono all'interno della zona H di rispetto cimiteriale o a 63,27 m dal suo perimetro? Sono disponibili le autorizzazioni (anche in deroga) necessarie?"
+   },
+   {
+    "titolo": "Superficie della bitumazione del parcheggio",
+    "esito": "vera_minore",
+    "motivo": "I 415 mq indicano l'area di scavo e sottofondo, mentre 350 mq di tappeto d'usura e 65 mq di masselli drenanti (totale 415 mq) sono parti dell'area. Non è un'incoerenza vera: 350 + 65 = 415.",
+    "perche_conta": "Riguarda le migliorie proposte dall'offerente, non l'importo di gara.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dei lavori",
+    "esito": "vera_minore",
+    "motivo": "Il PSC riporta un importo presunto di 158.046,09 € rispetto ai 158.746,85 € del progetto (differenza 700,76 €). Sembra un dato non aggiornato del PSC, che non ha effetto sull'importo di gara.",
+    "perche_conta": "Non cambia l'offerta, che si basa sul computo di 158.746,85 €.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "158.746,85 € = 65.363,20 € + 17.317,59 € + 76.066,06 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Base d'asta 76.066,66 vs 76.066,06",
+    "esito": "vera_rilevante",
+    "motivo": "La determina del Comune riporta 76.066,66 €, mentre la determina dell'Unione e tutti gli altri documenti riportano 76.066,06 €, coerente con il calcolo. Si tratta di un refuso nella determina del Comune.",
+    "perche_conta": "La base d'asta è il valore su cui si calcola il ribasso: una differenza di 0,60 € è piccola, ma riguarda l'importo di gara.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la base d'asta soggetta a ribasso è 76.066,06 € e che 76.066,66 € nella determina del Comune è un errore materiale?"
+   },
+   {
+    "titolo": "Base d'asta vs valore contrattuale (schema)",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato: la base d'asta (76.066,06 €) è la quota soggetta a ribasso, mentre il valore del contratto (158.746,85 €) è l'importo complessivo dei lavori comprensivo di sicurezza e manodopera, oltre IVA.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costi della sicurezza 17.317,59 vs 4.297,12",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato: 4.297,12 € è solo la voce 'oneri speciali' (M:011), mentre 17.317,59 € comprende anche gli oneri diretti (13.020,47 €). Lo schema lo mostra espressamente (4.297,12 + 171,94 ecc., totale 17.317,59).",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costi della sicurezza: 4.254,51 vs 17.317,59",
+    "esito": "vera_minore",
+    "motivo": "Il documento di stima costi sicurezza (cronoprogramma) riporta un totale di 4.254,51 €, mentre gli oneri complessivi sono 17.317,59 € (oneri speciali 4.297,12 + diretti 13.020,47). 4.254,51 € è vicino ai soli oneri speciali (4.297,12 €, differenza 42,61 €), quindi non coincide neanche con quella voce. Il documento è datato 18/04/2025.",
+    "perche_conta": "L'importo di gara non cambia; l'impresa deve comunque stimare i propri oneri aziendali.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spese tecniche",
+    "esito": "falsa",
+    "motivo": "Sono voci diverse: 22.838,40 € è la quota del computo per prestazioni del personale dipendente (incentivo), 21.816,84 € sono le spese tecniche (esterne) nel quadro economico, 27.681,21 € sono il totale con cassa e IVA. Non riguardano l'offerta dell'impresa.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale spese tecniche nella delibera",
+    "esito": "falsa",
+    "motivo": "Il totale di 27.681,21 € è coerente: 21.816,84 + 872,67 + 4.991,69 = 27.681,20 € (differenza di 1 centesimo, arrotondamento). Non è una discordanza.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Recinzione provvisoria di cantiere: prezzo unitario",
+    "esito": "vera_minore",
+    "motivo": "Il prezzo unitario della recinzione provvisoria è 1,26 € nella stima manodopera e 1,23 € nei costi sicurezza (differenza di 3 centesimi al metro, circa 4,50 € su 150 m). È un dettaglio dei documenti di sicurezza.",
+    "perche_conta": "Impatto trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di ossari",
+    "esito": "vera_rilevante",
+    "motivo": "Il progetto e il capitolato indicano 72 ossari prefabbricati doppi, il computo ne quantifica 36 (doppi: 36 × 2 = 72 posti, quindi potrebbe essere coerente), mentre la relazione paesaggistica parla di due ossari da 24 ossarini (48) e tre edicole. Le quantità non sono univoche.",
+    "perche_conta": "Cambia le quantità e i prezzi: se il computo ha 36 elementi doppi il conteggio può tornare, ma la relazione paesaggistica, di altra versione, è incoerente. Serve chiarire cosa si deve realizzare.",
+    "domanda_alla_stazione_appaltante": "Gli ossari da realizzare sono 36 elementi doppi (72 posti) come nel computo? La relazione paesaggistica (48 ossarini, tre edicole) è superata?"
+   },
+   {
+    "titolo": "Dimensioni dei loculi",
+    "esito": "vera_rilevante",
+    "motivo": "Le dimensioni dei loculi differiscono tra i documenti (225×70×100, 75×70×230 a fornetto, 225×78×70 interni). La relazione paesaggistica descrive una soluzione precedente (tre edicole), mentre il progetto prevede 5 blocchi bifronte.",
+    "perche_conta": "Le dimensioni influiscono su materiali, casseforme e prezzi; occorre sapere quale progetto vale.",
+    "domanda_alla_stazione_appaltante": "Quali sono le dimensioni di riferimento dei loculi? La relazione paesaggistica (tipo a fornetto) è superata dal progetto con 5 blocchi bifronte?"
+   },
+   {
+    "titolo": "Superficie dell'intervento",
+    "esito": "falsa",
+    "motivo": "Non sono dati contraddittori: 95 mq è la soluzione originaria e 180 mq quella revisionata; la relazione paesaggistica riferisce circa 110 mq a un ampliamento di una versione precedente. Sono versioni successive.",
+    "perche_conta": "Nessun impatto: vale la superficie revisionata di 180 mq.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di fondazione",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione paesaggistica indica prima una fondazione diretta su platea e poi 'fondazioni indirette su pali'. La differenza è sostanziale e non spiegata. Le relazioni di calcolo parlano di fondazioni superficiali.",
+    "perche_conta": "I pali comportano costi, tempi e attrezzature molto diversi dalla platea: rischio di maggiori oneri non previsti nel computo.",
+    "domanda_alla_stazione_appaltante": "La fondazione prevista è diretta su platea (come da relazione di calcolo) o indiretta su pali? Il computo comprende eventuali pali?"
+   },
+   {
+    "titolo": "Accelerazione ag/g zona sismica II",
+    "esito": "falsa",
+    "motivo": "I due valori non sono lo stesso dato: 0,225 è il valore convenzionale di ag/g della zona sismica II, mentre 0,2148 è il valore calcolato sito-specifico per lo SLV con Tr 475 anni.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Comune di riferimento della relazione geologica",
+    "esito": "vera_rilevante",
+    "motivo": "L'intestazione della relazione geologica riporta Comune di Pizzone, progetto Agricamping del 2019, ma il testo parla di Toro e di indagini del gennaio 2022. Il documento è chiaramente riciclato da un altro progetto.",
+    "perche_conta": "La relazione geologica è la base della progettazione delle fondazioni e dei rischi di cantiere; se non riferita al sito, il rischio di imprevisti ricade sull'impresa.",
+    "domanda_alla_stazione_appaltante": "La relazione geologica allegata è effettivamente riferita al sito di Toro? Esiste una versione corretta con le indagini sul sito?"
+   },
+   {
+    "titolo": "Numero di prove MASW",
+    "esito": "vera_minore",
+    "motivo": "La relazione geologica cita 9 MASW in un punto e tre prove in un altro. È un'incoerenza interna del documento.",
+    "perche_conta": "Non cambia l'offerta in sé, ma conferma la scarsa affidabilità del documento.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore degli strati calcareo-marnosi",
+    "esito": "falsa",
+    "motivo": "I due passaggi si riferiscono a unità diverse: la prima frase descrive un membro e la seconda un altro (probabilmente il membro calcareo-marnoso), con spessori diversi. Non è la stessa grandezza.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore massimo del pacco stratigrafico",
+    "esito": "falsa",
+    "motivo": "Come sopra: riguardano membri geologici diversi descritti in successione, non lo stesso dato.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto della relazione CAM",
+    "esito": "vera_minore",
+    "motivo": "La relazione CAM generale parla di 'servizio di progettazione', mentre quella integrativa riguarda i lavori. È un modello di relazione riutilizzato, senza effetto sull'esecuzione.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riciclato nei riempimenti betonabili",
+    "esito": "vera_rilevante",
+    "motivo": "Il testo dei CAM richiede almeno il 70% di materiale riciclato nei riempimenti betonabili, mentre la relazione del progetto dichiara il 50%. La relazione è una dichiarazione che l'impresa deve rispettare.",
+    "perche_conta": "Incide sulla scelta dei materiali e sulla dichiarazione di conformità ai CAM che l'impresa deve rilasciare.",
+    "domanda_alla_stazione_appaltante": "Per i riempimenti betonabili si applica il 70% (CAM) o il 50% (relazione di progetto)?"
+   },
+   {
+    "titolo": "Revisione prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare prevede la revisione all'80% della variazione oltre il 5%, il capitolato (e lo schema) al 90% della variazione eccedente il 3%. Le soglie e le percentuali differiscono.",
+    "perche_conta": "Cambia il rischio di aumento dei prezzi dei materiali a carico dell'impresa, con una durata di 260 giorni.",
+    "domanda_alla_stazione_appaltante": "Per la revisione prezzi valgono le condizioni del disciplinare (soglia 5%, 80%) o quelle del capitolato (soglia 3%, 90%)?"
+   },
+   {
+    "titolo": "Riduzioni della garanzia e cumulabilità",
+    "esito": "vera_minore",
+    "motivo": "Le regole di cumulo delle riduzioni tra capitolato e modulo di domanda non sono perfettamente coerenti, ma si applicano le riduzioni di legge (art. 106 c. 8) e il modulo si limita a elencarle.",
+    "perche_conta": "Incide sull'importo della polizza solo per chi ha più certificazioni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Decorrenza del termine di esecuzione",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare fa decorrere i 260 giorni dal 'verbale di inizio lavori', capitolato e schema dal 'verbale di consegna lavori'. Nella prassi coincidono, ma la formulazione differisce.",
+    "perche_conta": "Può incidere sul calcolo di eventuali penali in caso di sospensioni o ritardi tra consegna e inizio.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Penale per ritardo",
+    "esito": "vera_rilevante",
+    "motivo": "Lo schema fissa la penale a 79,02 € al giorno (0,05% dell'importo lavori), ma lo stesso schema prevede un range di 0,5‰–1,5‰ (cioè 0,05%–0,15%). 0,05% corrisponde in realtà a 0,5‰, quindi è al minimo del range: la discordanza è solo apparente. Resta la differenza di calcolo: 0,5‰ di 158.746,85 € = 79,37 €, non 79,02 €.",
+    "perche_conta": "La penale incide sul rischio economico in caso di ritardo; il cronoprogramma stimato è già stretto.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la penale è di 79,02 € al giorno (0,5‰) e su quale importo di riferimento è calcolata?"
+   },
+   {
+    "titolo": "Durata della tinteggiatura esterna",
+    "esito": "vera_minore",
+    "motivo": "Il cronoprogramma indica 14 giorni, la tabella Gantt 10 giorni. Sono due elaborati dello stesso cronoprogramma con durate diverse per una singola lavorazione.",
+    "perche_conta": "Non cambia la durata complessiva contrattuale (260 giorni).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dello smobilizzo cantiere",
+    "esito": "vera_minore",
+    "motivo": "Il cronoprogramma indica 4 giorni, la tabella Gantt 8 giorni (la relazione ne indica 5). Dettaglio di cronoprogramma.",
+    "perche_conta": "Non cambia la durata contrattuale.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dati di vento di riferimento",
+    "esito": "falsa",
+    "motivo": "Il contesto della relazione sul muro lato ossari non è stato ritrovato, quindi la discordanza non è verificabile.",
+    "perche_conta": "Non confermabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fattore di comportamento q allo SLV",
+    "esito": "falsa",
+    "motivo": "Non è una discordanza: q = qo·kR = 2,1 × 0,8 = 1,68, valore effettivamente usato per le direzioni orizzontali. Il valore 1,50 si riferisce al sisma verticale (qZ).",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fasi minime dei motori delle macchine operatrici",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato riporta due date diverse per la fase III A (gennaio 2022 e gennaio 2024), ma entrambe sono già passate e indicano poi la fase IV da gennaio 2026 e la V dal 2028 o 2026. A oggi (dicembre 2026) vale almeno la fase IV: i riferimenti sono datati.",
+    "perche_conta": "Il mezzo d'opera deve rispettare almeno la fase IV; effetto limitato per l'impresa.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nella domanda e nei modelli",
+    "esito": "vera_minore",
+    "motivo": "L'intestazione della domanda indica correttamente l'Unione (CUC) e il Comune di Toro. Il riferimento all''amministrazione capitolina' è un residuo di un modello di altra stazione appaltante.",
+    "perche_conta": "Errore formale del modulo, senza effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Rettifiche e comunicazioni di portale",
+    "esito": "tenere",
+    "motivo": "Non risulta alcuna pagina della gara sul portale: occorre verificare prima di offrire che non ci siano rettifiche, chiarimenti o proroghe, soprattutto con le scadenze vicine."
+   },
+   {
+    "titolo": "CIG e CUP",
+    "esito": "scartare",
+    "motivo": "Il CIG non compare nei documenti per scelta della stazione appaltante, e il CUP è coerente. Si segnala solo la differenza di scrittura del CUP ('E55123…' contro 'E55I23…'), da verificare."
+   },
+   {
+    "titolo": "Refuso nell'importo del disciplinare",
+    "esito": "tenere",
+    "motivo": "Il refuso '210.00,00 €' è confermato dal contesto, per 210.000,00 €."
+   },
+   {
+    "titolo": "Decorrenza e cronoprogramma",
+    "esito": "tenere",
+    "motivo": "Le durate elencate sommano 15+16+30+40+20+20+54+60+5 = 260 giorni, quindi tornano. L'impianto elettrico ha invece 20 giorni indicati: la voce è completa. Il rilievo non è fondato, ma il cronoprogramma resta da verificare rispetto alle durate Gantt."
+   },
+   {
+    "titolo": "Area planare delle migliorie",
+    "esito": "scartare",
+    "motivo": "Le migliorie sono proposte dell'offerente e i 415 mq sono coerenti nel computo (350+65). Non è una criticità del bando."
+   },
+   {
+    "titolo": "Costi della manodopera da indicare in offerta",
+    "esito": "tenere",
+    "motivo": "Il contesto non conferma l'obbligo di indicazione a pena di esclusione: verificare sulla modulistica di offerta."
+   },
+   {
+    "titolo": "Peso del cancello anomalo",
+    "esito": "tenere",
+    "motivo": "Il peso di circa 200.210 kg è impossibile per un cancello da 2,50×2,70 m (probabile refuso, forse 210 kg): da chiarire per la fornitura a corpo da 3.959,44 €."
+   },
+   {
+    "titolo": "Lapide marmorea di spessore anomalo",
+    "esito": "scartare",
+    "motivo": "Refuso evidente del piano di manutenzione (2,00 m al posto di 2 cm), senza effetto sull'offerta."
+   },
+   {
+    "titolo": "Data del piano di manutenzione",
+    "esito": "scartare",
+    "motivo": "Il contesto riportato non mostra la data, e la differenza tra datazione e firma è irrilevante."
+   },
+   {
+    "titolo": "Potenza impianto elettrico",
+    "esito": "scartare",
+    "motivo": "I campi sono compilati: 152 punti luce × 0,5 W = 76 W, trasformatore 160 VA. Il rilievo non è confermato."
+   },
+   {
+    "titolo": "Relazione geologica riferita ad altro progetto",
+    "esito": "tenere",
+    "motivo": "Confermato: intestazione Agricamping/Pizzone 2019 con indagini del 2022. Va verificata la validità per il sito di Toro."
+   },
+   {
+    "titolo": "Carico limite delle fondazioni",
+    "esito": "tenere",
+    "motivo": "La relazione di calcolo rimanda alla relazione geotecnica; esiste una relazione geotecnica (st.07.0) tra i documenti, quindi la verifica è da completare sui suoi contenuti."
+   },
+   {
+    "titolo": "Foro del contratto nello schema",
+    "esito": "scartare",
+    "motivo": "Lo schema indica l'Autorità giudiziaria competente per territorio e materia, senza contraddire il Foro di Campobasso del disciplinare."
+   },
+   {
+    "titolo": "Anticipazione non quantificata nello schema",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra che lo schema prevede il 20% dell'anticipazione: il rilievo non è fondato."
+   },
+   {
+    "titolo": "Campi da compilare nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Gli spazi in bianco sono normali in uno schema di contratto e verranno compilati alla stipula."
+   },
+   {
+    "titolo": "Approvazione del progetto e finanziamento da completare",
+    "esito": "scartare",
+    "motivo": "Spazi vuoti ordinari dello schema di contratto."
+   },
+   {
+    "titolo": "RUP e rappresentanza dell'amministrazione",
+    "esito": "scartare",
+    "motivo": "Il RUP (Manocchio) e il dirigente che sottoscrive il contratto (ing. Quercio) possono essere persone diverse: non c'è contraddizione."
+   },
+   {
+    "titolo": "DGUE incompleto",
+    "esito": "scartare",
+    "motivo": "Il DGUE è un modulo da compilare a cura dell'impresa: i campi vuoti sono normali."
+   },
+   {
+    "titolo": "Verbale di sopralluogo: data non indicata",
+    "esito": "scartare",
+    "motivo": "Lo schema richiama un verbale generico, da compilare dopo il sopralluogo."
+   },
+   {
+    "titolo": "Direzione lavori come CSE",
+    "esito": "scartare",
+    "motivo": "Clausola generica del capitolato per importi superiori a 1 milione, non applicabile: il PSC è redatto da un coordinatore separato."
+   },
+   {
+    "titolo": "Vento e pannello cieco",
+    "esito": "scartare",
+    "motivo": "La relazione già considera il pannello cieco e ricalcola l'azione del vento; non emerge un'anomalia di per sé."
+   },
+   {
+    "titolo": "Garanzia dei lavori su sospensioni e tempi del cronoprogramma",
+    "esito": "tenere",
+    "motivo": "Il cronoprogramma tiene conto dell'andamento stagionale medio e richiede all'impresa di ricollocare le attività: utile da considerare nell'offerta sulla durata."
+   }
+  ],
+  "segnalazioni": [
+   "Il sopralluogo è obbligatorio a pena di esclusione e la richiesta va inviata entro le 12:00 del 07/12/2026, cioè tra 4 giorni dalla data odierna (03/12/2026): urgenza.",
+   "La relazione geologica ha l'intestazione del Comune di Pizzone, progetto Agricamping del 2019, ma contiene riferimenti a Toro: documento non affidabile per le fondazioni.",
+   "Il peso del cancello (circa 200.210 kg) è un refuso evidente nell'elenco prezzi.",
+   "Refuso '210.00,00 €' nel disciplinare, per 210.000,00 €.",
+   "Refuso 76.066,66 € nella determina del Comune (corretto: 76.066,06 €).",
+   "Il CUP compare come 'E55123000280004' nel capitolato e come 'E55I23000280004' nelle determine: verificare quale sia quello corretto.",
+   "La penale giornaliera di 79,02 € non corrisponde esattamente allo 0,05% di 158.746,85 € (79,37 €): verificare la base di calcolo.",
+   "I riferimenti del capitolato alle fasi dei motori (III A da gennaio 2022/2024) sono datati rispetto alla data odierna: oggi la fase minima è almeno la IV.",
+   "Il disciplinare e la determina CUC divergono sul criterio di aggiudicazione (OEPV contro minor prezzo): verificare sul portale eventuali rettifiche."
+  ]
+ }
+}

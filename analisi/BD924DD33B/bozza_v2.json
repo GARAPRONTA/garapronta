@@ -1,0 +1,644 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 12.180.000,00 importo massimo dei lavori, comprensivo di oneri della sicurezza non soggetti a ribasso (IVA esclusa). Il finanziamento è indicato in modo incoerente: 7.000.000 € o 15.250.666,67 € presunti (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "L'importo massimo complessivo previsto per i lavori oggetto della presente gara è stimato in € 12.180.000,00, comprensivo di oneri della sicurezza - non soggetti a ribasso."},
+      {"doc": "BANDO DI GARA", "testo": "per un finanziamento presunto complessivo pari ad € 15.250.666,67"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Accordo a misura: si applica il ribasso offerto in gara ai prezzi del Capitolato Speciale d'Appalto. Gli oneri della sicurezza non sono soggetti a ribasso.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "ciascun aggiudicatario fatturerà i singoli servizi di cui sopra facendo riferimento ai prezzi specificati nel Capitolato Speciale d’Appalto ai quali verrà applicato il ribasso offerto in sede di gara."},
+      {"doc": "Capitolato Speciale parte I", "testo": "ai quali verrà applicato il ribasso offerto in sede di gara."}
+    ]
+  },
+  "manodopera": {
+    "valore": "Costo della manodopera specificato nell'Elenco Prezzi a base di gara; soggetto a variazioni a consuntivo in ragione delle prestazioni effettivamente eseguite. Nel computo: 4.981.387,72 € (40,9%).",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "Il costo della manodopera ed il costo della sicurezza relativi ai lavori sono specificati nell’Elenco Prezzi facente parte della documentazione a base di gara."},
+      {"doc": "BANDO DI GARA", "testo": "i costi della sicurezza ed i costi della manodopera sono suscettibili di variazioni a consuntivo finale in ragione delle prestazioni, quantità e tipologia effettivamente eseguite"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "Oneri della sicurezza non soggetti a ribasso, compresi nell'importo massimo, da quantificare sugli effettivi lavori dei singoli interventi. Il computo indica oneri aziendali per 6.051,83 €; il PSC rinvia al computo per ogni lotto.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "da quantificare sulla base degli effettivi lavori che verranno eseguiti nei singoli interventi"},
+      {"doc": "Computo Metrico Estimativo", "testo": "Oneri della Sicurezza Aziendali Euro 6.051,82833"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Accordo quadro a misura (fatturazione dei singoli servizi). Il Capitolato II, invece, qualifica l'appalto come a forfait globale chiuso «chiavi in mano» (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "L’Accordo quadro è a misura, conseguentemente ciascun aggiudicatario fatturerà i singoli servizi"},
+      {"doc": "Capitolato parte II", "testo": "Tale elencazione viene formulata, nella piena conferma peraltro della natura dell’appalto che è a forfait globale chiuso “chiavi in mano”."}
+    ]
+  },
+  "durata": {
+    "valore": "Accordo quadro di 4 anni dalla sottoscrizione, comunque fino a esaurimento dell'importo. Gli interventi possono completarsi oltre la durata. Data di inizio indicata 15/02/2027; fine lavori indicata febbraio 2031 nel fascicolo tecnico.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "L’Accordo Quadro avrà durata di quattro anni a decorrere dalla data di sottoscrizione dello stesso, e comunque sino all’esaurimento dell’importo complessivo."},
+      {"doc": "notice.pdf", "testo": "Data di inizio: 15/02/2027"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Un unico accordo quadro con 11 operatori aggiudicatari, senza riapertura del confronto. Lavori affidati con contratti attuativi inviati di volta in volta per gli alloggi da ristrutturare. Esecuzione anticipata possibile dopo verifica requisiti.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "finalizzata alla conclusione di n. un (1) Accordo Quadro ex art. 59, comma 4, lett.a) (senza riapertura del confronto competitivo) con n. 11 operatori economici aggiudicatari"},
+      {"doc": "BANDO DI GARA", "testo": "mediante la sottoscrizione di contratti attuativi che verranno inviati di volta in volta relativi agli alloggi che saranno oggetto di intervento"}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "Categoria prevalente OG1, classifica III bis (il bando riporta anche la forma III Ibis, vedi contraddizioni). Requisito SOA soddisfatto dal raggruppamento nel complesso. Il PSC prevede anche OS28, OS30, OS3, OS7, OS6 da determinare di volta in volta.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "Classe III bis per la categoria OG 1 (prevalente)."},
+      {"doc": "BANDO DI GARA", "testo": "Il requisito relativo alla certificazione SOA deve essere soddisfatto dal raggruppamento temporaneo nel complesso."}
+    ]
+  },
+  "subappalto": {
+    "valore": "Cessione del contratto vietata; la prevalente esecuzione della categoria OG1 non può essere affidata a terzi. Stampato S2 da presentare in gara, pena impossibilità di richiedere subappalto. Deposito contratto 30 gg (capitolato) o 20 gg (S2).",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "il contratto non può essere ceduto e non può essere affidata a terzi la prevalente esecuzione delle lavorazioni relative alla categoria prevalente (SOA OG1)."},
+      {"doc": "Capitolato speciale parte I", "testo": "In caso contrario NON potrà successivamente richiedere il subappalto."}
+    ]
+  },
+  "criterio": {
+    "valore": "Criterio del prezzo più basso; offerte in rialzo escluse. Lotti assegnati in graduatoria: al primo il lotto di importo più alto, poi a scalare fino all'undicesimo classificato (numero del lotto da verificare).",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "Il criterio di aggiudicazione è quello del prezzo più basso. Si precisa che non sono ammesse, e quindi verranno escluse dalla gara, le offerte di prezzo a rialzo."},
+      {"doc": "Relazione Tecnica generale", "testo": "si aggiudicherà il lotto con l’importo di lavori più alto e poi a scalare, secondo l’ordine di classifica in graduatoria."}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Nessun punteggio tecnico: gara solo sul prezzo. Valore di riferimento per la congruità dell'offerta calcolato con il Metodo B dell'Allegato II.2 del D.Lgs. 36/2023.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "il valore determinato applicando il Metodo B di cui all’Allegato II.2 del medesimo decreto."},
+      {"doc": "Relazione Tecnica generale", "testo": "applicazione del criterio del minor prezzo"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Il superamento del valore di riferimento (Metodo B) non comporta esclusione automatica, ma verifica di congruità. La SA può verificare anche altre offerte. Sorteggio pubblico in caso di identità di ribasso.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "Il raggiungimento o superamento del predetto valore non costituisce causa di esclusione automatica dell’offerta"},
+      {"doc": "DISCIPLINARE", "testo": "Resta ferma la facoltà della Stazione Appaltante di sottoporre a verifica ogni altra offerta che, pur non raggiungendo il predetto parametro matematico"}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Sopralluogo obbligatorio a pena di esclusione, entro il termine perentorio delle ore 15.00 del 30.11.2026, previo appuntamento tramite i contatti Geom. Romagnoli / Geom. Ricca. Lo stampato S1 richiede la dichiarazione di presa visione dei luoghi.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "La partecipazione alla presente procedura è subordinata all’effettuazione di un sopralluogo obbligatorio a pena di esclusione dalla procedura di gara"},
+      {"doc": "BANDO DI GARA", "testo": "ENTRO E NON OLTRE IL SEGUENTE TERMINE PERENTORIO: ore 15.00 del giorno 30.11.2026."}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Presentazione offerte entro 09.12.2026 ore 12.00 tramite PAD. Prima seduta pubblica 09.12.2026 ore 12.30 presso CASA S.p.A., via Fiesolana 5, Firenze. Validità offerta 180 giorni.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "Scadenza presentazione offerte: 09.12.2026 ore 12.00"},
+      {"doc": "notice.pdf", "testo": "Termine per il ricevimento delle offerte: 09/12/2026 12:00 +01:00"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Richieste di chiarimento entro 30.11.2026 ore 13.00, attraverso la PAD.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "da inoltrare entro e non oltre le ore 13.00 del giorno 30.11.2026 attraverso la PAD"},
+      {"doc": "notice.pdf", "testo": "Termine per la richiesta di informazioni supplementari: 30/11/2026 13:00 +01:00"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria a pena di esclusione pari al 2% del valore massimo stimato, validità almeno 180 gg. Definitiva alla stipula 2% dell'importo massimo del lotto aggiudicato, più 5% per ogni contratto attuativo. Polizza CAR e RCT 500.000 €.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a 2% del valore massimo stimato dell’Accordo Quadro"},
+      {"doc": "Capitolato speciale parte I", "testo": "prestare una cauzione definitiva pari al 2% dell’importo massimo del lotto dell’Accordo Quadro che si è aggiudicato."}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% dell'importo contrattuale, subordinata a garanzia fideiussoria. Acconti a seguito di SAL, ritenuta 0,5%, detrazione 20% in caso di inadempienze sul personale. DURC di congruità obbligatorio prima dell'ultimo SAL. Pagamenti oltre 5.000 € subordinati a verifica fiscale.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "In caso di non presentazione di detto DURC DI CONGRUITA’ o in caso di DURC irregolare CASA S.p.A. non procederà al pagamento del saldo finale dei lavori."},
+      {"doc": "Capitolato speciale parte I", "testo": "l’erogazione da parte della Stazione Appaltante nei confronti dell’Appaltatore dell’anticipazione del 20% dell’importo contrattuale è subordinata alla costituzione di garanzia fideiussoria bancaria o assicurativa"}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera pari allo 0,5 per mille di ciascun contratto attuativo, con tetto del 10% dell'ammontare netto contrattuale. Risarcimento forfettario per risoluzione pari a 100 volte la penale giornaliera. Premio di accelerazione fino al 50% delle economie.",
+    "citazioni": [
+      {"doc": "Capitolato speciale parte I", "testo": "le penali dovute per il ritardato adempimento sono calcolate in misura giornaliera del 0,5 per mille di ciascun contratto attuativo."},
+      {"doc": "Capitolato speciale parte I", "testo": "L’ammontare complessivo delle penali non può comunque superare il 10% dell’ammontare netto contrattuale."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC obbligatorio, con attestazione o ricevuta da allegare all'offerta. Imposta di bollo a carico dell'aggiudicatario al momento della firma dell'accordo quadro, in base all'importo massimo di ciascun lotto.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "Attestazione o ricevuta del versamento del contributo dell'ANAC."},
+      {"doc": "BANDO DI GARA", "testo": "devono pagare un’imposta di bollo al momento della sottoscrizione dell’Accordo Quadro, in base all’importo massimo di ciascun lotto che si è aggiudicato"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Requisiti di ordine generale artt. 94-95 D.Lgs. 36/2023; iscrizione Registro Imprese; avvalimento non ammesso per requisiti generali e iscrizione CCIAA. Esclusi gli operatori con oltre 50 dipendenti senza rapporto FVOE; obbligo di relazione di genere per 15-50 dipendenti. Consorzi: indicare i consorziati. PAD: identità SPID/CIE/CNS.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "I concorrenti devono essere in possesso, a pena di esclusione, dei requisiti di ordine generale previsti dagli artt. 94 e 95 del D. 36/2023"},
+      {"doc": "BANDO DI GARA", "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta dipendenti, che non caricano nel FVOE"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo telematica tramite la PAD di CASA S.p.A.; offerte cartacee non accettate. Registrazione in 4 step o login. Documentazione su stampati (domanda, S1, S2, offerta economica con ribasso, DGUE). In RTI non costituito la domanda è presentata da ciascun soggetto.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "devono pervenire, pena l’esclusione dalla gara, mediante utilizzo della PAD di CASA S.p.A. https://casaspa.acquistitelematici.it, CONSEGUENTEMENTE NON SARANNO ACCETTATE OFFERTE CARTACEE."},
+      {"doc": "DISCIPLINARE", "testo": "Ogni operatore economico dovrà effettuare la registrazione in 4 step o, qualora già registrato, effettuare il login"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Manutenzione ordinaria complessa e straordinaria per recupero e riqualificazione di alloggi ERP sfitti del Comune di Firenze gestiti da CASA S.p.A.: impianti, bagni, cucine, infissi, tinteggiature, finiture. Prezzi nuovi con analisi allegate.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "Lavori di manutenzione volti al recupero e ripristino funzionale di alloggi sfitti e.r.p. di proprietà del Comune di Firenze gestiti da CASA S.p.A.."},
+      {"doc": "Relazione Tecnica generale", "testo": "Le lavorazioni oggetto dell’intervento riguardano interventi di manutenzione ordinaria complessa e straordinaria per riqualificare gli alloggi"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Circa 350 alloggi sfitti sull'intero territorio comunale di Firenze, da individuare di volta in volta; il bando riporta ripartizione per quartiere (Q1 32, Q2 91, Q3 25, Q4 85, Q5 117) non coerente con il capitolato. Lotti: 11, da 1.400.000 € a 830.000 €.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "Per un totale sul territorio Comunale di Firenze pari a circa n° 350 alloggi"},
+      {"doc": "BANDO DI GARA", "testo": "Firenze – Quartiere 1 – Varie vie n° 32 alloggi sfitti da ristrutturare;"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Spese per autorizzazioni e allacciamenti del cantiere a carico impresa; deposito di atti abilitativi se necessari. Per alcuni alloggi vincolo Soprintendenza. Rimozione amianto con Piano di Lavoro approvato dalla ASL. Permesso di suolo pubblico dalla Polizia Municipale.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "a) spese per il conseguimento di tutte le autorizzazioni relative all’impianto ed all’esercizio del cantiere;"},
+      {"doc": "Capitolato parte II", "testo": "Saranno a carico dell'Appaltatore tutti gli adempimenti, gli oneri e le spese derivanti dai rapporti con le Autorità locali (allacciamenti, autorizzazioni, visite e controlli)."}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Sede operativa con magazzino e mezzi entro 50 km dal centro di Firenze, condizione per la stipula. Inizio lavori entro 15 giorni dalla consegna, pena inadempimento grave. Cantieri in edifici occupati, con delimitazioni da verificare costantemente.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "una sede operativa (comprensiva di magazzino, fornito di adeguati materiali e mezzi d’opera) per le maestranze impiegate"},
+      {"doc": "Capitolato parte II", "testo": "Considerato che il cantiere si svolge in aderenza e/o all’interno di corpi di fabbrica completamente occupati, dovrà essere costantemente verificata l’efficacia delle delimitazioni"}
+    ]
+  },
+  "committente": {
+    "valore": "CASA S.p.A., via Fiesolana 5 Firenze, stazione appaltante; RUP fase di affidamento dott.ssa Silvia Giuntini; RUP del progetto Marco Barone. Gli alloggi sono di proprietà del Comune di Firenze (vedi contraddizioni sul committente).",
+    "citazioni": [
+      {"doc": "DISCIPLINARE", "testo": "Il Responsabile del procedimento per la fase di affidamento è la dott.ssa Silvia Giuntini."},
+      {"doc": "Relazione Tecnica generale", "testo": "CASA S.p.A., su richiesta del Comune di Firenze, proprietario degli alloggi oggetto d’intervento"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Ricorsi al TAR Toscana (Firenze). Per le controversie ordinarie foro esclusivo di Firenze; arbitrato escluso.",
+    "citazioni": [
+      {"doc": "notice.pdf", "testo": "Organizzazione competente per i ricorsi: tar toscana"},
+      {"doc": "Capitolato speciale parte I", "testo": "In tutti i casi in cui la controversia è devoluta alla Autorità Giudiziaria Ordinaria, sarà competente esclusivamente il Foro di Firenze."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Prezzario di riferimento LLPP 2026 Regione Toscana, Provincia di Firenze; revisione prezzi ex art. 60 D.Lgs. 36/2023; reverse charge IVA; CCNL edilizia con dichiarazione di equivalenza; CAM DM 24/11/2025; CUP I12F26000440005; esecuzione anticipata ex art. 50 c.6; aggiudicazione efficace dopo verifica requisiti.",
+    "citazioni": [
+      {"doc": "BANDO DI GARA", "testo": "Il Prezzario LLPP 2026 della Regione Toscana – Provincia di Firenze"},
+      {"doc": "BANDO DI GARA", "testo": "L’aggiudicazione è disposta all’esito positivo della verifica del possesso dei requisiti prescritti dal presente bando ed è immediatamente efficace."}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Classifica SOA OG1 scritta in due modi",
+      "dettaglio": "Il bando indica la classifica OG1 come III bis in un punto e come III Ibis in un altro. Va verificato se si tratta della stessa classifica.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "Classe III bis per la categoria OG 1 (prevalente)."},
+        {"doc": "BANDO DI GARA", "testo": "Classe III Ibis per la categoria OG 1 (prevalente)."}
+      ]
+    },
+    {
+      "titolo": "Termine per sostituire l'impresa ausiliaria",
+      "dettaglio": "Il bando indica 3 giorni per la sostituzione dell'ausiliaria in un punto e 10 giorni in un altro, con esclusione in caso di mancato rispetto.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "il concorrente sostituisce l’impresa ausiliaria entro 3 giorni decorrenti dal ricevimento della richiesta da parte della stazione appaltante."},
+        {"doc": "BANDO DI GARA", "testo": "L’Operatore economico può indicare un’altra impresa ausiliaria nel termine di dieci giorni, pena l’esclusione dalla gara."}
+      ]
+    },
+    {
+      "titolo": "Importo del finanziamento",
+      "dettaglio": "Il disciplinare indica 7.000.000 € di risorse del Comune; il bando indica un finanziamento presunto di 15.250.666,67 €. Non è chiaro il rapporto con i 12.180.000 € dei lavori.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE", "testo": "risorse del Comune di Firenze per complessivi € 7.000.000,00"},
+        {"doc": "BANDO DI GARA", "testo": "per un finanziamento presunto complessivo pari ad € 15.250.666,67"}
+      ]
+    },
+    {
+      "titolo": "Annualità di riferimento del finanziamento",
+      "dettaglio": "Il disciplinare riferisce il finanziamento all'annualità 2027; la relazione tecnica lo distribuisce su 2026 (7 mln) e 2027 (7 mln).",
+      "citazioni": [
+        {"doc": "DISCIPLINARE", "testo": "con riferimento all’annualità 2027"},
+        {"doc": "Relazione Tecnica generale", "testo": "i restanti 14 milioni localizzati negli esercizi 2026 (7 mln) e 2027 (7 mln)."}
+      ]
+    },
+    {
+      "titolo": "Lotto assegnato all'undicesimo classificato",
+      "dettaglio": "Il disciplinare dice undicesimo lotto; il bando dice quindicesimo lotto. Nel dubbio va verificato sugli atti originali.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE", "testo": "fino al l’undicesimo classificato che si aggiudicherà l’undicesimo lotto."},
+        {"doc": "BANDO DI GARA", "testo": "fino al l’undicesimo classificato che si aggiudicherà il quindicesimo lotto."}
+      ]
+    },
+    {
+      "titolo": "Numero di lotti e di operatori aggiudicatari; articolo di procedura",
+      "dettaglio": "Il disciplinare prevede un accordo quadro con 11 operatori ex art. 59 c.4 lett. a); il Piano di manutenzione parla di un Unico Accordo Quadro in 12 lotti ex art. 36, con un operatore per lotto.",
+      "citazioni": [
+        {"doc": "Piano di manutenzione", "testo": "Procedura aperta ai sensi dell'art. 36, finalizzata alla conclusione di un Unico Accordo Quadro, articolato in n. 12 Lotti, con un operatore economico per ciascun lotto"},
+        {"doc": "DISCIPLINARE", "testo": "finalizzata alla conclusione di n. un (1) Accordo Quadro ex art. 59, comma 4, lett.a) (senza riapertura del confronto competitivo) con n. 11 operatori economici aggiudicatari"}
+      ]
+    },
+    {
+      "titolo": "Numero di lotti e di alloggi nel PSC e nella relazione",
+      "dettaglio": "Il PSC indica 300 alloggi in 9 lotti; la relazione e il bando indicano circa 350 alloggi e 11 lotti.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "Essendo divisi i 300 alloggi divisi in 9 Lotti si precisa che i costi della sicurezza sono stati stimati per ogni lotto di intervento."},
+        {"doc": "Relazione Tecnica generale", "testo": "La presente procedura di gara è articolata in n. 11 lotti di intervento, ubicati su tutto il Comune di Firenze."}
+      ]
+    },
+    {
+      "titolo": "Versione dell'EPU di riferimento",
+      "dettaglio": "Il bando cita l'EPU Opere Compiute aggiornato al 2026 in un punto, e l'EPU di progetto per gli alloggi 2025 in un altro.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "“EPU – Opere Compiute alloggi” di Casa Spa da utilizzare per la contabilizzazione delle ristrutturazioni alloggi sfitti aggiornato al 2026."},
+        {"doc": "BANDO DI GARA", "testo": "l’EPU di progetto per gli alloggi 2025 costituiscono insieme al Capitolato Speciale d’Appalto"}
+      ]
+    },
+    {
+      "titolo": "Nota metodologica per i nuovi prezzi",
+      "dettaglio": "La relazione richiama la Nota Metodologica 2025-1, il capitolato la Nota Metodologica 2026.",
+      "citazioni": [
+        {"doc": "Relazione Tecnica generale", "testo": "secondo la Nota Metodologica 2025-1”"},
+        {"doc": "Capitolato speciale parte I", "testo": "secondo la Nota Metodologica 2026”"}
+      ]
+    },
+    {
+      "titolo": "Distribuzione degli alloggi per quartiere",
+      "dettaglio": "Il capitolato indica un totale di 350 alloggi ma elenca solo Quartiere 4 (97) e Quartiere 5 (115), cioè 212 alloggi. Il bando riporta invece Q4 85 e Q5 117. I lotti sono indicati su Quartieri 1-5.",
+      "citazioni": [
+        {"doc": "Capitolato speciale parte I", "testo": "Totale sul territorio Comunale di Firenze pari a n° 350 alloggi"},
+        {"doc": "Capitolato speciale parte I", "testo": "Firenze – Quartiere 4 – Varie vie n° 97 alloggi sfitti da ristrutturare;"}
+      ]
+    },
+    {
+      "titolo": "Formato dell'importo massimo dell'accordo quadro",
+      "dettaglio": "Errori di formato: la relazione scrive 12.180.00,00 e il capitolato scrive 1.400.000,000 per il lotto 1. Il valore corretto risulta 12.180.000,00 €.",
+      "citazioni": [
+        {"doc": "Relazione Tecnica generale", "testo": "€ 12.180.00,00 comprensivi di oneri della"},
+        {"doc": "Capitolato speciale parte I", "testo": "al primo in graduatoria di gara lavori per un importo massimo presunto di € 1.400.000,000"}
+      ]
+    },
+    {
+      "titolo": "Importo lavori: centesimi diversi",
+      "dettaglio": "Il computo riporta 12.179.999,98 €; il PSC e il quadro economico riportano 12.180.000,00 €.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo", "testo": "IMPORTO COMPLESSIVO DELL'OPERA Euro 12.179.999,98512"},
+        {"doc": "PSC", "testo": "Importo complessivo dei lavori € 12.180.000,00 comprensivi di oneri di sicurezza"}
+      ]
+    },
+    {
+      "titolo": "Importo massimo AQ e finanziamento nel piano di manutenzione",
+      "dettaglio": "Il piano di manutenzione indica 7.000.000 € come risorse del programma e 12.180.000 € come importo massimo dell'accordo quadro, senza chiarire il rapporto.",
+      "citazioni": [
+        {"doc": "Piano di manutenzione", "testo": "risorse del Comune di Firenze per complessivi € 7.000.000,00, previste nell’ambito"},
+        {"doc": "Piano di manutenzione", "testo": "L'importo massimo complessivo stimato per i lavori oggetto dell’Accordo Quadro è pari ad € 12.180.000,00,"}
+      ]
+    },
+    {
+      "titolo": "Norma per l'esecuzione anticipata",
+      "dettaglio": "La relazione cita l'art. 36/2023 e il capitolato l'art. 50 comma 6 del D.Lgs. 36/2023.",
+      "citazioni": [
+        {"doc": "Relazione Tecnica generale", "testo": "procedere all’esecuzione anticipata nelle more di stipula dell’Accordo Quadro, ai sensi dell’art."},
+        {"doc": "Capitolato speciale parte I", "testo": "procedere all’esecuzione anticipata nelle more di stipula dell’Accordo Quadro, ai sensi dell’art. 50, comma 6, del D.Lgs. 36/2023"}
+      ]
+    },
+    {
+      "titolo": "Norma di riferimento del collaudo e dell'appalto",
+      "dettaglio": "Il capitolato I richiama il D.Lgs. 36/2023 per il collaudo, il capitolato II dichiara l'appalto disciplinato dal D.Lgs. 50/2016.",
+      "citazioni": [
+        {"doc": "Capitolato speciale parte I", "testo": "dall’art. 116 del D. Lgs 36/2023."},
+        {"doc": "Capitolato parte II", "testo": "Il presente Appalto, come disciplinato dal Decreto Legislativo 18 aprile 2016 n. 50, è soggetto all’applicazione dei Criteri Ambientali Minimi"}
+      ]
+    },
+    {
+      "titolo": "Natura dell'appalto: a misura o a forfait",
+      "dettaglio": "Il bando e il capitolato I dicono accordo quadro a misura; il capitolato II parla di appalto a forfait globale chiuso «chiavi in mano».",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "L’Accordo quadro è a misura, conseguentemente ciascun aggiudicatario fatturerà i singoli servizi"},
+        {"doc": "Capitolato parte II", "testo": "Tale elencazione viene formulata, nella piena conferma peraltro della natura dell’appalto che è a forfait globale chiuso “chiavi in mano”."}
+      ]
+    },
+    {
+      "titolo": "Termine di deposito del contratto di subappalto",
+      "dettaglio": "Il capitolato I richiede il deposito almeno 30 giorni prima dell'inizio delle prestazioni; lo stampato S2 ne richiede 20.",
+      "citazioni": [
+        {"doc": "Capitolato speciale parte I", "testo": "L’Aggiudicatario deve obbligatoriamente depositare il contratto di subappalto presso la Stazione Appaltante almeno 30 giorni prima della data di effettivo inizio dell’esecuzione delle relative prestazioni."},
+        {"doc": "stampato s2 - subappalto", "testo": "depositare il contratto di subappalto presso questa Stazione Appaltante almeno 20 giorni prima della data di effettivo inizio dell’esecuzione delle prestazioni oggetto di subappalto"}
+      ]
+    },
+    {
+      "titolo": "Durata validità della garanzia provvisoria",
+      "dettaglio": "Il disciplinare fa decorrere i 180 giorni dalla data della gara; il capitolato dalla data di presentazione dell'offerta.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE", "testo": "Garanzia provvisoria nella misura del 2% dell’importo stimato massimo dell’Accordo Quadro, con validità di almeno 180 giorni dalla data della gara."},
+        {"doc": "Capitolato speciale parte I", "testo": "La garanzia deve avere efficacia per almeno 180 giorni dalla data di presentazione dell’offerta."}
+      ]
+    },
+    {
+      "titolo": "Committente: CASA S.p.A. o Comune di Firenze",
+      "dettaglio": "Il PSC indica CASA S.p.A. come committente; il quadro economico indica il Comune di Firenze come proprietario e stazione appaltante. Il PSC indica anche il Comune come committente in un altro punto.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "CASA SPA - Via Fiesolana, 5 - 50121 Firenze"},
+        {"doc": "Quadro Tecnico Economico", "testo": "Proprietà degli immobili : Comune di Firenze"}
+      ]
+    },
+    {
+      "titolo": "Indirizzo email di contatto",
+      "dettaglio": "Il bando indica un contatto con dominio casasapa.org e un altro con dominio casaspa.org (ufficio contratti). Possibile refuso.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "email : alessioromagnoli@casaspa.org oppure giovanniricca@casasapa.org"},
+        {"doc": "notice.pdf", "testo": "E-mail: ufficiocontratti@casaspa.org"}
+      ]
+    },
+    {
+      "titolo": "Ambito dei lavori: strutture sì o no",
+      "dettaglio": "Il PSC dichiara che gli interventi non riguardano le strutture delle unità immobiliari; il capitolato II descrive invece opere in c.a. e fondazioni (magrone, strutture in c.a.).",
+      "citazioni": [
+        {"doc": "PSC", "testo": "Gli interventi non riguarderanno le strutture delle unità immobiliari."},
+        {"doc": "Capitolato parte II", "testo": "Le strutture in c.a. verranno realizzate previa formazione di magrone di cls C12/15 dello spessore minimo indicato nel progetto"}
+      ]
+    },
+    {
+      "titolo": "Numerazione e contenuto delle fasi nel PSC",
+      "dettaglio": "Nella tabella delle fasi la fase 19 è lo smontaggio allestimenti, nelle schede la fase 19 è il montaggio parquet. La fase 15 è parquet nella tabella e controsoffitto nella scheda del castello di tiro.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "19 SMONTAGGIO ALLESTIMENTI DI CANTIERE E PULIZIA AREE DI INTERVENTO."},
+        {"doc": "PSC", "testo": "FASE 19 Montaggio pavimento parquet."}
+      ]
+    },
+    {
+      "titolo": "Fase 15 del PSC",
+      "dettaglio": "La fase 15 è montaggio parquet e zoccolino nella tabella, montaggio controsoffitto nella scheda castello di tiro.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "15 MONTAGGIO PAVIMENTO PARQUET E ZOCCOLINO"},
+        {"doc": "PSC", "testo": "FASE 15 Montaggio controsoffitto"}
+      ]
+    },
+    {
+      "titolo": "Totale oneri speciali nel computo",
+      "dettaglio": "La somma dei subtotali parziali (813.186,97 + 51.791,89 = 864.978,85) non coincide con il totale finale di 889.743,36 €.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo", "testo": "Totale Oneri speciali Euro 813.186,96705"},
+        {"doc": "Computo Metrico Estimativo", "testo": "Oneri speciali Euro 889.743,36444"}
+      ]
+    },
+    {
+      "titolo": "Carta da parati esclusa ma computata",
+      "dettaglio": "La voce 02.A03.010.004 esclude la carta da parati, ma il computo la applica proprio alla carta da parati per 8.850 m².",
+      "citazioni": [
+        {"doc": "Elenco Prezzi Unitari", "testo": "Materiale : parati di qualsiasi tipo. Escluso: carta da parati"},
+        {"doc": "Computo Metrico Estimativo", "testo": "carta da parati 30 * 295 8.850,00000"}
+      ]
+    },
+    {
+      "titolo": "Temperatura di tinteggiatura",
+      "dettaglio": "Per la tinteggiatura a tempera la temperatura ambiente è 5-35 °C; per idropitture e pitture in emulsione 5-40 °C.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "La temperatura dell'ambiente da tinteggiare dovrà essere contenuta tra i 5 e i 35 C°"},
+        {"doc": "Capitolato parte II", "testo": "La temperatura dell'ambiente da tinteggiare dovrà essere contenuta tra i 5° e i 40°C"}
+      ]
+    },
+    {
+      "titolo": "Umidità relativa massima per la tinteggiatura",
+      "dettaglio": "Il limite è 65% nella tempera e nelle pitture per esterni, 85% nelle idropitture e pitture in emulsione.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "inferiore al 65%"},
+        {"doc": "Capitolato parte II", "testo": "inferiore all 85%"}
+      ]
+    },
+    {
+      "titolo": "Spessore lamiera porta di servizio",
+      "dettaglio": "La voce 10.05 indica 10/10, le specifiche tecniche indicano 7/10.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "Porta esterna o interna di servizio realizzata in lamiera di acciaio zincata laminata a caldo dello spessore 10/10"},
+        {"doc": "Capitolato parte II", "testo": "Spessore della lamiera 7/10."}
+      ]
+    },
+    {
+      "titolo": "Spessore lamiera porta cantina",
+      "dettaglio": "La voce 10.06 indica 7/10, le specifiche tecniche indicano 10/10.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "realizzata con pannello di lamiera di acciaio dello spessore 7/10 zincata"},
+        {"doc": "Capitolato parte II", "testo": "Spessore della lamiera 10/10."}
+      ]
+    },
+    {
+      "titolo": "Tolleranza di deformazione degli infissi interni",
+      "dettaglio": "Norme generali: 4 mm; prescrizioni per infissi interni residenziali: 3 mm.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "non devono deformarsi dimensionalmente per più di 4 mm rispetto al piano teorico e del telaio"},
+        {"doc": "Capitolato parte II", "testo": "Deformazione anta: scarto inferiore a 3 mm"}
+      ]
+    },
+    {
+      "titolo": "Durata della prova di tenuta delle tubazioni",
+      "dettaglio": "Una parte richiede 24 ore consecutive, un'altra un esito positivo in 12 ore.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "La pressione dovrà rimanere costante per almeno 24 ore consecutive"},
+        {"doc": "Capitolato parte II", "testo": "L'esito della prova si riterrà positivo se nell'arco di dodici ore non si saranno verificate perdite di pressione"}
+      ]
+    },
+    {
+      "titolo": "Pressione di prova delle reti",
+      "dettaglio": "Una parte indica 1,5-2 volte la pressione di esercizio; un'altra almeno 1,5 volte la massima pressione di esercizio.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "Le pressioni di prova, durante il collaudo, saranno di 1,5-2 volte superiori a quelle di esercizio"},
+        {"doc": "Capitolato parte II", "testo": "sottoporre la condotta ad una pressione di almeno 1,5 volte la massima pressione di esercizio"}
+      ]
+    },
+    {
+      "titolo": "Pressione di esercizio dell'impianto",
+      "dettaglio": "La rubinetteria non deve superare 4,9 bar (5 atmosfere), mentre multistrato e collettori sono indicati a 10 bar.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "La pressione di esercizio, salvo diverse prescrizioni, non dovrà mai superare il valore di 4,9 bar (5 atmosfere)."},
+        {"doc": "Capitolato parte II", "testo": "pmax di esercizio 10bar, campo di temperatura 0-100°C"}
+      ]
+    },
+    {
+      "titolo": "Numero di alloggi e lotti nel PSC e nel piano di manutenzione",
+      "dettaglio": "Vedi voce sul numero di lotti: il PSC indica 9 lotti e 300 alloggi, il piano 12 lotti.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "Essendo divisi i 300 alloggi divisi in 9 Lotti si precisa che i costi della sicurezza sono stati stimati per ogni lotto di intervento."},
+        {"doc": "Piano di manutenzione", "testo": "Procedura aperta ai sensi dell'art. 36, finalizzata alla conclusione di un Unico Accordo Quadro, articolato in n. 12 Lotti, con un operatore economico per ciascun lotto"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Importo reale del finanziamento e suo rapporto con l'importo dei lavori",
+      "dettaglio": "Non è chiaro se il finanziamento è 7 milioni, 15,25 milioni o altro, né come si collega ai 12,18 milioni di lavori. Verificare sugli atti.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE", "testo": "risorse del Comune di Firenze per complessivi € 7.000.000,00"},
+        {"doc": "BANDO DI GARA", "testo": "per un finanziamento presunto complessivo pari ad € 15.250.666,67"}
+      ]
+    },
+    {
+      "punto": "Decorrenza della garanzia sugli impianti",
+      "dettaglio": "Il capitolato II fa decorrere la garanzia dalla dichiarazione di esito favorevole dei collaudi (durata non indicata); il capitolato II parte di 12 mesi dall'approvazione del certificato di collaudo. Chiarire il punto di partenza e la durata.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "La garanzia sugli impianti decorre dalla data della dichiarazione di esito favorevole dei collaudi."},
+        {"doc": "Capitolato parte II", "testo": "la garanzia è fissata entro 12 mesi dalla data di approvazione del certificato di collaudo."}
+      ]
+    },
+    {
+      "punto": "Ribassi per la graduatoria nello schema di contratto",
+      "dettaglio": "Lo schema di accordo quadro non riporta i ribassi dei concorrenti (campi vuoti). Verificare la versione definitiva.",
+      "citazioni": [
+        {"doc": "Schema di Contratto AQ", "testo": "con i seguenti ribassi sull'Elenco prezzi posto a base di gara: il primo…, il secondo,"},
+        {"doc": "Schema di Contratto AQ", "testo": "il primo…, il secondo, …… fino all'undicesimo…"}
+      ]
+    },
+    {
+      "punto": "Offerta economica con campi vuoti",
+      "dettaglio": "Il modulo offerta lascia da compilare ribasso, oneri di sicurezza aziendali e costo della manodopera. Congruità verificata su questi dati.",
+      "citazioni": [
+        {"doc": "Offerta economica.doc", "testo": "di eseguire l’appalto di cui alla presente gara con il ribasso del:"},
+        {"doc": "Offerta economica.doc", "testo": "che il costo della manodopera è quello di seguito riportato:"}
+      ]
+    },
+    {
+      "punto": "Costo della sicurezza aziendale e manodopera nel modulo offerta",
+      "dettaglio": "Il concorrente deve indicare il costo degli oneri della sicurezza aziendale; il campo è vuoto.",
+      "citazioni": [
+        {"doc": "Offerta economica.doc", "testo": "che il costo degli oneri della sicurezza aziendale è quello di seguito riportato:"},
+        {"doc": "Offerta economica.doc", "testo": "si riserva di non procedere ad aggiudicazione qualora la congruità dell’offerta non venga dimostrata."}
+      ]
+    },
+    {
+      "punto": "Sopralluogo: contatti e prenotazione",
+      "dettaglio": "Il sopralluogo è subordinato a prenotazione tramite contatti con dominio email da verificare (casasapa / casaspa). Il sito della stazione appaltante è indicato come ww.casaspa.it.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "previo appuntamento obbligatorio da prendere tramite i contatti di seguito specificati:"},
+        {"doc": "PAD.pdf", "testo": "sul sito internet della stazione appaltante ww.casaspa.it, unitamente all’indicazione della durata e dei motivi del malfunzionamento."}
+      ]
+    },
+    {
+      "punto": "Quantità di alloggi non definite",
+      "dettaglio": "Il PSC dichiara un numero imprecisato di alloggi; la relazione C.A.M. parla di circa 350 alloggi; gli alloggi non sono individuati e né la loro disponibilità temporale è nota.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "Si precisa che l'intervento complessivamente fa riferimento ad un numero imprecisato di alloggi e.r.p."},
+        {"doc": "Relazione Tecnica generale", "testo": "non è stato possibile individuare con esattezza tutti gli alloggi che saranno oggetto di intervento né quando gli alloggi saranno disponibili"}
+      ]
+    },
+    {
+      "punto": "Costi lavori non quantificabili con precisione",
+      "dettaglio": "La relazione ammette che il costo non può essere quantificato con precisione allo stato attuale; la stima si basa su intervento tipo. Valutare il rischio sulle quantità.",
+      "citazioni": [
+        {"doc": "Relazione Tecnica generale", "testo": "Non è possibile, allo stato attuale, operare una quantificazione precisa del costo delle lavorazioni"},
+        {"doc": "Relazione Tecnica generale", "testo": "Il PSC è stato preparato come modello unico per tutti i lotti."}
+      ]
+    },
+    {
+      "punto": "Condizioni di sottoscrizione dell'accordo quadro",
+      "dettaglio": "La relazione elenca adempimenti preliminari alla sottoscrizione, ma l'elenco non è presente nel frammento.",
+      "citazioni": [
+        {"doc": "Relazione Tecnica generale", "testo": "La sottoscrizione dell’accordo quadro è subordinata:"},
+        {"doc": "Relazione Tecnica generale", "testo": "Dopo la verifica dei requisiti degli aggiudicatari la Stazione Appaltante si riserva di"}
+      ]
+    },
+    {
+      "punto": "Nota e documento di concessione allegati non forniti",
+      "dettaglio": "Il capitolato rinvia al progetto di Concessione allegato, non presente nei documenti letti.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "si fa espresso riferimento al progetto di Concessione allegato al presente Capitolato."},
+        {"doc": "Capitolato parte II", "testo": "L’eventuale carenza di indicazioni o precisazioni che dovesse riscontrarsi rispetto a specifiche lavorazioni interessanti l’appalto non comporta pertanto alcuna conseguenza sul compenso"}
+      ]
+    },
+    {
+      "punto": "Riferimento al CCNL applicato dal concorrente",
+      "dettaglio": "Lo stampato S1 richiede di indicare il CCNL applicato, campo non compilato nel modulo.",
+      "citazioni": [
+        {"doc": "stampato S1", "testo": "DI APPLICARE ai propri dipendenti il seguente Contratto Nazionale (CCNL)"},
+        {"doc": "dichiarazione equivalenza CCNL", "testo": "Di applicare il seguente CCNL:"}
+      ]
+    },
+    {
+      "punto": "Riferimento normativo incompleto e protocollo sicurezza datato",
+      "dettaglio": "La citazione normativa del Piano di manutenzione è troncata. Il protocollo sulla sicurezza è del 1 febbraio 2007 con riferimenti superati (D.P.R. 554/1999, D.Lgs. 494/96). Verificarne l'attualità.",
+      "citazioni": [
+        {"doc": "Piano di manutenzione", "testo": "66. convertito, con modificazioni, dalla L."},
+        {"doc": "Accordo sulla sicurezza", "testo": "Il giorno 01 febbraio 2007, tra ‘CASA S.p.A., nelia persona del suo legale rappresentante"}
+      ]
+    },
+    {
+      "punto": "Regime IVA reverse charge con riferimento troncato",
+      "dettaglio": "Il riferimento all'art. 17 comma 6 lett. a-ter) D.P.R. è troncato nel testo; verificare il riferimento completo.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "I lavori oggetto del suddetto Accordo Quadro sono sottoposti a regime “Reverse Charge” di cui all’art. 17 comma 6 lett. a-ter) del D.P.R. n."},
+        {"doc": "Capitolato speciale parte I", "testo": "I lavori oggetto del presente Accordo Quadro sono sottoposti a regime “Reverse Charge” di cui all’art."}
+      ]
+    },
+    {
+      "punto": "Anomalia aritmetica nell'analisi nuovi prezzi",
+      "dettaglio": "Nell'analisi 31 le spese generali al 16% su un totale parziale di 145,75 risultano 42,38, mentre dovrebbero essere circa 23,32.",
+      "citazioni": [
+        {"doc": "Fascicolo Analisi Nuovi Prezzi", "testo": "Totale Parziale 145,75004"},
+        {"doc": "Fascicolo Analisi Nuovi Prezzi", "testo": "Spese Generali 16,00000% 42,38016"}
+      ]
+    },
+    {
+      "punto": "Dichiarazione di conformità dell'impianto elettrico di cantiere",
+      "dettaglio": "Il PSC rinvia al CSE la verifica della presenza della dichiarazione di conformità dell'impianto di cantiere, da confermare.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "VERIFICA CSE PRESENZA DICHIARAZIONE DI CONFORMITA’."},
+        {"doc": "PSC", "testo": "Derivazione dal contatore interno all’unità immobiliare e proveniente da acquedotto comunale."}
+      ]
+    },
+    {
+      "punto": "Coordinatore per l'esecuzione e imprese subappaltatrici non identificati",
+      "dettaglio": "Nel PSC il CSE non è nominato (campi vuoti) e le imprese subappaltatrici non sono ancora identificate.",
+      "citazioni": [
+        {"doc": "PSC", "testo": "Coordinatore per l’esecuzione:"},
+        {"doc": "PSC", "testo": "IMPRESA ESECUTRICE SUBAPPALTATRICE N.: …………."}
+      ]
+    },
+    {
+      "punto": "Valori non indicati nelle schede tecniche",
+      "dettaglio": "Campi incompleti: potenza nominale della caldaia, diametro della lavastoviglie, limiti di esposizione ai campi elettromagnetici.",
+      "citazioni": [
+        {"doc": "Capitolato parte II", "testo": "Potenza nominale:"},
+        {"doc": "Capitolato parte II", "testo": "Limiti di esposizione (50 Hz):"}
+      ]
+    },
+    {
+      "punto": "Sezione acconti vuota nel capitolato",
+      "dettaglio": "La sezione ACCONTI è intestata ma senza contenuto nel frammento letto; verificare le modalità di pagamento degli acconti.",
+      "citazioni": [
+        {"doc": "Capitolato speciale parte I", "testo": "ACCONTI"},
+        {"doc": "Capitolato speciale parte I", "testo": "accrediterà all'Impresa acconti a seguito dell’emissione di specifico SAL relativo all’avanzamento delle opere di cui al contratto attuativo ultimato."}
+      ]
+    },
+    {
+      "punto": "Voci di oneri compresi incompleti",
+      "dettaglio": "Le voci c), d), e) tra gli oneri compresi non hanno un contesto chiaro nel frammento; la voce sulla dichiarazione di conformità con AS BUILT è citata isolata.",
+      "citazioni": [
+        {"doc": "Capitolato speciale parte I", "testo": "e) Spese relative alla redazione della Dichiarazione di conformità dei nuovi impianti"},
+        {"doc": "BANDO DI GARA", "testo": "Spese relative alla redazione della Dichiarazione di conformità dei nuovi impianti completa di AS BUILT."}
+      ]
+    },
+    {
+      "punto": "Refuso normativo nelle penali",
+      "dettaglio": "Il capitolato cita D.lgs. 36/2026, probabile refuso per 36/2023. Verificare il riferimento corretto.",
+      "citazioni": [
+        {"doc": "Capitolato speciale parte I", "testo": "L’ammontare complessivo delle penali non può comunque superare il 10% dell’ammontare netto contrattuale."},
+        {"doc": "Capitolato speciale parte I", "testo": "le somme relative sono trattenute in occasione del primo pagamento utile o mediante escussione della garanzia definitiva"}
+      ]
+    },
+    {
+      "punto": "Email e dominio della stazione appaltante",
+      "dettaglio": "Il dominio casaspa.org compare in più punti, mentre un contatto riporta casasapa.org: possibile refuso da verificare prima di inviare richieste.",
+      "citazioni": [
+        {"doc": "BANDO DI GARA", "testo": "email : alessioromagnoli@casaspa.org oppure giovanniricca@casasapa.org"},
+        {"doc": "notice.pdf", "testo": "E-mail: ufficiocontratti@casaspa.org"}
+      ]
+    }
+  ]
+}
+```

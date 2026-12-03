@@ -1,0 +1,453 @@
+{
+ "cig": "BE0EE99B53",
+ "pubblicata": "2026-12-02",
+ "anac": {
+  "importo": 476602,
+  "scadenza": "2027-01-18"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 476.601,88 € = 31.631,38 € + 444.970,50 € (bando/disciplinare); coincide con il valore ANAC (476.602,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 19/01/2027, la pagina della gara oggi 18/01/2027 (12:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 18/01/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (3 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "476.601,88 € = 31.631,38 € + 444.970,50 €",
+  "scadenza_offerte": "18/01/2027 ore 12:00 (pagina della gara, rettifiche comprese)",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "risolto_dal_codice",
+    "nota": "Disciplinare: base d'asta 444.970,50 + sicurezza 31.631,38 (totale 476.601,88). CSA: 463.054,77 totale lavori, di cui sicurezza 31.631,38 (quindi 431.423,39 + 31.631,38). Quadro economico: 478.892,53 a base di gara più sicurezza. Le cifre non coincidono; occorre un chiarimento. Il valore del disciplinare è quello da usare per l'offerta.",
+    "valore_codice": "476.601,88 € = 31.631,38 € + 444.970,50 €"
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "La citazione del disciplinare non è stata ritrovata negli originali. Nel CSA 431.423,39 è l'importo a misura 'sommato' alla manodopera, ma il disciplinare indica il ribasso sull'intera base d'asta 444.970,50 comprensiva di manodopera. Le basi di calcolo non coincidono."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "95.083,88 euro in modo concorde tra disciplinare e CSA."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "31.631,38 euro non soggetti a ribasso, concordi nei documenti."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Il disciplinare indica corrispettivo a misura. Lo schema di contratto è un modello con opzioni non selezionate, non una contraddizione."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "270 giorni naturali e consecutivi dal verbale di consegna. I 168 giorni lavorativi della relazione equivalgono a 270 naturali. Lo schema di contratto ha il campo vuoto."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OS12-B classifica II, prevalente, qualificazione obbligatoria. L'importo di 431.423,39 nel CSA è l'importo della categoria."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV con miglior rapporto qualità/prezzo, punteggio 70 tecnica e 30 economica. Il valore indicato parla di aggiudicazione 'in base al ribasso percentuale', che non risulta dai contesti: la parte economica pesa 30 punti."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio a pena di esclusione, con appuntamento via PEC e attestazione. La domanda contiene solo la dichiarazione di presa visione."
+   },
+   "scadenza_offerte": {
+    "esito": "risolto_dal_codice",
+    "nota": "Il disciplinare indica lunedì 19/01/2027 ore 12:00, il bando lunedì 18/01/2027 ore 12:00. Il 18/01/2027 è lunedì, il 19 è martedì: la data del disciplinare è incoerente. Da confermare sul portale, nel frattempo da considerare 18/01/2027 ore 12:00.",
+    "valore_codice": "18/01/2027 ore 12:00 (pagina della gara, rettifiche comprese)"
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti almeno 10 giorni prima della scadenza, risposte almeno 6 giorni prima."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria: il disciplinare indica 1% pari a 4.766,02 euro (1% di 476.601,88: coerente). Il CSA riporta 2% con riduzione fino a 1% come modello non selezionato. Prevale il disciplinare. Definitiva, CAR e RCT non verificate dai contesti forniti."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica Trasacco come stazione aggiudicatrice/SA qualificata e Ortona dei Marsi come stazione appaltante. Sono ruoli diversi ma l'identità del committente va chiarita. Il piano di manutenzione cita il Comune di Giove."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Disciplinare: Foro di Avezzano, arbitrato escluso. Il CSA prevede la possibilità di arbitri (testo modello). Il bando richiama il Codice con esclusione dell'arbitrato."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto vietato se non indicato in offerta. Vietata l'integrale e la prevalente esecuzione. I dettagli sono confermati dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Stazione appaltante e committente",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare distingue la stazione aggiudicatrice (Trasacco, SA qualificata che gestisce la gara) dalla stazione appaltante (Ortona dei Marsi, committente). Non è una vera contraddizione. Resta il refuso del piano di manutenzione (Comune di Giove) e del PSC (committente il progettista).",
+    "perche_conta": "Il contratto sarà con Ortona dei Marsi, mentre la gara e le comunicazioni passano da Trasacco.",
+    "domanda_alla_stazione_appaltante": "Confermate che il contratto sarà stipulato con il Comune di Ortona dei Marsi e che Trasacco opera solo come stazione aggiudicatrice?"
+   },
+   {
+    "titolo": "Data di scadenza delle offerte",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica lunedì 19/01/2027, il bando lunedì 18/01/2027. Il 19 gennaio 2027 è un martedì.",
+    "perche_conta": "Un'offerta presentata il 19 sarebbe irricevibile se vale il termine del 18.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine ultimo per la presentazione delle offerte: 18 o 19 gennaio 2027 ore 12:00?"
+   },
+   {
+    "titolo": "Importo a base di gara",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare 444.970,50 (+31.631,38 sicurezza), CSA 463.054,77 totale lavori, quadro economico 478.892,53 a base di gara. Le cifre non sono riconducibili tra loro dai contesti.",
+    "perche_conta": "Determina l'importo su cui si calcola il ribasso, il prezzo offerto, la garanzia e la classifica SOA.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo a base di gara su cui calcolare il ribasso? Confermate 444.970,50 oltre 31.631,38 di sicurezza?"
+   },
+   {
+    "titolo": "Importo base d'asta della domanda e quadro economico",
+    "esito": "falsa",
+    "motivo": "È lo stesso scostamento già trattato nella contraddizione sull'importo a base di gara. La domanda riporta lo stesso valore del disciplinare.",
+    "perche_conta": "Duplicato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Base d'asta del CSA: totale lavori e somma con manodopera",
+    "esito": "falsa",
+    "motivo": "Dal contesto 463.054,77 = 431.423,39 + 31.631,38. La manodopera 95.083,88 è già inclusa nei 431.423,39 secondo quanto si legge nel CSA ('sommato' è formulazione ambigua). Non è un dato discordante autonomo rispetto a quello sull'importo.",
+    "perche_conta": "Già coperto dalla discordanza sull'importo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo 463.054,77 indicato anche come IVA",
+    "esito": "vera_minore",
+    "motivo": "Il CSA scrive 'ed IVA ammonta ad Euro 463.054,77', ma lo stesso importo è il totale lavori: l'IVA è un refuso.",
+    "perche_conta": "Non cambia l'offerta, ma conferma l'imprecisione del CSA sugli importi.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'importo di 463.054,77 euro è al netto di IVA?"
+   },
+   {
+    "titolo": "Totale lavori a misura: computo contro quadro economico",
+    "esito": "vera_rilevante",
+    "motivo": "Computo 473.584,91 contro quadro economico 478.892,53 e contro il CSA 463.054,77 e il disciplinare 476.601,88 (con sicurezza). Gli importi del progetto non sono coerenti tra loro.",
+    "perche_conta": "La lista delle lavorazioni su cui si offre deve corrispondere alla base di gara; differenze indicano quantità o prezzi diversi.",
+    "domanda_alla_stazione_appaltante": "Quale computo è vincolante e come si concilia con l'importo a base di gara?"
+   },
+   {
+    "titolo": "Durata dei lavori",
+    "esito": "falsa",
+    "motivo": "270 giorni naturali coincidono con 168 giorni lavorativi: stesso dato.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "vera_minore",
+    "motivo": "Il CSA riporta clausole modello alternative (2% o 1%), il disciplinare è specifico: 1% pari a 4.766,02 euro. Prevale il disciplinare.",
+    "perche_conta": "Importo della garanzia da produrre a pena di esclusione.",
+    "domanda_alla_stazione_appaltante": "Confermate che la garanzia provvisoria è l'1% pari a 4.766,02 euro?"
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "vera_minore",
+    "motivo": "Il CSA riporta due clausole modello alternative (10% e 5%) non selezionate.",
+    "perche_conta": "Incide sull'importo della garanzia definitiva alla stipula.",
+    "domanda_alla_stazione_appaltante": "Qual è la percentuale della garanzia definitiva applicabile?"
+   },
+   {
+    "titolo": "Penali per ritardo",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA indica 1‰ giornaliero (entro 0,5‰-1,5‰), lo schema di contratto un intervallo 0,3‰-1‰ e lascia vuoto l'importo.",
+    "perche_conta": "Incide sul rischio economico in caso di ritardo; il CSA specifica 1‰, lo schema è un modello.",
+    "domanda_alla_stazione_appaltante": "Confermate che la penale giornaliera è l'1‰ dell'importo netto contrattuale, con tetto del 10%?"
+   },
+   {
+    "titolo": "Revisione prezzi: soglia e percentuale di compensazione",
+    "esito": "vera_rilevante",
+    "motivo": "CSA: soglia 3% e compensazione al 90%. Schema di contratto: soglia 5% e compensazione all'80% (un'altra clausola dice 8%).",
+    "perche_conta": "Cambia il rischio sull'aumento dei prezzi dei materiali.",
+    "domanda_alla_stazione_appaltante": "Quale regime di revisione prezzi si applica: soglia 3% al 90% o 5% all'80%?"
+   },
+   {
+    "titolo": "Foro competente e arbitrato",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare esclude gli arbitri, mentre il CSA li ammette e lo schema di contratto contiene una clausola compromissoria.",
+    "perche_conta": "Determina la sede di risoluzione delle controversie.",
+    "domanda_alla_stazione_appaltante": "Confermate che le controversie sono di competenza del Foro di Avezzano con esclusione dell'arbitrato?"
+   },
+   {
+    "titolo": "Riferimenti normativi per il collegio consultivo",
+    "esito": "vera_minore",
+    "motivo": "Lo schema cita gli artt. 213-215 in un punto e 213-214 in un altro: refuso nei riferimenti.",
+    "perche_conta": "Irrilevante per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie di rivestimento della parete rocciosa",
+    "esito": "vera_rilevante",
+    "motivo": "2250, 2252, 2346 (computo) e 2040 (lista) mq per la stessa lavorazione.",
+    "perche_conta": "Riguarda la lavorazione principale e il prezzo: quantità diverse fra computo e lista su cui si offre.",
+    "domanda_alla_stazione_appaltante": "Quale superficie di rivestimento è vincolante per il computo e la lista delle lavorazioni?"
+   },
+   {
+    "titolo": "Lunghezza delle trincee drenanti",
+    "esito": "vera_rilevante",
+    "motivo": "Relazione 2x70 m, CSA 55+70 m, computo 140 m.",
+    "perche_conta": "Quantità di una lavorazione contabilizzata a misura.",
+    "domanda_alla_stazione_appaltante": "Qual è la lunghezza esatta delle trincee drenanti?"
+   },
+   {
+    "titolo": "Profondità della trincea drenante",
+    "esito": "vera_minore",
+    "motivo": "Scavo 5,5 m, voce fino a 6 m, geocomposito H=5 m e captazione 4 m sono parametri diversi (scavo, limite di voce, altezza pannello, capacità di captazione).",
+    "perche_conta": "Nessuna incidenza diretta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costo e superficie del monitoraggio",
+    "esito": "falsa",
+    "motivo": "33.956,58 è una voce del quadro economico (strumenti, installazione), 23.077,04 è la categoria nel computo: basi diverse.",
+    "perche_conta": "Non è lo stesso dato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto e localizzazione dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "Titoli e toponimi diversi (Villa Santa Maria, Maria Maddalena) fra gli elaborati.",
+    "perche_conta": "Non cambia il cantiere, ma indica documenti di altri progetti riutilizzati.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto nel piano particellare e nello schema di contratto",
+    "esito": "vera_minore",
+    "motivo": "Stesso refuso di titolo fra elaborati.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nei documenti di progetto",
+    "esito": "vera_minore",
+    "motivo": "Il PSC indica Ortona dei Marsi come committente in testata, il piano di manutenzione il Comune di Giove (documento riciclato), la dichiarazione CCNL Trasacco (stazione aggiudicatrice). Refusi di compilazione.",
+    "perche_conta": "Il PSC e il piano di manutenzione con dati di altro ente vanno corretti.",
+    "domanda_alla_stazione_appaltante": "Potete confermare che il piano di manutenzione e il PSC sono riferiti a questo appalto?"
+   },
+   {
+    "titolo": "Data del PSC",
+    "esito": "vera_minore",
+    "motivo": "PSC datato 08/07/2024, elenco elaborati maggio 2025: una data è obsoleta. Una citazione non è stata ritrovata.",
+    "perche_conta": "Possibile versione non aggiornata del PSC.",
+    "domanda_alla_stazione_appaltante": "Qual è la versione vigente del PSC?"
+   },
+   {
+    "titolo": "Prezzo unitario del consolidamento TECCO",
+    "esito": "falsa",
+    "motivo": "147,13 è il risultato dell'analisi, 147,00 il prezzo arrotondato 'da ribassare'.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensioni del prolungamento dei pozzetti",
+    "esito": "vera_minore",
+    "motivo": "Prolunga 200x200 nell'analisi, 100x100 nell'elenco prezzi. Il prezzo di 1.048,80 non corrisponde al prezzo analizzato.",
+    "perche_conta": "Dimensione e prezzo di una voce minore.",
+    "domanda_alla_stazione_appaltante": "Qual è la dimensione della prolunga dei pozzetti?"
+   },
+   {
+    "titolo": "Trasmissione dati del dispositivo finicorsa",
+    "esito": "vera_minore",
+    "motivo": "Wi-fi nell'analisi, NB-IoT nell'elenco. Differenza di specifica per una voce da 3.000 euro.",
+    "perche_conta": "Specifica tecnica da chiarire per la fornitura.",
+    "domanda_alla_stazione_appaltante": "Il dispositivo finicorsa deve essere wi-fi o NB-IoT?"
+   },
+   {
+    "titolo": "Resistenza delle funi metalliche",
+    "esito": "vera_minore",
+    "motivo": "CSA 16.000 kg/cmq (circa 1570 N/mm²), elenco prezzi 1770 N/mm²: specifiche diverse.",
+    "perche_conta": "Il requisito più alto è quello dell'elenco prezzi.",
+    "domanda_alla_stazione_appaltante": "Quale resistenza minima è richiesta per le funi?"
+   },
+   {
+    "titolo": "Classe di rigidità del tubo di scarico",
+    "esito": "falsa",
+    "motivo": "SN 4-8 è il requisito generale, SN 4 è la scelta per la voce DN 400: compatibili.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello di esposizione LEX dello scarificatore",
+    "esito": "falsa",
+    "motivo": "93,0 è il livello senza protezioni, 78,0 è il LEX effettivo con DPI: valori diversi.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Resistenza degli ancoraggi",
+    "esito": "vera_minore",
+    "motivo": "550 N/mm² di resistenza a trazione nominale e f0,2k 500 N/mm² (limite di snervamento) sono grandezze diverse: non realmente in conflitto.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Profondità della falda",
+    "esito": "falsa",
+    "motivo": "Una citazione non ritrovata. Il contesto disponibile dà 2-4 m, il dato 3,50 m non è verificabile e sarebbe comunque compreso nell'intervallo.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore del corpo di frana / coltre instabile",
+    "esito": "falsa",
+    "motivo": "5-7 m è il corpo di frana (DGPV), 2 m la coltre superficiale analizzata nel calcolo: oggetti diversi.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Stabilità del pendio e categoria di sottosuolo",
+    "esito": "falsa",
+    "motivo": "Le due analisi (18.470 superfici con FS 0,855; 27.830 con FS 1,171) sono verifiche diverse (ante e post operam): non è lo stesso dato.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Classi di rischio PAI",
+    "esito": "vera_minore",
+    "motivo": "Relazione generale R3 e R2, relazione geologica R3 e R1 con zone diverse: discordanza di classificazione.",
+    "perche_conta": "Può incidere sulle autorizzazioni, già a carico della stazione appaltante.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Configurazione della tomografia elettrica ERT1",
+    "esito": "vera_minore",
+    "motivo": "48 elettrodi nel testo, 32 nel layout.",
+    "perche_conta": "Nessuno per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Regime della conformità della rete e della CCNL",
+    "esito": "falsa",
+    "motivo": "Il CCNL è chiaramente indicato nel disciplinare (F012 o equivalente F015); la dichiarazione di equivalenza è un modulo con Trasacco come stazione aggiudicatrice.",
+    "perche_conta": "Nessuno.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Scadenza offerte 19 gennaio",
+    "esito": "scartare",
+    "motivo": "Già trattato come contraddizione."
+   },
+   {
+    "titolo": "Dichiarazione di offerta (ribasso in %)",
+    "esito": "scartare",
+    "motivo": "Modulo standard."
+   },
+   {
+    "titolo": "Dichiarazione di offerta (importo base d'asta)",
+    "esito": "scartare",
+    "motivo": "Modulo con campi vuoti."
+   },
+   {
+    "titolo": "Schema di contratto con durata e penale vuote",
+    "esito": "scartare",
+    "motivo": "Modello con campi da compilare."
+   },
+   {
+    "titolo": "Sopralluogo e presa visione",
+    "esito": "tenere",
+    "motivo": "Il disciplinare lo rende obbligatorio a pena di esclusione, mentre la domanda contiene solo la presa visione."
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "scartare",
+    "motivo": "Dichiarazione standard."
+   },
+   {
+    "titolo": "White list",
+    "esito": "scartare",
+    "motivo": "Dichiarazione standard e condizionata."
+   },
+   {
+    "titolo": "Monitoraggio per tre anni",
+    "esito": "tenere",
+    "motivo": "Il CSA richiede la gestione per almeno tre anni, mentre il quadro economico pone i costi di acquisizione dati a carico della SA: da chiarire chi sostiene il costo."
+   },
+   {
+    "titolo": "Incentivo art. 113 D.Lgs 50/2016",
+    "esito": "scartare",
+    "motivo": "Riguarda il quadro economico della SA."
+   },
+   {
+    "titolo": "Coefficiente di sicurezza 0,855",
+    "esito": "scartare",
+    "motivo": "Verifica ante operam, non rilevante per l'offerta."
+   },
+   {
+    "titolo": "Lunghezza ancoraggi",
+    "esito": "tenere",
+    "motivo": "Ancoraggi lunghi 4 m nella relazione di calcolo e relazione generale, 5 m con diametro 32 nell'analisi prezzi: incide sul prezzo."
+   },
+   {
+    "titolo": "Diametro dei fori",
+    "esito": "tenere",
+    "motivo": "Fori di almeno 80 cm per ancoraggi da 28 mm: probabile refuso (cm 80 invece di mm)."
+   },
+   {
+    "titolo": "PAI Autorità Calabria",
+    "esito": "scartare",
+    "motivo": "Refuso di copia nella relazione generale."
+   },
+   {
+    "titolo": "Lista delle lavorazioni datata 25/11/2026",
+    "esito": "scartare",
+    "motivo": "Data di compilazione, non anomala."
+   },
+   {
+    "titolo": "DGUE",
+    "esito": "scartare",
+    "motivo": "Modulo standard."
+   },
+   {
+    "titolo": "Ribasso e costi manodopera nella lista",
+    "esito": "scartare",
+    "motivo": "Campi da compilare."
+   },
+   {
+    "titolo": "Frequenza ancoraggi",
+    "esito": "scartare",
+    "motivo": "Dato concorde (1 ogni 9 mq)."
+   },
+   {
+    "titolo": "Mancata consegna",
+    "esito": "scartare",
+    "motivo": "Clausola ordinaria."
+   },
+   {
+    "titolo": "Limiti offerta tecnica",
+    "esito": "tenere",
+    "motivo": "30 facciate A4 e 10 elaborati A3: limiti da rispettare."
+   }
+  ],
+  "segnalazioni": [
+   "Bando datato 01/12/2026 e scadenza 18-19/01/2027: i tempi sono coerenti con oggi (03/12/2026).",
+   "Il disciplinare fa riferimento a un RUP diverso da quello del bando (Arch. Ruggeri contro ing. Mazzulli): verificare chi firma.",
+   "Il disciplinare indica la scadenza di lunedì 19/01/2027, giorno inesistente: il 19/01/2027 è martedì.",
+   "La relazione generale cita 'Autorità di Bacino Regionale Calabria': refuso di documento riutilizzato, come il Comune di Giove (Terni) nel piano di manutenzione.",
+   "Diametro fori 'non inferiori a cm 80' per ancoraggi da 28 mm: evidente refuso.",
+   "Citazioni non ritrovate negli originali: criterio ribasso nel disciplinare, garanzia 1% del CSA, PSC 'IL COMMITTENTE', data PSC nell'elenco elaborati, falda 3,50 m, titolo DGUE."
+  ]
+ }
+}

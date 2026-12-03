@@ -1,0 +1,390 @@
+{
+ "cig": "BE03263A48",
+ "pubblicata": "2026-11-30",
+ "anac": {
+  "importo": 428298,
+  "scadenza": "2026-12-10"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 428.298,00 €."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Oneri di sicurezza: 11.325,97 o 11.352,97: 428.297,92 € = 11.325,97 € + 109.839,55 € + 307.132,40 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 18/12/2026, la pagina della gara oggi 16/12/2026 (12:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "info",
+   "testo": "Il dato ANAC (10/12/2026) non è aggiornato: la pagina della gara dice 16/12/2026."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (4 volte)."
+  }
+ ],
+ "correzioni": {
+  "scadenza_offerte": "16/12/2026 ore 12:00 (pagina della gara, rettifiche comprese)",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Lavori € 428.297,92 confermati dal disciplinare, dal CSA e dal Q.E. (307.132,40 + 109.839,55 + 11.325,97 = 428.297,92). Il CSA cita € 522.523,46 comprensivo di IVA: 428.297,92 + 94.225,54 (IVA 22%) = 522.523,46, quindi la base è diversa e non c'è contraddizione. Il totale Q.E. è 631.887,82 (428.297,92 + 203.589,90); il CUP riporta lo stesso importo arrotondato a 631.888,00."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 307.132,40 a misura soggetti a ribasso, confermato dal disciplinare e dal Q.E. (voce A1). Il CSA indica 428.297,92 come totale dei lavori, che è una base diversa. Il disciplinare chiarisce che il ribasso si applica a un importo comprensivo della manodopera, che però non è ribassabile."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 109.839,55, non ribassabile (art. 41 c.14). Obbligo di indicare in offerta i costi della manodopera e gli oneri di sicurezza aziendali, pena esclusione: confermato nel disciplinare."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 11.325,97 confermato in disciplinare, CSA e Q.E. Gli altri valori (11.352,97 nella stima incidenza sicurezza e 147,39 in un passo del CSA) sono incongruenze interne trattate nelle contraddizioni; per l'offerta vale 11.325,97."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura. Il CSA (428.297,92) indica il totale dei lavori, mentre il disciplinare (307.132,40) indica la parte a misura al netto di manodopera e sicurezza: sono basi di calcolo diverse. Nessun lavoro a corpo."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare scrive 'giorni 120 (novanta)'. Relazione tecnica (circa 120 giorni), cronoprogramma (1 aprile - 1 agosto 2027) e fascicolo (01/10/2026 - 28/01/2027) puntano a circa 120 giorni, quindi 'novanta' è probabilmente un refuso. Va confermato con la stazione appaltante perché incide su penali e programma. Lo schema di contratto lascia il numero di giorni in bianco."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OG3 classe II prevalente da € 355.511,87 confermata (la somma con OS12-A 36.843,05 e OS10 35.943,00 dà 428.297,92). Il disciplinare dichiara OS12-A e OS10 assorbite nella prevalente; il CSA le elenca sotto 'categorie scorporabili e subappaltabili'. Va chiarito, perché incide sui requisiti di qualificazione e sul subappalto. L'importo OG3 in lettere nel CSA è errato: le cifre sono coerenti con l'83,01%."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con inversione procedimentale ed esclusione automatica (metodo C), come da disciplinare. Il richiamo dello schema di contratto alla procedura negoziata e all'art. 108 c.1 sembra un modello non aggiornato."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Nei contesti non risulta alcun sopralluogo di gara, né obbligatorio né facoltativo. Il verbale di sopralluogo citato nel CSA riguarda l'accertamento prima della consegna dei lavori."
+   },
+   "scadenza_offerte": {
+    "esito": "risolto_dal_codice",
+    "nota": "Il disciplinare riporta due date diverse per il termine perentorio delle ore 12:00: 16/12/2026 e 15/12/2026. Prudenzialmente va rispettata la più anticipata (15/12) finché la stazione appaltante non chiarisce. Prima sessione di gara 18/12/2026 ore 09:30.",
+    "valore_codice": "16/12/2026 ore 12:00 (pagina della gara, rettifiche comprese)"
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti entro il 09/12/2026. Risposte e rettifiche nella sezione FAQ entro il 12/12/2026. Le rettifiche agli atti sono pubblicate nella procedura almeno 6 giorni prima della scadenza offerte."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati solo la garanzia provvisoria all'1% del valore complessivo della procedura e la definitiva al 5% dell'importo contrattuale. Nei contesti non sono verificabili l'efficacia a 180 giorni, la polizza CAR, la RC decennale e la cauzione dell'1% per il ripiegamento del cantiere."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Caserta. Il Settore Gare e Appalti gestisce la gara, il Settore Viabilità è il settore tecnico: sono ruoli diversi. Nel disciplinare il RUP è l'Arch. Cornelio Socci, mentre la relazione tecnica indica l'Arch. Enrico Di Zazzo. Il Dott. Alessio Rossi è responsabile di fase per l'affidamento."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare attribuisce al TAR le controversie della procedura di gara. Il CSA tratta le controversie di esecuzione del contratto (arbitrato, rifiutabile entro 20 giorni dall'aggiudicazione, solo se il bando prevede la clausola compromissoria). Il disciplinare non dice se la clausola sarà inserita: da chiarire."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Ammesso ex art. 119 e art. 2.13 CSA, solo se indicato in offerta; vietati l'affidamento integrale e la prevalente esecuzione della categoria prevalente; autorizzazione preventiva della stazione appaltante. Il divieto di subappalto ai partecipanti alla gara non risulta dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Durata dell'appalto espressa in due modi",
+    "esito": "vera_rilevante",
+    "motivo": "Nella stessa frase del disciplinare (3.2) la durata è '120' in cifre e 'novanta' in lettere. Gli altri documenti (relazione tecnica, cronoprogramma, fascicolo) indicano circa 120 giorni.",
+    "perche_conta": "La durata determina il programma di cantiere, i costi e il calcolo delle penali. Con 90 giorni i tempi sarebbero inferiori del 25%.",
+    "domanda_alla_stazione_appaltante": "Il termine di esecuzione è 120 o 90 giorni naturali e consecutivi dal verbale di consegna?"
+   },
+   {
+    "titolo": "Scadenza caricamento offerte: 16/12/2026 o 15/12/2026",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica due date diverse per il termine perentorio delle ore 12:00. Il contesto conferma entrambe.",
+    "perche_conta": "Il caricamento è perentorio e oltre il termine la piattaforma non accetta documenti. Sbagliare di un giorno significa esclusione.",
+    "domanda_alla_stazione_appaltante": "Qual è la data esatta, 15/12/2026 o 16/12/2026, del termine perentorio per il caricamento delle offerte?"
+   },
+   {
+    "titolo": "Scadenza offerte: disciplinare contro cronoprogramma",
+    "esito": "vera_minore",
+    "motivo": "Il cronoprogramma prevede l'acquisizione offerte dal 4/12/2026 al 4/1/2027. È un elaborato di programmazione di progetto, mentre la scadenza vincolante è quella del disciplinare.",
+    "perche_conta": "Per l'impresa conta solo la data del disciplinare. Le date del cronoprogramma (aggiudicazione, stipula, inizio lavori) sono indicative e già superate dai fatti.",
+    "domanda_alla_stazione_appaltante": "Il cronoprogramma sarà aggiornato? Si conferma che per l'offerta vale solo il termine del disciplinare?"
+   },
+   {
+    "titolo": "Importo totale del progetto (CUP vs cronoprogramma)",
+    "esito": "falsa",
+    "motivo": "631.888,00 (CUP) è l'arrotondamento di 631.887,82 (cronoprogramma e Q.E.). È lo stesso dato.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo OG3: cifre diverse dalle lettere",
+    "esito": "vera_minore",
+    "motivo": "Il CSA riporta 355.511,87 in cifre e 'duecentosettantottomilacento/00' in lettere (278.100). Le cifre sono coerenti con l'83,01% e con la somma delle categorie (355.511,87 + 36.843,05 + 35.943,00 = 428.297,92), quindi l'errore è nelle lettere.",
+    "perche_conta": "La classifica richiesta (OG3 II) non cambia con nessuno dei due importi, ma l'errore andrebbe corretto per non creare dispute interpretative.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'importo OG3 è € 355.511,87 e che la dicitura in lettere è un refuso?"
+   },
+   {
+    "titolo": "Oneri di sicurezza: 11.325,97 o 11.352,97",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare, CSA e Q.E. indicano 11.325,97. La stima incidenza sicurezza riporta 11.352,97 (2,651%), probabile trasposizione di cifre.",
+    "perche_conta": "La differenza è di € 27 sugli oneri non ribassabili, ma l'importo va indicato correttamente in offerta.",
+    "domanda_alla_stazione_appaltante": "Gli oneri di sicurezza non soggetti a ribasso sono € 11.325,97 come nel Q.E. e nel disciplinare?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "428.297,92 € = 11.325,97 € + 109.839,55 € + 307.132,40 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Oneri non soggetti a ribasso: 147,39 nel CSA",
+    "esito": "vera_rilevante",
+    "motivo": "Un passo del CSA dichiara che gli oneri del PSC non soggetti a ribasso assommano a € 147,39, mentre tutti gli altri atti indicano 11.325,97.",
+    "perche_conta": "L'impresa dichiara in offerta di aver tenuto conto degli oneri. Una cifra errata nella dichiarazione contrattuale può dare luogo a contestazioni sulla componente non ribassabile.",
+    "domanda_alla_stazione_appaltante": "L'importo di € 147,39 nel CSA è un refuso? Gli oneri di sicurezza vincolanti sono € 11.325,97?"
+   },
+   {
+    "titolo": "Penale giornaliera per ritardo diversa tra disciplinare/CSA e schema contratto",
+    "esito": "vera_rilevante",
+    "motivo": "La citazione 0,5‰-1,5‰ proviene dal disciplinare (il CSA rinvia all'art. 2.14). Lo schema di contratto indica 0,3‰-1‰. Il tetto del 10% è identico.",
+    "perche_conta": "La penale incide direttamente sul rischio economico in caso di ritardo.",
+    "domanda_alla_stazione_appaltante": "Quale misura di penale giornaliera si applica (art. 2.14 CSA, 0,5‰-1,5‰ o schema contratto 0,3‰-1‰) e con quale valore puntuale?"
+   },
+   {
+    "titolo": "Contributo ANAC: 33 o 250 euro",
+    "esito": "falsa",
+    "motivo": "Il disciplinare indica il contributo a carico dell'operatore (€ 33,00); il Q.E. riporta la voce B6 di € 250 tra le somme a disposizione della stazione appaltante. Sono dati diversi.",
+    "perche_conta": "Nessun impatto: l'impresa versa € 33,00.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo imposta di bollo: 120 o 16 euro",
+    "esito": "falsa",
+    "motivo": "€ 120 è il bollo sul contratto (MUI), € 16 è il bollo sull'offerta tramite F23. Sono atti diversi.",
+    "perche_conta": "L'impresa deve versare € 16 con la domanda. Il bollo da 120 è dovuto alla stipula. L'F23 è intitolato 'procedura negoziata', ma il codice tributo e l'importo sono quelli corretti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di procedura: aperta/telematica o negoziata",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare descrive una procedura aperta sotto soglia con minor prezzo, inversione procedimentale e gara aperta anche a operatori non accreditati. Lo schema di contratto richiama una negoziata ex art. 50 c.1 lett. c con operatori dell'elenco fiduciario e art. 108 c.1: è un modello non aggiornato. Il bollo F23 parla anch'esso di 'procedura negoziata'.",
+    "perche_conta": "Per partecipare vale il disciplinare. L'errore va corretto prima della stipula perché le premesse del contratto sarebbero errate.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la procedura è aperta e che le premesse dello schema di contratto verranno corrette?"
+   },
+   {
+    "titolo": "Foro competente: TAR o arbitrato",
+    "esito": "falsa",
+    "motivo": "Il disciplinare riguarda le controversie della procedura di gara (TAR). Il CSA disciplina le controversie di esecuzione del contratto con la clausola compromissoria, opzionale e inserita solo se il bando la prevede. Sono ambiti diversi.",
+    "perche_conta": "Resta da chiarire se la clausola compromissoria verrà inserita, perché incide sulla gestione del contenzioso in cantiere.",
+    "domanda_alla_stazione_appaltante": "Nel contratto sarà inserita la clausola compromissoria arbitrale?"
+   },
+   {
+    "titolo": "Committente: Società o Amministrazione Provinciale",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare usa una volta il termine 'Società' (probabile residuo di modello). Il committente è la Provincia di Caserta.",
+    "perche_conta": "Refuso nelle clausole di riserva della stazione appaltante, senza effetti sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP: nomi diversi",
+    "esito": "vera_minore",
+    "motivo": "La relazione tecnica (21.08.2026) indica l'Arch. Enrico Di Zazzo come RUP, il disciplinare l'Arch. Cornelio Socci. Probabile cambio di nomina successivo; il disciplinare, più recente, prevale.",
+    "perche_conta": "Serve per sapere chi contattare e a chi indirizzare le comunicazioni. Non incide sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Chi è l'attuale RUP della procedura?"
+   },
+   {
+    "titolo": "Codici strada: S.P. 430 o S.P. 608 come oggetto dei ponti",
+    "esito": "falsa",
+    "motivo": "Le due citazioni non sono state ritrovate nei documenti originali. Nei contesti disponibili il titolo è sempre S.P. 328 (ex SS 430) e S.P. 329 (ex SS 608): la denominazione ex statale non è un'incongruenza.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Strade interessate dalla relazione tecnica",
+    "esito": "vera_minore",
+    "motivo": "Nella relazione tecnica il paragrafo sulle barriere cita le S.P. 35, 107 e 189, estranee a questo progetto (S.P. 328 e 329). Probabile copia da altro progetto.",
+    "perche_conta": "Il paragrafo è la base della classificazione delle barriere: va verificato che la classe delle barriere da fornire (OS12-A, € 36.843,05) sia quella del computo.",
+    "domanda_alla_stazione_appaltante": "La classificazione dei dispositivi di ritenuta della relazione tecnica si riferisce a questo appalto? Quale classe va fornita?"
+   },
+   {
+    "titolo": "Strada indicata nel piano di manutenzione",
+    "esito": "vera_minore",
+    "motivo": "Il piano di manutenzione cita la 'Sp 165' nel titolo del corpo d'opera, ma poi richiama le S.P. 328 e 329. Refuso.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codici struttura dei ponti: 329xxx o 328xxx",
+    "esito": "falsa",
+    "motivo": "Sono ponti diversi: i codici 328xxx appartengono alla S.P. 328 e i 329xxx alla S.P. 329. La stima manodopera elenca entrambi i gruppi.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto dei lavori: ponti o piattaforma stradale",
+    "esito": "falsa",
+    "motivo": "La Relazione CAM parla di 'risanamento della piattaforma stradale' come descrizione generale del criterio, poi elenca gli stessi ponti dell'appalto. Non cambia l'oggetto.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Natura dell'intervento: ordinaria o straordinaria",
+    "esito": "vera_minore",
+    "motivo": "Il PSC titola 'Manutenzione Straordinaria' ma nel testo scrive 'manutenzione straordinaria' al paragrafo sul cantiere (estratto con spaziatura anomala), con titolo e testo non allineati nella scansione. Differenza nominale.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Classe di traffico: tipo I o tipo III",
+    "esito": "vera_minore",
+    "motivo": "La relazione tecnica cita il traffico di tipo I (studio standardizzato) e poi, per le S.P. 35/107/189 con 15% di mezzi pesanti, il tipo III. I due passaggi sembrano riferirsi a basi diverse e riflettono un testo non allineato.",
+    "perche_conta": "La classe di traffico determina la classe minima delle barriere. Va verificato quella prevista dal computo.",
+    "domanda_alla_stazione_appaltante": "Quale tipo di traffico e quale classe di barriere sono da considerare per le strutture oggetto di appalto?"
+   },
+   {
+    "titolo": "Tipo di strada: locale F o extraurbana secondaria C",
+    "esito": "vera_minore",
+    "motivo": "La relazione tecnica usa nello stesso documento sia 'strada locale di Tipo F' sia 'extraurbana secondaria C'. Incongruenza di testo, legata alla stessa classificazione delle barriere.",
+    "perche_conta": "Come sopra: la classe di barriera da fornire dipende dal tipo di strada.",
+    "domanda_alla_stazione_appaltante": "Qual è la classificazione stradale di riferimento per le barriere?"
+   },
+   {
+    "titolo": "Decespugliamento: 1.400+4.800 mq o 19.600 mq",
+    "esito": "falsa",
+    "motivo": "I contesti mostrano solo la voce n.1 del computo (1.400 mq) e la voce n.34 della stima manodopera (19.600 mq), con lo stesso codice di tariffa ma numeri d'ordine diversi. Non è dimostrato che siano la stessa voce; la somma 1.400+4.800 non emerge dai contesti.",
+    "perche_conta": "Se lo stesso lavoro avesse quantità diverse tra computo e stima, cambierebbe il prezzo; i contesti però non lo provano.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine dei lavori: cronoprogramma, fascicolo e PSC",
+    "esito": "vera_minore",
+    "motivo": "Il cronoprogramma prevede esecuzione 1/4/2027 - 1/8/2027; il fascicolo dell'opera indica inizio 01/10/2026 e fine 28/01/2027. Le date del fascicolo sono già passate o inconciliabili con la gara in corso. In entrambi i casi la durata è circa 120 giorni.",
+    "perche_conta": "L'inizio reale dipende da aggiudicazione, stipula e consegna: le date dei documenti di sicurezza vanno considerate non vincolanti ma dovranno essere aggiornate dal CSE.",
+    "domanda_alla_stazione_appaltante": "Il fascicolo e il PSC saranno aggiornati con le date effettive di cantiere?"
+   },
+   {
+    "titolo": "Termine di emissione del certificato di pagamento",
+    "esito": "falsa",
+    "motivo": "7 giorni valgono per i certificati degli acconti per SAL; 5 giorni riguardano il certificato per le maggiori somme da revisione prezzi. Sono casi diversi.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello LEX della scarificatrice",
+    "esito": "falsa",
+    "motivo": "LEX 93,0 è il livello senza protezioni, LEX(effettivo) 78,0 quello con DPI: sono grandezze diverse nella stessa scheda.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello di esposizione della verniciatrice",
+    "esito": "falsa",
+    "motivo": "Il contesto mostra la scheda del decespugliatore: 75,0 è il LA,eq effettivo e 74,0 il LEX effettivo, grandezze diverse. La citazione non conferma la contraddizione sulla verniciatrice.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Acciaio da forno elettrico: 75% o 65%",
+    "esito": "falsa",
+    "motivo": "75% vale per gli usi strutturali, 65% per quelli non strutturali: sono criteri diversi del CAM.",
+    "perche_conta": "Nessun effetto: vanno rispettati entrambi per i rispettivi usi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dell'appalto nei documenti: CSA e Q.E.",
+    "esito": "falsa",
+    "motivo": "Lo schema di contratto è un modello con importo da compilare; il Q.E. e il CSA danno importi coerenti con quelli di gara. Non è una discordanza.",
+    "perche_conta": "L'importo contrattuale sarà determinato dal ribasso offerto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto dei lavori: ponti sulla S.P. 608 o ulteriori strade",
+    "esito": "falsa",
+    "motivo": "Il contesto dello schema di contratto riporta i ponti sulle S.P. 328 e S.P. 329 (ex SS 430 ed ex SS 608); la citazione con la sola S.P. 608 non è confermata. Il PSC non parla di altre strade.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "CIG non compilato",
+    "esito": "scartare",
+    "motivo": "I campi vuoti del CSA e dello schema di contratto sono modelli da compilare. Il CIG BE03263A48 è nel disciplinare e nel modello F23."
+   },
+   {
+    "titolo": "Sopralluogo di gara non indicato",
+    "esito": "tenere",
+    "motivo": "Nei documenti non risulta alcun sopralluogo di gara. Conviene farsi confermare che non è richiesto prima di presentare l'offerta."
+   },
+   {
+    "titolo": "Procedura di gara incerta",
+    "esito": "scartare",
+    "motivo": "Già trattata nelle contraddizioni (modello di contratto non aggiornato); il disciplinare è chiaro sulla procedura aperta."
+   },
+   {
+    "titolo": "Termini ridotti per urgenza",
+    "esito": "scartare",
+    "motivo": "Non è un'incertezza: è una scelta dichiarata dalla stazione appaltante (art. 71 c.3). Resta rilevante come promemoria sui tempi."
+   },
+   {
+    "titolo": "Elementi vuoti negli schemi",
+    "esito": "tenere",
+    "motivo": "Nel CSA mancano il materiale e lo spessore dei supporti segnaletici ($MANUAL$), che incidono sulla fornitura. Gli altri campi vuoti dello schema di contratto sono modelli."
+   },
+   {
+    "titolo": "Committente del PSC",
+    "esito": "scartare",
+    "motivo": "L'ing. Palmieri è dirigente della Provincia e firma per il committente: non c'è contrasto."
+   },
+   {
+    "titolo": "Fascicolo dell'opera incompleto",
+    "esito": "scartare",
+    "motivo": "Riguarda la documentazione di sicurezza e non incide su offerta o prezzo."
+   },
+   {
+    "titolo": "Riferimenti normativi obsoleti",
+    "esito": "scartare",
+    "motivo": "Il D.Lgs. 50/2016 nella relazione tecnica è un residuo di modello. La gara è regolata dal D.Lgs. 36/2023."
+   },
+   {
+    "titolo": "Pacchetto stradale del piano di manutenzione",
+    "esito": "scartare",
+    "motivo": "Sono valori tipici di un manuale d'uso; gli spessori effettivi si ricavano dal computo."
+   },
+   {
+    "titolo": "Dati vibrazionali e rumore da verificare",
+    "esito": "scartare",
+    "motivo": "Riguarda le valutazioni del PSC, a carico dell'impresa nel suo POS."
+   },
+   {
+    "titolo": "Documenti CSA contrattuali e CAM",
+    "esito": "tenere",
+    "motivo": "La Relazione CAM richiede dichiarazioni da allegare all'offerta (es. impegno al rifornimento in impianti conformi): vanno predisposte per tempo."
+   },
+   {
+    "titolo": "Consenso FVOE e dichiarazione CCNL da completare",
+    "esito": "tenere",
+    "motivo": "Il modulo FVOE firmato digitalmente e la dichiarazione CCNL (F012 Edilizia Industria) sono adempimenti da inserire nel plico."
+   }
+  ],
+  "segnalazioni": [
+   "Il disciplinare ha due date diverse per la scadenza (15/12 e 16/12/2026): oggi è il 3/12/2026, mancano meno di due settimane. Le rettifiche agli atti sono previste almeno 6 giorni prima della scadenza (cioè entro il 9-10/12), mentre i quesiti si chiudono il 9/12: i tempi per ottenere risposte sono molto stretti.",
+   "Il fascicolo dell'opera indica inizio lavori 01/10/2026: data già passata e non compatibile con la gara in corso (aggiudicazione prevista a gennaio 2027 secondo il cronoprogramma).",
+   "OS12-A (€ 36.843,05, 8,60%) e OS10 (€ 35.943,00, 8,39%) sono 'assorbite' nella OG3 secondo il disciplinare, ma 'scorporabili e subappaltabili' secondo il CSA: va chiarito perché incide sui requisiti di qualificazione.",
+   "Nella citazione del CSA sul subappalto compare 'art. 36/2023' al posto dell'art. 119 (il contesto originale riporta art. 119): refuso di estrazione, nessun problema nel documento.",
+   "Nel CSA l'importo OG3 in lettere (278.100) è errato rispetto alle cifre (355.511,87).",
+   "Il F23 prescrive 'bollo per procedura negoziata' mentre la procedura è aperta: verificare con la stazione appaltante che il codice tributo sia corretto.",
+   "Il piano di manutenzione cita 'Sp 165' e la relazione tecnica le S.P. 35, 107, 189: residui di altri progetti, da non considerare per l'appalto.",
+   "Nell'estratto sulla durata la citazione 'novanta' del disciplinare è l'unico riferimento a 90 giorni in tutti i documenti."
+  ]
+ }
+}

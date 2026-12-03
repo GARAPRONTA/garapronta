@@ -1,0 +1,299 @@
+{
+ "cig": "BE0286180E",
+ "pubblicata": "2026-11-27",
+ "anac": {
+  "importo": 292812,
+  "scadenza": "2026-12-13"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 292.811,85 € = 292.811,85 € (bando/disciplinare); coincide con il valore ANAC (292.812,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 14/12/2026, la pagina della gara oggi 13/12/2026 (12:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 13/12/2026 (domenica) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (6 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "292.811,85 € = 292.811,85 €",
+  "scadenza_offerte": "13/12/2026 ore 12:00 (pagina della gara, rettifiche comprese)",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "292.811,85 € (A1+A4) confermato da bando e quadro economico. 333.103,97 è l'importo complessivo del progetto, comprensivo di somme a disposizione e IVA. 292.500,00 è la sola voce A1 senza gli oneri indiretti."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "290.569,50 € confermato dal disciplinare in due punti. Coerente con 292.811,85 meno 2.242,35."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "129.682,32 € confermato da disciplinare, bando e quadro economico. L'incidenza del 44,336% compare nel contesto di un'altra citazione."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "2.242,35 € confermato dal disciplinare. Il quadro economico riporta 1.930,50 diretti e 311,85 indiretti, che sommati danno 2.242,35. Il disciplinare li definisce 'da interferenze', mentre il quadro economico distingue diretti e indiretti: differenza terminologica."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "Il capitolato è un modello con campi @INSMAN non compilati. Il quadro economico indica solo 'lavori a misura'. Il contratto 'a corpo e a misura' non è quindi un dato certo."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "10 giorni naturali consecutivi dal verbale di consegna, entro il 31/12/2026, confermato da disciplinare e capitolato. Il valore 66 del PSC è una discordanza separata. Il termine del 31/12/2026 è molto ravvicinato rispetto alla scadenza offerte del 13/12/2026."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica OS1 nella tabella e OG1 al par. 6.3: la discordanza è reale e non risolta."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con inversione procedimentale, confermato da bando e disciplinare."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare richiede di dichiarare l'avvenuto sopralluogo, mentre il bando lo definisce facoltativo."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "13/12/2026 ore 12:00, coerente tra bando e disciplinare, ed è ancora futura rispetto a oggi (3/12/2026). Apertura il 14/12/2026 ore 10:30."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "08/12/2026 ore 12:00, coerente tra bando e disciplinare e ancora futura."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria 2% pari a 5.856,24 € con validità di 180 giorni, confermata. Le riduzioni e l'anticipazione citate nel valore non sono comprese nei contesti forniti: vanno verificate."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica Comunità Montana Tanagro-Alto e Medio Sele. Capitolato e cronoprogramma usano 'Sele Tanagro': probabile variante di denominazione dello stesso ente."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Il TAR è competente per le controversie di gara. Il foro di Salerno vale per l'accordo bonario non raggiunto, come da capitolato. L'esclusione dell'arbitrato è confermata."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto ammesso ex art. 119 con indicazione obbligatoria in offerta, divieto di subappalto integrale, della prevalente esecuzione della categoria prevalente e a cascata, confermato. Il limite del 50% è nella tabella del disciplinare."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Categoria SOA richiesta",
+    "esito": "vera_rilevante",
+    "motivo": "La tabella del disciplinare indica OS1 classifica I come prevalente, mentre il par. 6.3 richiede l'attestazione SOA per OG1 classe I o superiore. Sono categorie diverse e il requisito di partecipazione è ambiguo.",
+    "perche_conta": "Un'impresa con solo OS1 o solo OG1 rischia l'esclusione o la partecipazione senza titolo.",
+    "domanda_alla_stazione_appaltante": "Quale categoria SOA è richiesta per partecipare: OS1 (tabella) o OG1 (par. 6.3)?"
+   },
+   {
+    "titolo": "Importo totale dei lavori e importo del progetto",
+    "esito": "falsa",
+    "motivo": "Sono importi con basi di calcolo diverse. 292.811,85 è il totale lavori (A1+A4). 292.500,00 è la voce A1 senza oneri indiretti. 333.103,97 è l'importo complessivo del progetto con somme a disposizione e IVA. Il PSC usa 292.811,85, coerente.",
+    "perche_conta": "Nessun impatto: l'importo a base di gara è 292.811,85.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'appalto",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare, bando e capitolato indicano 10 giorni. Il PSC riporta 'Durata Lavori 66' nel calcolo uomini/giorno. Per le sole voci di cronoprogramma, 66 non è coerente con 10.",
+    "perche_conta": "Cambia la pianificazione del cantiere, le penali, l'organizzazione della squadra e il costo della manodopera.",
+    "domanda_alla_stazione_appaltante": "La durata contrattuale è di 10 giorni o di 66 (come nel PSC)? In caso di 10 giorni, il PSC va aggiornato?"
+   },
+   {
+    "titolo": "Durate delle voci del cronoprogramma",
+    "esito": "vera_minore",
+    "motivo": "La stessa voce vale 6 nel cronoprogramma e 3 nel PSC. Nel PSC il diagramma è senza unità di misura chiara e potrebbe essere un numero di ID di riga, non una durata.",
+    "perche_conta": "Dato di dettaglio, sovrastato dalla discordanza sulla durata complessiva.",
+    "domanda_alla_stazione_appaltante": "Da includere nel chiarimento sul cronoprogramma e sulla durata."
+   },
+   {
+    "titolo": "Sopralluogo obbligatorio o facoltativo",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede che l'operatore sia tenuto alla visita e dichiari l'avvenuto sopralluogo a pena di partecipazione, mentre il bando lo definisce facoltativo.",
+    "perche_conta": "Dichiarare un sopralluogo non effettuato, o ometterlo, può comportare esclusione o falsa dichiarazione.",
+    "domanda_alla_stazione_appaltante": "Il sopralluogo è obbligatorio o facoltativo? Va attestato in modo specifico o basta dichiararlo?"
+   },
+   {
+    "titolo": "Premio di accelerazione",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare esclude espressamente premi di accelerazione; il capitolato (art. 2.5) li prevede per contratti PNRR/PNC. Il finanziamento indicato è FOSMIT regionale, non PNRR.",
+    "perche_conta": "Incide su una possibile entrata aggiuntiva e sul regime penali/premi.",
+    "domanda_alla_stazione_appaltante": "Il premio di accelerazione è escluso come da disciplinare? L'art. 2.5 del capitolato è da considerarsi non applicabile?"
+   },
+   {
+    "titolo": "Tetto massimo delle penali",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato prevede un tetto del 10% (art. 2.4) e, nella clausola PNRR, del 20%. Il disciplinare rinvia al capitolato.",
+    "perche_conta": "Il limite incide sull'esposizione economica massima dell'impresa.",
+    "domanda_alla_stazione_appaltante": "Qual è il tetto massimo delle penali e la penale giornaliera applicabile?"
+   },
+   {
+    "titolo": "Termine per la sostituzione dell'ausiliario",
+    "esito": "falsa",
+    "motivo": "La citazione sul termine di 1 giorno non è stata ritrovata nei documenti originali, quindi la contraddizione non è confermata. Il termine di dieci giorni è verificato.",
+    "perche_conta": "Nessun impatto confermabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di concorrenti da verificare",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare indica la migliore offerta e le successive quattro (5), poi 'primi tre', poi primo più due (3). Riguarda la procedura interna della stazione appaltante.",
+    "perche_conta": "Incide solo marginalmente sulle probabilità di verifica documentale, non sui requisiti o sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Quanti concorrenti verranno verificati dopo l'inversione procedimentale: 3 o 5?"
+   },
+   {
+    "titolo": "Denominazione della committente",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare usa 'Comunità Montana Tanagro-Alto e Medio Sele'; capitolato e cronoprogramma 'Comunità Montana Sele Tanagro', con stessa sede, PEC e partita IVA. Si tratta dello stesso ente con denominazione abbreviata.",
+    "perche_conta": "Non cambia committente.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Nome del progetto FOSMIT/FORMIT",
+    "esito": "vera_minore",
+    "motivo": "Le diciture FOSMIT e FORMIT sono varianti dello stesso progetto, identificato con CIG, CUP e importo. Refuso.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto dell'appalto: strade o alvei",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato descrive sfalcio e pulizia di pertinenze stradali; il piano di manutenzione descrive pulizia di argini e alvei, con vegetazione che ostacola il deflusso.",
+    "perche_conta": "Cambia lavorazioni, mezzi, rischi di cantiere e prezzi.",
+    "domanda_alla_stazione_appaltante": "Le lavorazioni riguardano pertinenze stradali, alvei e argini, o entrambi? Quale elenco delle località è vincolante?"
+   },
+   {
+    "titolo": "Ente proprietario delle strade",
+    "esito": "falsa",
+    "motivo": "La citazione sulle strade di proprietà comunali non è stata ritrovata negli originali. Il confronto col cronoprogramma (che indica il committente) non è comunque lo stesso dato.",
+    "perche_conta": "Non confermata.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Disponibilità delle aree",
+    "esito": "vera_minore",
+    "motivo": "La relazione generale esclude espropri perché i terreni sono pubblici. L'art. 2.1 del capitolato è una clausola tipo sulle aree oggetto di esproprio, con campo @INSMAN non compilato. È un residuo del modello.",
+    "perche_conta": "Probabile testo standard, con impatto limitato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Modalità di esecuzione",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione generale prevede amministrazione diretta con operai idraulico-forestali dell'ente, mentre bando e disciplinare indicano un appalto aggiudicato a un'impresa.",
+    "perche_conta": "Mette in dubbio l'effettiva affidabilità dei lavori all'impresa e il loro perimetro.",
+    "domanda_alla_stazione_appaltante": "I lavori sono interamente appaltati all'impresa aggiudicataria? Come va letto il riferimento all'amministrazione diretta?"
+   },
+   {
+    "titolo": "Piano di sicurezza",
+    "esito": "vera_rilevante",
+    "motivo": "L'art. 3.2 del capitolato prevede un piano di sicurezza sostitutivo e, nelle alternative, l'osservanza del PSC. Il testo contiene entrambe le ipotesi, ma il progetto include un PSC.",
+    "perche_conta": "Cambia adempimenti e costi dell'appaltatore (redazione del POS/piano sostitutivo entro 30 giorni).",
+    "domanda_alla_stazione_appaltante": "Il cantiere è soggetto a PSC (art. 90 c. 3 D.Lgs. 81/2008) o l'appaltatore deve redigere un piano sostitutivo?"
+   },
+   {
+    "titolo": "Nome del coordinatore per la progettazione",
+    "esito": "falsa",
+    "motivo": "Sono due forme dello stesso nominativo (Dr.for. Angelo Ceres / Dr.Angelo Ceres): variazione di titolo, non vera contraddizione.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Rettifiche e comunicazioni della pagina della gara sul portale",
+    "esito": "tenere",
+    "motivo": "Non risultano rettifiche. Va verificato il portale prima dell'offerta, dato che la scadenza è vicina."
+   },
+   {
+    "titolo": "Importi da compilare nel capitolato",
+    "esito": "tenere",
+    "motivo": "I campi @INSMAN non sono compilati in importi e categoria: il capitolato è uno schema e prevalgono gli importi del disciplinare."
+   },
+   {
+    "titolo": "Termine di consegna dei lavori",
+    "esito": "tenere",
+    "motivo": "Il termine della consegna dalla stipula è lasciato in bianco. Incide sulla pianificazione, specie con scadenza al 31/12/2026."
+   },
+   {
+    "titolo": "Percentuale di anticipazione nel capitolato",
+    "esito": "scartare",
+    "motivo": "Il capitolato non indica la percentuale ma non contraddice il 20% del disciplinare: è un rinvio normale."
+   },
+   {
+    "titolo": "Oneri di sicurezza nel PSC",
+    "esito": "scartare",
+    "motivo": "La frase citata è generica e non dimostra incoerenza con i 2.242,35 del quadro economico."
+   },
+   {
+    "titolo": "Coordinatore per l'esecuzione e impresa",
+    "esito": "scartare",
+    "motivo": "È normale che CSE e impresa non siano ancora nominati in fase di gara."
+   },
+   {
+    "titolo": "Quadro economico incompleto nei documenti",
+    "esito": "scartare",
+    "motivo": "La citazione non è stata ritrovata negli originali e il quadro economico è invece leggibile."
+   },
+   {
+    "titolo": "CUP mancante",
+    "esito": "scartare",
+    "motivo": "Il contesto originale riporta il CUP B17G26000390002: la segnalazione è errata."
+   },
+   {
+    "titolo": "Localizzazione degli interventi",
+    "esito": "tenere",
+    "motivo": "Il PSC indica 'Comune di Oliveto Citra' come indirizzo ma lavori in più comuni: l'elenco delle località e dei comuni deve essere chiaro per la stima."
+   },
+   {
+    "titolo": "Richiami normativi del progetto",
+    "esito": "tenere",
+    "motivo": "La relazione cita D.Lgs. 50/2016 e DPR 207/2010, abrogati. Non incide sulla gara, ma segnala un progetto non aggiornato."
+   },
+   {
+    "titolo": "Applicabilità delle clausole PNRR/PNC",
+    "esito": "tenere",
+    "motivo": "Il capitolato impone obblighi PNRR (relazione di genere, DNSH) mentre il finanziamento è FOSMIT. Si collega alla contraddizione sul premio di accelerazione."
+   },
+   {
+    "titolo": "Avvalimento e numero dipendenti nel modello",
+    "esito": "scartare",
+    "motivo": "Il modello usa una dicitura condizionata standard e i campi vanno compilati dal concorrente."
+   },
+   {
+    "titolo": "Riduzioni della garanzia provvisoria",
+    "esito": "scartare",
+    "motivo": "Il modello e il disciplinare rinviano all'art. 106 c. 8: le riduzioni sono quelle di legge, nessuna contraddizione."
+   },
+   {
+    "titolo": "Tracciabilità: campo CIG vuoto nel modulo",
+    "esito": "scartare",
+    "motivo": "La citazione non è stata ritrovata; un modulo con campo da compilare è normale."
+   }
+  ],
+  "segnalazioni": [
+   "La data di scadenza delle offerte (13/12/2026) e quella dei quesiti (08/12/2026) sono vicine: i quesiti vanno inviati subito.",
+   "Il termine contrattuale 'non oltre il 31/12/2026' combinato con i 10 giorni lascia una finestra molto stretta dopo stipula e consegna.",
+   "Il PSC calcola 463 uomini/giorno su una durata di 66 giorni con squadra di 7, incompatibile con 10 giorni di lavori: va chiarito prima di dimensionare l'offerta.",
+   "Elaborati datati 10/11/2026 e il capitolato con campi @INSMAN non compilati indicano documentazione non definitiva.",
+   "Il disciplinare indica un importo di garanzia provvisoria di 5.856,24 €, pari al 2% di 292.811,85: coerente."
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "cig": "BDDB5B0E8C",
+ "pubblicata": "2026-11-19",
+ "anac": {
+  "importo": 484312,
+  "scadenza": "2026-12-09"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 484.312,07 € = 13.854,10 € + 470.457,97 € (bando/disciplinare); coincide con il valore ANAC (484.312,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 09/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 09/12/2026 (mercoledì) uguale a quella ANAC."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "484.312,07 € = 13.854,10 € + 470.457,97 €"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "484.312,07 € IVA esclusa = 470.457,97 + 13.854,10. Il totale 604.000 € è il quadro economico con somme a disposizione e IVA, quindi una base di calcolo diversa."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "470.457,97 € confermato da avviso e CSA. Il QE e il computo lo chiamano 'a misura', mentre il CSA e l'avviso dicono 'a corpo': la qualificazione del contratto è trattata nelle contraddizioni."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "188.856,51 € confermato da avviso e CSA. Obbligo di indicare manodopera e oneri aziendali a pena di esclusione confermato dal CSA. Le incidenze per voce non sono verificate dai contesti."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "13.854,10 € non soggetti a ribasso, confermato da avviso e CSA."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "Avviso e CSA (quadro di sintesi) indicano a corpo; l'art. 1.3 del CSA riporta 'Corpo con offerta a prezzi unitari' e il QE e il computo indicano 'a misura'. La modalità di contabilizzazione non è chiara."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "120 giorni naturali consecutivi confermati da avviso e CSA (decorrenza dal verbale di consegna). Gli altri dettagli (45 giorni, sospensioni, proroga) non sono verificabili dai contesti riportati."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OG6 cl. II prevalente (371.240,87, 79%) e OS18-A cl. I (99.217,10, 21%) confermate nel CSA. L'avviso nei requisiti chiede solo la SOA OG6 cl. II, senza citare OS18-A: da chiarire se la scorporabile richieda qualificazione o possa essere coperta in altro modo."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV confermata da avviso e CSA."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non indicato nei documenti esaminati."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Il 09/12/2026 ore 12:00 è il termine per le manifestazioni di interesse, non per le offerte. Mancano i termini per l'offerta. Il termine è tra 6 giorni."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "05/12/2026 ore 23:59 via piattaforma. Mancano 2 giorni."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria 1% e definitiva 10% confermate dai contesti, ma il CSA è incoerente sulla soglia europea (inferiore o corrispondente). Gli altri dettagli (CAR, RCT, ritenuta) non sono verificabili dai contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Consorzio di Bonifica Etruria Meridionale e Sabina, RUP Arch. Luigi Perinelli confermato. La sede di Rieti nel fascicolo è un'indicazione diversa, di scarso rilievo."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Clausola compromissoria arbitrale rifiutabile entro 20 giorni dall'aggiudicazione. Foro non indicato nei contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto nei limiti dell'art. 119 D.Lgs. 36/2023 confermato; OS18-A subappaltabile con autorizzazione. Gli altri dettagli (30 giorni, 20% PMI) non sono verificabili dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Modalità di contratto: a corpo o a misura",
+    "esito": "vera_rilevante",
+    "motivo": "L'avviso e il CSA (quadro di sintesi: corpo 470.457,97, misura 0) indicano a corpo; il QE e il computo (Parziale LAVORI A MISURA) indicano a misura; l'art. 1.3 CSA aggiunge 'a corpo con offerta a prezzi unitari'.",
+    "perche_conta": "Cambia il rischio sulle quantità (176 o 170 staffaggi, lunghezze) e il modo di contabilizzare e pagare i SAL. Con un corpo le quantità sono fisse; a misura si paga il realmente eseguito.",
+    "domanda_alla_stazione_appaltante": "Il contratto è a corpo o a misura? Il computo metrico fa fede per le quantità, e l'offerta va espressa a prezzi unitari o a ribasso unico sull'importo a corpo?"
+   },
+   {
+    "titolo": "Forma dell'appalto nel CSA",
+    "esito": "vera_rilevante",
+    "motivo": "Nel CSA l'art. 1.3 riporta 'Corpo con offerta a prezzi unitari', mentre il quadro di sintesi indica solo lavori a corpo. Sostanzialmente è lo stesso problema della modalità di contratto.",
+    "perche_conta": "Determina come si formula l'offerta e come si contabilizzano e variano i lavori.",
+    "domanda_alla_stazione_appaltante": "Cosa significa 'a corpo con offerta a prezzi unitari'? I prezzi unitari servono solo per eventuali varianti?"
+   },
+   {
+    "titolo": "Importo a base di gara",
+    "esito": "falsa",
+    "motivo": "484.312,07 è il totale con sicurezza; 470.457,97 è solo la parte a ribasso. La differenza è proprio 13.854,10 di sicurezza: stesso dato, basi diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione dei lavori",
+    "esito": "vera_rilevante",
+    "motivo": "L'art. 8 dell'avviso indica come oggetto della manifestazione 'Miglioramento dei sistemi di adduzione del sistema irriguo Vulsini-Olpeta', mentre l'art. 2 e gli elaborati riguardano la Diga Elvella.",
+    "perche_conta": "Un'istanza con l'oggetto sbagliato o errato potrebbe essere considerata non conforme; serve capire quale dicitura usare.",
+    "domanda_alla_stazione_appaltante": "Quale dicitura va riportata nell'oggetto della manifestazione di interesse: quella Diga Elvella o quella Vulsini-Olpeta?"
+   },
+   {
+    "titolo": "Categoria dei lavori",
+    "esito": "falsa",
+    "motivo": "S05 è la categoria ID delle opere ai sensi della classificazione di progettazione (tariffa), mentre OG6 e OS18-A sono le categorie di qualificazione SOA. Non sono lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Natura dell'appalto rispetto alle soglie europee",
+    "esito": "vera_minore",
+    "motivo": "Il CSA dice 'inferiore alle soglie' per la garanzia provvisoria e 'corrispondente alle soglie' per la definitiva, probabilmente un residuo di testo standard. L'importo di 484.312 € è molto inferiore alla soglia europea per i lavori.",
+    "perche_conta": "Le percentuali di garanzia (1% e 10%) sono comunque indicate in modo esplicito.",
+    "domanda_alla_stazione_appaltante": "Si conferma che le garanzie sono 1% provvisoria e 10% definitiva?"
+   },
+   {
+    "titolo": "Modalità di giunzione della nuova condotta",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione tecnica esclude la saldatura in opera (flange e bulloni), ma il computo prevede flange da saldare al tubo e il PSC giunzioni per saldatura elettrica. Va però notato che le saldature flangia-tubo possono essere eseguite in officina.",
+    "perche_conta": "Incide su lavorazioni, attrezzature, controlli e sicurezza (lavorazioni a caldo in galleria) e quindi sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Le saldature sono solo in officina (flange-tubo) o sono previste saldature in opera? Il PSC va aggiornato?"
+   },
+   {
+    "titolo": "Numero di punti di sostegno/staffaggi",
+    "esito": "vera_rilevante",
+    "motivo": "L'elenco prezzi indica 176 punti di sostegno, il computo ne quantifica 170 a 583,63 € cad. La differenza di 6 staffaggi vale circa 3.500 €.",
+    "perche_conta": "Il numero incide sulla quantità e sul prezzo; se l'appalto è a corpo, il rischio è dell'impresa.",
+    "domanda_alla_stazione_appaltante": "Quanti sono gli staffaggi da fornire: 170 o 176?"
+   },
+   {
+    "titolo": "Numero di flange e saldature",
+    "esito": "falsa",
+    "motivo": "208 flange su 350 m (2 per tronco) e 104 saldature sono dati diversi, anche se non è chiaro il rapporto. Il contesto non mostra una contraddizione diretta. Il rapporto 208/104 è un punto da chiarire, ma non è provata un'incongruenza numerica.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza della nuova condotta",
+    "esito": "falsa",
+    "motivo": "Il computo spiega 346,80 = 350 - 2×1,60 (curve): è lo stesso sviluppo, con lunghezza lineare al netto delle curve.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Peso percentuale TOL.6 nell'indice di revisione",
+    "esito": "vera_minore",
+    "motivo": "83,64 in tabella contro 0,836498 in formula: differenza di arrotondamento (83,6498 ≈ 83,65). Il complemento 0,163502 dà somma 1.",
+    "perche_conta": "Effetto trascurabile sulla revisione prezzi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contenuto minimo di acciaio da forno elettrico non legato",
+    "esito": "falsa",
+    "motivo": "75% per usi strutturali e 65% per usi non strutturali: sono requisiti diversi dello stesso criterio CAM.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Frequenza del controllo dei giunti",
+    "esito": "falsa",
+    "motivo": "Il controllo ogni 3 mesi riguarda la stabilità di altri elementi (impianto), l'ispezione annuale riguarda i giunti a flangia: non sono lo stesso controllo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo del committente",
+    "esito": "vera_minore",
+    "motivo": "Il fascicolo indica una sede a Rieti, l'avviso e la domanda indicano Acquapendente (sede legale). Il CAP della domanda (02021) è diverso da quello dell'avviso (01021).",
+    "perche_conta": "Non cambia l'offerta, che va inviata via piattaforma.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo a base di gara nel computo e nel QE",
+    "esito": "falsa",
+    "motivo": "Importo coincidente (470.457,97 €); l'unica differenza è 'a misura' contro 'a corpo', già trattata nella prima contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Natura della procedura: somma urgenza o procedura negoziata",
+    "esito": "tenere",
+    "motivo": "La relazione sui materiali parla di 'somma urgenza', mentre l'avviso è una procedura negoziata art. 50 c.1 lett. c) con indagine di mercato. Probabilmente è un refuso, ma incide sulla procedura applicata."
+   },
+   {
+    "titolo": "Pressione di progetto e classe PN16",
+    "esito": "scartare",
+    "motivo": "È una scelta progettuale dichiarata; riguarda la progettazione, non l'offerta."
+   },
+   {
+    "titolo": "Oneri di conferimento e bonifica esclusi",
+    "esito": "tenere",
+    "motivo": "Oneri di conferimento e bonifica di materiali pericolosi sono esclusi dal prezzo di rimozione e compensati a parte: rischio di costo non quantificato."
+   },
+   {
+    "titolo": "Distanza della discarica e compenso chilometrico",
+    "esito": "tenere",
+    "motivo": "Il compenso oltre i 10 km dipende dalla distanza della discarica, che non è indicata: incide sul costo del trasporto."
+   },
+   {
+    "titolo": "Ripristini strutturali e idoneità del calcestruzzo",
+    "esito": "tenere",
+    "motivo": "I ripristini strutturali e gli staffaggi speciali sono esclusi dai prezzi e da computare a parte: possibile costo non quantificato, soprattutto se l'appalto è a corpo."
+   },
+   {
+    "titolo": "Prezzo staffaggio da preventivo",
+    "esito": "scartare",
+    "motivo": "Il prezzo da preventivo del produttore è una scelta di progetto, non una discordanza."
+   },
+   {
+    "titolo": "Somme a disposizione e spese tecniche",
+    "esito": "scartare",
+    "motivo": "Riguarda il quadro economico della stazione appaltante, non l'offerta dell'impresa."
+   },
+   {
+    "titolo": "Sottoservizi e rilievi preliminari",
+    "esito": "tenere",
+    "motivo": "Il PSC pone a carico dell'impresa i rilievi preliminari sui sottoservizi, con possibili interferenze non definite. Questo punto è però poco coerente con un'opera in galleria."
+   },
+   {
+    "titolo": "Documentazione tecnica disponibile solo via link",
+    "esito": "tenere",
+    "motivo": "La documentazione è scaricabile solo da un link Google Drive indicato nell'avviso: occorre verificare che sia completa e aggiornata."
+   },
+   {
+    "titolo": "Scadenza delle offerte economiche",
+    "esito": "tenere",
+    "motivo": "Non risulta la data delle offerte, solo quella delle manifestazioni di interesse. Va chiesto alla stazione appaltante il calendario successivo."
+   }
+  ],
+  "segnalazioni": [
+   "Scadenze imminenti: quesiti entro il 05/12/2026 ore 23:59 (2 giorni) e manifestazione di interesse entro il 09/12/2026 ore 12:00 (6 giorni).",
+   "L'avviso è datato 17/11/2026 ma i documenti progettuali sono firmati a settembre 2026: verificare che siano le versioni valide.",
+   "Refuso 'gioni 120' nel CSA, 'somma urgrenza' nella relazione sui materiali, e CAP della domanda (02021) diverso da quello dell'avviso (01021).",
+   "Nel CSA la garanzia definitiva è indicata con testi alternativi ('Oppure') non sciolti: le modalità di costituzione non sono definite.",
+   "Il CSA richiama l'art. 53 c. 4 per la garanzia provvisoria all'1% in una procedura negoziata: verificare se la garanzia provvisoria sia effettivamente richiesta già alla manifestazione di interesse."
+  ]
+ }
+}

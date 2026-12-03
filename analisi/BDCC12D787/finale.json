@@ -1,0 +1,361 @@
+{
+ "cig": "BDCC12D787",
+ "pubblicata": "2026-11-16",
+ "anac": {
+  "importo": 2017743,
+  "scadenza": "2026-12-12"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 2.017.742,71 € = 2.017.742,71 € (bando/disciplinare); coincide con il valore ANAC (2.017.743,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: R.02_COMPUTO METRICO ESTIMATIVO.pdf 1.995.369,39 €"
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "DISCORDE",
+   "testo": "Scadenza nei documenti 15/12/2026, su ANAC 12/12/2026: verificare rettifiche sul portale."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (10 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "2.017.742,71 € = 2.017.742,71 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Bando e capitolato concordano: € 2.017.742,71 = 1.995.369,39 + 22.373,32. Il 2.950.000 è il quadro economico, non l'importo a base di gara. L'etichetta 'valore contestato' nella scheda andrebbe tolta."
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "Il totale 1.995.369,39 è confermato. La quota netta di manodopera è 1.726.130,20 nel bando e 1.726.130,02 nel capitolato: 1.995.369,39 - 269.239,19 = 1.726.130,20, quindi il capitolato ha un refuso (inversione di cifre)."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "269.239,19 (13,493%) risulta da bando, R.06 e dal frontespizio dello schema di contratto. Il 291.504,53 compare solo in un'altra parte dello schema (la citazione sul frontespizio) ed è incoerente."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "22.373,32 in bando, capitolato e determina. Il 22.576,37 di R.05 è una stima di incidenza con base di calcolo diversa. L'importo non soggetto a ribasso è 22.373,32."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Bando e capitolato: contratto a misura."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "365 giorni in bando e capitolato; la riduzione del 20% (minimo 292 giorni) è coerente con l'offerta tempo. Lo schema di contratto (120 giorni) e il PSC (360) sono discordanti: chiarire."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 prevalente, classifica IV, 100%, dalla tabella del bando. Il richiamo a OG1 nel subappalto è un refuso."
+   },
+   "criterio": {
+    "esito": "risolto_dal_codice",
+    "nota": "OEPV confermata. Punteggi: tecnica 80 + tempo 10 + economica 10 = 100, ma il punteggio tempo massimo è 5 nella formula (Pi = V(a)i x 5) e la soglia tecnica è '50/90'. Da chiarire.",
+    "valore_codice": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Eseguibile in autonomia con dichiarazione firmata digitalmente allegata alla documentazione amministrativa."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "15/12/2026 ore 12:00; validità offerta 180 giorni. Mancano le date di apertura delle buste."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "07/12/2026 ore 12:00. Mancano solo 4 giorni: eventuali quesiti vanno inviati subito. Data di risposta in bianco."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Il bando richiede garanzia provvisoria 2% a pena di esclusione e definitiva 10% con maggiorazioni. Capitolato e schema di contratto dicono invece che non sono richieste: va chiarito prima dell'offerta."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Pietramelara, capofila e soggetto attuatore, RUP Arch. Gaetano Auricchio. Intervento sul territorio di Pietramelara e Roccaromana."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il bando indica il TAR Campania per le controversie di gara; lo schema di contratto prevede l'arbitrato per i diritti soggettivi in esecuzione. Possono essere ambiti diversi, ma il contratto va chiarito."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Il limite del 49% è riferito a OG1 invece che a OG3: refuso da chiarire."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Costo complessivo dei lavori: 2.950.000,00 € contro 2.017.742,71 €",
+    "esito": "falsa",
+    "motivo": "Basi diverse: 2.950.000 è il quadro economico complessivo (lavori più somme a disposizione), 2.017.742,71 è l'importo a base di gara.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fonte di finanziamento: FESR o FSC 2021-2027",
+    "esito": "vera_minore",
+    "motivo": "Il bando indica PR Campania FESR 2021-2027, la determina FSC 2021-2027, per lo stesso importo. Non incide su prezzo e requisiti dell'offerta.",
+    "perche_conta": "Può incidere su rendicontazione e controlli, non sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma la fonte di finanziamento (FESR o FSC)?"
+   },
+   {
+    "titolo": "Lavori netti da manodopera: 1.726.130,20 € contro 1.726.130,02 €",
+    "esito": "vera_minore",
+    "motivo": "Scarto di 18 centesimi, refuso di inversione nel capitolato; il totale 1.995.369,39 coincide.",
+    "perche_conta": "Il ribasso si applica al totale comprensivo della manodopera, quindi l'effetto sull'offerta è nullo.",
+    "domanda_alla_stazione_appaltante": "Si conferma 1.726.130,20 come importo dei lavori al netto della manodopera?"
+   },
+   {
+    "titolo": "Costi della manodopera: 269.239,19 € contro 291.504,53 €",
+    "esito": "vera_rilevante",
+    "motivo": "Il frontespizio dello schema di contratto riporta 269.239,19; il valore 291.504,53 compare altrove nello schema (citazione) ed è incoerente. I costi di manodopera vanno indicati a pena di esclusione e verificati per la congruità.",
+    "perche_conta": "Una manodopera stimata più alta di circa 22.000 € riduce il margine e può portare a offerte ritenute sotto i minimi salariali.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto dei costi della manodopera: 269.239,19 o 291.504,53 €?"
+   },
+   {
+    "titolo": "Oneri della sicurezza: 22.373,32 € contro 22.576,37 €",
+    "esito": "falsa",
+    "motivo": "22.576,37 è la stima di incidenza sicurezza di R.05 calcolata sulle voci di computo, non l'importo degli oneri di gara, che è 22.373,32 in bando, capitolato e determina.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata di esecuzione: 365 giorni contro 120 giorni (e 360 nel PSC)",
+    "esito": "vera_rilevante",
+    "motivo": "Bando e capitolato 365 giorni; lo schema di contratto 120 giorni dal verbale di consegna, con penale 0,6 per mille; il PSC 360.",
+    "perche_conta": "Cambia cronoprogramma, costi di cantiere, offerta tempo ed esposizione alle penali.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine contrattuale di ultimazione: 365 o 120 giorni?"
+   },
+   {
+    "titolo": "Tipo di appalto: a misura o appalto integrato",
+    "esito": "vera_minore",
+    "motivo": "Bando, capitolato e schema indicano contratto a misura con progetto esecutivo; il riferimento 'per appalto integrato' nel cronoprogramma è una dicitura generica di un modello.",
+    "perche_conta": "Non cambia l'offerta, il progetto è già esecutivo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Categoria del subappalto limitato: OG1 o OG3",
+    "esito": "vera_rilevante",
+    "motivo": "Il limite del 49% è riferito a OG1, categoria non presente nell'appalto; le tabelle indicano OG3 prevalente al 100%. Resta incerto se il limite valga per OG3 e se esistano scorporabili.",
+    "perche_conta": "Determina quanta parte dei lavori si può subappaltare e come impostare l'offerta.",
+    "domanda_alla_stazione_appaltante": "Il limite del 49% si applica alla categoria prevalente OG3? Esistono categorie scorporabili?"
+   },
+   {
+    "titolo": "Punteggio massimo offerta tempo: 10 punti o 5 punti",
+    "esito": "vera_rilevante",
+    "motivo": "La tabella assegna 10 punti all'offerta tempo, la formula Pi = V(a)i x 5 dà al massimo 5.",
+    "perche_conta": "Cambia il peso della riduzione del tempo e quindi la strategia di offerta.",
+    "domanda_alla_stazione_appaltante": "Il punteggio massimo dell'offerta tempo è 10 o 5?"
+   },
+   {
+    "titolo": "Soglia minima tecnica: 50/90 o su 80 punti",
+    "esito": "vera_rilevante",
+    "motivo": "La soglia è espressa su 90 ma il punteggio tecnico massimo è 80 (la base 90 non corrisponde a nessun elemento).",
+    "perche_conta": "La soglia di sbarramento può escludere l'offerta tecnica dalla gara.",
+    "domanda_alla_stazione_appaltante": "La soglia minima tecnica è 50 su 80 (o riparametrata) o 50/90?"
+   },
+   {
+    "titolo": "Spessore della fresatura: ridotto o fino a 3 cm",
+    "esito": "vera_rilevante",
+    "motivo": "La determina motiva la riduzione dello spessore di fresatura, ma computo ed elenco prezzi mantengono la voce fino a 3 cm (voce a mq/cm).",
+    "perche_conta": "Cambia le quantità lavorate e il prezzo; la fresatura ha un peso economico rilevante.",
+    "domanda_alla_stazione_appaltante": "Quale spessore di fresatura e quali quantità valgono per l'offerta? Il computo è già aggiornato?"
+   },
+   {
+    "titolo": "Marca temporale per l'offerta economica",
+    "esito": "vera_minore",
+    "motivo": "Il manuale è 'senza marca temporale' ma una parte in francese cita l'offerta economica horodatée: probabile errore di traduzione.",
+    "perche_conta": "Rischio basso, ma va verificato in piattaforma.",
+    "domanda_alla_stazione_appaltante": "Conferma che l'offerta economica non richiede marca temporale?"
+   },
+   {
+    "titolo": "Data di approvazione del progetto esecutivo",
+    "esito": "vera_minore",
+    "motivo": "Il bando cita l'approvazione del 19/12/2024, la relazione dice 2023 per la prima approvazione e poi una revisione: non necessariamente incompatibili.",
+    "perche_conta": "Non cambia l'offerta, ma si deve verificare la versione del progetto.",
+    "domanda_alla_stazione_appaltante": "Quale versione del progetto esecutivo è a base di gara?"
+   },
+   {
+    "titolo": "Quantità zanelle NP2: 3.400 ml contro 3.550 ml",
+    "esito": "vera_rilevante",
+    "motivo": "Computo 3.400 ml, R.05 3.550 ml per la stessa voce NP2 a 120,51 €/ml; differenza di 150 ml (circa 18.000 €).",
+    "perche_conta": "Il contratto è a misura e il computo è base dell'offerta: la quantità influisce sulla valutazione dei costi.",
+    "domanda_alla_stazione_appaltante": "Qual è la quantità corretta della voce NP2 zanelle: 3.400 o 3.550 ml?"
+   },
+   {
+    "titolo": "Garanzia provvisoria: 2% richiesta o non richiesta",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando la richiede a pena di esclusione (2%), il capitolato dice che non è richiesta.",
+    "perche_conta": "Mancarla comporta l'esclusione; costituirla comporta un costo.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è richiesta? Si conferma il 2% del bando?"
+   },
+   {
+    "titolo": "Garanzia definitiva: richiesta al 10% o non richiesta",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando prevede il 10% maggiorato per ribassi; lo schema di contratto (e il capitolato) dichiarano di non richiederla, senza motivazione.",
+    "perche_conta": "Incide su costi di garanzia e sulla stipula del contratto.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva è richiesta? In quale misura?"
+   },
+   {
+    "titolo": "Soglia di peso per sollevamento a un operatore: 25 kg o 30 kg",
+    "esito": "vera_minore",
+    "motivo": "Dettaglio di sicurezza nel PSC: due soglie diverse per situazioni diverse (divieto generale e scheda autocarro con gru).",
+    "perche_conta": "Non cambia prezzo o offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC: 165 € per il concorrente o 660 € nel quadro economico",
+    "esito": "falsa",
+    "motivo": "Sono due dati diversi: 165 € è il contributo dovuto dal concorrente, 660 € è il contributo della stazione appaltante nel quadro economico.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente: TAR Campania o arbitrato",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando indica il TAR per la procedura di gara, lo schema di contratto l'arbitrato (collegio di tre membri) per le controversie di esecuzione. Gli ambiti sono diversi, ma la clausola compromissoria incide sulle riserve in esecuzione e sui costi.",
+    "perche_conta": "Cambia il foro e il costo per le controversie contrattuali.",
+    "domanda_alla_stazione_appaltante": "Si conferma l'arbitrato per le controversie contrattuali? Si può escludere la clausola compromissoria?"
+   },
+   {
+    "titolo": "Committente: Pietramelara da solo o congiunto con Roccaromana",
+    "esito": "falsa",
+    "motivo": "Il bando indica Pietramelara come stazione appaltante e capofila, l'elenco prezzi cita entrambi i Comuni come committenti dell'intervento: stesso intervento congiunto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dell'intervento: 920.000 € su via Pesche contro 2.017.742,71 €",
+    "esito": "vera_minore",
+    "motivo": "La relazione CAM cita 920.000 € e via Pesche, non coerenti con l'appalto: residuo di altro progetto.",
+    "perche_conta": "Non cambia l'offerta, ma segnala errori di copia nei documenti.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la relazione CAM contiene dati di altro intervento?"
+   },
+   {
+    "titolo": "CAM del punto 3: esclusi o applicati come criteri di gara",
+    "esito": "vera_minore",
+    "motivo": "Il punto 3 riguarda il verde, escluso; i criteri premianti sono del capitolo diverso sui prodotti da costruzione. Si tratta di richiami normativi, non di dati del bando.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Natura dei criteri ambientali: obbligatori o premianti non vincolanti",
+    "esito": "vera_minore",
+    "motivo": "La relazione richiama la norma abrogata (D.Lgs. 50/2016) e si contraddice, ma l'effetto per l'offerta è limitato.",
+    "perche_conta": "I CAM del capitolato restano comunque obblighi contrattuali.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fase minima dei motori delle macchine operatrici (capitolato)",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato indica due calendari diversi (fase III A da 2022 / da 2024; fase V da 2026 / 2028). Per un cantiere dal 2027 prevale quello più stringente; incide sui mezzi da impiegare.",
+    "perche_conta": "Incide solo sui mezzi usati.",
+    "domanda_alla_stazione_appaltante": "Quale fase minima dei motori si applica al cantiere?"
+   },
+   {
+    "titolo": "Fase minima dei motori delle macchine operatrici (relazione CAM)",
+    "esito": "vera_minore",
+    "motivo": "Stessa discordanza ripetuta nella relazione CAM; non aggiunge nuovo dato.",
+    "perche_conta": "Nessun effetto aggiuntivo.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Data di risposta ai quesiti non compilata",
+    "esito": "tenere",
+    "motivo": "Termine in bianco: incide sulla possibilità di ottenere risposte prima della scadenza del 15/12."
+   },
+   {
+    "titolo": "Data della prima seduta di gara non compilata",
+    "esito": "tenere",
+    "motivo": "Data in bianco; il bando rinvia al timing, che non riporta la data di apertura."
+   },
+   {
+    "titolo": "Formula del prezzo non leggibile",
+    "esito": "tenere",
+    "motivo": "La formula del coefficiente economico non è leggibile: serve per calcolare il ribasso da offrire."
+   },
+   {
+    "titolo": "Penali non quantificate nel bando e nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Lo schema di contratto indica la penale (0,6 per mille); il dato esiste, quindi la voce è errata."
+   },
+   {
+    "titolo": "Motivazione della mancata richiesta di garanzia definitiva vuota",
+    "esito": "tenere",
+    "motivo": "Lascia dubbio sulla reale volontà della stazione; collegata al punto sulla garanzia definitiva."
+   },
+   {
+    "titolo": "Codice CIG non ancora acquisito",
+    "esito": "scartare",
+    "motivo": "Il CIG è già indicato (BDCC12D787); la nota della determina è antecedente alla pubblicazione."
+   },
+   {
+    "titolo": "DURC non compilato nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Campo da compilare alla stipula, non rilevante per l'offerta."
+   },
+   {
+    "titolo": "Polizza responsabilità civile non compilata",
+    "esito": "scartare",
+    "motivo": "Dati della polizza da inserire dopo l'aggiudicazione."
+   },
+   {
+    "titolo": "Revisione prezzi: regime non uniforme",
+    "esito": "tenere",
+    "motivo": "Il regime della revisione (soglia 5%, 80%) incide sul rischio di prezzo per un anno di lavori; lo schema non indica soglie."
+   },
+   {
+    "titolo": "Riferimento ai CAM: decreto 2025 o decreto 2022",
+    "esito": "tenere",
+    "motivo": "Va chiarito quale decreto CAM si applica ai materiali e al cantiere."
+   },
+   {
+    "titolo": "Quantità di fresatura nel PSC incoerente con il computo",
+    "esito": "tenere",
+    "motivo": "Quantità non verificabile dai contesti; collegata alla discordanza sullo spessore di fresatura."
+   },
+   {
+    "titolo": "Numerazione e duplicati nel computo metrico",
+    "esito": "scartare",
+    "motivo": "I contesti mostrano solo numerazione diversa tra computo ed elenco prezzi: nessun duplicato effettivo."
+   },
+   {
+    "titolo": "Dati di cantiere non compilati nel PSC",
+    "esito": "tenere",
+    "motivo": "Campi segnaposto non compilati nel PSC (bagni chimici, fossato): il piano è incompleto."
+   },
+   {
+    "titolo": "Modalità di verifica dell'offerta anomala",
+    "esito": "scartare",
+    "motivo": "Il termine è fissato dalla stazione al momento della richiesta, non è una lacuna."
+   },
+   {
+    "titolo": "Parte del fascicolo non elaborata",
+    "esito": "tenere",
+    "motivo": "Una parte del fascicolo non è stata letta: le verifiche sono incomplete e vanno fatte sugli originali."
+   }
+  ],
+  "segnalazioni": [
+   "Il termine per i quesiti (07/12/2026) scade tra 4 giorni e quello per l'offerta (15/12/2026) tra 12: i punti rilevanti vanno chiesti subito.",
+   "La determina n. 203 del 02/09/2026 e il progetto approvato il 19/12/2024 sono coerenti con l'oggi; nessuna data già passata nei termini di gara.",
+   "Il bando richiama la delibera ANAC n. 524 del 22 dicembre 2025 con pubblicazione 'GURI n. 112/2026': verificare il contributo dovuto (165 €).",
+   "Il bando richiama l'art. 182 e 185 del D.Lgs. 36/2023 (appalto integrato) e dice 'soglia comunitaria' mentre l'appalto è a misura: richiami da modello.",
+   "Il disciplinare cita 'Il Responsabile Unico della Progetto' e 'lettera di invito': refusi da modello.",
+   "La relazione CAM cita l'art. 34 del D.Lgs. 50/2016, abrogato dal D.Lgs. 36/2023."
+  ]
+ }
+}

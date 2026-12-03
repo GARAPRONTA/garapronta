@@ -1,0 +1,666 @@
+{
+ "cig": "BDE7EF1309",
+ "pubblicata": "2026-11-23",
+ "anac": {
+  "importo": 543836,
+  "scadenza": "2026-12-23"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 543.835,56 € = 543.835,56 € (bando/disciplinare); coincide con il valore ANAC (543.836,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 23/12/2026 (mercoledì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (2 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "543.835,56 € = 543.835,56 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Il bando conferma 543.835,56 € IVA esclusa: lavori 453.196,30 € più quinto d'obbligo 90.639,26 €, cioè il 20% dei lavori, e la somma torna. I 658.000 € della determina sono una spesa complessiva con IVA e somme a disposizione, quindi una base diversa. La base per l'offerta resta 375.059,06 € a ribasso più 78.137,24 € di oneri."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "375.059,06 € ribassabili: confermato da disciplinare, determina, bando e computo (R13)."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "84.644,15 € confermato. L'incidenza 22,568% si riferisce al solo parziale a misura di 375.059,06 €. Sul totale di 453.196,30 € l'incidenza è 18,677% (R13). La dichiarazione di dettaglio del costo manodopera è a pena di esclusione."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "78.137,24 € confermato in disciplinare, determina, capitolato, computo e R13. Il PSC (ver. 1 del 01/04/2026) riporta invece 17.137,24 €: vedi contraddizioni."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Contratto a misura con ribasso unico, confermato. Il computo contiene però voci 'a corpo', in contrasto con l'art. 35 del capitolato: vedi contraddizioni."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "150 giorni dal verbale di consegna, confermato in disciplinare, bando e determina. Consegna entro 45 giorni dalla stipula (art. 17 del capitolato). Il PSC riporta 149 giorni presunti, ma è una versione datata."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG6 classifica II prevalente, importo 453.196,30 €, subappaltabile nei limiti dell'art. 119, confermato in bando e disciplinare. Nei contesti non risulta nulla su avvalimento."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Prezzo più basso con inversione procedimentale (art. 107 c.3). Il disciplinare cita l'art. 108 nelle premesse e l'art. 50 c.4 al par. 16.1. Le offerte in aumento non sono ammesse."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare lo dichiara non obbligatorio. L'art. 39 del capitolato dice che l'Appaltatore 'deve recarsi sui luoghi' prima dell'offerta. Il testo è discordante, quindi chiedere un chiarimento."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Il disciplinare indica le ore 9 del 23.12.2026 su START, a pena di irricevibilità. Mancano 20 giorni. La citazione del bando non è stata ritrovata, quindi la data va riconfermata sulla pagina della gara (nessuna rettifica visibile nei contesti)."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Il termine di 7 giorni prima della scadenza è confermato, cioè entro il 16.12.2026. Il termine di 6 giorni per le risposte non compare nel contesto fornito."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati: provvisoria 1% = 4.531,96 € e definitiva 5%. La validità di 180 giorni e il rinnovo di 60 non compaiono nei contesti. I massimali CAR e RCT non sono discordanti: sono polizze distinte."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Follonica, RUP Arch. Alessandro Romagnoli, verbale di validazione del 18.11.2026 e determina n. 873 del 18.11.2026."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il capitolato indica il Tribunale di Firenze. La citazione del disciplinare sul foro di Grosseto non è stata ritrovata. Il ricorso di gara va al TAR Toscana, via Ricasoli 40, Firenze (confermato nel bando). Verificare il foro sui documenti originali."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati: ammesso ex art. 119, vietato se non indicato in offerta, divieto di subappalto integrale o prevalente, autorizzazione scritta. Quota 20% PMI, contratto trasmesso 20 giorni prima e responsabilità solidale non compaiono nei contesti. Nel valore 'Subintegrale' è un refuso."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Criterio di aggiudicazione: riferimento normativo e tipo di criterio",
+    "esito": "vera_minore",
+    "motivo": "Bando, disciplinare e determina concordano sul prezzo più basso. Cambia solo il riferimento (art. 108 o art. 50 c.4). Lo schema di contratto è un modello con l'alternativa 'OEPV / minor prezzo' non sciolta e cita l'art. 76.",
+    "perche_conta": "Non cambia l'offerta: il criterio è il prezzo più basso, senza offerte in aumento.",
+    "domanda_alla_stazione_appaltante": "Confermate che il criterio è solo il minor prezzo ex art. 108 e che lo schema di contratto sarà aggiornato?"
+   },
+   {
+    "titolo": "Importo complessivo dell'intervento",
+    "esito": "falsa",
+    "motivo": "Basi diverse. 543.835,56 € è il valore stimato IVA esclusa, con quinto d'obbligo. 658.000 € è la spesa complessiva con IVA e somme a disposizione. I lavori sono 453.196,30 € in entrambi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dei lavori nel PSC",
+    "esito": "vera_rilevante",
+    "motivo": "Il PSC indica lavori per 401.393,43 € contro 375.059,06 € della determina e del bando. Il PSC è la ver. 1 del 01/04/2026, quindi probabilmente non aggiornato (fase di fattibilità).",
+    "perche_conta": "Il PSC è documento contrattuale e base per i costi di sicurezza. Importi non allineati creano incertezza sulla base di gara.",
+    "domanda_alla_stazione_appaltante": "Il PSC allegato è la versione definitiva? Quali importi di lavori e sicurezza sono vincolanti?"
+   },
+   {
+    "titolo": "Oneri della sicurezza: importo diverso nel PSC",
+    "esito": "vera_rilevante",
+    "motivo": "Determina, disciplinare, capitolato e computo indicano 78.137,24 €. Il PSC indica 17.137,24 €.",
+    "perche_conta": "Gli oneri non sono ribassabili e vanno indicati correttamente in offerta. Una differenza di 61.000 € incide sul prezzo e sul piano di sicurezza.",
+    "domanda_alla_stazione_appaltante": "L'importo degli oneri di sicurezza è 78.137,24 € come da disciplinare e computo? Verrà pubblicato un PSC allineato?"
+   },
+   {
+    "titolo": "Oneri della sicurezza: cifre e lettere nel capitolato",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato riporta 78.137,24 € in cifre e 'Diciasettimilacentotrentasette' (17.137) in lettere. È un refuso, ma coincide con il valore del PSC.",
+    "perche_conta": "In caso di discordanza cifre/lettere si genera incertezza. Il computo e gli altri atti confermano 78.137,24 €.",
+    "domanda_alla_stazione_appaltante": "Confermate che vale 78.137,24 € e che il capitolato sarà corretto?"
+   },
+   {
+    "titolo": "Importo a base d'asta nello schema di contratto",
+    "esito": "vera_minore",
+    "motivo": "Lo schema riporta 420.530,67 € oltre IVA, un residuo di un'altra stima o procedura (cita anche art. 76, CUP diverso e OEPV). Il quadro manodopera (453.196,30 €) è coerente con gli altri atti.",
+    "perche_conta": "L'offerta si basa su 375.059,06 € a ribasso, ma lo schema andrà aggiornato prima della stipula.",
+    "domanda_alla_stazione_appaltante": "Lo schema di contratto sarà aggiornato con gli importi, il CUP e il criterio corretti?"
+   },
+   {
+    "titolo": "Durata dei lavori: 150 giorni vs 149 giorni",
+    "esito": "vera_minore",
+    "motivo": "La durata contrattuale è 150 giorni dal verbale di consegna (determina, bando, disciplinare, cronoprogramma). Il PSC indica 149 giorni 'presunti' (01/10/2026-26/02/2027), una versione datata.",
+    "perche_conta": "Il termine contrattuale è 150 giorni. Le date del PSC sono già superate.",
+    "domanda_alla_stazione_appaltante": "Il PSC sarà aggiornato con la durata di 150 giorni e le nuove date?"
+   },
+   {
+    "titolo": "Durata dei lavori: cronoprogramma vs fascicolo dell'opera",
+    "esito": "falsa",
+    "motivo": "150 giorni sono circa 5 mesi: i due dati sono compatibili.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data di inizio lavori",
+    "esito": "falsa",
+    "motivo": "Non è una discordanza: il fascicolo dice 'da stabilire' e il PSC ha una data presunta. La data del PSC (01/10/2026) è comunque già passata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tetto massimo delle penali",
+    "esito": "vera_rilevante",
+    "motivo": "La determina fissa penali dell'1‰ al giorno con tetto del 10%. L'art. 21 del capitolato prevede la risoluzione quando le penali superano il 20%, con riferimento normativo superato (DL 77/2021). Con tetto al 10% la soglia del 20% non sarebbe raggiungibile.",
+    "perche_conta": "Determina il massimo rischio economico per il ritardo e il momento in cui scatta la risoluzione.",
+    "domanda_alla_stazione_appaltante": "Il tetto delle penali è il 10% o il 20%? Oltre quale soglia scatta la risoluzione del contratto?"
+   },
+   {
+    "titolo": "Premio di accelerazione",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato e determina prevedono 0,2‰ per giorno di anticipo, fino a 15 giorni. Lo schema di contratto riconosce 'un premio dell'uno per mille' rinviando allo stesso art. 19 del capitolato.",
+    "perche_conta": "Cambia di 5 volte il premio possibile.",
+    "domanda_alla_stazione_appaltante": "Il premio di accelerazione è 0,2‰ o 1‰ al giorno?"
+   },
+   {
+    "titolo": "Foro competente per le controversie",
+    "esito": "falsa",
+    "motivo": "La citazione del disciplinare su Grosseto non è stata ritrovata negli originali, quindi la discordanza non è confermata. Il capitolato indica il Tribunale di Firenze.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sopralluogo: facoltativo o obbligatorio",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare dice che non è obbligatorio e richiama l'art. 39 del capitolato solo per la dichiarazione di conoscenza dei luoghi. L'art. 39 impone di recarsi sui luoghi prima dell'offerta.",
+    "perche_conta": "Se fosse obbligatorio, l'omissione potrebbe causare esclusione. Il disciplinare è il documento di gara prevalente, ma il testo è ambiguo.",
+    "domanda_alla_stazione_appaltante": "Confermate che il sopralluogo non è obbligatorio e che basta la dichiarazione di conoscenza dei luoghi?"
+   },
+   {
+    "titolo": "Subappalto: disciplina discordante",
+    "esito": "falsa",
+    "motivo": "I tre documenti sono compatibili: ammesso ex art. 119, da indicare in offerta, con autorizzazione scritta. Il capitolato dice 'non è consentito fino a quella data' solo per la ricezione dei documenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lavori a corpo vs lavori a misura",
+    "esito": "vera_rilevante",
+    "motivo": "L'art. 35 del capitolato esclude lavori a corpo e il contratto è 'interamente a misura'. Il computo contiene voci a corpo (impianto di sollevamento 37.000 €, ecc.), come l'elenco prezzi R12.",
+    "perche_conta": "Cambia la contabilizzazione e il pagamento delle voci a corpo (variazioni, SAL, ribasso).",
+    "domanda_alla_stazione_appaltante": "Le voci a corpo del computo vanno contabilizzate a corpo o a misura? Il capitolato sarà corretto?"
+   },
+   {
+    "titolo": "Articolo della procedura aperta",
+    "esito": "falsa",
+    "motivo": "La citazione dello schema di contratto (art. 76) non è stata ritrovata. Disciplinare e determina indicano l'art. 71.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Collaudo o CRE come fine garanzia",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato sostituisce il collaudo con il CRE (art. 44) ma fa decorrere i 2 anni di garanzia dal 'certificato di collaudo provvisorio'.",
+    "perche_conta": "Va chiarito da quale data decorre la garanzia biennale.",
+    "domanda_alla_stazione_appaltante": "La garanzia di 2 anni decorre dal CRE?"
+   },
+   {
+    "titolo": "Numero di pompe di sollevamento",
+    "esito": "falsa",
+    "motivo": "La relazione prevede 2 pompe da 50 l/s, una operativa (duty) e una di riserva (standby), come computo e PSC. Le citazioni descrivono la stessa soluzione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Portata della pompa rispetto ai valori di progetto",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato. 50 l/s è la capacità della pompa, 66,7 e 133 l/s sono portate d'afflusso. La differenza è assorbita dall'invaso della vasca (Z_peak 4,59 m < Zmax 4,80 m).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Volume di invaso della vasca",
+    "esito": "falsa",
+    "motivo": "Sono grandezze diverse. I 360 m³ sono la capacità della vasca (180 m² × 2 m). I 480 m³ sono il volume dell'evento da gestire, parte sollevato dalle pompe.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Larghezza del sottopasso",
+    "esito": "falsa",
+    "motivo": "Sono due misure diverse: 12 m è la larghezza ipotizzata per l'area allagata, 10,5 m è la piattaforma stradale.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data dell'evento di riferimento",
+    "esito": "vera_minore",
+    "motivo": "La relazione cita sia il 18 ottobre 2023 sia il 18 ottobre 2024 per lo stesso evento. È un refuso.",
+    "perche_conta": "Non cambia quantità o prezzi. Rilevante solo per la coerenza del progetto.",
+    "domanda_alla_stazione_appaltante": "Qual è la data corretta dell'evento di riferimento?"
+   },
+   {
+    "titolo": "Livello di progettazione: esecutiva o fattibilità",
+    "esito": "falsa",
+    "motivo": "La citazione sulla 'progettazione di fattibilità' non è stata ritrovata negli originali.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Natura del progetto negli elenchi prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "L'elenco prezzi R12 è del progetto esecutivo (18/09/2026). L'elenco prezzi sicurezza R19 (17/04/2026) è intestato al 'progetto di fattibilità tecnico-economica', quindi non aggiornato.",
+    "perche_conta": "È coerente con l'importo diverso degli oneri nel PSC (17.137,24 € contro 78.137,24 €). Rischio che i costi di sicurezza siano calcolati su una base superata.",
+    "domanda_alla_stazione_appaltante": "L'elenco prezzi sicurezza R19 è stato aggiornato al progetto esecutivo? Quale versione vale?"
+   },
+   {
+    "titolo": "Bocche di lupo del tratto da 90 m",
+    "esito": "falsa",
+    "motivo": "La seconda citazione non è stata ritrovata. L'uso di L = 20 e L = 10 m come lunghezze dei pezzi non consente di dedurre una discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensioni della vasca",
+    "esito": "falsa",
+    "motivo": "Dimensioni coerenti: 30,4 × 6 m interne, 31,40 × 7,00 m con gli spessori. I 'circa 30 × 6 m' sono un'approssimazione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Profondità di scavo della vasca",
+    "esito": "vera_minore",
+    "motivo": "Valori di circa 5,00, 5,07, 5,10 e 5,5 m. Sono approssimazioni o quote diverse (scavo, imposta fondazioni, margine).",
+    "perche_conta": "Le quantità pagate sono quelle di computo e contabilità.",
+    "domanda_alla_stazione_appaltante": "Qual è la quota di scavo di progetto per la vasca?"
+   },
+   {
+    "titolo": "Copriferro delle pareti",
+    "esito": "vera_minore",
+    "motivo": "Il calcolo usa 56 mm per la parete e 40 mm per la soletta. La tavola indica 3,5 cm 'reali, bordo staffa'. Le quote non sono riferite allo stesso punto.",
+    "perche_conta": "Dettaglio strutturale che non cambia l'offerta ma va chiarito prima della costruzione.",
+    "domanda_alla_stazione_appaltante": "Qual è il copriferro di progetto per pareti e solette?"
+   },
+   {
+    "titolo": "Armatura della soletta di copertura",
+    "esito": "vera_rilevante",
+    "motivo": "Il testo indica 8+8φ20/m, la tabella di calcolo 8φ22 con As = 3.040 mm² (coerente con φ22).",
+    "perche_conta": "Cambia la quantità di acciaio (la soletta vale 12.900 kg nel computo) e il progetto strutturale.",
+    "domanda_alla_stazione_appaltante": "L'armatura della soletta è φ20 o φ22? Il computo (12.900 kg) è coerente?"
+   },
+   {
+    "titolo": "Momento flettente della parete laterale",
+    "esito": "falsa",
+    "motivo": "Sintesi e verifica sono la stessa sezione, con valori arrotondati (6,50 contro 7,00 kNm), senza effetto sull'esito.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Taglio della parete laterale",
+    "esito": "falsa",
+    "motivo": "Arrotondamento di sintesi (10,13 contro 11,00 kN) senza effetto sull'esito.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Resistenza del calcestruzzo C32/40",
+    "esito": "falsa",
+    "motivo": "fck 33,20 N/mm² è il valore usato nelle NTC per Rck 40, coerente con il C32/40. Non è una discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quota della falda",
+    "esito": "vera_minore",
+    "motivo": "-2,75 m dal p.c. (R05) contro circa -2,85 m (5,10 - 2,25 m, R03). Differenza di circa 10 cm tra due calcoli.",
+    "perche_conta": "Non cambia l'offerta, ma va allineata per il progetto di dewatering.",
+    "domanda_alla_stazione_appaltante": "Qual è la quota di falda di progetto?"
+   },
+   {
+    "titolo": "Spostamenti orizzontali della parete di scavo",
+    "esito": "falsa",
+    "motivo": "Un massimo di 3,86 mm è compatibile con 'dell'ordine di 5 mm'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Circolare esplicativa NTC",
+    "esito": "vera_minore",
+    "motivo": "Circolare n. 7 nel testo, n. 21 nell'elenco normativo per lo stesso atto (21/01/2019). È un refuso.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del DM NTC",
+    "esito": "vera_minore",
+    "motivo": "14 gennaio 2018 nel testo e 17 gennaio nell'elenco normativo. Il riferimento esatto è il DM 17 gennaio 2018.",
+    "perche_conta": "Refuso senza effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Percentuale di acciaio da forno elettrico",
+    "esito": "falsa",
+    "motivo": "75% si riferisce agli usi strutturali, 65% a quelli non strutturali.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Diametro degli alberi da tagliare con motosega",
+    "esito": "falsa",
+    "motivo": "Sono due prescrizioni diverse: il taglio con motosega oltre 10 cm e l'esclusione del taglio di alberi oltre 15 cm nello scotico.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione della via del sottopasso",
+    "esito": "vera_minore",
+    "motivo": "Refusi ('Lepoardi', 'Viale Leopardi') per la stessa via.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di opera nel PSC",
+    "esito": "vera_minore",
+    "motivo": "Il PSC usa 'galleria' per il sottopasso nella segnaletica, probabilmente testo riutilizzato da altro modello.",
+    "perche_conta": "Nessun effetto sul prezzo. Segnala una scarsa personalizzazione del PSC.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Velocità massima dei mezzi di cantiere",
+    "esito": "falsa",
+    "motivo": "40 km/h in generale, 5-10 km/h solo nei lavori in presenza di traffico: non c'è contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Depositi di materiali non inerti",
+    "esito": "falsa",
+    "motivo": "R20 dice che non sono previsti depositi non inerti. R22 prescrive l'impermeabilizzazione delle aree di deposito 'eventuali'. Non sono incompatibili.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Acque meteoriche di dilavamento",
+    "esito": "vera_minore",
+    "motivo": "R22 dice che il convogliamento non è necessario. R20 richiama la depurazione prima dello scarico. Il piano di gestione appare generico.",
+    "perche_conta": "Possibile onere di gestione delle acque di cantiere.",
+    "domanda_alla_stazione_appaltante": "Va prevista la depurazione delle acque di dilavamento del cantiere?"
+   },
+   {
+    "titolo": "Flora e fauna nell'area",
+    "esito": "vera_minore",
+    "motivo": "R22 indica flora e fauna assenti (contesto urbano), R20 prevede l'estirpazione di specie alloctone invasive. Il piano di gestione appare generico.",
+    "perche_conta": "Nessun effetto rilevante sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Impatto visivo del cantiere",
+    "esito": "vera_minore",
+    "motivo": "R20 non prevede misure per l'impatto visivo. R22 cita 'ponteggi facciata', un elemento non pertinente (testo standard).",
+    "perche_conta": "Nessun effetto rilevante sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Classe minima dei mezzi di cantiere",
+    "esito": "vera_rilevante",
+    "motivo": "R22 richiede minimo Stage IV / Euro 5. R20 richiede mezzi nella seconda classe migliore (Stage V).",
+    "perche_conta": "Il requisito riguarda il parco mezzi dell'impresa e può imporre noleggi o limitazioni.",
+    "domanda_alla_stazione_appaltante": "Per i mezzi di cantiere vale Stage V o basta Stage IV / Euro 5?"
+   },
+   {
+    "titolo": "Pericolosità del codice rifiuto 17 03 02*",
+    "esito": "vera_minore",
+    "motivo": "Le miscele bituminose sono classificate come non pericolose, quindi il codice corretto è 17 03 02 senza asterisco. È un refuso.",
+    "perche_conta": "Può confondere sulla gestione del fresato (discarica o recupero).",
+    "domanda_alla_stazione_appaltante": "Il fresato è classificato EER 17 03 02 (non pericoloso)?"
+   },
+   {
+    "titolo": "Destinazione del fresato",
+    "esito": "vera_rilevante",
+    "motivo": "R21 indica smaltimento in discarica o inceneritore. R20 prescrive il riutilizzo prioritario nell'appalto o in impianti autorizzati.",
+    "perche_conta": "Cambia costi di conferimento, logistica e rendicontazione CAM per circa 58,7 t.",
+    "domanda_alla_stazione_appaltante": "Il fresato va avviato a smaltimento o a recupero/riutilizzo?"
+   },
+   {
+    "titolo": "Riferimento normativo dei CAM nel piano ambientale",
+    "esito": "vera_minore",
+    "motivo": "Il piano mescola il riferimento ai CAM Infrastrutture stradali con il DM 24/11/2025 sui CAM Edilizia.",
+    "perche_conta": "Va chiarito quale CAM si applica, ma non cambia il prezzo.",
+    "domanda_alla_stazione_appaltante": "Quale decreto CAM è applicabile all'appalto?"
+   },
+   {
+    "titolo": "Contesto del cantiere: residenziale o abitato",
+    "esito": "vera_minore",
+    "motivo": "R22 dice 'privo nelle immediate vicinanze di edifici residenziali', il PSC 'all'interno dell'abitato cittadino'. Le descrizioni sono diverse.",
+    "perche_conta": "Può incidere su rumore, orari e accessi, con effetto contenuto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Massimale RCT richiesto",
+    "esito": "falsa",
+    "motivo": "Sono due garanzie distinte. La Sezione B della CAR (5%, minimo 2,5 M€) è a secondo rischio. Il capitolato richiede in aggiunta una RC con massimale 3 M€ per sinistro e per anno.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Autorizzazione in fascia di rispetto ferroviaria",
+    "esito": "vera_minore",
+    "motivo": "La relazione riporta il parere RFI in fase di conferenza dei servizi, con autorizzazione definitiva dopo il progetto esecutivo. La determina del 18.11.2026 dà atto della deroga già rilasciata.",
+    "perche_conta": "Nessun blocco in presenza della deroga. Le prescrizioni RFI sui cedimenti restano da rispettare.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'autorizzazione in deroga ex art. 49 DPR 753/80 è definitiva e che la verifica del progetto è stata eseguita?"
+   },
+   {
+    "titolo": "Autorizzazione idraulica",
+    "esito": "vera_minore",
+    "motivo": "La relazione richiede l'istanza prima dell'inizio lavori. La determina dà atto dell'autorizzazione già rilasciata (Decreto n. 20491 del 16.09.2026). La relazione è antecedente.",
+    "perche_conta": "Prevale la determina, successiva. Va comunque rispettata la scogliera dimensionata.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'autorizzazione idraulica è già ottenuta e non servono altre istanze?"
+   },
+   {
+    "titolo": "Riferimenti del finanziamento regionale",
+    "esito": "falsa",
+    "motivo": "La citazione della determina non è stata ritrovata. La determina cita la DGRT n. 642 e la DGC n. 160, coerentemente con il bando.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Proprietà dell'area della vasca",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione. L'area è di Enel (relazione) e la determina dispone la consegna anticipata con permuta in corso. Il rischio sull'area è nelle segnalazioni.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CIG della procedura",
+    "esito": "vera_minore",
+    "motivo": "Il CIG B62CC4DF8E compare negli elaborati di progetto (R01, R09, R22, R23). Il CIG indicato per la gara è BDE7EF1309 e non risulta nei contesti. Il CUP C32B24000870004 è coerente nei documenti di gara.",
+    "perche_conta": "Il CIG serve per il pagamento del contributo ANAC (€ 77,00) e per la partecipazione.",
+    "domanda_alla_stazione_appaltante": "Qual è il CIG corretto della procedura da usare per il contributo ANAC?"
+   },
+   {
+    "titolo": "Massimale RC: polizza non completa nello schema",
+    "esito": "falsa",
+    "motivo": "Lo schema è un modello con campi vuoti da compilare dopo l'aggiudicazione. Non c'è una discordanza sui massimali.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Parte 13 degli appunti non disponibile",
+    "esito": "scartare",
+    "motivo": "È un limite dell'analisi interna, non un dato dei documenti di gara."
+   },
+   {
+    "titolo": "Documenti dichiarati senza testo ma con citazioni",
+    "esito": "scartare",
+    "motivo": "Il contesto originale del computo contiene testo e importi. È una nota interna, non una questione per l'impresa."
+   },
+   {
+    "titolo": "Data della scadenza offerte nel bando",
+    "esito": "scartare",
+    "motivo": "Il disciplinare riporta chiaramente la data (23.12.2026, ore 9). Resta da riconfermare sulla pagina della gara."
+   },
+   {
+    "titolo": "Garanzia definitiva e schema di contratto incompleto",
+    "esito": "scartare",
+    "motivo": "Campi vuoti normali in uno schema di contratto. La garanzia definitiva è il 5% dell'importo contrattuale."
+   },
+   {
+    "titolo": "Oneri della sicurezza nello schema non compilato",
+    "esito": "scartare",
+    "motivo": "Campi lasciati vuoti in un modello di contratto."
+   },
+   {
+    "titolo": "Rinvii non compilati nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Modello da completare. Il tema del premio di accelerazione è già in contraddizioni."
+   },
+   {
+    "titolo": "Cauzione del Patto d'integrità",
+    "esito": "scartare",
+    "motivo": "La 'cauzione di validità dell'offerta' coincide con la garanzia provvisoria del disciplinare."
+   },
+   {
+    "titolo": "Numero di bocche di lupo",
+    "esito": "tenere",
+    "motivo": "Il calcolo richiede almeno 10 bocche al punto di minima, mentre il computo prevede 30 griglie Maxi. Va chiarita la quantità effettiva, perché incide sul prezzo (450 € cadauna)."
+   },
+   {
+    "titolo": "Quota di piena e quota della vasca",
+    "esito": "scartare",
+    "motivo": "Sono quote su ambiti diversi (Petraia e vasca), non confrontabili."
+   },
+   {
+    "titolo": "Pompe e impianto: quantità e modalità di funzionamento",
+    "esito": "scartare",
+    "motivo": "La relazione prevede una pompa operativa e una di riserva, come computo e PSC."
+   },
+   {
+    "titolo": "Dimensioni dei bagni chimici e monoblocchi nel PSC",
+    "esito": "tenere",
+    "motivo": "Il PSC ha campi non compilati ('indicare numero') per bagni chimici e monoblocchi: documento non rifinito, con effetto sui costi di cantierizzazione."
+   },
+   {
+    "titolo": "Verifica a fessurazione non soddisfatta",
+    "esito": "tenere",
+    "motivo": "Wk = 0,311 mm supera il limite di 0,3 mm indicato, ma il calcolo dichiara comunque 'Verifica'. Possibile errore di progetto strutturale da segnalare alla stazione appaltante."
+   },
+   {
+    "titolo": "Categoria SOA delle lavorazioni strutturali",
+    "esito": "scartare",
+    "motivo": "La citazione S21/TOL 05 riguarda la revisione prezzi, non un requisito SOA. Il bando richiede OG6."
+   },
+   {
+    "titolo": "Anomalia documentale: soggetto terzo nel capitolato",
+    "esito": "scartare",
+    "motivo": "Bavecchi è il progettista, la cui intestazione compare in tutti gli elaborati."
+   },
+   {
+    "titolo": "Errori di battitura nella CAR",
+    "esito": "tenere",
+    "motivo": "La partita 3 della CAR è scritta '€ 500.00,00' e va chiarita prima di richiedere la polizza."
+   },
+   {
+    "titolo": "Spazi occupati dall'area di esproprio e occupazione",
+    "esito": "tenere",
+    "motivo": "Il PPE indica 2.000 mq di esproprio e 250 mq di occupazione. La determina rinvia a una permuta ancora da approvare dal Consiglio Comunale. Chiarire le aree realmente disponibili alla consegna."
+   },
+   {
+    "titolo": "Verifica di congruità della manodopera",
+    "esito": "scartare",
+    "motivo": "Procedura ordinaria prevista dalla normativa per i lavori edili."
+   },
+   {
+    "titolo": "Revisione prezzi e categorie TOL",
+    "esito": "tenere",
+    "motivo": "Nel capitolato la cadenza è tra parentesi quadre '[mensile]' e si applicano categorie TOL diverse (OG6 e S21). Va chiarito quale si applica alla vasca in c.a."
+   },
+   {
+    "titolo": "Data della determina rispetto alla data di inizio",
+    "esito": "scartare",
+    "motivo": "La data del PSC è presunta e già superata. Il termine di 150 giorni decorre dal verbale di consegna."
+   },
+   {
+    "titolo": "Riferimento normativo errato nella determina",
+    "esito": "scartare",
+    "motivo": "Refuso evidente (D.Lgs. 36/2026 per 36/2023), senza effetto operativo."
+   },
+   {
+    "titolo": "Area di scavo e profondità delle fondazioni",
+    "esito": "scartare",
+    "motivo": "H circa 5 m e -5,10 m sono lo stesso ordine di grandezza."
+   },
+   {
+    "titolo": "Quantità del calcestruzzo e dell'acciaio da verificare",
+    "esito": "scartare",
+    "motivo": "Le quantità del computo (280 m³ e 24.930 kg) appaiono plausibili e coerenti con le sezioni."
+   },
+   {
+    "titolo": "Esclusioni del computo per lavori nel demanio",
+    "esito": "scartare",
+    "motivo": "Esclusione standard del prezzario, non pertinente all'area."
+   },
+   {
+    "titolo": "Interferenze con sottoservizi e rilievi non ancora eseguiti",
+    "esito": "tenere",
+    "motivo": "Le indagini sui sottoservizi sono da fare prima dell'inizio lavori. Gli spostamenti sono a carico della società che li esegue, con 15.448,48 € in somme a disposizione. Rischio di tempi e interferenze da chiarire."
+   },
+   {
+    "titolo": "Dati idrologici e capacità di progetto",
+    "esito": "scartare",
+    "motivo": "Sono ipotesi di calcolo diverse (portata di progetto e verifica prudenziale), non contraddittorie."
+   },
+   {
+    "titolo": "Svuotamento post-evento",
+    "esito": "scartare",
+    "motivo": "213 minuti contro un obiettivo di circa 200 è un dato di simulazione, senza effetto contrattuale."
+   },
+   {
+    "titolo": "Condizioni RFI sul recapito delle acque",
+    "esito": "tenere",
+    "motivo": "Prescrizioni RFI da rispettare in esecuzione (assenza di cedimenti al rilevato, verifica del recapito nel Rio Petraia). Rischio per l'esecutore."
+   },
+   {
+    "titolo": "Assicurazione del vincolo del 30% giovani e femminili",
+    "esito": "tenere",
+    "motivo": "L'impegno alle assunzioni (almeno 30%) è requisito necessario dell'offerta e non sanabile con soccorso istruttorio. Va preparato in gara."
+   },
+   {
+    "titolo": "Dichiarazione sul personale per imprese sopra e sotto 50 dipendenti",
+    "esito": "tenere",
+    "motivo": "Per le imprese con oltre 50 dipendenti il rapporto sul personale va consegnato in gara, pena esclusione."
+   },
+   {
+    "titolo": "Soccorso istruttorio e mancata accettazione della graduatoria",
+    "esito": "scartare",
+    "motivo": "Disciplina ordinaria del soccorso istruttorio."
+   },
+   {
+    "titolo": "Possibile proroga o mancata aggiudicazione",
+    "esito": "scartare",
+    "motivo": "Clausola standard del RUP."
+   },
+   {
+    "titolo": "Patto d'integrità: sanzioni economiche",
+    "esito": "tenere",
+    "motivo": "Il patto prevede danno al Comune pari all'8% del contratto, 1% per ogni concorrente e esclusione dalle gare comunali per 5 anni: va conosciuto prima di partecipare."
+   }
+  ],
+  "segnalazioni": [
+   "Termini: l'offerta scade il 23.12.2026 alle ore 9 (tra 20 giorni). I quesiti vanno inoltrati almeno 7 giorni prima, cioè entro il 16.12.2026.",
+   "Il PSC è la ver. 1 del 01/04/2026, con inizio lavori presunto 01/10/2026 (già trascorso) e fine 26/02/2027. Importi di lavori (401.393,43 €) e sicurezza (17.137,24 €) non coincidono con il quadro economico: probabilmente versione non aggiornata.",
+   "Lo schema di contratto riporta un CUP diverso (C34D25002410004 invece di C32B24000870004), un importo a base d'asta di 420.530,67 €, l'art. 76 e il criterio OEPV/minor prezzo: sembra il residuo di un altro modello. Chiedere l'aggiornamento prima della stipula.",
+   "Il CIG BDE7EF1309 non risulta nei contesti. Gli elaborati di progetto riportano B62CC4DF8E. Verificare il CIG corretto sul portale per il versamento dell'ANAC.",
+   "Il capitolato riporta il riferimento normativo superato 'art. 50, comma 4, del D.L. n. 77/2021'.",
+   "Refusi: 'D.Lgs 36/2026' nella determina (36/2023), 'Diciasettimilacentotrentasette' in lettere per 78.137,24 € nel capitolato, '500.00,00' nella CAR, 'Subintegrale'. Controllare le cifre in sede di offerta.",
+   "Il piano di gestione ambientale (R22) contiene frasi non pertinenti al cantiere (facciate, orario scolastico, ponteggi, 'opere di demolizione'), segno di testo standard riutilizzato.",
+   "Area della vasca: la determina condiziona la consegna anticipata alla permuta con Enel, la cui proposta (n. 68 del 10.11.2026) non è ancora approvata dal Consiglio Comunale. Rischio sulla data di consegna."
+  ]
+ }
+}

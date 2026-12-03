@@ -1,0 +1,349 @@
+{
+ "cig": "BDAEF4C2F1",
+ "pubblicata": "2026-11-09",
+ "anac": {
+  "importo": 2150000,
+  "scadenza": "2026-12-04"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 2.150.000,00 € = 2.150.000,00 € (bando/disciplinare); coincide con il valore ANAC (2.150.000,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "DISCORDE",
+   "testo": "Scadenza nei documenti 10/12/2026, su ANAC 04/12/2026: verificare rettifiche sul portale."
+  },
+  {
+   "tipo": "data",
+   "esito": "IMPOSSIBILE",
+   "testo": "scadenza_quesiti: 30/11/2026 è già passata (refuso? pubblicata il 09/11/2026)."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (5 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "2.150.000,00 € = 2.150.000,00 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "risolto_dal_codice",
+    "nota": "Il Disciplinare indica un totale di € 4.300.000,00, ma il Lotto 1 compare a € 2.150.010,00 nel testo e a € 2.150.000,00 in tabella. Il Bando e il CSA indicano € 2.150.000,00 per lotto. Il valore coerente è € 2.150.000,00 per lotto (2.064.000 + 86.000), quindi € 4.300.000,00 in totale. I € 2.150.010,00 sono con ogni probabilità un refuso.",
+    "valore_codice": "2.150.000,00 € = 2.150.000,00 €"
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 2.064.000,00 per lotto, confermati da Disciplinare, Relazione Generale e CSA (2.150.000 - 86.000). Il valore comprende la manodopera."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 296.055,00 per lotto, riportati in modo coerente in Bando, Disciplinare, Relazione e CSA. Non ribassabile ai sensi dell'art. 41 c. 14 del Codice. L'incidenza del 13,77% non è verificabile dai contesti forniti: 296.055/2.150.000 dà 13,77%, quindi è plausibile."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 86.000,00 per lotto, non soggetti a ribasso, indicativi e da definire nei singoli contratti applicativi. La nota sul PSC resta una questione aperta (vedi contraddizioni)."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Corrispettivo a misura, confermato dal Disciplinare (art. 5 c. 1 lett. a All. I.7) e dal CSA. Il contesto citato non conferma che l'importo sia rilevante ai soli fini della cauzione: la parte della nota su questo punto non è supportata dai contesti forniti."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Il Disciplinare indica 730 giorni più 365 di estensione, il CSA Lotto 1 indica 24 mesi più 12. Le due formulazioni sono sostanzialmente equivalenti, ma 36 mesi contro 1.095 giorni non coincidono esattamente. Il Disciplinare ha prevalenza."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG03 classifica IV (o superiore) per entrambi i lotti, categoria prevalente al 100%, subappaltabile. Il riferimento alla certificazione di qualità UNI EN ISO 9000 è troncato nel contesto ma è coerente. L'esclusione per le classifiche I e II e la verifica tramite banca dati ANAC non sono visibili nei contesti forniti."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV sul miglior rapporto qualità/prezzo (art. 50 c. 4 e art. 108), con 80 punti per l'offerta tecnica e 20 per quella economica. Il numero dei membri della commissione non è visibile nei contesti: da verificare."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Sopralluogo non obbligatorio e non richiesto: i luoghi sono aree pubbliche di libero accesso."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Offerte entro il 04/12/2026 ore 12:00 (Bando e Disciplinare). Il suffisso '15' nel Disciplinare è un rinvio di nota. Mancano meno di 2 giorni alla scadenza (oggi è il 03/12/2026). Prima seduta il 10/12/2026 ore 9:00."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Termine per i chiarimenti: 24/11/2026, risposte entro il 30/11/2026. Entrambe le date sono già passate rispetto a oggi (03/12/2026): non è più possibile porre quesiti."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria non richiesta; garanzia definitiva del 5% dell'importo contrattuale (art. 53 c. 4). I contesti non confermano i dettagli su svincolo all'80%, polizze per contratto applicativo, RCT da 500.000 euro e vincolo dell'offerta (il Bando indica 180 giorni): da verificare sul documento."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Firenze, Direzione Infrastrutture di Viabilità e Mobilità, Servizio Viabilità. RUP Geom. Leonardo Panchetti."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Firenze, arbitrato escluso. TAR Toscana nei termini dell'art. 120 D.Lgs. 104/2010. Il termine di 10 giorni per le decisioni di ammissione/esclusione non è visibile nei contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Fino al 50% dell'importo della categoria prevalente, per ciascun contratto applicativo, con autorizzazione. Lavorazioni da indicare in offerta, altrimenti il subappalto è vietato. Quota del 20% di prestazioni a PMI. Gli altri dettagli (cascata, responsabilità solidale, pagamento diretto) non sono visibili nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo complessivo Lotto 1: 2.150.010 nel testo, 2.150.000 in tabella",
+    "esito": "vera_minore",
+    "motivo": "Il testo del Disciplinare indica € 2.150.010,00, mentre la tabella, il Bando e il CSA indicano € 2.150.000,00. Il valore coerente con 2.064.000 + 86.000 è € 2.150.000,00. La differenza di 10 euro è un refuso.",
+    "perche_conta": "Non cambia l'offerta, che si basa su € 2.064.000,00 soggetti a ribasso, ma è un'incongruenza formale.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'importo complessivo di ciascun lotto è € 2.150.000,00 e che € 2.150.010,00 è un refuso?"
+   },
+   {
+    "titolo": "Totale stimato non coincide con la somma dei lotti",
+    "esito": "vera_minore",
+    "motivo": "Il totale di € 4.300.000,00 corrisponde a 2 × 2.150.000, mentre 2 × 2.150.010 darebbe 4.300.020. La discrepanza deriva dal refuso di 10 euro.",
+    "perche_conta": "Nessun effetto pratico sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il valore complessivo stimato è € 4.300.000,00?"
+   },
+   {
+    "titolo": "Base di riferimento per lotto: 2.150.000 nel Bando, 2.064.000 soggetti a ribasso nel Disciplinare",
+    "esito": "falsa",
+    "motivo": "Sono basi diverse e coerenti: 2.150.000 è l'importo totale dei lavori, 2.064.000 è l'importo soggetto a ribasso, cioè il totale meno 86.000 di oneri di sicurezza.",
+    "perche_conta": "Nessuna contraddizione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri di sicurezza: inclusi nel totale o aggiuntivi",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA indica 2.150.000 comprensivi di 86.000 di sicurezza, mentre il PSC dice che i costi della sicurezza sono aggiuntivi rispetto al computo metrico delle lavorazioni. Il PSC dà come motivo la natura di accordo quadro, ma la formulazione resta ambigua rispetto al totale.",
+    "perche_conta": "Incide sul prezzo e sulla valutazione dei costi della sicurezza nei contratti applicativi, e sulla base di calcolo del ribasso.",
+    "domanda_alla_stazione_appaltante": "I costi della sicurezza di € 86.000,00 sono compresi nell'importo di € 2.150.000,00 o sono aggiuntivi? Come saranno computati nei contratti applicativi?"
+   },
+   {
+    "titolo": "Costo complessivo dell'intervento: 2.900.000 nella Relazione, 2.150.000 nel CSA",
+    "esito": "falsa",
+    "motivo": "Sono grandezze diverse: 2.900.000 è l'importo complessivo del quadro economico (lavori + somme a disposizione di 750.000), 2.150.000 è il solo importo dei lavori.",
+    "perche_conta": "Nessuna contraddizione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata e proroga: 730 giorni + 365 giorni contro 24 mesi + 12 mesi",
+    "esito": "vera_minore",
+    "motivo": "Le due formulazioni sono praticamente equivalenti (730 giorni ≈ 24 mesi, 365 giorni ≈ 12 mesi), con differenze di pochi giorni dovute al calendario.",
+    "perche_conta": "Differenza di calcolo minima, ma conviene chiarire la unità di misura che prevale per la scadenza dell'accordo.",
+    "domanda_alla_stazione_appaltante": "La durata dell'accordo quadro è da computare in giorni (730 + 365) o in mesi (24 + 12)?"
+   },
+   {
+    "titolo": "Anticipazione del prezzo: calcolo sul singolo contratto o 20% fisso",
+    "esito": "falsa",
+    "motivo": "Il Disciplinare rinvia all'art. 24 del CSA, che calcola l'anticipazione sul valore del contratto applicativo. Il CSA fissa il 20%: i due testi sono coerenti.",
+    "perche_conta": "Nessuna contraddizione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine di compilazione del conto finale: 60 o 45 giorni",
+    "esito": "vera_minore",
+    "motivo": "L'art. 27 indica 60 giorni, l'art. 27BIS 45 giorni per ogni contratto applicativo. Il 27BIS è specifico per i contratti applicativi.",
+    "perche_conta": "Riguarda i tempi di contabilità finale, con effetti limitati sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Per i contratti applicativi si applica il termine di 45 giorni dell'art. 27BIS?"
+   },
+   {
+    "titolo": "Contributo ANAC del Lotto 1: 165 euro o 660 euro",
+    "esito": "falsa",
+    "motivo": "Il contributo di € 165,00 è quello a carico dell'operatore economico che partecipa. Il € 660,00 è una voce del quadro economico della stazione appaltante, di natura diversa.",
+    "perche_conta": "Nessuna contraddizione: per il concorrente vale € 165,00 per lotto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Date del CCNL Edilizia e Industria",
+    "esito": "vera_minore",
+    "motivo": "Il Disciplinare indica 22 marzo 2022 e febbraio 2025, il Modello A.1 indica 3 marzo 2022 e 21 febbraio 2025. Il codice F012 è identico.",
+    "perche_conta": "Il contratto è identificato dal codice F012, quindi non cambia nulla.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numerazione della delibera del Codice di comportamento",
+    "esito": "vera_minore",
+    "motivo": "Un refuso di formato (000012 contro 00012) nello stesso modulo.",
+    "perche_conta": "Irrilevante per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimenti al decreto CAM",
+    "esito": "falsa",
+    "motivo": "I riferimenti riguardano CAM diversi (strade, 2024, e CAM edilizia 2022 per i mattoni), quindi non sono lo stesso dato.",
+    "perche_conta": "Nessuna contraddizione dimostrata.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numerazione dell'Elenco Prezzi Unitari nel CSA Lotto 1",
+    "esito": "vera_minore",
+    "motivo": "Lo stesso elaborato è citato come 05_ e come 04_. Il documento reale è 05_Elenco Prezzi Unitari.",
+    "perche_conta": "Refuso di numerazione, nessun effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Etichetta del criterio T.5/T.6 nella Relazione OEPV",
+    "esito": "vera_minore",
+    "motivo": "Nella tabella il preavviso festivo è etichettato T.6, mentre nell'indice e nel testo è T.5.",
+    "perche_conta": "Può generare confusione nella compilazione dell'offerta tecnica, ma il contenuto del criterio è chiaro.",
+    "domanda_alla_stazione_appaltante": "Il criterio sul preavviso per giorni festivi è T.5 o T.6?"
+   },
+   {
+    "titolo": "Tolleranza in difetto sui valori di prequalificazione barriere",
+    "esito": "falsa",
+    "motivo": "Le due tolleranze (10% e 20%) riguardano controlli diversi: collaudo iniziale e verifica dopo cinque anni.",
+    "perche_conta": "Nessuna contraddizione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fonoassorbimento dei manti drenanti: inferiori o maggiori o uguali",
+    "esito": "vera_minore",
+    "motivo": "Il testo dice 'inferiori' mentre la tabella riporta ≥. La citazione della tabella non è stata ritrovata, ma il contesto della tabella 12.242 mostra effettivamente il simbolo ≥. L'incoerenza è plausibile e riguarda una verifica di prova.",
+    "perche_conta": "Riguarda il criterio di accettazione di una prova tecnica, rilevante solo in esecuzione.",
+    "domanda_alla_stazione_appaltante": "Il coefficiente di assorbimento acustico deve essere maggiore o uguale ai valori della Tabella 12.242?"
+   },
+   {
+    "titolo": "Fonoassorbimento gap graded: tabelle con simboli opposti",
+    "esito": "falsa",
+    "motivo": "Le citazioni delle tabelle non sono state ritrovate negli originali; il contesto non conferma il confronto. Tipi di miscela diversi possono avere requisiti diversi.",
+    "perche_conta": "Non confermata.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento alla tabella della capacità drenante",
+    "esito": "vera_minore",
+    "motivo": "Il testo rinvia alla Tabella 12.197 mentre la tabella della capacità drenante è la 12.241: errore di rinvio.",
+    "perche_conta": "Solo un refuso di rimando.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tempo di prelievo delle carote per la massa volumica",
+    "esito": "vera_minore",
+    "motivo": "15 e 30 giorni compaiono per lo stesso controllo, probabilmente per tipologie di strato diverse. Dai contesti non è chiaro.",
+    "perche_conta": "Incide sul programma dei controlli in cantiere ma non sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Per la massa volumica, il prelievo delle carote è a 15 o a 30 giorni dalla stesa, e per quali strati?"
+   },
+   {
+    "titolo": "Passo di calcolo dell'indice IRI",
+    "esito": "vera_minore",
+    "motivo": "20 m e 100 m per lo stesso indice, con sezioni probabilmente riferite a tipologie diverse di pavimentazione.",
+    "perche_conta": "Influisce sull'esito dei controlli di regolarità e quindi sulle penalità del 15%.",
+    "domanda_alla_stazione_appaltante": "Il passo di calcolo IRI è 20 m o 100 m, e per quali tipologie di strato?"
+   },
+   {
+    "titolo": "Fresato nella voce 137: 30% o 35%",
+    "esito": "vera_rilevante",
+    "motivo": "La voce 137 indica fresato inferiore al 30% nel titolo e una percentuale minima del 35% nel testo. Il fresato è un'incongruenza diretta sulla composizione del conglomerato. Il testo del 35% potrebbe appartenere a una voce diversa (il contesto mostra la voce 91 tipo base).",
+    "perche_conta": "Incide sul costo del materiale e sulla conformità della lavorazione.",
+    "domanda_alla_stazione_appaltante": "Per la voce 137, il fresato deve essere inferiore al 30% o almeno il 35%?"
+   },
+   {
+    "titolo": "Versione della norma ISO 9001 per i produttori",
+    "esito": "vera_minore",
+    "motivo": "ISO 9001:2008 e ISO 9001:2000 sono citate in sezioni diverse. Entrambe sono versioni superate della norma.",
+    "perche_conta": "Può riguardare i fornitori di barriere e segnaletica, senza effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Quale versione della ISO 9001 va richiesta ai produttori?"
+   },
+   {
+    "titolo": "Prezzi unitari diversi per il tirafondo",
+    "esito": "falsa",
+    "motivo": "Le due voci sono diverse: una è un'analisi prezzi con 6,49802 (voce di sicurezza/fornitura), l'altra è una voce di elenco prezzi con 8,29147 e 8,13009. Il prezzo 7,33869 della scheda non è confermato dai contesti.",
+    "perche_conta": "Non confermata come stessa voce.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Voce 166: calcestruzzo autocompattante o malta areata",
+    "esito": "vera_minore",
+    "motivo": "Il titolo indica calcestruzzo autocompattante ma la descrizione è di malta cementizia areata fluida.",
+    "perche_conta": "Incongruenza descrittiva di una voce di elenco prezzi.",
+    "domanda_alla_stazione_appaltante": "La voce 166 riguarda calcestruzzo autocompattante o malta cementizia areata fluida?"
+   },
+   {
+    "titolo": "Scadenza di presentazione offerte: refuso nel Disciplinare",
+    "esito": "vera_minore",
+    "motivo": "Il '15' dopo l'anno nel Disciplinare è un rinvio a nota a piè di pagina. La data è coerente con il Bando: 04/12/2026 ore 12:00.",
+    "perche_conta": "La scadenza è imminente: domani alle 12:00.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Documentazione del Lotto 2 solo parzialmente letta",
+    "esito": "tenere",
+    "motivo": "Utile come avvertenza: i valori del Lotto 2 sono derivati in gran parte dal Disciplinare e dal Bando. Il CSA del Lotto 2 sembra riportare gli stessi importi del Lotto 1."
+   },
+   {
+    "titolo": "Contenuti del Lotto 2 presenti nel documento del Lotto 1",
+    "esito": "tenere",
+    "motivo": "Il CSA Parte II del Lotto 1 contiene riferimenti al Lotto 2 e una sezione su rinforzi FRP in fibra di carbonio, estranea a un accordo di manutenzione stradale: va verificata l'applicabilità."
+   },
+   {
+    "titolo": "Premio di accelerazione: importo non determinato",
+    "esito": "tenere",
+    "motivo": "Il Disciplinare lo rinvia all'entità dell'anticipo, il CSA fissa percentuali (0,1% / 0,2% al giorno). Conviene chiarire la base di calcolo e il tetto di imprevisti."
+   },
+   {
+    "titolo": "Penali per la clausola sociale: importi non riportati",
+    "esito": "tenere",
+    "motivo": "Gli importi delle penali dell'art. 26 non sono riportati nei contesti letti; rilevante per il rischio di offerta."
+   },
+   {
+    "titolo": "Tabella 22.332 (documentazione as built) non riportata",
+    "esito": "scartare",
+    "motivo": "È un limite dell'estrazione del testo della tabella, non un'anomalia della gara."
+   },
+   {
+    "titolo": "Soglia IRI per la rimozione: valore mancante",
+    "esito": "scartare",
+    "motivo": "Il contesto indica chiaramente la soglia di non accettabilità di 4 mm/m."
+   },
+   {
+    "titolo": "Voci 112 e 113 identiche nell'elenco prezzi",
+    "esito": "tenere",
+    "motivo": "Le due voci hanno lo stesso testo e prezzo. Può essere una duplicazione, ma è irrilevante per l'offerta se il prezzo è identico."
+   },
+   {
+    "titolo": "Punteggio T.11 precompilato",
+    "esito": "scartare",
+    "motivo": "Probabile effetto di estrazione del testo del modulo, con le opzioni SI/NO; non è una discordanza."
+   },
+   {
+    "titolo": "Coordinatore per l'esecuzione e POS",
+    "esito": "tenere",
+    "motivo": "Il PSC dice che 'potrà essere necessaria' la nomina del CSE, formulazione incerta che può incidere sui costi di sicurezza."
+   },
+   {
+    "titolo": "Domanda generata da START non conforme",
+    "esito": "tenere",
+    "motivo": "Avvertenza operativa importante: occorre integrare la domanda generata da START con il Modulo A.1."
+   },
+   {
+    "titolo": "Imposta di bollo: valore e identificativo non ancora compilati",
+    "esito": "scartare",
+    "motivo": "È un modulo da compilare da parte del concorrente, quindi i campi vuoti sono normali."
+   },
+   {
+    "titolo": "Conservazione dei dati e informativa antimafia",
+    "esito": "scartare",
+    "motivo": "Informativa privacy standard, senza rilevanza per l'offerta; la citazione sul periodo di conservazione non è stata ritrovata."
+   },
+   {
+    "titolo": "Nessuna pagina di gara sul portale negli appunti",
+    "esito": "tenere",
+    "motivo": "Le eventuali rettifiche successive alla determina del 04/11/2026 vanno verificate direttamente su START prima dell'invio dell'offerta."
+   }
+  ],
+  "segnalazioni": [
+   "La scadenza per le offerte è il 04/12/2026 ore 12:00, cioè tra meno di 24 ore rispetto a oggi (03/12/2026): urgenza massima.",
+   "Il termine per i quesiti (24/11/2026) e quello delle risposte (30/11/2026) sono già scaduti: eventuali domande alla stazione appaltante non sono più ammissibili tramite la funzione chiarimenti.",
+   "Il Disciplinare cita il contributo ANAC con delibera n. 524 del 22 dicembre 2025 e Gazzetta Ufficiale del 16 maggio 2026: date coerenti con il periodo della gara, nulla da segnalare.",
+   "Il CSA del Lotto 2 e la Relazione Generale del Lotto 2 riportano per il Lotto 2 le stesse cifre del Lotto 1 (costo complessivo € 2.900.000,00): da verificare che non sia stato copiato il quadro economico."
+  ]
+ }
+}

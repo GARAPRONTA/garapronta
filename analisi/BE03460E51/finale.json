@@ -1,0 +1,417 @@
+{
+ "cig": "BE03460E51",
+ "pubblicata": "2026-11-30",
+ "anac": {
+  "importo": 685319,
+  "scadenza": "2026-12-15"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 685.318,94 € = 685.318,94 € (bando/disciplinare); coincide con il valore ANAC (685.319,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: 06_PE_GEN_CME_06_00.PDF.p7m 685.318,94 €"
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 17/12/2026, la pagina della gara oggi 15/12/2026 (12:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 15/12/2026 (martedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (6 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "685.318,94 € = 685.318,94 €",
+  "scadenza_offerte": "15/12/2026 ore 12:00 (pagina della gara, rettifiche comprese)",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Totale lavori 685.318,94 (634.376,05 + 50.942,89) confermato da disciplinare e CSA. Il finanziamento di 999.651,00 è citato nel disciplinare (finanziato dal Ministero dell'Interno); la quota di 314.332,06 per somme a disposizione è una differenza coerente (999.651,00 - 685.318,94) ma non è in un contesto fornito."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "634.376,05 confermato da disciplinare e Allegato 4; coincide con il parziale a corpo del computo."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "202.768,77 confermato in disciplinare (scritto con punti: 202.768.77) e CSA. Il contesto fornito non mostra la clausola di esclusione per mancata indicazione in offerta, ma il modello di offerta prevede la dichiarazione."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "50.942,89 non soggetti a ribasso; costi aziendali a pena di esclusione senza soccorso istruttorio (art. 17.11) confermati."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "CSA e disciplinare indicano appalto a corpo. Lo schema di contratto contiene però una clausola sui pagamenti a misura (vedi contraddizioni). L'affermazione che il computo contenga voci a misura non è confermata dai contesti: il QE indica a misura 0,00."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "180 giorni dal verbale di consegna (CSA) e riduzione massima 30 giorni confermate."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG1 prevalente 548.178,90 e OG11 scorporabile 137.140,04 (classifica I) confermati. Classifica OG1: II nel disciplinare, III nel CSA; per il bando vale il disciplinare, da chiarire."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV art. 108 c.2, procedura aperta d'urgenza art. 71 c.3 con inversione procedimentale confermati. Il metodo aggregativo-compensatore non è mostrato nei contesti."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio, previo appuntamento. Richiesta via PEC al RUP secondo il disciplinare (indirizzo ufficiotecnico@...) e via mail nei criteri: stesso indirizzo, differenza solo formale."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "15/12/2026 ore 12:00; prima seduta 17/12/2026 ore 09:00. Mancano 12 giorni dalla data odierna."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti almeno 7 giorni prima della scadenza (entro l'8/12/2026); risposte almeno 4 giorni prima."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria 2% = 13.706,37 e definitiva 10% confermate. Validità 180 giorni, aumento oltre ribasso 10%, CAR e RCT non sono mostrate nei contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Viterbo SUA per conto del Comune di Corchiano; RUP di gara Falcioni confermato. Il RUP esecutivo Chiani risulta dal rapporto di validazione."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica Foro di Viterbo, arbitrato escluso; il CSA prevede clausola compromissoria rifiutabile. TAR Lazio e 30 giorni confermati dal bando."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Indicazione in offerta, divieto di subappalto integrale e quota 20% PMI confermati. Il divieto di prevalente, il deposito 20 giorni prima e l'autorizzazione OG11 non sono mostrati nei contesti; la colonna Subappaltabile è poco leggibile."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Punteggio massimo della parte tecnica",
+    "esito": "vera_rilevante",
+    "motivo": "85+5+10 = 100, ma la soglia di sbarramento è 60 su 90, base che non corrisponde al massimo tecnico di 85.",
+    "perche_conta": "Cambia la soglia per accedere all'offerta economica e l'eventuale riparametrazione.",
+    "domanda_alla_stazione_appaltante": "La soglia di sbarramento è 60 su 85 o 60 su 90? Va riparametrata?"
+   },
+   {
+    "titolo": "Classifica SOA OG1",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica la classifica II, il CSA la III per la stessa categoria OG1 da 548.178,90.",
+    "perche_conta": "Determina il requisito di qualificazione e la possibilità di partecipare.",
+    "domanda_alla_stazione_appaltante": "La classifica OG1 richiesta è II o III?"
+   },
+   {
+    "titolo": "Validità dell'offerta",
+    "esito": "vera_minore",
+    "motivo": "180 giorni dalla scadenza del termine (disciplinare) o dalla presentazione (Allegato 4): differenza di pochi giorni.",
+    "perche_conta": "Incide solo marginalmente sulla durata del vincolo e della cauzione.",
+    "domanda_alla_stazione_appaltante": "Il termine di 180 giorni decorre dalla scadenza o dalla presentazione?"
+   },
+   {
+    "titolo": "Arbitrato",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare esclude l'arbitrato, il CSA lo ammette con clausola rifiutabile.",
+    "perche_conta": "Cambia il foro e il rischio delle controversie.",
+    "domanda_alla_stazione_appaltante": "È esclusa la clausola compromissoria? Prevale il disciplinare?"
+   },
+   {
+    "titolo": "Sopralluogo: obbligatorietà e modalità di richiesta",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare e i criteri lo dicono obbligatorio, con lo stesso indirizzo (PEC/mail). Solo il modello di istanza dice 'se richiesto'. Prevale l'obbligo.",
+    "perche_conta": "Conviene comunque richiederlo per non rischiare l'esclusione.",
+    "domanda_alla_stazione_appaltante": "Confermate che il sopralluogo è obbligatorio e che la richiesta va inviata alla PEC indicata?"
+   },
+   {
+    "titolo": "Tipo di procedura",
+    "esito": "vera_minore",
+    "motivo": "Il titolo dell'istanza dice 'negoziata' (refuso del modello), ma il corpo indica procedura aperta d'urgenza, coerente con gli altri documenti.",
+    "perche_conta": "Non cambia l'offerta ma è un errore da segnalare.",
+    "domanda_alla_stazione_appaltante": "Confermate che il titolo 'procedura negoziata' nel modello è un refuso?"
+   },
+   {
+    "titolo": "Stazione appaltante indicata",
+    "esito": "falsa",
+    "motivo": "La citazione dell'istanza non è stata ritrovata; il Comune è l'ente committente e la SUA la stazione appaltante di gara: ruoli diversi.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CCNL applicato",
+    "esito": "falsa",
+    "motivo": "Il contesto del bando mostra 'CCNL applicato: EDILIZIA', identico al disciplinare: il campo non è vuoto.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Revisione prezzi: soglia e percentuale",
+    "esito": "falsa",
+    "motivo": "Le due clausole riguardano grandezze diverse: prezzi dei materiali (soglia 3%, 90%) e costo dell'opera/fornitura (soglia 5%, 80%), previste nello stesso art. 2 comma 4.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Revisione prezzi del subappaltatore",
+    "esito": "falsa",
+    "motivo": "La clausola per il subappaltatore (3%, 90%) è una disciplina distinta, riferita all'art. 60 e Allegato II.2-bis, quindi non è la stessa clausola.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contratto a corpo e pagamenti a misura",
+    "esito": "vera_rilevante",
+    "motivo": "Lo schema dice contratto a corpo con importo fisso, ma richiama anche pagamenti in corso d'opera su quantità misurate. Il contesto sembra una clausola standard sui lavori a misura, non applicabile.",
+    "perche_conta": "Cambia il rischio sulle quantità e la contabilità.",
+    "domanda_alla_stazione_appaltante": "Il contratto è interamente a corpo? La clausola sui lavori a misura va ignorata?"
+   },
+   {
+    "titolo": "Codice CIG nello schema di contratto",
+    "esito": "vera_minore",
+    "motivo": "Campo CIG vuoto nello schema (da compilare in contratto); il CUP è corretto.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Cappotto sala consiliare: spessore",
+    "esito": "vera_rilevante",
+    "motivo": "12 cm nella relazione, 4 cm nel computo per 243,50 m² (esiste anche una voce successiva simile, non leggibile).",
+    "perche_conta": "Cambia materiali e prezzo.",
+    "domanda_alla_stazione_appaltante": "Lo spessore corretto del cappotto è 12 cm o 4 cm? Il computo va rettificato?"
+   },
+   {
+    "titolo": "Potenza della pompa di calore",
+    "esito": "vera_rilevante",
+    "motivo": "266 kW nel riepilogo, 133 kW nei dati di generazione (rapporto 2:1, forse due unità).",
+    "perche_conta": "Cambia fornitura e prezzo.",
+    "domanda_alla_stazione_appaltante": "Si prevede una pompa di calore da 133 kW o 266 kW (due unità)?"
+   },
+   {
+    "titolo": "Tipo di guaina impermeabilizzante copertura",
+    "esito": "vera_rilevante",
+    "motivo": "Guaina bituminosa 4+4 mm nel PLAN, membrana liquida fibrata nella relazione energetica.",
+    "perche_conta": "Cambia lavorazione e costo.",
+    "domanda_alla_stazione_appaltante": "Quale impermeabilizzazione va eseguita?"
+   },
+   {
+    "titolo": "Sistema di parete di tamponamento",
+    "esito": "vera_minore",
+    "motivo": "Le diciture Gyproc SAD4 e Gyproc Vapor 281 indicano probabilmente lo stesso sistema da 28,1 cm; lo scarto di 286 mm nel computo non è mostrato nei contesti.",
+    "perche_conta": "Impatto limitato, da verificare nella voce di computo.",
+    "domanda_alla_stazione_appaltante": "Il sistema Gyproc è unico e di che spessore?"
+   },
+   {
+    "titolo": "Schermature della sala consiliare",
+    "esito": "vera_minore",
+    "motivo": "Tende veneziane nella scheda e tende da sole nel cronoprogramma: probabile diversa denominazione per le schermature, da chiarire.",
+    "perche_conta": "Impatto contenuto sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Che tipo di schermature va installato?"
+   },
+   {
+    "titolo": "Spese generali nelle analisi prezzi",
+    "esito": "vera_minore",
+    "motivo": "14% in una voce, 15% in altre: le analisi sono a corpo con prezzi fissi, impatto ridotto.",
+    "perche_conta": "Incidenza minima sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Subtotale noli e trasporti della voce lettere metalliche",
+    "esito": "falsa",
+    "motivo": "Il subtotale 741,28 = 54,00 + 663,28 + 24,00; la piattaforma elevatrice 663,28 è nella riga omessa dal confronto. La seconda citazione non è stata ritrovata.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità di rifiuti da demolizione",
+    "esito": "falsa",
+    "motivo": "Il 106.176,94 kg è il totale della tabella rifiuti di cantiere (CAM); il 109.776,66 kg è un totale parziale ricostruito delle masse della lista materiali: basi di calcolo diverse.",
+    "perche_conta": "Nessun impatto diretto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di ventilconvettori",
+    "esito": "vera_rilevante",
+    "motivo": "Computo con 39 unità (verosimilmente 29 + altre voci) e tabella con quantità 20+9+1+5+2+2 = 39 ma l'estratto con 8 è errato: il confronto con 8 non è confermato; il contesto del computo mostra 29 per una sola voce, quindi non è dimostrabile discordanza.",
+    "perche_conta": "Nessuna discordanza provata sulle quantità.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Autorizzazione paesaggistica",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione generale esclude l'autorizzazione; la relazione INQ richiama il vincolo (artt. 135, 143, 156 D.Lgs. 42/04), ma è un titolo di tavola cartografica e non prova un vincolo sull'immobile.",
+    "perche_conta": "Potrebbe richiedere un'autorizzazione e allungare i tempi.",
+    "domanda_alla_stazione_appaltante": "L'immobile è soggetto a vincolo paesaggistico? L'autorizzazione è necessaria?"
+   },
+   {
+    "titolo": "Apparecchi di emergenza: potenza",
+    "esito": "falsa",
+    "motivo": "18 W è la sigla/potenza dell'apparecchio (18WSE), 2,0 W è la potenza della lampada LED interna: grandezze diverse.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sezione dei conduttori",
+    "esito": "falsa",
+    "motivo": "1,5 mm² riguarda i conduttori di potenza in tubazione; il cavo BUS 2x1 mm² è un cavo di segnale: cose diverse.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sensibilità del differenziale",
+    "esito": "vera_minore",
+    "motivo": "Relazione con Idn 0,03 A, quadro con linee da 0,03 A e una linea da 0,3 A (25 A): possibile refuso, da verificare.",
+    "perche_conta": "Impatto tecnico limitato, ma riguarda la sicurezza.",
+    "domanda_alla_stazione_appaltante": "Il differenziale della linea da 25 A è da 0,03 A o 0,3 A?"
+   },
+   {
+    "titolo": "Numero di apparecchi Beghelli 8584 al piano primo",
+    "esito": "falsa",
+    "motivo": "La citazione con 18 apparecchi non è stata ritrovata; il contesto conferma solo 15.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Altezza interna dell'aula",
+    "esito": "falsa",
+    "motivo": "6,50 m è indicativo e 6 m è 'circa': stessa grandezza approssimata, senza effetto.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza dell'amplificatore",
+    "esito": "falsa",
+    "motivo": "300 W è il minimo calcolato, 400 W le caratteristiche minime di progetto: 400 W soddisfa il 300 W, coerente.",
+    "perche_conta": "Prevale 400 W come requisito.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Interferenza tra posa pavimenti in pietra e battiscopa",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione: la posa pavimenti dal 21° al 23° giorno e il battiscopa al 23° giorno interferiscono solo il 23°.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello di esposizione al rumore per l'elettricista",
+    "esito": "falsa",
+    "motivo": "LEX 97,0 è il livello della sorgente (scanalatrice) senza DPI; 71,0 è il livello effettivo con DPI: valori diversi, non contraddittori.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione delle zone di stoccaggio rifiuti",
+    "esito": "falsa",
+    "motivo": "La seconda voce precisa la prima (all'interno del cantiere, vicino agli ingressi): nessuna contraddizione.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Importo soggetto a ribasso nel computo",
+    "esito": "scartare",
+    "motivo": "Il computo ha un parziale a corpo di 634.376,05, che coincide con l'importo a ribasso: dubbio risolto."
+   },
+   {
+    "titolo": "Formato 202.768.77 della manodopera",
+    "esito": "tenere",
+    "motivo": "Il valore appare con punti come separatori nel disciplinare e nell'Allegato 4, mentre il CSA scrive 202.768,77: refuso di formato, da riportare correttamente nell'offerta."
+   },
+   {
+    "titolo": "Formule di punteggio economico",
+    "esito": "tenere",
+    "motivo": "Il disciplinare riporta una formula proporzionale per il prezzo (10 punti) e una formula con α = 0,20: va chiarito quale si applica all'offerta economica."
+   },
+   {
+    "titolo": "Durata e riduzione tempi",
+    "esito": "scartare",
+    "motivo": "La riduzione si calcola sui 180 giorni del CSA, confermati nei contesti."
+   },
+   {
+    "titolo": "Durata nel PSC",
+    "esito": "scartare",
+    "motivo": "La durata del PSC è 180 giorni, coerente col CSA; il campo non è vuoto."
+   },
+   {
+    "titolo": "Requisiti SOA nell'istanza",
+    "esito": "scartare",
+    "motivo": "Il modello rinvia a categoria e classifica del bando, come il bando stesso: nessuna lacuna rilevante."
+   },
+   {
+    "titolo": "Colonna subappaltabile",
+    "esito": "tenere",
+    "motivo": "La tabella è poco leggibile e non è chiaro se OG11 sia subappaltabile: incide sulla strategia dell'offerta."
+   },
+   {
+    "titolo": "Schema di contratto con campi vuoti e imprevisti",
+    "esito": "scartare",
+    "motivo": "I campi vuoti sono normali in uno schema; l'importo imprevisti 32.197,51 risulta nella validazione."
+   },
+   {
+    "titolo": "Estremi di validazione nel bando",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta solo una prescrizione generale; l'omissione nel bando non è provata né rilevante per l'offerta."
+   },
+   {
+    "titolo": "Patente a crediti",
+    "esito": "tenere",
+    "motivo": "Occorre una patente con almeno 15 crediti o SOA in classifica III o superiore: requisito da verificare per l'esecuzione."
+   },
+   {
+    "titolo": "Campi vuoti su cauzione nello schema",
+    "esito": "scartare",
+    "motivo": "Spazi da compilare in sede di contratto: normale in uno schema."
+   },
+   {
+    "titolo": "Penali",
+    "esito": "scartare",
+    "motivo": "Il contesto non mostra alcuna lacuna sulle penali."
+   },
+   {
+    "titolo": "Ruoli coordinatore sicurezza",
+    "esito": "scartare",
+    "motivo": "La citazione sul progettista non è stata ritrovata e i contesti non provano un'incoerenza."
+   },
+   {
+    "titolo": "Fotovoltaico nel cronoprogramma",
+    "esito": "tenere",
+    "motivo": "Rimozione e posa del fotovoltaico compaiono nel cronoprogramma (e nel calcolo ex L. 10, 22,80 kW): chiarire l'ambito."
+   },
+   {
+    "titolo": "Riferimenti a porto e istituti scolastici nel PSC",
+    "esito": "tenere",
+    "motivo": "Riferimenti incoerenti con una sede comunale, probabilmente copiati da altro PSC: chiedere conferma sui rischi da interferenza."
+   },
+   {
+    "titolo": "CIG vuoto nel modello di istanza",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata; il CIG è indicato nel corpo dell'istanza."
+   },
+   {
+    "titolo": "Patto di integrità",
+    "esito": "scartare",
+    "motivo": "Il disciplinare lo richiede in busta A (punto 19.1.2): dubbio risolto."
+   }
+  ],
+  "segnalazioni": [
+   "Importante: i documenti riportano date nel 2026 con determina n. 444 del 23/11/2026 e protocollo del 30/11/2026; coerenti con la scadenza del 15/12/2026.",
+   "Il termine per i quesiti (7 giorni prima, cioè 8/12/2026) scade fra 5 giorni: va rispettato.",
+   "Valori con punti decimali (202.768.77) nel disciplinare e nell'Allegato 4: rischio di errori nella compilazione dell'offerta.",
+   "Il numero di ventilconvettori e altre quantità andrebbero ricontrollati: nel contesto mostrato il confronto con 8 unità non è provato.",
+   "Alcune citazioni non sono state ritrovate negli originali (Stazione appaltante nell'istanza, 741,28, 8584 con 18 pezzi, Progettista PSC, CIG nell'istanza)."
+  ]
+ }
+}

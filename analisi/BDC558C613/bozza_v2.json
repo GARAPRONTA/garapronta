@@ -1,0 +1,579 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 306.600,00 + IVA a base d'appalto (lavori a ribasso € 296.800,00 + oneri sicurezza € 9.800,00). Il progetto e la determina indicano € 400.000,00 complessivi. Il capitolato indica € 827.820,00 come valore complessivo con opzioni (oltre IVA). Valori da verificare (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Importo complessivo a base d’appalto: € 306.600,00 + IVA"},
+      {"doc": "Capitolato speciale d'appalto", "testo": "l’importo complessivo dell’accordo quadro è pari a € 827.820,00"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 296.800,00 + IVA soggetti a ribasso per l'intera gara; per lotto € 43.800,00 (capienza). Ribasso percentuale unico sull'elenco prezzi posto a base di gara; in caso di discordanza prevale il ribasso in lettere, senza rettifiche.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "a) per lavori a misura (soggetti a ribasso) di cui € 42.218,82 per costi € 296.800,00 + IVA"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "In caso di discordanza prevale il ribasso offerto indicato in lettere e non sarà ammessa alcuna rettifica ai valori offerti"}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 42.218,82 totali (lotto 1: € 6.031,26; incidenza 13,77% sui lavori), non soggetti a ribasso ex art. 41 c.14 Codice. Il bando indica anche € 42.400,00 in altro punto (contraddizione). Il costo va indicato nel modulo offerta.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "A norma dell’art. 41, comma 14, del Codice, non sono soggetto a ribasso sia gli oneri della sicurezza che i costi della manodopera."},
+      {"doc": "Determina 1094 (prot_59223)", "testo": "€ 42.218,82 quale costo della manodopera"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 9.800,00 totali non soggetti a ribasso (€ 1.400,00 per lotto). Il capitolato indica € 1.500,00 in un passaggio (contraddizione). Stima costi aziendali sicurezza da indicare nel modulo offerta.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "b) per oneri inerenti ai piani di sicurezza (non soggetti a ribasso) € 9.800,00 + IVA"},
+      {"doc": "Relazione e quadro economico", "testo": "A.2 Di cui ONERI della sicurezza non soggetti al ribasso € 1.400,00"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Corrispettivo a misura, con revisione prezzi. Contabilità di norma a misura. Ribasso applicato all'elenco prezzi, con sconto unico per voci unitarie.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il contratto di appalto verrà stipulato con corrispettivo “a misura” e trova applicazione la revisione dei prezzi"},
+      {"doc": "Capitolato speciale d'appalto", "testo": "da contabilizzare di norma a misura"}
+    ]
+  },
+  "durata": {
+    "valore": "1 anno dalla sottoscrizione (decorrenza incoerente: stipula o consegna lavori). Opzioni: proroga/rinnovo indicata come 'dodici sei mesi' (bando), 'sei mesi' (capitolato), '12 mesi' (determina, massimo 4 anni). Preavviso 15 giorni.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "La durata massima dell’Accordo Quadro è di 1 anno a decorrere dalla sottoscrizione dell’Accordo Quadro."},
+      {"doc": "Capitolato speciale d'appalto", "testo": "L’Accordo Quadro avrà la durata di 1 anno, decorrente dalla data di sottoscrizione del contratto relativo a ciascun lotto"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Accordo quadro di 1 anno con unico operatore per lotto (7 lotti). Appalti specifici (contratti attuativi) senza riapertura del confronto, a prezzi dell'elenco scontati del ribasso. Nessun obbligo di affidare fino alla capienza.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "I contratti attuativi sono affidati al medesimo operatore senza riapertura del confronto competitivo e senza apportare modifiche sostanziali alle condizioni fissate nell’accordo quadro."},
+      {"doc": "Relazione e quadro economico", "testo": "La conclusione dell’accordo quadro non impegna in alcun modo la stazione appaltante ad appaltare lavori e servizi nei limiti di importo definiti dall’accordo stesso."}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "Categoria prevalente OG3 (100%, subappaltabile). Classifica non indicata nei documenti. Lavori analoghi nel quinquennio non inferiori all'importo OG3; avvalimento di più attestati ammesso. Per lotto OG3 assimilabili (sotto € 150.000) con requisiti da verificare.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "il possesso della certificazione SOA per le Categorie OG3 deve essere soddisfatto in conformità alle previsioni dell’art. 67 del Codice"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "È consentito l’utilizzo, mediante avvalimento, di più attestati di qualificazione per ciascuna categoria per il raggiungimento della classifica richiesta"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso per OG3 entro il 49,99% dell'importo di categoria, previa autorizzazione della Provincia e indicazione in offerta; il 20% delle prestazioni subappaltabili a PMI; in mancata indicazione vietato. Subappalto a cascata vietato per prestazioni a tutela sicurezza.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "entro il limite del 49,99% dell’importo previsto per la medesima categoria"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "In caso di mancata indicazione il subappalto è vietato."}
+    ]
+  },
+  "criterio": {
+    "valore": "Procedura aperta multilotto con criterio del minor prezzo (art. 71 e 107 c.3 D.Lgs. 36/2023), con inversione procedimentale. Aggiudicazione anche con offerta unica valida e congrua. Ribasso per lotto.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "con il criterio del minor prezzo (ai sensi dell’ art. 71 e dell’ art. 107, comma 3, del Decreto Legislativo n°36/2023)"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Si procederà all’aggiudicazione della gara anche in presenza di una sola offerta valida, purché ritenuta congrua e conveniente"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Nessun punteggio: aggiudicazione solo sul prezzo. Congruità delle offerte con ribasso pari o superiore alla soglia determinata con METODO A (Allegato II.2), metodo selezionato con sorteggio automatizzato in seduta.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "determinata secondo il METODO A di cui all’Allegato II.2 del Codice"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "selezionato in fase di valutazione delle offerte tramite sorteggio totalmente automatizzato"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Esclusione automatica delle offerte oltre la soglia di anomalia (soglia 'superiore' o 'pari o superiore' incoerente), non applicabile con meno di 5 offerte ammesse. Giustificazioni entro non meno di 15 giorni, escluse quelle sugli oneri di sicurezza.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "L’esclusione automatica non è comunque esercitabile quando il numero delle offerte ammesse è inferiore a cinque."},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "assegnando al concorrente un termine non inferiore a quindici giorni, la presentazione, per iscritto, delle spiegazioni."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Obbligatorio per le aree di intervento; mancato sopralluogo causa di esclusione. Effettuato in proprio con dichiarazione di presa visione, senza attestazione della stazione appaltante. Richiesta via piattaforma Traspare.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il sopralluogo delle aree oggetto di intervento è obbligatorio"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Non sono previsti sopralluoghi congiunti né il rilascio di attestazione da parte della stazione appaltante."}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Scadenza offerte 06/12/2026 ore 10:00 (archivi amministrativo ed economico), come indicato nel bando; il bando riporta anche 3 mesi dall'invio, incoerente con la data (contraddizione). Seduta pubblica 09/12/2026 ore 09:15. Offerta vincolante 180 giorni.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "06/12/2026 10:00"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "è prevista pari a 3 (TRE) mesi dall’invio del presente bando-disciplinare di gara, conformemente all’Allegato I.3 al Codice."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Richieste di chiarimento entro 24/11/2026 ore 11:00 (almeno 12 giorni prima della scadenza offerte); risposte almeno 6 giorni prima della scadenza. Richieste solo tramite funzione della piattaforma.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Termine ultimo per la richiesta chiarimenti 24/11/2026 11:00"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno 6 (sei) giorni prima della scadenza"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria: incoerente (non dovuta nel bando; 2% del prezzo base nel capitolato). Garanzia definitiva sull'importo contrattuale (art. 117) entro 10 giorni, pena decadenza. Polizza RC per terzi con massimale minimo € 500.000; polizza decennale postuma.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "dovrà costituire, entro 10 giorni dalla richiesta dell’Amministrazione Provinciale, pena la decadenza dell’affidamento"},
+      {"doc": "Capitolato speciale d'appalto", "testo": "La garanzia provvisoria è pari al 2 per cento del prezzo base indicato nel bando o nell'invito"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione del prezzo 20% entro 15 giorni dall'inizio lavori, con garanzia. Acconti al raggiungimento di € 10.000,00 netti; ritenuta dello 0,50%. Pagamenti subordinati alla regolarità contributiva e retributiva.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "è prevista la corresponsione a favore dell’appaltatore di un’anticipazione del prezzo pari al 20% dell’importo contrattuale"},
+      {"doc": "Capitolato speciale d'appalto", "testo": "l’importo dell’anticipazione del prezzo pari al 20% (venti per cento) da corrispondere all’appaltatore entro quindici giorni dall’effettivo inizio dei lavori."}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera 1 per mille dell'importo netto contrattuale per ritardo nell'ultimazione; tetto complessivo 10% dell'importo netto. Penali sullo sgombero neve (0,3‰ per la prima mezz'ora e ulteriori 0,3‰ per ogni ora) e penale 1‰ per mezzi insufficienti.",
+    "citazioni": [
+      {"doc": "Capitolato speciale d'appalto", "testo": "l'importo complessivo delle penali da applicare non potrà superare il dieci per cento dell'importo netto contrattuale"},
+      {"doc": "Capitolato speciale d'appalto", "testo": "una penale pari allo 0,3‰ dell'importo del contratto applicativo di riferimento per la prima mezz’ora e poi una penale di un ulteriore 0,3‰ per ogni ora di ritardo"}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC: importo incoerente nei documenti (€ 35,00, € 245,00, € 250,00). Imposta di bollo € 16,00 tramite F24 o bollo virtuale; pagamento ANAC verificato su servizi ANAC/FVOE, con soccorso istruttorio in caso di esito negativo.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il pagamento è verificato attraverso i servizi digitali ANAC/FVOE; in caso di esito negativo è attivato, ove consentito, il soccorso istruttorio."},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato tramite F24, bollo virtuale"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Massimo 2 lotti presentabili, 1 aggiudicabile (in caso di più primi posti, lotto con maggior ribasso; sorteggio in parità). Requisiti: lavori analoghi nel quinquennio, personale dipendente ≥15%, CCIAA, unità funzionali per lotto. Esclusioni: protocollo di legalità, liquidazione, incarichi ex dipendenti (art. 53 c.16-ter).",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "L’Operatore Economico può presentare offerta per due lotti, mentre il numero massimo di lotti aggiudicabili al medesimo concorrente è fissato in n. 1 lotto."},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "E’ escluso dalla gara l'operatore economico che non accetti le clausole contenute nel protocollo di legalità/patto di integrità"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo telematica sulla piattaforma TRASPARE, accesso gratuito previa identificazione (SPID, domicilio digitale). Buste amministrativa unica e economica per lotto (CIG). Comunicazioni via domicilio digitale o alla mandataria via PEC. Procedura negoziata con almeno 5 invitati da determina, incoerente.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Per poter presentare offerta è necessario accedere alla Piattaforma. L’accesso è gratuito ed è consentito a seguito dell’identificazione dell’operatore economico."},
+      {"doc": "Determina 1094 (prot_59223)", "testo": "nel numero di almeno 5 operatori la cui identità non sarà resa nota fino alla data di scadenza del termine fissato per la presentazione delle offerte"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Accordo quadro per manutenzione ordinaria, sgombero neve e trattamento antighiaccio delle strade della Provincia di Avellino, Ambito Sud (7 sottoambiti/lotti O.01-O.07 o S.01-S.07). Pronto intervento entro 1 ora, urgenti entro 24 ore.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "LAVORI DI MANUTENZIONE, SGOMBERO NEVE E TRATTAMENTO ANTIGHIACCIO DELLE STRADE DELLA PROVINCIA DI AVELLINO AMBITO SUD"},
+      {"doc": "Capitolato speciale d'appalto", "testo": "un pronto intervento da eseguirsi entro un’ora dalla chiamata oppure un intervento a breve termine da eseguirsi entro le 24 ore"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Ambito Sud: estensione totale km 351,241 in 7 sottoambiti. Sottoambiti S.01 41,252; S.02 50,138; S.03 48,368; S.04 59,757; S.05 49,067; S.07 52,953; S.06 non riportato (valore implicito circa 49,706 km). Squadra pronto intervento: 1 autocarro e 1 macchina operatrice.",
+    "citazioni": [
+      {"doc": "Relazione e quadro economico", "testo": "Ambito Sud estensione totale Km 351,241 circa suddiviso in:"},
+      {"doc": "Relazione e quadro economico", "testo": "TOTALE KM SOTTOAMBITO S.07 52,953"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Subappalto solo con autorizzazione della Provincia (Stazione Appaltante). Autorizzazioni dei mezzi di manutenzione stradale a carico dell'appaltatore. Concessione edilizia non compilata; POS e notifica preliminare (art. 99 D.Lgs. 81/08) da presentare.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il subappalto è ammesso nel rispetto dell’articolo 119 del Codice, previa autorizzazione dell’Amministrazione Provinciale."},
+      {"doc": "Determina 1094 (prot_59223)", "testo": "tutte le autorizzazioni prescritte per i mezzi adibiti alla manutenzione stradale"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Per lotto: 1 responsabile tecnico, 1 caposquadra, 2 operai, 1 autocarro ≥180 q, 1 macchina operatrice ≥100 HP, 2 automezzi con spargisale e lama per unità operativa (una per sottoambito). Reperibilità 24h/24 con due nominativi. Sede operativa per sottoambito. Unità non riutilizzabili tra lotti.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "le unità operative messe a disposizione per un lotto non dovranno essere le stesse già messe a disposizione per un altro lotto, pena la revoca dell’aggiudicazione del lotto carente"},
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "a comunicare alla Direzione Lavori due nominativi e i relativi numeri di telefono del Responsabile del personale della ditta reperibile 24h/ 24h, 365 giorni all’anno;"}
+    ]
+  },
+  "committente": {
+    "valore": "Stazione Unica Appaltante (SUA) della Provincia di Avellino, Settore 3, Piazza Libertà, Avellino. RUP indicato come ing. Francesco Carro nel bando e come Francesco Della Sala nella relazione (contraddizione).",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il Responsabile Unico del Progetto (RUP), ai sensi dell’articolo 15 del Codice, è l’ing. Francesco Carro."},
+      {"doc": "Relazione e quadro economico", "testo": "Francesco Della Sala"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Non indicato il foro del contratto. Riesame alla SUA entro 30 giorni dalla determina; ricorso al TAR Campania – Salerno entro 30 giorni. Accordo bonario se riserve tra 5% e 15% dell'importo contrattuale; arbitrato ex artt. 213-214.",
+    "citazioni": [
+      {"doc": "Determina 1094 (prot_59223)", "testo": "È ammesso altresì ricorso al TAR Campania – Salerno entro 30 giorni."},
+      {"doc": "Capitolato speciale d'appalto", "testo": "l'importo economico dell'opera possa variare tra il 5 ed il 15 per cento dell’importo contrattuale"}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Fondi propri di bilancio (cap. 4051, € 400.000,00); CUP F37H26001790003; CIG BDC558C613 (lotto 4). CCNL edile e affini, cooperative (CNEL F012). Assunzioni 30% giovanili e femminili. Revisione prezzi art. 60. Elenco non esaustivo.",
+    "citazioni": [
+      {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "LOT-0004 CIG: BDC558C613;"},
+      {"doc": "Determina 1094 (prot_59223)", "testo": "l’intervento è finanziato con fondi propri della Provincia di Avellino stanziati sul capitolo di bilancio 4051 per l’importo di € 400.000,00"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Tipo di procedura: negoziata o aperta",
+      "dettaglio": "Il bando indica sia procedura negoziata sia procedura aperta; la determina è aperta nel dispositivo e negoziata nelle premesse (inviti individuati dal RUP, almeno 5 operatori).",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "ha indetto una procedura negoziata per la conclusione di un accordo quadro suddiviso in 7lotti"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "L’affidamento avviene mediante procedura aperta per la conclusione di un accordo quadro suddiviso in lotti"}
+      ]
+    },
+    {
+      "titolo": "Tipo di procedura nella determina",
+      "dettaglio": "Nel dispositivo la procedura è aperta; nelle premesse gli operatori da invitare alla negoziata sono individuati dal RUP.",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "mediante procedura aperta da aggiudicarsi con il criterio del prezzo più basso"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "gli operatori economici da invitare alla procedura negoziata sono individuati direttamente dal RUP"}
+      ]
+    },
+    {
+      "titolo": "Importo complessivo dell'intervento",
+      "dettaglio": "Il bando indica € 306.600,00 + IVA a base d'appalto; il progetto indica € 400.000,00 complessivi (la determina usa € 400.000,00 con € 306.600,00 per lavori).",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Importo complessivo a base d’appalto: € 306.600,00 + IVA"},
+        {"doc": "Relazione e quadro economico", "testo": "PROGETTO DI COMPLESSIVI € 400.000,00"}
+      ]
+    },
+    {
+      "titolo": "Importo dell'accordo nella determina (refuso)",
+      "dettaglio": "Nel testo € 400.000,00; nel punto 5 del dispositivo € 400.00,00 (refuso).",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "per l’importo complessivo di € 400.000,00"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "per la somma complessiva di € 400.00,00"}
+      ]
+    },
+    {
+      "titolo": "Importo della manodopera",
+      "dettaglio": "€ 42.218,82 nel bando e nella determina; € 42.400,00 in altro passaggio del bando.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "di cui € 42.218,82 per costi € 296.800,00 + IVA"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "per un totale di € 42.400,00, al netto degli oneri della sicurezza, indicato in cifre e in lettere"}
+      ]
+    },
+    {
+      "titolo": "Manodopera compresa o no nei lavori a ribasso",
+      "dettaglio": "Il bando dice che la manodopera fa parte dei lavori a ribasso (€ 296.800,00) e anche che non è soggetta a ribasso; la determina e l'atto dicono che manodopera e oneri sono entrambi non soggetti a ribasso.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "a) per lavori a misura (soggetti a ribasso) di cui € 42.218,82 per costi € 296.800,00 + IVA"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "A norma dell’art. 41, comma 14, del Codice, non sono soggetto a ribasso sia gli oneri della sicurezza che i costi della manodopera."}
+      ]
+    },
+    {
+      "titolo": "Oneri della sicurezza per lotto",
+      "dettaglio": "Il quadro economico indica € 1.400,00 per lotto; il capitolato indica € 1.500,00.",
+      "citazioni": [
+        {"doc": "Relazione e quadro economico", "testo": "A.2 Di cui ONERI della sicurezza non soggetti al ribasso € 1.400,00"},
+        {"doc": "Capitolato speciale d'appalto", "testo": "assommano all'importo di Euro 1.500,00."}
+      ]
+    },
+    {
+      "titolo": "Decorrenza della durata",
+      "dettaglio": "La relazione indica decorrenza dalla stipula del contratto, poi dalla consegna dei lavori; il capitolato dalla sottoscrizione del contratto di ciascun lotto.",
+      "citazioni": [
+        {"doc": "Relazione e quadro economico", "testo": "ha una durata temporale di un anno (12 mesi) decorrenti dalla data di stipula del medesimo"},
+        {"doc": "Relazione e quadro economico", "testo": "365) dalla data della consegna dei lavori, ovvero fino ad esaurimento delle somme a disposizione."}
+      ]
+    },
+    {
+      "titolo": "Durata complessiva dell'accordo quadro",
+      "dettaglio": "Il DVR indica 3 anni in un passaggio e 1 anno in altri (domanda, bando); la relazione prevede 1 anno.",
+      "citazioni": [
+        {"doc": "DVR", "testo": "diviso in sette sottoambiti- lotti per la durata di tre anni"},
+        {"doc": "Domanda di partecipazione", "testo": "ACCORDO QUADRO DI UN ANNO CON UN UNICO OPERATORE PER CIASCUN LOTTO"}
+      ]
+    },
+    {
+      "titolo": "Proroga e rinnovo",
+      "dettaglio": "Il bando: proroga 'dodici sei mesi' (testo incompleto). Il capitolato: proroga 6 mesi e rinnovo 12 mesi. La determina: prorogabile di 12 mesi, fino a 4 anni totali.",
+      "citazioni": [
+        {"doc": "Capitolato speciale d'appalto", "testo": "l’Amministrazione si riserva di prorogare il contratto per una durata massima pari a sei mesi"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "una durata massima di un anno prorogabile di 12 mesi, comunque non superiore a quattro anni"}
+      ]
+    },
+    {
+      "titolo": "Proroga del bando: testo incompleto",
+      "dettaglio": "Il bando riporta 'dodici sei mesi' (valore incoerente tra 12 e 6 mesi).",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "per una durata massima pari a dodici sei mesi ai prezzi, patti e condizioni stabiliti nel contratto."},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "L’Amministrazione si riserva di prorogare il contratto per ciascun lotto per una durata massima pari a dodici sei mesi"}
+      ]
+    },
+    {
+      "titolo": "Numero di lotti nell'opzione di rinnovo",
+      "dettaglio": "Il capitolato indica 'tutti e 4 i lotti' con € 306.600,00 e altrove 7 lotti.",
+      "citazioni": [
+        {"doc": "Capitolato speciale d'appalto", "testo": "per un importo nel totale per tutti e 4 i lotti di € 306.600,00"},
+        {"doc": "Capitolato speciale d'appalto", "testo": "L’importo stimato di tale opzione è nel totale per tutti e 7 i lotti"}
+      ]
+    },
+    {
+      "titolo": "Importo dell'opzione di proroga",
+      "dettaglio": "Refuso: € 153.3000,00 nel testo, € 153.300,00 nel riepilogo.",
+      "citazioni": [
+        {"doc": "Capitolato speciale d'appalto", "testo": "pari a € 153.3000,00, al netto di Iva."},
+        {"doc": "Capitolato speciale d'appalto", "testo": "Importo per l’opzione di proroga € 153.300,00"}
+      ]
+    },
+    {
+      "titolo": "Prezzario di riferimento",
+      "dettaglio": "Prezzario Regione Campania 2026 (con ANAS) oppure Prezzario Regionale LL.PP. 2025.",
+      "citazioni": [
+        {"doc": "Capitolato speciale d'appalto", "testo": "richiamo del Prezziario regionale delle opere pubbliche di Regione Campania 2026"},
+        {"doc": "Capitolato speciale d'appalto", "testo": "I prezzi unitari sono stati dedotti dal \"Prezzario Regionale dei Lavori Pubblici anno 2025\" e dal prezzari0 ANAS vigente."}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC",
+      "dettaglio": "€ 245,00 nella determina; € 35,00 nel quadro economico; € 250,00 nell'atto originale.",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "€245,00 devono essere impegnati definitivamente quale contributo di gara a favore dell’ANAC"},
+        {"doc": "Relazione e quadro economico", "testo": "B.2 Spese di gara e contributo Anac € 35,00"}
+      ]
+    },
+    {
+      "titolo": "Incentivi per funzioni tecniche",
+      "dettaglio": "€ 6.653,22 nella determina; € 950,46 nel quadro economico; € 735,84 nell'atto originale.",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "€ 6.653,22 devono essere impegnati quali incentivi per le funzioni tecniche"},
+        {"doc": "Atto originale DET.IND (prot_59884)", "testo": "il contributo di gara a favore dell’ ANAC pari ad € 250,00 e le somme incentivanti per le attività afferenti alla fase di affidamento di che trattasi pari ad € 735,84"}
+      ]
+    },
+    {
+      "titolo": "Numero di lotti nella determina",
+      "dettaglio": "Le premesse riportano 7 lotti; la tabella del dispositivo elenca solo alcuni lotti (mancano 3 e 7).",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "LOTTO 3 – AMBITO SUD – SOTTOAMBITO O.03"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "Lotto 6 – Ambito SUD €57.142,86 €43.800,00 €6.031,26 €1.400,00"}
+      ]
+    },
+    {
+      "titolo": "Determinazione di impegno delle somme",
+      "dettaglio": "L'atto cita la determina n. 1094 del 28/10/2026 integrata da determinazione del Settore 3; altrove la n. 1136 del 09/11/2026.",
+      "citazioni": [
+        {"doc": "Atto originale DET.IND (prot_59884)", "testo": "giusta succitata Determinazione dirigenziale n. 1094 del 28/10/2026, integrata dalla successiva determinazione Dirigenziale del Settore 3"},
+        {"doc": "Atto originale DET.IND (prot_59884)", "testo": "giusta succitata Determinazione dirigenziale n. 1136 datata 09/11/2026, le somme necessarie"}
+      ]
+    },
+    {
+      "titolo": "Documento di gara approvato",
+      "dettaglio": "L'atto approva sia lo schema di lettera di invito sia lo schema di bando-disciplinare.",
+      "citazioni": [
+        {"doc": "Atto originale DET.IND (prot_59884)", "testo": "RITENUTO di approvare lo schema di lettera di invito, all’uopo predisposti"},
+        {"doc": "Atto originale DET.IND (prot_59884)", "testo": "APPROVARE lo schema di bando-disciplinare di gara"}
+      ]
+    },
+    {
+      "titolo": "Marcatura temporale delle offerte",
+      "dettaglio": "Il modo telematico è 'Sans Horodatage' (senza marcatura) nel modulo, ma 'horodatées' (marcate) nell'altro punto.",
+      "citazioni": [
+        {"doc": "MO Procedura Multilotto", "testo": "Mode télématique Sans Horodatage"},
+        {"doc": "MO Procedura Multilotto", "testo": "Les archives informatiques signées numériquement et horodatées"}
+      ]
+    },
+    {
+      "titolo": "Soglia di esclusione automatica",
+      "dettaglio": "Esclusione per ribasso 'superiore' alla soglia in un punto e 'pari o superiore' in un altro.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Si procederà all’esclusione automatica dalla gara delle offerte che presentano una percentuale di ribasso superiore alla soglia di anomalia così individuata."},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Si procederà all’esclusione automatica dalla gara delle offerte che presentano una percentuale di ribasso pari o superiore alla soglia di anomalia così individuata."}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria",
+      "dettaglio": "Il bando la indica come non dovuta; il capitolato la fissa al 2% del prezzo base.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Non dovuta ai sensi dell’art."},
+        {"doc": "Capitolato speciale d'appalto", "testo": "La garanzia provvisoria è pari al 2 per cento del prezzo base indicato nel bando o nell'invito"}
+      ]
+    },
+    {
+      "titolo": "Termine di stipula del contratto",
+      "dettaglio": "Il bando indica 30 giorni dall'aggiudicazione; il capitolato 60 giorni dall'efficacia.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il contratto è stipulato entro 30 giorni dall’aggiudicazione"},
+        {"doc": "Capitolato speciale d'appalto", "testo": "la stipulazione del contratto di appalto ha luogo entro i successivi sessanta giorni"}
+      ]
+    },
+    {
+      "titolo": "Scadenza offerte",
+      "dettaglio": "Il bando indica 3 mesi dall'invio (scadenza ~febbraio 2027); la scadenza fissata è 06/12/2026 (circa 3 settimane dall'invio); la determina cita riduzione dei termini per urgenza.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "è prevista pari a 3 (TRE) mesi dall’invio del presente bando-disciplinare di gara, conformemente all’Allegato I.3 al Codice."},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "06/12/2026 10:00"}
+      ]
+    },
+    {
+      "titolo": "Responsabile Unico del Progetto",
+      "dettaglio": "Il bando indica l'ing. Francesco Carro; la relazione di progetto indica Francesco Della Sala.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Il Responsabile Unico del Progetto (RUP), ai sensi dell’articolo 15 del Codice, è l’ing. Francesco Carro."},
+        {"doc": "Relazione e quadro economico", "testo": "Francesco Della Sala"}
+      ]
+    },
+    {
+      "titolo": "Indirizzo della SUA",
+      "dettaglio": "Il bando indica Piazza Libertà, Avellino; il modulo DGUE/atto indica un indirizzo di Corso Vittorio Emanuele n. 42 (email sua@provincia.avellino.it).",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Piazza Libertà - CAP 83100 Piazza Libertà - CAP 83100"},
+        {"doc": "DGUE espd", "testo": "E-mail: sua@provincia.avellino.it"}
+      ]
+    },
+    {
+      "titolo": "Quota occupazione femminile",
+      "dettaglio": "Il bando prevede il 30% femminile; la determina il 15% femminile e il 30% giovanile.",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "statuisce la percentuale del 15% relativamente alle assunzioni femminili"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "ed all’occupazione femminile una quota pari al 30 % delle assunzioni necessarie per l'esecuzione del contratto"}
+      ]
+    },
+    {
+      "titolo": "Revisione prezzi",
+      "dettaglio": "Il bando ammette la revisione dei prezzi (art. 60 c.1); il capitolato la esclude salvo clausole chiare nel contratto.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "È ammessa la revisione dei prezzi prevista dall'articolo 60, comma 1, del Codice."},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "E' esclusa ogni forma di revisione prezzi se le modifiche del contratto, a prescindere dal loro valore monetario, non sono previste in clausole chiare"}
+      ]
+    },
+    {
+      "titolo": "Spessore neve per l'avvio dello sgombero",
+      "dettaglio": "Capitolato: spessore soffice da 3-5 cm; determina: avvio al raggiungimento di 5 cm.",
+      "citazioni": [
+        {"doc": "Capitolato speciale d'appalto", "testo": "lo strato nevoso abbia raggiunto lo spessore minimo a soffice di cm 3-5 (tre-cinque centimetri)."},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "quando lo strato nevoso avrà raggiunto lo spessore di cm 5"}
+      ]
+    },
+    {
+      "titolo": "Larghezza della lama neve",
+      "dettaglio": "Capitolato: lama almeno 2,40 m; determina: lama minima 280 cm.",
+      "citazioni": [
+        {"doc": "Capitolato speciale d'appalto", "testo": "Si chiede che i mezzi di cui sopra siano dotati di lama neve o vomere spartineve di larghezza almeno 2.40 metri;"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "con lame sgombraneve di larghezza minima cm 280"}
+      ]
+    },
+    {
+      "titolo": "Riferimento normativo dell'avvalimento",
+      "dettaglio": "Il modello 3 cita l'art. 104 del D.Lgs. 36/2016 e poi l'art. 104 del D.Lgs. 36/2023.",
+      "citazioni": [
+        {"doc": "Modello 3", "testo": "di cui all’art. 104 del D.Lgs. n. 36/2016"},
+        {"doc": "Modello 3", "testo": "a norma del comma 4, dell’art. 104 del D. 36/2023 che l’avvalimento è finalizzato ad acquisire un requisito di partecipazione;"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Valore stimato dell'operazione per lotto incoerente: € 109.500,00 dichiarato, ma capienza € 43.800,00 più opzioni € 21.900,00 darebbero € 65.700,00. Non chiaro come si arrivi a € 109.500,00 né se la capienza includa le opzioni.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Valore stimato complessivo dell’operazione contrattuale ai sensi dell’art. 14 del Codice €109.500,00"}
+      ]
+    },
+    {
+      "punto": "Lotto 6 per S.06: il totale km del sottoambito S.06 non è riportato nella relazione; sommando gli altri sottoambiti resta un residuo implicito da verificare.",
+      "citazioni": [
+        {"doc": "Relazione e quadro economico", "testo": "SOTTOAMBITO S.06"}
+      ]
+    },
+    {
+      "punto": "Classifica SOA non indicata in nessun documento; categoria OG3 indicata come scorporabile in domanda ma campo vuoto. Non chiaro se i requisiti OG3 assimilabili (sotto € 150.000) valgano per tutti i lotti o senza limiti d'importo.",
+      "citazioni": [
+        {"doc": "Domanda di partecipazione", "testo": "▪ CATEGORIA LAVORI _____ (scorporabile)"},
+        {"doc": "Domanda di partecipazione", "testo": "□ Categoria ___ – Classifica __"}
+      ]
+    },
+    {
+      "punto": "Requisiti OG3: il bando parla di lavori assimilabili con importo inferiore a € 150.000, la parte di integrazione parla di categoria prevalente OG3 senza limiti d'importo.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "I concorrenti di ciascun lotto devono possedere i requisiti tecnico – organizzativi ed economico- finanziari per i lavori assimilabili alle categorie OG3"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "quelli previsti per la categoria prevalente OG3 senza limiti d’importo"}
+      ]
+    },
+    {
+      "punto": "Subappalto scorporabili: la determina descrive le categorie scorporabili in due modi con esiti diversi; da verificare nel disciplinare. Il 49,99% riguarda la categoria prevalente; non chiaro il limite per le scorporabili e il rapporto con il subappalto qualificante.",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "le categorie scorporabili sono subappaltabili senza alcuna limitazione mentre le categorie scorporabili sono interamente subappaltabili"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Si precisa, comunque, che in caso di ricorso al subappalto qualificante il medesimo è consentito nei limiti indicati nella precedente pertinente SEZIONE."}
+      ]
+    },
+    {
+      "punto": "Nel DGUE il campo 'intende subappaltare' non è compilato; la domanda non precisa se trattasi di subappalto qualificante.",
+      "citazioni": [
+        {"doc": "DGUE espd", "testo": "L'operatore economico intende subappaltare parte del contratto a terzi?"},
+        {"doc": "Domanda di partecipazione", "testo": "e di precisare che il subappalto che □ TRATTASI □ NON TRATTASI di subappalto qualificante;"}
+      ]
+    },
+    {
+      "punto": "Riferimento normativo del criterio: il bando cita artt. 71 e 107 c.3; la determina cita l'art. 108 per il prezzo più basso.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "con il criterio del minor prezzo (ai sensi dell’ art. 71 e dell’ art. 107, comma 3, del Decreto Legislativo n°36/2023)"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "sulla base del criterio del prezzo più basso"}
+      ]
+    },
+    {
+      "punto": "Sopralluogo: il bando lo dice obbligatorio con esclusione, ma la piattaforma prevede una richiesta di sopralluogo con termini non precisati nei documenti estratti.",
+      "citazioni": [
+        {"doc": "MO Procedura Multilotto", "testo": "entro i termini previsti dalla documentazione di gara"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "La mancata effettuazione del sopralluogo e causa di esclusione dalla procedura di gara."}
+      ]
+    },
+    {
+      "punto": "Scadenza offerte nella determina e nel manuale MO non indicata (rinvio alla documentazione di gara); scadenza quesiti nel manuale non precisata.",
+      "citazioni": [
+        {"doc": "MO Procedura Multilotto", "testo": "entro il termine di scadenza della gara"},
+        {"doc": "Determina 1094 (prot_59223)", "testo": "entro i termini previsti nella documentazione di gara"}
+      ]
+    },
+    {
+      "punto": "Oneri aziendali per la sicurezza e costo della manodopera da indicare nel modulo offerta: importi non presenti nei documenti.",
+      "citazioni": [
+        {"doc": "Modello B", "testo": "in conformità all’art. 108, comma 9, del d. lgs. n. 36/2023, che la stima dei costi aziendali relativi alla salute ed alla sicurezza sui luoghi di lavoro afferenti i rischi propri dell’attività svolta dall’impresa appaltatrice inclusi nel prezzo offerto"},
+        {"doc": "Modello B", "testo": "41, comma 14, del Codice, ammonta ad € ( in cifre ) _________________ ( in lettere _____________________________________ ) afferente al CCNL__________________;"}
+      ]
+    },
+    {
+      "punto": "Garanzia definitiva: percentuale non indicata nei documenti estratti (art. 117 D.Lgs. 36/2023).",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "l’aggiudicatario deve presentare la garanzia definitiva da calcolare sull’importo contrattuale"}
+      ]
+    },
+    {
+      "punto": "DVR: importo presunto dei lavori non compilato; numero lavoratori da definire in fase esecutiva; data di inizio lavori da definire; concessione edilizia non numerata.",
+      "citazioni": [
+        {"doc": "DVR", "testo": "Importo presunto dei Lavori: €"},
+        {"doc": "DVR", "testo": "Concessione Edilizia: n."}
+      ]
+    },
+    {
+      "punto": "DVR: planimetrie dei sottoservizi interrati non disponibili; rischio di interferenza non valutabile. Riferimento a un template di un altro appalto (Ateneo) da verificare.",
+      "citazioni": [
+        {"doc": "DVR", "testo": "Non si posseggono planimetrie con indicazioni delle canalizzazioni interrate."},
+        {"doc": "DVR", "testo": "Interferenza con le normali attività di funzionamento dell’Ateneo Interferenza R00"}
+      ]
+    },
+    {
+      "punto": "DVR: testo incompleto nella sezione sulle soluzioni temporanee per attività nelle 24 ore.",
+      "citazioni": [
+        {"doc": "DVR", "testo": "Nel caso in cui l’esecuzione dell’attività manutentiva nelle 24 ore preveda delle soluzioni temporanee e non"}
+      ]
+    },
+    {
+      "punto": "Oggetto della domanda: l'appalto è descritto con trattamento antighiaccio nella domanda e con sfalcio erba nel DVR e nella determina; da confermare il perimetro delle prestazioni.",
+      "citazioni": [
+        {"doc": "DVR", "testo": "esecuzione di interventi di manutenzione ordinaria, sgombero neve e sfalcio erba lungo le strade Provinciali dell’Ambito SUD"},
+        {"doc": "Domanda di partecipazione", "testo": "ACCORDO QUADRO DI UN ANNO CON UN UNICO OPERATORE PER CIASCUN LOTTO"}
+      ]
+    },
+    {
+      "punto": "Lotto 7 in intestazione del bando: da verificare se è riferito al lotto di partecipazione. CIG indicato per il lotto 4.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "Lotto 7"},
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "LOT-0004 CIG: BDC558C613;"}
+      ]
+    },
+    {
+      "punto": "Il DGUE espd riporta fatturato annuo non compilato; requisiti di capacità economica da indicare; campo assicurazioni vuoto.",
+      "citazioni": [
+        {"doc": "DGUE espd", "testo": "Fatturato annuo generale"},
+        {"doc": "DGUE espd", "testo": "Tipo di assicurazione Valore assicurazione"}
+      ]
+    },
+    {
+      "punto": "Prezzi nuovi (N.P.): analisi prezzi riferite al 2026; se l'impresa non accetta, la SA può ingiungere l'esecuzione; modalità e tempi non chiari.",
+      "citazioni": [
+        {"doc": "Determina 1094 (prot_59223)", "testo": "Se l’impresa affidataria non accetterà i nuovi prezzi così determinati e approvati, la stazione appaltante può ingiungergli l’esecuzione delle lavorazioni"}
+      ]
+    },
+    {
+      "punto": "Garanzie di avvalimento: il DGUE e il modello avvalimento richiedono il contratto nativo digitale; la sostituzione dell'ausiliario ha termine di 10 giorni.",
+      "citazioni": [
+        {"doc": "BANDO-DISCIPLINARE (prot_59885)", "testo": "il concorrente sostituisce l’ausiliario entro 10 giorni decorrenti dal ricevimento della richiesta"}
+      ]
+    }
+  ]
+}
+```

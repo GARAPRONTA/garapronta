@@ -1,0 +1,467 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 239.999,99 importo a base di gara, comprensivo di manodopera e oneri di sicurezza (disciplinare). Il quadro economico del CSA riporta un totale di € 400.000,00 (IVA e somme a disposizione incluse).",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "IMPORTO TOTALE € 239 999,99"},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "TOTALI € 400 000,00"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 237.318,75 lavori a misura soggetti a ribasso. Il disciplinare applica il ribasso a un importo comprensivo dei costi di manodopera, che restano non ribassabili (da chiarire, vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Di cui: € 237 318,75"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "è stato ritenuto più agevole applicare il ribasso ad un importo totale comprensivo dei costi di manodopera"}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 100.518,43, costo individuato dalla stazione appaltante (conforme alle Tabelle del Ministero del Lavoro), scorporato e indicato come non soggetto a ribasso nel CSA.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Importo manodopera conforme costi su Tabelle Ministero del Lavoro € 100 518,43"},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "A.2 100 518,43 0,00 non soggetta a ribasso"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 2.681,24 non soggetti a ribasso d'asta (diretti e indiretti, CSA). Altri documenti riportano importi diversi (€ 551,67 diretti nel PSC/costi, € 2.129,57 indiretti): vedi contraddizioni.",
+    "citazioni": [
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "A.3 Oneri e costi della sicurezza non soggetti a ribasso (diretti e indiretti) 2 681,24 0,00"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Oneri e costi della sicurezza non soggetti a ribasso d'asta"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Lavori prevalentemente a misura, con alcune voci a corpo (scala retrattile, gabbia di Faraday). Il CSA riporta anche la dicitura 'a corpo e misura' nel riepilogo: da chiarire.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "1) Lavori a misura"},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "La quantità dei lavori e delle provviste sarà determinata a misura, a peso, a corpo, in relazione a quanto previsto nell'elenco dei prezzi allegato."}
+    ]
+  },
+  "durata": {
+    "valore": "120 giorni decorrenti dalla data del verbale di consegna. Collaudo tecnico-amministrativo entro 6 mesi dall'ultimazione. Procedimento stimato in 5 mesi dalla pubblicazione del bando.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "fissata in giorni 120 (centoventi) decorrenti dalla data del verbale di consegna."},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "Non oltre 6 mesi dall'ultimazione dei lavori(1) il collaudo viene completato"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "non indicato nei documenti",
+    "citazioni": []
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG1 Edifici civili e industriali, classifica I, prevalente, importo € 239.999,99. Richiesta attestazione SOA OG1 classifica I o superiore.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Edifici civili e industriali OG1 I 239 999,99 Prevalente Sì"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Attestazione SOA per la categoria OG1 Classifica I° o superiore;"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso ai sensi dell'art. 119, previa autorizzazione della stazione appaltante; indicazione obbligatoria in offerta, pena divieto. Vietato subappalto integrale e della prevalente esecuzione. Categorie scorporabili a qualificazione obbligatoria da subappaltare a impresa qualificata.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "In caso di mancata indicazione il subappalto è vietato."},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Non può essere affidata in subappalto l'integrale esecuzione delle prestazioni oggetto del contratto nonché la prevalente esecuzione delle lavorazioni relative alla categoria prevalente."}
+    ]
+  },
+  "criterio": {
+    "valore": "Prezzo più basso con inversione procedimentale (disciplinare). Il CSA richiama anche l'OEPV con offerta tecnica: contraddizione da verificare.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "PREZZO PIU’ BASSO con inversione procedimentale"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "L’appalto è aggiudicato in base al criterio del minor prezzo ai sensi del D."}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Non ammesse offerte alla pari o in aumento rispetto alla base d'appalto. Sconto di riferimento pari al 25,531% (Tabella A, All. II.2).",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Non sono ammesse offerte economiche alla pari o in aumento rispetto all’importo a base d’appalto."},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "è pari al 25,531%."}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Soglia di anomalia con Metodo C di cui all'All. II.2. Cause art. 94 di esclusione automatica; cause art. 95 accertate in contraddittorio. Spiegazioni entro 15 giorni. Escluse offerte parziali, plurime, condizionate o irregolari.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "assegna un termine non superiore a quindici giorni dal ricevimento della richiesta."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "non indicato nei documenti",
+    "citazioni": []
+  },
+  "scadenza_offerte": {
+    "valore": "18/12/2026 ore 10.00, termine perentorio sulla PAD Appalti & Contratti. Prima seduta pubblica il 18/12/2026 ore 12:30 (salvo variazioni).",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "entro il termine perentorio, delle ore 10.00 del giorno 18/12/2026"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "La prima sessione avrà luogo il giorno 18/12/2026, alle ore 12:30, presso la sala riunioni ubicata al"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Chiarimenti entro l'11/12/2026; risposte pubblicate in F.A.Q. entro il 15/12/2026. Chiarimenti solo tramite PAD, non telefonici.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Termine per chiarimenti: entro e non oltre il 11/12/2026."},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "entro e non oltre il 15/12/2026."}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Provvisoria 1% del valore della procedura, valida almeno 180 gg. Definitiva 5% dell'importo contrattuale. Riduzioni e aumenti della garanzia sono indicati in modo contrastante (vedi contraddizioni). Polizza CAR almeno 10 gg prima della consegna, somma pari al contratto.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "da una garanzia provvisoria pari al 1% del valore complessivo della procedura"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "l’aggiudicatario deve presentare la garanzia definitiva pari al 5% dell’importo contrattuale"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% entro 15 gg dall'inizio prestazione, previa garanzia fideiussoria. Acconti ogni 70.000 € di credito netto, pagati entro 30 gg dal SAL. Ritenuta 0,50%, svincolabile solo al saldo. Saldo entro 30 gg dal collaudo positivo.",
+    "citazioni": [
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "sul valore del contratto d'appalto viene calcolato l’importo dell’anticipazione del prezzo pari al 20%(1) da corrispondere all’appaltatore entro 15 giorni dall’effettivo inizio della prestazione."},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "L'Appaltatore avrà diritto a pagamenti in acconto, in corso d'opera, ogni qual volta il suo credito, al netto del ribasso d'asta e delle prescritte ritenute, raggiunga la cifra di Euro 70.000,00."}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera per ritardo tra 0,5 e 1,5 per mille dell'importo netto (tetto 10%); il CSA prevede anche 1 per mille per ritardo nell'ultimazione. Penale 10% su fattura non caricata in piattaforma dopo 10 gg; penale 1% per settimanale di cantiere non caricato.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "tra lo 0,5 per mille e l'1,5 per mille dell’ammontare netto contrattuale"},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "In caso di mancato rispetto del termine stabilito per l'ultimazione dei lavori, viene applicata una penale giornaliera dell'uno per mille dell'importo netto contrattuale."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 18,00 per il disciplinare, il cui pagamento è condizione di ammissibilità dell'offerta. Marca da bollo sull'offerta economica via F23. Il CSA indica invece tassa ANAC € 250,00 e bollo contratto € 120,00.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Il contributo dovuto è di € 18,00."},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Il pagamento del contributo è condizione di ammissibilità dell’offerta."}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Iscrizione white list obbligatoria a pena di esclusione. Patente a crediti ≥15 richiesta, esenti le imprese con SOA ≥ III. SOA richiesta per lavori ≥150.000 €. Adesione al protocollo di legalità. Parità di genere per oltre 50 dipendenti. Accettazione incondizionata della documentazione.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Gli operatori economici devono possedere, pena l’esclusione dalla gara, l’iscrizione nell’elenco dei fornitori"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "la patente a crediti (con punteggio pari o superiore a 15 crediti) per la sicurezza nei cantieri edili"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo su PAD Appalti & Contratti, registrazione con SPID/CIE; documentazione da caricare entro scadenza, pena irricevibilità. Partecipazione subordinata all'accettazione del protocollo di intesa. Soccorso istruttorio con termine 5-10 gg.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "dovrà essere caricata pena di irricevibilità tramite la PAD Appalti & Contratti"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "la partecipazione è subordinata all’accettazione del protocollo di intesa sottoscritto da questo Ente"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Messa in sicurezza e riqualificazione dell'ISISS 'G.B. Novelli' (edilizia scolastica, PNRR): copertura con guaina, facciate (intonaci, tinteggiature), interni (parapetti, scala REI60). CPV 45450000-6, CUP D79I25001530001. Localizzazione Marcianise/Caserta da verificare.",
+    "citazioni": [
+      {"doc": "ELABORATI TECNICI.zip/E13_DNSH.pdf", "testo": "L’intervento interessa l’edificio scolastico esistente dell’ISISS “G.B. Novelli” e consiste in opere di manutenzione e ripristino"},
+      {"doc": "ELABORATI TECNICI.zip/E1_RT.pdf", "testo": "sostituzione della scala retrattile esistente con una nuova scala con requisiti REI60."}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Ponteggio 1.874,50 mq; rimozione manto 614,00 mq; manto impermeabile doppio strato 834,20 mq; spicconatura intonaco 457,37 mq; tinteggiatura esterna 2.514,85 mq; smontaggio/rimontaggio 10 condizionatori; discendenti 295 ml; scala retrattile sostituita.",
+    "citazioni": [
+      {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "SOMMANO mq 1´874,50 19,66 36´852,67"},
+      {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "SOMMANO mq 834,20 28,80 24´024,96"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "La stazione non procede alla stipula del contratto in caso di mancanza delle autorizzazioni di legge per l'esecuzione dei lavori. Titoli abilitativi comunali e occupazioni suolo a carico dell'appaltatore (non dettagliati).",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "di non procedere alla stipula del contratto in caso di mancanza delle autorizzazioni di legge per l’esecuzione dei lavori previsti"},
+      {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "il pagamento delle tasse e di altri oneri per concessioni comunali (titoli abilitativi per la costruzione,"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Edificio scolastico in funzione durante i lavori; infiltrazioni incidono sull'attività didattica. Edificio storico (palazzo settecentesco) con possibili prescrizioni di tutela. Area di cantiere con accesso da via Novelli; abitazioni contigue: misure di impatto visivo, rumore e acque.",
+    "citazioni": [
+      {"doc": "ELABORATI TECNICI.zip/E1_RT.pdf", "testo": "crea innumerevoli problemi all’ attività scolastica oltre ad inficiare il regolare funzionamento della parte impiantistica."},
+      {"doc": "ELABORATI TECNICI.zip/E1_RT.pdf", "testo": "la Scuola è sempre stata alloggiata nello storico palazzo del canonico Novelli"}
+    ]
+  },
+  "committente": {
+    "valore": "Provincia di Caserta, Settore Gare e Appalti (disciplinare); Settore Edilizia nei documenti tecnici. Responsabile di Fase per l'Affidamento: Dott. Francesco De Lucia. Coordinatore sicurezza: ing. Domenico Carusone.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "PROVINCIA DI CASERTA SETTORE GARE E APPALTI"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Il Responsabile di Fase per l’Affidamento è il Dott. Francesco De Lucia"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Competente il Tribunale Amministrativo Regionale.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "è competente il Tribunale Amministrativo Regionale."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Finanziamento PNRR M4 C1 Inv. 3.3, conclusione lavori entro 30/04/2027. Appalto soggetto a CAM e DNSH; CCNL Edilizia Industria (CNEL F012); riserva 30% assunzioni giovanili e femminili; compensazione oltre 3%; modifiche ex art. 120; avvalimento ex art. 104 (non per white list); premio accelerazione.",
+    "citazioni": [
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "la conclusione degli interventi entro il 30 aprile 2027)"},
+      {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "devono garantire la conformità al principio del DNSH (Do No Significant Harm)"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Localizzazione dell'intervento",
+      "dettaglio": "Nel disciplinare il luogo è indicato come Marcianise nell'oggetto e come Caserta nelle premesse.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "in Marcianise"},
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "ricadenti nel territorio comunale di Caserta."}
+      ]
+    },
+    {
+      "titolo": "Localizzazione nei documenti tecnici",
+      "dettaglio": "L'elenco prezzi indica Marcianise, il PSC indica Caserta per il cantiere in via Novelli.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E5_ELENCOPREZZI.pdf", "testo": "in Marcianise (CE) alla via Novelli, 1 - 81025 -"},
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "Via Novelli, Caserta (Ce)"}
+      ]
+    },
+    {
+      "titolo": "Criterio di aggiudicazione",
+      "dettaglio": "Il disciplinare prevede il minor prezzo; il CSA richiama un'offerta tecnica con miglioramenti (OEPV).",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "L’appalto è aggiudicato in base al criterio del minor prezzo ai sensi del D."},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "contenute nell’offerta tecnica presentata dall’appaltatore, senza ulteriori oneri per la Stazione appaltante."}
+      ]
+    },
+    {
+      "titolo": "Importo lavori nel CSA",
+      "dettaglio": "L'art. 1.4 del CSA indica 237.318,75 come totale lavori comprensivo della sicurezza, ma il riepilogo somma 237.318,75 + 2.681,24 = 239.999,99.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "importo totale dei lavori pari ad Euro 237.318,75"},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "A.3 Oneri e costi della sicurezza non soggetti a ribasso (diretti e indiretti) 2 681,24 0,00"}
+      ]
+    },
+    {
+      "titolo": "Importo dei lavori nel computo e nel PSC",
+      "dettaglio": "Computo a misura € 239.488,32; PSC presunto € 239.999,99.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "Parziale LAVORI A MISURA euro 239´488,32"},
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "239´999,99 euro"}
+      ]
+    },
+    {
+      "titolo": "Importo totale: base di gara e quadro economico",
+      "dettaglio": "Il disciplinare indica € 239.999,99 come importo totale; il CSA riporta totali per € 400.000,00 (includendo IVA e somme a disposizione). Possibile confusione di voci da verificare.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "IMPORTO TOTALE € 239 999,99"},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "TOTALI € 400 000,00"}
+      ]
+    },
+    {
+      "titolo": "Oneri di sicurezza",
+      "dettaglio": "Il CSA indica € 2.681,24; il costo sicurezza diretto del computo è € 551,67 e gli indiretti € 2.129,57.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "A.3 Oneri e costi della sicurezza non soggetti a ribasso (diretti e indiretti) 2 681,24 0,00"},
+        {"doc": "ELABORATI TECNICI.zip/E8_COSTISICUREZZADIRETTI.pdf", "testo": "Parziale LAVORI A MISURA euro 551,67"}
+      ]
+    },
+    {
+      "titolo": "Manodopera e ribasso",
+      "dettaglio": "Il disciplinare applica il ribasso a un importo comprensivo della manodopera; il CSA dichiara la manodopera non soggetta a ribasso.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "è stato ritenuto più agevole applicare il ribasso ad un importo totale comprensivo dei costi di manodopera"},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "A.2 100 518,43 0,00 non soggetta a ribasso"}
+      ]
+    },
+    {
+      "titolo": "Riduzioni e aumenti della garanzia",
+      "dettaglio": "Il disciplinare esclude riduzioni e aumenti della garanzia; il CSA prevede riduzioni (10%, 30%, 50%, 20%) e un aumento per ribassi superiori al 10%.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "alla garanzia provvisoria e definitiva non si applicano le riduzioni previste dall’articolo 106, comma 8"},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "L'importo della garanzia e del suo eventuale rinnovo è ridotto del 10%, cumulabile con la riduzione del 30% e del 50%"}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC",
+      "dettaglio": "Il disciplinare fissa il contributo a € 18,00 come condizione di ammissibilità; il CSA e il quadro economico indicano € 250,00.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Il contributo dovuto è di € 18,00."},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "B.4.7 Tassa Autorit di Vigilanza LLPP 250,00 0,00"}
+      ]
+    },
+    {
+      "titolo": "Penali per ritardo",
+      "dettaglio": "Il CSA prevede una penale specifica da 1 per mille per ritardo nell'ultimazione, e una penale generale tra 0,5 e 1,5 per mille.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "In caso di mancato rispetto del termine stabilito per l'ultimazione dei lavori, viene applicata una penale giornaliera dell'uno per mille dell'importo netto contrattuale."},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "Le penali dovute per il ritardato adempimento sono calcolate in misura giornaliera compresa tra lo 0,5‰ e l'1,5‰ dell'ammontare netto contrattuale"}
+      ]
+    },
+    {
+      "titolo": "Date minime dei motori delle macchine operatrici",
+      "dettaglio": "Il capitolo 5 indica fase IV dal gennaio 2024 e fase V dal gennaio 2026; il capitolo 3.1.2 indica fase IV dal gennaio 2026 e fase V dal gennaio 2028.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "fase III A minimo a decorrere da gennaio 2022. Fase IV minimo a decorrere dal gennaio 2024 e la V dal gennaio 2026"},
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "La fase minima impiegabile in cantiere sarà la fase IV a decorrere dal gennaio 2026, e la fase V"}
+      ]
+    },
+    {
+      "titolo": "Indirizzo del portale di gara",
+      "dettaglio": "Un manuale indica http con porta 8090, l'altro https senza porta.",
+      "citazioni": [
+        {"doc": "MANUALE REGISTRAZIONE DITTA SUL PORTALE.pdf", "testo": "http://ufficiogare.provincia.caserta.it:8090/PortaleAppalti"},
+        {"doc": "MANUALE INSERIMENTO OFFERTA TELEMATICA FINALE.pdf", "testo": "https://ufficiogare.provincia.caserta.it/PortaleAppalti"}
+      ]
+    },
+    {
+      "titolo": "Riferimento normativo antimafia",
+      "dettaglio": "Nel Modello A è citato 'Lgs 169/2011', nell'Allegato 3 'D.Lvo 06/09/2011, n.' (incompleto). Probabilmente D.Lgs. 159/2011.",
+      "citazioni": [
+        {"doc": "1420 MODELLO_A.pdf", "testo": "di cui all’art. Lgs 169/2011"},
+        {"doc": "ALLEGATO 3.PDF", "testo": "di cui all’art. 67 del D.Lvo 06/09/2011, n."}
+      ]
+    },
+    {
+      "titolo": "Riferimento ai CAM",
+      "dettaglio": "La dichiarazione DNSH cita il D.M. 23 giugno 2022 n. 256; la Relazione CAM cita il DM 24 novembre 2025.",
+      "citazioni": [
+        {"doc": "1420 Dichiarazione DNSH.docx", "testo": "rispondenti ai Criteri Ambientali Minimi vigenti per l'affidamento di servizi di progettazione e lavori"},
+        {"doc": "ELABORATI TECNICI.zip/E14_RELAZIONE CAM.pdf", "testo": "(DM 24 novembre 2025)"}
+      ]
+    },
+    {
+      "titolo": "Flussi esclusi dal calcolo del 70% di recupero",
+      "dettaglio": "La DNSH esclude il materiale naturale 17 05 04; la Relazione CAM esclude le terre e rocce da scavo.",
+      "citazioni": [
+        {"doc": "1420 Dichiarazione DNSH.docx", "testo": "(escluso il materiale naturale di cui alla categoria 17 05 04)"},
+        {"doc": "ELABORATI TECNICI.zip/E14_RELAZIONE CAM.pdf", "testo": "ed escludendo le terre e rocce da scavo, venga avviato a operazioni di preparazione per il riutilizzo"}
+      ]
+    },
+    {
+      "titolo": "Esito movimenti ripetitivi nel PSC",
+      "dettaglio": "Il testo 'La mansione è ritenuta dannosa' è associato alla zona rossa, ma le mansioni risultano con rischio accettabile.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "La mansione è ritenuta dannosa."},
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "Addetto alla posa di pavimenti per esterni in masselli Rischio per i lavoratori accettabile."}
+      ]
+    },
+    {
+      "titolo": "Natura della tinteggiatura",
+      "dettaglio": "Il PSC riguarda le soffitte interne del piano secondo; il computo riguarda tinteggiature per esterni (facciate).",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "tinteggiatura delle soffitte del piano secondo"},
+        {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "Tinteggiatura per esterni con pittura"}
+      ]
+    },
+    {
+      "titolo": "Settore committente",
+      "dettaglio": "Il disciplinare indica il Settore Gare e Appalti; altri documenti indicano il Settore Edilizia.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "PROVINCIA DI CASERTA SETTORE GARE E APPALTI"},
+        {"doc": "ELABORATI TECNICI.zip/E8_COSTISICUREZZADIRETTI.pdf", "testo": "Provincia di Caserta - Settore Edilizia"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Metodo di applicazione del ribasso sulla manodopera: il disciplinare parla di ribasso su importo comprensivo della manodopera e di costi 'non ribassabili'; va chiarito come si calcola il ribasso offerto.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "è stato ritenuto più agevole applicare il ribasso ad un importo totale comprensivo dei costi di manodopera"}
+      ]
+    },
+    {
+      "punto": "Forma dell'appalto: il testo indica 'a misura', il riepilogo del CSA indica 'a corpo e misura' con offerta a prezzi unitari.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E10_CSA.pdf", "testo": "Il presente appalto è dato a: a misura."}
+      ]
+    },
+    {
+      "punto": "Marca da bollo: il modello F23 precompilato riporta € 16,00, il disciplinare non indica l'importo da versare per la marca sull'offerta economica.",
+      "citazioni": [
+        {"doc": "1420 F23 PRE COMPILATO.pdf", "testo": "PER UN IMPORTO COMPLESSIVO DI EURO 16,00"},
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Modello F23 VERSAMENTO MARCA DA BOLLO OFFERTA ECONOMICA"}
+      ]
+    },
+    {
+      "punto": "Responsabile Unico del Procedimento: il nome completo non è leggibile (Ing. non identificato) e il ruolo di Paolo Madonna non è chiaro (dirigente di Settore).",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "Il Responsabile di Fase per l’Affidamento è il Dott. Francesco De Lucia"},
+        {"doc": "ELABORATI TECNICI.zip/E8_COSTISICUREZZADIRETTI.pdf", "testo": "Provincia di Caserta - Settore Edilizia"}
+      ]
+    },
+    {
+      "punto": "Elenco prezzi con serie CAM25 e CAM26 per voci analoghe con valori diversi: da chiarire quale serie si applica al computo (il computo usa la CAM26).",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E5_ELENCOPREZZI.pdf", "testo": "Su pareti interne con malta bastarda di calce, sabbia e cemento euro (venticinque/56) mq 25,56"},
+        {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "Riprofilatura applicata a spruzzo con malta a ritiro controllato"}
+      ]
+    },
+    {
+      "punto": "Voce intonaco descritta come 'su pareti interne' ma misurata su elementi di facciata; fissativo per superfici interne calcolato su superfici di facciata (3.126,28 mq contro 611,43 mq di tinteggiatura interna).",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "Su pareti interne con malta bastarda di calce, sabbia e cemento"},
+        {"doc": "ELABORATI TECNICI.zip/E4_COMPUTO.pdf", "testo": "Vedi voce n° 10 [mq 2 514.85] 2´514,85"}
+      ]
+    },
+    {
+      "punto": "Ponteggio: montaggio del primo mese e noleggio dei mesi successivi con voce separata; durata del noleggio da verificare rispetto alla durata lavori.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E5_ELENCOPREZZI.pdf", "testo": "Per ogni mese o frazione dopo il 1°mese"}
+      ]
+    },
+    {
+      "punto": "Nuovi prezzi NP1 e NP4: la somma A+B+C non corrisponde al prezzo offerto; coerenza solo includendo l'importo D (oneri sicurezza).",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E9_ANALISIPREZZI.pdf", "testo": "E Prezzo offerto (A+B+C) 2.689,35"},
+        {"doc": "ELABORATI TECNICI.zip/E9_ANALISIPREZZI.pdf", "testo": "D Oneri per la sicurezza su B 1% 19,34"}
+      ]
+    },
+    {
+      "punto": "PSC: restano fasi interferenti 'da coordinare' e sezioni di coordinamento non compilate; pronto soccorso con numero di addetti non indicato.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "Sono presenti Lavorazioni o Fasi interferenti ancora \"da coordinare\"."},
+        {"doc": "ELABORATI TECNICI.zip/E11_PSC.pdf", "testo": "In caso di gestione comune indicare il numero minimo di addetti alle emergenze ritenuto adeguato per le attività di cantiere."}
+      ]
+    },
+    {
+      "punto": "Settimanale di cantiere: obbligatorio per appalti a base d'asta pari o superiori a 100.000 euro; va verificato l'importo a base d'asta effettivo.",
+      "citazioni": [
+        {"doc": "PROTOCOLLO DI INTESA.pdf", "testo": "entro le ore 12.00 del sabato precedente le attività settimanali previste"}
+      ]
+    },
+    {
+      "punto": "Applicabilità dei criteri CAM non determinata: le caselle SI/NO/PARZIALE non risultano compilate.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E14_RELAZIONE CAM.pdf", "testo": "Applicabilità: SI NO PARZIALE"}
+      ]
+    },
+    {
+      "punto": "Dichiarazione CCNL: campi equivalenze e CIG della dichiarazione DNSH non compilati; percentuali di esecuzione RTI non compilate.",
+      "citazioni": [
+        {"doc": "1420_dichiarazione CCNL.docx", "testo": "BE10AB90F7 FORMTEXT FORMTEXT"},
+        {"doc": "1420 MODELLO_A.pdf", "testo": "Indica le percentuali di esecuzione della lavorazioni che eseguiranno secondo la seguente ripartizione:"}
+      ]
+    },
+    {
+      "punto": "Data del computo DNSH (16/11/2026) e dell'elenco prezzi (18/11/2026): da verificare la versione di riferimento del progetto; PSC datato 24/04/2025.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E13_DNSH.pdf", "testo": "computo metrico estimativo del 16/11/2026"},
+        {"doc": "ELABORATI TECNICI.zip/E5_ELENCOPREZZI.pdf", "testo": "Caserta, 18/11/2026"}
+      ]
+    },
+    {
+      "punto": "Bonifiche amianto non comprese nelle lavorazioni del computo: costo non previsto nell'offerta salvo specifica previsione.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E13_DNSH.pdf", "testo": "Le eventuali bonifiche non sono da intendersi comprese nelle lavorazioni ordinarie descritte nel computo"}
+      ]
+    },
+    {
+      "punto": "Sopralluogo non previsto nei documenti; nessun dato su anticipazione, durata e sopralluogo nel CSA parte esaminata.",
+      "citazioni": []
+    },
+    {
+      "punto": "Quadro economico E3 senza testo estraibile: nessun dato su importi, ribasso o quadro economico in quella parte.",
+      "citazioni": [
+        {"doc": "ELABORATI TECNICI.zip/E3_QUADROECONOMICO.pdf", "testo": "nessun dato specifico"}
+      ]
+    },
+    {
+      "punto": "Il disciplinare risulta interrotto a metà (parti successive non esaminate); articolo su stipula (art. 18 c.1 / art. 124 c.2) frammentato e non chiaro.",
+      "citazioni": [
+        {"doc": "GARA_N1420_Bando_Disciplinare.pdf.p7m", "testo": "ai sensi e per gli effetti dell’art."}
+      ]
+    },
+    {
+      "punto": "Formato degli allegati e firma: il testo sulla risoluzione (max 200 dpi) e sulla firma è ambiguo, da verificare con la piattaforma.",
+      "citazioni": [
+        {"doc": "MANUALE INSERIMENTO OFFERTA TELEMATICA FINALE.pdf", "testo": "GLI STESSI DEVONO ESSERE ACQUISITI IN FORMATO DIGITALE AD UNA RISOLUZIONE MAX DI 200 DPI."}
+      ]
+    },
+    {
+      "punto": "Rettifiche o comunicazioni dalla pagina della gara sul portale: non presenti negli appunti ricevuti.",
+      "citazioni": []
+    }
+  ]
+}
+```

@@ -1,0 +1,75 @@
+```json
+{
+  "dati_chiave": {
+    "importo_totale": {
+      "esito": "confermato",
+      "nota": "Il Disciplinare par. 3.2 conferma € 41.379.310,34 netto IVA, di cui € 1.448.275,85 di sicurezza. Il totale A+B di € 48.000.000,00 include IVA e somme a disposizione, quindi è una base di calcolo diversa e non una discordanza. Nel valore va però corretta la formulazione: l'importo di € 41.379.310,34 è il valore massimo stimato, non una base di gara con minimo garantito. Il rimando a 'contraddizioni' è inutile perché la lista è vuota."
+    },
+    "lavori_a_ribasso": {
+      "esito": "dubbio",
+      "nota": "La prima citazione (riga della tabella con totale 39.931.034,49) non è stata ritrovata negli originali nella forma esatta. Il contesto della citazione sulla sicurezza mostra la riga 'Lavori a misura soggetti a ribasso 29.116.379,31 2.079.741,38 8.734.913,80 39.931.034,49', quindi i numeri sono plausibili, ma la citazione testuale va corretta. Ribasso con max 2 decimali, senza arrotondamento, e prevalenza della lettera sulla cifra: confermati. Il 'ribasso percentuale unico' non emerge dai contesti: si parla di ribasso da applicare all'Elenco Prezzi Unitari."
+    },
+    "manodopera": {
+      "esito": "confermato",
+      "nota": "€ 12.957.620,70 soggetti a ribasso, confermato dal Disciplinare (art. 41 c.13) e dalla tabella. Prevalenza del Modello offerta economica e costi della manodopera in caso di discordanza con la piattaforma: confermata."
+    },
+    "oneri_sicurezza": {
+      "esito": "dubbio",
+      "nota": "€ 1.448.275,85 non soggetti a ribasso e non determinati puntualmente: confermato. Il riparto 36 mesi/proroga/opzione (1.056.034,48 / 75.431,03 / 316.810,34) è coerente con la Relazione Generale (si vede 316.810,34 e 1.448.275,85) ma non è in una citazione. Il riferimento a circa € 2.450.000,00 nei lavori a misura non ha alcuna citazione di supporto nei contesti e va tolto o verificato."
+    },
+    "corpo_misura": {
+      "esito": "confermato",
+      "nota": "Contratti Applicativi a misura e/o a corpo, max € 615.000,00 per contratto (Disciplinare e Relazione Generale concordi), entro la classifica SOA incrementata di un quinto (art. 2 c. 2 All. II.12)."
+    },
+    "durata": {
+      "esito": "confermato",
+      "nota": "36 mesi + 12 di proroga, max 48 mesi, opzione via PEC almeno 30 giorni prima: confermati. Il 'DURATA (48 MESI)' del disciplinare telematico indica la durata massima complessiva, coerente con 36+12, quindi non è una contraddizione. Il rimando a 'contraddizioni' va tolto."
+    },
+    "soa_categorie_classifiche": {
+      "esito": "dubbio",
+      "nota": "OG1 classifica II € 516.000, subappalto fino al 50%, possesso del raggruppamento al 100%: confermati. L'avvalimento SOA è confermato dall'Estratto del Bando. Il requisito ISO 9001 con esclusione delle classifiche I e II non è supportato da alcuna citazione nei contesti: da verificare nel Disciplinare."
+    },
+    "criterio": {
+      "esito": "dubbio",
+      "nota": "OEPV con miglior rapporto qualità/prezzo (artt. 71 e 108) e punteggi 70/30: confermati. L'assenza di soglia di sbarramento sul punteggio tecnico non è supportata da alcuna citazione: da verificare."
+    },
+    "sopralluogo": {
+      "esito": "confermato",
+      "nota": "Il Disciplinare par. 11 dice espressamente che il sopralluogo non è richiesto."
+    },
+    "scadenza_offerte": {
+      "esito": "dubbio",
+      "nota": "Scadenza 13 gennaio 2027 ore 12.00 e prima seduta 14 gennaio 2027 ore 09:30: confermate da Disciplinare e disciplinare telematico, date future rispetto a oggi (3 dicembre 2026). Non emerge dai contesti che l'offerta sia 'solo telematica' né il 'pena esclusione', ma il sistema chiude automaticamente alla scadenza. Nessuna rettifica dalla pagina del portale nei dati forniti."
+    },
+    "scadenza_quesiti": {
+      "esito": "confermato",
+      "nota": "Chiarimenti entro 29.12.2026 ore 12:00 e verbale definitivo il 05.01.2027 ore 17:00 (8 giorni prima della scadenza offerte, non 10 come dice il Disciplinare: vedi segnalazioni)."
+    },
+    "garanzie_polizze": {
+      "esito": "dubbio",
+      "nota": "Garanzia provvisoria all'1% dell'importo massimo dell'AQ e definitiva al 10% per Contratto Applicativo con incrementi oltre il 10 e il 20% di ribasso: confermate. Definitiva AQ max 2%: confermata. Validità 180 giorni, riduzioni percentuali e massimale polizza CAR/RC terzi min. € 1.000.000 non sono visibili nei contesti: da verificare."
+    },
+    "committente": {
+      "esito": "dubbio",
+      "nota": "RUP ing. Luca Federici, CIG BDF223E59C e CUP H64F26000180006 confermati. ATER Umbria è coerente con i documenti. Sede legale in Via G. Ferraris 13 a Terni, dott.ssa Marta Cardoni e determina a contrarre n. 380 del 20-11-2026 non sono visibili nei contesti: da verificare. Nota: nel Disciplinare compaiono più CUP (H64F26000180006, H44F26000360001, H62D26000070007, H62D26000090005) legati a diverse fonti di finanziamento."
+    },
+    "foro_controversie": {
+      "esito": "confermato",
+      "nota": "TAR Umbria per la gara (Disciplinare e Schema AQ), giudice ordinario per l'esecuzione dei Contratti Applicativi, esclusione dell'arbitrato: confermati. L'indirizzo del TAR (Via Baglioni 3, Perugia) e il Patto di integrità non emergono dai contesti."
+    },
+    "subappalto": {
+      "esito": "dubbio",
+      "nota": "Limite 50% per OG1 in ciascun Contratto Applicativo, indicazione nel DGUE e divieto in mancanza: confermati. Divieto di subappalto a cascata, nullità della cessione dell'AQ e trattamento economico dei subappaltatori non sono visibili nei contesti. Il contesto precisa che l'omessa dichiarazione non è motivo di esclusione ma comporta il divieto di subappalto."
+    }
+  },
+  "contraddizioni": [],
+  "da_chiarire": [],
+  "segnalazioni": [
+    "Il Disciplinare dice che le risposte ai chiarimenti sono pubblicate almeno 10 giorni prima della scadenza delle offerte, ma il timing di gara fissa il verbale definitivo al 05.01.2027 ore 17:00, cioè 8 giorni prima del 13.01.2027 ore 12:00. Discordanza reale (rilevante in modo modesto): consigliato un quesito alla stazione appaltante.",
+    "Nel timing di gara si legge 'IMPORTO A BASE DI GARA € 41.379.310,34', mentre nel Disciplinare lo stesso importo è il valore globale stimato massimo, senza minimo garantito: la dicitura 'base di gara' è imprecisa ma non cambia la cifra.",
+    "La citazione per 'lavori_a_ribasso' (riga della tabella con 39.931.034,49) non è stata ritrovata testualmente: la tabella nel testo originale è però presente con gli stessi numeri.",
+    "Le somme di tabella non quadrano esattamente: sicurezza 1.448.275,85 e totale somme a disposizione 1.448.275,86 (arrotondamento di un centesimo). Irrilevante.",
+    "Il Disciplinare cita la delibera ANAC n. 524 del 22 dicembre 2025 e l'Estratto del Bando cita 'D. Lgs. 36/2024' invece di 36/2023: probabile refuso nell'Estratto."
+  ]
+}
+```

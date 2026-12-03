@@ -1,0 +1,380 @@
+{
+ "cig": "BDAD61A83A",
+ "pubblicata": "2026-11-06",
+ "anac": {
+  "importo": 129617,
+  "scadenza": "2026-12-05"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 129.616,96 € = 129.616,96 € (bando/disciplinare); coincide con il valore ANAC (129.617,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Oneri per la sicurezza non soggetti a ribasso: 1.296,17 € vs 1.916,17 €: 129.616,96 € = 1.296,17 € + 128.320,79 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 05/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 05/12/2026 (sabato) uguale a quella ANAC."
+  },
+  {
+   "tipo": "data",
+   "esito": "attenzione",
+   "testo": "scadenza_offerte: 05/12/2026 cade di sabato."
+  },
+  {
+   "tipo": "data",
+   "esito": "IMPOSSIBILE",
+   "testo": "scadenza_quesiti: 30/11/2026 è già passata (refuso? pubblicata il 06/11/2026)."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (4 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "129.616,96 € = 129.616,96 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "A+B = 129.616,96 € (128.320,79 + 1.296,17) confermato dal bando; i 150.000 € sono il finanziamento complessivo (quadro economico), non la base di gara."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "128.320,79 € soggetti a ribasso, confermato dal bando; il ribasso si applica al netto di IVA e oneri da interferenze."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "15.732,94 € stimati dalla stazione appaltante, confermato dal bando. Nel capitolato e nello schema l'importo non è compilato."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "1.296,17 € nel bando, coerente con 129.616,96 − 128.320,79. Lo schema riporta 1.916,17 €, probabile refuso."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Il capitolato (art. 3) prevede contratto a misura."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "60 giorni nel bando; lo schema di contratto indica 90 giorni (contraddizione vera)."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "La tabella indica classifica I, il testo richiede OG3 IV° o superiore. Con 128.320,79 € la classifica I (fino a 258.000 €) basterebbe; la IV è incoerente. Da chiarire."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV su miglior rapporto qualità/prezzo con inversione procedimentale ex art. 107 c. 3, confermato."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio e assistito, richiesta via PEC entro 30/11/2026 ore 12:00. Attenzione: il termine è già scaduto (oggi 3/12/2026), mentre l'offerta scade il 5/12/2026. L'Allegato D/F è incoerente nel bando."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "05/12/2026 ore 12:00, confermato. Mancano due giorni."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Termine chiarimenti 30/11/2026 ore 12:00, già scaduto."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Bando: provvisoria a pena di esclusione di 1.296,16 € (1% corretto = 1.296,17 €); il capitolato la esclude. Prevale il bando, ma va chiarito."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Caselle in Pittari, RUP Ing. Giuseppe Pellegrino, confermato dai contesti."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Bando: TAR Salerno (controversie sulla procedura di gara). Schema e capitolato: arbitrato sui diritti soggettivi in fase di esecuzione. Il contrasto è reale ma i due ambiti sono in parte diversi."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Limite 40% per la categoria prevalente, divieto di subappalto a cascata, confermato dal bando."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Oneri per la sicurezza non soggetti a ribasso: 1.296,17 € vs 1.916,17 €",
+    "esito": "vera_rilevante",
+    "motivo": "Bando, capitolato e QE indicano 1.296,17 €, coerente con la somma 128.320,79 + 1.296,17 = 129.616,96 €. Lo schema riporta 1.916,17 €, che non quadra con il totale.",
+    "perche_conta": "Gli oneri non sono ribassabili e incidono sul calcolo dell'importo contrattuale.",
+    "domanda_alla_stazione_appaltante": "Si conferma che gli oneri per la sicurezza non soggetti a ribasso sono 1.296,17 € e che il valore di 1.916,17 € nello schema di contratto è un refuso?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "129.616,96 € = 1.296,17 € + 128.320,79 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Durata dei lavori: 60 giorni vs 90 giorni",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando indica 60 giorni naturali consecutivi dal verbale di inizio lavori; lo schema indica 90 giorni dal verbale di consegna.",
+    "perche_conta": "Cambia termine di ultimazione, penali (0,6‰ al giorno) e pianificazione del cantiere.",
+    "domanda_alla_stazione_appaltante": "Il termine di ultimazione è di 60 o 90 giorni naturali consecutivi, e da quale verbale decorre?"
+   },
+   {
+    "titolo": "Garanzia provvisoria: richiesta nel bando, esclusa nel capitolato",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando richiede la garanzia a pena di esclusione (1.296,16 €), il capitolato dice che non è richiesta. L'importo corretto dell'1% sarebbe 1.296,17 €.",
+    "perche_conta": "Ometterla può comportare l'esclusione; costituirla comporta un costo.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è dovuta? In caso affermativo, l'importo è 1.296,16 € o 1.296,17 €?"
+   },
+   {
+    "titolo": "Garanzia definitiva: richiesta nel bando, non richiesta nel capitolato",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando la prevede alla stipula; il capitolato si avvale della facoltà di non richiederla (con motivazione lasciata in bianco).",
+    "perche_conta": "Incide su costi e requisiti dell'aggiudicatario.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva è richiesta alla stipula, come da bando, o esclusa, come da capitolato?"
+   },
+   {
+    "titolo": "Garanzia per il saldo: fideiussione richiesta nel capitolato",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione: la garanzia sul saldo (art. 117 c. 9) è un obbligo distinto dalla garanzia definitiva. Eventualmente è una informazione da tenere presente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Classifica SOA di OG3: I in tabella, IV° o superiore nel testo",
+    "esito": "vera_rilevante",
+    "motivo": "Tabella: OG3 classifica I; testo: OG3 IV° o superiore. Requisiti molto diversi.",
+    "perche_conta": "Determina chi può partecipare; un requisito errato può portare all'esclusione.",
+    "domanda_alla_stazione_appaltante": "Quale classifica OG3 è richiesta: I (come in tabella) o IV o superiore (come nel testo)?"
+   },
+   {
+    "titolo": "Attestazione di sopralluogo: Allegato D vs Allegato F",
+    "esito": "vera_minore",
+    "motivo": "Nel bando l'attestazione è indicata come Allegato F in un punto e come D in un altro; l'elenco principale e i file indicano F.",
+    "perche_conta": "Rischio di caricare il modello sbagliato; facilmente risolvibile usando l'Allegato F.",
+    "domanda_alla_stazione_appaltante": "Conferma che l'attestazione di sopralluogo da caricare è l'Allegato F?"
+   },
+   {
+    "titolo": "Punteggio massimo offerta tecnica: 90 vs 85",
+    "esito": "vera_rilevante",
+    "motivo": "La tabella indica 90 punti, il paragrafo sulla riparametrazione richiama 85 punti.",
+    "perche_conta": "Cambia il peso dell'offerta tecnica e la strategia di offerta.",
+    "domanda_alla_stazione_appaltante": "Il punteggio massimo dell'offerta tecnica è 90 o 85?"
+   },
+   {
+    "titolo": "Punteggio massimo offerta economica: 10 vs 5",
+    "esito": "vera_rilevante",
+    "motivo": "Il quadro generale indica 10 punti, la formula sui lavori max 5. Il totale 90+10=100 è coerente con 10; con 85 e 5 si arriverebbe a 90, e la differenza potrebbe essere attribuita ad altri sub-criteri (es. offerta tempo), ma non è chiaro.",
+    "perche_conta": "Determina il peso del ribasso nella graduatoria.",
+    "domanda_alla_stazione_appaltante": "Il punteggio massimo dell'offerta economica è 10 o 5? Come si ripartiscono i 100 punti?"
+   },
+   {
+    "titolo": "Riferimento temporale per le gravi infrazioni",
+    "esito": "vera_minore",
+    "motivo": "Un punto parla di data di pubblicazione del bando, l'altro di lettere di invito (che in una procedura aperta non esistono). Residuo di modello.",
+    "perche_conta": "Il riferimento corretto è la pubblicazione del bando; l'impatto pratico è limitato.",
+    "domanda_alla_stazione_appaltante": "Conferma che il triennio decorre dalla pubblicazione del bando?"
+   },
+   {
+    "titolo": "Riferimento normativo cause non automatiche di esclusione: art. 98 comma 4 vs comma 3",
+    "esito": "vera_minore",
+    "motivo": "Differenza di rinvio normativo per lo stesso elenco di dichiarazioni (lettere g, h).",
+    "perche_conta": "Non cambia le dichiarazioni da rendere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Revisione prezzi: 3% con 90% (bando) vs 5% con 80% (capitolato e schema)",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando per i lavori fissa soglia 3% e operatività 90%; il capitolato 5% e 80%. (Il bando cita 5%/80% per forniture e servizi, ma il capitolato lo applica ai lavori.)",
+    "perche_conta": "Incide sul rischio di variazione dei costi dei materiali.",
+    "domanda_alla_stazione_appaltante": "Per questo appalto di lavori la revisione prezzi opera con soglia 3% al 90% o 5% all'80%?"
+   },
+   {
+    "titolo": "Importo dell'intervento: 150.000 € vs 129.616,96 €",
+    "esito": "falsa",
+    "motivo": "Sono dati diversi: 150.000 € è il totale dell'intervento (finanziamento), 129.616,96 € la base di gara (lavori + sicurezza), come mostra il QE.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente: TAR Salerno vs arbitrato",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando indica il TAR per la procedura di gara, mentre schema e capitolato deferiscono ad arbitri le controversie sui diritti soggettivi del contratto. Ambiti in parte distinti, ma l'arbitrato in un appalto sotto soglia con clausola compromissoria va chiarito.",
+    "perche_conta": "Incide su costi e sede di eventuali contenziosi.",
+    "domanda_alla_stazione_appaltante": "Per le controversie in fase di esecuzione, si applica l'arbitrato o il giudice ordinario/amministrativo? La clausola compromissoria è confermata?"
+   },
+   {
+    "titolo": "Contributo ANAC: non dovuto vs 35,00 €",
+    "esito": "falsa",
+    "motivo": "Il bando riguarda il contributo a carico dell'operatore (non dovuto); il QE riporta 35 € come voce di spesa della stazione appaltante. Dati diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Acconti: soglia 20.000 € vs 30.000 €",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato fissa acconti a 20.000 €, lo schema a 30.000 €.",
+    "perche_conta": "Incide sul flusso di cassa dell'impresa in un cantiere da 129.000 €.",
+    "domanda_alla_stazione_appaltante": "La soglia minima per gli acconti è 20.000 € o 30.000 €?"
+   },
+   {
+    "titolo": "Collaudo: certificato di collaudo entro 6 mesi vs certificato di regolare esecuzione entro 3 mesi",
+    "esito": "vera_minore",
+    "motivo": "Capitolato: collaudo entro 6 mesi; schema: regolare esecuzione entro 3 mesi. Differenza nei tempi di emissione, con effetti sul saldo.",
+    "perche_conta": "Influisce sui tempi di pagamento del saldo, ma non su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": "Per questo appalto è previsto collaudo (6 mesi) o certificato di regolare esecuzione (3 mesi)?"
+   },
+   {
+    "titolo": "Procedura di affidamento: aperta telematica vs trattativa diretta",
+    "esito": "falsa",
+    "motivo": "Il riferimento alla trattativa diretta è in un modello DNSH relativo a un altro appalto (PNRR Scuola 4.0), residuo di copia. Non descrive questa procedura.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CUP e CIG del progetto/gara non coincidenti",
+    "esito": "vera_rilevante",
+    "motivo": "Il CUP corretto è C87H25002060001; BDAD61A83A è il CIG. La determina lascia il CIG in bianco, la DNSH riporta CUP e CIG di altra procedura, l'allegato B usa BDAD61A83A come CUP. Alcune citazioni non sono state ritrovate negli originali.",
+    "perche_conta": "Un CIG/CUP errato nelle dichiarazioni (tracciabilità) è un errore che può avere conseguenze.",
+    "domanda_alla_stazione_appaltante": "Confermate che il CIG è BDAD61A83A e il CUP C87H25002060001, e che gli allegati B e H saranno corretti?"
+   },
+   {
+    "titolo": "CUP diverso nella dichiarazione DNSH e nell'allegato B",
+    "esito": "vera_minore",
+    "motivo": "I modelli riportano identificativi di altra procedura (DNSH) o scambiati (allegato B); le citazioni sull'allegato B non sono state ritrovate. Sono modelli da compilare con i dati corretti.",
+    "perche_conta": "Occorre compilare gli allegati con i codici corretti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fonte di finanziamento: PNRR nella DNSH vs Fondo investimenti stradali nell'allegato B",
+    "esito": "vera_minore",
+    "motivo": "Il PNRR Scuola 4.0 nella DNSH è un residuo di altro appalto; il finanziamento corretto è il Fondo investimenti stradali.",
+    "perche_conta": "Va solo adattato il modello; potrebbe far dubitare dell'applicabilità del DNSH.",
+    "domanda_alla_stazione_appaltante": "Il modello DNSH (Allegato H) è dovuto per questa gara e con quale riferimento di finanziamento?"
+   },
+   {
+    "titolo": "Scavi: esclusi dal progetto vs disciplinati con misurazione",
+    "esito": "falsa",
+    "motivo": "Il capitolato contiene norme generali sulla misurazione degli scavi; l'esclusione riguarda le lavorazioni previste in questo progetto. Non è una vera contraddizione, anche se il computo nella parte migliorie prevede scavi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fase minima motori fase III A: gennaio 2022 vs gennaio 2024",
+    "esito": "vera_minore",
+    "motivo": "Date diverse in due punti del capitolato, entrambe ormai passate; la fase minima effettiva in cantiere nel 2026 è la IV.",
+    "perche_conta": "Nessun impatto pratico, ma va dichiarato l'impegno sulle macchine.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fase minima motori fase IV: gennaio 2024 vs gennaio 2026",
+    "esito": "vera_minore",
+    "motivo": "Date diverse in due punti del capitolato; per lavori dopo gennaio 2026 vale in ogni caso la fase IV (o V se più recente), con requisiti tutti già in vigore.",
+    "perche_conta": "Il parco macchine da usare è comunque almeno fase IV.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Legante di ancoraggio: 0,7 kg/mq emulsione (computo) vs 1 kg/m2 bitume residuo (capitolato)",
+    "esito": "falsa",
+    "motivo": "Basi di calcolo diverse: emulsione al 55% (0,7 kg/mq ≈ 0,39 kg di bitume residuo) contro bitume residuo; inoltre computo e capitolato riguardano strati diversi (ancoraggio/usura vs impregnazione).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Resistenza Los Angeles per tappeto d'usura: 20% (computo) vs massimo 25% (capitolato)",
+    "esito": "vera_minore",
+    "motivo": "Il computo richiede 20%, il capitolato un massimo di 25%; il valore più restrittivo è compatibile con entrambi.",
+    "perche_conta": "Applicare 20% soddisfa entrambi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Incentivo funzioni tecniche: art. 36/2023 nel QE vs art. 45 nella delibera",
+    "esito": "vera_minore",
+    "motivo": "Riferimento normativo diverso (l'art. 45 è quello corretto); la citazione del QE non è stata ritrovata negli originali. Nessun effetto sull'offerta.",
+    "perche_conta": "Non cambia nulla per l'impresa.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di dossi artificiali: 3 + 2 (relazione) vs 2 (PSC)",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione indica 3 dossi (tratto A-A) e 2 (tratto C-C); il PSC cita solo 2 nel tratto C-C: il contesto del PSC non esclude i 3 del tratto A-A. Va confermato il numero complessivo.",
+    "perche_conta": "Il computo, e quindi quantità e prezzo, dipende dal numero di dossi.",
+    "domanda_alla_stazione_appaltante": "Il numero totale di dossi da realizzare è 5 (3 nel tratto A-A e 2 nel C-C)? Conferma che il computo è coerente?"
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "CIG della procedura non definito",
+    "esito": "tenere",
+    "motivo": "La determina lascia il CIG in bianco; è importante per tracciabilità e comunicazioni."
+   },
+   {
+    "titolo": "Importo della manodopera non indicato nel capitolato e nello schema",
+    "esito": "tenere",
+    "motivo": "L'importo è nel bando (15.732,94 €); capitolato e schema sono modelli non compilati, ma va confermato perché è un elemento dell'offerta a pena di esclusione."
+   },
+   {
+    "titolo": "Qualificazione SOA oltre la soglia dei 150.000 euro",
+    "esito": "scartare",
+    "motivo": "È una norma generale richiamata nel bando; il requisito SOA è comunque richiesto. Il tema vero (classifica I vs IV) è già trattato come contraddizione."
+   },
+   {
+    "titolo": "Garanzia per la partecipazione richiamata nello schema senza riferimento articolo valido",
+    "esito": "scartare",
+    "motivo": "Il rinvio non risolto è un difetto del modello e riguarda la cauzione per spese di sgombero; il tema delle garanzie è già coperto."
+   },
+   {
+    "titolo": "Computo migliorie per la raccolta acque: stato e inclusione nella gara",
+    "esito": "tenere",
+    "motivo": "Il documento 'migliorie' riporta un totale pari a 129.616,96 € identico alla base di gara, con intestazione a un computo diverso; non è chiaro se faccia parte dell'offerta."
+   },
+   {
+    "titolo": "Decreto di finanziamento MIT: numero non leggibile nella relazione",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra il numero (n. 71 del 31/07/2026), coincidente con la delibera."
+   },
+   {
+    "titolo": "Subappalto della categoria diversa dalla prevalente vs limite del 40% della prevalente",
+    "esito": "scartare",
+    "motivo": "Il bando indica solo un limite per la prevalente; il capitolato rinvia alle condizioni di legge. Non c'è contraddizione, e l'appalto ha una sola categoria."
+   },
+   {
+    "titolo": "Attestazione di sopralluogo: soggetto che la rilascia",
+    "esito": "tenere",
+    "motivo": "Il modello è firmato dal RUP; con il termine per le richieste di sopralluogo già scaduto, conviene chiarire modalità e tempi di rilascio."
+   },
+   {
+    "titolo": "Patente a crediti: requisito e alternativa di esonero",
+    "esito": "scartare",
+    "motivo": "È una dichiarazione standard in cui l'impresa indica la propria situazione; una citazione non è stata ritrovata."
+   },
+   {
+    "titolo": "Indirizzo di cantiere incompleto nel PSC",
+    "esito": "scartare",
+    "motivo": "Campi compilati male nel modello, ma il contesto indica chiaramente via Sandro Pertini a Caselle in Pittari; citazione non ritrovata."
+   },
+   {
+    "titolo": "Dichiarazione di impegno per macchine operatrici da allegare alla domanda",
+    "esito": "tenere",
+    "motivo": "Il capitolato richiede la dichiarazione alla domanda ma il bando non elenca il modello; il rischio è di omissione a pena di esclusione. Una citazione non è stata ritrovata."
+   }
+  ],
+  "segnalazioni": [
+   "Date già passate: il termine per le richieste di sopralluogo e di chiarimenti (30/11/2026 ore 12:00) è scaduto; il sopralluogo è obbligatorio a pena di inammissibilità e la scadenza offerte è il 05/12/2026 ore 12:00 (tra 2 giorni). Verificare subito se il sopralluogo è già stato eseguito o se la stazione appaltante concede deroghe.",
+   "Garanzia provvisoria: 1% di 129.616,96 € è 1.296,17 €, non 1.296,16 € come scritto nel bando.",
+   "Lo schema di contratto riporta 1.916,17 € di oneri di sicurezza, che non quadra con il totale di 129.616,96 €.",
+   "Capitolato art. 4: l'importo della categoria prevalente è indicato in 129.616,96 € (comprensivo della sicurezza), mentre il bando indica OG3 per 128.320,79 €.",
+   "Capitolato art. 2: la riga 'Lavori a Misura' è indicata a 129.616,96 € e poi 'Costi della sicurezza 1.296,17 €' con totale 129.616,96 €: il totale include già la sicurezza (refuso di tabella).",
+   "Il documento 'migliorie raccolta acque' porta data 05/11/2026 e firma del 10/11/2026, successiva alla pubblicazione del bando (05/11/2026): verificare se sia stato aggiunto dopo il bando.",
+   "Il bando per l'offerta economica cita 'ribasso percentuale con 3 cifre decimali'; con il bando che richiede 'OFFERTA TECNICA 90' + 'ECONOMICA 10' ma formula economica 'max 5': incoerenza nel sistema di punteggio.",
+   "Gli Allegati B (CUP BDAD61A83A) e H (CUP/CIG/PNRR di altro appalto) contengono dati non pertinenti: compilarli con i dati corretti della gara."
+  ]
+ }
+}

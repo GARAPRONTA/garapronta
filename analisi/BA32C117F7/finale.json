@@ -1,0 +1,256 @@
+{
+ "cig": "BA32C117F7",
+ "pubblicata": "2026-02-02",
+ "anac": {
+  "importo": null,
+  "scadenza": null
+ },
+ "controlli": [
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "IVA su base d'asta e somme a disposizione: 1.200.348,49 € = 216.456,28 € + 983.892,21 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "data",
+   "esito": "IMPOSSIBILE",
+   "testo": "scadenza_offerte: 04/03/2026 è già passata (refuso? pubblicata il 02/02/2026)."
+  }
+ ],
+ "correzioni": {},
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Base d'asta 983.892,21 IVA esclusa (937.040,20 + 46.852,01) confermata da lettera di invito e capitolato art. 002. La cifra di 1.235.000,00 è la somma complessiva dei fondi, non la base d'asta."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "937.040,20 confermato in lettera e capitolato."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "137.193,03 e obbligo di indicazione a pena di esclusione confermati. L'incidenza 14,64% risulta anche dal computo manodopera (14,641)."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "46.852,01 non soggetti a ribasso confermati."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura confermato da lettera e capitolato."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "180 giorni naturali e consecutivi confermati da relazione e capitolato."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 classifica III confermata. Il capitolato riporta 937.040,20 nella tabella, ma nell'art. 1 l'importo è un placeholder."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con ribasso percentuale unico ed esclusione automatica (metodo A) confermato dalla lettera. Una citazione non è stata ritrovata ma l'altra basta."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligo a pena di esclusione e delega a dipendenti confermati nel capitolato."
+   },
+   "scadenza_offerte": {
+    "esito": "dubbio",
+    "nota": "Il termine 04/03/2026 ore 14:00 risulta dal verbale di gara, ma è già passato (oggi 03/12/2026) e la gara è conclusa con aggiudicazione definitiva a Laghetto Conglomerati. Non è più possibile presentare offerta."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Il testo è confermato (7 giorni prima della scadenza, risposte entro 4 giorni), ma i termini sono scaduti."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria non richiesta (lettera) e definitiva 5% (capitolato) confermate. Svincolo all'80% e massimale RC non verificati nei contesti ma plausibili; l'indice del capitolato riporta un art. 017 sulla garanzia di partecipazione, in contrasto con la lettera."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Municipio Roma XII, via di Donna Olimpia 43, confermato."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Roma e esclusione dell'arbitrato confermati."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Lettera e capitolato confermati. Il limite del 20% e il deposito a 20 giorni non sono verificati nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato. I 410 € sono una voce del quadro economico, cioè un costo a carico della stazione appaltante. I 90 € sono il contributo dovuto dal concorrente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "vera_minore",
+    "motivo": "La lettera esclude la garanzia provvisoria, ma l'indice del capitolato cita un art. 017 sulla garanzia per la partecipazione. Si tratta di un residuo di testo standard. La lettera di invito prevale ai fini della partecipazione, e la gara è comunque chiusa.",
+    "perche_conta": "Sarebbe rilevante per una gara aperta, perché comporterebbe un costo di fideiussione.",
+    "domanda_alla_stazione_appaltante": "Conferma che non è richiesta alcuna garanzia provvisoria nonostante l'art. 017 del capitolato?"
+   },
+   {
+    "titolo": "Tipo di intervento sul pacchetto stradale",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione prevede il totale rifacimento del pacchetto, ma poi ammette 'perlomeno' un tappetino di usura di 5 cm. Le lavorazioni (fresatura e usura) e il computo suggeriscono che prevalga il secondo intervento, ma il testo è ambiguo.",
+    "perche_conta": "Cambia le lavorazioni, le quantità e il prezzo dell'offerta.",
+    "domanda_alla_stazione_appaltante": "Gli interventi previsti sono solo fresatura e nuovo strato di usura come da computo, o è previsto il rifacimento completo del pacchetto stradale?"
+   },
+   {
+    "titolo": "IVA su base d'asta e somme a disposizione",
+    "esito": "vera_minore",
+    "motivo": "Differenza di un centesimo negli importi IVA e totali (216.456,28 contro 216.456,29). Una delle citazioni non è stata ritrovata, quindi non è confermata. È un arrotondamento che non incide sull'offerta, che è calcolata sull'importo senza IVA.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "1.200.348,49 € = 216.456,28 € + 983.892,21 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Responsabile Unico del Progetto / Procedimento",
+    "esito": "vera_minore",
+    "motivo": "La lettera indica come RUP l'Arch. Silvia Columbo, mentre la relazione di luglio 2024 indica l'Arch. Paolo Fantini. Si tratta con ogni probabilità di un cambio di RUP successivo al progetto. Il verbale e la comunicazione di aggiudicazione riportano Columbo.",
+    "perche_conta": "Per le comunicazioni vale il RUP indicato nella lettera di invito.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo complessivo dell'intervento",
+    "esito": "falsa",
+    "motivo": "Sono basi di calcolo diverse: 1.235.000 è il finanziamento complessivo, 1.234.943,44 è il totale del quadro economico con IVA e somme a disposizione, 1.200.348,49 è la base d'asta con IVA, 1.298.293,97 include il servizio di ingegneria. Nessuna di queste è la base d'asta senza IVA (983.892,21).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo totale nel quadro elaborati e nel quadro economico",
+    "esito": "falsa",
+    "motivo": "983.892,21 è l'importo dei lavori IVA esclusa; 1.234.943,44 è il totale del quadro economico comprensivo di IVA e somme a disposizione. Non sono lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata della copertura assicurativa",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato indica per la RC verso terzi una scadenza al collaudo o dopo 12 mesi, per la CAR la cessazione all'ultimazione dei lavori. Sono due polizze diverse con coperture che possono avere durate differenti. Resta una discordanza formale sulla durata della CAR.",
+    "perche_conta": "Incide sul costo del premio, ma in misura contenuta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Calcolo della penale giornaliera per ritardo",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato prevede due formule diverse: da 0,5‰ a 1,5‰ dell'importo netto, oppure (importo lordo/giorni) x 0,003, equivalente a circa 3‰ dell'importo giornaliero. Il secondo valore, in rapporto ai 180 giorni, corrisponde a circa lo 0,017% al giorno, cioè 0,17‰ dell'importo totale. Le due formule non coincidono.",
+    "perche_conta": "Cambia il rischio economico in caso di ritardo.",
+    "domanda_alla_stazione_appaltante": "Quale formula si applica per la penale per il ritardo, e con quale misura giornaliera?"
+   },
+   {
+    "titolo": "Subappalto ammesso o vietato",
+    "esito": "vera_minore",
+    "motivo": "Le due disposizioni sono sostanzialmente compatibili: tutte le lavorazioni sono subappaltabili, ma solo se indicate in offerta, altrimenti il subappalto è vietato. Non c'è contraddizione sostanziale.",
+    "perche_conta": "L'impresa deve indicare in offerta le lavorazioni da subappaltare.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Detrazione per inottemperanze contributive",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato indica due percentuali diverse (10% e 20%) per la detrazione sui pagamenti in acconto in caso di inadempienze.",
+    "perche_conta": "Incide sulla liquidità del cantiere in caso di irregolarità.",
+    "domanda_alla_stazione_appaltante": "Quale percentuale di detrazione (10% o 20%) si applica sui pagamenti in acconto per inottemperanze contributive?"
+   },
+   {
+    "titolo": "Autovettura con autista per la DL",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato prevede il servizio per 3 giorni a settimana (8-17) in un punto e per 5 giorni a settimana in un altro.",
+    "perche_conta": "Comporta un costo a carico dell'appaltatore per 180 giorni che varia di molto.",
+    "domanda_alla_stazione_appaltante": "L'autovettura con autista per la DL va messa a disposizione per 3 o per 5 giorni a settimana?"
+   },
+   {
+    "titolo": "Prezzario di riferimento",
+    "esito": "vera_minore",
+    "motivo": "Il prezzario base è quello della Regione Lazio 2023; il richiamo al prezzario della Campania è un'indicazione in subordine, in mancanza di prezzi, ed è un refuso evidente. Non cambia i prezzi di gara.",
+    "perche_conta": "Può incidere solo sui nuovi prezzi, in assenza di voci a elenco.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ribasso del secondo in graduatoria e punteggi",
+    "esito": "falsa",
+    "motivo": "La graduatoria nel contesto mostra Laghetto al secondo posto con 40,823, coerente con il verbale. Il punteggio 37.576 di Corma riguarda il quarto posto, non il primo. La discordanza non è confermata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "CIG e CUP",
+    "esito": "scartare",
+    "motivo": "Sono campi non compilati nel capitolato; il CIG e il CUP sono indicati nella lettera di invito. Nessun effetto sull'offerta."
+   },
+   {
+    "titolo": "Importo OG3 non compilato",
+    "esito": "tenere",
+    "motivo": "Il placeholder 'mettere importo' nel capitolato è un refuso, anche se la tabella indica 937.040,20. Va segnalato come errore di redazione."
+   },
+   {
+    "titolo": "Stato della gara e aggiudicatario",
+    "esito": "tenere",
+    "motivo": "La comunicazione di aggiudicazione definitiva a Laghetto Conglomerati (determina CQ/1656/2026) mostra che la gara è chiusa. Inoltre il verbale propone l'aggiudicazione a RXP, che ha ribasso 44,903, mentre l'aggiudicazione definitiva va a Laghetto, seconda in graduatoria: non è chiaro il motivo del cambio."
+   },
+   {
+    "titolo": "Dati di calcolo della soglia di anomalia",
+    "esito": "scartare",
+    "motivo": "Il verbale riporta anche la soglia individuata (45,027), quindi la premessa è errata. La verifica del calcolo non è utile per l'offerta."
+   },
+   {
+    "titolo": "Quadro finanziario del mutuo",
+    "esito": "scartare",
+    "motivo": "Riguarda il finanziamento dell'ente, non l'offerta. Una delle citazioni non è stata ritrovata."
+   },
+   {
+    "titolo": "Maggiorazione per soggezione di traffico",
+    "esito": "tenere",
+    "motivo": "Il computo applica il 17% per soggezione di traffico, mentre la relazione prevede il 19% per lavori notturni o festivi, che è una maggiorazione diversa. Sono due voci distinte, ma va verificato che non siano cumulate."
+   },
+   {
+    "titolo": "Contratto collettivo applicabile",
+    "esito": "scartare",
+    "motivo": "Il CCNL Edilizia F015 è quello dell'industria edile richiamato nel capitolato. Non c'è contrasto."
+   },
+   {
+    "titolo": "Costo del conferimento rifiuti",
+    "esito": "tenere",
+    "motivo": "I costi di conferimento risultano come voci nel computo, quindi sono inclusi nell'importo. Va verificata la corretta valorizzazione, perché la manodopera su alcune voci è 0."
+   },
+   {
+    "titolo": "Fresatura sotto i 3.000 mq",
+    "esito": "tenere",
+    "motivo": "La relazione esclude l'applicazione della voce tariffaria per fresature sotto i 3.000 mq, ma il computo prevede categorie sotto tale soglia (M:004). Va chiarito quale prezzo si applica."
+   },
+   {
+    "titolo": "Anticipazione",
+    "esito": "scartare",
+    "motivo": "Il capitolato la prevede solo ove consentita dalla legge, con garanzia fideiussoria; è una clausola standard."
+   },
+   {
+    "titolo": "Responsabile e committente",
+    "esito": "scartare",
+    "motivo": "L'Ing. Caporossi è il dirigente della Direzione Tecnica che firma i contratti, e il RUP gestisce la procedura. Non c'è contrasto."
+   },
+   {
+    "titolo": "Sopralluogo",
+    "esito": "tenere",
+    "motivo": "Il sopralluogo è obbligatorio a pena di esclusione nel capitolato, ma nella lettera di invito non compare. Va chiarito, anche se la gara è chiusa."
+   }
+  ],
+  "segnalazioni": [
+   "La scadenza delle offerte (04/03/2026) è passata e la gara risulta aggiudicata definitivamente a Laghetto Conglomerati S.R.L. con determina CQ/1656/2026: la scheda non può proporre una partecipazione.",
+   "Il verbale propone l'aggiudicazione a RXP S.R.L. (ribasso 44,903), ma l'aggiudicazione definitiva è a Laghetto Conglomerati, seconda in graduatoria.",
+   "Le soglie di anomalia riportate non sono verificabili con certezza: con 7 offerte in graduatoria la somma 187.613 non quadra con i valori elencati.",
+   "Nel capitolato 'Art. 016' e 'Art. 017' risultano incoerenti con il testo: l'art. 16 è la garanzia definitiva, mentre la garanzia di partecipazione compare solo nell'indice.",
+   "Refusi nel capitolato: '€ €' doppio nell'art. 002 e '1 0 %' nella detrazione contributiva."
+  ]
+ }
+}

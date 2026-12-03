@@ -1,0 +1,826 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 920.992,18 importo complessivo a base d'appalto (bando e disciplinare). Il doc. spese legali riporta 4.564,94 €, riferito a un'altra procedura (vedi contraddizioni). Nessuna rettifica da portale.",
+    "citazioni": [
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "1) € 920.992,18 importo complessivo a base d’appalto, di cui"},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "€ 920.992,18 quale importo complessivo a base d’appalto, di cui:"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 896.807,28 importo dei lavori a misura soggetto a ribasso (bando e disciplinare). Il capitolato indica 920.992,18 come lavori a misura: contraddizione da verificare.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "€ 896.807,28 quale importo dei lavori a misura, soggetto a ribasso"},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "1.a) € 896.807,28 importo lavori a misura, soggetto a ribasso"}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 272.434,91 costi della manodopera, incidenza 29,581% (disciplinare e quadro incidenza). Il capitolato lascia vuoto l'importo. I costi vanno giustificati nello slot dedicato del portale.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "(di cui € 272.434,91 per costi della manodopera)"},
+      {"doc": "01.0_Relazione_tecnico_illustrativa_e_QE.pdf", "testo": "incidenza manodopera (29,581%) € 272 434,91"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 24.184,90 oneri di sicurezza non soggetti a ribasso (bando, disciplinare, computo). Lo schema di contratto riporta anche 103.316,76 per la sicurezza: contraddizione. Doc. spese legali: nessun oneri interferenziali.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "€ 24.184,90 Oneri di sicurezza non soggetti a ribasso"},
+      {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "di cui Euro 24.184,90 relativi ai costi per la sicurezza, come risultanti dall'apposito piano annesso al progetto esecutivo e non soggetti a ribasso"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Lavori a misura con offerta a unico ribasso (capitolato; corpo €0,00). Lo schema di contratto non seleziona la forma (lasciata aperta). Quantità determinate a misura, a peso, a corpo secondo elenco prezzi.",
+    "citazioni": [
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "MISURA con offerta a unico ribasso."},
+      {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "Il contratto è stipulato a ________________."}
+    ]
+  },
+  "durata": {
+    "valore": "450 giorni naturali e consecutivi dalla data del verbale di consegna lavori (disciplinare e cronoprogramma). Il capitolato e lo schema lasciano il termine in bianco. Inizio lavori: 30 giorni (contraddizione).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "La durata dell’appalto è di giorni 450 (quattrocentocinquanta) naturali e consecutivi, decorrenti dalla data del verbale di consegna dei lavori."},
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "entro il termine di giorni ____ decorrenti dalla data del verbale di consegna"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Non previsto nei documenti letti. Il capitolato esclude dal termine dilatorio di stipula gli appalti basati su un accordo quadro.",
+    "citazioni": [
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "2. di appalti basati su un accordo quadro;"}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "Categoria prevalente OS12-B, classifica III, 100% (importo 920.992,18). Qualificazione nella prevalente obbligatoria per partecipare. Con SOA inferiore alla III è richiesta la patente a crediti.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Il concorrente deve possedere l’attestazione SOA nelle categorie OS12-B – III."},
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "OS12-B 920.992,18 settecentonovemilaottocentonovantadue/74 100"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso previa autorizzazione nel limite del 50% dell'importo della categoria OS12-B; indicazione obbligatoria in offerta, altrimenti vietato. La prevalente non può essere affidata a terzi. Dichiarazione SMP obbligatoria, pena esclusione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "entro il limite del 50% dell’importo previsto per la medesima categoria."},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "in mancanza di tali indicazioni il subappalto è vietato."}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa sulla base del miglior rapporto qualità/prezzo, art. 108 del Codice (bando e disciplinare). Il doc. spese legali indica prezzo più basso: contraddizione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo, ai sensi dell’art. 108 del Codice."},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "da aggiudicare sulla base del criterio dell’offerta economicamente più vantaggiosa"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Offerta tecnica max 90 punti (qualità materiali max 70; modalità max 20); offerta economica max 10; totale 100. Nessuna riparametrazione. Formula economica descritta in due modi diversi: contraddizione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Offerta tecnica 90 Offerta economica 10 TOTALE 100"},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Non è prevista la riparametrazione dei punteggi assegnati."}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Esclusione se il punteggio tecnico (criteri A e B) è inferiore a 50 punti, con offerta economica non aperta. Verifica di anomalia: termine per le spiegazioni non inferiore a 15 giorni.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "i concorrenti il cui punteggio tecnico attribuito dalla Commissione in relazione ai criteri A e B siano inferiori a 50 punti."},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "A tal fine, assegna un termine non inferiore a quindici giorni dal ricevimento della richiesta."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "OBBLIGATORIO secondo disciplinare, eseguito in proprio, con dichiarazione sostitutiva di presa visione; mancata effettuazione causa di esclusione. Il doc. spese legali lo esclude (contraddizione).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Sopralluogo: il sopralluogo delle aree oggetto di intervento è obbligatorio"},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "il concorrente deve eseguire il sopralluogo in proprio e rilasciare apposita dichiarazione sostitutiva di presa visione dello stato dei luoghi"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "12/12/2026 ore 12:00, termine perentorio (bando e disciplinare). Presentazione esclusivamente sulla piattaforma https://comunepratella.tuttogare.it. Rischio di recapito a carico del mittente.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Il termine ultimo per la presentazione dell’offerta è fissato per il giorno 12/12/2026 ore 12:00."},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "entro il termine perentorio del 12/12/2026 – ore 12:00."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "04/12/2026 (disciplinare). Il bando non riporta data. Chiarimenti solo in forma scritta sulla piattaforma; quesiti per altri canali non accettati. Il doc. spese legali ha il campo vuoto.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "entro e non oltre il termine del 04/12/2026."},
+      {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "La richiesta di chiarimenti potrà essere effettuata entro e non oltre ."}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 2% dell'importo a base di gara, efficacia almeno 180 giorni; riduzioni 30%/50%/10%. Definitiva calcolata sull'importo contrattuale (capitolato 10%). Polizze CAR e RC, RC professionale. Doc. spese legali: nessuna garanzia.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Garanzia provvisoria (art. 106 del Decreto Legislativo n. 36/2023) pari al 2% dell’importo posto a base di gara"},
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "ed è pari al 10% dell'importo contrattuale"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Capitolato: anticipazione 20% con fideiussione, acconti dopo 150.000 € netti, pagamento acconti entro 30 giorni dal SAL, ritenuta 0,50%, saldo entro 30 giorni dal collaudo. Schema: percentuali non compilate.",
+    "citazioni": [
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "viene calcolato l'importo dell'anticipazione del prezzo pari al 20%"},
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "i pagamenti relativi agli acconti del corrispettivo sono effettuati nel termine di 30 giorni decorrenti dall'adozione di ogni SAL"}
+    ]
+  },
+  "penali": {
+    "valore": "Capitolato: penale giornaliera 0,3‰ dell'importo netto contrattuale, tetto complessivo 10%, detratte sulla rata di saldo. Schema: importo giornaliero non compilato. Disciplinare: penali di legge, importo non indicato.",
+    "citazioni": [
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "viene applicata una penale giornaliera di 0,3‰ dell'importo netto contrattuale."},
+      {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "non possono comunque superare, complessivamente, il 10% di detto ammontare netto contrattuale."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 90,00, a pena di esclusione, con ricevuta da allegare. Imposta di bollo € 16,00 sulla domanda (F23 codice tributo 456); mancato assolvimento non pregiudica la partecipazione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "per un importo pari ad € 90,00 (euro novanta)"},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato mediante UNA delle seguenti modalità"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Requisiti di ordine generale, economico-finanziari e tecnico-professionali; ammessi operatori art. 65 D.Lgs. 36/2023. Avvalimento non consentito per requisiti generali e idoneità professionale. CAM, CCNL, non partecipazione in forme diverse, patente a crediti.",
+    "citazioni": [
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "i concorrenti devono essere in possesso dei requisiti di carattere generale, economico-"},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Non è consentito l’avvalimento dei requisiti generali e dei requisiti di idoneità professionale."}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo sulla piattaforma https://comunepratella.tuttogare.it (pulsante Partecipa), con firma digitale; accesso con SPID/CIE/CNS; domanda in bollo (Allegato A). Nessun recapito fisico ammesso.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "L’accesso è consentito dall’indirizzo internet https://comunepratella.tuttogare.it"},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Non è ammesso il recapito di alcun atto o documento all’indirizzo fisico della Stazione Appaltante."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Interventi di mitigazione del rischio frana e idrogeologico, Pietravairano (CE), CUP F34H17000900009, ReNDiS 15IR918/G1. Oggetto principale: stabilizzazione/barriera paramassi a Monte Caievola; interventi su strada Fortito.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Descrizione dell’intervento: “INTERVENTI DI MITIGAZIONE DEL RISCHIO FRANA E RISCHIO IDROGEOLOGICO” - CORD."},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "INTERVENTI DI MITIGAZIONE DEL RISCHIO FRANA E RISCHIO IDROGEOLOGICO -"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Rete di stabilizzazione 5.944 mq (computo; altri documenti indicano 10.800 mq); ancoraggi 625; disgaggio 250 mq; barriera paramassi 150 mq; elitrasporto 14,86 t; trasporto materiali 150 mc.",
+    "citazioni": [
+      {"doc": "02.1_Computo_metrico_estimativo.PDF", "testo": "SOMMANO mq 5´944,00 80,00 475´520,00"},
+      {"doc": "02.1_Computo_metrico_estimativo.PDF", "testo": "15,00 10,00 150,00"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Finanziamento Decreto MASE n. 427 del 19/12/2023; progetto esecutivo approvato con DGC n. 23 del 28/04/2026. Area R4/A4 PSAI con parere di compatibilità idrogeologica; pareri ambientali e possibile conferenza dei servizi.",
+    "citazioni": [
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "finanziata con Decreto MASE n. 427 del 19/12/2023"},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Deliberazione della Giunta Comunale n. 23 del 28/04/2026"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Versante a rischio frana molto elevato R4/A4 (PSAI); caduta massi e blocchi crollati alla base; vegetazione di alto fusto; linee aeree; accesso da strada del Calvario; abitazioni e viabilità; lavori in quota con elicottero.",
+    "citazioni": [
+      {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "con possibili crolli di blocchi e massi."},
+      {"doc": "15.1_Piano_di_Sicurezza.pdf", "testo": "Gli interventi dovranno essere correlati alla presenza nelle vicinanze di linee aerre e valutarne pianificazione e programmazione."}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Pietravairano (CE), Codice AUSA 0000239683; RUP indicato come geom. Luigi Alfano nel bando e disciplinare. Il doc. spese legali indica Comune di Pratella (contraddizione).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "COMUNE DI PIETRAVAIRANO (CE)"},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Responsabile Unico del Progetto: geom."}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Competente il TAR Campania, sede di Napoli (disciplinare; bando indica TAR Campania). Il doc. spese legali lascia la sede non compilata. Il capitolato richiama artt. 213 e 214 del Codice (testo spezzato).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "è competente il Tribunale Amministrativo Regionale, sede di Napoli."},
+      {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "TRIBUNALE AMMINISTRATIVO REGIONALE DELLA CAMPANIA"}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Procedura aperta telematica OEPV, determina n. 70 del 30/07/2026, CUP F34H17000900009. Avvalimento ammesso (sostituzione ausiliario entro 10 giorni). RTI con mandataria maggioritaria. Patente a crediti, CAM, protocollo di legalità, computo migliorie non estimativo: pena esclusione.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Procedura: indetta con Determinazione del Responsabile Area Tecnica n."},
+      {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "la mandataria in ogni caso deve possedere i requisiti ed eseguire le prestazioni in misura maggioritaria inerenti alla lavorazione"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo a base d'appalto (procedure diverse nello stesso fascicolo)",
+      "dettaglio": "Il doc. spese legali indica 4.564,94 € più IVA; il bando e il disciplinare indicano 920.992,18 €. Verificare se il doc. spese legali è allegato per errore.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "pari a 4.564,94 più I.V.A. di legge e cassa previdenziale (se prevista ) escluse"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "€ 920.992,18 quale importo complessivo a base d’appalto, di cui:"}
+      ]
+    },
+    {
+      "titolo": "Importo del servizio nello stesso documento spese legali",
+      "dettaglio": "Nel testo l'importo è 4.564,94 €, nella tabella compare 5503.22.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "pari a 4.564,94 più I.V.A. di legge e cassa previdenziale (se prevista ) escluse"},
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "1 COMUNE DI PRATELLA/OPEN FIBER INNANZI CdS NRG 4304/2025 5503.22 0.00 0.00"}
+      ]
+    },
+    {
+      "titolo": "Importo dei lavori a misura",
+      "dettaglio": "Il capitolato indica 920.992,18 come lavori a misura totali; il bando indica 896.807,28 come importo soggetto a ribasso.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "b) Per lavori a MISURA Euro 920.992,18"},
+        {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "1.a) € 896.807,28 importo lavori a misura, soggetto a ribasso"}
+      ]
+    },
+    {
+      "titolo": "Criterio di aggiudicazione",
+      "dettaglio": "Il doc. spese legali indica prezzo più basso; bando e disciplinare indicano OEPV.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "L'aggiudicazione sarà eﬀettuata mediante il criterio del prezzo più basso"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Criterio di affidamento: Criterio dell’offerta economicamente più vantaggiosa."}
+      ]
+    },
+    {
+      "titolo": "Obbligo di sopralluogo",
+      "dettaglio": "Il doc. spese legali esclude il sopralluogo; il disciplinare lo rende obbligatorio.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "Per la procedura in oggetto non è prevista l’effettuazione del sopralluogo nell’area dove dovranno essere effettuati i lavori."},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Sopralluogo: il sopralluogo delle aree oggetto di intervento è obbligatorio"}
+      ]
+    },
+    {
+      "titolo": "Stazione appaltante / committente",
+      "dettaglio": "Il doc. spese legali indica Comune di Pratella; bando, disciplinare e altri atti indicano Comune di Pietravairano.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "Comune di Pratella"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "COMUNE DI PIETRAVAIRANO (CE)"}
+      ]
+    },
+    {
+      "titolo": "Formula del prezzo offerta economica",
+      "dettaglio": "Un punto descrive formula lineare (ribasso x 10 / maggiore ribasso); un altro descrive interpolazione (Ra/Rmax)^α con α=0,2.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "ribasso d’asta del concorrente i-esimo x 10 : maggiore ribasso d’asta offerto"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Formula con interpolazione lineare (Ra/Rmax)α Α =0,2"}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria",
+      "dettaglio": "Il doc. spese legali non richiede garanzia provvisoria; il disciplinare richiede il 2%.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "non è richiesta la presentazione di una garanzia provvisoria"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Garanzia provvisoria (art. 106 del Decreto Legislativo n. 36/2023) pari al 2% dell’importo posto a base di gara"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva",
+      "dettaglio": "Il doc. spese legali esclude la garanzia definitiva; il disciplinare la richiede da calcolare sull'importo contrattuale.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "non è richiesta ai ﬁni della presente procedura la presentazione di una garanzia definitiva."},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "l’aggiudicatario presenta la garanzia definitiva da calcolare sull’importo contrattuale"}
+      ]
+    },
+    {
+      "titolo": "Validità dell'offerta",
+      "dettaglio": "Il doc. spese legali fissa irrevocabilità fino al 30° giorno dal termine; il bando fissa 180 giorni dalla scadenza.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "L’offerta presentata è irrevocabile ed impegnativa sino al 30° giorno successivo al termine ultimo per la presentazione della stessa"},
+        {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "180 (centottanta) giorni dalla scadenza fissata per la ricezione delle offerte."}
+      ]
+    },
+    {
+      "titolo": "Ammissibilità dell'avvalimento",
+      "dettaglio": "Il doc. spese legali esclude l'avvalimento (art. 104); il disciplinare lo ammette con ausiliario da sostituire entro 10 giorni.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "Per le lavorazioni/prestazioni previste, non è ammesso l’avvalimento ai sensi dell’Art. 104 del Codice dei contratti."},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "L’operatore economico può indicare un altro ausiliario nel termine di dieci giorni, pena l’esclusione dalla gara."}
+      ]
+    },
+    {
+      "titolo": "Responsabile Unico del Progetto (RUP)",
+      "dettaglio": "Il bando/disciplinare indica Luigi Alfano; il PSC indica Felice Zippo; la tavola di individuazione/stralcio indica Adriano Del Sesto come responsabile del procedimento.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Responsabile Unico del Progetto: geom. Luigi Alfano, nominato con Deliberazione della Giunta Comunale"},
+        {"doc": "15.1_Piano_di_Sicurezza.pdf", "testo": "Nome e Cognome: Felice Zippo"},
+        {"doc": "10.1_Intervento_1_Stralcio_planimetrico_di_progetto.pdf", "testo": "Responsabile del procedimento: Adriano DEL SESTO"}
+      ]
+    },
+    {
+      "titolo": "Dominio della piattaforma e PEC rispetto alla stazione appaltante",
+      "dettaglio": "La piattaforma e la PEC del disciplinare sono sul dominio Comune di Pratella; la stazione appaltante è Pietravairano, con PEC pietravairano nella domanda e prima seduta presso il Comune di Pietravairano.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "L’accesso è consentito dall’indirizzo internet https://comunepratella.tuttogare.it"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "La prima seduta telematica di gara avrà luogo presso il Comune di Pietravairano in via telematica"}
+      ]
+    },
+    {
+      "titolo": "Termine di consegna dei lavori",
+      "dettaglio": "Il capitolato fa decorrere 45 giorni dalla registrazione alla Corte dei conti; lo schema fa decorrere 45 giorni dalla stipula.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "non oltre 45 giorni dalla data di registrazione alla Corte dei conti del decreto di approvazione del contratto"},
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "La consegna dei lavori all'esecutore verrà effettuata non oltre quarantacinque giorni dalla data di stipula del contratto."}
+      ]
+    },
+    {
+      "titolo": "Decorrenza del termine di inizio lavori",
+      "dettaglio": "Lo schema fissa l'inizio entro 30 giorni dal verbale di consegna in un punto e entro 30 giorni dalla stipula in un altro.",
+      "citazioni": [
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "dovrà comunque dare inizio ai lavori entro il termine improrogabile di giorni 30 dalla data del verbale di consegna"},
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "I lavori devono avere inizio entro 30 giorni dalla stipula del presente contratto."}
+      ]
+    },
+    {
+      "titolo": "Importo costi per la sicurezza nello schema di contratto",
+      "dettaglio": "Lo stesso schema riporta 103.316,76 € e 24.184,90 € come costi per la sicurezza.",
+      "citazioni": [
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "compresi i costi per la sicurezza di Euro 103.316,76, oltre IVA, per complessivi"},
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "compresi i costi per la sicurezza pari ad Euro 24.184,90, oltre IVA"}
+      ]
+    },
+    {
+      "titolo": "Codice ReNDiS dell'intervento",
+      "dettaglio": "Il bando indica 15IR918/G1; la relazione tecnica indica 15IR918/41.",
+      "citazioni": [
+        {"doc": "bando.di.gara.cig.bdc3c43862.signed.pdf", "testo": "ReNDiS 15IR918/G1 - CIG BDC3C43862"},
+        {"doc": "01.0_Relazione_tecnico_illustrativa_e_QE.pdf", "testo": "Il presente intervento ha codice ReNDIs 15IR918/41."}
+      ]
+    },
+    {
+      "titolo": "Data del DPCM del fondo progettazione",
+      "dettaglio": "La relazione tecnica cita due date diverse per lo stesso finanziamento: 27.07.2016 e 14.07.2016.",
+      "citazioni": [
+        {"doc": "01.0_Relazione_tecnico_illustrativa_e_QE.pdf", "testo": "FINANZIAMENTO DPCM 27.07.2016 (FONDO PROGETTAZIONE) € 156 177,00"},
+        {"doc": "01.0_Relazione_tecnico_illustrativa_e_QE.pdf", "testo": "Spese tecniche già effettuate con finanziamento di cui al DPCM 14.07.2016 - Fondo"}
+      ]
+    },
+    {
+      "titolo": "Totale lavori nel cronoprogramma",
+      "dettaglio": "Il cronoprogramma riporta 1.050.000 come totale, diverso dalla somma degli importi annui (790.150,16 + 130.842,03) e dalle voci.",
+      "citazioni": [
+        {"doc": "03.3_Cronoprogramma_lavori.pdf", "testo": "1 050 000"},
+        {"doc": "03.3_Cronoprogramma_lavori.pdf", "testo": "- anno 2 - Importo euro 130´842,03;"}
+      ]
+    },
+    {
+      "titolo": "Progettista della sicurezza / progettazione",
+      "dettaglio": "Il PSC indica Giuseppe Mongillo; la tavola di individuazione indica Luigi Alfano.",
+      "citazioni": [
+        {"doc": "15.1_Piano_di_Sicurezza.pdf", "testo": "Giuseppe Mongillo"},
+        {"doc": "05.1_Individuazione_catastale_degli_interventi.pdf", "testo": "Luigi ALFANO"}
+      ]
+    },
+    {
+      "titolo": "Rischio rumore cordoli e zanelle",
+      "dettaglio": "Il PSC classifica il rischio rumore basso (P1xE1); l'analisi dei rischi riporta E3xP3 = 9 nella stessa sezione: possibile errore da verificare.",
+      "citazioni": [
+        {"doc": "15.1_Piano_di_Sicurezza.pdf", "testo": "Rumore M.M.C. (sollevamento e trasporto) [P1 x E1]= BASSO [P1 x E1]= BASSO"},
+        {"doc": "15.2_Analisi_dei_rischi.pdf", "testo": "RM E3 * P3 = 9"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza dell'intervento 1",
+      "dettaglio": "Lo stralcio indica 192,00 m; le sezioni trasversali indicano lunghezze di rete per sezione che sommano a valori diversi.",
+      "citazioni": [
+        {"doc": "10.1_Intervento_1_Stralcio_planimetrico_di_progetto.pdf", "testo": "Ltot =192.00 m"},
+        {"doc": "10.2_Intervento_1_Sezioni_trasversali_di_progetto.pdf", "testo": "Lunghezza rete 70m"}
+      ]
+    },
+    {
+      "titolo": "Volume di materiale da scavo",
+      "dettaglio": "La relazione terre indica 600 mc di produzione complessiva e 890 mc di materiale scavato con macchine.",
+      "citazioni": [
+        {"doc": "12.1_Relazione_rocce_e_terre.pdf", "testo": "La realizzazione delle opere oggetto del Piano di Utilizzo determina la produzione complessiva di circa 600 mc."},
+        {"doc": "12.1_Relazione_rocce_e_terre.pdf", "testo": "di circa 890 mc verranno scavati con idonee macchine."}
+      ]
+    },
+    {
+      "titolo": "Superficie della rete di stabilizzazione",
+      "dettaglio": "Computo 5.944 mq; stralcio 10.800 mq; relazione geologica circa 6.000 mq.",
+      "citazioni": [
+        {"doc": "02.1_Computo_metrico_estimativo.PDF", "testo": "SOMMANO mq 5´944,00 80,00 475´520,00"},
+        {"doc": "10.1_Intervento_1_Stralcio_planimetrico_di_progetto.pdf", "testo": "Atot=10800 mq"},
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "La superficie complessiva che può essere individuata è pari a circa seimila metri quadrati"}
+      ]
+    },
+    {
+      "titolo": "Unità di misura degli ancoraggi",
+      "dettaglio": "Il capitolato computa gli ancoraggi a numero; computo ed elenco prezzi a mq (cad. nell'analisi FT.02).",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "computato e compensato a numero di ancoraggi lunghi tre metri realizzati"},
+        {"doc": "02.1_Computo_metrico_estimativo.PDF", "testo": "SOMMANO mq 625,00 530,00 331´250,00"}
+      ]
+    },
+    {
+      "titolo": "Deformazione longitudinale massima della rete",
+      "dettaglio": "Capitolato 7,0%; elenco prezzi 6,0%; relazione di calcolo 6,5%.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "deformazioni longitudinali non superiori al 7.0%"},
+        {"doc": "02.3_Elenco_prezzi_unitari.PDF", "testo": "con deformazioni massime in senso longitudinale non superiori a 6.0%"}
+      ]
+    },
+    {
+      "titolo": "Profondità degli ancoraggi",
+      "dettaglio": "Capitolato 4 m dalla superficie; elenco prezzi e analisi FT.02 5 m; relazione di calcolo 4,958 arrotondata a 5,0 m.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "profondi 4m dalla superficie"},
+        {"doc": "02.3_Elenco_prezzi_unitari.PDF", "testo": "Fornitura e posa in opera di ancoraggi profondi 5m in foro DN60"}
+      ]
+    },
+    {
+      "titolo": "Diametro del foro di ancoraggio",
+      "dettaglio": "Capitolato 100 mm; elenco prezzi DN60; relazione di calcolo indica foro 60 mm nella tabella.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "sarà di diametro 100mm"},
+        {"doc": "02.3_Elenco_prezzi_unitari.PDF", "testo": "Ancoraggi in foro DN60 realizzati con barre Gewi DN25mm"}
+      ]
+    },
+    {
+      "titolo": "Barre di ancoraggio",
+      "dettaglio": "Capitolato DN25 mm ad aderenza migliorata; elenco prezzi e analisi Dywidag DN26,5 mm.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "ad aderenza migliorata DN25mm"},
+        {"doc": "02.2_Analisi_dei_Prezzi.pdf", "testo": "Fornitura e posa in opera di ancoraggi profondi 5m in foro DN60 realizzati con barre Dywidag DN26,5mm"}
+      ]
+    },
+    {
+      "titolo": "Resistenza al punzonamento della rete",
+      "dettaglio": "Il capitolato richiede minimo 180 kN; il calcolo usa una resistenza massima misurata di 60 kN.",
+      "citazioni": [
+        {"doc": "10.4_Intervento_1_Relazione_dimensionamento_rete.pdf", "testo": "il carico di punzonamento minimo alla rottura deve essere non inferiore a 180 kN."},
+        {"doc": "10.4_Intervento_1_Relazione_dimensionamento_rete.pdf", "testo": "essendo la resistenza massima offerta dalle rete al punzonamento, misurata in laboratorio e pari a 60KN."}
+      ]
+    },
+    {
+      "titolo": "Interasse degli ancoraggi della rete",
+      "dettaglio": "Un elaborato indica 2,4 m / 2,6 m; un altro 2,85 x 2,85 m nei tratti a pendenza inferiore.",
+      "citazioni": [
+        {"doc": "10.3_Intervento_1_Particolari_costruttivi.pdf", "testo": "Interasse ancoraggi 2,4m / 2,6m"},
+        {"doc": "15.5_Layout_di_cantiere_Organizzazione_generale.pdf", "testo": "2,85x2,85 nei tratti a pendenza inferiore."}
+      ]
+    },
+    {
+      "titolo": "Tipo di filo della rete",
+      "dettaglio": "Un elaborato indica acciaio armonico, un altro acciaio carbonioso.",
+      "citazioni": [
+        {"doc": "10.3_Intervento_1_Particolari_costruttivi.pdf", "testo": "Rotoli di rete in filo d'acciaio armonico"},
+        {"doc": "10.3_Intervento_1_Particolari_costruttivi.pdf", "testo": "Rete a maglia romboidale realizzata con filo in acciaio carbonioso"}
+      ]
+    },
+    {
+      "titolo": "Categoria OS12 nei documenti di collaudo",
+      "dettaglio": "La tabella requisiti indica OS12-B; l'elenco documenti di collaudo cita OS 12-A.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "OS12-B Riguarda la fornitura, la posa in opera e la manutenzione o"},
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "limitatamente ai lavori relativi alla categoria OS 12-A;"}
+      ]
+    },
+    {
+      "titolo": "Intervento 1: sostituzione barriera o stabilizzazione",
+      "dettaglio": "Un documento descrive la sostituzione della barriera paramassi; un altro sceglie la stabilizzazione dell'ammasso al posto della barriera, con barriera esistente riutilizzabile.",
+      "citazioni": [
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "si tratta in effetti di un intervento di sostituzione della attuale barriera paramassi."},
+        {"doc": "10.4_Intervento_1_Relazione_dimensionamento_rete.pdf", "testo": "optare per una soluzione di stabilizzazione dell’intero ammasso mediante tecniche di chiodature e reti in acciaio armonico."}
+      ]
+    },
+    {
+      "titolo": "Spessore della barriera paramassi nella simulazione",
+      "dettaglio": "Una relazione di calcolo usa spessore 50 cm; un'altra 20 cm (stessa tipologia BARRIERA P, 1000 cm, 80°).",
+      "citazioni": [
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "BARRIERA P 1000,0 50,0 80,0 1000,0"},
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Tipologie definite n°1 Descr. H (cm) Spessore (cm) Inclinazione (°) E (KJ) BARRIERA P 1000,0 20,0 80,0 1000,0"}
+      ]
+    },
+    {
+      "titolo": "Velocità massima dei blocchi (CRSP, seconda elaborazione)",
+      "dettaglio": "Nella stessa relazione Georock compaiono 20,015 m/s e 33,126 m/s come velocità massime; non è indicato se si riferiscono a profili diversi.",
+      "citazioni": [
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Velocità massima 20,015 m/s"},
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Velocità massima 33,126 m/s"}
+      ]
+    },
+    {
+      "titolo": "Densità del blocco di progetto",
+      "dettaglio": "Le simulazioni usano densità 2200, 2100 e 2300 kg/m³ per il blocco di 1 m di diametro, a seconda delle sezioni.",
+      "citazioni": [
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Densità 2200,0 Kg/m³"},
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Densità 2100,0 Kg/m³"}
+      ]
+    },
+    {
+      "titolo": "Esito della verifica di stabilità del versante",
+      "dettaglio": "La verifica 16.2.06 riporta Fs minimo 0,73 (inferiore a 1,00); l'integrazione dichiara Fs sempre superiore a 1,00.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "Fs minimo individuato 0.73"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "il coefficiente di stabilità a fattore minimo è sempre più alto di 1,00 per tutte le tre sezioni significative"}
+      ]
+    },
+    {
+      "titolo": "Sezione UNO: fattori di sicurezza",
+      "dettaglio": "Nella stessa verifica la sezione UNO ha Fs 0,75 nella prima serie e 1,28 nella seconda.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "SEZIONE UNO 0,75 0,73 0,72 0,75"},
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "SEZIONE UNO 1,28 1,25 1,23 1,27"}
+      ]
+    },
+    {
+      "titolo": "Sezione DUE: fattori di sicurezza",
+      "dettaglio": "Prima serie 0,71 Fellenius; seconda serie 0,90.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "SEZIONE DUE 0,71 0,68 0,67 0,70"},
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "SEZIONE DUE 0,90"}
+      ]
+    },
+    {
+      "titolo": "Sezione TRE: fattori di sicurezza",
+      "dettaglio": "Prima serie 0,98 Fellenius; seconda serie 0,78.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "SEZIONE TRE 0,98 0,95 0,94 0,97"},
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "SEZIONE TRE 0,78 0,80 0,75 0,82"}
+      ]
+    },
+    {
+      "titolo": "Fattori di sicurezza post-opera",
+      "dettaglio": "Il testo dichiara Fs sempre oltre il limite 1,1; la tabella indica Fs minimo 1,01 (Sez. UNO Fellenius 1,01; Sez. TRE Bishop 1,05; Sez. TRE Janbu 1,01).",
+      "citazioni": [
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "Con tale opera, è stata ricalcolata la stabilità che è sempre risultata positiva (con fattori di sicurezza oltre il limite della normativa)."},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "Fs minimo individuato 1.01"}
+      ]
+    },
+    {
+      "titolo": "Angolo di resistenza dello strato 2",
+      "dettaglio": "Verifica 27°; integrazione 25°.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "2 0.15 0.5 27 1900 1950 Alternanza limo sabbioso/limo"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "2 0,15 25 1950 2020 Alternanza limo sabbioso/limo"}
+      ]
+    },
+    {
+      "titolo": "Parametri dello strato 3",
+      "dettaglio": "Verifica coesione 0,20 e angolo 29°; integrazione coesione 0,18 e angolo 26°. Nell'integrazione il peso di volume dello strato 3 vale 1920 in una stratigrafia e 1950 nell'altra.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "3 0.20 1 29 1900 1950 Argilla limosa consistente"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "3 0,18 26 1950 2030 Argilla limosa consistente"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "3 0.18 26 1920 2030 Argilla limosa consistente"}
+      ]
+    },
+    {
+      "titolo": "Parametri dello strato 4",
+      "dettaglio": "Verifica coesione 0,25 e angolo 32°; integrazione coesione 0,18 e angolo 26°.",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "4 0.25 2.5 32 2000 2050 Argilla limosa molto consistente"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "4 0,18 26 1950 2030 Argilla limosa molto consistente"}
+      ]
+    },
+    {
+      "titolo": "Peso di volume dello strato 1",
+      "dettaglio": "Verifica 1800 kg/m³; integrazione 1850 kg/m³ (e 1900 in un'altra riga).",
+      "citazioni": [
+        {"doc": "16.2.06_Verifica_di_stabilità.pdf", "testo": "1 0.01 0.05 20 1800 1850 Riporto e terreno vegetale"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "1 0,00 20 1850 1900 Riporto e terreno vegetale"}
+      ]
+    },
+    {
+      "titolo": "Riduzione dei parametri geotecnici",
+      "dettaglio": "Nella stessa integrazione la riduzione dei parametri è impostata a No in un'analisi e a Si in un'altra.",
+      "citazioni": [
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "Riduzione parametri geotecnici terreno No"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "Riduzione parametri geotecnici terreno Si"}
+      ]
+    },
+    {
+      "titolo": "Tipo di opera nello studio geologico",
+      "dettaglio": "Lo studio cita una paratia paramassi; l'intervento descritto sono gabbioni rinverditi.",
+      "citazioni": [
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "il sottosuolo del sito in oggetto di realizzazione della paratia paramassi"},
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "Opere di protezione passiva (gabbioni rinverditi)"}
+      ]
+    },
+    {
+      "titolo": "Velocità di taglio nei primi metri (Vs)",
+      "dettaglio": "Lo studio dichiara Vs medio maggiore o pari a 360 m/s; la correlazione Ohta e Goto dà 124,16 m/s nello strato 0,00-3,00 m.",
+      "citazioni": [
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "la velocità media delle onde di taglio nei primi metri, partendo dalla profondità del piano campagna, quota della testa dell’opera di progetto, è risultata maggiore o pari a 360 m/sec"},
+        {"doc": "16.2.03_Prove_penetrometriche.pdf", "testo": "Strato (1) 1.58 0.00-3.00 1.58 Ohta e Goto (1978) 124.16"}
+      ]
+    },
+    {
+      "titolo": "Profondità della prova penetrometrica DPSH 4",
+      "dettaglio": "La tabella indica 13,80 m; il testo indica 14,00 m.",
+      "citazioni": [
+        {"doc": "16.2.03_Prove_penetrometriche.pdf", "testo": "MAX [m] 13.80"},
+        {"doc": "16.2.03_Prove_penetrometriche.pdf", "testo": "Profondità prova 14.00 mt"}
+      ]
+    },
+    {
+      "titolo": "Categoria di sottosuolo sismico",
+      "dettaglio": "Lo studio attribuisce sia categoria B (substrato affiorante) sia categoria A.",
+      "citazioni": [
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "Categoria sottosuolo tipo: B"},
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "al sottosuolo viene attribuita la categoria “A”."},
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "ricadente, quindi, nella categoria di suolo di tipo B (substrato sismico affiorante)."}
+      ]
+    },
+    {
+      "titolo": "Categoria topografica",
+      "dettaglio": "Lo studio su Monte Caievola indica T2; lo studio su Fortito indica T1 (da verificare se riferito alla stessa area).",
+      "citazioni": [
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "una categoria di amplificazione topografica di tipo T2 ossia assimilabile a zona con inclinazione media maggiore di 15°"},
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "può essere assegnare una categoria di amplificazione topografica di tipo T1 ossia assimilabile a zona con inclinazione media minore di 15°;"}
+      ]
+    },
+    {
+      "titolo": "Scavi e sbancamento per i gabbioni",
+      "dettaglio": "Lo studio dichiara assenza di scavi e rinterri e poi prevede sbancamento di 3 m di altezza e 2 m di larghezza.",
+      "citazioni": [
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "senza realizzare modifiche morfologiche e/o topografiche locali senza necessità di realizzare scavi o rinterri"},
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "previo sbancamento mediante scavo a sezione obbligata avente altezza pari a tre metri e larghezza pari a due metri"}
+      ]
+    },
+    {
+      "titolo": "Classe di rischio della fascia R3",
+      "dettaglio": "La relazione definisce R3 sia come rischio elevato sia come rischio molto elevato.",
+      "citazioni": [
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "Aree a rischio idrogeologico elevato (R3/A3)"},
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "All'articolo 3 definisce le Aree a rischio molto elevato (R3)"}
+      ]
+    },
+    {
+      "titolo": "Quota massima della dorsale di Monte Caievola",
+      "dettaglio": "Lo studio indica circa 600 m s.l.m. in un punto e 588 m s.l.m. in un altro.",
+      "citazioni": [
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "altezza massima di circa 600 metri s.l.m. corrispondente al Monte Caievola"},
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "La dorsale carbonatica, si eleva fino a quota di 588 metri s.l.m. di monte Caievola"}
+      ]
+    },
+    {
+      "titolo": "Natura dell'opera: sostituzione o ampliamento",
+      "dettaglio": "Lo studio parla di posa senza modifiche morfologiche e poi di ampliamento in lunghezza dell'intervento esistente.",
+      "citazioni": [
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "senza realizzazione di modifiche morfologiche e topografiche locali"},
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "comporterà un ampliamento in lunghezza dell'intervento già presente"}
+      ]
+    },
+    {
+      "titolo": "Giudizio sulla stabilità del versante e del rilevato",
+      "dettaglio": "Il testo dichiara il versante in buone condizioni di stabilità, ma il rilevato stradale allo stato attuale non è sicuro.",
+      "citazioni": [
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "l’intero versante, è in BUONE condizioni di stabilità"},
+        {"doc": "16.2.15_Integrazione parere AdB_Pietravairano_Intervento_.pdf", "testo": "il rilevato stradale, allo stato attuale, non possiede caratteristiche geometriche tali da consentire una sicura percorribilità stradale"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva: riduzioni cumulabili",
+      "dettaglio": "Il capitolato ammette riduzione del 10% cumulabile con il 30% e il 50%; il disciplinare indica solo la riduzione del 30%.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "L'importo della garanzia e del suo eventuale rinnovo è ridotto del 10%, cumulabile con la riduzione del 30% e del 50%"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "L’importo della garanzia e del suo eventuale rinnovo è ridotto del 30 per cento per gli operatori economici"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Il documento 'disciplinare.studio.amica.2026.pdf' riguarda un preventivo per spese legali (Comune di Pratella, CPV 79000000-4), con CIG vuoto. Verificare se è allegato per errore alla gara CIG BDC3C43862.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "RICHIESTA PREVENTIVO OFFERTA PER SPESE LEGALI GIUDIZIO COMUNE DI PRATELLA/OPEN FIBER"},
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "Numero CIG CUP Oggetto Servizi soggetti"}
+      ]
+    },
+    {
+      "punto": "Nessuna rettifica da pagina gara sul portale: la pagina non è presente nei documenti letti. Valori con rettifiche non verificabili.",
+      "citazioni": []
+    },
+    {
+      "punto": "Data del sopralluogo e luoghi interessati non indicati: il modulo domanda ha campi vuoti e il testo del sopralluogo è un modello da completare.",
+      "citazioni": [
+        {"doc": "domanda.di.partecipazione.docx", "testo": "DICHIARA di aver preso visione dei luoghi come da certificato rilasciato da ……………. in data …………………;"},
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "Il sopralluogo su ______________ [indicare eventuali luoghi/aree/locali oggetto di sopralluogo interessati ai lavori in appalto] è obbligatorio."}
+      ]
+    },
+    {
+      "punto": "Scadenza quesiti: il disciplinare indica 04/12/2026, il bando non riporta alcuna data; la sezione chiarimenti può non avere termine.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "entro e non oltre il termine del 04/12/2026."},
+        {"doc": "domanda.di.partecipazione.docx", "testo": "L’attivazione della sezione Chiarimenti è ad esclusiva discrezione dell’Ente, il quale potrebbe non aver previsto alcun termine a riguardo."}
+      ]
+    },
+    {
+      "punto": "CIG non valorizzato nel capitolato e nel modulo F23 del bollo: da compilare prima della presentazione.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "il Codice identificativo della gara (CIG) relativo all’intervento è _____________"},
+        {"doc": "facsimile.f23.per.bollo.pdf", "testo": "CIG: .............................."}
+      ]
+    },
+    {
+      "punto": "Schema di contratto con campi non compilati: durata, anticipazione, percentuale di garanzia definitiva, importo penale giornaliera, valore contrattuale ai fini di registrazione.",
+      "citazioni": [
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "Il contraente dovrà dare ultimate tutte le opere appaltate entro il termine di giorni _____ naturali e consecutivi dalla data del verbale di consegna dei lavori."},
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "il valore del presente contratto è di Euro ________________, oltre IVA."}
+      ]
+    },
+    {
+      "punto": "Percentuale di anticipazione: il capitolato indica 20%, lo schema lascia la percentuale in bianco.",
+      "citazioni": [
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "dell’anticipazione del prezzo pari al ____ per cento da corrispondere all’appaltatore entro quindici giorni"},
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "viene calcolato l'importo dell'anticipazione del prezzo pari al 20%"}
+      ]
+    },
+    {
+      "punto": "Penale giornaliera: importo non compilato nello schema; il capitolato indica 0,3‰; tetto 10%.",
+      "citazioni": [
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "verrà applicata per ciascun giorno di ritardo una penale di Euro ____"},
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "viene applicata una penale giornaliera di 0,3‰ dell'importo netto contrattuale."}
+      ]
+    },
+    {
+      "punto": "Forma del contratto: il disciplinare indica forma pubblica amministrativa a cura dell'Ufficiale rogante; lo schema richiama una forma a pena di nullità con più alternative non selezionate.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Il contratto è stipulato in forma pubblica amministrativa a cura dell'Ufficiale rogante."},
+        {"doc": "03.2_Schema_di_Contratto.pdf", "testo": "Il presente contratto è stipulato, a pena di nullità:"}
+      ]
+    },
+    {
+      "punto": "Imposta di bollo sul contratto alla stipula (capitolato, 120 €) da confermare; il bollo di 16 € è quello della domanda.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "≥ 150.000 < 1.000.000 120"},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato mediante UNA delle seguenti modalità"}
+      ]
+    },
+    {
+      "punto": "Subappalto: il doc. spese legali ammette il subappalto senza percentuale; il disciplinare fissa il limite del 50%. Da confermare la quota per la procedura Pietravairano.",
+      "citazioni": [
+        {"doc": "disciplinare.studio.amica.2026.pdf", "testo": "Per la presente procedura è ammesso il subappalto nei limiti e alle condizioni di cui all’Art. 119 del Codice dei contratti."},
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "entro il limite del 50% dell’importo previsto per la medesima categoria."}
+      ]
+    },
+    {
+      "punto": "Patente a crediti: obbligatoria per aggiudicatario con SOA inferiore alla III; la categoria richiesta è in classifica III. Verificare se la dichiarazione è comunque richiesta con almeno 15 punti.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.cig.bdc3c43862.signed.pdf", "testo": "in possesso di attestazione di qualificazione SOA in classifica inferiore alla III, dovrà essere in regola con la normativa relativa alla c.d. patente a punti"},
+        {"doc": "dichiarazione.patente.a.crediti.docx", "testo": "con almeno 15 punti"}
+      ]
+    },
+    {
+      "punto": "Prezzario regionale: il capitolato riporta più ipotesi (casi 1, 2, 3) per il 2023 senza indicare quale applicare.",
+      "citazioni": [
+        {"doc": "03.1_Capitolato_speciale_d_appalto.pdf", "testo": "questa stazione appaltate contabilizza i lavori oggetto del presente appalto sulla base del prezzario regionale"}
+      ]
+    },
+    {
+      "punto": "Quantità di recinzioni: 60 mq nel quadro incidenza contro 1.080 nel computo della sicurezza; 150 mq contro 2.250. Unità di misura da verificare.",
+      "citazioni": [
+        {"doc": "02.4_Quadro_incidenza_manodopera.PDF", "testo": "SOMMANO mq 60,00 23,19 1´391,40 135,52 9,740"},
+        {"doc": "15.4_Stima_costi_sicurezza.PDF", "testo": "(par.ug.=18*60) 1´080,00 1´080,00"}
+      ]
+    },
+    {
+      "punto": "Classificazione PSAI diversa tra studi: R4/A4 per Monte Caievola, R3/A3 per via Fortito; verificare la classe per ciascun intervento.",
+      "citazioni": [
+        {"doc": "16.1.01_Studio_di_compatibilità_Idrogeologica.pdf", "testo": "in un’area perimetrata a rischio frana molto elevato “R4/A4”"},
+        {"doc": "16.2.01_Studio_di_compatibilità_idrogeologica.pdf", "testo": "insiste in un’area perimetrata a rischio frana molto elevato “R3/A3”."}
+      ]
+    },
+    {
+      "punto": "Ambito dell'appalto: intervento 2 non previsto nel primo stralcio; intervento 3 da considerare solo se le risorse bastano. Oggetto effettivo dell'offerta da confermare.",
+      "citazioni": [
+        {"doc": "01.0_Relazione_tecnico_illustrativa_e_QE.pdf", "testo": "Nell’intervento di primo stralcio non è previsto."},
+        {"doc": "01.0_Relazione_tecnico_illustrativa_e_QE.pdf", "testo": "di non considerare eventualmente l’intervento 3, nel caso in cui gli importi dovessero eccedere le disponibilità finanziarie assegnate."}
+      ]
+    },
+    {
+      "punto": "Date delle relazioni: relazione geologica febbraio 2020, integrazione agosto 2022, sezioni luglio 2021, revisione dicembre 2025. Verificare che la documentazione sia aggiornata.",
+      "citazioni": [
+        {"doc": "06.01_Relazione_Geologico_Tecnica.pdf", "testo": "Alvignano, febbraio 2020"},
+        {"doc": "10.2_Intervento_1_Sezioni_trasversali_di_progetto.pdf", "testo": "Luglio 2021"}
+      ]
+    },
+    {
+      "punto": "Il quadro di progetto cita un rilievo aerofotogrammetrico con CIG diverso (Z6A2A6E21B): non è la gara in oggetto; da escludere dalle offerte.",
+      "citazioni": [
+        {"doc": "08.3.1_Relazione_tecnico_illustrativa_(RE_01).pdf", "testo": "CIG Z6A2A6E21B"}
+      ]
+    },
+    {
+      "punto": "Massa del blocco di progetto diversa tra sezioni (1151,917 kg e 1099,557 kg): verificare il dato di riferimento per le simulazioni.",
+      "citazioni": [
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Massa 1151,917 Kg"},
+        {"doc": "06.03_Relazione_di_calcolo_Georock.pdf", "testo": "Massa 1099,557 Kg Peso 1099,557 Kgf Momento d'inerzia 109,956 Kgxm2"}
+      ]
+    },
+    {
+      "punto": "Durata del monitoraggio non definita: pianificata in accordo con la stazione appaltante.",
+      "citazioni": [
+        {"doc": "12.2_Relazione_piano_monitoraggio.pdf", "testo": "La durata è pianificata in accordo con la stazione appaltante."}
+      ]
+    },
+    {
+      "punto": "Relazione di calcolo dei tiranti: tiranti previsti 13 nell'ipotesi uno e 8 utilizzati nella verifica; scorrimento ipotesi uno (Fs 1,702) sotto il target 2,0. Chiarire il numero definitivo di tiranti.",
+      "citazioni": [
+        {"doc": "06.02_Relazione_di_calcolo_RockPlane.pdf", "testo": "Numero di tiranti da utilizzare 13"},
+        {"doc": "06.02_Relazione_di_calcolo_RockPlane.pdf", "testo": "Fs sicurezza scorrimento 1,702"}
+      ]
+    },
+    {
+      "punto": "Quadro del PSC: importo presunto dei lavori non compilato e cantiere indicato in piazza Guardino, mentre le opere sono sul versante di Monte Caievola. Da verificare.",
+      "citazioni": [
+        {"doc": "15.1_Piano_di_Sicurezza.pdf", "testo": "Importo presunto dei Lavori:"},
+        {"doc": "15.1_Piano_di_Sicurezza.pdf", "testo": "CANTIERE: piazza Guardino, 1, Pietravairano (CE)"}
+      ]
+    },
+    {
+      "punto": "Riferimenti normativi di procedura non uniformi: art. 36/2023 nella domanda, art. 47 DPR 445 nel modello titolare effettivo, art. 108 per il criterio.",
+      "citazioni": [
+        {"doc": "norme.tecniche.pad.2026.pdf", "testo": "Procedura aperta telematica, ai sensi dell’art. 36/2023, per l’affidamento di contratti pubblici di lavori di importo inferiore alle soglie europee"},
+        {"doc": "titolare.effettivo.docx", "testo": "Procedura aperta telematica, ai sensi dell’art. 47 del D.P.R. 445"}
+      ]
+    }
+  ]
+}
+```

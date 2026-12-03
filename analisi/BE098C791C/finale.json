@@ -1,0 +1,821 @@
+{
+ "cig": "BE098C791C",
+ "pubblicata": "2026-12-01",
+ "anac": {
+  "importo": 904750,
+  "scadenza": "2026-12-15"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 904.750,01 € = 904.750,01 € (bando/disciplinare); coincide con il valore ANAC (904.750,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Finale.pdf.p7m 904.750,03 €; CME - PR FESR Lazio Progetto Scuola Campo Coni Frosinone Rev Defi 904.750,03 €"
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo totale lavori (CSA): 904.750,04 € = 822.263,59 € + 82.486,45 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 15/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 15/12/2026 (martedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (6 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "904.750,01 € = 904.750,01 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 904.750,01 IVA esclusa, oneri sicurezza compresi, confermato dal disciplinare (la seconda citazione, dal doc su.40293, non è stata ritrovata). Componenti 822.263,56 + 82.486,45 = 904.750,01 coerenti col quadro economico. Gli altri totali (904.750,03/04, 884.604,36, 880.000) sono errori o basi diverse, non la base di gara."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 822.263,56 confermato dal quadro economico del CSA. La citazione del disciplinare non è stata ritrovata, ma il dato coincide con quelli confermati altrove. Ribasso percentuale unico sull'importo a ribasso."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 271.472,24 e art. 41 c.14 confermati nel disciplinare; l'allegato incidenza riporta 271.472,23 in un punto (differenza di 1 centesimo). L'incidenza 33% non è verificata dai contesti del disciplinare."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 82.486,45 non ribassabile confermato dal disciplinare. Il valore 62.340,80 del manuale di manutenzione è un'anomalia da non considerare."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Disciplinare e CSA: appalto a corpo, importo fisso e invariabile. Il Modello 1 dice invece 'appalto a misura' (vedi contraddizioni)."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "201 giorni naturali e consecutivi dal verbale di consegna, confermato da disciplinare e CSA (circa 29 settimane = 203 giorni, coerente)."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG1 prevalente classifica III; OS28 (81.874,27) e OG9 (33.427,61) scorporabili in classifica I, importi che sommano alla base di gara con sicurezza. Resta da chiarire se l'impresa con la sola OG1 possa eseguire direttamente le scorporabili (vedi da_chiarire)."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo (art. 50 c.4) con ribasso percentuale unico sull'importo a ribasso; esclusione automatica e inversione procedimentale confermate nei contesti del disciplinare."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "I contesti dicono solo che il sopralluogo 'deve essere espletato entro il termine di scadenza della gara' e che va allegata l'attestazione di avvenuto sopralluogo. Non c'è alcun passo che lo definisca facoltativo o non causa di esclusione: il dato va trattato come obbligatorio finché la SA non chiarisce."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Offerte entro le ore 10:00 del 15/12/2026, termine perentorio; apertura 15/12/2026 ore 10:30. Il termine è ancora aperto (oggi 3/12/2026). La data 13/11/2026 della seduta è già passata (vedi contraddizioni)."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti solo da piattaforma; risposta entro 3 giorni feriali e comunque entro 4 giorni prima della scadenza (cioè entro l'11/12/2026). Il termine di 5 giorni citato altrove riguarda le risposte dell'operatore ai chiarimenti sull'offerta, non i quesiti."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Provvisoria 2% = € 18.095,00 (coerente con 904.750,01) e definitiva 10% con aumenti per ribasso oltre il 10% confermate. Le altre parti (180 giorni, polizza CAR, RC 5%) non sono verificabili dai contesti forniti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Ente aggiudicatore Comune di Frosinone, gara svolta dalla Provincia di Frosinone come Stazione Unica Appaltante. I nominativi dei RUP non sono verificati dai contesti."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Gara: ricorso al TAR Lazio sezione di Latina, notifica entro 30 giorni e deposito entro 15. Contratto: CSA art. 32, giudice del luogo di stipula, clausola compromissoria esclusa. Sono due fasi diverse, non una contraddizione. L'alternativa arbitrale 'non chiarita' non è emersa dai contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Ammesso nel rispetto dell'art. 119, con indicazione in offerta; vietate cessione, esecuzione integrale e prevalente da terzi della prevalente; white list. Il 'divieto assoluto' del CSA non è emerso dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Scadenza e data di apertura delle offerte",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare fissa apertura il 15/12/2026 ore 10:30, ma altrove indica la seduta pubblica il 13/11/2026 ore 10:30, data anteriore alla scadenza e già passata rispetto a oggi (3/12/2026).",
+    "perche_conta": "Si tratta di data errata o refuso, perché non si può aprire prima della scadenza. Va chiarito per sapere quando partecipare alla seduta in videoconferenza.",
+    "domanda_alla_stazione_appaltante": "Confermate che la seduta pubblica di apertura è il 15/12/2026 ore 10:30 e che la data 13/11/2026 è un refuso?"
+   },
+   {
+    "titolo": "Sopralluogo obbligatorio o facoltativo",
+    "esito": "falsa",
+    "motivo": "I contesti non dicono mai che sia facoltativo: dicono che deve essere espletato entro la scadenza e che va allegata l'attestazione. I due passi sono coerenti tra loro.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Corpo o misura",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare e CSA: appalto a corpo (importo fisso e invariabile). Il Modello 1, da sottoscrivere, fa dichiarare di 'prendere atto che si tratta di appalto a misura'.",
+    "perche_conta": "Cambia il rischio sulle quantità e il modo di contabilizzare. Firmare una dichiarazione errata potrebbe creare contestazioni.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'appalto è a corpo e che la dichiarazione 'AC' del Modello 1 va corretta o ignorata?"
+   },
+   {
+    "titolo": "Finanziamento: PNRR o PR FESR",
+    "esito": "falsa",
+    "motivo": "La citazione sul PNRR del modulo titolare effettivo non è stata ritrovata; i contesti confermano solo il finanziamento PR FESR Lazio 2021-2027.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di anomalia: superiore o pari",
+    "esito": "vera_minore",
+    "motivo": "Il metodo A parla di sconti 'superiori' alla soglia, la fase di gara esclude le offerte 'pari o superiori'. Differisce solo il caso di ribasso esattamente uguale alla soglia.",
+    "perche_conta": "Caso molto improbabile, ma la regola è ambigua.",
+    "domanda_alla_stazione_appaltante": "Un'offerta con ribasso esattamente pari alla soglia di anomalia è esclusa?"
+   },
+   {
+    "titolo": "Manodopera e ribasso",
+    "esito": "falsa",
+    "motivo": "Il disciplinare e il modulo sono coerenti: il ribasso si applica all'importo lavori comprensivo della quota manodopera, ma i costi della manodopera indicati non sono ribassabili salvo giustificazione di maggiore efficienza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine per le giustificazioni dell'anomalia",
+    "esito": "vera_rilevante",
+    "motivo": "Lo stesso disciplinare assegna per le spiegazioni un termine non inferiore a quindici giorni in un passo e non inferiore a CINQUE giorni in un altro (testo in maiuscolo, probabile modifica).",
+    "perche_conta": "Se l'offerta è sospetta di anomalia, i tempi per preparare le giustificazioni cambiano molto.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine minimo per presentare le giustificazioni, 15 o 5 giorni?"
+   },
+   {
+    "titolo": "Categorie SOA: importi OG1 discordanti",
+    "esito": "falsa",
+    "motivo": "Basi diverse: il disciplinare ripartisce l'intero 904.750,01 (sicurezza inclusa), il CSA ripartisce i soli 822.263,59 di lavori, con la sicurezza esposta a parte.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo totale lavori (CSA)",
+    "esito": "vera_minore",
+    "motivo": "Differenza di pochi centesimi (822.263,56 vs 822.263,59; 904.750,01 vs 904.750,04), dovuta ad arrotondamenti nella tabella delle categorie.",
+    "perche_conta": "Vale la base di gara del disciplinare (904.750,01); nessun impatto sostanziale.",
+    "domanda_alla_stazione_appaltante": "Confermate la base di gara di 904.750,01 e l'importo a ribasso di 822.263,56?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "904.750,04 € = 822.263,59 € + 82.486,45 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Totale lavori CME e base di gara",
+    "esito": "vera_minore",
+    "motivo": "Il CME riporta 904.750,03 (centesimi di differenza). Il manuale di manutenzione indica 884.604,36 con sicurezza 62.340,80, incoerente con tutti gli altri atti.",
+    "perche_conta": "Il manuale non è documento di gara: vale la base 904.750,01. Meglio una conferma scritta.",
+    "domanda_alla_stazione_appaltante": "Confermate che il manuale (884.604,36 e sicurezza 62.340,80) è un refuso e valgono 904.750,01 e 82.486,45?"
+   },
+   {
+    "titolo": "Oneri della sicurezza",
+    "esito": "vera_minore",
+    "motivo": "82.486,45 in disciplinare, CSA, CME e quadro economico; 82.486,00 nel PSC (arrotondamento); 62.340,80 solo nel manuale di manutenzione, che appare un residuo di versione precedente.",
+    "perche_conta": "L'importo degli oneri non è oggetto di offerta e il valore vincolante è quello del disciplinare.",
+    "domanda_alla_stazione_appaltante": "Confermate che gli oneri sicurezza non ribassabili sono 82.486,45?"
+   },
+   {
+    "titolo": "Lavori a base di gara in CME e quadro economico",
+    "esito": "vera_minore",
+    "motivo": "822.263,58 nel CME contro 822.263,56 nel quadro economico: due centesimi di arrotondamento.",
+    "perche_conta": "Nessun effetto pratico.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Incidenza manodopera percentuale",
+    "esito": "vera_minore",
+    "motivo": "33,02% in tabella (rapporto esatto) e 33,00% nella dichiarazione (arrotondamento). Stesso dato.",
+    "perche_conta": "Nessun effetto: conta l'importo di 271.472,24.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo manodopera totale",
+    "esito": "vera_minore",
+    "motivo": "271.472,23 in tabella e 271.472,24 nell'allegato e nel disciplinare: un centesimo.",
+    "perche_conta": "Va indicato l'importo del disciplinare (271.472,24).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo complessivo progetto esecutivo",
+    "esito": "vera_minore",
+    "motivo": "Il verbale di verifica indica un progetto per € 880.000,00, ma lo stesso verbale riporta il quadro con base di gara 904.750,01. Probabile cifra di una versione precedente.",
+    "perche_conta": "Non incide sull'offerta, che si calcola sulla base di gara, ma segnala un verbale non aggiornato.",
+    "domanda_alla_stazione_appaltante": "A cosa si riferisce l'importo di 880.000,00 indicato nel verbale di verifica?"
+   },
+   {
+    "titolo": "Durata lavori",
+    "esito": "falsa",
+    "motivo": "201 giorni sono circa 29 settimane, come dichiarato dal CSA. Le colonne fino alla settimana 35 sono l'impaginazione della tabella, non una durata diversa.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata cantiere in sicurezza",
+    "esito": "vera_minore",
+    "motivo": "Il PSC usa un cronoprogramma di 14 giorni (modello semplificato) e stima i costi per 8 mesi, a fronte dei 201 giorni (circa 6,6 mesi) del contratto.",
+    "perche_conta": "Dettaglio del PSC. L'importo oneri è fisso, ma la durata di riferimento va allineata a 201 giorni nel POS.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Isolamento verticale: interno o cappotto esterno",
+    "esito": "vera_minore",
+    "motivo": "Il cronoprogramma cita 'applicazione interna di pannelli isolanti', ma CME, relazioni e allegato prevedono cappotto esterno ETICS: voce generica del cronoprogramma/PSC.",
+    "perche_conta": "Il progetto prevede il cappotto esterno. Il cronoprogramma va letto di conseguenza.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'isolamento verticale è solo con cappotto esterno ETICS?"
+   },
+   {
+    "titolo": "Impermeabilizzazione torrini e lastrico palestra",
+    "esito": "vera_minore",
+    "motivo": "Il manuale parla di 'sola re-impermeabilizzazione' dei torrini, il CME di doppio strato di guaina su 385 m². Il manuale non è documento contrattuale e non esclude il doppio strato.",
+    "perche_conta": "Prevale il CME. Conviene accertare il pacchetto effettivo per torrini e lastrico palestra.",
+    "domanda_alla_stazione_appaltante": "Per i 385 m² di torrini e lastrico sopra la palestra è previsto il doppio strato come da CME?"
+   },
+   {
+    "titolo": "Importo cappotto EPS",
+    "esito": "vera_minore",
+    "motivo": "CME 196.153,20 contro 194.502,60 nell'allegato manodopera. Il totale della macro-lavorazione coincide (436.838,06).",
+    "perche_conta": "L'allegato redistribuisce le voci; l'importo totale non cambia.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo rivestimento acrilsilossanico",
+    "esito": "vera_minore",
+    "motivo": "CME 45.635,61 (2.134,50 m² × 21,38) contro 49.651,92 dell'allegato. La superficie netta degli infissi è voluta (cappotto meno area infissi): è diversa solo la cifra.",
+    "perche_conta": "Redistribuzione tra voci a totale invariato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo controsoglia travertino",
+    "esito": "vera_minore",
+    "motivo": "CME 8.786,49 (57,88 m² × 151,80) contro 21.798,00 dell'allegato: scarto notevole ma interno alla stessa macro-lavorazione a totale invariato.",
+    "perche_conta": "L'appalto è a corpo: conta la voce del CME per la contabilizzazione, l'allegato serve per la manodopera.",
+    "domanda_alla_stazione_appaltante": "Quale importo della voce controsoglia vale per contabilità e SAL?"
+   },
+   {
+    "titolo": "Importo demolizione pavimento",
+    "esito": "vera_minore",
+    "motivo": "CME 21.312,00 contro 12.509,70 nell'allegato manodopera, a totale di macro-lavorazione invariato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo rimozione manto bituminoso",
+    "esito": "vera_minore",
+    "motivo": "CME 4.440,00 contro 6.216,00 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo trasporto a discarica",
+    "esito": "vera_minore",
+    "motivo": "CME 2.994,51 contro 5.201,10 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo strato separatore",
+    "esito": "vera_minore",
+    "motivo": "CME 3.452,10 contro 2.264,40 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo massetto delle pendenze",
+    "esito": "vera_minore",
+    "motivo": "CME 12.961,47 contro 14.005,09 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo manto doppio strato",
+    "esito": "vera_minore",
+    "motivo": "CME 53.790,60 contro 53.491,10 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo smontaggio infissi in legno",
+    "esito": "vera_minore",
+    "motivo": "CME 5.943,38 (337,50 × 17,61) contro 6.824,25 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo smontaggio avvolgibili",
+    "esito": "vera_minore",
+    "motivo": "Il contesto non mostra l'importo CME della riga; per calcolo (337,50 × 17,61) risulta 5.943,38 contro 9.102,38 dell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo avvolgibili coibentati",
+    "esito": "vera_minore",
+    "motivo": "CME 38.225,25 contro 38.923,88 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo pannelli LED AP.01",
+    "esito": "vera_minore",
+    "motivo": "CME 68 × 83,70 = 5.691,60 contro 4.896,00 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Installazione corpi illuminanti",
+    "esito": "vera_minore",
+    "motivo": "CME 2.236,76 contro 3.032,76 nell'allegato.",
+    "perche_conta": "Distribuzione interna delle voci; il totale illuminazione è 23.124,76.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale isolamento termico nel computo",
+    "esito": "vera_minore",
+    "motivo": "436.838,06 nel riepilogo, 436.838,08 nel dettaglio: due centesimi.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale illuminazione nel computo",
+    "esito": "vera_minore",
+    "motivo": "23.124,76 nel riepilogo, 23.124,36 nel dettaglio: 40 centesimi, refuso.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie disperdente lorda",
+    "esito": "vera_minore",
+    "motivo": "4.521 m² (Allegato 1) contro 4.451 m² (relazione DM2015): dato di calcolo energetico.",
+    "perche_conta": "Riguarda la verifica H'T (ampiamente rispettata), non i lavori.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Trasmittanza parete verticale",
+    "esito": "vera_minore",
+    "motivo": "0,232 (Allegato 1) contro 0,259 (relazione DM2015): entrambe sotto il limite di 0,28.",
+    "perche_conta": "Entrambi i valori rispettano il limite; documenti di calcolo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Trasmittanza parete post-intervento",
+    "esito": "vera_minore",
+    "motivo": "1/4,304 = 0,232: è corretto il valore dell'Allegato 1, mentre lo 0,229 della relazione è un errore di calcolo.",
+    "perche_conta": "Differenza trascurabile, ben sotto il limite.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Coefficiente H'T con ponti termici",
+    "esito": "falsa",
+    "motivo": "0,515 e 0,51 sono lo stesso dato con arrotondamento diverso.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Trasmittanza copertura",
+    "esito": "vera_minore",
+    "motivo": "0,239 nella sintesi e 0,237 nella tabella, entrambi ≤ 0,24.",
+    "perche_conta": "Nessun effetto sui lavori.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie lastrici da coibentare (Allegato 1)",
+    "esito": "vera_minore",
+    "motivo": "905 + 205 = 1.110 m², il testo riporta 1.100 m².",
+    "perche_conta": "Il valore di computo è 1.110 m².",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie lastrico da coibentare (relazioni)",
+    "esito": "vera_minore",
+    "motivo": "1.100 m² nella relazione del 29.05 contro 1.110 m² nella Rev Defini, che coincide con il CME.",
+    "perche_conta": "Vale 1.110 m², in linea con CME e CSA.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie lastrico 1220 m² vs 1110 m²",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione generale del 29.05 indica 1220 m² di coibentazione orizzontale, CSA e CME 1.110 m²: circa 10% di quantità in più.",
+    "perche_conta": "Riguarda la quantità di una lavorazione importante (XPS, massetto, guaine). Va stabilito il riferimento prima di offrire.",
+    "domanda_alla_stazione_appaltante": "Confermate che la superficie da coibentare è 1.110 m² come da CME e che 1220 m² è un residuo di versione precedente?"
+   },
+   {
+    "titolo": "Circolatore secondario palestra",
+    "esito": "vera_minore",
+    "motivo": "Portata nominale 5,0 m³/h contro 8,8–9,0 m³/h nella selezione, nello stesso elaborato (4 rami da 2,2 m³/h = 8,8).",
+    "perche_conta": "Dimensionamento di un componente da confermare con le schede tecniche.",
+    "domanda_alla_stazione_appaltante": "Quale portata va assunta per il circolatore secondario della palestra?"
+   },
+   {
+    "titolo": "Lunghezza linea QGBT-Q-CLIM",
+    "esito": "vera_minore",
+    "motivo": "Calcolo caduta di tensione su 15 m, abaco con lunghezza di verifica 50 m.",
+    "perche_conta": "Dettaglio del dimensionamento elettrico.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Protezione circolatore secondario",
+    "esito": "vera_minore",
+    "motivo": "RCBO C6 A nella tabella e C10A nell'abaco (da verificare in targa).",
+    "perche_conta": "Dettaglio tecnico da confermare con le apparecchiature.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza elettrica pompe di calore",
+    "esito": "vera_minore",
+    "motivo": "13,8 kW per unità (massimo) contro 12.740 W complessivi (2 × 6,37) nella relazione DM2015, documento precedente.",
+    "perche_conta": "Il dimensionamento elettrico dell'esecutivo usa 13,8 kW; il dato da usare è quello della relazione esecutiva.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data relazione tecnica DM2015",
+    "esito": "falsa",
+    "motivo": "Sono documenti diversi: la data 31/10/2026 appartiene all'Allegato/elenco prezzi, la data 29/05/2026 alla relazione DM2015 post operam.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza impianto fotovoltaico",
+    "esito": "falsa",
+    "motivo": "19,68 kWp (48 × 410 Wp) è il dato esatto; 19,6 e 'circa 20' sono arrotondamenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza fotovoltaico nello schema unifilare",
+    "esito": "falsa",
+    "motivo": "19,6 kWp è un arrotondamento di 19,68 kW.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero moduli fotovoltaici",
+    "esito": "falsa",
+    "motivo": "Lo schema riporta due gruppi da 24 moduli (24 + 24 = 48), con stringhe da 4.920 W: coerente con 48 moduli.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capacità accumulo",
+    "esito": "vera_minore",
+    "motivo": "Requisito di 10 kWh netti confermato; le capacità lorde/nominali variano (12,3 / 12,5 / 12,8 kWh) in documenti diversi.",
+    "perche_conta": "Conviene dimensionare sul requisito di 10 kWh netti, con la nominale che ne consegue.",
+    "domanda_alla_stazione_appaltante": "La prescrizione vincolante è 10 kWh di capacità netta?"
+   },
+   {
+    "titolo": "Accumulo nello schema unifilare",
+    "esito": "falsa",
+    "motivo": "10 kWh è la capacità netta, 12,8 kWh quella nominale lorda: basi diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capacità accumulo lorda (relazione 29.05 vs Rev Defini)",
+    "esito": "vera_minore",
+    "motivo": "12,3 kWh contro 12,5 kWh di capacità lorda, e 19,7 contro 19,68 kWp; scarto trascurabile, requisito netto 10 kWh.",
+    "perche_conta": "Nessun impatto se si rispetta il netto minimo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Longitudine e latitudine della sede",
+    "esito": "vera_minore",
+    "motivo": "13.37 nella relazione FV contro 13.337351 nei dati ministeriali: troncamento/errore di battitura.",
+    "perche_conta": "Nessun effetto pratico.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Identificativo impianto FV",
+    "esito": "vera_minore",
+    "motivo": "'Aldo Moro di Frosinone' nella tabella cavi è un residuo di altro progetto.",
+    "perche_conta": "Refuso nella relazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di isolante del cappotto",
+    "esito": "vera_minore",
+    "motivo": "La relazione del 29.05 dice 'estruso' in un passo, ma la stessa relazione e tutti gli altri atti prevedono EPS grafitato λ 0,031.",
+    "perche_conta": "Refuso; il materiale è EPS grafitato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ψ nodo serramento-cappotto",
+    "esito": "falsa",
+    "motivo": "0,09 è il valore assunto di progetto (obiettivo), 0,08 il valore risultante dal nodo corretto, inferiore: coerenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie infissi da sostituire",
+    "esito": "vera_minore",
+    "motivo": "351 m² nel testo della relazione del 29.05 contro 337,50 m² nell'abaco, nel CSA e nel CME.",
+    "perche_conta": "Il computo usa 337,50 m².",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie cappotto verticale",
+    "esito": "falsa",
+    "motivo": "2.472 m² è una superficie, 'oltre il 70% dell'involucro' una percentuale e 2.134,50 m² è la superficie netta degli infissi del rivestimento: misure diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rivestimento acrilsilossanico vs cappotto",
+    "esito": "falsa",
+    "motivo": "Il rivestimento è calcolato sui metri quadri netti (cappotto meno area infissi), come dichiarato nel prezzario.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza fotovoltaica e infissi nelle relazioni DNSH e CAM",
+    "esito": "falsa",
+    "motivo": "'Circa 20 kWp' e 19,6–19,7 kWp sono arrotondamenti di 19,68 kWp.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza pompa di calore palestra",
+    "esito": "falsa",
+    "motivo": "2 × 26 kWth = 52 kW installati, non in contrasto; il carico termico è un'altra grandezza (vedi voce successiva).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza termica di progetto palestra",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione esecutiva assume come potenza di progetto 65 kW (intervallo 50–70), mentre la relazione del 29.05 indica un carico di 45–50 kW. Le due PdC forniscono 52 kW a A7/W45 e circa 42,9 kW a -7/W45.",
+    "perche_conta": "Con un carico di 65 kW l'impianto risulterebbe sottodimensionato; l'impresa risponde delle prestazioni a collaudo.",
+    "domanda_alla_stazione_appaltante": "Qual è il carico termico di progetto della palestra (45–50 o 65 kW) e la potenza installata di 52 kW è confermata?"
+   },
+   {
+    "titolo": "Pompa di calore palestra: 52 kW in CSA e 2x26 kW",
+    "esito": "falsa",
+    "motivo": "La citazione del CSA non è stata ritrovata; i dati ritrovati (2 × 26 kW in cascata = 52 kW) sono coerenti. L'ipotesi dei 6,37 kW è di una relazione precedente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Altezza locale palestra",
+    "esito": "vera_minore",
+    "motivo": "6,5 m e 'circa 6,6 m' nello stesso documento; il dato tabellare è 6,5 m.",
+    "perche_conta": "Differenza trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Avvolgibili: incremento altezza",
+    "esito": "vera_minore",
+    "motivo": "12% (relazione 29.05, 378 m²) contro 10% (Rev Defini); il CME computa 337,50 m² senza incremento.",
+    "perche_conta": "Sulle quantità degli avvolgibili vale il CME (corpo), da confermare.",
+    "domanda_alla_stazione_appaltante": "La superficie computata degli avvolgibili è 337,50 m² come nel CME?"
+   },
+   {
+    "titolo": "Potenza e flusso plafoniere LED PT e 1° piano",
+    "esito": "vera_minore",
+    "motivo": "I valori più vecchi (60–65 W, 8.500 lm) sono dichiarati superati dalla relazione specialistica (5.000 lm, 45–55 W); la Rev Defini indica 40–60 W e 4.500–5.500 lm, compatibile.",
+    "perche_conta": "Vale la relazione specialistica, coerente col CME.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Plafoniere LED secondo piano",
+    "esito": "falsa",
+    "motivo": "2.800 lm è il flusso effettivo dell'apparecchio di esempio, 4.000 lm il valore di progetto richiesto: due grandezze diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Generatore impianto termico palestra",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA, nelle prescrizioni di installazione della pompa di calore, cita 'il nuovo generatore alimentato a gas', mentre l'elenco prezzi e le relazioni prevedono pompe di calore aria-acqua elettriche.",
+    "perche_conta": "Il CSA è documento contrattuale: un generatore a gas implicherebbe lavorazioni, normative e costi diversi.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'unico generatore è la pompa di calore elettrica e che il riferimento al gas nel CSA è un refuso?"
+   },
+   {
+    "titolo": "Riferimento decreto CAM",
+    "esito": "vera_minore",
+    "motivo": "Il CSA cita DM n.265 in un punto e DM n.256 (corretto) altrove, con la stessa data 23/06/2022.",
+    "perche_conta": "Refuso senza effetti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata e interventi di sostituzione rivestimento e isolamento a parete",
+    "esito": "vera_minore",
+    "motivo": "Duplica la voce sull'impermeabilizzazione di torrini e palestra (manuale 'sola re-impermeabilizzazione' contro doppio strato di guaina nel CME).",
+    "perche_conta": "Vedi voce impermeabilizzazione torrini e lastrico palestra.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Piano di sicurezza: durata cantiere e lavorazioni",
+    "esito": "falsa",
+    "motivo": "2.472 m² è il primo mese di ponteggio, 4.944 m² (2.472 × 2) i mesi successivi: voci diverse, non lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nei fascicoli sicurezza",
+    "esito": "falsa",
+    "motivo": "Il secondo riferimento è il recapito del coordinatore per la sicurezza (studio tecnico), non il committente, che resta il Comune di Frosinone.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Esito valutazione movimentazione ripetitiva",
+    "esito": "falsa",
+    "motivo": "'Rischio accettabile' riguarda le mansioni valutate; 'mansione dannosa' è la spiegazione generica della zona rossa della metodologia.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Avvalimento: riferimento normativo",
+    "esito": "vera_minore",
+    "motivo": "Il Modello 1 cita l'art. 104 D.Lgs. 36/2023, il modello dell'ausiliaria l'art. 89 del Codice, riferimento al vecchio D.Lgs. 50/2016.",
+    "perche_conta": "Modulo non aggiornato: l'avvalimento segue l'art. 104 del D.Lgs. 36/2023.",
+    "domanda_alla_stazione_appaltante": "Il modello dell'ausiliaria va usato così com'è, nonostante il richiamo all'art. 89?"
+   },
+   {
+    "titolo": "Potenza fotovoltaico nel fascicolo CAM",
+    "esito": "falsa",
+    "motivo": "19,6–19,7, 'circa 20' e 19,68 kWp sono lo stesso dato arrotondato (la seconda citazione non è stata ritrovata).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Emissioni annue CO2",
+    "esito": "falsa",
+    "motivo": "150,7 e 150,8 t/anno sono lo stesso dato con arrotondamento diverso.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Estensione del cappotto",
+    "esito": "falsa",
+    "motivo": "Misure non confrontabili: superficie assoluta contro percentuale dell'involucro.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Accumulo fotovoltaico 10 kWh vs 12,8 kWh",
+    "esito": "falsa",
+    "motivo": "10 kWh è la capacità netta, 12,8 kWh la nominale lorda: basi diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Limite infissi e sostituzione",
+    "esito": "falsa",
+    "motivo": "Il CSA stesso dice 'sostituzione del 75% circa ... per totali 337,50 m²': la percentuale e la superficie sono coerenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensioni e numero delle plafoniere",
+    "esito": "falsa",
+    "motivo": "199 apparecchi nel CSA, 131 + 68 = 199 nel computo: coerente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Scopo impermeabilizzazione torrini e palestra (computo vs manuale)",
+    "esito": "vera_minore",
+    "motivo": "Duplicato della voce sull'impermeabilizzazione dei torrini: il manuale (non contrattuale) parla di sola re-impermeabilizzazione, il CME di doppio strato.",
+    "perche_conta": "Prevale il CME; chiarire il pacchetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fattore solare e serramenti",
+    "esito": "falsa",
+    "motivo": "Uw ≤ 1,30 W/m²K e Uw 1,3 W/m²K sono lo stesso requisito.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Carico palestra e setpoint",
+    "esito": "vera_rilevante",
+    "motivo": "Stesso tema della potenza di progetto: carico 45-50 kW nella relazione generale, potenza di progetto 65 kW in quella esecutiva.",
+    "perche_conta": "Rischio di sottodimensionamento della soluzione.",
+    "domanda_alla_stazione_appaltante": "Vedi domanda sulla potenza termica di progetto della palestra."
+   },
+   {
+    "titolo": "Modulo offerta: importo a base di gara",
+    "esito": "falsa",
+    "motivo": "I puntini nel modulo sono un campo da compilare, non un dato contraddittorio.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di sopralluogo e dichiarazioni in offerta",
+    "esito": "falsa",
+    "motivo": "La dichiarazione di essersi recati sui luoghi è coerente con un sopralluogo da effettuare: non emerge alcun passo che lo dica facoltativo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Nessuna rettifica dalla pagina della gara sul portale",
+    "esito": "scartare",
+    "motivo": "Non è una questione da chiarire: va solo verificata la pagina portale prima di presentare l'offerta."
+   },
+   {
+    "titolo": "Accordo quadro",
+    "esito": "scartare",
+    "motivo": "Nessun elemento nei testi; è un appalto a corpo."
+   },
+   {
+    "titolo": "Termine risposte ai quesiti",
+    "esito": "scartare",
+    "motivo": "I 5 giorni sono il termine per le risposte dell'operatore ai chiarimenti sull'offerta (soccorso istruttorio), non per i quesiti; per i quesiti valgono 3 giorni feriali e 4 giorni prima della scadenza."
+   },
+   {
+    "titolo": "Anticipazione del prezzo",
+    "esito": "tenere",
+    "motivo": "Il disciplinare parla di anticipazione del 20% 'per ciascuna fase progettuale' (testo da appalto con progettazione) mentre il CSA prevede il 20% dell'importo contrattuale; la base di calcolo va chiarita."
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "scartare",
+    "motivo": "I 90 € sono il contributo del concorrente; i 660 € nel quadro economico sono una somma a disposizione della stazione: dati diversi."
+   },
+   {
+    "titolo": "Soccorso istruttorio",
+    "esito": "tenere",
+    "motivo": "Il Modello 1 prevede 3 giorni per i segreti tecnici, il disciplinare 5 giorni (con testo-guida non rimosso): da allineare."
+   },
+   {
+    "titolo": "Collegio consultivo tecnico",
+    "esito": "tenere",
+    "motivo": "Il testo applica l'art. 215 con costi ripartiti tra le parti ma conserva note di modello ('servizi e forniture superiori al milione'): non è chiaro se il collegio sarà costituito e con quale costo."
+   },
+   {
+    "titolo": "CIG e CUP nel CSA",
+    "esito": "scartare",
+    "motivo": "Il CIG è vuoto nel CSA ma noto dal disciplinare (BE098C791C); nessun effetto sull'offerta."
+   },
+   {
+    "titolo": "Incidenza manodopera: importo non indicato",
+    "esito": "scartare",
+    "motivo": "Il verbale elenca solo i documenti; l'importo è nell'elaborato di incidenza (271.472,24)."
+   },
+   {
+    "titolo": "Incidenza sicurezza aziendale",
+    "esito": "tenere",
+    "motivo": "Gli oneri aziendali (0,70%, € 5.764,81) sono stima non vincolante già inclusa nelle spese generali, ma il concorrente deve indicare i propri nell'offerta; utile da segnalare all'impresa."
+   },
+   {
+    "titolo": "Oneri aziendali nel modulo offerta",
+    "esito": "tenere",
+    "motivo": "Il modulo richiede di indicare sia i costi della manodopera sia gli oneri aziendali di sicurezza; l'omissione è causa di esclusione, da ricordare all'impresa."
+   },
+   {
+    "titolo": "Piano di sicurezza incompleto",
+    "esito": "scartare",
+    "motivo": "Le parti non compilate sono il quadro di trasmissione e le schede non applicabili: non toccano il prezzo."
+   },
+   {
+    "titolo": "Interferenze tra lavorazioni",
+    "esito": "tenere",
+    "motivo": "La casella sulle interferenze nel PSC non è spuntata, pur con più lavorazioni in parallelo: da chiarire per il POS."
+   },
+   {
+    "titolo": "Riferimenti normativi abrogati nei moduli",
+    "esito": "scartare",
+    "motivo": "La citazione non è stata ritrovata negli originali."
+   },
+   {
+    "titolo": "Finanziamento e costo complessivo",
+    "esito": "scartare",
+    "motivo": "La garanzia provvisoria è calcolata esplicitamente su 904.750,01 (€ 18.095,00); il finanziamento è un dato della stazione."
+   },
+   {
+    "titolo": "Esecuzione anticipata del contratto",
+    "esito": "tenere",
+    "motivo": "La stazione si riserva l'avvio anticipato dell'esecuzione prima del contratto: incide su polizze e avvio del cantiere; le condizioni non sono indicate."
+   },
+   {
+    "titolo": "Tracciamento della qualificazione per scorporabili",
+    "esito": "tenere",
+    "motivo": "Il disciplinare dice che il concorrente singolo con la sola OG1 può partecipare per l'intero importo, ma un altro passo vieta di eseguire direttamente le scorporabili senza qualificazione: serve chiarire se OS28 e OG9 vadano subappaltate o eseguite con abilitazioni proprie."
+   },
+   {
+    "titolo": "Quesiti e chiarimenti: pubblicazione",
+    "esito": "scartare",
+    "motivo": "Informazione procedurale, non una questione da chiarire."
+   }
+  ],
+  "segnalazioni": [
+   "La seduta pubblica del 13/11/2026 è già passata rispetto a oggi (3/12/2026) e precede la scadenza del 15/12/2026: data evidentemente errata nel disciplinare.",
+   "Sopralluogo: nessun contesto lo definisce facoltativo; il disciplinare richiede attestazione di avvenuto sopralluogo e il termine è la scadenza gara. Trattarlo come obbligatorio e verificare modalità e prenotazione.",
+   "Citazioni non ritrovate negli originali: 'VALORE DELLA GARA' in su.40293, la citazione dei lavori a ribasso nel disciplinare, la citazione CSA sui 52 kWth, PNRR nel modulo titolare effettivo, il modello atto d'impegno RTI e il fascicolo CAM (voce 'FV 19,6-19,7 kWp con accumulo netto 10 kWh'). Non vanno usate come prova.",
+   "Testi non adattati al lavoro: nel disciplinare restano indicazioni da modello (soccorso istruttorio '[indicare termine...]', anticipazione 'per fase progettuale', CCT 'servizi e forniture', richiamo al PNRR); nel CSA restano riferimenti al vecchio codice (art. 35 c.18, art. 205, art. 200 del Regolamento). Vale la normativa D.Lgs. 36/2023.",
+   "Il CME computa gli avvolgibili su 337,50 m² mentre le relazioni parlano di +10/12% sull'altezza (371–378 m²): verificare la quantità effettiva a corpo.",
+   "Il computo e le relazioni usano 1.110 m² per i lastrici; solo la relazione del 29.05 indica 1220 m². Il manuale di manutenzione riporta una base di gara di 884.604,36 e sicurezza di 62.340,80, non coerenti con il bando."
+  ]
+ }
+}
