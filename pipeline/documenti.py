@@ -1569,7 +1569,10 @@ def vps_giro(falliti, unici, titoli, base):
                 out[u] = json.loads(j)
             except Exception:
                 pass
-    if not out:
+    for u, x in out.items():
+        if not x.get("file"):
+            print(f"  VPS {urlparse(u).netloc}: {x.get('esito')} ({x.get('metodo')})", file=sys.stderr)
+    if not out or not any(x.get("file") for x in out.values()):
         print("  VPS nessun risultato; ultime righe: " + " | ".join((r.stderr or "").strip().splitlines()[-6:])[:600], file=sys.stderr)
     ok = {u: x for u, x in out.items() if x.get("file", 0) > 0}
     if ok:
