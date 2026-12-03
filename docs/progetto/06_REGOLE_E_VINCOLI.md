@@ -7,6 +7,7 @@
 - I documenti si salvano interi: bando, disciplinare, lettera d'invito, avviso, relazioni e capitolato senza tagli. Se un documento risulta salvato solo in parte ("caratteri" > lunghezza del testo) la gara resta "in verifica" (tools/controllo_certosino.py) e non arriva nessuna cifra al cliente.
 - **Nessun limite al numero di file (Pierfranco, 2/12/2026 sera): se una gara ha 60 file, si leggono tutti e 60.** Si leggono tutti i formati di testo: pdf, p7m, doc/docx, rtf, odt, xls/xlsx/ods, txt, tavole grafiche comprese. Ogni documento rimasto non letto (per numero, dimensione o formato) viene segnalato dal controllo certosino e la gara resta "in verifica".
 - Per ora niente OCR sulle tavole grafiche che sono solo immagini scansionate (decisione di Pierfranco, 2/12/2026): rallenterebbe le passate.
+- **Cosa manca (Pierfranco, 3/12/2026):** se manca un documento citato dalla gara (es. il computo nell'elenco elaborati) ma siamo sicuri al 100% di aver letto per intero tutto quello che è pubblicato e di aver seguito tutti i link indicati, la scheda si fa comunque e dice chiaramente cosa manca. Esempio da non ripetere: Arezzo (BDF55DEFC9) sembrava senza progetto, invece il progetto era su un cloud del Comune di Cortona indicato in un file "Link Documentazione Tecnica": 111 file.
 - Prima di dire che un documento "non c'è" o "è dietro login" si controlla tutta la pagina della gara: mai concludere da una sola scheda.
 - Il computo deve tornare al centesimo col totale scritto nel computo stesso; altrimenti i suoi numeri non si usano.
 

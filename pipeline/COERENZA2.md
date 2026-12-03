@@ -1,6 +1,8 @@
 # Controllo computo/progetto, fase 2 (istruzioni per l'attività notturna)
 
 > **REGOLA IMPERATIVA (2/12/2026): leggi SEMPRE TUTTO di TUTTI i documenti della gara, PER INTERO, dalla prima all'ultima pagina. Non tralasciare MAI nulla: niente documenti saltati, niente testi letti a metà, niente "sezioni utili" al posto della lettura completa. Se un documento è salvato solo in parte ("caratteri" > lunghezza del testo) non scrivere nulla per quella gara.**
+>
+> **COSA MANCA (3/12/2026): se il controllo certosino dà la gara "certa" ma con "non_pubblicati" (un documento citato dalla gara che l'ente non ha pubblicato), e TUTTI i documenti pubblicati sono stati letti per intero e TUTTI i link indicati nei documenti (pagine dell'ente, cloud) sono stati seguiti, il resoconto si scrive lo stesso: la scheda dice in chiaro cosa manca (sezione "📄 Cosa manca"). Mai scrivere "non pubblicato" senza aver seguito i link: se un documento indica dove scaricare la documentazione, prima la si scarica e la si legge.**
 
 
 La fase 1 (pipeline/coerenza.py, senza intelligenza artificiale) confronta già i numeri delle tabelle: totali di computo,
