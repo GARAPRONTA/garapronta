@@ -194,7 +194,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (troppo lenta)",
+   "documenti non scaricati (bloccata (HTTP 403))",
    "testo salvato solo in parte per: MO - Procedura OEPV - Senza Marca.pdf"
   ],
   "computi": []
@@ -220,8 +220,10 @@
   "ente": "Centrale Unica di Committenza dei Comuni di Torre del Greco e Trecase",
   "giorno": "2026/11/02",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "mancano 1 documenti dei 5 elencati sulla pagina"
+  ],
   "computi": [
    {
     "file": "3.1_Computo metrico_man_strade_avanzo_2025.PDF",
@@ -266,7 +268,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 500))"
+   "documenti non scaricati (nessun file trovato)"
   ],
   "computi": []
  },
@@ -480,26 +482,9 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "mancano 94 documenti dei 106 elencati sulla pagina",
-   "il computo (1.989.845,03 €) è lontano dal valore di gara (4.011.225,81 €)"
+   "documenti non scaricati (bloccata (HTTP 403))"
   ],
-  "computi": [
-   {
-    "file": "ese_g_02_02_computo_metrico_estimativo_prezzi_2026.pdf",
-    "voci": 46,
-    "somma": 1988760.1,
-    "totale_scritto": 1988760.1,
-    "torna": true
-   },
-   {
-    "file": "ese_h_02_02_computo_metrico_estimativo_prezzi_2026.pdf",
-    "voci": 85,
-    "somma": 1989845.03,
-    "totale_scritto": 1989845.03,
-    "torna": true
-   }
-  ],
-  "valore_gara": 4011225.81
+  "computi": []
  },
  "BDAEF4C2F1": {
   "ente": "Comune di Firenze",
@@ -546,10 +531,8 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "mancano 1 documenti dei 12 elencati sulla pagina"
-  ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
+   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
+   "mancano 100 documenti dei 112 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -762,7 +745,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 500))"
+   "documenti non scaricati (nessun file trovato)"
   ],
   "computi": []
  },
@@ -772,7 +755,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "mancano 1 documenti dei 13 elencati sulla pagina"
+   "documenti non scaricati (bloccata (HTTP 403))"
   ],
   "computi": []
  },
@@ -906,8 +889,10 @@
   "ente": "Comune di Pietramelara",
   "giorno": "2026/11/16",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "documenti non scaricati (bloccata (HTTP 403))"
+  ],
   "computi": [
    {
     "file": "R.02_COMPUTO METRICO ESTIMATIVO.pdf",
@@ -952,6 +937,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
+   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
    "mancano 96 documenti dei 112 elencati sulla pagina",
    "testo salvato solo in parte per: 37. EC1 Capitolato Speciale d'Appalto e Schema Contratto - AGG. LUG. 2026.pdf, 28. E2 Elenco Prezzi - AGG. LUG 2026.pdf, 27. E1 Computo metrico estimativo - AGG. LUG. 2026.pdf, Parere DNSH.pdf"
   ],
@@ -1461,6 +1447,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
+   "documenti non scaricati (bloccata (START non raggiungibile: URLError))",
    "testo salvato solo in parte per: E.ES.01_Relazione generale tecnico-illustrativa e inquadramento autorizzativo.pdf, E.ES.23_Capitolato Speciale d’AppaltoPE.pdf, E.ES.19_Elenco prezzi unitari e analisi dei nuovi prezzi.pdf, E.ES.18_Computo metrico estimativo.pdf"
   ],
   "computi": [
@@ -1679,10 +1666,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "la documentazione è indicata su un link non ancora letto: https://provincia.arezzo.it/novita/profilo-del-committente,"
-  ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
+   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
   ],
   "computi": []
  },
@@ -1690,8 +1674,10 @@
   "ente": "Comune di S.antonio Abate",
   "giorno": "2026/11/25",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "documenti non scaricati (bloccata (HTTP 403))"
+  ],
   "computi": []
  },
  "BDEA04A7FC": {
