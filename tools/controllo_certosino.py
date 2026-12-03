@@ -112,6 +112,13 @@ def controlla(cig, info, valore=None):
     if principali and valore:
         tot = max(c["somma"] for c in principali)
         dettagli["valore_gara"] = valore
+        # più interventi nella stessa gara (es. Trasacco: Gioia dei Marsi e Ortona dei Marsi, un computo da 450.000 € ciascuno):
+        # si sommano i computi diversi (stesso numero di voci e stessa somma = copia dello stesso file, si conta una volta)
+        distinti = {(c["voci"], round(c["somma"], 2)) for c in principali}
+        somma_tutti = sum(sm for _, sm in distinti)
+        if not 0.5 <= tot / valore <= 1.6 and len(distinti) > 1 and 0.5 <= somma_tutti / valore <= 1.6:
+            dettagli["computi_sommati"] = f"{len(distinti)} computi diversi, totale {euro(somma_tutti)}"
+            tot = somma_tutti
         if not 0.5 <= tot / valore <= 1.6:
             problemi.append(f"il computo ({euro(tot)}) è lontano dal valore di gara ({euro(valore)})")
     return problemi, dettagli
