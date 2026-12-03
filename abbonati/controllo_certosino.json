@@ -107,6 +107,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
+   "10 documenti negli archivi non letti: LAZ_VT_SPDC_E_01_00_Elenco Elaborati.xlsx, VT_SPDC_E_QE_02_00_Quadro Economico.xlsx, ED_03.txt, LAZ_VIT_SPDC_E_ES_01_00 - Impianti Speciali - Pianta piano Terra.txt",
    "il computo (2.458.585,60 €) è lontano dal valore di gara (5.596.808,74 €)"
   ],
   "computi": [
@@ -220,10 +221,8 @@
   "ente": "Centrale Unica di Committenza dei Comuni di Torre del Greco e Trecase",
   "giorno": "2026/11/02",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "mancano 1 documenti dei 5 elencati sulla pagina"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": [
    {
     "file": "3.1_Computo metrico_man_strade_avanzo_2025.PDF",
@@ -258,7 +257,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
   ],
   "computi": []
  },
@@ -268,7 +267,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (bloccata (HTTP 500))"
   ],
   "computi": []
  },
@@ -502,8 +501,10 @@
   "ente": "Comune di Firenze",
   "giorno": "2026/11/09",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "testo salvato solo in parte per: 03_CSA-PARTE I_250073_250121_Lotto_1_signed.pdf, 04_CSA PARTE II_250073_250121_Lotto_1_signed.pdf, 03_CSA-PARTE I_250073_250121_Lotto_2_signed.pdf, 04_CSA PARTE II_250073_250121_Lotto_2_signed.pdf"
+  ],
   "computi": []
  },
  "BDAEF4D3C4": {
@@ -900,7 +901,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "mancano 1 documenti dei 14 elencati sulla pagina"
+   "testo salvato solo in parte per: R.08_CAPITOLATO SPECIALE D'APPALTO.pdf, R.03_ELENCO PREZZI.pdf, R.02_COMPUTO METRICO ESTIMATIVO.pdf, MO - Procedura OEPV - Senza Marca.pdf"
   ],
   "computi": [
    {
@@ -1134,7 +1135,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "le regole di gara rimandano al progetto, ma nessun elaborato di progetto è tra i documenti scaricati"
+   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
   ],
   "computi": []
  },
@@ -1267,7 +1268,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
   ],
   "computi": []
  },
@@ -1453,7 +1454,6 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (START non raggiungibile: URLError))",
    "testo salvato solo in parte per: E.ES.01_Relazione generale tecnico-illustrativa e inquadramento autorizzativo.pdf, E.ES.23_Capitolato Speciale d’AppaltoPE.pdf, E.ES.19_Elenco prezzi unitari e analisi dei nuovi prezzi.pdf, E.ES.18_Computo metrico estimativo.pdf"
   ],
   "computi": [
@@ -1653,8 +1653,10 @@
   "ente": "Centrale Unica di Committenza del Lago di Occhito",
   "giorno": "2026/11/25",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "testo salvato solo in parte per: 12.2_Capitolato speciale di appalto.pdf, 9.1_Elenco prezzi unitari.pdf, 10.1_Computo metrico estimativo.pdf, prot_6589_del_24_11_2026_determina a contrarre.pdf"
+  ],
   "computi": [
    {
     "file": "10.1_Computo metrico estimativo.pdf",
@@ -1680,10 +1682,8 @@
   "ente": "Comune di S.antonio Abate",
   "giorno": "2026/11/25",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDEA04A7FC": {
@@ -2012,5 +2012,173 @@
     "nota": "solo quantità, senza prezzi"
    }
   ]
+ },
+ "BE1073389A": {
+  "ente": "Comune di Trasacco",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": false,
+  "problemi": [
+   "il computo (450.000,00 €) è lontano dal valore di gara (927.005,23 €)"
+  ],
+  "computi": [
+   {
+    "file": "ECM 01 - COMPUTO METRICO.pdf.p7m",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   },
+   {
+    "file": "ECM 02 - COMPUTO METRICO ESTIMATIVO.pdf.p7m",
+    "voci": 147,
+    "somma": 450000.0,
+    "totale_scritto": 450000.0,
+    "torna": true
+   },
+   {
+    "file": "ECM 01 - COMPUTO METRICO.pdf.p7m",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   },
+   {
+    "file": "ECM 02 - COMPUTO METRICO ESTIMATIVO.pdf.p7m",
+    "voci": 146,
+    "somma": 450000.0,
+    "totale_scritto": 450000.0,
+    "torna": true
+   }
+  ],
+  "valore_gara": 927005.23
+ },
+ "BE11A03EE2": {
+  "ente": "Comune di Frosinone",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": false,
+  "problemi": [
+   "computo 40 Computo metrico estimativo.PDF.p7m: le voci lette sommano 752.183,43 €, il documento scrive 734.588,40 €"
+  ],
+  "computi": [
+   {
+    "file": "40 Computo metrico estimativo.PDF.p7m",
+    "voci": 66,
+    "somma": 752183.43,
+    "totale_scritto": 734588.4,
+    "torna": false
+   }
+  ],
+  "valore_gara": 734588.4
+ },
+ "BE0EE99B53": {
+  "ente": "Comune di Trasacco",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "11_Computo metrico estimativo da PSC.PDF.p7m",
+    "voci": 14,
+    "somma": 31631.38,
+    "totale_scritto": 31631.38,
+    "torna": true
+   },
+   {
+    "file": "16_Computo metrico estimativo.pdf.p7m",
+    "voci": 40,
+    "somma": 473584.91,
+    "totale_scritto": 473584.91,
+    "torna": true
+   },
+   {
+    "file": "20_Quadro economico.pdf.p7m",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   }
+  ],
+  "valore_gara": 476601.88
+ },
+ "BE0F6C0594": {
+  "ente": "Comune di Roccadaspide",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "4A_Computo metrico.pdf",
+    "voci": 52,
+    "somma": 2257127.33,
+    "totale_scritto": 2257127.33,
+    "torna": true
+   }
+  ],
+  "valore_gara": 2257127.33
+ },
+ "BE0EFCFB25": {
+  "ente": "Provincia di Caserta",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "Prot_Int 0080939 del 27-11-2026 - Allegato Prot_Int 0078392 del 19-11-2026 - Allegato Prot_Int 0078372 del 19-",
+    "voci": 55,
+    "somma": 299999.5,
+    "totale_scritto": 299999.5,
+    "torna": true
+   }
+  ],
+  "valore_gara": 299999.5
+ },
+ "BE10AB90F7": {
+  "ente": "Provincia di Caserta",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "E4_COMPUTO.pdf",
+    "voci": 27,
+    "somma": 239488.32,
+    "totale_scritto": 239488.32,
+    "torna": true
+   },
+   {
+    "file": "E8_COSTISICUREZZADIRETTI.pdf",
+    "voci": 5,
+    "somma": 551.67,
+    "totale_scritto": 551.67,
+    "torna": true
+   }
+  ],
+  "valore_gara": 239999.99
+ },
+ "BE0F7366F4": {
+  "ente": "Provincia di Caserta",
+  "giorno": "2026/12/02",
+  "regione": "",
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "Prot_Int 0073760 del 03-11-2026 - Documento E03_PNRR - Computo Metrico Estimativo.pdf.p7m.p7m",
+    "voci": 16,
+    "somma": 239967.14,
+    "totale_scritto": 239967.14,
+    "torna": true
+   }
+  ],
+  "valore_gara": 239967.14
  }
 }
