@@ -1,0 +1,30 @@
+name: Catena di analisi (API)
+# Legge per intero le gare degli abbonati ancora senza scheda e scrive la scheda (resoconti/, coerenza2/).
+# Gira da sola dentro "Gare degli abbonati complete"; qui si lancia a mano (con o senza CIG).
+on:
+  workflow_dispatch:
+    inputs:
+      cig: { description: "CIG separati da spazio (vuoto = tutte quelle da fare)", required: false, default: "" }
+permissions:
+  contents: write
+concurrency: { group: catena, cancel-in-progress: false }
+jobs:
+  analizza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Catena
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/catena.py ${{ inputs.cig }}
+      - name: Schede
+        run: python tools/abbonati.py schede | tail -2 || true
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          git add -A analisi/ resoconti/ coerenza2/ revisione/ g/ abbonati/ && git commit -q -m "Catena di analisi $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 7; done; exit 1

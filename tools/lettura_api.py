@@ -11,6 +11,7 @@ Costo calcolato dai token reali restituiti dall'API (prezzi batch di platform.cl
 Uso: ANTHROPIC_API_KEY=... python3 tools/lettura_api.py CIG [CIG ...]
 """
 import json, os, re, sys, time, urllib.request
+BASE = __import__("os").environ.get("BASE_API", "prove_api")   # prove: prove_api/ · produzione: analisi/
 sys.path.insert(0, "tools")
 from riduci import riduci
 
@@ -144,9 +145,9 @@ def main(cigs):
             conti[c]["lettura"] = [conti[c]["lettura"][0] + i_, conti[c]["lettura"][1] + o_, conti[c]["lettura"][2] + e_]
             sez.append(f"## parte_{i + 1:03d}" + (f" [ATTENZIONE: {stop}]" if stop != "end_turn" else "") + f"\n{t or ''}")
         appunti[c] = "\n\n".join(sez)
-        os.makedirs(f"prove_api/{c}", exist_ok=True)
-        open(f"prove_api/{c}/appunti{SUF}.md", "w").write(appunti[c])
-        json.dump(conti[c], open(f"prove_api/{c}/costo_lettura{SUF}.json", "w"), indent=1)
+        os.makedirs(f"{BASE}/{c}", exist_ok=True)
+        open(f"{BASE}/{c}/appunti{SUF}.md", "w").write(appunti[c])
+        json.dump(conti[c], open(f"{BASE}/{c}/costo_lettura{SUF}.json", "w"), indent=1)
     if os.environ.get("SOLO_LETTURA"):
         return conti
     rich = [{"custom_id": c, "params": {
@@ -159,9 +160,9 @@ def main(cigs):
         conti[c]["sintesi"] = list(costo(u, SINTESI))
         conti[c]["sintesi_stop"] = stop
         js = re.search(r"\{.*\}", t or "", re.S)
-        open(f"prove_api/{c}/estratto.json", "w").write(js.group(0) if js else (t or ""))
+        open(f"{BASE}/{c}/estratto.json", "w").write(js.group(0) if js else (t or ""))
         conti[c]["totale_$"] = round(conti[c]["lettura"][2] + conti[c]["sintesi"][2], 4)
-        json.dump(conti[c], open(f"prove_api/{c}/costo.json", "w"), indent=1)
+        json.dump(conti[c], open(f"{BASE}/{c}/costo.json", "w"), indent=1)
         print(c, json.dumps(conti[c]), flush=True)
     tot = sum(conti[c]["totale_$"] for c in cigs)
     print(f"COSTO TOTALE: {tot:.4f} $ per {len(cigs)} gare (media {tot / len(cigs):.4f} $)")

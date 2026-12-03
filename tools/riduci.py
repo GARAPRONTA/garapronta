@@ -39,7 +39,7 @@ def solo_numeri(riga):
 
 def corpus():
     conta = collections.Counter()
-    gare = glob.glob("testi/2026/*/*/*/testi.json.gz")
+    gare = glob.glob("testi/*/*/*/*/testi.json.gz")
     for f in gare:
         try:
             docs = json.load(gzip.open(f))
@@ -59,7 +59,7 @@ def corpus():
 def riduci(cig):
     std = set(json.load(gzip.open(STD, "rt"))["frasi"])
     docs = []
-    for f in sorted(glob.glob(f"testi/2026/*/*/{cig}/testi.json.gz")) + sorted(glob.glob(f"testi/2026/*/*/{cig}/computo.json.gz")):
+    for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz")) + sorted(glob.glob(f"testi/*/*/*/{cig}/computo.json.gz")):
         docs += json.load(gzip.open(f))
     viste, out = set(), []
     stat = collections.Counter()

@@ -9,6 +9,7 @@
 Uso: python3 tools/controlli_codice.py CIG [suffisso]   (legge prove_api/CIG/bozza_v2<suf>.json e verifica_v2<suf>.json)
 """
 import datetime as dt, glob, gzip, itertools, json, re, sys
+BASE = __import__("os").environ.get("BASE_API", "prove_api")   # prove: prove_api/ · produzione: analisi/
 sys.path.insert(0, "pipeline")
 from coerenza import NUMX, _n, euro, migliori, totale_computo
 
@@ -45,9 +46,9 @@ def anac(cig):
 
 def documenti(cig):
     docs = []
-    for f in glob.glob(f"testi/2026/*/*/{cig}/*.json.gz"):
+    for f in glob.glob(f"testi/*/*/*/{cig}/*.json.gz"):
         docs += [(d.get("nome", ""), d.get("tipo", ""), d.get("testo") or "") for d in json.load(gzip.open(f))]
-    return migliori(docs), glob.glob(f"testi/2026/*/*/{cig}")[0].split("/")[1:4]
+    return migliori(docs), glob.glob(f"testi/*/*/*/{cig}")[0].split("/")[1:4]
 
 
 def importi_gara(docs):
@@ -86,9 +87,9 @@ def date_in(testo):
 
 
 def main(cig, suf=""):
-    B = js(f"prove_api/{cig}/bozza_v2{suf}.json")
-    V = js(f"prove_api/{cig}/verifica_v2{suf}.json")
-    P = json.load(open(f"prove_api/{cig}/pacchetto_v2{suf}.json"))
+    B = js(f"{BASE}/{cig}/bozza_v2{suf}.json")
+    V = js(f"{BASE}/{cig}/verifica_v2{suf}.json")
+    P = json.load(open(f"{BASE}/{cig}/pacchetto_v2{suf}.json"))
     docs, (anno, mese, giorno) = documenti(cig)
     pubblicata = dt.date(int(anno), int(mese), int(giorno))
     A = anac(cig)
@@ -203,7 +204,7 @@ def main(cig, suf=""):
 
     out = {"cig": cig, "pubblicata": str(pubblicata), "anac": {"importo": v_anac, "scadenza": A.get("s")},
            "controlli": controlli, "correzioni": correzioni, "verifica": V}
-    json.dump(out, open(f"prove_api/{cig}/finale{suf or '_v2'}.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(out, open(f"{BASE}/{cig}/finale{suf or '_v2'}.json", "w"), ensure_ascii=False, indent=1)
     print(f"== {cig}")
     for c in controlli:
         print(f"  [{c['esito']}] {c['tipo']}: {c['testo']}")
