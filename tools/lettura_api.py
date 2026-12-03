@@ -48,7 +48,9 @@ Scrivi SOLO un oggetto JSON (niente testo fuori dal JSON) con queste chiavi:
 - "da_chiarire": lista di punti poco chiari o mancanti che conviene chiedere alla stazione appaltante, con citazioni.
 REGOLE ASSOLUTE: ogni "testo" di citazione deve essere copiato ESATTAMENTE da una CIT degli appunti, senza cambiare
 una parola. Nessun dato senza citazione. Non inventare nulla. Se due appunti dicono cose diverse sullo stesso dato,
-non scegliere: mettilo nelle contraddizioni."""
+non scegliere: mettilo nelle contraddizioni.
+SII CONCISO: "valore" al massimo 40 parole; al massimo 2 citazioni per campo (le più precise); citazioni brevi
+(la parte che contiene il dato, max 25 parole). Il JSON deve essere completo e valido."""
 
 
 def api(metodo, percorso, corpo=None):
@@ -115,6 +117,15 @@ def main(cigs):
         "messages": [{"role": "user", "content": f"Gara CIG {c}, parte {i + 1} di {len(P[c])}.\n\n{t}"}]}}
         for c in cigs for i, t in enumerate(P[c])]
     R = batch(rich, "lettura")
+    rifare = [r for r in rich if R.get(r["custom_id"], (None, {}, ""))[0] is None or R[r["custom_id"]][2] == "max_tokens"]
+    if rifare:
+        for r in rifare:
+            r["params"]["max_tokens"] = 64000
+        R2 = batch(rifare, "lettura-ripetuta")
+        for k, (t, u, stop) in R2.items():   # si pagano entrambi i tentativi
+            u0 = R[k][1]
+            somma = {x: (u0.get(x) or 0) + (u.get(x) or 0) for x in ("input_tokens", "output_tokens")}
+            R[k] = (t, somma, stop)
     conti = {c: {"lettura": [0, 0, 0.0], "sintesi": [0, 0, 0.0], "parti": len(P[c]), "parti_fallite": 0} for c in cigs}
     appunti = {}
     for c in cigs:
@@ -131,7 +142,7 @@ def main(cigs):
         os.makedirs(f"prove_api/{c}", exist_ok=True)
         open(f"prove_api/{c}/appunti.md", "w").write(appunti[c])
     rich = [{"custom_id": c, "params": {
-        "model": SINTESI, "max_tokens": 32000, "system": SYS_SINTESI,
+        "model": SINTESI, "max_tokens": 64000, "system": SYS_SINTESI,
         "messages": [{"role": "user", "content": f"Gara CIG {c}. Appunti completi ({len(P[c])} parti):\n\n{appunti[c]}"}]}}
         for c in cigs]
     S = batch(rich, "sintesi")
