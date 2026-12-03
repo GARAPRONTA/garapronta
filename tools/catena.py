@@ -164,8 +164,11 @@ def main(argv):
     if not lista:
         return
     cigs = [c for c, _ in lista]
-    lettura_api.main(cigs)            # lettura completa (Haiku)
-    lettura_api2.main(cigs)           # bozza (Haiku) + verifica sugli originali (Sonnet)
+    if os.environ.get("RIPRENDI") == "1":     # lettura completa già fatta: si riparte dagli appunti salvati, senza ripagarla
+        cigs = [c for c in cigs if os.path.exists(f"{BASE}/{c}/appunti.md")]
+    else:
+        lettura_api.main(cigs)            # lettura completa (Haiku)
+    lettura_api2.main(cigs)               # bozza (Haiku) + verifica sugli originali (Sonnet)
     for c in cigs:
         try:
             CC.main(c, "")            # controlli del programma -> finale_v2.json
@@ -173,6 +176,9 @@ def main(argv):
         except Exception as e:
             print(f"[catena] {c}: controlli non riusciti {e!r}", flush=True)
     pronte = [(c, g) for c, g in lista if os.path.exists(f"{BASE}/{c}/finale.json")]
+    if not pronte:
+        print("[catena] nessuna gara pronta per la scheda", flush=True)
+        return
     R = batch([{"custom_id": c, "params": {"model": SINTESI, "max_tokens": 32000, "system": SYS_SCHEDA,
                 "output_config": {"effort": "medium"},
                 "messages": [{"role": "user", "content": json.dumps(materiale(c, g), ensure_ascii=False)}]}}
@@ -182,7 +188,7 @@ def main(argv):
     for c, g in pronte:
         t, u, stop = R.get(c, (None, {}, "assente"))
         try:
-            S = CC.js_testo(t) if hasattr(CC, "js_testo") else json.loads(re.search(r"\{.*\}", t or "", re.S).group(0))
+            S = CC.js_testo(t)
         except Exception as e:
             print(f"[catena] {c}: scheda non valida ({stop}) {e!r}", flush=True)
             continue

@@ -115,8 +115,11 @@ def pacchetto(cig, bozza, orig):
 
 
 def js(t):
-    m = re.search(r"\{.*\}", t or "", re.S)
-    return json.loads(m.group(0)) if m else {}
+    from controlli_codice import js_testo
+    try:
+        return js_testo(t)
+    except ValueError:
+        return {}
 
 
 def main(cigs):

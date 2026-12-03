@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       cig: { description: "CIG separati da spazio (vuoto = tutte quelle da fare)", required: false, default: "" }
+      riprendi: { description: "1 = riparti dagli appunti della lettura completa già salvati", required: false, default: "" }
 permissions:
   contents: write
 concurrency: { group: catena, cancel-in-progress: false }
@@ -21,9 +22,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - run: pip install -q json-repair
       - name: Catena
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RIPRENDI: ${{ inputs.riprendi }}
         run: python tools/catena.py ${{ inputs.cig || '' }}
       - name: Schede
         run: python tools/abbonati.py schede | tail -2 || true

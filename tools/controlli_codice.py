@@ -18,8 +18,24 @@ MESI = {m: i + 1 for i, m in enumerate("gennaio febbraio marzo aprile maggio giu
 GIORNI = "lunedì martedì mercoledì giovedì venerdì sabato domenica".split()
 
 
+def js_testo(t):
+    """JSON dal testo di un modello; se è malformato (virgolette non chiuse, virgole mancanti) lo ripara."""
+    m = re.search(r"\{.*\}", t or "", re.S)
+    if not m:
+        raise ValueError("nessun JSON nel testo")
+    try:
+        return json.loads(m.group(0))
+    except json.JSONDecodeError:
+        import json_repair     # pacchetto json-repair, installato nel workflow
+        r = json_repair.loads(m.group(0))
+        if not isinstance(r, dict) or not r:
+            raise
+        print("[json] testo del modello riparato", file=sys.stderr)
+        return r
+
+
 def js(f):
-    return json.loads(re.search(r"\{.*\}", open(f).read(), re.S).group(0))
+    return js_testo(open(f).read())
 
 
 def anac(cig):
