@@ -1,0 +1,604 @@
+{
+ "cig": "BD80210944",
+ "pubblicata": "2026-10-28",
+ "anac": {
+  "importo": 5596809,
+  "scadenza": "2026-12-04"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 5.596.809,00 €."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: VT_SPDC_E_CE_01_00_Computo Metrico Estimativo.PDF 2.458.585,60 €; VT_SPDC_E_CE_02_00_Cme_opere_propedeutiche.PDF 586.969,11 €; VT_SPDC_E_CE_03_00_Cme_opere_accessorie.PDF 374.355,07 €"
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (53 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Il disciplinare riporta 3.419.909,78 (base) + 78.095,68 (sicurezza) = 3.498.005,46, e il calcolo torna. Il capitolato riporta 3.123.650,39 (lavori 3.045.554,71 + sicurezza). La differenza di 374.355,07 coincide con la voce A1.2 'opere accessorie' del quadro economico dei fondi aziendali (QE_02). Il dato vale come da disciplinare, ma il perimetro dei lavori va chiarito. Il QE A+B 3.352.212,06 (somme a disposizione e IVA incluse) e il PSC 3.000.000 (importo presunto) hanno basi diverse e non sono confronti validi."
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "La base di gara è 3.419.909,78 nel disciplinare e 3.045.554,71 nel capitolato. Il contesto dice che la base comprende i costi della manodopera. L'affermazione che manodopera e sicurezza siano esclusi dal ribasso non è confermata per la manodopera."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "Disciplinare 1.070.920,36 e capitolato 917.390,38 sono confermati e non coincidono, perché poggiano su basi di lavori diverse. Il 834.614,66 del computo di incidenza riguarda solo 2.458.585,60 di lavori. Il richiamo alla non ribassabilità (art. 41 c.14) non compare nei contesti. Il capitolato cita ancora l'art. 23 c.16 del D.Lgs. 50/2016."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "78.095,68 non soggetti a ribasso risultano nel disciplinare, nel capitolato e nel QE (voce A2). Nel capitolato le etichette A/B sono confuse ('non compresi al punto B')."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Disciplinare: OG1 2.017.398,84 (58,99%) e OG11 1.402.510,94 (41,01%), la cui somma fa 3.419.909,78. Il capitolato conferma che l'appalto è a corpo con offerta a unico ribasso."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "395 giorni naturali e consecutivi, confermati da disciplinare e capitolato. Il PSC riporta 'Durata in giorni (presunta): 395', quindi non è vero che il campo sia vuoto."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare richiede OG1 IV bis e OG11 IV, mentre il capitolato indica OS30 come prevalente e altre scorporabili. Il riferimento al 'capogruppo mandatario' non è nei contesti. I requisiti compaiono sia in 6.2 a) (capacità economica) sia in 6.3 b) (capacità tecnica)."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Offerta economicamente più vantaggiosa (miglior rapporto qualità/prezzo) con inversione procedimentale ex art. 107 c.3. Il disciplinare scrive 'd.lgs. 36/26' in un punto e 36/2023 in un altro: è un refuso."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio, e la mancata effettuazione è causa di esclusione. I dettagli (preavviso di 3 giorni, attestato) non compaiono nei contesti forniti: vanno verificati nel testo integrale."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Il disciplinare rinvia a data e ora indicate sulla Piattaforma STELLA, a pena di irricevibilità. Nessuna data assoluta nei documenti e nessuna rettifica fornita. Il disciplinare è firmato il 23.10.2026 e oggi è il 3.12.2026: verificare subito sulla piattaforma se il termine è già scaduto."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti almeno 15 giorni prima della scadenza offerte, risposte almeno 6 giorni prima. Le date assolute dipendono dalla scadenza sulla piattaforma."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria 2% = 69.960,11, coerente con 3.498.005,46. Garanzia definitiva ex art. 117 alla stipula. I 270 giorni di validità e le percentuali di riduzione non sono nei contesti forniti. Il disciplinare indica IBAN BNL intestato all'ASL Viterbo per la cauzione."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "ASL Viterbo, Via Enrico Fermi 15, RUP Ing. Angelo Ricci, confermati da disciplinare, relazione generale e schema di contratto. La citazione del PSC su un RUP a Lecce non è stata ritrovata nel testo originale e non è verificata."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Per la gara è competente il TAR Lazio (Roma). Per il contratto il foro è 'territorialmente competente in via esclusiva' (arbitrato escluso) e non è indicato esplicitamente. Il disciplinare richiama il collegio consultivo tecnico ex art. 215. La composizione di 3 membri non è nei contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto nel limite del 50%, senza ulteriore subappalto. Le prestazioni vanno indicate in offerta, altrimenti il subappalto è vietato. Il capitolato richiama l'autorizzazione della stazione appaltante per le categorie scorporabili."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo totale e base di gara: disciplinare vs capitolato",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare ha base di gara 3.419.909,78 (totale 3.498.005,46). Il capitolato ha lavori 3.045.554,71 (totale 3.123.650,39). La differenza è 374.355,07, pari alla voce 'opere accessorie' A1.2 del QE_02: 2.458.585,60 + 586.969,11 = 3.045.554,71, mentre con 374.355,07 si arriva a 3.419.909,78. Il capitolato e il computo sembrano quindi escludere le opere accessorie, che il disciplinare invece include. Il QE (3.352.212,06 e 1.373.116,53, con somme a disposizione e IVA) e il PSC (3.000.000 presunto) hanno basi diverse e non sono contraddizioni.",
+    "perche_conta": "Cambia la base di gara, la soglia di anomalia, la garanzia e il perimetro dei lavori da prezzare. Un'offerta su un perimetro sbagliato è a rischio.",
+    "domanda_alla_stazione_appaltante": "Le opere accessorie (374.355,07) sono comprese nell'appalto? La base di gara corretta è 3.419.909,78 o 3.045.554,71, e quale elaborato prevale?"
+   },
+   {
+    "titolo": "Importo lavori a base d'asta (3.419.909,78 vs 3.045.554,71)",
+    "esito": "vera_rilevante",
+    "motivo": "È la stessa discordanza della voce precedente. Il capitolato etichetta il totale dei lavori con '(B)' e nella tabella la sicurezza è indicata come 'non compresi al punto B', con etichette confuse. La sostanza non cambia: 374.355,07 di differenza sul perimetro dei lavori.",
+    "perche_conta": "Determina su quale importo si calcola il ribasso e quali lavorazioni sono comprese.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'importo ribassabile è 3.419.909,78 (disciplinare) e che le opere accessorie sono a corpo?"
+   },
+   {
+    "titolo": "Importo opere propedeutiche nel quadro economico (QE_01 vs QE_02)",
+    "esito": "falsa",
+    "motivo": "QE_01 è il quadro dei fondi DGR (A = 2.536.681,28) e QE_02 quello dei fondi aziendali (A = 961.324,18). Sono due parti di finanziamento diverse. La loro somma dei lavori, 2.458.585,60 + 961.324,18, è 3.419.909,78, e quindi coincide con la base del disciplinare.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Manodopera stimata (1.070.920,36 vs 917.390,38)",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica 1.070.920,36 (circa 31,3% della base) e il capitolato 917.390,38 (circa 30,1% di 3.045.554,71). Sono basi di lavori diverse e le cifre non coincidono. Il valore di 834.614,66 (33,947%) del computo di incidenza vale solo per i 2.458.585,60 del computo e non è un terzo valore concorrente.",
+    "perche_conta": "Il costo della manodopera indicato dalla stazione appaltante non è ribassabile e incide sulla congruità dell'offerta e sull'anomalia.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto dei costi della manodopera da considerare nell'offerta, calcolato su quale base di lavori?"
+   },
+   {
+    "titolo": "Codice CPV della categoria OG11",
+    "esito": "vera_minore",
+    "motivo": "Il CPV 4521000-2 ha una cifra in meno rispetto al formato di 8 cifre ed è un refuso. È un dato anagrafico di tabella.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Categorie SOA richieste: disciplinare vs capitolato",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede OG1 classifica IV bis e OG11 classifica IV. Il capitolato indica OS30 come prevalente (563.516,34) e scorporabili OG01, OS03, OS28 e altre. Le categorie e le percentuali non coincidono: ad esempio 563.516,34 non è il 27,453% di 3.045.554,71.",
+    "perche_conta": "Determina i requisiti di partecipazione, la necessità di RTI o avvalimento e le lavorazioni subappaltabili.",
+    "domanda_alla_stazione_appaltante": "Quali categorie e classifiche SOA sono richieste per partecipare? Prevale il disciplinare (OG1/OG11) o il capitolato (OS30, OG01, OS03, OS28)?"
+   },
+   {
+    "titolo": "Punteggio tecnico massimo e ripartizione dei sub-criteri",
+    "esito": "vera_rilevante",
+    "motivo": "Il testo non dice 'B = 70 e totale 120'. Le tabelle riportano Criterio A max 50, Criterio B max 30 e totale 70, mentre l'offerta tecnica vale 80 punti nel prospetto generale. Mancano quindi 10 punti. I sub-criteri A.1 (39) + A.2 (3) + A.3 (3) fanno 45 e non 50.",
+    "perche_conta": "Il punteggio massimo dell'offerta tecnica e la sua ripartizione orientano la strategia di gara e il peso dell'offerta economica.",
+    "domanda_alla_stazione_appaltante": "Quanto vale davvero l'offerta tecnica (80 o 70) e come sono ripartiti i punteggi tra i criteri A e B?"
+   },
+   {
+    "titolo": "Punteggio massimo sub-criterio B.2 (EMAS/ISO 14001)",
+    "esito": "vera_minore",
+    "motivo": "Il titolo indica max 6 punti, mentre la regola di attribuzione assegna 5 punti per la certificazione presente.",
+    "perche_conta": "Differenza di un punto sull'offerta tecnica.",
+    "domanda_alla_stazione_appaltante": "Il punteggio per B.2 è 5 o 6 punti?"
+   },
+   {
+    "titolo": "Soglia automezzi ecologici",
+    "esito": "falsa",
+    "motivo": "La tabella riporta subpunteggi 4 (elettrici), 3 (ibridi) e 2 (GPL) con soglia di 3 automezzi. Il massimo di 12 punti equivale a 3 veicoli elettrici (3×4). Non c'è discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità dei pali trivellati (1.120 m vs 1.300 m)",
+    "esito": "vera_rilevante",
+    "motivo": "Il computo (CE_01) misura 1.120 m a 69,00 €/m, pari a 77.280. L'incidenza manodopera (CD_01) riporta 1.300 m a 69,00, pari a 89.700. Sembra la stessa voce di pali Ø400 con quantità diverse (180 m e 12.420 € di differenza). Il titolo originale ('durata e numero di pali') era fuorviante.",
+    "perche_conta": "La quantità dei pali incide sul prezzo a corpo e sul rischio di fondazioni.",
+    "domanda_alla_stazione_appaltante": "Quale quantità di pali trivellati (1.120 m o 1.300 m) è corretta per la formulazione dell'offerta?"
+   },
+   {
+    "titolo": "Lunghezza dei pali di fondazione (6 m e 10 m)",
+    "esito": "vera_rilevante",
+    "motivo": "La tavola di fondazione mostra plinti su pali L 6 m e L 10 m (Ø400). La relazione strutture dice 'ogni plinto ... 2 pali Ø40 di lunghezza 10 m' e il computo (1.000 + 120 m, con moltiplicatore 10) è coerente con tutti i pali da 10 m.",
+    "perche_conta": "Cambia le quantità di perforazione e calcestruzzo e il rischio di fondazione.",
+    "domanda_alla_stazione_appaltante": "Quanti pali sono da 6 m e quanti da 10 m? Il computo è allineato alla tavola?"
+   },
+   {
+    "titolo": "Superficie del fabbricato (905 mq vs 970 mq)",
+    "esito": "vera_minore",
+    "motivo": "La relazione architettonica indica 905 mq lordi e quella delle strutture circa 970 mq. Il 768,30 mq della relazione generale è invece la somma delle superfici funzionali nette, quindi non è confrontabile.",
+    "perche_conta": "Differenza descrittiva che incide poco sulle quantità, che sono nel computo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie coperta (2.000 m2 di cui 1.200 m2)",
+    "esito": "falsa",
+    "motivo": "Le due relazioni riportano la stessa cifra e non si contraddicono tra loro. La formulazione 'superficie coperta 2.000 m2 di cui 1.200 coperti' è però imprecisa rispetto ai 905-970 mq di fabbricato (vedi segnalazioni).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pavimento dei servizi igienici (PVC vs gres)",
+    "esito": "vera_rilevante",
+    "motivo": "La stessa relazione architettonica dice che in tutti i locali sarà posato PVC (R10 nei servizi igienici) e, altrove, che nei tre servizi igienici sarà posato gres porcellanato.",
+    "perche_conta": "Materiali e lavorazioni diversi, con effetto sul prezzo a corpo.",
+    "domanda_alla_stazione_appaltante": "Nei tre servizi igienici il pavimento è in PVC R10 o in gres porcellanato?"
+   },
+   {
+    "titolo": "Telaio degli infissi esterni (PVC vs alluminio)",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione generale e la voce di computo (A16.02.002.c) prevedono PVC. La relazione architettonica ha il titolo 'SERRAMENTI IN ALLUMINIO A TAGLIO TERMICO' ma 'Tipo di telaio PVC a taglio termico' nella scheda. Le tavole del tunnel indicano alluminio anodizzato.",
+    "perche_conta": "Materiale e prezzo dei serramenti cambiano in modo sensibile.",
+    "domanda_alla_stazione_appaltante": "Il telaio dei serramenti esterni è in PVC o in alluminio a taglio termico? Quale elaborato prevale?"
+   },
+   {
+    "titolo": "Materiale dei serramenti nel computo (PVC vs alluminio nelle tavole)",
+    "esito": "vera_rilevante",
+    "motivo": "È la stessa discordanza della voce precedente: voce di computo in PVC contro tavole del tunnel in alluminio anodizzato.",
+    "perche_conta": "Vedi voce precedente.",
+    "domanda_alla_stazione_appaltante": "Vedi voce precedente."
+   },
+   {
+    "titolo": "Tipo di collegamento blocco SPDC - P.O. (passerella vs tunnel)",
+    "esito": "vera_minore",
+    "motivo": "La relazione architettonica parla di 'passerella coperta', mentre le relazioni strutture e opere accessorie descrivono un tunnel di circa 80 mq in struttura mista. Si tratta quasi certamente della stessa opera descritta con termini diversi.",
+    "perche_conta": "L'opera è descritta in dettaglio nel tunnel.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ambito della pensilina (docx vs pdf)",
+    "esito": "vera_minore",
+    "motivo": "Due versioni della stessa relazione: la docx copre solo il portico, la pdf anche i locali tecnici in copertura.",
+    "perche_conta": "Piccolo scostamento di superficie coperta.",
+    "domanda_alla_stazione_appaltante": "Quale versione della relazione opere accessorie è vincolante?"
+   },
+   {
+    "titolo": "Gas medicali previsti",
+    "esito": "vera_minore",
+    "motivo": "L'elenco sintetico delle opere citava 'ossigeno e vuoto', mentre la relazione gas include nella tabella di distribuzione anche aria e azoto per strumenti chirurgici. Non è chiaro se quei gas siano effettivamente previsti.",
+    "perche_conta": "Se previsti, aumentano le lavorazioni impiantistiche.",
+    "domanda_alla_stazione_appaltante": "I gas medicali previsti comprendono anche aria e azoto per strumenti chirurgici?"
+   },
+   {
+    "titolo": "Isolamento termico a parete (lana di roccia vs lana di vetro)",
+    "esito": "vera_minore",
+    "motivo": "La prescrizione generale del capitolato richiede lana di roccia, mentre la lavorazione specifica (46.2.KM1.01.D) prevede lana di vetro densità 40 kg/m³, spessore 4 cm.",
+    "perche_conta": "Differenza di materiale e di costo contenuta; vale la voce di elenco prezzi.",
+    "domanda_alla_stazione_appaltante": "Il materiale isolante a parete è lana di roccia o lana di vetro?"
+   },
+   {
+    "titolo": "Temperature di applicazione dei prodotti (30 °C vs 25 °C)",
+    "esito": "falsa",
+    "motivo": "Il limite di 30 °C riguarda l'applicazione di prodotti di finitura murali, quello di 25 °C un trattamento protettivo specifico. Sono prodotti diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Autonomia batteria centrale antincendio (30 h vs 72 h)",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato indica batteria con carica minima di 30 ore per la centrale di rivelazione e 72 ore per la centrale di rivelazione e spegnimento. Non è chiaro se siano due centrali diverse o la stessa.",
+    "perche_conta": "Specifica tecnica che influisce poco sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Qual è l'autonomia richiesta per la centrale antincendio (30 o 72 ore)?"
+   },
+   {
+    "titolo": "Categoria di sottosuolo sismico (E vs D)",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione strutture usa categoria di sottosuolo E e la geotecnica categoria D. Le Vs30 della relazione geologica (413 e 459 m/s) corrisponderebbero invece alla categoria B (vedi segnalazioni).",
+    "perche_conta": "La categoria incide sull'azione sismica di progetto e quindi sul dimensionamento delle strutture di fondazione e sul rischio di variante.",
+    "domanda_alla_stazione_appaltante": "Quale categoria di sottosuolo è valida per il progetto? Le strutture sono verificate con la categoria corretta?"
+   },
+   {
+    "titolo": "Vita nominale di progetto (50 vs 100 anni)",
+    "esito": "falsa",
+    "motivo": "Il 'VN = 50 anni' è l'intestazione della tabella dei copriferri per costruzioni ordinarie, seguita dal riferimento ai 100 anni. Il progetto usa VN 100 e classe d'uso IV (VR = 200). Non è una discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Vs30 (459 m/s vs 413 m/s)",
+    "esito": "falsa",
+    "motivo": "I due valori compaiono in sezioni diverse della relazione geologica (pagine 38 e 53) e sono probabilmente di indagini MASW diverse. I contesti non dimostrano che siano lo stesso dato. Il coefficiente DPSH non è nei contesti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Periodo di ritorno e accelerazione sismica",
+    "esito": "falsa",
+    "motivo": "Il testo cita il Tr di 50 anni della mappa INGV, mentre la tabella 5 riporta i parametri per i vari stati limite (SLV, Tr 1898, ag 0,203). Sono basi di calcolo diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di fondazione (dirette vs indirette a pali)",
+    "esito": "vera_rilevante",
+    "motivo": "La stessa relazione geotecnica, al capitolo 'Scelta tipologica', indica prima 'fondazioni dirette' e poi 'fondazioni indirette di tipo a pali'. Le strutture e il computo prevedono pali.",
+    "perche_conta": "Pali o fondazioni dirette cambiano costi, tempi e rischio dell'opera.",
+    "domanda_alla_stazione_appaltante": "La fondazione è su pali, come da computo e tavole, e la dicitura 'dirette' è un refuso?"
+   },
+   {
+    "titolo": "Denominazione del committente della relazione geologica (Cartolano / Cartolono)",
+    "esito": "vera_minore",
+    "motivo": "Refuso nel nome dello studio sui certificati di laboratorio.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nello schema di contratto e nella tavola topografica",
+    "esito": "vera_minore",
+    "motivo": "Lo schema di contratto indica ASL di Viterbo. La 'Regione Lazio' compare nel cartiglio della tavola e il committente resta ASL Viterbo in tutti gli altri documenti.",
+    "perche_conta": "Il committente contrattuale è ASL Viterbo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP e Responsabile dei Lavori nel PSC",
+    "esito": "falsa",
+    "motivo": "La citazione sul Responsabile dei Lavori del PSC (Lecce) non è stata ritrovata nel testo originale e il contesto non conferma la discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione e indirizzo del cantiere",
+    "esito": "vera_minore",
+    "motivo": "Il PSC scrive 'Sammarinese' e 'Stada Sammartinese' (refusi). Il disciplinare cita 'Ospedale Santa Rosa, Via Sammartinese 30, località Belcolle', mentre gli altri documenti parlano del P.O. di Belcolle. Il luogo è comunque lo stesso.",
+    "perche_conta": "Refusi di indirizzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimenti ad altri progetti nel capitolato",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato cita 'Edificio casa della comunità Monfalcone - Verde pensile' come destinazione di una lavorazione, residuo di un altro progetto. L'elenco prezzi riporta correttamente 'OPERE SPDC BELCOLLE'.",
+    "perche_conta": "Va capito se verde pensile e relative piantumazioni sono realmente previsti.",
+    "domanda_alla_stazione_appaltante": "Il verde pensile (NP.OC.047) e le piantumazioni sono previsti in questo progetto?"
+   },
+   {
+    "titolo": "Relazione di prestazione energetica di altro progetto (Matino, ASL Lecce)",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione di prestazione energetica riguarda la Casa di Comunità di Matino (LE) con committente ASL Lecce e classificazione E3 'CdC'. Non è la relazione del nuovo SPDC di Viterbo. Il PSC con RUP a Lecce suggerisce un riuso di modelli di altri progetti.",
+    "perche_conta": "I requisiti energetici e termici del progetto non sono verificabili sul documento fornito e possono implicare scelte di materiali e impianti diverse.",
+    "domanda_alla_stazione_appaltante": "Qual è la relazione di prestazione energetica valida per l'edificio SPDC di Viterbo?"
+   },
+   {
+    "titolo": "Finanziamento: DGR/fondi aziendali vs obblighi PNRR",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare cita fondi DGR 723/2021, DGR 406/2020 e fondi aziendali. Lo schema di contratto richiama invece obblighi specifici da PNRR e 'Contratti Specifici', tipici di un altro schema.",
+    "perche_conta": "Obblighi PNRR (rendicontazione, DNSH, pagamenti) comportano oneri documentali e vincoli aggiuntivi.",
+    "domanda_alla_stazione_appaltante": "L'appalto è finanziato con fondi PNRR? Si applicano gli obblighi dell'articolo 6 dello schema di contratto?"
+   },
+   {
+    "titolo": "Numero di interventi e lotti",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica lotto unico. Il PSC dice che il progetto sarà suddiviso in tre interventi con fonti di finanziamento separate. Questo si lega alla differenza di perimetro dei lavori (opere accessorie, importi QE e capitolato).",
+    "perche_conta": "Il perimetro dell'appalto e dei lavori da offrire potrebbe non coincidere con quello descritto nei progetti.",
+    "domanda_alla_stazione_appaltante": "Il contratto comprende tutti e tre gli interventi del PSC o solo il primo?"
+   },
+   {
+    "titolo": "Natura dei lavori: manutenzione vs realizzazione",
+    "esito": "falsa",
+    "motivo": "I contesti mostrano solo la realizzazione del nuovo blocco SPDC, con attività sanitarie in corso non interrompibili. L'oggetto 'manutenzione' non è confermato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di gruppi frigo (due nella relazione acustica, uno nel computo)",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione acustica prevede 'un gruppo UTA e due gruppi frigo'. Il computo propedeutiche riporta una sola voce di centrale termofrigorifera da 75.407,66. Il titolo originale (potenza fotovoltaico) non è supportato dai contesti.",
+    "perche_conta": "Un secondo gruppo frigo non computato inciderebbe in modo significativo sul costo.",
+    "domanda_alla_stazione_appaltante": "Quanti gruppi frigo sono previsti e quanti sono nel computo?"
+   },
+   {
+    "titolo": "Giorni di lavorazione dell'impresa civile nel PSC",
+    "esito": "falsa",
+    "motivo": "Si tratta di fasi diverse (realizzazione area di cantiere e allestimento depositi), con periodi diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sistema elettrico di neutro (TN vs TT)",
+    "esito": "vera_minore",
+    "motivo": "La relazione impianti elettrici riporta 'Sistema TN' nel capitolo 4.3 e 'Sistema TT' in un altro punto. È una norma tecnica ripetuta con riferimento diverso.",
+    "perche_conta": "Va chiarito per il dimensionamento delle protezioni, con effetto contenuto sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Il sistema di distribuzione è TN o TT?"
+   },
+   {
+    "titolo": "Pendenze degli scarichi",
+    "esito": "falsa",
+    "motivo": "Lo 0,5% è la pendenza minima per gli allacci delle singole apparecchiature, il 2% è la prescrizione specifica per le diramazioni dei servizi igienici. Sono ambiti diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Classe acustica dell'area (Classe II industriale vs residenziale)",
+    "esito": "vera_minore",
+    "motivo": "La relazione acustica definisce la Classe II come 'prevalentemente industriale' in un punto e 'prevalentemente residenziale' in un altro. I limiti riportati (50/40 emissione, 55/45 immissione) sono quelli della Classe II e quindi 'industriale' è un refuso.",
+    "perche_conta": "Refuso senza effetti sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Distanza del ricettore sensibile (60 m vs 50 m)",
+    "esito": "vera_minore",
+    "motivo": "Il ricettore n.1 (P.O. esistente) è a circa 60 m in un punto e circa 50 m in un altro. I modelli delle macchine non sono nei contesti.",
+    "perche_conta": "Differenza di calcolo del livello sonoro, nella relazione previsionale.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rispetto del clima acustico notturno",
+    "esito": "vera_minore",
+    "motivo": "Il rilievo notturno (45,8 dB(A)) supera di 0,8 il limite di 45, ma la relazione conclude per il rispetto del clima acustico scartando l'eccedenza. Per il P.O. classificato in Classe I il limite notturno è 40 dB(A).",
+    "perche_conta": "Potrebbero servire mitigazioni acustiche sugli impianti esterni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità tramezzature in latero-gesso (628,28 mq vs 796,83 mq)",
+    "esito": "falsa",
+    "motivo": "Sono due voci diverse: la seconda parte da 1.425,11 mq e detrae i 628,28 mq degli ambienti umidi (voce 16). Non è la stessa misura.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità controsoffitto (122,31 mq vs 108,60 mq)",
+    "esito": "falsa",
+    "motivo": "Sono voci di computo diverse (fibre minerali e un'altra voce di controsoffitto), con misure e zone distinte.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore massetto sabbia e cemento (6 cm vs 5 cm)",
+    "esito": "vera_minore",
+    "motivo": "La descrizione di tariffa indica 'circa 6 cm' e l'etichetta della misura 'sp 5 cm'. Il prezzo è al mq.",
+    "perche_conta": "Differenza minima di spessore.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore autolivellante (1,5/2,5 mm vs 1.5 cm)",
+    "esito": "vera_minore",
+    "motivo": "La descrizione dice 1,5/2,5 mm e l'etichetta di misura 1.5 cm: probabile errore di unità. Il prezzo è al mq.",
+    "perche_conta": "Effetto trascurabile sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità portascopino (23 vs 29)",
+    "esito": "falsa",
+    "motivo": "Il portascopino (23 pezzi) e il dispenser sapone (29 pezzi) sono due voci diverse: non c'è alcuna discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Altezza tinteggiatura corridoio (etichetta h=1.7 vs 2,70 m)",
+    "esito": "vera_minore",
+    "motivo": "L'etichetta della voce dice h=1.7 mentre le misure usano 2,700 m.",
+    "perche_conta": "Se l'altezza fosse 1,7 m le quantità sarebbero molto diverse, ma la misura del computo è a corpo.",
+    "domanda_alla_stazione_appaltante": "L'altezza di tinteggiatura è quella delle misure (2,70 e 3,00 m)?"
+   },
+   {
+    "titolo": "Altezza tinteggiatura servizi (etichetta H=1m vs 3,00 m)",
+    "esito": "vera_minore",
+    "motivo": "Stessa incongruenza tra etichetta (H=1m) e altezza misurata (3,000 m).",
+    "perche_conta": "Vedi voce precedente.",
+    "domanda_alla_stazione_appaltante": "Vedi voce precedente."
+   },
+   {
+    "titolo": "Massicciata stradale: graniglia da 10 cm vs 12 cm",
+    "esito": "falsa",
+    "motivo": "Sono due tariffe diverse (B01.03.001.a e .b) con prezzi diversi (5,72 e 6,38 €/mq), per spessori diversi di massicciata. Non si tratta della stessa voce.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quadro economico e computo: opere propedeutiche",
+    "esito": "falsa",
+    "motivo": "Il computo di incidenza classifica 2.458.585,60 sotto 'OPERE - SPDC BELCOLLE' e 0,00 sotto 'opere propedeutiche': sono etichette di super-categorie. L'importo coincide con quello del QE_01.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice di comportamento applicabile",
+    "esito": "vera_minore",
+    "motivo": "La domanda di partecipazione richiama la delibera aziendale n. 33 del 21 gennaio 2014, il patto di integrità la delibera n. 1134 del 04/07/2024.",
+    "perche_conta": "Impegno formale; il modulo è probabilmente non aggiornato.",
+    "domanda_alla_stazione_appaltante": "Qual è il codice di comportamento da dichiarare?"
+   },
+   {
+    "titolo": "Tipo di procedura (procedura aperta vs lettera di invito)",
+    "esito": "vera_minore",
+    "motivo": "La domanda di partecipazione rinvia ai requisiti 'di cui alla lettera di invito', residuo di un modello. Il disciplinare descrive una procedura aperta.",
+    "perche_conta": "Refuso di modulistica.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Quadro SOA da confermare",
+    "esito": "tenere",
+    "motivo": "I requisiti OG1 IV bis e OG11 IV compaiono sia in 6.2 a) sia in 6.3 b) e non coincidono con le categorie del capitolato. Vanno confermati con la stazione appaltante."
+   },
+   {
+    "titolo": "Metodo di attribuzione del coefficiente economico",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta solo il titolo nell'indice; non emerge alcuna anomalia."
+   },
+   {
+    "titolo": "Sub-criterio B.2 assente nell'indice",
+    "esito": "scartare",
+    "motivo": "L'estratto di indice è troncato e il sub-criterio B.2 compare nel testo di valutazione."
+   },
+   {
+    "titolo": "Scadenza offerta e data del disciplinare",
+    "esito": "tenere",
+    "motivo": "La scadenza non compare nei documenti letti e il disciplinare è firmato il 23.10.2026, quindi va verificata subito la data sulla piattaforma STELLA."
+   },
+   {
+    "titolo": "Anticipazione e SAL",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione a supporto."
+   },
+   {
+    "titolo": "Penali e sanzioni contrattuali",
+    "esito": "tenere",
+    "motivo": "Lo schema di contratto rinvia le penali al capitolato, di cui non si hanno gli importi nel testo letto."
+   },
+   {
+    "titolo": "Verifica ISO 11228-3 sulle mansioni",
+    "esito": "scartare",
+    "motivo": "'Dannosa' è la descrizione generica della zona rossa, non l'esito di una mansione."
+   },
+   {
+    "titolo": "Dimensioni plinti e cordoli",
+    "esito": "scartare",
+    "motivo": "Il 'cm' accanto a 1,00 x 2,20 è un refuso di unità, registrato nelle segnalazioni."
+   },
+   {
+    "titolo": "Prezzi LED stagni con stessa descrizione",
+    "esito": "scartare",
+    "motivo": "Sono tariffe diverse (D17.01.003 e D17.01.011) e non c'è evidenza di errore."
+   },
+   {
+    "titolo": "Voce 163 senza prezzo e voce 37 troncata",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra il prezzo dell'allaccio piatto doccia (223,10) e non c'è evidenza sulla voce 37."
+   },
+   {
+    "titolo": "Requisiti di partecipazione: fatturato e rating",
+    "esito": "scartare",
+    "motivo": "Il fatturato minimo di 2 milioni riguarda i requisiti del rating di legalità, non la gara."
+   },
+   {
+    "titolo": "Riferimenti normativi obsoleti",
+    "esito": "scartare",
+    "motivo": "Sono riferimenti ripetuti in relazioni di progetto, senza effetto sull'offerta."
+   },
+   {
+    "titolo": "Riferimento legge regionale barriere",
+    "esito": "scartare",
+    "motivo": "La dichiarazione richiama la L.R. 6/1989 e la relazione la L.R. 10/2018, riferimenti normativi senza effetto sul prezzo."
+   },
+   {
+    "titolo": "Temperatura di applicazione: unità di misura",
+    "esito": "scartare",
+    "motivo": "Sono prodotti diversi, nessuna citazione a supporto."
+   },
+   {
+    "titolo": "Documento senza testo leggibile",
+    "esito": "tenere",
+    "motivo": "Il documento delle sistemazioni esterne non ha testo leggibile e non è verificabile: le opere esterne vanno controllate sul documento originale."
+   },
+   {
+    "titolo": "Rilievo notturno e classe acustica del P.O.",
+    "esito": "scartare",
+    "motivo": "Già trattato come refuso e osservazione nelle contraddizioni acustiche."
+   },
+   {
+    "titolo": "Modifiche contrattuali e revisione prezzi",
+    "esito": "scartare",
+    "motivo": "Clausola formulata nei termini ordinari del Codice, senza anomalie."
+   },
+   {
+    "titolo": "Cauzione in contanti",
+    "esito": "scartare",
+    "motivo": "Il contesto conferma IBAN e intestazione all'ASL Viterbo."
+   },
+   {
+    "titolo": "Fideiussione e schema ministeriale",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta correttamente l'operatività entro 15 giorni."
+   },
+   {
+    "titolo": "Avvalimento e concordato preventivo",
+    "esito": "scartare",
+    "motivo": "Regola ordinaria prevista dal codice della crisi, senza anomalie."
+   },
+   {
+    "titolo": "Criterio mezzi ecologici e punteggio",
+    "esito": "scartare",
+    "motivo": "Il punteggio massimo di 12 punti corrisponde a 3 veicoli elettrici da 4 punti: coerente."
+   },
+   {
+    "titolo": "Manutenzione vs realizzazione",
+    "esito": "scartare",
+    "motivo": "Il piano di manutenzione è un allegato normale di progetto e non è un onere di gara."
+   },
+   {
+    "titolo": "Interferenza con reti esistenti",
+    "esito": "tenere",
+    "motivo": "I collegamenti a reti esistenti avvengono con attività sanitarie non interrompibili: vanno chiariti tempi e modalità di interruzione e relativi oneri."
+   },
+   {
+    "titolo": "Gruppo frigo: coefficiente di offerta",
+    "esito": "tenere",
+    "motivo": "L'analisi prezzi valuta il gruppo frigo a 70.525,20 × 0,6 = 42.315,12, mentre il computo riporta 75.407,66: va verificata la base di prezzo."
+   }
+  ],
+  "segnalazioni": [
+   "Il disciplinare è firmato il 23.10.2026 e oggi è il 3.12.2026: la scadenza di presentazione delle offerte non è nei documenti letti, quindi il termine potrebbe essere già scaduto o imminente. Verificare sulla piattaforma STELLA.",
+   "Le Vs30 della relazione geologica (413 e 459 m/s) corrispondono alla categoria di sottosuolo B (360-800 m/s), mentre le relazioni usano E (strutture) e D (geotecnica). Verificare la categoria usata nel progetto.",
+   "Nella relazione strutture i plinti sono indicati come '1,00 x 2,20 cm': refuso di unità (probabilmente metri).",
+   "Nel capitolato le percentuali delle categorie non tornano con gli importi (es. 563.516,34 indicato come 27,453%, mentre su 3.045.554,71 sarebbe circa 18,5%).",
+   "Il capitolato richiama ancora l'art. 23 c.16 del D.Lgs. 50/2016 per la manodopera, la relazione impianti elettrici il D.Lgs. 50/2016 e il DPR 207/2010, mentre il bando applica il D.Lgs. 36/2023. Il disciplinare scrive 'd.lgs. 36/26' in un punto.",
+   "La relazione architettonica indica 905 mq lordi e quella delle strutture circa 970 mq, contro '2.000 m2 di cui 1.200 coperti' nella relazione generale: formulazione poco chiara e incoerente con il fabbricato.",
+   "Il PSC ha data di prima emissione 05/12/2022 e indica un importo presunto dei lavori di 3.000.000, diverso dalle cifre di gara. Indica anche come persona del committente un geometra (Pierangelo Bianchi), mentre il RUP è l'Ing. Ricci.",
+   "Il disciplinare è un'impresa che opera con attività sanitarie in corso e non interrompibili, senza ristoro di costi aggiuntivi: rischio da valutare nel prezzo."
+  ]
+ }
+}

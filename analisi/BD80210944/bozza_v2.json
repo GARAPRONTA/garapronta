@@ -1,0 +1,807 @@
+```json
+{
+  "importo_totale": {
+    "valore": "Dato del bando/disciplinare: 3.498.005,46 € (A+B, comprensivo oneri sicurezza). Nessuna rettifica da pagina portale. Valori diversi negli altri documenti: vedi contraddizioni (capitolato 3.123.650,39 €; QE A+B 3.352.212,06 €; PSC 3.000.000,00 €).",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "A) + B) Importo complessivo € 3.498.005.46"},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "L'importo complessivo dell'appalto ammonta quindi ad Euro 3.123.650,39 (diconsi Euro"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Disciplinare: importo a base di gara 3.419.909,78 € (ribasso unico sull'importo a base d'asta, esclusi oneri sicurezza e manodopera). Capitolato indica 3.045.554,71 € come importo lavori (B).",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "A) Importo a base di gara € 3.419.909, 78"},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "- IMPORTO DEI LAVORI (esclusi i costi della sicurezza) (B) Euro 3´045´554,71"}
+    ]
+  },
+  "manodopera": {
+    "valore": "Disciplinare: 1.070.920,36 € stimati dalla stazione appaltante, non ribassabili (art. 41 c.14 Codice). Capitolato: 917.390,38 €. Computo incidenza: 834.614,66 €. Valori non coincidenti.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’importo a base di gara comprende i costi della manodopera che la stazione appaltante ha stimato pari ad € 1.070.920,36."},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "per un totale di € 917´390,38."}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "78.095,68 € non soggetti a ribasso (disciplinare, capitolato, quadro economico). Oneri da interferenze da indicare in offerta come quota separata esclusa dal ribasso.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "B) Oneri per la sicurezza non soggetti a ribasso"},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "B Costi della Sicurezza (non compresi al punto B) Euro 78´095,68"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Disciplinare: due categorie a corpo, OG1 Opere Edili (P) 2.017.398,84 € (58,99%) e OG11 Impianti Tecnologici (S) 1.402.510,94 € (41,01%). Capitolato: appalto a corpo con offerta a unico ribasso.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "1 OG1 Opere Edili 45210000-2 P € 2.017.398,84 58,99"},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Il presente appalto è del tipo a corpo, con offerta a unico ribasso."}
+    ]
+  },
+  "durata": {
+    "valore": "395 giorni naturali e consecutivi, come da cronoprogramma (disciplinare e capitolato). Schema di contratto non riporta il numero; PSC lascia vuoto il campo durata presunta.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "La durata dell’appalto, come da cronoprogramma di progetto, è di 395 giorni naturali e consecutivi."},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "395 giorni naturali e consecutivi."}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Valore globale stimato 5.518.713,06 € netto IVA; quinto d'obbligo 699.601,09 €; opzioni 1.399.202,19 €. Le lavorazioni sono remunerate nell'importo dei contratti applicativi stipulati nel corso dell'appalto.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Valore globale stimato dell’appalto € 5.518.713,06"},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "devono quindi intendersi compensati e remunerati nell’importo del/i contratti applicativi stipulati, nel corso del presente appalto."}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "Disciplinare: OG1 classifica IV bis (in capo al capogruppo mandatario) e OG11 classifica IV. Capitolato: OS30 prevalente 563.516,34 €; scorporabili OG01, OS03, OS28, OG01 strutturali. Categorie non coincidenti.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "OG1 (Edifici civili e industriali) - Classifica IV bis;"},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "OS30 IMPIANTO ELETTRICO 563´516,34 Cinquecentosessantatremilacinquecentosedici/34 27,453"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Subappaltabile nel limite del 50%, senza ulteriore subappalto; indicazione obbligatoria in offerta, altrimenti vietato. Il capitolato parla di lavori scorporabili subappaltabili previa autorizzazione della stazione appaltante.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Le prestazioni oggetto dell’appalto possono essere subappaltate nel limite del 50% e non possono, a loro volta, essere oggetto di ulteriore subappalto."},
+      {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Tali lavori sono scorporabili e, a scelta dell’appaltatore, preventivamente autorizzata dalla stazione appaltante, possono essere subappaltate secondo le condizioni del Codice degli appalti"}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, procedura aperta con inversione procedimentale (art. 107 c.3 D.Lgs. 36/2023).",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’affidamento avviene mediante procedura aperta con applicazione del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità prezzo"},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Inversione procedimentale: la stazione appaltante ha stabilito di ricorrere all’inversione procedimentale."}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Offerta tecnica 80 punti, economica 20 (totale 100). Formula PCi = PMC x (Ri/Rmax)^α con α=0,7. Sbarramento tecnico 42 punti non riparametrato. Criterio A max 50 (sub A.1 39, A.2 3, A.3 3); criterio B totale 70. Incoerenze: vedi contraddizioni.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Offerta tecnica 80 Offerta economica 20 TOTALE 100"},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "PCi = PMC x (Ri / Rmax) α con α = 0,7"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Esclusione automatica per cause art. 94 Codice. Offerte anomale: superiori a 4/5 del punteggio massimo (tecnico pre-riparametrazione ed economico). Giustificazioni entro max 15 giorni, la mancata presentazione comporta esclusione; esito negativo: esclusione, segnalazione ANAC, incameramento garanzia.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Sono considerate anormalmente basse le offerte che superano i 4/5 del punteggio massimo attribuibile"}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Obbligatorio; la mancata effettuazione costituisce causa di esclusione. Data, ora e luogo comunicati con almeno 3 giorni di anticipo; richiesta entro il termine quesiti. Attestato rilasciato dalla stazione appaltante, da allegare alla documentazione amministrativa.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Il sopralluogo è obbligatorio."},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Non indicata con data e ora nei documenti letti: il termine è quello riportato in Piattaforma STELLA (giorno e ora). Offerte fuori termine irricevibili. Nessuna rettifica da pagina portale riscontrata.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’offerta deve pervenire entro e non oltre le ore e il giorno indicato in Piattaforma, a pena di irricevibilità."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Quesiti da inoltrare almeno 15 giorni prima della scadenza offerte; risposte fornite almeno 6 giorni prima della scadenza. Date assolute non indicate nei documenti letti.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "almeno 15 giorni prima della scadenza del termine fissato per la presentazione delle offerte"},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno 6 giorni prima della scadenza"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 2% pari a 69.960,11 €, validità 270 giorni dalla presentazione offerta; riduzioni art. 106 c.8 (ISO 9000 30%, MPMI 50%, altre certificazioni 20%). Definitiva ex art. 117 Codice alla stipula. Cauzione in contanti su IBAN ASL Viterbo presso BNL.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "una garanzia provvisoria pari a 2% e precisamente di importo pari ad € 69.960,11."},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "la garanzia definitiva da calcolare sull’importo contrattuale, secondo le misure e le modalità previste dall’articolo 117 del Codice."}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Pagamenti progressivi in funzione della complessità e delle prestazioni eseguite; saldo svincolato solo dopo verifica di regolare esecuzione o certificato di collaudo. Anticipazione e cadenza SAL non indicate (rinvio al capitolato non presente).",
+    "citazioni": [
+      {"doc": "Allegato D - Schema contratto appalto", "testo": "Le modalità di pagamento avverranno in maniera progressiva in funzione della complessità del lavoro affidato e delle effettive prestazioni eseguite."},
+      {"doc": "Allegato D - Schema contratto appalto", "testo": "Un importo percentuale a saldo sarà svincolato solo a seguito della verifica di regolare esecuzione del lavoro o emissione del certificato di collaudo."}
+    ]
+  },
+  "penali": {
+    "valore": "Non indicate: lo schema di contratto rinvia al Capitolato speciale d'appalto, che nei testi letti non contiene penali.",
+    "citazioni": [
+      {"doc": "Allegato D - Schema contratto appalto", "testo": "Si rimanda a quanto previsto, in merito, dal Capitolato speciale d’appalto."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC 220,00 € secondo delibera ANAC n. 524 del 22/12/2025, esclusione se non adempiuto; imposta di bollo 16,00 € da allegare in piattaforma. Quadro economico indica contributo ANAC 1.000,00 €: contraddizione.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "per un importo pari a € 220,00, secondo le modalità di cui alla delibera ANAC n. 524 del 22"},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "attestazione dell’avvenuto pagamento dell’imposta di bollo del valore di € 16,00"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Partecipazione singola o associata (artt. 67-68 Codice). Capogruppo mandataria con quota maggiore e almeno il 40% delle prestazioni. Requisito necessario: assolvimento L. 68/1999 alla presentazione. Rating di legalità con fatturato minimo 2 milioni €. RTI: B.3 solo dalla mandataria; B.2 e B.6 da ciascun operatore. Avvalimento: contratto nativo digitale.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Gli operatori economici possono partecipare alla presente gara in forma singola o associata."},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "l’Operatore economico capogruppo mandatario deve svolgere la maggiore quota delle prestazioni dedotte in contratto ed almeno il 40% di queste."}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta in tre buste: A documentazione amministrativa, B offerta tecnica (relazione max 20 pagine A4, Arial 10), C offerta economica; firma digitale; piattaforma STELLA Regione Lazio. Domanda unica firmata da tutti i partecipanti in RTI. Patto di integrità a pena di esclusione. Soccorso istruttorio 10 giorni; parità: offerta migliorativa entro 10 giorni.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "A – Documentazione amministrativa; B – Offerta tecnica; C – Offerta economica."},
+      {"doc": "Allegato C - Patto di Integrita", "testo": "dovrà essere prodotto, a pena di esclusione, insieme all’offerta da ciascun partecipante alla procedura di gara sopra specificata"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Realizzazione del nuovo blocco per il Servizio Psichiatrico di Diagnosi e Cura (SPDC) del P.O. di Belcolle, Viterbo, strada Sammartinese 30, NUTS ITE41. Include tunnel di collegamento, locale tecnico in copertura, opere propedeutiche e accessorie. Il disciplinare cita anche 'Ospedale Santa Rosa' (da chiarire).",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’appalto ha per oggetto la realizzazione del nuovo Blocco per il servizio Psichiatrico di Diagnosi e Cura (SPDCP)"},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Viterbo, strada Sammartinese, 30 [codice NUTS ITE41]."}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Superficie lorda piano terra 905 mq (altre cifre discordanti: 970 mq, 768 mq netti, 1.200 mq coperti su 2.000 mq). Tunnel circa 80 mq. Pali diametro 400 mm, 1.120 m (computo) o 1.300 m (incidenza). Fotovoltaico 50 kWp (96 moduli 550 W). Gruppo frigo polivalente 1 pezzo; UTA 1 pezzo.",
+    "citazioni": [
+      {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "avente una superficie lorda complessiva di 905 mq"},
+      {"doc": "Allegato E - Relazione strutture Opere accessorie", "testo": "che si sviluppa di una superficie di circa 80 mq."}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Finanziamento in parte DGR 723 del 3/11/2021 e DGR 406 del 26/06/2020, in parte fondi aziendali. Area soggetta a vincolo idrogeologico; zona F1 PRG Viterbo; catasto foglio 215 part. 51; autorizzazione sismica ex art. 94 DPR 380/01; deposito/gestione terre con piano di utilizzo o attestazione sottoprodotto.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’appalto è finanziato in parte con fondi di cui alla DGR 723 del 3/11/2021 e DGR N. 406 del 26/06/2020"},
+      {"doc": "Relazione generale VT_SPDC_E_RT_01_00", "testo": "L’area oggetto di intervento risulta sottoposta a vincolo idrogeologico"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Lavori in ambito ospedaliero attivo (P.O. Belcolle) con attività sanitarie IN CORSO e NON INTERROMPIBILI; nessun ristoro per costi aggiuntivi. Accesso carrabile assente (solo sterrato) con nuovo accesso dal parcheggio. Locali COVID non liberabili. Area residenziale con rischio rumore e polveri; alberature a ridosso; orografia complessa; zona urbanizzata. Interferenze con reti esistenti (collegamenti acqua, gas, elettrico).",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "dovranno essere eseguite con le attività sanitarie IN CORSO, con l’effetto di destituire sin da ora eventuali pretese a titolo di ristoro di costi e/o oneri aggiuntivi"},
+      {"doc": "Relazione generale VT_SPDC_E_RT_01_00", "testo": "La zona non è servita da alcun tipo di accesso carrabile se non per un percorso sterrato"}
+    ]
+  },
+  "committente": {
+    "valore": "ASL Viterbo, Via Enrico Fermi 15, 01100 Viterbo; PEC prot.gen.asl.vt.it@legalmail.it (disciplinare). RUP indicato come Ing. Angelo Ricci. Nel PSC compare un RUP con sede a Lecce (Luca Botrugno) e in alcune tavole 'Regione Lazio' o 'Comune di Viterbo': da chiarire.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "AZIENDA UNITÀ SANITARIA LOCALE VIA ENRICO FERMI, 15 PEC: prot.gen.asl.vt.it@legalmail.it"},
+      {"doc": "Relazione generale VT_SPDC_E_RT_01_00", "testo": "COMMITTENTE: ASL VITERBO"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Per le controversie di gara è competente il TAR Lazio (Roma). Per il contratto: foro territorialmente competente in via esclusiva, arbitrato escluso. Collegio consultivo tecnico di 3 membri con costi ripartiti.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo Regionale di Roma – TAR Lazio."},
+      {"doc": "Allegato D - Schema contratto appalto", "testo": "sarà competente in via esclusiva il Foro territorialmente competente, rimanendo esclusa la competenza arbitrale."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Principali altri punti: CCNL edili F012/F015/F0018 o equivalente; revisione prezzi oltre 5% con riconoscimento 80%; modifiche fino al 40% oltre il quinto; avvalimento con contratto nativo digitale; concordato preventivo richiede avvalimento; codice di comportamento e patto di integrità; tracciabilità (CIG/CUP, conto dedicato 7 giorni); stipula non prima di 35 giorni e entro 60 giorni dall'aggiudicazione; commissione di 3 membri; nessuna rettifica da pagina portale riscontrata. Molti documenti del pacchetto (Monfalcone, Matino/Lecce) appartengono ad altri progetti.",
+    "citazioni": [
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "F012 – CCNL Edili Industria e cooperative; F015 CCNL Edili Artigianato; F0018 Edilizia Piccole e Medie Imprese."},
+      {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Il contratto è stipulato non prima di 35 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di aggiudicazione e comunque entro 60 giorni dall’aggiudicazione"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo totale dell'appalto",
+      "dettaglio": "Il disciplinare indica 3.498.005,46 € (A+B); il capitolato 3.123.650,39 €; il quadro economico A+B 3.352.212,06 € e totale generale 3.582.438,99 €; il PSC 3.000.000,00 € presunto; il quadro economico in altra parte 1.373.116,53 € (A+B).",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "A) + B) Importo complessivo € 3.498.005.46"},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "L'importo complessivo dell'appalto ammonta quindi ad Euro 3.123.650,39 (diconsi Euro"},
+        {"doc": "Quadro Economico VT_SPDC_E_QE_01_00", "testo": "IMPORTO TOTALE A) + B) 3 352 212,06"},
+        {"doc": "Quadro Economico VT_SPDC_E_QE_02_00", "testo": "IMPORTO TOTALE A) + B) 1 373 116,53"}
+      ]
+    },
+    {
+      "titolo": "Importo opere propedeutiche nel quadro economico",
+      "dettaglio": "Lo stesso voce A1.1 riporta 2.458.585,60 € in una parte e 586.969,11 € in un'altra; l'importo A) risulta 2.536.681,28 € in una parte e 961.324,18 € in un'altra.",
+      "citazioni": [
+        {"doc": "Quadro Economico VT_SPDC_E_QE_01_00", "testo": "A1.1 Importo opere propedeutiche 2 458 585,60"},
+        {"doc": "Quadro Economico VT_SPDC_E_QE_02_00", "testo": "A1.1 Importo opere propedeutiche 586 969,11"}
+      ]
+    },
+    {
+      "titolo": "Importo lavori a base d'asta",
+      "dettaglio": "Disciplinare 3.419.909,78 € a base di gara; capitolato 3.045.554,71 € come lavori esclusi sicurezza (etichettati B, che nel quadro è la voce sicurezza).",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "A) Importo a base di gara € 3.419.909, 78"},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "- IMPORTO DEI LAVORI (esclusi i costi della sicurezza) (B) Euro 3´045´554,71"}
+      ]
+    },
+    {
+      "titolo": "Manodopera stimata",
+      "dettaglio": "Disciplinare 1.070.920,36 €; capitolato 917.390,38 €; computo incidenza manodopera 834.614,66 € (33,947%).",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’importo a base di gara comprende i costi della manodopera che la stazione appaltante ha stimato pari ad € 1.070.920,36."},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "per un totale di € 917´390,38."},
+        {"doc": "Incidenza della Manodopera VT_SPDC_E_CD_01_00", "testo": "T O T A L E euro 2´458´585,60 834´614,66 33,947"}
+      ]
+    },
+    {
+      "titolo": "Codice CPV della categoria OG11",
+      "dettaglio": "Il codice CPV di OG1 è 45210000-2, quello di OG11 è riportato come 4521000-2 (formato diverso).",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "1 OG1 Opere Edili 45210000-2 P € 2.017.398,84 58,99"},
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "2 OG11 Impianti Tecnologici 4521000-2 S € 1.402.510,94 41,01"}
+      ]
+    },
+    {
+      "titolo": "Categorie SOA richieste",
+      "dettaglio": "Il disciplinare richiede OG1 classifica IV bis e OG11 classifica IV; il capitolato indica OS30 prevalente, OG01, OS03, OS28 e OG01 strutturali. Le categorie non coincidono.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "OG11 (Impianti tecnologici) - Classifica IV."},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "OS30 IMPIANTO ELETTRICO 563´516,34 Cinquecentosessantatremilacinquecentosedici/34 27,453"}
+      ]
+    },
+    {
+      "titolo": "Punteggio tecnico massimo",
+      "dettaglio": "Offerta tecnica dichiarata 80 punti, ma criterio A 50 più criterio B 70 (totale 120). Sub-criteri A.1 39 + A.2 3 + A.3 3 = 45, non 50.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Offerta tecnica 80 Offerta economica 20 TOTALE 100"},
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "CRITERIO A: CAPACITÀ TECNICA ED ORGANIZZATIVA - Punteggio massimo: 50"}
+      ]
+    },
+    {
+      "titolo": "Punteggio massimo sub-criterio B.2 (EMAS/ISO 14001)",
+      "dettaglio": "Il titolo indica max 6 punti, mentre la regola di attribuzione assegna 5 punti se presente.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "(max. punti 6)- CRITERIO C.A.M."},
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Certificazione presente = 5 punti;"}
+      ]
+    },
+    {
+      "titolo": "Soglia automezzi ecologici",
+      "dettaglio": "Il superamento della soglia di 3 automezzi non comporta maggiorazione, ma la tabella riporta valori 4 3 2 3; il massimo 12 punti è riferito a 3 veicoli elettrici.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "il superamento della soglia massima dei 3 automezzi individuata non comporterà maggiorazione"},
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Minifurgoni, furgoni, autocarri con sponda idraulica, autocarri con cassone fisso e/o 4 3 2 3"}
+      ]
+    },
+    {
+      "titolo": "Durata dell'appalto e numero di pali",
+      "dettaglio": "Il numero di pali trivellati è 1.120 m nel computo e 1.300 m nell'analisi dell'incidenza manodopera (stessa voce). Lunghezza pali: 6 m e 10 m nelle tavole di fondazione.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "SOMMANO m 1´120,00 69,00 77´280,00"},
+        {"doc": "Incidenza della Manodopera VT_SPDC_E_CD_01_00", "testo": "SOMMANO m 1´300,00 69,00 89´700,00 40´365,00 45,000"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza pali di fondazione",
+      "dettaglio": "Le tavole di fondazione riportano pali da 6 m e da 10 m, stesso diametro 400 mm.",
+      "citazioni": [
+        {"doc": "Fondazione e spiccati VT_SPDC_E_SF_01_00", "testo": "PALI L 6m D400m"},
+        {"doc": "Fondazione e spiccati VT_SPDC_E_SF_01_00", "testo": "PALI L 10m D400m,"}
+      ]
+    },
+    {
+      "titolo": "Superficie del fabbricato",
+      "dettaglio": "Superficie lorda 905 mq (relazione architettonica), piano terra 768,30 mq totale funzioni, circa 970 mq (relazione strutture), 1.200 mq coperti su circa 2.000 mq.",
+      "citazioni": [
+        {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "avente una superficie lorda complessiva di 905 mq"},
+        {"doc": "Relazione generale VT_SPDC_E_RT_01_00", "testo": "TOTALE 768.30 mq"},
+        {"doc": "Relazione generale strutture VT_SPDC_E_RS_01_00", "testo": "L’edificio è caratterizzato da una pianta circolare di circa 970 mq organizzato attorno a una corte centrale"}
+      ]
+    },
+    {
+      "titolo": "Superficie coperta",
+      "dettaglio": "Relazione architettonica: circa 2.000 m2 di cui 1.200 m2 coperti; relazione generale: 2.000 m2 di cui 1.200 m2 (stessa cifra, ma la superficie lorda piano è 905 mq).",
+      "citazioni": [
+        {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "superficie coperta di circa 2.000 m2 di cui 1.200 m2 coperti"},
+        {"doc": "Relazione generale VT_SPDC_E_RT_01_00", "testo": "La superficie da occupare si estende per circa 2.000 m2 di cui 1.200 m2."}
+      ]
+    },
+    {
+      "titolo": "Pavimento dei servizi igienici",
+      "dettaglio": "PVC in tutti i locali contro gres porcellanato nei tre servizi igienici.",
+      "citazioni": [
+        {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "In tutti i locali verrà posato un pavimento in PVC"},
+        {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "un pavimento in gres porcellanato idoneo ai locali umidi in corrispondenza dei tre servizi igienici"}
+      ]
+    },
+    {
+      "titolo": "Telaio infissi esterni",
+      "dettaglio": "PVC nella relazione generale, alluminio a taglio termico nella relazione architettonica; nel computo voce in PVC, nelle tavole in alluminio anodizzato.",
+      "citazioni": [
+        {"doc": "Relazione generale VT_SPDC_E_RT_01_00", "testo": "Installazione infissi esterni con doppiovetro basso emissivo con telaio in PVC, doppia anta"},
+        {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "SERRAMENTI IN ALLUMINIO A TAGLIO TERMICO"}
+      ]
+    },
+    {
+      "titolo": "Tipo di collegamento blocco SPDC - P.O.",
+      "dettaglio": "Passerella coperta nella relazione architettonica, tunnel con struttura mista acciaio/cls nella relazione strutture.",
+      "citazioni": [
+        {"doc": "Relazione tecnica opere architettoniche VT_SPDC_E_RT_02_00", "testo": "passerella coperta che collegherà direttamente il nuovo blocco SPDC con il blocco principale del P.O."},
+        {"doc": "Relazione strutture opere accessorie VT_SPDC_E_RS_04_00", "testo": "Il tunnel di collegamento con l’edificio principale del P.O è caratterizzato da una struttura mista in acciaio e calcestruzzo armato"}
+      ]
+    },
+    {
+      "titolo": "Ambito della pensilina",
+      "dettaglio": "Nel docx la pensilina copre solo il portico; nel pdf copre anche i locali tecnici in copertura.",
+      "citazioni": [
+        {"doc": "Relazione opere accessorie VT_SPDC_E_RT_09_00 (docx)", "testo": "Il progetto prevede la realizzazione di una pensilina per la copertura del portico."},
+        {"doc": "Relazione opere accessorie VT_SPDC_E_RT_09_00 (pdf)", "testo": "Il progetto prevede la realizzazione di una pensilina per la copertura del portico e dei locali tecnici in copertura."}
+      ]
+    },
+    {
+      "titolo": "Gas medicali previsti",
+      "dettaglio": "Opere propedeutiche: ossigeno e vuoto; relazione gas: anche aria e azoto per strumenti chirurgici.",
+      "citazioni": [
+        {"doc": "Relazione opere propedeutiche VT_SPDC_E_RT_08_00", "testo": "Realizzazione impianto Gas Medicali (Ossigeno e vuoto)."},
+        {"doc": "Relazione Impianto Meccanico Gas Medicali VT_SPDC_E_RM_03_00", "testo": "Aria e azoto per strumenti chirurgici"}
+      ]
+    },
+    {
+      "titolo": "Isolamento termico a parete",
+      "dettaglio": "Lana di roccia nelle prescrizioni generali, lana di vetro nella voce di lavorazione.",
+      "citazioni": [
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Lo strato di isolamento sarà composto con pannelli rigidi in lana di roccia legata con idonee resine termoindurenti."},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Esecuzione di isolamento termico a parete mediante fornitura e posa in opera di pannelli in lana di vetro in unico strato"}
+      ]
+    },
+    {
+      "titolo": "Temperature di applicazione dei prodotti",
+      "dettaglio": "Limite superiore 30 °C in un punto e 25 °C in un altro (trattamenti protettivi).",
+      "citazioni": [
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Non si dovranno applicare i prodotti con temperature troppo basse (<5° C) o elevate (>30 °C)"},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Il trattamento non dovrà essere effettuato con temperature superiori ai 25°C ed inferiori a 5°C"}
+      ]
+    },
+    {
+      "titolo": "Autonomia batteria centrale antincendio",
+      "dettaglio": "30 ore nella prima descrizione, 72 ore nella seconda.",
+      "citazioni": [
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "batteria di emergenza con carica minima di 30 ore."},
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "batterie di emergenza con carica per 72 ore,"}
+      ]
+    },
+    {
+      "titolo": "Categoria di sottosuolo sismico",
+      "dettaglio": "Categoria E nelle relazioni strutturali, Categoria D nella relazione geotecnica.",
+      "citazioni": [
+        {"doc": "Relazione strutture VT_SPDC_E_RS_03_00", "testo": "Categoria di sottosuolo E"},
+        {"doc": "Relazione geotecnica VT_SPDC_E_RG_02_00", "testo": "Le indagini effettuate, permettono di classificare il profilo stratigrafico, ai fini della determinazione dell'azione sismica, di categoria:"}
+      ]
+    },
+    {
+      "titolo": "Vita nominale di progetto",
+      "dettaglio": "Vita nominale 50 anni nella relazione accessori; 100 anni nella relazione geotecnica e nella relazione strutture.",
+      "citazioni": [
+        {"doc": "Relazione sui materiali opere accessorie VT_SPDC_E_RS_05_00", "testo": "VN= 50 anni"},
+        {"doc": "Relazione geotecnica VT_SPDC_E_RG_02_00", "testo": "4 100 200 42.418056 12.106667 326 T1 1,00"}
+      ]
+    },
+    {
+      "titolo": "Velocità media Vs30 e coefficienti geologici",
+      "dettaglio": "Vs30 459 m/s (MASW2) contro 413 m/s (MASW1); coefficiente di correlazione DPSH 1,521 nel testo e 1,504 nel tabulato.",
+      "citazioni": [
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "risulta che la velocità media è di 459 m/sec."},
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "media è di 413 m/sec."}
+      ]
+    },
+    {
+      "titolo": "Periodo di ritorno e accelerazione sismica",
+      "dettaglio": "Il testo indica Tr 50 anni con ag 0,125-0,150, la tabella SLV indica Tr 1898 anni e ag 0,203.",
+      "citazioni": [
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "Per un sisma con un periodo di ritorno (TR) di 50 anni e probabilità di superamento (PVR) pari al 10%, questo valore è generalmente compreso nel range 0,125 – 0,150 Ag/g"},
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "SLV 1898 0,203 2,542 0,301"}
+      ]
+    },
+    {
+      "titolo": "Tipo di fondazione",
+      "dettaglio": "Relazione geotecnica: fondazioni dirette in un passaggio, fondazioni indirette a pali in un altro.",
+      "citazioni": [
+        {"doc": "Relazione geotecnica VT_SPDC_E_RG_02_00", "testo": "- fondazioni dirette."},
+        {"doc": "Relazione geotecnica VT_SPDC_E_RG_02_00", "testo": "- fondazioni indirette di tipo a pali."}
+      ]
+    },
+    {
+      "titolo": "Committente della relazione geologica",
+      "dettaglio": "Studio Cartolano srl scritto in due modi (Cartolano / Cartolono).",
+      "citazioni": [
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "COMMITTENTE STUDIO CARTOLANO S.R.L."},
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "COMMITTENTE STUDIO CARTOLONO S.R.L."}
+      ]
+    },
+    {
+      "titolo": "Committente nello schema di contratto e nella tavola topografica",
+      "dettaglio": "ASL di Viterbo nello schema contratto; Regione Lazio (Roma) nel cartiglio della relazione geologica.",
+      "citazioni": [
+        {"doc": "Allegato D - Schema contratto appalto", "testo": "l’ASL di Viterbo, con sede legale in Viterbo, Via Enrico Fermi, 15"},
+        {"doc": "Relazione geologica e di modellazione sismica VT_SPDC_E_RG_01_00", "testo": "Piazza Istria, 2 – 00198 ROMA REGIONE LAZIO"}
+      ]
+    },
+    {
+      "titolo": "RUP e Responsabile dei Lavori",
+      "dettaglio": "RUP Ing. Angelo Ricci (ASL Viterbo) in più documenti; PSC indica come Responsabile dei Lavori un RUP con sede a Lecce.",
+      "citazioni": [
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "Il committente dell’opera risulta essere la ASL di Viterbo R.U.P. Ing. Angelo Ricci."},
+        {"doc": "Piano di Sicurezza e Coordinamento VT_SPDC_E_RZ_01_00", "testo": "Responsabile dei Lavori: LUCA BOTRUGNO Qualifica: RUP Indirizzo: Via A.Miglietta, 5 CAP: 73100 Città: LECCE (LE)"}
+      ]
+    },
+    {
+      "titolo": "Ubicazione e indirizzo del cantiere",
+      "dettaglio": "Strada Sammartinese (corretto) e Sammarinese nel PSC; Santa Rosa nella descrizione del disciplinare, Belcolle in tutti gli altri documenti.",
+      "citazioni": [
+        {"doc": "Piano di Sicurezza e Coordinamento VT_SPDC_E_RZ_01_00", "testo": "Indirizzo: Strada Sammarinese"},
+        {"doc": "Piano di Sicurezza e Coordinamento VT_SPDC_E_RZ_01_00", "testo": "Indirizzo: Stada Sammartinese"}
+      ]
+    },
+    {
+      "titolo": "Committente e luogo dei capitolati e dei computi",
+      "dettaglio": "Capitolato intestato a 'casa della comunità Monfalcone' e a Belcolle; elenco prezzi indica SpCap 1 Opere SPDC Belcolle. Relazione energetica del pacchetto riguarda Matino (Lecce) con committente ASL Lecce.",
+      "citazioni": [
+        {"doc": "Capitolato speciale di appalto (VT_SPDC_E_RC_01_00)", "testo": "Edificio casa della comunità Monfalcone - Verde pensile"},
+        {"doc": "Elenco Prezzi VT_SPDC_E_CP_01_00", "testo": "OPERE SPDC BELCOLLE (SpCap 1)"}
+      ]
+    },
+    {
+      "titolo": "Progetto della relazione energetica",
+      "dettaglio": "La relazione di prestazione energetica riguarda la Casa di Comunità di Matino (Lecce), committente ASL Lecce, non Viterbo.",
+      "citazioni": [
+        {"doc": "Relazione di Prestazione Energetica VT_SPDC_E_RL_01_00", "testo": "Committente(i): Azienda Sanitaria Locale Lecce"},
+        {"doc": "Relazione di Prestazione Energetica VT_SPDC_E_RL_01_00", "testo": "REALIZZAZIONE DELLA CASA DELLA COMUNITÀ DI MATINO"}
+      ]
+    },
+    {
+      "titolo": "Finanziamento: PNRR o DGR",
+      "dettaglio": "Il disciplinare cita fondi DGR regionali; lo schema di contratto richiama obblighi specifici derivanti dal PNRR. Il PSC indica appalto in tre interventi finanziati separatamente, mentre il disciplinare parla di appalto unico.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’appalto è finanziato in parte con fondi di cui alla DGR 723 del 3/11/2021 e DGR N. 406 del 26/06/2020"},
+        {"doc": "Allegato D - Schema contratto appalto", "testo": "Articolo 6 – (Responsabilità dell’Appaltatore e obblighi specifici derivanti da PNRR)"}
+      ]
+    },
+    {
+      "titolo": "Numero di interventi e lotti",
+      "dettaglio": "Il disciplinare indica lotto unico; il PSC prevede tre interventi con fonti di finanziamento diverse, il secondo e il terzo esterni all'appalto.",
+      "citazioni": [
+        {"doc": "Piano di Sicurezza e Coordinamento VT_SPDC_E_RZ_01_00", "testo": "L'intero progetto edilizio sarà suddiviso in tre interventi, ciascuno delle quali avrà una fonte di finanziamento specifica."},
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Viterbo, strada Sammartinese, 30 [codice NUTS ITE41]."}
+      ]
+    },
+    {
+      "titolo": "Natura dei lavori",
+      "dettaglio": "Il disciplinare descrive realizzazione di nuovo blocco; la parte di riepilogo cita 'appalto di manutenzione edilizia/impiantistica' con attività sanitarie in corso.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’appalto ha per oggetto la realizzazione del nuovo Blocco per il servizio Psichiatrico di Diagnosi e Cura (SPDCP)"},
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "trattandosi di attività NON INTERROMPIBILI."}
+      ]
+    },
+    {
+      "titolo": "Potenza fotovoltaico e gruppi frigo",
+      "dettaglio": "Per il gruppo frigo si parla di due gruppi nella relazione acustica e di un gruppo nel computo (voce 75.407,66 €). Da verificare il numero effettivo.",
+      "citazioni": [
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "E’ prevista l’installazione di un gruppo UTA e di due gruppi frigo."},
+        {"doc": "Computo opere propedeutiche VT_SPDC_E_CE_02_00", "testo": "SOMMANO cadauno 1,00 75´407,66 75´407,66"}
+      ]
+    },
+    {
+      "titolo": "Regime di esecuzione: giorni e interferenze del PSC",
+      "dettaglio": "Lavorazione dell'impresa civile riportata con durata diversa (9 giorni dal 1° al 13° giorno, 8 giorni dal 4° al 13° giorno).",
+      "citazioni": [
+        {"doc": "Piano di Sicurezza e Coordinamento - All. B Analisi VT_SPDC_E_RZ_01_00", "testo": "dall'impresa IMPRESA LAVORI CIVILI/EDILI, dal 1° g al 13° g per 9 giorni lavorativi"},
+        {"doc": "Piano di Sicurezza e Coordinamento - All. B Analisi VT_SPDC_E_RZ_01_00", "testo": "dall'impresa IMPRESA LAVORI CIVILI/EDILI, dal 4° g al 13° g per 8 giorni lavorativi"}
+      ]
+    },
+    {
+      "titolo": "Sistema elettrico di neutro",
+      "dettaglio": "La relazione impianti elettrici (sezione 4.3) richiama sistema TN, mentre altre sezioni richiamano TT.",
+      "citazioni": [
+        {"doc": "Relazione Impianti Elettrici e Speciali VT_SPDC_E_RE_05_00", "testo": "4.3 Prescrizioni Sistema TN – Misure di protezione"},
+        {"doc": "Relazione Impianti Elettrici e Speciali VT_SPDC_E_RE_05_00", "testo": "20 Prescrizioni Sistema TT – Misure di protezione"}
+      ]
+    },
+    {
+      "titolo": "Gas e ventilazione: pendenze scarichi",
+      "dettaglio": "Pendenza minima 0,5% per gli allacci e 2% per i servizi igienici: differenza di ambito da verificare.",
+      "citazioni": [
+        {"doc": "Relazione Impianti Meccanici VT_SPDC_E_RM_01_00", "testo": "Tutte le tubazioni avranno una pendenza minima non inferiore allo 0,5%, per le tubazioni di allaccio delle singole apparecchiature"},
+        {"doc": "Relazione Impianti Meccanici VT_SPDC_E_RM_01_00", "testo": "Pendenze minime delle tubazioni di scarico dei servizi igienici 2%."}
+      ]
+    },
+    {
+      "titolo": "Classe acustica dell'area",
+      "dettaglio": "Relazione acustica: area in Classe II definita sia 'industriale' sia 'residenziale'.",
+      "citazioni": [
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "L’area interessata ricade in CLASSE II \"aree destinate ad uso prevalentemente industriale\""},
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "CLASSE II - aree destinate ad uso prevalentemente residenziale"}
+      ]
+    },
+    {
+      "titolo": "Distanza del ricettore sensibile e modelli macchine",
+      "dettaglio": "Ricettore n.1 a 60 m o a 50 m; modelli dei gruppi frigo riportati in modo diverso.",
+      "citazioni": [
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "P.O. esistente, distanza circa 60 metri,"},
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "che il ricettore si trova ad una distanza di circa 50 metri"}
+      ]
+    },
+    {
+      "titolo": "Rispetto del clima acustico notturno",
+      "dettaglio": "Rilievo notturno superiore di 0,8 dB(A) al limite, eccedenza non considerata, ma conclusione di rispetto dei limiti.",
+      "citazioni": [
+        {"doc": "Valutazione del Clima Acustico VT_SPDC_E_RA_03_00", "testo": "il valore rilevato risulta essere superiore di 0,8 dB(A)."},
+        {"doc": "Valutazione del Clima Acustico VT_SPDC_E_RA_03_00", "testo": "Pertanto dalle analisi eseguite, emerge quindi, il rispetto del clima acustico corrispondente alla classe prevista secondo la legge n°447/95."}
+      ]
+    },
+    {
+      "titolo": "Quantità tramezzature in latero-gesso",
+      "dettaglio": "Stessa tipologia di tramezzatura misurata 628,28 mq a 64,22 € e 796,83 mq a 58,38 €.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "SOMMANO mq 628,28 64,22 40´348,14"},
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "SOMMANO mq 796,83 58,38 46´518,94"}
+      ]
+    },
+    {
+      "titolo": "Quantità controsoffitto in fibre minerali",
+      "dettaglio": "Due misure differenti dello stesso controsoffitto: 122,31 mq e 108,60 mq.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "SOMMANO mq 122,31 53,42 6´533,80"},
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "SOMMANO mq 108,60 43,41 4´714,33"}
+      ]
+    },
+    {
+      "titolo": "Spessore massetto sabbia e cemento",
+      "dettaglio": "6 cm nella descrizione, 5 cm nella misurazione.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "per uno spessore finito pari a circa 6 cm"},
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "P01 - massetto sabbia e cemento sp 5cm"}
+      ]
+    },
+    {
+      "titolo": "Spessore autolivellante",
+      "dettaglio": "Unità mm nella descrizione, cm nella misurazione (1,5 cm = 15 mm).",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "dello spessore medio 1,5/2,5 mm"},
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "P01 - autolivellante 1.5 cm"}
+      ]
+    },
+    {
+      "titolo": "Quantità portascopino",
+      "dettaglio": "Nella descrizione 23 unità, nella quantità sommata 29.",
+      "citazioni": [
+        {"doc": "Computo Metrico VT_SPDC_E_CM_01_00", "testo": "porta scopino 23,00"},
+        {"doc": "Computo Metrico VT_SPDC_E_CM_01_00", "testo": "SOMMANO cad 29,00"}
+      ]
+    },
+    {
+      "titolo": "Altezza tinteggiatura corridoio",
+      "dettaglio": "Etichetta h=1.7 m, altezza misurata 2,700 m.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "R2 - Restante parte corridoio h=1.7"},
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "P_13 16,66 2,700 44,98"}
+      ]
+    },
+    {
+      "titolo": "Altezza tinteggiatura servizi",
+      "dettaglio": "Etichetta H=1 m, altezza misurata 3,000 m.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "R1 - Restante parte servizi di supporto H=1m"},
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "P_01 19,97 3,000 59,91"}
+      ]
+    },
+    {
+      "titolo": "Massicciata stradale: graniglia",
+      "dettaglio": "Stessa descrizione con granulometria 10 cm (voce a) e 12 cm (voce b).",
+      "citazioni": [
+        {"doc": "Computo Metrico VT_SPDC_E_CM_02_00", "testo": "graniglia da da 10 cm"},
+        {"doc": "Computo Metrico VT_SPDC_E_CM_02_00", "testo": "graniglia da da 12 cm"}
+      ]
+    },
+    {
+      "titolo": "Quadro economico e computo: opere propedeutiche",
+      "dettaglio": "Il quadro economico classifica 2.458.585,60 € come opere propedeutiche, mentre il computo riporta 0,00 € per la categoria opere propedeutiche e attribuisce l'importo a opere SPDC Belcolle.",
+      "citazioni": [
+        {"doc": "Quadro Economico VT_SPDC_E_QE_01_00", "testo": "A1.1 Importo opere propedeutiche 2 458 585,60"},
+        {"doc": "Incidenza della Manodopera VT_SPDC_E_CD_01_00", "testo": "002 OPERE PROPEDEUTICHE - SPDC BELCOLLE 0,00 0,00 0,000"}
+      ]
+    },
+    {
+      "titolo": "Materiale dei serramenti nel computo",
+      "dettaglio": "Voce di computo in PVC, tavole in alluminio anodizzato.",
+      "citazioni": [
+        {"doc": "Incidenza della Manodopera VT_SPDC_E_CD_03_00", "testo": "Serramento realizzato con profili estrusi di pvc prodotti secondo la norma DIN 7748,"},
+        {"doc": "Pianta tunnel VT_SPDC_E_SA_02_00", "testo": "TAGLIO TERMICO ESEGUITO IN PROFILATI ESTRUSI DI ALLUMINIO ANODIZZATO NATURALE"}
+      ]
+    },
+    {
+      "titolo": "Codice di comportamento applicabile",
+      "dettaglio": "Domanda: delibera aziendale del 2014; Patto di integrità: delibera del Commissario Straordinario 2024.",
+      "citazioni": [
+        {"doc": "Allegato B - Domanda partecipazione", "testo": "dichiara di essere edotto degli obblighi derivanti dal Codice di comportamento adottato dalla stazione appaltante con deliberazione aziendale del 21 gennaio 2014, n. 33"},
+        {"doc": "Allegato C - Patto di Integrita", "testo": "Codice di Comportamento dell’ASL di Viterbo approvato con deliberazione del Commissario Straordinario n. 1134 del 04/07/2024"}
+      ]
+    },
+    {
+      "titolo": "Tipo di procedura",
+      "dettaglio": "Il disciplinare parla di procedura aperta; la domanda di partecipazione richiama requisiti 'di cui alla lettera di invito'.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "L’affidamento avviene mediante procedura aperta con applicazione del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità prezzo"},
+        {"doc": "Allegato B - Domanda partecipazione", "testo": "di essere in possesso dei requisiti di idoneità professionale di cui alla lettera di invito;"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "titolo": "Quadro SOA da confermare",
+      "dettaglio": "La lettera b) del disciplinare è incompleta nel testo letto: le categorie SOA richieste vanno verificate nella versione completa. Le categorie OG1/OG11 non coincidono con quelle del capitolato.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "b) Possesso delle attestazioni SOA, in corso di validità, nelle categorie e classifiche seguenti:"}
+      ]
+    },
+    {
+      "titolo": "Metodo di attribuzione del coefficiente economico",
+      "dettaglio": "Il titolo del metodo è presente ma la formula non compare nella parte letta; la formula PCi è riportata altrove.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL PUNTEGGIO DELL’OFFERTA ECONOMICA"}
+      ]
+    },
+    {
+      "titolo": "Sub-criterio B.2 assente nell'indice",
+      "dettaglio": "Il sub-criterio B.2 non compare nell'indice della parte tecnica, mentre compare nelle regole di attribuzione.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Proposta organizzativa per la gestione dell’appalto (max. 39 punti)"}
+      ]
+    },
+    {
+      "titolo": "Scadenza offerta e data del disciplinare",
+      "dettaglio": "Data e ora dell'offerta sono rinviate alla Piattaforma e non risultano nei documenti letti. Il disciplinare risulta datato 23.10.2026, ben dopo le date di computo (2023) e PSC (2022): da verificare la versione.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "ANGELO RICCI 23.10.2026"},
+        {"doc": "Piano di Sicurezza e Coordinamento VT_SPDC_E_RZ_01_00", "testo": "0 05/12/2022 PRIMA EMISSIONE CSP"}
+      ]
+    },
+    {
+      "titolo": "Anticipazione e SAL",
+      "dettaglio": "Anticipazione del prezzo e cadenze SAL non indicate nei documenti letti.",
+      "citazioni": []
+    },
+    {
+      "titolo": "Penali e sanzioni contrattuali",
+      "dettaglio": "Le penali sono rinviate al capitolato, che nel testo letto non è completo.",
+      "citazioni": [
+        {"doc": "Allegato D - Schema contratto appalto", "testo": "Si rinvia a quanto previsto dal Capitolato speciale d’appalto."}
+      ]
+    },
+    {
+      "titolo": "Verifica ISO 11228-3 sulle mansioni",
+      "dettaglio": "Esito della valutazione ergonomica diverso per la stessa mansione: accettabile e dannosa.",
+      "citazioni": [
+        {"doc": "Allegato B Analisi PSC VT_SPDC_E_RZ_03_00", "testo": "Rischio per i lavoratori accettabile."},
+        {"doc": "Allegato B Analisi PSC VT_SPDC_E_RZ_03_00", "testo": "La mansione è ritenuta dannosa."}
+      ]
+    },
+    {
+      "titolo": "Dimensioni plinti e cordoli",
+      "dettaglio": "Plinti indicati come 1,00 x 2,20 cm (unità probabilmente m) e spessore 50 cm; cordoli 40 x 50 cm.",
+      "citazioni": [
+        {"doc": "Relazione generale strutture VT_SPDC_E_RS_01_00", "testo": "plinti su pali di dimensioni 1,00 x 2,20 cm e di spessore pari a 50 cm"},
+        {"doc": "Relazione generale strutture VT_SPDC_E_RS_01_00", "testo": "cordoli di dimensioni 40 x 50 cm"}
+      ]
+    },
+    {
+      "titolo": "Prezzi LED stagni con stessa descrizione",
+      "dettaglio": "Voci 104 (128,00 €) e 106 (94,09 €) con descrizione 25-30 W: quale applicare.",
+      "citazioni": [
+        {"doc": "Elenco Prezzi VT_SPDC_E_CP_01_00", "testo": "LED singolo modulo da 25W a 30W"},
+        {"doc": "Elenco Prezzi VT_SPDC_E_CP_01_00", "testo": "LED singolo modulo da 25 W a 30 W"}
+      ]
+    },
+    {
+      "titolo": "Voce 163 senza prezzo e voce 37 troncata",
+      "dettaglio": "Voce allaccio piatto doccia senza prezzo nella parte letta; pavimentazione PVC voce 37 con descrizione troncata.",
+      "citazioni": [
+        {"doc": "Elenco Prezzi VT_SPDC_E_CP_01_00", "testo": "Allaccio per piatto doccia - diametro minimo della tubazione di scarico mm 50 - diametro minimo della tubazione"}
+      ]
+    },
+    {
+      "titolo": "Requisiti di partecipazione: fatturato e rating",
+      "dettaglio": "Il rating di legalità prevede fatturato minimo 2 milioni €; requisito iscrizione registro imprese da 2 anni: verificare se applicabile alla gara.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "fatturato minimo di due milioni di euro nell’esercizio chiuso nell’anno precedente a quello della domanda;"}
+      ]
+    },
+    {
+      "titolo": "Riferimenti normativi obsoleti",
+      "dettaglio": "La relazione impianti richiama D.Lgs. 50/2016 e DPR 207/2010 mentre il bando richiama D.Lgs. 36/2023.",
+      "citazioni": [
+        {"doc": "Relazione Impianti elettrici e speciali VT_SPDC_E_RE_01_00", "testo": "Il D.Lgs 18 aprile 2016 n. 50 “Codice dei contratti pubblici”, e il DPR 207/2010 Regolamento di esecuzione ed attuazione"}
+      ]
+    },
+    {
+      "titolo": "Riferimento legge regionale barriere",
+      "dettaglio": "Nella dichiarazione è citata la L.R. 6/1989, nella relazione la L.R. 10/2018.",
+      "citazioni": [
+        {"doc": "Relazione per il superamento delle barriere architettoniche VT_SPDC_E_RT_06_00", "testo": "ed alla L.R. 20.06.1989 n.6"},
+        {"doc": "Relazione per il superamento delle barriere architettoniche VT_SPDC_E_RT_06_00", "testo": "Legge Regionale n.10 del 19 marzo 2018"}
+      ]
+    },
+    {
+      "titolo": "Temperatura di applicazione: unità di misura",
+      "dettaglio": "Il limite delle temperature di applicazione dei prodotti differisce (30 °C e 25 °C): chiarire il limite applicabile.",
+      "citazioni": []
+    },
+    {
+      "titolo": "Documento senza testo leggibile",
+      "dettaglio": "Il documento di sistemazioni esterne (0 caratteri) non è verificabile; la lettura parziale è stata usata solo dove disponibile.",
+      "citazioni": [
+        {"doc": "VIT_SPDC_E_AE_01_00 SISTEMAZIONI ESTERNE", "testo": "(tipo altro, 0 caratteri originali)"}
+      ]
+    },
+    {
+      "titolo": "Rilievo notturno e classe acustica del P.O.",
+      "dettaglio": "Il polo ospedaliero è in Classe I (50/40 dB(A)) mentre il ricettore è in Classe II: chiarire il limite che si applica al nuovo blocco.",
+      "citazioni": [
+        {"doc": "Relazione acustica VT_SPDC_E_RA_01_00", "testo": "Nel piano di zonizzazione acustica del Comune di Viterbo il P.O. è classificato in CLASSE I, con livelli di immissione pari a 50 dB(A) per il periodo diurno e 40 dB(A) per il periodo notturno."}
+      ]
+    },
+    {
+      "titolo": "Modifiche contrattuali e revisione prezzi",
+      "dettaglio": "Modifiche fino al 40% oltre il quinto e revisione con 80% sopra il 5%: da verificare coerenza con l'importo e le opzioni.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "nel limite della variazione percentuale del 40% dell’importo posto a base di gara, oltre al quinto dell’importo del contratto."}
+      ]
+    },
+    {
+      "titolo": "Cauzione in contanti",
+      "dettaglio": "Cauzione in contanti con bonifico su conto intestato ad ASL Viterbo presso BNL: modalità da confermare.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "IT66R0100514500000000218040 BIC: BNLIITRR BANCA NAZIONALE DEL LAVORO S.P.A."}
+      ]
+    },
+    {
+      "titolo": "Fideiussione e schema ministeriale",
+      "dettaglio": "Numero dello schema DM 16/09/2022 incompleto nel testo; operatività entro 15 giorni.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "3. l’operatività della stessa entro quindici giorni a semplice richiesta scritta della stazione appaltante."}
+      ]
+    },
+    {
+      "titolo": "Avvalimento e concordato preventivo",
+      "dettaglio": "Partecipazione tra deposito domanda e decreto di concordato richiede avvalimento: verificare la compatibilità con le regole di avvalimento e ausiliario.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "è sempre necessario l'avvalimento dei requisiti di un altro soggetto."}
+      ]
+    },
+    {
+      "titolo": "Criterio mezzi ecologici e punteggio",
+      "dettaglio": "Il punteggio massimo 12 punti è riferito a 3 veicoli elettrici mentre il criterio menziona soglia di 3 automezzi: chiarire il calcolo.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare gara_signed.pdf", "testo": "Pmax = punteggio del concorrente più virtuoso (massimo 12 punti, pari a 3 veicoli elettrici)"}
+      ]
+    },
+    {
+      "titolo": "Manutenzione vs realizzazione",
+      "dettaglio": "Il piano di manutenzione (PM) e l'elenco prezzi includono voci di manutenzione periodica che non sono oneri di gara: da chiarire a carico di chi restano dopo la consegna.",
+      "citazioni": [
+        {"doc": "Piano di Manutenzione VT_SPDC_E_PM_01_00", "testo": "Verificare lo stato generale delle porte ed in particolare le serrature, i sistemi di bloccaggio ed i leveraggi delle porte."}
+      ]
+    },
+    {
+      "titolo": "Interferenza con reti esistenti",
+      "dettaglio": "Collegamenti alle colonne di adduzione esistenti e a reti in esercizio: verificare chi sostiene oneri e interruzioni.",
+      "citazioni": [
+        {"doc": "Computo Metrico Estimativo VT_SPDC_E_CE_01_00", "testo": "Collegamento alle colonne di adduzione esistenti comprensivo del taglio della tubazione esistente ed inserimento di pezzo speciale."}
+      ]
+    },
+    {
+      "titolo": "Gruppo frigo: coefficiente di offerta",
+      "dettaglio": "Nell'analisi prezzi il gruppo frigo è valutato con coefficiente 0,6 sul prezzo: verificare quale valore è ammesso in offerta.",
+      "citazioni": [
+        {"doc": "Analisi Prezzi VT_SPDC_E_CA_02_00", "testo": "(L) offerta Gruppo Frigo (pr=70525,20*0,6) cadauno 1,000 42´315,12 42´315,12"}
+      ]
+    }
+  ]
+}
+```
