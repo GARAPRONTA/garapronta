@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 03/12/2026 09:52 · 25 giorni · 737 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 03/12/2026 17:31 · 25 giorni · 737 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 501 su 737 (68%)**
 - Sulle gare con documenti pubblici (escluse 32 a inviti): **71%**
@@ -10,14 +10,14 @@ Ultimo aggiornamento: 03/12/2026 09:52 · 25 giorni · 737 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 501 |
-| nessun file trovato | 107 |
-| bloccata | 74 |
+| nessun file trovato | 111 |
+| bloccata | 71 |
 | documenti riservati agli invitati | 32 |
-| sito non raggiungibile ora | 15 |
+| sito non raggiungibile ora | 14 |
+| link senza file | 3 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
-| link senza file | 2 |
-| troppo lenta | 2 |
+| troppo lenta | 1 |
 
 ## Perché mancano
 
@@ -25,19 +25,19 @@ Ultimo aggiornamento: 03/12/2026 09:52 · 25 giorni · 737 gare di lavori (bandi
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 60 |
-| da sistemare (lettore o sito) | 56 |
+| da sistemare (lettore o sito) | 57 |
 | gara a inviti (documenti solo agli invitati) | 32 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 17 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 16 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 56 | 58 | nessun file trovato 29, bloccata 19, sito non raggiungibile ora 7, documenti riservati agli invitati 2, troppo lenta 1 |
+| Traspare | 56 | 58 | nessun file trovato 30, bloccata 19, sito non raggiungibile ora 6, documenti riservati agli invitati 2, link senza file 1 |
 | TuttoGare | 64 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
-| www.acquistinretepa.it | 2 | 17 | nessun file trovato 14, bloccata 3 |
+| www.acquistinretepa.it | 2 | 17 | nessun file trovato 17 |
 | Maggioli PortaleAppalti | 124 | 10 | sito non raggiungibile ora 4, sito con certificato non valido 2, file senza testo 2, nessun file trovato 2 |
 | www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
@@ -101,7 +101,7 @@ Ultimo aggiornamento: 03/12/2026 09:52 · 25 giorni · 737 gare di lavori (bandi
 | 2026/11/30 | BE04798A6F | www.arca.regione.lombardia.it | nessun file trovato | https://www.arca.regione.lombardia.it/wps/portal/ARCA/Home/e-procurement/piattaforma-sinte |
 | 2026/11/30 | BE045D12F7 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
 | 2026/11/27 | BE029B0C80 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/29cade40f39ca284 |
-| 2026/11/27 | BE0194E782 | Traspare | troppo lenta | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
+| 2026/11/27 | BE0194E782 | Traspare | link senza file | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
 | 2026/11/27 | BE011E05EE | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/11/27 | BE00F3E9B9 | Traspare | bloccata (HTTP 403) | https://smlc.traspare.com/announcements/1663 |
 | 2026/11/27 | BE00E35F08 | bandi.sanluigi.piemonte.it | nessun file trovato | https://bandi.sanluigi.piemonte.it/ |
