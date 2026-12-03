@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 02/12/2026 23:26 · 25 giorni · 737 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 03/12/2026 06:34 · 25 giorni · 737 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 485 su 737 (66%)**
-- Sulle gare con documenti pubblici (escluse 32 a inviti): **69%**
+- **Lette con i documenti: 501 su 737 (68%)**
+- Sulle gare con documenti pubblici (escluse 32 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 485 |
-| nessun file trovato | 108 |
-| bloccata | 89 |
+| ok | 501 |
+| nessun file trovato | 105 |
+| bloccata | 74 |
 | documenti riservati agli invitati | 32 |
-| sito non raggiungibile ora | 15 |
+| sito non raggiungibile ora | 17 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
 | link senza file | 2 |
@@ -23,21 +23,21 @@ Ultimo aggiornamento: 02/12/2026 23:26 · 25 giorni · 737 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 78 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 60 |
-| da sistemare (lettore o sito) | 56 |
+| da sistemare (lettore o sito) | 54 |
 | gara a inviti (documenti solo agli invitati) | 32 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 17 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 19 |
 | gara già chiusa: l'ente ha tolto i documenti | 9 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 40 | 74 | bloccata 35, nessun file trovato 29, sito non raggiungibile ora 7, documenti riservati agli invitati 2, troppo lenta 1 |
+| Traspare | 56 | 58 | nessun file trovato 27, bloccata 19, sito non raggiungibile ora 9, documenti riservati agli invitati 2, troppo lenta 1 |
 | TuttoGare | 64 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 19, nessun file trovato 2 |
-| www.acquistinretepa.it | 2 | 17 | nessun file trovato 15, bloccata 2 |
+| www.acquistinretepa.it | 2 | 17 | nessun file trovato 14, bloccata 3 |
 | Maggioli PortaleAppalti | 124 | 10 | sito non raggiungibile ora 4, sito con certificato non valido 2, file senza testo 2, nessun file trovato 2 |
 | www.sintel.regione.lombardia.it | 6 | 10 | nessun file trovato 10 |
 | eprocurement.gruppofs.it | 0 | 6 | bloccata 6 |
@@ -70,7 +70,7 @@ Ultimo aggiornamento: 02/12/2026 23:26 · 25 giorni · 737 gare di lavori (bandi
 | Giorno | CIG | Piattaforma | Esito | Link |
 |---|---|---|---|---|
 | 2026/12/02 | BE1462E1BB | Traspare | nessun file trovato | https://www.comune.dongo.co.it/amministrazione/trasparenza/bandi_di_gara/scheda_bando_nuov |
-| 2026/12/02 | BE13F7A9A2 | www.acquistinretepa.it | bloccata (HTTP 500) | https://www.acquistinretepa.it/bandi/aperta/gara-asp/d2bc3f03ceb1f8b2 |
+| 2026/12/02 | BE13F7A9A2 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/d2bc3f03ceb1f8b2 |
 | 2026/12/02 | BE11CE3E40 | sac3.halleysac.it | sito non raggiungibile ora (riprovo) | https://sac3.halleysac.it/c023060/eg0/EGBANDI.HBL?bando=658 |
 | 2026/12/02 | BE10C1829E | Traspare | bloccata (HTTP 403) | https://montedoro.traspare.com/announcements/31423 |
 | 2026/12/02 | BE1077C4D9 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/fwep/searchAuctionMarkets.do |
