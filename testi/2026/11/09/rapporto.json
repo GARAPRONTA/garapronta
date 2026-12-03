@@ -1,19 +1,5 @@
 [
  {
-  "cig": "BDAEF4C2F1",
-  "url": "https://start.toscana.it/tendering/tenders/044690-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "server-IT/api-start",
-  "file": 12,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
   "cig": "BDB03A6E5B",
   "url": "https://cmdrc.tuttogare.it/gare/dettaglio.php?codice=443",
   "piattaforma": "TuttoGare",
@@ -217,17 +203,31 @@
   "non_letti": []
  },
  {
+  "cig": "BDAEF4C2F1",
+  "url": "https://start.toscana.it/tendering/tenders/044690-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/browser-start",
+  "file": 12,
+  "elencati": 0,
+  "scaricati": 12,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BDB2DD7F9F",
   "url": "https://provinciasalerno.traspare.com/announcements/471",
   "piattaforma": "Traspare",
   "scadenza_portale": null,
   "stato_portale": null,
-  "esito": "bloccata (HTTP 403)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
+  "esito": "ok",
+  "metodo": "diretto+pagina+cloud",
+  "file": 25,
+  "elencati": 106,
+  "scaricati": 12,
+  "mancanti": 94,
   "non_letti": []
  },
  {

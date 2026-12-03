@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T20:11:27.353695+00:00",
+ "aggiornato": "2026-12-03T01:32:03.518854+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -257,7 +257,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "sito con certificato non valido",
    "tipi": [
     "altro",
     "disciplinare",
@@ -268,7 +268,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 22
+   "elencati": 0
   },
   "BDEF6E4F3D": {
    "giorno": "2026/11/24",
@@ -443,7 +443,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "progetto su cloud da scaricare dall'Italia",
    "tipi": [
     "altro",
     "capitolato",
@@ -596,7 +596,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
+   "documenti": "troppo lenta",
    "tipi": [
     "altro",
     "bando",
@@ -608,7 +608,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": null
   },
   "BD924DD33B": {
    "giorno": "2026/11/02",
@@ -658,9 +658,9 @@
    "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 2
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 5
   },
   "BD9C3E2D59": {
    "giorno": "2026/11/03",
@@ -922,14 +922,23 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "capitolato",
+    "computo",
+    "dgue",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 94,
+   "elencati": 106
   },
   "BDAEF4C2F1": {
    "giorno": "2026/11/09",
@@ -947,7 +956,6 @@
     "disciplinare",
     "elenco_prezzi",
     "modulistica",
-    "progetto",
     "relazione"
    ],
    "computo": true,
@@ -1012,7 +1020,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "progetto su cloud da scaricare dall'Italia",
+   "documenti": "ok",
    "tipi": [
     "altro",
     "bando",
@@ -1023,9 +1031,9 @@
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 100,
-   "elencati": 112
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 12
   },
   "BDC3C43862": {
    "giorno": "2026/11/12",
@@ -1228,14 +1236,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC4A76017": {
    "giorno": "2026/11/13",
@@ -1245,14 +1261,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC4A770EA": {
    "giorno": "2026/11/13",
@@ -1262,14 +1286,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC4A781BD": {
    "giorno": "2026/11/13",
@@ -1279,14 +1311,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC4A79290": {
    "giorno": "2026/11/13",
@@ -1296,14 +1336,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC4A7A363": {
    "giorno": "2026/11/13",
@@ -1313,14 +1361,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC4A7B436": {
    "giorno": "2026/11/13",
@@ -1330,14 +1386,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 13
   },
   "BDC558939A": {
    "giorno": "2026/11/13",
@@ -1347,14 +1411,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDC558A46D": {
    "giorno": "2026/11/13",
@@ -1364,14 +1436,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDC558B540": {
    "giorno": "2026/11/13",
@@ -1381,14 +1461,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDC558C613": {
    "giorno": "2026/11/13",
@@ -1398,14 +1486,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDC558D6E6": {
    "giorno": "2026/11/13",
@@ -1415,14 +1511,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDC558E7B9": {
    "giorno": "2026/11/13",
@@ -1432,14 +1536,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDC558F88C": {
    "giorno": "2026/11/13",
@@ -1449,14 +1561,22 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "elenco_prezzi",
+    "modulistica",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDCDC8CDE1": {
    "giorno": "2026/11/16",
@@ -1497,9 +1617,9 @@
    "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 14
   },
   "BDCEBFBA5A": {
    "giorno": "2026/11/17",
@@ -1656,7 +1776,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "bloccata (START non raggiungibile: URLError)",
    "tipi": [
     "altro",
     "capitolato",
@@ -1723,7 +1843,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "nessun file trovato",
+   "documenti": "bloccata (HTTP 500)",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -1740,17 +1860,24 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
+   "documenti": "ok",
    "tipi": [
+    "altro",
     "capitolato",
-    "disciplinare"
+    "computo",
+    "dgue",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 13
   },
   "BDDD54702B": {
    "giorno": "2026/11/20",
@@ -1917,7 +2044,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "bloccata (START non raggiungibile: URLError)",
    "tipi": [
     "altro",
     "capitolato",
@@ -2133,6 +2260,7 @@
    "documenti": "ok",
    "tipi": [
     "altro",
+    "bando",
     "capitolato",
     "computo",
     "disciplinare",
@@ -2146,7 +2274,7 @@
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 8
   },
   "BDF55DEFC9": {
    "giorno": "2026/11/25",
@@ -2223,7 +2351,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "ok",
+   "documenti": "bloccata (START non raggiungibile: URLError)",
    "tipi": [
     "altro",
     "bando",
@@ -2272,7 +2400,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 403)",
+   "documenti": "progetto su cloud da scaricare dall'Italia",
    "tipi": [
     "altro",
     "bando",
@@ -2283,8 +2411,8 @@
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "mancanti": 103,
+   "elencati": 112
   },
   "BDFF2C175A": {
    "giorno": "2026/11/27",

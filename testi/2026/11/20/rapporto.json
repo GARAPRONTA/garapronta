@@ -136,20 +136,6 @@
   "file": 2
  },
  {
-  "cig": "BDE469D745",
-  "url": "https://start.toscana.it/tendering/tenders/048007-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "esito": "ok",
-  "metodo": "server-IT/api-start",
-  "file": 5,
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "elencati": 0,
-  "scaricati": 5,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
   "cig": "BDDDF5E3B9",
   "url": "https://start.toscana.it/tendering/tenders/047824-2026/view/detail/1",
   "piattaforma": "start.toscana.it",
@@ -230,20 +216,6 @@
   "file": 0
  },
  {
-  "cig": "BDE4A6239E",
-  "url": "https://gare.provincia.fr.it/gare/dettaglio.php?codice=5317",
-  "piattaforma": "gare.provincia.fr.it",
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 4,
-  "scadenza_portale": "2026-12-04T10:00:00+01:00",
-  "stato_portale": null,
-  "elencati": 4,
-  "scaricati": 4,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
   "cig": "BDDC99489B",
   "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/it/procedure/codice/G07732",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -258,13 +230,27 @@
   "non_letti": []
  },
  {
+  "cig": "BDE4A6239E",
+  "url": "https://gare.provincia.fr.it/gare/dettaglio.php?codice=5317",
+  "piattaforma": "gare.provincia.fr.it",
+  "scadenza_portale": "2026-12-04T10:00:00+01:00",
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 4,
+  "elencati": 4,
+  "scaricati": 4,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BDE51F7561",
   "url": "https://www.acquistinretepa.it/bandi/aperta/gara-asp/3096ac8eca8a3a77",
   "piattaforma": "www.acquistinretepa.it",
   "scadenza_portale": null,
   "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
   "file": 0,
   "elencati": 0,
   "scaricati": 0,
@@ -277,11 +263,30 @@
   "piattaforma": "Traspare",
   "scadenza_portale": null,
   "stato_portale": null,
-  "esito": "bloccata (HTTP 403)",
+  "esito": "ok",
   "metodo": "diretto",
-  "file": 0,
+  "file": 13,
+  "elencati": 13,
+  "scaricati": 13,
+  "mancanti": 0,
+  "non_letti": [
+   "01_Progetto_esecutivo.zip/01_Progetto_esecutivo/03_Svincolo Comunità Montana/desktop.ini",
+   "01_Progetto_esecutivo.zip/01_Progetto_esecutivo/04_Verifica e Validazione/Thumbs.db",
+   "01_Progetto_esecutivo.zip/01_Progetto_esecutivo/04_Verifica e Validazione/desktop.ini",
+   "01_Progetto_esecutivo.zip/01_Progetto_esecutivo/desktop.ini"
+  ]
+ },
+ {
+  "cig": "BDE469D745",
+  "url": "https://start.toscana.it/tendering/tenders/048007-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/browser-start",
+  "file": 5,
   "elencati": 0,
-  "scaricati": 0,
+  "scaricati": 5,
   "mancanti": 0,
   "non_letti": []
  },

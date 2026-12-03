@@ -194,7 +194,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))",
+   "documenti non scaricati (troppo lenta)",
    "testo salvato solo in parte per: MO - Procedura OEPV - Senza Marca.pdf"
   ],
   "computi": []
@@ -280,6 +280,14 @@
   "problemi": [],
   "computi": [
    {
+    "file": "ECA 9.0 Q.T.E - rev2026.pdf",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   },
+   {
     "file": "ECA 1.1 Computo metrico Sicurezza - rev2026.pdf",
     "voci": 15,
     "somma": 58448.01,
@@ -292,14 +300,6 @@
     "somma": 2111191.2,
     "totale_scritto": 2111191.2,
     "torna": true
-   },
-   {
-    "file": "ECA 9.0 Q.T.E - rev2026.pdf",
-    "voci": 0,
-    "somma": 0,
-    "totale_scritto": null,
-    "torna": null,
-    "nota": "solo quantità, senza prezzi"
    }
   ],
   "valore_gara": 2169639.21
@@ -477,19 +477,33 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 94 documenti dei 106 elencati sulla pagina",
+   "il computo (1.989.845,03 €) è lontano dal valore di gara (4.011.225,81 €)"
   ],
-  "computi": []
+  "computi": [
+   {
+    "file": "ese_g_02_02_computo_metrico_estimativo_prezzi_2026.pdf",
+    "voci": 46,
+    "somma": 1988760.1,
+    "totale_scritto": 1988760.1,
+    "torna": true
+   },
+   {
+    "file": "ese_h_02_02_computo_metrico_estimativo_prezzi_2026.pdf",
+    "voci": 85,
+    "somma": 1989845.03,
+    "totale_scritto": 1989845.03,
+    "torna": true
+   }
+  ],
+  "valore_gara": 4011225.81
  },
  "BDAEF4C2F1": {
   "ente": "Comune di Firenze",
   "giorno": "2026/11/09",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (START non raggiungibile: URLError))",
-   "testo salvato solo in parte per: 03_CSA-PARTE I_250073_250121_Lotto_1_signed.pdf, 04_CSA PARTE II_250073_250121_Lotto_1_signed.pdf, 03_CSA-PARTE I_250073_250121_Lotto_2_signed.pdf, 04_CSA PARTE II_250073_250121_Lotto_2_signed.pdf"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDAEF4D3C4": {
@@ -529,8 +543,8 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
-   "mancano 100 documenti dei 112 elencati sulla pagina"
+   "mancano 1 documenti dei 12 elencati sulla pagina",
+   "le regole di gara rimandano al progetto, ma nessun elaborato di progetto è tra i documenti scaricati"
   ],
   "computi": []
  },
@@ -622,16 +636,16 @@
   "problemi": [],
   "computi": [
    {
-    "file": "SIC 02_computo oneri sicurezza.PDF",
-    "voci": 27,
-    "somma": 50481.77,
+    "file": "EC 03_CME.PDF",
+    "voci": 18,
+    "somma": 1902745.32,
     "totale_scritto": null,
     "torna": null
    },
    {
-    "file": "EC 03_CME.PDF",
-    "voci": 18,
-    "somma": 1902745.32,
+    "file": "SIC 02_computo oneri sicurezza.PDF",
+    "voci": 27,
+    "somma": 50481.77,
     "totale_scritto": null,
     "torna": null
    }
@@ -750,7 +764,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -760,7 +774,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -770,7 +784,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -780,7 +794,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -790,7 +804,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -800,7 +814,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -810,7 +824,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -818,70 +832,56 @@
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDC558A46D": {
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDC558B540": {
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDC558C613": {
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDC558D6E6": {
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDC558E7B9": {
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDC558F88C": {
   "ente": "Provincia di Avellino",
   "giorno": "2026/11/13",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDCDC8CDE1": {
@@ -890,7 +890,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
+   "documenti non scaricati (nessun file trovato)"
   ],
   "computi": []
  },
@@ -900,8 +900,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))",
-   "testo salvato solo in parte per: R.08_CAPITOLATO SPECIALE D'APPALTO.pdf, R.03_ELENCO PREZZI.pdf, R.02_COMPUTO METRICO ESTIMATIVO.pdf, MO - Procedura OEPV - Senza Marca.pdf"
+   "mancano 1 documenti dei 14 elencati sulla pagina"
   ],
   "computi": [
    {
@@ -947,7 +946,6 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
    "mancano 96 documenti dei 112 elencati sulla pagina",
    "testo salvato solo in parte per: 37. EC1 Capitolato Speciale d'Appalto e Schema Contratto - AGG. LUG. 2026.pdf, 28. E2 Elenco Prezzi - AGG. LUG 2026.pdf, 27. E1 Computo metrico estimativo - AGG. LUG. 2026.pdf, Parere DNSH.pdf"
   ],
@@ -1144,8 +1142,10 @@
   "ente": "Unione Montana dei Comuni del Mugello",
   "giorno": "2026/11/19",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
+  ],
   "computi": [
    {
     "file": "1278-PE-GN-CME-R0.pdf",
@@ -1232,7 +1232,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (bloccata (HTTP 500))"
   ],
   "computi": []
  },
@@ -1240,12 +1240,26 @@
   "ente": "Comune di Castelfranci",
   "giorno": "2026/11/20",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))",
-   "testo salvato solo in parte per: Tavola R.17 Schema di Contratto e Capitolato Speciale.pdf, prot_61101_del_19_11_2026_Det_158_2026_Decisione_contrarre_gara.PDF, MO - Procedura OEPV - Senza Marca.pdf, Det_158_2026_Decisione_contrarre_gara.PDF"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "Tavola R.14 Computo Metrico Estimativo.pdf",
+    "voci": 200,
+    "somma": 2025380.28,
+    "totale_scritto": 2025380.28,
+    "torna": true
+   },
+   {
+    "file": "Tavola R.13 Quadro Economico.pdf",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   }
   ],
-  "computi": []
+  "valore_gara": 2025380.28
  },
  "BDDD54702B": {
   "ente": "Azienda Usl Toscana Sud-est",
@@ -1350,8 +1364,10 @@
   "ente": "Provincia di Teramo",
   "giorno": "2026/11/24",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)"
+  ],
   "computi": [
    {
     "file": "D.02 Computo metrico estimativo.PDF.p7m",
@@ -1637,11 +1653,8 @@
   "ente": "Centrale Unica di Committenza del Lago di Occhito",
   "giorno": "2026/11/25",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))",
-   "testo salvato solo in parte per: 12.2_Capitolato speciale di appalto.pdf, 9.1_Elenco prezzi unitari.pdf, 10.1_Computo metrico estimativo.pdf, prot_6589_del_24_11_2026_determina a contrarre.pdf"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": [
    {
     "file": "10.1_Computo metrico estimativo.pdf",
@@ -1659,7 +1672,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
+   "le regole di gara rimandano al progetto, ma nessun elaborato di progetto è tra i documenti scaricati"
   ],
   "computi": []
  },
@@ -1709,8 +1722,10 @@
   "ente": "Unione dei Comuni Montani Amiata Grossetana",
   "giorno": "2026/11/26",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
+  ],
   "computi": [
    {
     "file": "Computo Metrico Costi Sicurezza.PDF.p7m",
@@ -1795,7 +1810,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "le regole di gara rimandano al progetto, ma nessun elaborato di progetto è tra i documenti scaricati"
+   "documenti non scaricati (sito con certificato non valido)"
   ],
   "computi": []
  },
@@ -1813,8 +1828,8 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))",
-   "testo salvato solo in parte per: MO - Procedura OEPV - Senza Marca.pdf"
+   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
+   "mancano 103 documenti dei 112 elencati sulla pagina"
   ],
   "computi": []
  },
