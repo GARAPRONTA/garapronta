@@ -149,7 +149,7 @@ def main(cig, suf=""):
 
     # 4. date — la scadenza che vale è quella che la pagina della gara scrive OGGI (rettifiche e proroghe comprese)
     sc = (B.get("scadenza_offerte") or {}).get("valore", "")
-    d_sc = date_in(sc)
+    d_sc = sorted(date_in(sc), reverse=True)[:1]     # la scadenza è la data più avanti citata (le altre sono rettifiche, aperture superate)
     rap = {}
     for f in glob.glob(f"testi/{anno}/{mese}/{giorno}/rapporto.json"):
         rap = next((r for r in json.load(open(f)) if r.get("cig") == cig), {})
@@ -172,7 +172,10 @@ def main(cig, suf=""):
     for campo, v in B.items():
         if not isinstance(v, dict):
             continue
-        for d in date_in(v.get("valore", "")):
+        dd = date_in(v.get("valore", ""))
+        if campo in ("scadenza_offerte", "scadenza_quesiti"):
+            dd = sorted(dd, reverse=True)[:1]
+        for d in dd:
             if campo in ("scadenza_offerte", "scadenza_quesiti") and d < OGGI:
                 controlli.append({"tipo": "data", "esito": "IMPOSSIBILE", "testo": f"{campo}: {d:%d/%m/%Y} è già passata (refuso? pubblicata il {pubblicata:%d/%m/%Y})."})
             if campo == "scadenza_offerte" and "scadenza_offerte" in correzioni:
