@@ -19,7 +19,7 @@ from html import unescape
 from urllib.parse import urljoin, urlparse, parse_qs, unquote
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
-MAX_FILE = 100 * 1024 * 1024   # singolo documento
+MAX_FILE = 250 * 1024 * 1024   # singolo documento (relazioni di calcolo anche da 110 MB: si leggono)
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
 MAX_FILES = 2000    # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
 MAX_TESTO = 20_000_000          # caratteri salvati per gara
@@ -1170,6 +1170,7 @@ def link_esterni(files, anche_pagine=True):
                 pass
         # link spezzati su due righe nel PDF ("...access/pev7QtLP2Q\n   k0UEslgjz2TU6ew...")
         t = re.sub(r"(/files/public/link/(?:access|download)/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
+        out += [m.group(0) for m in re.finditer(r"https?://[^\s\"'<>/]+/share/[A-Za-z0-9_-]{6,}", t)]
         for u in CONDIVISI.findall(t.replace("\n", " ")):
             d = cloud_diretto(u)
             if d:
@@ -1181,7 +1182,7 @@ def link_esterni(files, anche_pagine=True):
             if (not ESCLUSI.search(u) and not CONDIVISI.match(u) and len(pu.path.strip("/")) > 3 and not u.endswith(("-", "_", "="))
                     and not re.search(r"norme|regolament|manual|istruzion|registrazion|login", pu.path, re.I)):
                 out.append(u)
-    return list(dict.fromkeys(out))[:4]
+    return list(dict.fromkeys(out))     # tutti i link: nessuno si lascia indietro
 
 
 # "gli elaborati progettuali sono disponibili al link https://..." / "https://... (progetto esecutivo)"
@@ -1208,7 +1209,7 @@ def pagina_con_file(u, html_txt, max_file=12):
                 pass
         links.sort(key=lambda x: _priorita(x[0]))
         files = []
-        for nome, l in links[:max_file]:
+        for nome, l in links:
             try:
                 _, b = scarica_esterno(l)
                 if b[:4] in (b"%PDF", b"Rar!") or b[:2] == b"PK" or b[:4] == b"\xd0\xcf\x11\xe0" or b[:1] == b"0":
@@ -1216,8 +1217,20 @@ def pagina_con_file(u, html_txt, max_file=12):
             except Exception:
                 continue
         return files
-    links = sorted(lettori.link_file(html_txt, u), key=_priorita)[:max_file]
+    blocco = _blocco_gara(html_txt)
     files = []
+    for sh in dict.fromkeys(re.findall(r'href="(https?://[^"]+/share/[A-Za-z0-9_-]{6,})"', blocco)):     # cartella File Browser
+        files += filebrowser(unescape(sh))
+    for sh in dict.fromkeys(CONDIVISI.findall(blocco)):                                                     # Nextcloud, Drive, Dropbox...
+        d = cloud_diretto(unescape(sh))
+        if d:
+            try:
+                n, b = scarica_esterno(d)
+                if b[:4] in (b"%PDF", b"Rar!") or b[:2] == b"PK" or b[:6] == b"7z\xbc\xaf\x27\x1c":
+                    files.append((n, b))
+            except Exception:
+                pass
+    links = sorted(lettori.link_file(blocco, u), key=_priorita)
     for l in links:
         try:
             n, b = scarica_esterno(l)
@@ -1228,6 +1241,61 @@ def pagina_con_file(u, html_txt, max_file=12):
         except Exception:
             continue
     return files
+
+
+FILEBROWSER = re.compile(r"(https?://[^/\s\"'<>]+)/share/([A-Za-z0-9_-]{6,})(?:[/?#][^\s\"'<>]*)?$")
+_TITOLO = [""]
+
+
+def filebrowser(u):
+    """Cartella condivisa con File Browser (filebrowser.org, es. cloud.comune.cortona.ar.it:9091/share/<id>):
+    elenco completo via /api/public/share, download di OGNI file via /api/public/dl. Nessun limite al numero di file."""
+    m = FILEBROWSER.match(u.rstrip(".,;)"))
+    if not m:
+        return []
+    radice, h = m.groups()
+    files, coda = [], [""]
+    while coda:
+        path = coda.pop(0)
+        try:
+            x = json.loads(urllib.request.urlopen(urllib.request.Request(
+                f"{radice}/api/public/share/{h}{path}", headers={"user-agent": UA}), timeout=60).read())
+        except Exception as e:
+            print(f"[filebrowser] elenco {path or '/'} non letto: {e!r}"[:200], file=sys.stderr)
+            continue
+        for it in x.get("items") or []:
+            sub = f"{path}/{urllib.parse.quote(it['name'])}"
+            if it.get("isDir"):
+                coda.append(sub)
+            elif it.get("size", 0) < MAX_FILE:
+                try:
+                    b = urllib.request.urlopen(urllib.request.Request(f"{radice}/api/public/dl/{h}{sub}",
+                                                                      headers={"user-agent": UA}), timeout=300).read()
+                    files.append((urllib.parse.unquote(sub).lstrip("/"), b))
+                except Exception as e:
+                    print(f"[filebrowser] {it['name'][:60]} non scaricato: {e!r}"[:200], file=sys.stderr)
+                    NON_LETTI.append(f"filebrowser/{urllib.parse.unquote(sub)}")
+            else:
+                NON_LETTI.append(f"filebrowser/{urllib.parse.unquote(sub)}")
+    print(f"[filebrowser] {u[:80]}: {len(files)} file scaricati", file=sys.stderr)
+    return files
+
+
+def _blocco_gara(html_txt):
+    """Pagina dell'ente con più procedure: tiene solo il pezzo che parla di QUESTA gara (parole del titolo)."""
+    parole = [w for w in re.findall(r"[a-zà-ù]{6,}", (_TITOLO[0] or "").lower())][:10]
+    if len(parole) < 2:
+        return html_txt
+    testo = html_txt.lower()
+    migliore, pos = 0, -1
+    for m in re.finditer(re.escape(parole[0]) if parole else "x", testo):
+        fin = testo[max(0, m.start() - 1500):m.start() + 4000]
+        n = sum(w in fin for w in parole)
+        if n > migliore:
+            migliore, pos = n, m.start()
+    if pos < 0 or migliore < max(2, len(parole) // 2):
+        return html_txt
+    return html_txt[pos:pos + 3000]     # dal titolo della gara in giù: i link di questa procedura
 
 
 def carbonio(u, max_file=20):
@@ -1268,7 +1336,7 @@ def carbonio(u, max_file=20):
     nodi = [x for x in nodi if _utile(x[1])]
     nodi.sort(key=lambda x: not re.search(r"comput|prezz|capitolat|quadro|stima|relazion", x[1], re.I))
     files, buono = [], None
-    for nid, nome, percorso in nodi[:max_file]:
+    for nid, nome, percorso in nodi:     # tutti i file della cartella
         modi = [buono] if buono else [f"{host}/services/files/public/link/download/{link}/{nid}",
                                        f"{host}/services/files/public/download/{nid}?node_link_id={link}",
                                        f"{host}/services/files/public/link/download/{nid}?node_link_id={link}",
@@ -1324,6 +1392,7 @@ def senza_doppi(files):
 def una(url, cart, cig="", titolo=""):
     """Processo figlio: una sola pagina di gara, con tempo limitato dal processo padre."""
     global _proxy_url
+    _TITOLO[0] = titolo
     try:
         esito, metodo, files = gara(cig, url, titolo)
     except Exception as e:
@@ -1334,11 +1403,18 @@ def una(url, cart, cig="", titolo=""):
     # le pagine generiche dell'ente le seguo solo se il computo non c'è già (costano tempo)
     cloud_pagina = list(dict.fromkeys(PAGINA_CLOUD + [u for u in lettori.ELENCATI if CONDIVISI.match(u or "")]))
     esterni = [d for d in map(cloud_diretto, cloud_pagina) if d] + \
-        link_esterni(files, not any(tipo_doc(n) == "computo" for n, _ in files))
+        link_esterni(files, True)     # REGOLA: i link alla documentazione si seguono sempre
     esterni, presi, presi_url = list(dict.fromkeys(esterni)), 0, set()
     if cloud_pagina:
         print(f"[cloud] link cloud nella pagina della gara: {cloud_pagina[:3]}", file=sys.stderr)
     for u in esterni:
+        if FILEBROWSER.match(u):                         # cartella File Browser dell'ente
+            fb = filebrowser(u)
+            if fb:
+                files += fb
+                metodo += "+cloud"
+                presi += 1; presi_url.add(u)
+                continue
         if "/files/public/link/access/" in u:          # webmail Carbonio dell'ente
             try:
                 fc = carbonio(u)
@@ -1443,7 +1519,7 @@ def lista(tsv, outdir):
         url, cig, tit = r[0], r[1], r[2]
         try:
             p = subprocess.run([sys.executable, __file__, "--una", url, f"{outdir}/{cig}", cig, tit],
-                               capture_output=True, text=True, timeout=420)
+                               capture_output=True, text=True, timeout=1500)
             ris = json.loads((p.stdout.strip().splitlines() or ["{}"])[-1] or "{}")
         except Exception:
             ris = {}
@@ -1559,7 +1635,7 @@ def main():
         t = time.time()
         try:
             r = subprocess.run([sys.executable, __file__, "--una", url, f"{base}/{cig}", cig, titoli.get(cig, "")],
-                               capture_output=True, text=True, timeout=720)
+                               capture_output=True, text=True, timeout=1800)
             ris = json.loads((r.stdout.strip().splitlines() or ["{}"])[-1] or "{}") or {"esito": "errore", "metodo": "-", "file": 0}
             for riga in (r.stderr or "").splitlines():          # avvisi utili (RAR non aperti, progetto su cloud)
                 if riga.startswith(("[rar]", "[cloud]", "[digitalpa]")):
