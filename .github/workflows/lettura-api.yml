@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       cig: { description: "CIG separati da spazio", required: true }
+      script: { description: "lettura_api.py oppure lettura_api2.py", required: false, default: "lettura_api.py" }
 permissions:
   contents: write
 concurrency: lettura-api-${{ github.run_id }}
@@ -18,7 +19,7 @@ jobs:
       - name: Lettura
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python tools/lettura_api.py ${{ inputs.cig }}
+        run: python tools/${{ inputs.script || 'lettura_api.py' }} ${{ inputs.cig }}
       - name: Salva
         if: always()
         run: |
