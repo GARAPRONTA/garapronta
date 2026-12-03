@@ -1218,6 +1218,11 @@ def pagina_con_file(u, html_txt, max_file=12):
                 continue
         return files
     blocco = _blocco_gara(html_txt)
+    if blocco is html_txt and len(lettori.link_file(html_txt, u)) > 30:
+        # pagina con molte procedure in cui questa gara non si riconosce: non si mescolano documenti di altre gare
+        print(f"[cloud] {u[:90]}: gara non riconosciuta in una pagina con molti file, da vedere a mano", file=sys.stderr)
+        NON_LETTI.append(f"pagina-ente/{u}")
+        return []
     files = []
     for sh in dict.fromkeys(re.findall(r'href="(https?://[^"]+/share/[A-Za-z0-9_-]{6,})"', blocco)):     # cartella File Browser
         files += filebrowser(unescape(sh))
@@ -1283,19 +1288,28 @@ def filebrowser(u):
 
 def _blocco_gara(html_txt):
     """Pagina dell'ente con più procedure: tiene solo il pezzo che parla di QUESTA gara (parole del titolo)."""
-    parole = [w for w in re.findall(r"[a-zà-ù]{6,}", (_TITOLO[0] or "").lower())][:10]
+    generiche = {"comune", "provincia", "procedura", "aperta", "negoziata", "lavori", "affidamento", "servizi", "realizzazione",
+                 "intervento", "interventi", "progetto", "esecutivo", "gestita", "sistema", "telematico", "interamente"}
+    parole = [w for w in dict.fromkeys(re.findall(r"[a-zà-ù]{6,}", (_TITOLO[0] or "").lower())) if w not in generiche][:10]
     if len(parole) < 2:
         return html_txt
     testo = html_txt.lower()
+    presenti = [w for w in parole if w in testo]
+    if not presenti:
+        return html_txt
+    ancora = min(presenti, key=testo.count)          # la parola più rara del titolo nella pagina
     migliore, pos = 0, -1
-    for m in re.finditer(re.escape(parole[0]) if parole else "x", testo):
+    for m in re.finditer(re.escape(ancora), testo):
         fin = testo[max(0, m.start() - 1500):m.start() + 4000]
         n = sum(w in fin for w in parole)
         if n > migliore:
             migliore, pos = n, m.start()
     if pos < 0 or migliore < max(2, len(parole) // 2):
         return html_txt
-    return html_txt[pos:pos + 3000]     # dal titolo della gara in giù: i link di questa procedura
+    blocco = html_txt[pos:pos + 3000]
+    # si ferma dove comincia la procedura successiva della stessa pagina
+    m = re.search(r"<p>\s*(?:PROCEDURA|AFFIDAMENTO|AVVISO|BANDO|GARA)\b|<h[1-6]", blocco[200:], re.I)
+    return blocco[:200 + m.start()] if m else blocco     # dal titolo della gara in giù: i link di questa procedura
 
 
 def carbonio(u, max_file=20):
@@ -1543,6 +1557,9 @@ def vps_giro(falliti, unici, titoli, base):
     r = subprocess.run(ssh + [f"cd /opt/garapronta && rm -rf /tmp/gp_{tag} && mkdir -p /tmp/gp_{tag} && "
                               f"SERVER_IT=1 ./venv/bin/python documenti.py --lista vps_{tag}.tsv /tmp/gp_{tag}"],
                        capture_output=True, text=True, timeout=3600)
+    for riga in (r.stderr or "").splitlines():          # avvisi del server italiano (cloud, archivi, file non letti)
+        if re.search(r"\[(cloud|filebrowser|rar|digitalpa|salva)\]", riga):
+            print("  VPS " + riga[:220], file=sys.stderr)
     out = {}
     for l in r.stdout.splitlines():
         if "\t" in l:
