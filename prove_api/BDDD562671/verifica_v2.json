@@ -1,0 +1,276 @@
+```json
+{
+  "dati_chiave": {
+    "importo_totale": {
+      "esito": "confermato",
+      "nota": "La base di gara di 175.775,54 € è confermata da Disciplinare e computo (165.549,30 + 10.226,24). Il totale A+B del quadro economico (273.835,18 €) comprende le somme a disposizione: 175.775,54 + 98.059,64 = 273.835,18. Non è quindi un secondo importo dei lavori."
+    },
+    "lavori_a_ribasso": {
+      "esito": "confermato",
+      "nota": "165.549,30 € soggetti a ribasso e 10.226,24 € di oneri non ribassabili sono coerenti in Disciplinare, CSA e computo."
+    },
+    "manodopera": {
+      "esito": "confermato",
+      "nota": "54.166,14 € è confermato. Le due percentuali (32,72% e 30,816%) non sono in contrasto: la prima è calcolata su 165.549,30 €, la seconda su 175.775,54 €."
+    },
+    "oneri_sicurezza": {
+      "esito": "confermato",
+      "nota": "10.226,24 € non ribassabili e obbligo di indicare i costi della sicurezza aziendale (art. 108 c.9) a pena di esclusione e senza soccorso istruttorio sono confermati dal Disciplinare."
+    },
+    "corpo_misura": {
+      "esito": "confermato",
+      "nota": "L'appalto a misura è confermato dal CSA art. 1-2. La riga OG3 / I o superiore / 175.775,54 / 100% si legge nella tabella delle categorie del Bando. La citazione attribuita al Disciplinare non è stata ritrovata, ma il dato è confermato da quel contesto."
+    },
+    "durata": {
+      "esito": "confermato",
+      "nota": "92 giorni naturali e consecutivi dalla consegna (CSA art. 17) sono confermati. Il Disciplinare rinvia al CSA e al cronoprogramma. Le fasi del PSC (52 giorni per i marciapiedi, interferenze fino al 82° giorno) sono sottofasi compatibili con i 92 giorni."
+    },
+    "soa_categorie_classifiche": {
+      "esito": "confermato",
+      "nota": "OG3 classifica I o superiore e possibilità di incremento secondo l'allegato II.12 sono confermate dal Disciplinare."
+    },
+    "criterio": {
+      "esito": "dubbio",
+      "nota": "Il minor prezzo con ribasso unico percentuale al netto degli oneri è confermato. L'inversione procedimentale si legge in Disciplinare e Attestazione, ma con il comma citato in modo discordante. Le regole su 'discordanza prevale il valore in lettere' e 'parità: sorteggio' non compaiono nei contesti forniti. Nei contesti è invece presente l'esclusione automatica delle offerte anomale se le offerte sono almeno 5 (art. 54 c.1), con soglia di anomalia calcolata con il metodo A (Attestazione SUA). Questi punti vanno riportati correttamente nella scheda."
+    },
+    "sopralluogo": {
+      "esito": "confermato",
+      "nota": "Il Disciplinare dice che il sopralluogo non è obbligatorio. L'istanza richiede comunque la dichiarazione di essersi recati sul luogo dei lavori."
+    },
+    "scadenza_offerte": {
+      "esito": "confermato",
+      "nota": "Scadenza offerte alle 09:00 del 20/12/2026 e prima seduta alle 09:00 del 21/12/2026 sono confermate, entrambe future rispetto al 3/12/2026. Il 20/12/2026 è una domenica: verificare l'orario di chiusura sul Portale Appalti."
+    },
+    "scadenza_quesiti": {
+      "esito": "dubbio",
+      "nota": "È confermato che i quesiti vanno posti almeno 7 giorni prima della scadenza, cioè entro il 13/12/2026, che è una domenica. L'affermazione 'risposte fino a 3 giorni prima' non compare nel contesto fornito e non è verificabile."
+    },
+    "garanzie_polizze": {
+      "esito": "dubbio",
+      "nota": "Sono confermati l'assenza di cauzione provvisoria, la cauzione definitiva ex art. 117 e la polizza C.A.R. con RCT da 500.000 €, da consegnare almeno 10 giorni prima della consegna lavori. Le partite 'opere preesistenti 100.000 €' e 'demolizione 25.000 €' attribuite al CSA non compaiono in nessun contesto fornito."
+    },
+    "committente": {
+      "esito": "dubbio",
+      "nota": "Bando e Disciplinare indicano la Provincia di Viterbo (SUA) per conto del Comune di Capranica, con determina a contrarre del Comune. CSA e PSC indicano ASTRAL S.p.A. come committente e Camillo Mitelli come RUP, mentre l'Attestazione è firmata dal Responsabile del Settore III del Comune. La parte contraente non è chiara."
+    },
+    "foro_controversie": {
+      "esito": "dubbio",
+      "nota": "Il contrasto è confermato dai contesti: il Disciplinare indica il Foro di Viterbo, il CSA art. 25 il Foro di Roma come 'esclusivamente competente'. In entrambi l'arbitrato è escluso."
+    },
+    "subappalto": {
+      "esito": "confermato",
+      "nota": "Il subappalto è consentito (art. 119 del Codice). Il rinvio del CSA all'art. 105 del D.Lgs. 50/2016 è superato dall'Attestazione SUA, che sostituisce il riferimento al D.Lgs. 50/2016 con il D.Lgs. 36/2023. Le percentuali non risultano nei contesti. L'obbligo di indicare puntualmente le parti da subappaltare (art. 119 c.4 lett. c) è confermato."
+    }
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Quote di finanziamento superiori all'importo dei lavori",
+      "esito": "vera_minore",
+      "motivo": "Il Bando e il Disciplinare dicono che la 'somma complessiva pari ad € 175.775,54 è finanziata' con 155.335,18 + 118.500,00. Le due quote sommano 273.835,18 €, cioè il totale A+B del quadro economico (175.775,54 + 98.059,64). Il finanziamento copre quindi l'intero quadro economico e la dicitura '175.775,54' è un refuso. L'importo dei lavori non cambia.",
+      "perche_conta": "Non incide su prezzo, requisiti o rischio dell'offerta. Conferma che la copertura finanziaria esiste per tutto il quadro economico.",
+      "domanda_alla_stazione_appaltante": "Si conferma che le due fonti (155.335,18 € e 118.500,00 €) finanziano l'intero quadro economico di 273.835,18 € e che la cifra di 175.775,54 € nel testo è un refuso?"
+    },
+    {
+      "titolo": "Riferimento al subappalto",
+      "esito": "vera_minore",
+      "motivo": "Il Disciplinare cita l'art. 119 del D.Lgs. 36/2023, il CSA l'art. 105 del D.Lgs. 50/2016. L'Attestazione SUA chiarisce che i riferimenti al D.Lgs. 50/2016 nel CSA vanno letti come D.Lgs. 36/2023. La discordanza è quindi risolta.",
+      "perche_conta": "Il regime di subappalto applicabile è quello del D.Lgs. 36/2023 (art. 119). Va comunque dichiarato in modo puntuale cosa si subappalta.",
+      "domanda_alla_stazione_appaltante": "Si conferma che il subappalto è regolato esclusivamente dall'art. 119 del D.Lgs. 36/2023, senza limiti ulteriori derivanti dal CSA?"
+    },
+    {
+      "titolo": "Articolo dell'inversione procedimentale",
+      "esito": "vera_minore",
+      "motivo": "Il Disciplinare cita l'art. 107 comma 1 nel testo e il comma 3 nell'intestazione. L'Attestazione SUA indica il comma 3. L'incongruenza interna al Disciplinare è un refuso. La procedura applica comunque l'inversione procedimentale.",
+      "perche_conta": "Non cambia l'offerta né la documentazione richiesta: le offerte economiche vengono aperte prima della documentazione amministrativa.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Foro competente",
+      "esito": "vera_rilevante",
+      "motivo": "Il Disciplinare (punto 27) devolve le controversie al Foro di Viterbo. Il CSA (art. 25) indica il foro di Roma come 'esclusivamente competente'. Entrambi escludono l'arbitrato. Nessuna rettifica risolve il conflitto.",
+      "perche_conta": "Il foro determina dove si svolgerebbe un eventuale contenzioso e i relativi costi. È una clausola contrattuale che l'impresa accetta senza riserve con l'istanza di partecipazione.",
+      "domanda_alla_stazione_appaltante": "Quale foro è competente per le controversie del contratto: Viterbo (Disciplinare) o Roma (CSA)? Si conferma che prevale il Disciplinare?"
+    },
+    {
+      "titolo": "Identità del committente / stazione appaltante",
+      "esito": "vera_rilevante",
+      "motivo": "Il Disciplinare dice che la Provincia di Viterbo, come SUA, appalta per il Comune di Capranica (determina a contrarre del Comune). CSA (art. 26: 'tra Astral e l'Appaltatore') e PSC indicano ASTRAL S.p.A. come committente, con Camillo Mitelli RUP. L'Attestazione è del Settore III del Comune. I documenti non chiariscono chi sia la controparte contrattuale.",
+      "perche_conta": "Determina chi stipula il contratto, chi paga, chi riceve polizze e garanzie e chi è il RUP. Influisce anche su foro e controversie, regolati dal CSA 'tra Astral e l'Appaltatore'.",
+      "domanda_alla_stazione_appaltante": "Chi è la stazione appaltante che stipula il contratto e paga i SAL: il Comune di Capranica o ASTRAL S.p.A.? Chi è il RUP? Il CSA e il PSC con intestazione ASTRAL valgono come documenti di progetto del Comune?"
+    },
+    {
+      "titolo": "Stazione appaltante nel CSA e nell'attestazione",
+      "esito": "falsa",
+      "motivo": "L'Attestazione è una lettera del Comune indirizzata alla SUA e non dice a chi vadano trasmesse le polizze. Il vero punto di discordanza (ASTRAL contro Comune/SUA) è già contenuto nella contraddizione sull'identità del committente.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Codice applicabile",
+      "esito": "vera_rilevante",
+      "motivo": "Il CSA richiama in molti articoli il D.Lgs. 50/2016 (art. 103, 93, 102, 205, 113-bis, 105, D.M. 123/2004). L'Attestazione SUA del 20/11/2026 dichiara che il D.Lgs. 50/2016 'erroneamente indicato nel CSA' va inteso come D.Lgs. 36/2023. La citazione testuale dell'Attestazione non è stata ritrovata in forma identica, ma lo stesso passaggio è nei contesti riportati. La sostituzione è generica e non indica quali articoli del 36/2023 corrispondano a penali, pagamenti e riserve.",
+      "perche_conta": "Il CSA contiene le regole su penali, pagamenti, collaudo, riserve e accordo bonario. Ammette 'proroghe' solo per forza maggiore, con penali ex art. 113-bis. Questi punti cambiano rischio e gestione economica del contratto.",
+      "domanda_alla_stazione_appaltante": "Si conferma che l'Attestazione del 20/11/2026 è parte integrante dei documenti di gara? Quali articoli del D.Lgs. 36/2023 sostituiscono quelli citati nel CSA per penali, pagamenti, collaudo e riserve?"
+    },
+    {
+      "titolo": "Riferimento normativo della polizza C.A.R.",
+      "esito": "vera_minore",
+      "motivo": "Il CSA cita l'art. 103 c.7 del D.Lgs. 50/2016 e il D.M. 123/2004. L'Attestazione cita l'art. 117 c.10 del D.Lgs. 36/2023 con C.A.R. e RCT da 500.000 € da consegnare almeno 10 giorni prima della consegna. Cambia il riferimento normativo, non l'obbligo di avere la polizza.",
+      "perche_conta": "L'impresa deve predisporre la polizza C.A.R. con RCT da 500.000 € prima della consegna. Eventuali partite e massimali del CSA vanno verificati.",
+      "domanda_alla_stazione_appaltante": "La polizza richiesta è quella dell'Attestazione (C.A.R. con RCT 500.000 €) o anche lo schema-tipo 2.3 del D.M. 123/2004 con le partite indicate nel CSA?"
+    },
+    {
+      "titolo": "Ore di manodopera per la voce S01.07.001.c",
+      "esito": "falsa",
+      "motivo": "Non è confermato che siano la stessa voce: nel computo le 32 ore sono 'per la gestione del transito veicolare', nella stima incidenza la voce 88 ha 56 ore. La numerazione è diversa e lo stesso codice può comparire su più righe. Il totale (175.775,54 €) è identico nei due documenti, il che non sarebbe possibile con una differenza di 24 ore (circa 917 €) sulla stessa riga.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Incidenza percentuale della manodopera",
+      "esito": "falsa",
+      "motivo": "Non è lo stesso dato. 54.166,14 / 165.549,30 = 32,72% (CSA, solo lavori ribassabili). 54.166,14 / 175.775,54 = 30,816% (stima manodopera, intero importo). L'importo della manodopera è identico.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Denominazione della strada",
+      "esito": "vera_minore",
+      "motivo": "Il Disciplinare usa 'SS Cassia' solo nelle denominazioni delle fonti di finanziamento. Il resto dei documenti usa 'S.R. 2 Via Cassia'. È la stessa strada, con una denominazione impropria.",
+      "perche_conta": "Nessun effetto su prezzo, requisiti o lavori.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Larghezza del primo tratto del marciapiede",
+      "esito": "vera_rilevante",
+      "motivo": "Relazione generale e Piano di manutenzione descrivono con testo quasi identico lo stesso primo tratto 'a ridosso della carreggiata della Cassia'. La prima indica 1,65 ml netti (12 cm di ciglio, 50 cm di zanella, resto in terrasolida), il secondo 1,50 ml. La differenza di 15 cm riguarda un tratto con lavorazioni a misura.",
+      "perche_conta": "Cambia le quantità (terrasolida, pavimentazione, scavi) e quindi il prezzo, trattandosi di lavori a misura. Va chiarito quale larghezza è quella di progetto.",
+      "domanda_alla_stazione_appaltante": "Qual è la larghezza netta di progetto del primo tratto del marciapiede: 1,65 m (Relazione generale) o 1,50 m (Piano di manutenzione)? Il computo metrico a quale delle due si riferisce?"
+    },
+    {
+      "titolo": "Altezza della recinzione di cantiere",
+      "esito": "vera_minore",
+      "motivo": "Il PSC prescrive una recinzione alta almeno 2,0 m. La voce di stima S01.01.001.0 prevede pannelli di recinzione mobile di circa 335 x 195 cm di altezza, cioè 1,95 m. Il prezzo copre pannelli leggermente più bassi del minimo del PSC.",
+      "perche_conta": "Dettaglio di PSC con effetto limitato. Se serve un'altezza maggiore, può servire una maggiorazione per elementi di sopraelevazione.",
+      "domanda_alla_stazione_appaltante": "La recinzione mobile prevista (altezza circa 195 cm) è ritenuta conforme alla prescrizione PSC di altezza non inferiore a 2,0 m, o va integrata a carico dell'impresa?"
+    },
+    {
+      "titolo": "Tensione massima delle lampade portatili",
+      "esito": "falsa",
+      "motivo": "I due valori sono compatibili. Il PSC prescrive alimentazione a 24 V verso terra, e un'altra frase pone il limite massimo a 25 V. 24 V rispetta il limite di 25 V.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Tolleranza di spessore",
+      "esito": "falsa",
+      "motivo": "Basi diverse. Il 7% è la tolleranza sullo spessore complessivo (o dello strato di binder). Il 5% è la tolleranza del solo strato di usura. Il testo stesso elenca usura 5%, binder 7%, base 10% e, se la DL valuta lo spessore totale, 7%.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Spessori di stesa del riciclaggio con schiumato",
+      "esito": "falsa",
+      "motivo": "I due intervalli sono in articoli diversi delle norme tecniche (5.4.4 con 20-25 cm, 5.5.4 con 15-20 cm), riferiti a lavorazioni diverse. Non c'è un contrasto sulla stessa lavorazione.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Requisiti di portanza LWD",
+      "esito": "falsa",
+      "motivo": "La seconda citazione (45 MPa e 170 MPa) non è stata ritrovata negli originali. Il contesto non conferma un secondo valore diverso.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Integrazione di graniglia e sabbia",
+      "esito": "falsa",
+      "motivo": "Sono due articoli diversi (5.4.3 e 5.5.3) con ipotesi diverse. Nel secondo caso l'integrazione con 10% di sabbia e 15-20% di graniglia vale solo se si impiega unicamente fresato.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Percentuale massima di aggregati alluvionali",
+      "esito": "falsa",
+      "motivo": "I due passaggi (50% e 40%) appartengono a punti diversi delle norme tecniche, con requisiti diversi (il secondo prevede aggregati 'preferibilmente basaltici'). I contesti non mostrano che riguardino lo stesso strato o conglomerato.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Nome del committente nelle Norme Tecniche",
+      "esito": "vera_minore",
+      "motivo": "Le norme tecniche citano ASTRAL S.p.A. in un passaggio e Anas S.p.A. in un altro per la stessa facoltà sugli aggregati alluvionali. Anas non è parte dell'appalto: è un residuo di testi standard. Il riferimento va letto come stazione appaltante o DL.",
+      "perche_conta": "Nessun effetto diretto su prezzo, ma conferma la scarsa cura dei documenti tecnici.",
+      "domanda_alla_stazione_appaltante": "Il riferimento ad Anas S.p.A. nelle norme tecniche va inteso come riferito alla stazione appaltante e alla DL?"
+    },
+    {
+      "titolo": "Durata dei lavori: CSA e cronoprogramma PSC",
+      "esito": "falsa",
+      "motivo": "Non è lo stesso dato. I 92 giorni del CSA sono il termine contrattuale per l'intera opera. Le fasi del PSC (52 giorni per i marciapiedi, 48 per l'illuminazione, interferenze fino al 82° giorno) sono sottofasi interne e compatibili con i 92 giorni.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    }
+  ],
+  "da_chiarire": [
+    {
+      "titolo": "CUP del progetto",
+      "esito": "tenere",
+      "motivo": "Disciplinare e Attestazione riportano il CUP F81B26000040006, mentre la Relazione CAM riporta C86G18000160002. Il CUP identifica il progetto e compare in dichiarazioni e tracciabilità, quindi il disallineamento va chiarito."
+    },
+    {
+      "titolo": "Sopralluogo",
+      "esito": "tenere",
+      "motivo": "Il sopralluogo non è obbligatorio, ma l'istanza fa dichiarare di essersi recati sul luogo dei lavori. L'impresa deve sapere se la dichiarazione richiede un sopralluogo effettivo e se serve un'attestazione."
+    },
+    {
+      "titolo": "Subappalto: quote e checkbox",
+      "esito": "scartare",
+      "motivo": "Le caselle non compilate sono quelle del modello di istanza, da compilare da parte dell'impresa. Non è una discordanza dei documenti. L'obbligo di indicare puntualmente le parti da subappaltare è già riportato nei dati chiave."
+    },
+    {
+      "titolo": "Attraversamento ferroviario incompleto",
+      "esito": "tenere",
+      "motivo": "Il Piano di manutenzione ha una frase troncata ('L'attraversamento della ferrovia …………….'). Il progetto comprende una passerella su binario (TAV_A06.1). L'attraversamento ferroviario può avere effetti su autorizzazioni, interferenze e costi e non è descritto."
+    },
+    {
+      "titolo": "Tavole vuote nel file ricevuto",
+      "esito": "tenere",
+      "motivo": "TAV_A06.1 (passerella su binario) e TAV_A07 (illuminazione) risultano di 1 carattere, cioè vuote o non leggibili. Contengono elaborati che incidono su lavorazioni e prezzi, quindi vanno verificate sugli originali."
+    },
+    {
+      "titolo": "Voce 33 del PSC senza importo",
+      "esito": "scartare",
+      "motivo": "Il contesto riporta il prezzo unitario del costo orario di manodopera (38,23 €/h, voce 88). Non compaiono la voce 33 né l'Allegato C citati nella descrizione, quindi non c'è un'anomalia dimostrabile."
+    },
+    {
+      "titolo": "Interferenze del cronoprogramma PSC",
+      "esito": "scartare",
+      "motivo": "Il contesto nomina le due lavorazioni (scavo a sezione obbligata e posa di pali per illuminazione) e le date sono coerenti: sovrapposizione nel solo 31° giorno. La criticità descritta non esiste."
+    },
+    {
+      "titolo": "Riferimento normativo del Patto di integrità",
+      "esito": "scartare",
+      "motivo": "'D.Lgs. 36/2016' è un evidente refuso per D.Lgs. 36/2023 riferito all'art. 119. Non incide su prezzo o requisiti (è riportato nelle segnalazioni)."
+    },
+    {
+      "titolo": "Consegna anticipata dei lavori",
+      "esito": "scartare",
+      "motivo": "La facoltà di consegna in via d'urgenza 'nel rispetto della normativa vigente' è una clausola ordinaria, senza contraddizioni nei documenti."
+    },
+    {
+      "titolo": "Costi della sicurezza aziendale in offerta",
+      "esito": "scartare",
+      "motivo": "L'obbligo (art. 108 c.9, a pena di esclusione e senza soccorso istruttorio) è chiaro e già riportato nei dati chiave. Non c'è ambiguità tra i documenti."
+    }
+  ],
+  "segnalazioni": [
+    "Il 20/12/2026 (scadenza offerte) è una domenica e il termine per i quesiti (7 giorni prima, cioè il 13/12/2026) cade anch'esso di domenica. Verificare sul Portale Appalti gli orari effettivi di chiusura. Mancano 17 giorni alla scadenza.",
+    "L'Attestazione SUA è datata 20/11/2026 e il protocollo del Disciplinare 23/11/2026: la rettifica sul D.Lgs. 36/2023 è successiva alla redazione del CSA, quindi il CSA contiene riferimenti normativi superati (D.Lgs. 50/2016, D.M. 123/2004, art. 113-bis, art. 205).",
+    "Nel Disciplinare il punto sul sopralluogo compare numerato '8.3' prima del paragrafo '8. CHIARIMENTI': numerazione incoerente. Il Disciplinare riporta anche la ripetizione '€ € 54.166,14'. Sono refusi senza effetto sostanziale.",
+    "Il Patto di integrità cita il 'D.Lgs. 36/2016' per l'art. 119 sul subappalto: refuso per D.Lgs. 36/2023.",
+    "L'Attestazione descrive il Prezzario Regionale Lazio 2023 (ed. luglio 2023) come 'vigente' in un progetto del 2026: verificare l'aggiornamento dei prezzi, perché può incidere sulla convenienza del ribasso.",
+    "Le norme tecniche contengono residui di testi standard (Anas Spa accanto ad ASTRAL S.p.A.) e percentuali diverse per gli aggregati alluvionali (50% e 40%): chiedere conferma dei limiti per ciascuno strato prima di stimare le forniture.",
+    "Per la strategia di offerta: con almeno 5 offerte ammesse è prevista l'esclusione automatica delle offerte anomale (art. 54 c.1), con soglia calcolata con il metodo A dell'Allegato II.2 (Attestazione SUA)."
+  ]
+}
+```

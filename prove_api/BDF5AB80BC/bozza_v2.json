@@ -1,0 +1,741 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 451.512,25 escluso IVA (lavori a base d'asta 443.098,25 + oneri sicurezza 8.414,00). Nei documenti del progetto compare anche € 625.000,00 come importo complessivo del progetto con somme a disposizione (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’importo complessivo dell’appalto ammonta ad € 451.512,25, escluso IVA, di cui:"},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "A5) IMPORTO TOTALE DEI LAVORI (A1 + A3) € 451 512,25"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 443.098,25 lavori a misura soggetti a ribasso unico percentuale (fino a 3 decimali) applicato sull'importo a base d'asta al netto degli oneri sicurezza.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "LAVORI A MISURA (soggetti a ribasso) A. 443.098,25"},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "a) ribasso unico percentuale, espresso in cifre, da applicarsi al valore a base d'asta al netto degli oneri per la sicurezza. Verranno prese in considerazione fino a 3 cifre decimali."}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 74.388,29 di incidenza manodopera, indicata come compresa nei lavori a ribasso. Il CSA contiene anche una formulazione che la dice non soggetta a ribasso (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Compresi costi della manodopera pari ad € 74.388,29"},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "A2) DI CUI INCIDENZA MANODOPERA € 74 388,29"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 8.414,00 oneri sicurezza straordinari/speciali, non soggetti a ribasso d'asta e non compresi nei prezzi unitari. L'offerta deve indicare anche i propri oneri aziendali (art. 108 c. 9).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "ONERI DELLA SICUREZZA B. 8.414,00 (non soggetti a ribasso)"},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "b) I propri oneri aziendali relativi alla salute ed alla sicurezza sui luoghi di lavoro, di cui all’art. 108, comma 9 del Codice."}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura (prezzi unitari dell'elenco al netto del ribasso; schema di contratto e allegato F). Il CSA presenta anche riferimenti a corpo (vedi contraddizioni). Oneri sicurezza a prezzo prestabilito.",
+    "citazioni": [
+      {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Il contratto è stipulato “a misura”."},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "LAVORI A MISURA (soggetti a ribasso)"}
+    ]
+  },
+  "durata": {
+    "valore": "270 giorni naturali e consecutivi dalla consegna dei lavori (escluse opzioni). La relazione tecnica indica 9 mesi di sole lavorazioni e 34 mesi complessivi incluse progettazione, affidamento, collaudo.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "La durata dell’appalto (escluse le eventuali opzioni) è di 270 giorni naturali e consecutivi, decorrenti dalla data di consegna dei lavori"},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "Il tempo utile per ultimare tutti i lavori compresi nell’appalto è fissato in giorni 270 (duecentosettanta) naturali consecutivi decorrenti dalla data del verbale di consegna dei lavori."}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "non indicato nei documenti",
+    "citazioni": []
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG3 prevalente, € 232.327,89 (51,46%), classe II o superiore (in alternativa classe I). OS21 scorporabile, € 219.184,36 (48,54%), classe I o superiore. Nel CSA la classifica non è indicata in tabella e la categoria prevalente non è esplicitata.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "OS21 SI € 219.184,36 I 48,54 Scorporabile"},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "1 OG3 223 913,89 20 079,14 8 414,00 232 327,89 51,46%"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso ai sensi dell’art. 119 con autorizzazione della stazione appaltante; senza indicazione nel DGUE è vietato. Obbligo di subappalto a impresa SOA per il 100% della categoria scorporabile non posseduta. Contratto di subappalto depositato almeno 20 giorni prima; cartelli di cantiere con tutte le imprese subappaltatrici; 20% a PMI nella domanda; costi sicurezza e manodopera senza ribasso.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "L'affidamento in subappalto è subordinato al rispetto delle disposizioni di cui all'art. 119 del d.lgs. 36/2023 e deve essere sempre autorizzato dalla stazione appaltante."}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, con inversione procedimentale (verifica amministrativa solo per il primo classificato, art. 63).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’appalto è aggiudicato in base al criterio Economicamente più vantagiosa individuata sulla base del miglior rapporto qualità/prezzo."},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "verifica della documentazione amministrativa, svolta in parallelo e limitatamente al concorrente primo classificato, in favore del quale si propone l’aggiudicazione."}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Offerta tecnica 90 punti (ID A max 85: protezione corticale 10, barriera paramassi 10, pavimentazione 25, barriere stradali 20, segnaletica 20; ID B cantiere max 5) e offerta economica 10. Sbarramento tecnico 45/90. Formula non lineare Ci=(Ra/Rmax)^0,33. Coefficienti 0-1, media dei commissari, 3 decimali, riparametrazione se nessuno ottiene il massimo. Commissione di 3 membri.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Offerta tecnica 90 Offerta economica 10 TOTALE 100"},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "consegua un punteggio inferiore alla soglia minima di sbarramento pari a 45 rispetto ai 90 punti al massimo attribuibili."}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Esclusione per offerte anormalmente basse (prezzo inferiore allo standard di mercato anche in relazione alle migliorie), offerte parziali, plurime, condizionate, irregolari, o mancata separazione dell'offerta economica dalla tecnica. Cause art. 94 automatiche; art. 95 previo contraddittorio.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Sono considerate anormalmente basse le offerte il cui prezzo o costo risulti inferiore allo standard di mercato anche in relazione delle migliorie e/o integrazioni proposte."},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Non obbligatorio; l'operatore può effettuarlo autonomamente. Il CSA cita solo il verbale di sopralluogo in fase di consegna lavori.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Il sopralluogo non è obbligatorio, se l’operatore Economico lo ritiene opportuno può eseguirlo autonomamente."},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "L'attività è documentata attraverso apposito verbale di sopralluogo trasmesso al RUP."}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "28 dicembre 2026 ore 09:00 (fine caricamento documentazione su piattaforma). Apertura busta tecnica riportata con ora incompleta (vedi da_chiarire).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "FINE PERIODO PER IL CARICAMENTO TELEMATICO DELLA DOCUMENTAZIONE AMMINISTRATIVA, TECNICA ED ECONOMICA FIRMATA DIGITALMENTE. 28 dic. 2026 09:00"},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "APERTURA, IN SEDUTA PUBBLICA, DELLA BUSTA TELEMATICA DELLA 28 dic. 00 DOCUMENTAZIONE TECNICA."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "21 dicembre 2026 ore 10:00 come termine ultimo per la richiesta di chiarimenti; risposte almeno 6 giorni prima della scadenza offerte. La regola del bando (10 giorni prima) non è coerente con la data indicata (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "TERMINE ULTIMO PER LA RICHIESTA DI 21 dic. 2026 10:00"},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno 6 giorni prima della scadenza"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Bando: garanzia provvisoria non richiesta (ma riferimento a garanzia prestata in sede di gara). CSA: garanzia provvisoria 2% (riducibile/aumentabile). Definitiva: 5% nel bando, 10% nel CSA e nello schema (vedi contraddizioni). Anticipazione garantita da fideiussione. Polizza CAR e RCT (massimale 5% somma assicurata, min 500.000, max 5.000.000). Validità offerta 180 giorni.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Ai sensi dell'art. 53, comma 1, del D.Lgs. 36/2023, non è richiesta la garanzia provvisoria a corredo dell'offerta."},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "Tale garanzia copre un arco temporale almeno di 180 giorni - che possono variare in relazione alla durata presumibile del procedimento - decorrenti dalla presentazione dell'offerta."}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% del prezzo contrattuale, entro 15 giorni dall'effettivo inizio lavori, compatibilmente con risorse disponibili, previa fideiussione. SAL minimo € 100.000 al netto ritenuta 0,50%; acconti pagati entro 30 giorni dal SAL; saldo entro 90 giorni dal conto finale. Ritenuta 0,50% svincolata in liquidazione finale.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "l’amministrazione corrisponderà all’appaltatore un’anticipazione del 20% del prezzo contrattuale, compatibilmente con le risorse finanziarie a disposizione"},
+      {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "al maturare di ogni stato di avanzamento dei lavori di importo al netto della ritenuta dello 0,50%, dell’importo delle rate di acconto precedenti, non inferiore a euro 100.000,00"}
+    ]
+  },
+  "penali": {
+    "valore": "1 per mille dell'importo netto contrattuale per ogni giorno di ritardo nell'ultimazione (anche per inizio lavori e scadenze intermedie); tetto complessivo 10% del netto contrattuale. Premio di accelerazione previsto ma valore non compilato.",
+    "citazioni": [
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "non possono comunque superare, complessivamente, il 10% di detto ammontare netto contrattuale."},
+      {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "è applicata una penale pari allo uno per mille dell’importo contrattuale."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC da versare a pena di inammissibilità (€ 33,00, delibera ANAC n. 524 del 22/12/2025), con ricevuta da allegare. Bollo domanda € 16,00 via F24 o marca. Il CSA cita un contributo di € 250,00 (vedi contraddizioni). Imposta di bollo sul contratto € 120.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "per un importo pari a € 33,00 secondo le modalità di cui alla delibera ANAC n. 524 del 22 dicembre 2025"},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "B10) CONTRIBUTO AUTORITA' DI VIGILANZA SUI LL.PP. € 250,00"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Ammessi in forma singola o associata; qualificazione OG3 e OS21 (o avvalimento, art. 104); dichiarazioni art. 94 nel DGUE per tutti i soggetti del comma 3; gravi infrazioni nei tre anni; relazione di professionista se concordato; patto d'integrità; divieto di partecipazione in forme diverse; patente a punti (bando) o patente a crediti (allegato D).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Gli operatori economici possono partecipare alla presente gara in forma singola o associata."},
+      {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "L'attestazione di qualificazione, rilasciata secondo la procedura prevista dall'allegato II.12, costituisce condizione necessaria e sufficiente per la dimostrazione della sussistenza dei requisiti di capacità tecnica e finanziaria"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo tramite piattaforma https://appalti.provincia.teramo.it/ con firma digitale, composta da A (amministrativa), B (tecnica, relazione max 5 pagine A4 per criterio più 2 elaborati A3, senza riferimenti economici), C (economica compilata a sistema). Domanda Allegato A, Allegato B titolare effettivo, Allegato C tracciabilità, Allegato D dichiarazioni, Allegato E patto d'integrità, Allegato F schema contratto.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’offerta e la documentazione relativa alla procedura devono essere presentate esclusivamente attraverso la Piattaforma https://appalti.provincia.teramo.it/."},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’“OFFERTA” è composta da: ➢ A – Documentazione amministrativa; ➢ B – Offerta tecnica; ➢ C – Offerta economica."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Manutenzione straordinaria della viabilità della SP 37 (Montagne Italiane), tratto Castelli–Rigopiano, con messa in sicurezza dalla caduta massi: protezione corticale, barriere paramassi, barriere stradali H2/N2, ripristino pavimentazione. Lunghezza tratto indicata come circa 7 km (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’appalto ha per oggetto l’esecuzione dei lavori di MONTAGNE ITALIANE - INTERVENTI DI"},
+      {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "Il tratto oggetto dell’intervento, della lunghezza di circa 7 km, presenta numerose criticità strutturali e funzionali"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Barriera paramassi 270 mq (L 90 m, H 3,00 m, MEL 750 kJ), reti/rivestimento 632,5 mq, chiodature GEWI Ø32 mm L 4 m maglia 2,5x2,5 m, funi Ø12/Ø16 mm, tiranti 500 m, binder 28.798 m²×cm (7 cm), usura 4.714 mq (3 cm), barriere N2 140,55 m e H2 103,5 m, 50 sostegni segnaletica, sistema di monitoraggio fino a 16 nodi.",
+    "citazioni": [
+      {"doc": "progetto esecutivo in p7m.zip/D.02 Computo metrico estimativo.PDF.p7m", "testo": "SOMMANO m 500,000 77,80 38´900,00"},
+      {"doc": "progetto esecutivo in p7m.zip/D.02 Computo metrico estimativo.PDF.p7m", "testo": "SOMMANO mq 270,000 315,72 85´244,40"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Vincolo idrogeologico R.D. 3267/1923 (autorizzazione per talune tipologie); parere Ente Parco Nazionale Gran Sasso e Monti della Laga; autorizzazioni paesaggistiche (area Bosco, artt. 136 e 157 D.Lgs. 42/2004; D.P.R. 31/2017); PAI art. 14 NTA; autorizzazione sismica; valutazione di incidenza ZPS; licenza per lavori con elicotteri.",
+    "citazioni": [
+      {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "comporta la necessità di richiedere specifica autorizzazione agli enti competenti per talune tipologie di intervento."},
+      {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "risulta necessario procedere con l’acquisizione del parere da parte dell’Ente Parco,"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Accesso da viabilità esistente limitando interferenze con la circolazione; senso unico alternato; lavori su fune o piattaforme; lavori solo in fascia diurna; area in PAI P2 e scarpate; cantiere in area Parco e ZPS; caduta massi e interferenze mezzi/veicoli; lavori con elicottero; divieto di operare con nebbia o neve; franco 0,70 m dalla sagoma dei mezzi.",
+    "citazioni": [
+      {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "L’accesso al cantiere sarà garantito mediante l’utilizzo della viabilità esistente, assicurando la transitabilità dei mezzi d’opera e limitando le interferenze con la circolazione ordinaria."},
+      {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "vi possono essere rischi di interferenze durante la fasi di ingresso ed uscita dei mezzi d'opera dal cantiere con i veicoli in transito."}
+    ]
+  },
+  "committente": {
+    "valore": "Provincia di Teramo (Amministrazione Provinciale), Area 3 Ufficio Appalti; finanziamento FO.S.M.IT (DGR Abruzzo n. 884 dell'11/12/2023). RUP Geom. Marco Paoletti; RUP fase affidamento Paolo Antoccia; DL e progettista Ing. Simone Locicero; firma contratto Ing. Francesco Ranieri (Dirigente Area 3).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "PROVINCIA DI TERAMO"},
+      {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "commissionato dalla Provincia di Teramo."}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Bando: competenza TAR Abruzzo per la gara. CSA: clausola compromissoria arbitrale rifiutabile entro 20 giorni. Schema contratto: foro di Chieti esclusa arbitrazione. Allegato F: foro di Teramo esclusa arbitrazione. Versioni contrastanti (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo Regionale Abruzzo."},
+      {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Tutte le controversie derivanti dall'esecuzione del contratto sono devolute all’autorità giudiziaria competente del Foro di Chieti con esclusione della competenza arbitrale."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "CUP E27H24001140002; CUI L80001070673202400120; CIG BDF5AB80BC (assente nel CSA e nello schema). Luogo Teramo NUTS ITF12. CCNL edile F012 con obbligo anche per subappaltatori; occupazione giovanile 30% a pena di esclusione; revisione prezzi oltre 5% all'80%; anticipazioni e garanzie come sopra; collaudo entro 6 mesi; tracciabilità flussi finanziari con sanzione 500-3.000 euro; soccorso istruttorio; avvalimento; CAM infrastrutture.",
+    "citazioni": [
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "CUP: E27H24001140002"},
+      {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Il concorrente si impegna, a pena di esclusione, in caso di aggiudicazione del contratto, ad assicurare per l’esecuzione una quota pari al 30% per cento di occupazione giovanile"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Garanzia provvisoria: non richiesta vs garanzia prestata in sede di gara",
+      "dettaglio": "Il bando esclude la garanzia provvisoria, ma nello stesso documento si chiede di produrre un documento sulla validità della garanzia prestata in sede di gara.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Ai sensi dell'art. 53, comma 1, del D.Lgs. 36/2023, non è richiesta la garanzia provvisoria a corredo dell'offerta."},
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "produrre un apposito documento attestante la validità della garanzia prestata in sede di gara fino alla medesima data."}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria: non richiesta vs 2% nel CSA",
+      "dettaglio": "Il bando esclude la cauzione provvisoria, mentre il CSA (parte II) la quantifica al 2% dell'importo lavori e al 2% del valore dell'appalto nella parte I.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Ai sensi dell'art. 53, comma 1, del D.Lgs. 36/2023, non è richiesta la garanzia provvisoria a corredo dell'offerta."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "Tale garanzia - art. 1, del codice - è pari al 2% del valore complessivo del presente appalto."}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva: 5% nel bando vs 10% nel CSA",
+      "dettaglio": "Il bando richiede una garanzia definitiva del 5% (art. 53 c. 4). Il CSA la fissa al 10% dell'importo contrattuale, con maggiorazione per ribassi oltre il 10%.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "All’atto della stipulazione del contratto, l’aggiudicatario è tenuto a costituire, ai sensi dell'art. 53, comma 4, del D.Lgs. 36/2023, una garanzia definitiva pari al 5% dell'importo contrattuale."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "è pari al 10% dell'importo contrattuale (1)."}
+      ]
+    },
+    {
+      "titolo": "Termine quesiti: regola dei 10 giorni vs data 21 dicembre",
+      "dettaglio": "Il bando dice che i quesiti vanno inoltrati almeno 10 giorni prima della scadenza offerte (28 dic.), ma il termine indicato è il 21 dic., cioè 7 giorni prima.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "da inoltrare almeno 10 giorni prima della scadenza del termine fissato per la presentazione delle offerte"},
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "TERMINE ULTIMO PER LA RICHIESTA DI 21 dic. 2026 10:00"}
+      ]
+    },
+    {
+      "titolo": "Importo: appalto 451.512,25 vs progetto 625.000,00",
+      "dettaglio": "Il bando e il CSA indicano 451.512,25 come importo dei lavori da appaltare. La relazione tecnica e il CSA (quadro) indicano 625.000,00 come importo complessivo del progetto con somme a disposizione.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’importo complessivo dell’appalto ammonta ad € 451.512,25, escluso IVA, di cui:"},
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "L’importo complessivo assegnato al presente progetto è pari a € 625.000,00."}
+      ]
+    },
+    {
+      "titolo": "Manodopera e oneri: incidenza di base d'asta vs non soggetta a ribasso",
+      "dettaglio": "La manodopera (74.388,29) è indicata come 'di cui' dell'importo a base d'asta (quindi soggetta a ribasso), mentre altra parte del CSA la indica come non soggetta a ribasso insieme agli oneri speciali.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "A4) IMPORTO DEI LAVORI A BASE D'ASTA (A1) € 443 098,25"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "di cui Euro 74.388,29 di incidenza manodopera ed oneri per la sicurezza speciale (non soggetti a ribasso)"}
+      ]
+    },
+    {
+      "titolo": "Tipologia contrattuale: a misura vs a corpo",
+      "dettaglio": "L'intestazione del CSA indica contratto a misura, mentre l'art. 1.3 richiama la definizione di appalto a corpo (somma fissa e invariabile) per gli oneri di sicurezza e altre parti.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "Contratto a misura"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "Nell’appalto a corpo il corrispettivo consiste in una somma determinata, fissa ed invariabile"}
+      ]
+    },
+    {
+      "titolo": "CUP del progetto diverso tra documenti",
+      "dettaglio": "La relazione tecnica riporta un CUP diverso da quello indicato nel bando, nel CSA e nel PSC. La relazione geotecnica cita anche il CUP E47H... come CUP di un altro progetto.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "CUP: E47H24001290002"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "il Codice Unico di Progetto (CUP) dell’intervento è E27H24001140002."}
+      ]
+    },
+    {
+      "titolo": "Comune di localizzazione: Castelli vs Colledimezzo",
+      "dettaglio": "La relazione tecnica colloca l'intervento nel territorio di Castelli; la parte sismica della relazione geotecnica cita il Comune di Colledimezzo.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "è situata nel territorio comunale di Castelli (TE)"},
+        {"doc": "progetto esecutivo in p7m.zip/C.02 Relazione geotecnica e sismica.pdf.p7m", "testo": "il sito in esame è ricompreso nel territorio del Comune di Colledimezzo"}
+      ]
+    },
+    {
+      "titolo": "Procedura di affidamento: aperta telematica vs negoziata senza bando",
+      "dettaglio": "L'allegato B la qualifica come procedura aperta telematica; il CSA parla di procedura negoziata senza bando previa consultazione di almeno 5 operatori.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO B_TITOLARE EFFETTIVO.pdf", "testo": "procedura aperta telematica, per l’affidamento dei lavori denominati"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "mediante procedura negoziata senza bando, previa consultazione di almeno 5 operatori economici, ove esistenti."}
+      ]
+    },
+    {
+      "titolo": "Foro competente: TAR Abruzzo vs Chieti vs Teramo",
+      "dettaglio": "Il bando indica il TAR Abruzzo per la gara; lo schema di contratto indica il foro di Chieti; l'allegato F indica il tribunale di Teramo. Sono previste anche clausole arbitrali nel CSA.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo Regionale Abruzzo."},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Tutte le controversie derivanti dall'esecuzione del contratto sono devolute all’autorità giudiziaria competente del Foro di Chieti con esclusione della competenza arbitrale."}
+      ]
+    },
+    {
+      "titolo": "Foro: Chieti (schema) vs Teramo (allegato F)",
+      "dettaglio": "Lo schema di contratto e l'allegato F dello stesso appalto indicano fori diversi per le controversie di esecuzione.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Tutte le controversie derivanti dall'esecuzione del contratto sono devolute all’autorità giudiziaria competente del Foro di Chieti con esclusione della competenza arbitrale."},
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO F_Schema di Contratto.pdf", "testo": "È esclusa la competenza arbitrale. Per ogni vertenza giudiziale il tribunale competente per territorio è quello di Teramo."}
+      ]
+    },
+    {
+      "titolo": "Competenza arbitrale: prevista (CSA) vs esclusa (schema)",
+      "dettaglio": "Il CSA prevede una clausola compromissoria arbitrale rifiutabile dall'appaltatore; l'allegato F esclude la competenza arbitrale.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "comunicandolo alla stazione appaltante entro 20 (venti) giorni dalla conoscenza dell'aggiudicazione."},
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO F_Schema di Contratto.pdf", "testo": "È esclusa la competenza arbitrale. Per ogni vertenza giudiziale il tribunale competente per territorio è quello di Teramo."}
+      ]
+    },
+    {
+      "titolo": "Accordo bonario: soglia 5-15% vs riserve minime 10%",
+      "dettaglio": "Il CSA ammette l'accordo bonario per variazioni tra il 5 e il 15%; lo schema di contratto richiede che le riserve non siano inferiori al 10%.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "l'importo economico dell'opera possa variare tra il 5 ed il 15% dell’importo contrattuale si può procedere ad un accordo bonario"},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "che il loro importo non sia inferiore al 10% dell’importo contrattuale."}
+      ]
+    },
+    {
+      "titolo": "Certificato di fine lavori: collaudo provvisorio vs regolare esecuzione",
+      "dettaglio": "Lo schema di contratto prevede un certificato di collaudo provvisorio entro 6 mesi e poi dichiara che i riferimenti al collaudo provvisorio si intendono fatti al certificato di regolare esecuzione.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Il certificato di collaudo è emesso entro il termine perentorio di 6 (sei) mesi dall’ultimazione dei lavori, ha carattere provvisorio"},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "I riferimenti al collaudo provvisorio, ovunque ricorrano nel presente contratto, si intendono fatti al certificato di regolare esecuzione."}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC: 33 euro vs 250 euro",
+      "dettaglio": "Il bando indica un contributo ANAC di € 33,00 (delibera 524/2025); il CSA indica un contributo all'Autorità di € 250,00.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "per un importo pari a € 33,00 secondo le modalità di cui alla delibera ANAC n. 524 del 22 dicembre 2025"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "B10) CONTRIBUTO AUTORITA' DI VIGILANZA SUI LL.PP. € 250,00"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza della SP 37: circa 7 km vs circa 12,5 km",
+      "dettaglio": "La relazione tecnica e la geotecnica parlano di un tratto di circa 7 km; il PSC e la relazione paesaggistica descrivono la strada come lunga circa 12,5 km.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "della lunghezza di circa 7 km"},
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "La Strada Provinciale SP 37 si sviluppa per circa 12,5 km e collega il centro abitato di Castelli (TE) alla località di Rigopiano (PE)"}
+      ]
+    },
+    {
+      "titolo": "Durata inizio/fine lavori: 02/03/2026 come fine vs 26/11/2026",
+      "dettaglio": "Il fascicolo dell'opera riporta 02/03/2026 come fine lavori; il PSC indica inizio 02/03/2026 e fine presunta 26/11/2026.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/S.03 Fascicolo dell'opera.pdf.p7m", "testo": "02/03/2026 Fine lavori:"},
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Data fine lavori (presunta): 26/11/2026"}
+      ]
+    },
+    {
+      "titolo": "Barriera paramassi: MEL 750 kJ vs 2000/3000 kJ",
+      "dettaglio": "Relazione e PSC indicano MEL 750 kJ. Il CSA parte II riporta un requisito per MEL di 2000 kJ e 3000 kJ, da chiarire.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "Fornitura e posa in opera di barriera deformabile a dissipazione di energia, altezza 3,00 m,"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "per un Livello Massimo di Energia (MEL) di 2000kJ e 3000KJ"}
+      ]
+    },
+    {
+      "titolo": "Rivestimento zinco-alluminio della rete: 230 g/m² vs 255 g/m²",
+      "dettaglio": "Due articoli del CSA parte II indicano quantitativi minimi diversi per la galvanizzazione Zn-Al 5% classe A.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "galvanizzato con lega eutettica di Zinco - Alluminio (5%) – Classe A conforme alla EN 10244-2 con un quantitativo non inferiore a 230 g/m²"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "galvanizzazione in lega Zn-AI 5% MM (conforme alle UNI EN 10244-2 Classe A tab. 2, minimo 255 gr/m2)"}
+      ]
+    },
+    {
+      "titolo": "Diametro filo rete in aderenza: 2,7/3,7 mm vs 3 mm",
+      "dettaglio": "Lo stesso capitolato indica per la rete con maglia 8x10 diametri di filo diversi.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "maglia tipo 8x10 (conforme alle UNI EN 10223-3) e filo di diametro 2,7/3,7 mm"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "con maglia esagonale 8x10 in filo 0 3mm (UNI 8018)"}
+      ]
+    },
+    {
+      "titolo": "Normativa di riferimento per le prove dei tiranti: DM 2018 vs DM 2008",
+      "dettaglio": "Nello stesso articolo sulle prove di carico dei tiranti compaiono due decreti diversi come riferimento.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "del DM 17/01/2018 si dovrà procedere a realizzare"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "del DM 14/01/2008 e della UNI EN 1537 -"}
+      ]
+    },
+    {
+      "titolo": "Versione ISO 9001 richiesta al produttore: 2008 vs 2000",
+      "dettaglio": "Per i materassi è richiesta la ISO 9001:2008, per le barriere la ISO EN 9001/2000.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "certificato in accordo alla ISO 9001:2008 da un organismo terzo indipendente."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "prodotto in regime di qualità ISO EN 9001/2000 (relativo al settore manifatturiero)."}
+      ]
+    },
+    {
+      "titolo": "Penetrazione del bitume per strato di base: 60/70 vs 60/80",
+      "dettaglio": "Il capitolato indica prima penetrazione 60/70 e poi bitume 60/80 con penetrazione a 25°C tra 60 e 70.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "Il bitume dovrà essere del tipo di penetrazione 6070."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "per il bitume 60/80, salvo il valore di penetrazione a 25°C, che dovrà essere compreso fra 60 e 70"}
+      ]
+    },
+    {
+      "titolo": "Rapporto acqua/cemento: 0,55 generale vs 0,5 per i pali",
+      "dettaglio": "Il limite generale per il calcestruzzo (0,55) differisce dal limite indicato per i pali (0,5). Ambiti diversi ma stesso parametro: da verificare quale si applica.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "Di regola il rapporto acqua-cemento non dovrà essere superiore a 0,55."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "Il rapporto acqua/cemento non dovrà superare il limite di 0.5, nella condizione di aggregato saturo e superficie asciutta."}
+      ]
+    },
+    {
+      "titolo": "Misura delle casseforme negli appalti a misura",
+      "dettaglio": "Il CSA parte II prevede in due articoli modalità di misura diverse (superficie bagnata dal getto vs superficie delle facce della struttura).",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "Negli appalti a misura, le casseforme verranno misurate a metro quadro in base alla effettiva superficie bagnata dal getto."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "Negli appalti a misura, i casseri saranno compensati a metro quadrato in base alla superficie delle facce della struttura da casserare, senza tenere conto di altro."}
+      ]
+    },
+    {
+      "titolo": "Classe di rifrangenza della segnaletica verticale: II vs 1",
+      "dettaglio": "Il computo/stima indica rifrangenza classe II; il piano di manutenzione richiede classe 1 per alcuni segnali (il testo è troncato, da verificare).",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.05 Stima oneri sicurezza ordinari.PDF.p7m", "testo": "rifrangenza classe II- In lamiera di alluminio da 25/10 lato cm 60"},
+        {"doc": "progetto esecutivo in p7m.zip/E.01 Piano di manutenzione.pdf.p7m", "testo": "classe 1 (con normale risposta luminosa di durata minima di 7 anni);"}
+      ]
+    },
+    {
+      "titolo": "Vibrazioni mano-braccio (HAV) con valori diversi nel PSC",
+      "dettaglio": "Lo stesso PSC riporta per le HAV un intervallo tra 2,5 e 5,0 m/s² e, in un'altra tabella, un valore inferiore a 2,5 m/s².",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Mano-Braccio (HAV): \"Compreso tra 2,5 e 5,0 m/s²\";"},
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Mano-Braccio (HAV): \"Inferiore a 2,5 m/s²\";"}
+      ]
+    },
+    {
+      "titolo": "Tipologie di scavo previste: solo disgaggio e sezione obbligata vs anche trivellazioni e demolizioni",
+      "dettaglio": "La relazione sulla gestione delle materie afferma in un punto che il materiale deriva solo da disgaggio e sezione obbligata, mentre in un altro cita sbancamenti, trivellazioni e fresatura.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.07 Relazione sulla gestione delle materie.pdf.p7m", "testo": "deriva esclusivamente dalle operazioni di disgaggio delle pendici rocciose e dagli scavi a sezione obbligata"},
+        {"doc": "progetto esecutivo in p7m.zip/C.07 Relazione sulla gestione delle materie.pdf.p7m", "testo": "verranno eseguiti scavi di sbancamento, scavi a sezione obbligata, trivellazioni e demolizioni/fresatura di pavimentazioni stradali."}
+      ]
+    },
+    {
+      "titolo": "Impianto di conferimento DIS Project: Roseto degli Abruzzi vs Morro d'Oro",
+      "dettaglio": "La stessa relazione localizza l'impianto DIS Project in due comuni diversi.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.07 Relazione sulla gestione delle materie.pdf.p7m", "testo": "localizzato nel comune di Roseto degli Abruzzi"},
+        {"doc": "progetto esecutivo in p7m.zip/C.07 Relazione sulla gestione delle materie.pdf.p7m", "testo": "con sede operativa in Località Pianura Vomano del Comune di Morro d’Oro"}
+      ]
+    },
+    {
+      "titolo": "Sistema di riferimento topografico: Roma40 vs Gauss-Boaga ED1950",
+      "dettaglio": "La relazione di rilievo usa Roma40 per la grafica e Gauss-Boaga ED1950 per i risultati.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/T.04 Relazione sul rilievo topografico.pdf.p7m", "testo": "Per la rappresentazione grafica si è adottata il sistema Roma40 Gauss-Boaga"},
+        {"doc": "progetto esecutivo in p7m.zip/T.04 Relazione sul rilievo topografico.pdf.p7m", "testo": "i risultati sono stati riferiti al sistema Gauss-Boaga, ED 1950, fuso est."}
+      ]
+    },
+    {
+      "titolo": "Vincoli ambientali: assenza dichiarata vs Rete Natura 2000",
+      "dettaglio": "La relazione sulla gestione delle materie dichiara assenza di vincoli ambientali, mentre la relazione geotecnica riporta una figura con la Rete Natura 2000 (SIC) della Regione Abruzzo.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.07 Relazione sulla gestione delle materie.pdf.p7m", "testo": "poiché priva di vincoli di natura ambientale."},
+        {"doc": "progetto esecutivo in p7m.zip/C.02 Relazione geotecnica e sismica.pdf.p7m", "testo": "Figura 2 - Rete Natura 2000 (SIC) della Regione Abruzzo"}
+      ]
+    },
+    {
+      "titolo": "CUP citati nella relazione geotecnica: progetto vs altro progetto",
+      "dettaglio": "La stessa relazione geotecnica riporta due CUP diversi, uno del progetto e uno di un'altra relazione geologica commissionata a terzi.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.02 Relazione geotecnica e sismica.pdf.p7m", "testo": "(CUP: E27H24001140002)"},
+        {"doc": "progetto esecutivo in p7m.zip/C.02 Relazione geotecnica e sismica.pdf.p7m", "testo": "(CUP: E47H24001290002)"}
+      ]
+    },
+    {
+      "titolo": "Carattere dell'intervento: permanente e non reversibile vs prevalentemente reversibile",
+      "dettaglio": "La relazione paesaggistica definisce l'intervento permanente e non reversibile e, in altro punto, prevalentemente reversibile.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.06.2 Relazione paesaggistica.pdf.p7m", "testo": "L’intervento ha carattere permanente e non reversibile, essendo finalizzato alla messa in sicurezza duratura della sede stradale e dei versanti adiacenti."},
+        {"doc": "progetto esecutivo in p7m.zip/C.06.2 Relazione paesaggistica.pdf.p7m", "testo": "prevalentemente reversibili e localizzate in aree già compromesse, senza alterare significativamente l’aspetto del paesaggio"}
+      ]
+    },
+    {
+      "titolo": "Natura delle opere: esclusivamente passive vs protezione attiva",
+      "dettaglio": "La relazione CAM definisce le opere esclusivamente passive; la relazione paesaggistica le descrive come opere di protezione attiva.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.08 Relazione sui CAM.pdf.p7m", "testo": "le opere sono esclusivamente passive e non implicano impianti o componenti energivori"},
+        {"doc": "progetto esecutivo in p7m.zip/C.06.2 Relazione paesaggistica.pdf.p7m", "testo": "opere di protezione attiva (reti metalliche, chiodature, funi in acciaio)"}
+      ]
+    },
+    {
+      "titolo": "Tutela paesaggistica del tratto: marginale vs vincolo art. 142 D.Lgs. 42/2004",
+      "dettaglio": "La relazione di fattibilità ambientale definisce l'area marginalmente tutelata; la relazione paesaggistica la indica come soggetta a vincolo ex art. 142 c.1 lett. f).",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.06.1 Relazione di fattibilita ambientale.pdf.p7m", "testo": "l’area di intervento è marginalmente tutelata dal D.Lgs. 42/2004"},
+        {"doc": "progetto esecutivo in p7m.zip/C.06.2 Relazione paesaggistica.pdf.p7m", "testo": "Tale territorio è soggetto a vincolo paesaggistico ai sensi dell’art. 142, comma 1, lettera f) del D.Lgs. 42/2004"}
+      ]
+    },
+    {
+      "titolo": "Consumo di suolo: non previsto vs occupazione di suolo",
+      "dettaglio": "La relazione CAM esclude consumo di suolo; la relazione di fattibilità ambientale parla di occupazione di suolo.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/C.08 Relazione sui CAM.pdf.p7m", "testo": "L’intervento, che non prevede consumo di suolo né modifiche permanenti al profilo morfologico dei luoghi"},
+        {"doc": "progetto esecutivo in p7m.zip/C.06.1 Relazione di fattibilita ambientale.pdf.p7m", "testo": "La realizzazione del progetto prevede l’occupazione del suolo"}
+      ]
+    },
+    {
+      "titolo": "Progetto esecutivo: già approvato vs da produrre entro 30 giorni dall'aggiudicazione",
+      "dettaglio": "L'allegato A cita il progetto approvato e pubblicato; l'allegato D impone all'impresa di produrre il progetto esecutivo entro 30 giorni dall'aggiudicazione.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO A_SCHEMA DOMANDA DI PARTECIPAZIONE.pdf", "testo": "Progetto Approvato e pubblicato sulla piattaforma Appalti della Provincia di Teramo:"},
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO D_DICHIARAZIONI INTEGRATIVE.pdf", "testo": "di impegnarsi a produrre il progetto esecutivo con le migliore offerte in sede di gara entro 30 gg dall’aggiudicazione."}
+      ]
+    },
+    {
+      "titolo": "Durata viabilità di cantiere: 4 giorni vs 3 giorni",
+      "dettaglio": "Il PSC riporta per la realizzazione della viabilità di cantiere due periodi e durate diverse (03-06/03 per 4 giorni; 02-04/03 per 3 giorni).",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Le lavorazioni su elencate sono eseguite rispettivamente dal 03/03/2026 al 06/03/2026 per 4 giorni lavorativi"},
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Le lavorazioni su elencate sono eseguite rispettivamente dal 02/03/2026 al 04/03/2026 per 3 giorni lavorativi"}
+      ]
+    },
+    {
+      "titolo": "Committenza nei documenti di piano",
+      "dettaglio": "Il piano di manutenzione indica come committente Comune di Castelli con Provincia di Teramo; il PSC indica Montagne Italiane (dato da verificare) come committente; il progetto indica la Provincia.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/E.01 Piano di manutenzione.pdf.p7m", "testo": "Comune di Castelli Provincia di Teramo"},
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Montagne Italiane (dato ricavato dall'intestazione di pagina, da verificare)"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "titolo": "CIG non compilato",
+      "dettaglio": "Il CIG BDF5AB80BC è indicato nel bando, ma nel CSA e nello schema di contratto il campo è vuoto: va verificato che il contratto riporti il CIG corretto.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "Codice identificativo della gara (CIG) relativo all’intervento è ___________"},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "il Codice identificativo della gara (CIG) relativo all’intervento è il seguente: ________________;"}
+      ]
+    },
+    {
+      "titolo": "Apertura busta tecnica con ora incompleta",
+      "dettaglio": "La riga di apertura della busta tecnica riporta '28 dic.' con ora '00': orario da verificare sul bando originale.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "APERTURA, IN SEDUTA PUBBLICA, DELLA BUSTA TELEMATICA DELLA 28 dic. 00 DOCUMENTAZIONE TECNICA."}
+      ]
+    },
+    {
+      "titolo": "Garanzia di pagamento e polizza RC: massimali da completare",
+      "dettaglio": "Nell'allegato F la polizza RC terzi risulta 500.000 euro; il CSA prevede RCT pari al 5% della somma assicurata con minimo 500.000 e massimo 5.000.000. Lo schema contiene anche importi di cauzione e polizze non compilati.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO F_Schema di Contratto.pdf", "testo": "per un massimale di Euro 500.000,00."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "il cui massimale è pari al 5% della somma assicurata per le opere con un minimo di 500.000 euro ed un massimo di 5.000.000 di euro."}
+      ]
+    },
+    {
+      "titolo": "Finanziamento dei lavori non indicato nello schema",
+      "dettaglio": "Lo schema di contratto non indica la fonte di finanziamento (campo vuoto), mentre altri documenti citano FO.S.M.IT e DGR 884/2023.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO F_Schema di Contratto.pdf", "testo": "Le parti danno atto che i lavori sono finanziati con______________________."},
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "Il finanziamento è stato assegnato con Delibera della Giunta Regionale d’Abruzzo n."}
+      ]
+    },
+    {
+      "titolo": "Durata contrattuale non compilata nell'allegato F",
+      "dettaglio": "L'allegato F lascia vuoto il numero di giorni per l'ultimazione; il CSA e lo schema indicano 270 giorni.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO F_Schema di Contratto.pdf", "testo": "Il tempo utile per l’ultimazione dei lavori resta stabilito in giorni ___ (____) naturali consecutivi"},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Il tempo utile per ultimare tutti i lavori in appalto è fissato in giorni 270 (duecentosettanta) naturali decorrenti"}
+      ]
+    },
+    {
+      "titolo": "Oneri aziendali di sicurezza: 22.099,49 vs 8.414,00",
+      "dettaglio": "Il CSA indica costi di sicurezza aziendali (CS) pari a 22.099,49; il bando e il computo indicano 8.414,00 come oneri non soggetti a ribasso. Va chiarito cosa compone il totale 451.512,25 nel computo sicurezza.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "1.b Costi di sicurezza aziendali (CS) € 22 099,49"},
+        {"doc": "progetto esecutivo in p7m.zip/D.05 Stima oneri sicurezza ordinari.PDF.p7m", "testo": "T O T A L E euro 451´512,25 22´099,49 4,895"}
+      ]
+    },
+    {
+      "titolo": "Tiranti: prezzo al metro con fornitura esclusa e da compensare a parte",
+      "dettaglio": "Il prezzo unitario dei tiranti (77,80 €/m) esclude barre GEWI, manicotto, testata, dado e bulbo, pagati a parte. Il quantitativo di barre e la fornitura sono da verificare nel computo.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.03 Elenco prezzi.PDF.p7m", "testo": "E' escusa la sola fornitura delle barre GEWI, del manicotto, della testata di ancoraggio con contropiastra, del dado, del controdado e del bulbo di ancoraggio"},
+        {"doc": "progetto esecutivo in p7m.zip/D.02 Computo metrico estimativo.PDF.p7m", "testo": "SOMMANO kg 3155,000 5,03 15´869,65"}
+      ]
+    },
+    {
+      "titolo": "Elicottero escluso dai prezzi",
+      "dettaglio": "Più voci escludono l'uso dell'elicottero da computare a parte: non è chiaro il costo e le quantità coinvolte, nonostante il PSC preveda lavori aerei.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.03 Elenco prezzi.PDF.p7m", "testo": "Escluso l'uso dell'elicottero, da computarsi a parte con apposita voce."},
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Licenza dell'operatore per lavori aerei con elicotteri"}
+      ]
+    },
+    {
+      "titolo": "Voce elenco prezzi senza prezzo (tiranti in roccia Ø80-100)",
+      "dettaglio": "Nel testo estratto della voce 25 (tiranti in roccia Ø80-100 mm) non è riportato il prezzo unitario.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.03 Elenco prezzi.PDF.p7m", "testo": "Tiranti in roccia da eseguirsi in cavità o sotto volta realizzati mediante perforazioni a rotazione del diametro 80-100 mm"}
+      ]
+    },
+    {
+      "titolo": "Campionamento rifiuti: totale non coerente",
+      "dettaglio": "Il riepilogo categorie riporta 4.103,51 € per trasporti e compensi, mentre la somma delle voci visibili è 3.623,21 €: differenza da verificare.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.02 Computo metrico estimativo.PDF.p7m", "testo": "M:002.009 Trasporti a rifiuto e compensi euro 4´103,51 0,909-(0,926)"}
+      ]
+    },
+    {
+      "titolo": "Date dei documenti tecnici",
+      "dettaglio": "Il computo è datato 18/07/2025 e l'elenco prezzi 23/07/2025; il piano di manutenzione 22/07/2025. Vanno verificate le versioni coerenti del progetto.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.02 Computo metrico estimativo.PDF.p7m", "testo": "Castelli, 18/07/2025"},
+        {"doc": "progetto esecutivo in p7m.zip/D.03 Elenco prezzi.PDF.p7m", "testo": "Castelli, 23/07/2025"}
+      ]
+    },
+    {
+      "titolo": "Cronologia: inizio lavori previsto prima della pubblicazione della gara",
+      "dettaglio": "Il PSC prevede inizio lavori il 02/03/2026 e lavorazioni già da marzo 2026, mentre la decisione di contrarre è del 24/11/2026 e la scadenza offerte è 28/12/2026: cronoprogramma da verificare.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Data inizio lavori: 02/03/2026"},
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Con decisione di contrarre n. 1353 del 24 nov. 2026, questa Amministrazione ha deciso di affidare i"}
+      ]
+    },
+    {
+      "titolo": "Cronoprogramma allegato F.01 vuoto",
+      "dettaglio": "Il cronoprogramma allegato F.01 risulta privo di contenuto (solo intestazione); il cronoprogramma S.02 si riferisce a una fine lavori non dichiarata.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/F.01 Cronoprogramma dei lavori.pdf.p7m", "testo": "CRONOPROGRAMMA DEI LAVORI ALLEGATO F.01 Data:"},
+        {"doc": "progetto esecutivo in p7m.zip/S.02 Allegati al PSC.pdf.p7m", "testo": "14 Dic 26"}
+      ]
+    },
+    {
+      "titolo": "Quadro economico D.01 senza importi",
+      "dettaglio": "Il quadro economico D.01 contiene solo intestazione: gli importi delle somme a disposizione e della base d'asta non sono verificabili nei documenti letti.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.01 Quadro economico.pdf.p7m", "testo": "A) LAVORI:"},
+        {"doc": "progetto esecutivo in p7m.zip/C.01 Relazione tecnica e illustrativa.pdf.p7m", "testo": "€ 173.487,75 per somme a disposizione dell’Amministrazione."}
+      ]
+    },
+    {
+      "titolo": "Ruoli del Direttore dei Lavori e del Coordinatore della sicurezza",
+      "dettaglio": "L'ing. Simone Locicero compare come DL nel bando, come progettista nella relazione paesaggistica e come coordinatore della sicurezza nel fascicolo: va confermato il ruolo e l'eventuale conflitto.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/S.03 Fascicolo dell'opera.pdf.p7m", "testo": "IL COORDINATORE DELLA SICUREZZA _____________________________________ (Ingegnere Locicero Simone)"},
+        {"doc": "progetto esecutivo in p7m.zip/C.06.2 Relazione paesaggistica.pdf.p7m", "testo": "Per la redazione del progetto esecutivo, la Provincia di Teramo ha incaricato l’Ing. Simone Locicero, libero professionista, quale progettista dell’intervento."}
+      ]
+    },
+    {
+      "titolo": "Localizzazione del luogo di esecuzione",
+      "dettaglio": "Il bando indica Teramo come luogo di esecuzione (NUTS ITF12), mentre i documenti tecnici localizzano l'intervento a Castelli e fino ad Arsita/Rigopiano.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Il luogo di svolgimento del lavoro è Teramo [codice NUTS ITF12]"},
+        {"doc": "progetto esecutivo in p7m.zip/C.06.1 Relazione di fattibilita ambientale.pdf.p7m", "testo": "L’area di studio dove sono previste le opere di tipo strutturale (barriera para massi e protezione corticale), è situata nel territorio comunale di Castelli (TE)"}
+      ]
+    },
+    {
+      "titolo": "Patente: a punti (bando) vs a crediti (allegato D)",
+      "dettaglio": "Il bando richiede la dichiarazione della patente a punti (art. 27 D.Lgs. 81/2008); l'allegato D richiede la patente a crediti tramite portale INL. Va chiarito quale dichiarazione serve.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "dichiarazione del possesso della c.d. patente a punti ai sensi dell’art. 27 del D.Lgs. n. 81/2008,"},
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO D_DICHIARAZIONI INTEGRATIVE.pdf", "testo": "di aver effettuato la richiesta per la patente a crediti telematica tramite il portale dell’Ispettorato Nazionale del Lavoro, ai sensi del D.M. 18 settembre 2024, n. 132"}
+      ]
+    },
+    {
+      "titolo": "Contratto di subappalto e quota PMI",
+      "dettaglio": "La domanda impone di subappaltare alle PMI almeno il 20% delle prestazioni subappaltate; il bando e il CSA non riportano questo vincolo. Va confermata l'applicabilità.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO A_SCHEMA DOMANDA DI PARTECIPAZIONE.pdf", "testo": "SI IMPEGNA in caso di ricorso al subappalto, a subappaltare alle piccole e medie imprese una quota non inferiore al 20% delle prestazioni che intende subappaltare;"}
+      ]
+    },
+    {
+      "titolo": "Divergenza tra progetto esecutivo e bando sulla procedura e sul riferimento CCNL",
+      "dettaglio": "Il bando cita CCNL edile F012 con equivalenza ammessa con prova; l'allegato A richiede l'applicazione del CCNL indicato nel disciplinare: occorre confermare il CCNL di riferimento.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "F012 - CCNL per i lavoratori dipendenti delle imprese edili ed affini e delle Cooperative o similari"},
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO A_SCHEMA DOMANDA DI PARTECIPAZIONE.pdf", "testo": "applicare al personale impiegato nell’esecuzione del contratto per tutta la sua durata il CCNL indicato nel Disciplinare di gara;"}
+      ]
+    },
+    {
+      "titolo": "Pagamento ANAC e termini di regolarizzazione",
+      "dettaglio": "Il pagamento del contributo ANAC è verificato prima della valutazione: l'omissione rende l'offerta inammissibile. Va verificato il termine di regolarizzazione assegnato.",
+      "citazioni": [
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "In caso di mancata regolarizzazione nel termine assegnato, l’offerta è dichiarata inammissibile."},
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO A_SCHEMA DOMANDA DI PARTECIPAZIONE.pdf", "testo": "DICHIARA di aver provveduto al pagamento del contributo dovuto in favore dell’Autorità ai sensi dell’articolo 1, comma 65 della legge 23 dicembre 2005, n. 266 a pena di inammissibilità dell'offerta"}
+      ]
+    },
+    {
+      "titolo": "Barriera stradale: unità di misura non indicata",
+      "dettaglio": "Le voci di barriere stradali N2 (163,54) e H2 (297,97) non indicano l'unità nel testo estratto; il computo le riporta a metro lineare.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/D.03 Elenco prezzi.PDF.p7m", "testo": "euro (centosessantatre/54) 163,54"},
+        {"doc": "progetto esecutivo in p7m.zip/D.02 Computo metrico estimativo.PDF.p7m", "testo": "SOMMANO 140,550 163,54 22´985,55"}
+      ]
+    },
+    {
+      "titolo": "Imposta di bollo sul contratto e spese a carico appaltatore",
+      "dettaglio": "Lo schema pone a carico dell'appaltatore spese, imposte e bolli; il CSA indica imposta di bollo sul contratto € 120: va chiarito chi paga l'imposta.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "≥ 150.000 < 1.000.000 120"},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "Tutte le spese del presente contratto, inerenti e conseguenti (imposte, tasse, diritti di segreteria ecc.) sono a totale carico dell'appaltatore."}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva nello schema non compilata",
+      "dettaglio": "Nello schema di contratto importo, percentuale ed estremi della cauzione definitiva sono vuoti; la misura è quindi da confermare (5% o 10%).",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "per l'importo di euro _________________ pari al _____ per cento dell'importo del presente contratto."},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.2 Capitolato speciale di appalto - parte II.pdf.p7m", "testo": "5.a Garanzia fideiussoria base (3 x 10%) 10 %"}
+      ]
+    },
+    {
+      "titolo": "DURC e cauzione: dati non compilati",
+      "dettaglio": "La data e il numero del DURC nello schema non sono compilati, come pure i riferimenti di alcune polizze.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "è stato acquisito apposito Documento unico di regolarità contributiva in data _________"},
+        {"doc": "progetto esecutivo in p7m.zip/G.02 Schema di contratto.pdf.p7m", "testo": "a) per danni di esecuzione per un massimale di euro ___________ (euro _____________), ripartito come da"}
+      ]
+    },
+    {
+      "titolo": "Offerta vincolante: periodo non indicato",
+      "dettaglio": "L'allegato A rinvia al periodo previsto nel bando (180 giorni), ma il valore è da verificare nella stesura definitiva della domanda.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO A_SCHEMA DOMANDA DI PARTECIPAZIONE.pdf", "testo": "DICHIARA di impegnarsi a mantenere valida e vincolante la propria offerta per il periodo previsto nel bando di gara;"},
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "L’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta."}
+      ]
+    },
+    {
+      "titolo": "Pagamento tracciabilità e sanzioni: campi da compilare",
+      "dettaglio": "L'allegato C richiede la comunicazione del conto dedicato entro 7 giorni con sanzione 500-3.000 euro: il conto e i dati bancari non sono noti nei documenti letti.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/ALLEGATO C_TRACCIABILITA.pdf", "testo": "L’omessa, tardiva o incompleta comunicazione dei dati comporta, a carico del soggetto inadempiente, l’applicazione di una sanzione amministrativa pecuniaria da 500 a 3.000 euro"},
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "La comunicazione deve essere effettuata entro sette giorni dall'accensione del conto corrente"}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo e nessun dato specifico nel CSA",
+      "dettaglio": "Il CSA segnala nessun dato specifico su sopralluogo ed esclusioni anomale: il bando resta la fonte di riferimento, da verificare.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "nessun dato specifico"},
+        {"doc": "Bando_Disciplinare di gara-signed.pdf", "testo": "Il sopralluogo non è obbligatorio, se l’operatore Economico lo ritiene opportuno può eseguirlo autonomamente."}
+      ]
+    },
+    {
+      "titolo": "Rischi relativi al cronoprogramma di cantiere e alle date del PSC",
+      "dettaglio": "Il cronoprogramma indica fasi che iniziano a marzo 2026 e la fine lavori a novembre 2026; le durate del PSC e del CSA (270 giorni) non sono allineate. Verificare il cronoprogramma contrattuale.",
+      "citazioni": [
+        {"doc": "progetto esecutivo in p7m.zip/S.01 Piano di sicurezza e coordinamento.pdf.p7m", "testo": "Le lavorazioni su elencate sono eseguite rispettivamente dal 23/11/2026 al 26/11/2026 per 4 giorni lavorativi"},
+        {"doc": "progetto esecutivo in p7m.zip/G.01.1 Capitolato speciale di appalto - parte I.pdf.p7m", "testo": "termine contrattuale vincolante = termine a base di gara ridotto del ribasso offerto"}
+      ]
+    }
+  ]
+}
+```
