@@ -1,0 +1,23 @@
+name: Rettifiche PVL di una gara
+on:
+  workflow_dispatch:
+    inputs:
+      cig: { required: true }
+      data: { description: "giorno del bando GG/MM/AAAA", required: true }
+      salva: { description: "si = aggiunge le rettifiche ai documenti della gara", required: false, default: "no" }
+permissions:
+  contents: write
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python tools/rettifiche_pvl.py ${{ inputs.cig }} ${{ inputs.data }} ${{ inputs.salva == 'si' && '--salva' || '' }}
+      - if: inputs.salva == 'si'
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          git add -A testi/ && git commit -q -m "Rettifiche PVL di ${{ inputs.cig }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 7; done; exit 1
