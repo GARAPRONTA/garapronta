@@ -1,0 +1,27 @@
+name: Prova lettura API
+# Prova del metodo di lettura via API (Haiku legge tutto, Sonnet sintetizza). Scrive solo in prove_api/.
+on:
+  workflow_dispatch:
+    inputs:
+      cig: { description: "CIG separati da spazio", required: true }
+permissions:
+  contents: write
+concurrency: lettura-api-${{ github.run_id }}
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Lettura
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/lettura_api.py ${{ inputs.cig }}
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          git add -A prove_api/ && git commit -q -m "Prova lettura API: ${{ inputs.cig }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 7; done; exit 1
