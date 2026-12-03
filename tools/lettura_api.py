@@ -18,6 +18,8 @@ KEY = os.environ["ANTHROPIC_API_KEY"]
 LETTORE, SINTESI = "claude-haiku-5-5", "claude-sonnet-5-5"
 PREZZO = {LETTORE: (0.05, 0.25), SINTESI: (1.00, 5.00)}   # $ per milione di token, batch (Haiku: prompt <= 100k)
 PARTE = 60_000
+SUF = os.environ.get("SUFFISSO", "")
+EFFORT = os.environ.get("EFFORT_LETTURA")   # None = default del modello
 
 CAMPI = ("importo_totale, lavori_a_ribasso, manodopera, oneri_sicurezza, corpo_misura, durata, "
          "accordo_quadro_e_contratti_applicativi, soa_categorie_classifiche, subappalto, criterio, punteggi_formula_prezzo, "
@@ -114,6 +116,7 @@ def main(cigs):
         print(f"{c}: {len(P[c])} parti, {sum(map(len, P[c])):,} caratteri", flush=True)
     rich = [{"custom_id": f"{c}-{i:03d}", "params": {
         "model": LETTORE, "max_tokens": 32000, "system": SYS_LETTORE,
+        **({"output_config": {"effort": EFFORT}} if EFFORT else {}),
         "messages": [{"role": "user", "content": f"Gara CIG {c}, parte {i + 1} di {len(P[c])}.\n\n{t}"}]}}
         for c in cigs for i, t in enumerate(P[c])]
     R = batch(rich, "lettura")
@@ -140,7 +143,10 @@ def main(cigs):
             sez.append(f"## parte_{i + 1:03d}" + (f" [ATTENZIONE: {stop}]" if stop != "end_turn" else "") + f"\n{t or ''}")
         appunti[c] = "\n\n".join(sez)
         os.makedirs(f"prove_api/{c}", exist_ok=True)
-        open(f"prove_api/{c}/appunti.md", "w").write(appunti[c])
+        open(f"prove_api/{c}/appunti{SUF}.md", "w").write(appunti[c])
+        json.dump(conti[c], open(f"prove_api/{c}/costo_lettura{SUF}.json", "w"), indent=1)
+    if os.environ.get("SOLO_LETTURA"):
+        return conti
     rich = [{"custom_id": c, "params": {
         "model": SINTESI, "max_tokens": 64000, "system": SYS_SINTESI,
         "messages": [{"role": "user", "content": f"Gara CIG {c}. Appunti completi ({len(P[c])} parti):\n\n{appunti[c]}"}]}}

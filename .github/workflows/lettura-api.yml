@@ -4,7 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       cig: { description: "CIG separati da spazio", required: true }
-      script: { description: "lettura_api.py oppure lettura_api2.py", required: false, default: "lettura_api.py" }
+      script: { description: "lettura_api.py, lettura_api2.py o prova_v3.py", required: false, default: "lettura_api.py" }
+      suffisso: { description: "suffisso dei file di prova", required: false, default: "" }
+      effort_lettura: { description: "low/medium/high o vuoto", required: false, default: "" }
+      effort_bozza: { description: "low/medium/high o vuoto", required: false, default: "" }
+      effort_verifica: { description: "low/medium/high o vuoto", required: false, default: "" }
 permissions:
   contents: write
 concurrency: lettura-api-${{ github.run_id }}
@@ -19,6 +23,10 @@ jobs:
       - name: Lettura
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUFFISSO: ${{ inputs.suffisso }}
+          EFFORT_LETTURA: ${{ inputs.effort_lettura }}
+          EFFORT_BOZZA: ${{ inputs.effort_bozza }}
+          EFFORT_VERIFICA: ${{ inputs.effort_verifica }}
         run: python tools/${{ inputs.script || 'lettura_api.py' }} ${{ inputs.cig }}
       - name: Salva
         if: always()

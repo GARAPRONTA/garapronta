@@ -12,7 +12,10 @@ import glob, gzip, json, os, re, sys
 sys.path.insert(0, "tools")
 from lettura_api import batch, costo, CAMPI, LETTORE, SINTESI, PREZZO
 
-PREZZO[LETTORE + "+100k"] = (0.25, 1.25)   # Haiku batch con prompt oltre 100.000 token
+PREZZO[LETTORE + "+100k"] = (0.25, 1.25)
+SUF = os.environ.get("SUFFISSO", "")
+EB, EV = os.environ.get("EFFORT_BOZZA"), os.environ.get("EFFORT_VERIFICA")
+eff = lambda e: {"output_config": {"effort": e}} if e else {}   # Haiku batch con prompt oltre 100.000 token
 
 SYS_BOZZA = f"""Sei l'analista di GaraPronta. Ricevi gli appunti completi di una gara d'appalto, scritti leggendo per intero
 tutti i documenti. Ogni appunto ha una citazione (CIT) copiata parola per parola dai documenti.
@@ -115,11 +118,11 @@ def main(cigs):
     conti = {}
     comp = {}
     for c in cigs:
-        a = open(f"prove_api/{c}/appunti.md").read()
+        a = open(f"prove_api/{c}/appunti{SUF}.md").read()
         comp[c] = compatta(a)
-        open(f"prove_api/{c}/appunti_compatti_v2.md", "w").write(comp[c])
+        open(f"prove_api/{c}/appunti_compatti_v2{SUF}.md", "w").write(comp[c])
         print(f"{c}: appunti {len(a):,} → compatti {len(comp[c]):,} caratteri", flush=True)
-    B = batch([{"custom_id": c, "params": {"model": LETTORE, "max_tokens": 64000, "system": SYS_BOZZA,
+    B = batch([{"custom_id": c, "params": {"model": LETTORE, "max_tokens": 64000, "system": SYS_BOZZA, **eff(EB),
                "messages": [{"role": "user", "content": f"Gara CIG {c}. Appunti completi:\n\n{comp[c]}"}]}}
                for c in cigs], "bozza")
     pac = {}
@@ -128,14 +131,14 @@ def main(cigs):
         i, o, _ = costo(u, LETTORE)
         pi, po = PREZZO[LETTORE + "+100k"] if i > 100_000 else PREZZO[LETTORE]
         conti[c] = {"bozza": [i, o, i / 1e6 * pi + o / 1e6 * po], "bozza_stop": stop}
-        open(f"prove_api/{c}/bozza_v2.json", "w").write(t or "")
+        open(f"prove_api/{c}/bozza_v2{SUF}.json", "w").write(t or "")
         try:
             bozza = js(t)
         except Exception as e:
             print(c, "bozza non valida:", e); bozza = {}
         pac[c] = pacchetto(c, bozza, originali(c))
-        json.dump(pac[c], open(f"prove_api/{c}/pacchetto_v2.json", "w"), ensure_ascii=False, indent=1)
-    V = batch([{"custom_id": c, "params": {"model": SINTESI, "max_tokens": 32000, "system": SYS_VERIFICA,
+        json.dump(pac[c], open(f"prove_api/{c}/pacchetto_v2{SUF}.json", "w"), ensure_ascii=False, indent=1)
+    V = batch([{"custom_id": c, "params": {"model": SINTESI, "max_tokens": 48000, "system": SYS_VERIFICA, **eff(EV),
                "messages": [{"role": "user", "content": json.dumps(pac[c], ensure_ascii=False)}]}}
                for c in cigs], "verifica")
     tot = 0
@@ -143,13 +146,13 @@ def main(cigs):
         t, u, stop = V[c]
         conti[c]["verifica"] = list(costo(u, SINTESI))
         conti[c]["verifica_stop"] = stop
-        open(f"prove_api/{c}/verifica_v2.json", "w").write(t or "")
+        open(f"prove_api/{c}/verifica_v2{SUF}.json", "w").write(t or "")
         conti[c]["totale_sintesi_$"] = round(conti[c]["bozza"][2] + conti[c]["verifica"][2], 4)
-        vecchio = json.load(open(f"prove_api/{c}/costo.json"))
+        vecchio = json.load(open(f"prove_api/{c}/costo_lettura{SUF}.json" if SUF else f"prove_api/{c}/costo.json"))
         conti[c]["lettura_$"] = round(vecchio["lettura"][2], 4)
         conti[c]["totale_$"] = round(conti[c]["lettura_$"] + conti[c]["totale_sintesi_$"], 4)
         tot += conti[c]["totale_$"]
-        json.dump(conti[c], open(f"prove_api/{c}/costo_v2.json", "w"), indent=1)
+        json.dump(conti[c], open(f"prove_api/{c}/costo_v2{SUF}.json", "w"), indent=1)
         print(c, json.dumps(conti[c]), flush=True)
     print(f"COSTO TOTALE v2 (lettura + bozza + verifica): {tot:.4f} $ per {len(cigs)} gare (media {tot / len(cigs):.4f} $)")
 
