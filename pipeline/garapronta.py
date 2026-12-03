@@ -1104,6 +1104,9 @@ def scheda(a, it, soa, tipo):
     if res and res.get("lavori"):
         cosa = (f'<div style="font-size:14px;color:{INK};line-height:1.5;margin:0 0 10px">'
                 f'<b style="color:{BLU}">Cosa si fa ·</b> {html.escape(res["lavori"])}</div>')
+    if res and riga_non_pubblicati(it):
+        cosa += (f'<div style="font-size:13px;color:#b45309;line-height:1.5;margin:0 0 10px">'
+                 f'<b>📄 Cosa manca ·</b> {html.escape(riga_non_pubblicati(it))}</div>')
     lav = lavorazioni(res, ac)
     if lav:
         cosa += (f'<div style="font-size:13px;color:{INK2};line-height:1.55;margin:0 0 10px">'
@@ -1499,7 +1502,8 @@ def documenti_completi(it):
     if not (_TIPI_DOC[cig] & {"disciplinare", "bando", "lettera_invito", "avviso"}):
         return False, ("Documenti in verifica: tra quelli scaricati non ci sono ancora bando o disciplinare. "
                        "Il riassunto compare solo quando li abbiamo letti.")
-    if "_cita_progetto" in _TIPI_DOC[cig] and not (_TIPI_DOC[cig] & {"computo", "capitolato", "relazione", "progetto", "elenco_prezzi"}):
+    if ("_cita_progetto" in _TIPI_DOC[cig] and not (_TIPI_DOC[cig] & {"computo", "capitolato", "relazione", "progetto", "elenco_prezzi"})
+            and cig not in _controllo_certosino()):     # con il controllo certosino il progetto non pubblicato si dice nella scheda
         return False, ("Documenti in verifica: il disciplinare elenca il progetto esecutivo tra i documenti di gara, ma sul portale "
                        "non è pubblicato. Il riassunto compare solo quando abbiamo letto anche il progetto.")
     # controllo certosino complessivo (tools/controllo_certosino.py): documenti tutti letti e computo che torna al centesimo
@@ -1520,6 +1524,20 @@ def _controllo_certosino():
         except Exception:
             _CC.append({})
     return _CC[0]
+
+
+def non_pubblicati(it):
+    """Documenti citati dalla gara ma non pubblicati dall'ente (tutto il resto letto per intero): la scheda lo dice."""
+    cc = _controllo_certosino().get(it.get("cig") or "") or {}
+    return cc.get("non_pubblicati") or [] if cc.get("certa") else []
+
+
+def riga_non_pubblicati(it):
+    m = non_pubblicati(it)
+    if not m:
+        return ""
+    return ("Mancano tra i documenti pubblicati dall'ente: " + "; ".join(m) +
+            ". Tutti gli altri documenti della gara sono stati letti per intero; chiedere il mancante alla stazione appaltante.")
 
 
 def resoconto_certo(it):
@@ -2122,6 +2140,7 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 <div class="imp">{euro(it.get("valore"))}</div>
 <span class="pill b">{"Indagine di mercato · candidati per essere invitato" if tipo == "indagine" else "Gara aperta"}</span><span class="pill">{e(" · ".join(it.get("cat") or []) or "categoria n.d.")}</span><span class="pill">Scadenza {e(scad)}</span>
 {f'<p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ {e(avviso_doc)}</p>' if avviso_doc else ""}
+{f'<p style="color:#b45309;font-size:14px;margin-top:14px"><b>📄 Cosa manca ·</b> {e(riga_non_pubblicati(it))}</p>' if res and riga_non_pubblicati(it) else ""}
 {f'<h2>Cosa si fa</h2><p>{e(res["lavori"])}</p>' if res.get("lavori") else ""}
 {blocco_lav}
 <h2>Oggetto ufficiale</h2><p class="uff">{e(ufficiale)}</p>

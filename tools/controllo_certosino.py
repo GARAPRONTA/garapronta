@@ -68,10 +68,14 @@ def controlla(cig, info, valore=None):
     if info.get("documenti") == "ok":
         # l'elenco degli elaborati del progetto è la prova: se nomina un computo, il computo deve esserci
         elenchi = " ".join(d.get("testo") or "" for d in testi if re.search(r"elenco[\s_.-]*(degli[\s_.-]*)?elaborati", d.get("nome", ""), re.I))
+        # Documenti citati ma NON pubblicati dall'ente: non bloccano la scheda se tutto ciò che è pubblicato è letto per intero
+        # (regola di Pierfranco, 3/12/2026): la scheda si fa e dice chiaramente cosa manca.
         if re.search(r"comput", elenchi, re.I) and not computi:
-            problemi.append("l'elenco elaborati del progetto comprende il computo, ma il computo non è tra i documenti scaricati")
+            dettagli.setdefault("non_pubblicati", []).append(
+                "il computo metrico: è nell'elenco elaborati del progetto, ma non è tra i documenti pubblicati")
         if cita_progetto and not di_progetto:
-            problemi.append("le regole di gara rimandano al progetto, ma nessun elaborato di progetto è tra i documenti scaricati")
+            dettagli.setdefault("non_pubblicati", []).append(
+                "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati")
     letti = []
     for d in computi:
         v = computo.voci(d.get("testo") or "")
@@ -90,6 +94,20 @@ def controlla(cig, info, valore=None):
             else:
                 letti[-1]["nota"] = "solo quantità, senza prezzi"
     dettagli["computi"] = letti
+    # "Non pubblicato" solo se è CERTO: se un documento indica un link dove scaricare la documentazione,
+    # quel link va seguito e letto prima di dire che qualcosa manca.
+    if dettagli.get("non_pubblicati"):
+        for d in testi:
+            t = re.sub(r"\s+", " ", d.get("testo") or "")
+            for m in re.finditer(r"https?://[^\s<>\"']+", t):
+                vicino = t[max(0, m.start() - 300):m.start()]
+                if re.search(r"scaric|documentazione\s+(tecnica|progettuale|di\s+gara)|elaborati|progetto", vicino, re.I) and \
+                        not re.search(r"start\.(e\.)?toscana|anticorruzione|gdpr|informativa|normativa|registrazione", m.group(0) + vicino[-80:], re.I):
+                    problemi.append(f"la documentazione è indicata su un link non ancora letto: {m.group(0)[:120]}")
+                    break
+            else:
+                continue
+            break
     principali = [c for c in letti if c["voci"] and not re.search(r"sicurezza|oneri|manodopera|PSC", c["file"], re.I)]
     if principali and valore:
         tot = max(c["somma"] for c in principali)
