@@ -1,0 +1,813 @@
+{
+ "cig": "BE1073389A",
+ "pubblicata": "2026-12-02",
+ "anac": {
+  "importo": 927005,
+  "scadenza": "2027-01-20"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 927.005,23 € = 27.005,23 € + 27.504,23 € + 872.495,77 € (bando/disciplinare); coincide con il valore ANAC (927.005,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: ECM 02 - COMPUTO METRICO ESTIMATIVO.pdf.p7m 450.000,00 €; ECM 02 - COMPUTO METRICO ESTIMATIVO.pdf.p7m 450.000,00 €"
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 21/01/2027, la pagina della gara oggi 20/01/2027 (12:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 20/01/2027 (mercoledì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (3 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "927.005,23 € = 27.005,23 € + 27.504,23 € + 872.495,77 €",
+  "scadenza_offerte": "20/01/2027 ore 12:00 (pagina della gara, rettifiche comprese)",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Portale: 927.005,23 € = 872.495,77 + 54.509,46, e 54.509,46 = 27.504,23 + 27.005,23 del disciplinare. I 900.000,00 € del CSA sono 872.495,77 + 27.504,23, cioè lavori con gli oneri inclusi nel prezzo, quindi non sono un importo diverso. La data della rettifica non è indicata ma il valore è coerente col disciplinare."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "872.495,77 € confermati da portale, disciplinare e domanda. Nei contesti compare il ribasso percentuale in lettere, ma non l'espressione 'prezzo globale'."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "Disciplinare 301.423,74 € (anche in lettere), CSA 301.423,64 €. Le stime ECM 06 dei due lotti (123.293,90 + 178.129,74) danno 301.423,64. Il riferimento normativo corretto è art. 108 c. 9 del D.Lgs. 36/2023 (come modificato dal D.Lgs. 209/2024), non 'D.Lgs. 209/2024' come scritto nella scheda."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "27.504,23 (inclusi nel prezzo) + 27.005,23 (spese speciali, non ribassabili) = 54.509,46 del portale. Le stime ECM 05 dei due lotti (13.519,80 + 13.984,43) sommano 27.504,23. I quadri economici dei due lotti (13.503,60 + 13.501,63) sommano 27.005,23. Le cifre diverse sono quindi parti di un totale, non incoerenze. Il CSA cita solo i 27.005,23 non ribassabili."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Corrispettivo a misura con offerta a unico ribasso: disciplinare e CSA concordano."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "180 giorni naturali e consecutivi in disciplinare e CSA (decorrenza dal verbale di consegna). Il Gantt indica 115 e 110 giorni per due lotti, mentre il disciplinare dice che non ci sono lotti (vedi contraddizioni)."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG1 prevalente, classifica III, qualificazione obbligatoria (disciplinare e CSA). Il riferimento a OS 12-A e alla SOA III nel subappalto non è verificabile nei contesti forniti."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV, miglior rapporto qualità/prezzo, 70 punti offerta tecnica e 30 economica."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio, a pena di esclusione, con appuntamento via PEC all'Arch. Ruggeri. Dai contesti non risulta se copra anche gli interventi di Gioia dei Marsi."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Mercoledì 20/01/2027 ore 12:00 (disciplinare e portale). Prima seduta giovedì 21/01/2027 ore 10:00. Date future rispetto a oggi (03/12/2026) e giorni della settimana corretti."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Vale il termine del portale: 11/01/2027 ore 10:00. Il disciplinare darebbe il 10/01 (10 giorni prima), ma il portale prevale. Le risposte sono previste almeno 6 giorni prima (entro il 14/01)."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Disciplinare: 1% del prezzo base, pari a 9.270,05 €. L'importo è corretto perché la base del par. 9.4 è 872.495,77 + 27.504,23 + 27.005,23 = 927.005,23. Il CSA riporta invece 2% (e testi alternativi non sciolti) e per la definitiva 10% oppure 5%. Validità di 180 giorni e fideiussione operativa entro 15 giorni non sono verificabili nei contesti."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Ente della gara: Comune di Trasacco, stazione appaltante qualificata (portale, bando, disciplinare). Il disciplinare indica poi come stazione appaltante il Comune di Ortona dei Marsi. Per i lavori a Gioia dei Marsi non è chiaro chi sia il committente contrattuale."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Avezzano, arbitrato escluso nel disciplinare. Il CSA ha una clausola compromissoria generica, rifiutabile, che si applica solo se il bando la prevede. Il bando esclude l'arbitrato."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto solo se indicato in offerta; vietato l'integrale e la prevalente esecuzione. Il CSA aggiunge l'autorizzazione della stazione appaltante, che è coerente. Le percentuali PMI e i termini di deposito del contratto non sono verificabili nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Stazione appaltante: Ortona dei Marsi, Trasacco e Gioia dei Marsi",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica Trasacco come stazione aggiudicatrice qualificata e Ortona dei Marsi come 'stazione appaltante'. L'intervento comprende però anche opere a Gioia dei Marsi, comune che non compare come stazione appaltante. Non è chiaro chi stipula il contratto e chi paga per ciascun intervento.",
+    "perche_conta": "Contraente, pagamenti, SAL, garanzie e interlocutore in cantiere dipendono da questo.",
+    "domanda_alla_stazione_appaltante": "Quale ente stipula il contratto e paga i SAL per ciascun intervento (Ortona e Gioia)? Come si ripartiscono i ruoli tra Trasacco e i due comuni?"
+   },
+   {
+    "titolo": "Stazione appaltante qualificata: Trasacco nel disciplinare, Gioia dei Marsi nella relazione",
+    "esito": "vera_minore",
+    "motivo": "La dicitura 'COMUNE DI GIOIA DEI MARSI' è l'intestazione degli elaborati progettuali di quel lotto, non un atto di gara. Il punto sostanziale è già trattato nella contraddizione sulla stazione appaltante.",
+    "perche_conta": "Nessun effetto autonomo sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nella domanda: Trasacco in intestazione, Ortona nelle dichiarazioni",
+    "esito": "falsa",
+    "motivo": "È la stessa struttura a due livelli del disciplinare: Trasacco è l'ente che bandisce, Ortona è la stazione appaltante. Non è un dato diverso.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ente della gara (portale) e committente nei documenti tecnici",
+    "esito": "vera_minore",
+    "motivo": "Il cartiglio degli elaborati tecnici riporta Ortona come committente, mentre l'ente della gara è Trasacco. È la stessa questione dei ruoli dei comuni.",
+    "perche_conta": "Solo di tipo informativo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente della relazione di Gioia dei Marsi",
+    "esito": "vera_minore",
+    "motivo": "Intestazione del progetto 'Comune di Gioia' e cartiglio 'Committente: Ortona', nello stesso gruppo di elaborati. Incoerenza di intestazione del progettista, già coperta dalla contraddizione principale.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente di Gioia dei Marsi: due comuni diversi nello stesso documento",
+    "esito": "vera_minore",
+    "motivo": "Intestazione e cartiglio dell'ARC 08 riportano comuni diversi. Probabile copia di modello.",
+    "perche_conta": "Nessun effetto autonomo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente della relazione indagini strutturali (Gioia)",
+    "esito": "vera_minore",
+    "motivo": "L'incarico delle indagini è dichiarato dal Comune di Ortona, mentre l'intestazione riporta Gioia. Stessa incoerenza di intestazione.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente della relazione geologica (Gioia)",
+    "esito": "vera_minore",
+    "motivo": "Titolo Gioia, cartiglio e premessa Ortona. Incoerenza di intestazione.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nel piano di sicurezza e nell'impianto elettrico",
+    "esito": "vera_minore",
+    "motivo": "PSC con committente Ortona, IMP 02 con intestazione Gioia: stessa questione di intestazioni.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nel fascicolo: Ortona contro Gioia (stessa relazione)",
+    "esito": "falsa",
+    "motivo": "Le due citazioni sono i paragrafi sugli interventi nei due comuni (Gioia: edificio e spazi pubblici; Ortona: interventi A e B). Sono interventi diversi e non mostrano alcuna discordanza sul committente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Responsabile dei lavori: Ruggiero o Ruggeri",
+    "esito": "vera_minore",
+    "motivo": "Refuso di cognome: il disciplinare e il PSC (altra parte) scrivono 'Ruggeri'. È lo stesso Arch. Berardino.",
+    "perche_conta": "L'Arch. Ruggeri è il contatto per il sopralluogo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Cognome del referente del committente nel fascicolo",
+    "esito": "vera_minore",
+    "motivo": "Stesso refuso Ruggiero/Ruggeri nel fascicolo dell'opera.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP: Mazzulli o Ruggeri",
+    "esito": "falsa",
+    "motivo": "Il bando nomina il RUP della stazione aggiudicatrice (Mazzulli) e il RUP della stazione appaltante (Ruggeri) come due figure distinte. Il disciplinare cita Ruggeri per la validazione del progetto, coerente con la struttura a due livelli.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo a base di gara: domanda contro computo metrico",
+    "esito": "falsa",
+    "motivo": "Il computo di Ortona (450.000 €) riguarda un solo lotto. Il portale e il quadro economico mostrano due lotti da 450.000 € che, con gli oneri inclusi nel prezzo, danno 900.000 €. La base di 872.495,77 € è un'altra base di calcolo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo lavori: CSA 900.000 € contro disciplinare 872.495,77 €",
+    "esito": "falsa",
+    "motivo": "900.000,00 = 872.495,77 + 27.504,23 (oneri inclusi nel prezzo). Il CSA somma gli oneri nel totale dei lavori; il disciplinare li separa. Non c'è conflitto, ma il ribasso si applica solo ai 872.495,77 €.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo totale dei lavori nel quadro economico: due versioni",
+    "esito": "falsa",
+    "motivo": "Sono i quadri economici di due lotti diversi (Ortona e Gioia), ciascuno con 450.000 € di lavori. Gli oneri 13.503,60 + 13.501,63 sommano 27.005,23, cioè le spese speciali del disciplinare.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale complessivo quadro economico: 651.733,41 € contro 623.000,00 €",
+    "esito": "falsa",
+    "motivo": "Sono i totali dei quadri economici dei due lotti (con somme a disposizione, IVA e imprevisti diversi), non due versioni dello stesso quadro.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri per la sicurezza: due voci nel disciplinare",
+    "esito": "falsa",
+    "motivo": "27.504,23 (inclusi nel prezzo) e 27.005,23 (spese speciali) sono due voci diverse. La loro somma, 54.509,46, coincide con il portale.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri per la sicurezza nella stima ECM 05 contro quadro economico",
+    "esito": "falsa",
+    "motivo": "ECM 05 stima gli oneri inclusi nel prezzo (13.519,80 Gioia + 13.984,43 Ortona = 27.504,23). Il quadro economico riporta solo le spese speciali (A.4), con A.3 a zero. Non c'è doppio conteggio.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri per la sicurezza Ortona: 13.984,43 € contro 13.519,80 €",
+    "esito": "falsa",
+    "motivo": "Il primo valore è del computo di Ortona, il secondo di Gioia: lotti diversi. Il totale dei due è 27.504,23.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri per la sicurezza lotto Gioia: 13.501,63 € contro 13.503,60 €",
+    "esito": "falsa",
+    "motivo": "Sono le spese speciali di due quadri economici diversi (Gioia e Ortona), la cui somma è 27.005,23 €.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costo della manodopera: 301.423,74 € contro 301.423,64 €",
+    "esito": "vera_minore",
+    "motivo": "Differenza reale di 0,10 €. Le stime ECM 06 dei due lotti sommano 301.423,64; il disciplinare riporta 301.423,74 sia in cifre sia in lettere.",
+    "perche_conta": "L'offerta deve indicare i costi della manodopera a pena di esclusione, ma lo scarto è irrilevante in termini economici.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto dei costi della manodopera: 301.423,74 o 301.423,64 €?"
+   },
+   {
+    "titolo": "Incidenza manodopera nelle stime ECM 06",
+    "esito": "falsa",
+    "motivo": "123.293,90 (Gioia) e 178.129,74 (Ortona) sono i costi di due lotti diversi. La somma, 301.423,64, coincide con il CSA.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata lavori: 180 giorni contro cronoprogramma per lotti (115 e 110 giorni)",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare e CSA fissano 180 giorni. Il Gantt riporta due lotti da 115 e 110 giorni, mentre il disciplinare dice che l'appalto non è suddiviso in lotti ma rinvia al cronoprogramma. Se i lotti fossero sequenziali la somma (225 giorni) supererebbe i 180.",
+    "perche_conta": "Il termine incide sulle penali, sull'organizzazione di cantiere e sulla gestione di due cantieri in comuni diversi.",
+    "domanda_alla_stazione_appaltante": "I 180 giorni valgono come termine unico per entrambi gli interventi, eseguibili in parallelo? I giorni 115 e 110 del Gantt sono vincolanti?"
+   },
+   {
+    "titolo": "Garanzia provvisoria: 1% nel disciplinare contro 2% nel CSA",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare fissa 1% (9.270,05 €); il CSA indica 2% per gli appalti sopra soglia UE. Per un importo di circa 927 mila € la soglia UE non è raggiunta, e il CSA è un modello con alternative non sciolte. Prevale la lex specialis, ma la discrepanza va chiarita.",
+    "perche_conta": "Cambia l'importo della cauzione da presentare a pena di esclusione (circa 9.270 € contro circa 18.540 €).",
+    "domanda_alla_stazione_appaltante": "Conferma che la garanzia provvisoria è 9.270,05 € (1%) come da disciplinare e che prevale sul CSA?"
+   },
+   {
+    "titolo": "Garanzia provvisoria: importo fisso 9.270,05 € contro 1% del prezzo base",
+    "esito": "falsa",
+    "motivo": "Il 'prezzo base' del par. 9.4 è 872.495,77 + 27.504,23 + 27.005,23 = 927.005,23, di cui l'1% è 9.270,05. Il disciplinare è coerente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia provvisoria nel CSA di Gioia: 2% contro 1%",
+    "esito": "falsa",
+    "motivo": "Sono le due opzioni alternative ('Oppure') del modello di CSA, non due prescrizioni in conflitto. Il tema è assorbito dalla discrepanza disciplinare/CSA.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva: 10% contro 5% nel CSA di Gioia",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA contiene due opzioni (10% sopra soglia UE, 5% sotto) senza sceglierne una, e il disciplinare nei contesti forniti non indica la percentuale. Dato l'importo, il 10% motivato dalla soglia UE non sembra applicabile, ma il testo non lo chiarisce.",
+    "perche_conta": "Cambia il costo della fideiussione definitiva.",
+    "domanda_alla_stazione_appaltante": "Qual è la percentuale della garanzia definitiva (10% o 5%) per questa procedura?"
+   },
+   {
+    "titolo": "Scadenza quesiti: portale 11 gennaio contro 10 giorni prima del disciplinare",
+    "esito": "falsa",
+    "motivo": "Il termine del portale (11/01/2027 ore 10:00) prevale sul disciplinare e non è una contraddizione. Il valore valido è l'11 gennaio.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC: 90 € contro 225 €",
+    "esito": "falsa",
+    "motivo": "90 € è il contributo dovuto dal concorrente. I 225 € sono una voce di stima (B.5) del quadro economico della stazione appaltante. Sono dati diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Subappalto: divieto senza indicazione contro subappalto autorizzabile",
+    "esito": "falsa",
+    "motivo": "Sono regole compatibili: il subappalto è ammesso se indicato in offerta (disciplinare) e poi autorizzato dalla stazione appaltante (CSA).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Arbitrato: escluso nel disciplinare, previsto nel CSA",
+    "esito": "vera_minore",
+    "motivo": "Il CSA riproduce la norma generica sulla clausola compromissoria, applicabile solo se il bando la prevede; il bando e il disciplinare la escludono. Vale il Foro di Avezzano.",
+    "perche_conta": "Il CSA potrebbe far sperare in un arbitrato che il bando non prevede.",
+    "domanda_alla_stazione_appaltante": "Confermate che non è prevista alcuna clausola compromissoria e che vale solo il Foro di Avezzano?"
+   },
+   {
+    "titolo": "Validità offerta: 180 giorni dalla scadenza contro dalla data della gara",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare conta i 180 giorni dalla scadenza (20/01/2027); il modello di dichiarazione di offerta dalla data fissata per la gara (21/01/2027). Differenza di un giorno.",
+    "perche_conta": "Influisce sulla durata di validità della garanzia provvisoria.",
+    "domanda_alla_stazione_appaltante": "I 180 giorni di validità decorrono dal 20/01/2027 o dalla seduta del 21/01/2027?"
+   },
+   {
+    "titolo": "Ubicazione dell'intervento B: Gioia (Casali d'Aschi) contro Ortona (Aschi Alto)",
+    "esito": "falsa",
+    "motivo": "Sono due piazze diverse, entrambe 'Piazza del Risorgimento': una a Casali d'Aschi (Gioia dei Marsi), l'altra ad Aschi Alto (Ortona dei Marsi, intervento B). L'omonimia genera confusione, ma non è lo stesso luogo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione dell'intervento A (ex scuola)",
+    "esito": "vera_minore",
+    "motivo": "Il cartiglio dell'intervento A riporta anche la ubicazione dell'intervento B (piazza ad Aschi Alto). È un cartiglio unico che elenca entrambi gli interventi.",
+    "perche_conta": "Nessun effetto sull'offerta: l'intervento A è in Viale Roma.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimenti catastali dell'intervento A",
+    "esito": "falsa",
+    "motivo": "Le due citazioni riportano lo stesso testo (Foglio 71 part. 1045, Foglio 124 part. 321). Non c'è discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Catasto del fabbricato di Gioia: foglio 55 contro foglio 51",
+    "esito": "vera_minore",
+    "motivo": "Foglio 55 in un punto e foglio 51 in un altro, stessa particella 188 sub 6-7-8. Errore di dato catastale in una relazione.",
+    "perche_conta": "Nessun effetto sul prezzo; può servire per pratiche catastali.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Zonizzazione di Casali d'Aschi: A1 contro A",
+    "esito": "falsa",
+    "motivo": "'Zona A – Centro Storico' e 'A1 – Centro Storico' indicano la stessa zona, descritta con diverso grado di dettaglio.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Localizzazione della piazza di Gioia nelle dichiarazioni urbanistiche",
+    "esito": "falsa",
+    "motivo": "Le dichiarazioni riguardano piazze di due comuni diversi (Casali d'Aschi a Gioia, Aschi Alto a Ortona).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di iscrizione all'Ordine del progettista Babusci",
+    "esito": "falsa",
+    "motivo": "Il contesto della seconda citazione riporta 'al num. 404'. Il 355 è il numero di registro generale della determina, non l'iscrizione all'Ordine; la citazione non è confermata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo del fabbricato di Gioia: via Trento o via Trieste",
+    "esito": "vera_minore",
+    "motivo": "Via Trento nel testo, Via Trieste 22 in tabella e nella relazione indagini. Incoerenza di indirizzo; la relazione di Gioia colloca il fabbricato all'incrocio con via Trento.",
+    "perche_conta": "Il sopralluogo e l'accesso al cantiere richiedono l'indirizzo corretto.",
+    "domanda_alla_stazione_appaltante": "Qual è l'indirizzo esatto del fabbricato di Gioia dei Marsi?"
+   },
+   {
+    "titolo": "Altitudine del sito di Gioia: 687 m contro 690 m",
+    "esito": "vera_minore",
+    "motivo": "690 m è usato nel calcolo del carico neve, 687 m è l'altitudine in tabella. Differenza di 3 m, probabile arrotondamento.",
+    "perche_conta": "Nessun effetto pratico.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indicatore di sicurezza minimo post-intervento (Gioia): 0,69 contro 1,06",
+    "esito": "falsa",
+    "motivo": "Il valore 0,69 è nella sezione 6 (verifiche dello stato di fatto), il 1,06 nella sezione 8 (stato di progetto). Sono due fasi diverse, anche se il primo paragrafo riporta erroneamente 'stato di progetto'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Coefficiente meccanismi locali stato di fatto (Gioia): 0,20 contro 1,45",
+    "esito": "falsa",
+    "motivo": "Il primo valore è nella sezione 6.5 (stato di fatto), il secondo nella sezione 8.3 (stato di progetto) con dicitura 'stato di fatto' per un probabile refuso. Fasi diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sezione travi della nuova copertura Gioia: 16x28 i=80 contro 12x24 i=100",
+    "esito": "vera_rilevante",
+    "motivo": "Stessa relazione, due dimensionamenti della nuova copertura in legno: travi 16x28 con interasse 80 cm (falda a 11°) e travi 12x24 con interasse 100 cm (falda a 20°). Potrebbero essere due coperture diverse, ma il testo non lo dice.",
+    "perche_conta": "Cambiano quantità e fornitura del legname e quindi il prezzo.",
+    "domanda_alla_stazione_appaltante": "Quale sezione e interasse delle travi vale per la nuova copertura di Gioia (16x28 i=80 oppure 12x24 i=100)? Si tratta di due coperture diverse?"
+   },
+   {
+    "titolo": "Indicatore di sicurezza post-intervento Ortona Intervento B: 0,55 contro 0,72",
+    "esito": "falsa",
+    "motivo": "0,55 è il valore ante-operam, 0,72 il valore post-intervento, come mostra la tabella ANTE/POST.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Coefficiente meccanismi locali stato di fatto Intervento B: 0,10 contro 1,01",
+    "esito": "falsa",
+    "motivo": "Il primo è nella sezione 6.5 (stato di fatto), il secondo nella sezione 8 (progetto): fasi diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di legno della nuova copertura Intervento B",
+    "esito": "falsa",
+    "motivo": "'Legno lamellare' è un tipo di legno strutturale: le due frasi non sono in contrasto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Materiale delle strutture verticali Intervento B",
+    "esito": "falsa",
+    "motivo": "La prima citazione riguarda l'edificio B (pietrame), la seconda l'intervento A (laterizio semipieno): edifici diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indicatori di sicurezza Ortona STR 07 contro STR 20: coordinate del sito",
+    "esito": "falsa",
+    "motivo": "STR 07 INT.A è l'edificio A, STR 20 INT.B l'edificio B: siti diversi, con coordinate diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Metodo di analisi sismica: statica non lineare contro dinamica lineare",
+    "esito": "falsa",
+    "motivo": "Documenti di edifici diversi (INT.A scheda di vulnerabilità, INT.B fascicolo di calcolo) e di fasi diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fattore di comportamento q: 2.250 contro 1.00",
+    "esito": "falsa",
+    "motivo": "Edifici e metodi di analisi diversi (INT.A statica non lineare, INT.B dinamica lineare).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Periodi fondamentali dell'edificio Ortona",
+    "esito": "falsa",
+    "motivo": "Scheda INT.A ed elaborato INT.B: edifici diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Masse partecipanti in direzione X",
+    "esito": "falsa",
+    "motivo": "Edifici diversi (INT.A contro INT.B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capacità SLV dello stato di fatto",
+    "esito": "falsa",
+    "motivo": "Edifici diversi (INT.A contro INT.B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capacità SLD dello stato di fatto",
+    "esito": "falsa",
+    "motivo": "Edifici diversi (INT.A contro INT.B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Domanda sismica SLV PGAD",
+    "esito": "falsa",
+    "motivo": "Edifici diversi; i valori 0,3009 e 0,3012 differiscono per sito e sono coerenti con TR 475 anni.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indicatori di rischio SLV Ortona",
+    "esito": "falsa",
+    "motivo": "Edifici diversi (INT.A contro INT.B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indice di rischio sismico Ortona e verifica sismica: direzione della condizione più gravosa",
+    "esito": "falsa",
+    "motivo": "STR 20 è l'edificio di Ortona B, STR 07 è il fascicolo di Gioia: edifici diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Analisi sismica significativa Gioia: n. 18 contro n. 15",
+    "esito": "falsa",
+    "motivo": "La prima citazione non è stata ritrovata negli originali. Il contesto della seconda cita l'analisi 15 per la direzione X; la 18 per Y compare altrove. Non è dimostrata una discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Altezza dell'edificio Gioia: 5,10 m contro colmo a 587 cm",
+    "esito": "falsa",
+    "motivo": "5,10 m è un'altezza di calcolo sismico; 402 cm e 587 cm sono quote di impalcato e colmo. Sono grandezze diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello di esposizione al rumore per canalizzazioni: 97,0 contro 71,0",
+    "esito": "falsa",
+    "motivo": "Nella scheda LEX 97,0 è il livello senza protezioni e 71,0 è il LEX effettivo con DPI. La seconda citazione non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello di esposizione al rumore per scarificatrice: 93,0 contro 78,0",
+    "esito": "falsa",
+    "motivo": "Entrambe le citazioni sono ritrovate male: la prima non è stata ritrovata negli originali, e il valore 78,0 della tabella può essere il LEX effettivo. Non confermato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Esito valutazione ergonomica della stessa scheda",
+    "esito": "falsa",
+    "motivo": "La prima citazione è il testo metodologico sulla zona rossa, la seconda l'esito di movimentazione di carichi leggeri. Non sono lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fotovoltaico Gioia: 5 kWp contro 10 kW",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione prevede 10 moduli da 500 Wp (5 kWp) sulla copertura; il computo ne prevede 10.000 W (5.000 W per l'Ufficio Postale e 5.000 per i Servizi Turistici), cioè il doppio.",
+    "perche_conta": "Raddoppia fornitura e posa dei moduli e incide sul prezzo.",
+    "domanda_alla_stazione_appaltante": "La potenza da installare a Gioia è 5 kWp (relazione) o 10 kWp (computo, con due edifici)?"
+   },
+   {
+    "titolo": "Tipo di impianto fotovoltaico Gioia: moduli e inverter per impianti eolici",
+    "esito": "vera_minore",
+    "motivo": "La voce di elenco prezzi descrive un inverter 'per impianti eolici' accanto a moduli fotovoltaici: probabile errore di descrizione della voce del prezziario.",
+    "perche_conta": "Va controllato che il prodotto fornito sia idoneo al fotovoltaico.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'inverter da fornire è per impianto fotovoltaico?"
+   },
+   {
+    "titolo": "Pavimentazione in lastre di calcestruzzo Gioia: 300 mq contro 750 mq",
+    "esito": "falsa",
+    "motivo": "I 300 mq sono di un'altra voce (rasante armato), non di pavimentazione. I 750 mq sono la somma di 250 mq (piazza) e 500 mq (viabilità).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie della piazza Gioia: 235 mq contro 250 mq",
+    "esito": "falsa",
+    "motivo": "235 mq è la demolizione della pavimentazione esistente, 250 mq la nuova pavimentazione: grandezze di lavorazioni diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza del nuovo cordolo: 49,80 m contro 49,06 m",
+    "esito": "vera_minore",
+    "motivo": "Demolizione muratura per il cordolo calcolata su 49,80 m (4,48 mc), cordolo in calcestruzzo su 49,06 m (4,42 mc). Differenza di 0,06 mc.",
+    "perche_conta": "Differenza trascurabile sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Palo Flag: altezza 4000 mm contro 400 mm",
+    "esito": "vera_minore",
+    "motivo": "La voce di elenco prezzi indica palo H 4000 mm; l'analisi del prezzo usa 'palo flag h 400 mm' a 400 €. Probabile refuso, il prezzo finito è 595,28 € in entrambi.",
+    "perche_conta": "Va confermata l'altezza del palo da fornire.",
+    "domanda_alla_stazione_appaltante": "Conferma che il palo Flag è alto 4000 mm?"
+   },
+   {
+    "titolo": "Pavimentazione della piazza (Gioia/Ortona)",
+    "esito": "falsa",
+    "motivo": "Il layout si riferisce alla piazza di Casali d'Aschi (Gioia), l'elaborato ARC 18 alla piazza dell'intervento B (Ortona): piazze diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Panchine della piazza",
+    "esito": "falsa",
+    "motivo": "Due piazze diverse (Gioia e Ortona B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Cappotto termico sull'edificio A",
+    "esito": "falsa",
+    "motivo": "ARC 09 riguarda l'intervento A, la legenda di ARC 18 l'intervento B: edifici diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione della piazza di Ortona Intervento B",
+    "esito": "vera_minore",
+    "motivo": "'Piazza Regina Margherita' in un solo passaggio, 'Piazza del Risorgimento' nel resto della relazione. Probabile refuso.",
+    "perche_conta": "Nessun effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Edificio oggetto di intervento (Ortona)",
+    "esito": "falsa",
+    "motivo": "La relazione tratta due edifici: l'ex scuola (intervento A) e l'edificio comunale (intervento B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione dell'ex edificio scolastico (Ortona)",
+    "esito": "falsa",
+    "motivo": "Viale Roma è a Ortona Capoluogo: le due indicazioni sono coerenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione intervento Ortona: viale Roma contro Gioia (via Trieste)",
+    "esito": "falsa",
+    "motivo": "Sono due edifici diversi in due comuni (Ortona A e Gioia).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione dell'edificio comunale: piazza Marzoni contro Piazza del Risorgimento",
+    "esito": "vera_minore",
+    "motivo": "Le indagini indicano 'piazza Marzoni, Aschi Alto', gli elaborati 'Piazza del Risorgimento e Via Regina Margherita'. Denominazioni diverse per lo stesso sito o refuso.",
+    "perche_conta": "Utile per il sopralluogo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della campagna geotecnica DPSH2 (Ortona)",
+    "esito": "vera_minore",
+    "motivo": "Tabella delle indagini: DPSH eseguite il 05/06/2026; elaborazione DPSH2: 12/06/2026, data che coincide con la revisione della relazione.",
+    "perche_conta": "Nessun effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della campagna geotecnica (Ortona STR 17)",
+    "esito": "vera_minore",
+    "motivo": "La campagna è dichiarata del 5 giugno 2026, la DPSH2 del 15/06/2026, successiva alla data della relazione (12/06/2026).",
+    "perche_conta": "Incoerenza di date nella relazione geologica.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Date delle indagini strutturali Ortona",
+    "esito": "falsa",
+    "motivo": "STR 04 INT.A riguarda l'edificio scolastico (8-9 giugno), STR 18 INT.B l'edificio comunale (9 giugno): indagini diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Vs30 e categoria di sottosuolo (Ortona STR 17)",
+    "esito": "falsa",
+    "motivo": "508 m/s è Vs,eq e 589 m/s è Vs30: parametri diversi della stessa prova MASW; la categoria B è la stessa.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Formazione geologica del sito (Ortona STR 17)",
+    "esito": "vera_minore",
+    "motivo": "Complesso idrogeologico calcareo-marnoso in un punto, torbiditi arenaceo-pelitiche coperte da coltre eluvio-colluviale in un altro: classificazioni diverse nella stessa relazione.",
+    "perche_conta": "Nessun effetto diretto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Profondità di indagine DPSH1 e base dell'unità UG2",
+    "esito": "falsa",
+    "motivo": "9,40 m è la profondità della DPSH1; 7,4-9,8 m sono la quota di inizio e la fine della UG2 nelle due prove: non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Coordinate e metodo: Gioia nello stesso documento",
+    "esito": "falsa",
+    "motivo": "Le due citazioni riguardano edifici diversi (INT.A e INT.B).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indagini Windsor Pin: malta o legno",
+    "esito": "vera_minore",
+    "motivo": "Il testo parla di Windsor Pin sulla malta, la legenda di 'indagine sclerometrica su legno'. Incoerenza nella relazione indagini.",
+    "perche_conta": "Nessun effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CIG della relazione geologica e indagini rispetto al CIG di gara",
+    "esito": "falsa",
+    "motivo": "I CIG delle relazioni sono quelli dell'incarico di progettazione e indagini, non della gara di lavori (BE1073389A). La seconda citazione non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CIG nelle relazioni indagini: BBB4C80C3F contro CIG di gara",
+    "esito": "falsa",
+    "motivo": "CIG di un affidamento di servizi precedente, non della gara. La citazione del portale non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fasi di cantiere 4-5 nel fabbricato e sulla piazza",
+    "esito": "vera_minore",
+    "motivo": "Il layout del fabbricato e quello della piazza usano numerazioni di fase sovrapposte. Dettaglio di PSC.",
+    "perche_conta": "Nessun effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ente della gara e committente Ortona nei documenti di intervento A",
+    "esito": "vera_minore",
+    "motivo": "Stessa questione del committente: ARC 03 riporta Ortona, il portale Trasacco.",
+    "perche_conta": "Vedi contraddizione sulla stazione appaltante.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nella SIC 05 (Ortona) e nel fascicolo di Gioia",
+    "esito": "vera_minore",
+    "motivo": "Il piano di manutenzione localizza a Gioia e riporta Ortona come committente; l'elenco elaborati ha una dicitura 'Casali d'Aschi'. Incoerenze di intestazione.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Localizzazione: Provincia dell'Aquila e Comune di Gioia dei Marsi nel piano di manutenzione",
+    "esito": "falsa",
+    "motivo": "'Provincia di L'Aquila' indica la provincia in cui si trova il Comune, non un committente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo oneri per la sicurezza nel quadro economico e nel computo di Ortona",
+    "esito": "falsa",
+    "motivo": "13.501,63 e 13.503,60 sono le spese speciali dei quadri economici dei due lotti (somma 27.005,23).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Piano di sicurezza: committente Ortona e responsabile dei lavori",
+    "esito": "vera_minore",
+    "motivo": "Refuso Ruggiero/Ruggeri nel fascicolo dell'opera; committente Ortona coerente col resto.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensione del fascicolo: pagine indicate e schede non stampate",
+    "esito": "falsa",
+    "motivo": "Non è una discordanza di dati di gara.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sopralluogo e presa visione: confermato dal RUP o delegato",
+    "esito": "falsa",
+    "motivo": "La nota del modulo ('in caso di sopralluogo obbligatorio') è un'istruzione di compilazione e il disciplinare rende il sopralluogo obbligatorio: i testi sono coerenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Sopralluogo obbligatorio: modalità e copertura dei due comuni",
+    "esito": "tenere",
+    "motivo": "Il sopralluogo è obbligatorio a pena di esclusione con appuntamento via PEC dell'Arch. Ruggeri (Ortona). Dai contesti non risulta se vale anche per gli interventi di Gioia dei Marsi né quali siano le tempistiche di prenotazione."
+   },
+   {
+    "titolo": "Termine risposte ai quesiti",
+    "esito": "scartare",
+    "motivo": "Il disciplinare prevede le risposte almeno 6 giorni prima della scadenza, cioè entro il 14/01/2027; non c'è un dubbio da segnalare."
+   },
+   {
+    "titolo": "Importo complessivo e oneri del portale",
+    "esito": "scartare",
+    "motivo": "927.005,23 e 54.509,46 sono coerenti col disciplinare (somme verificate): nessuna questione aperta."
+   },
+   {
+    "titolo": "Penale giornaliera per ritardo (CSA)",
+    "esito": "tenere",
+    "motivo": "Il CSA riporta 'penale giornaliera di 1 (2) ‰' con alternative non sciolte e massimali da modello. La misura effettiva della penale non è chiara e incide sul rischio."
+   },
+   {
+    "titolo": "Soglia per i SAL: 'Euro 30% dei lavori'",
+    "esito": "tenere",
+    "motivo": "Il CSA dice che i pagamenti in acconto maturano 'raggiunta la cifra di Euro 30% dei lavori': testo non chiaro (importo o percentuale). Rilevante per il flusso di cassa."
+   }
+  ],
+  "segnalazioni": [
+   "Nei dati chiave il riferimento all'art. 108 c. 9 è attribuito al 'D.Lgs. 209/2024': la norma è il D.Lgs. 36/2023 (come modificato dal D.Lgs. 209/2024), come scrive il CSA.",
+   "Il disciplinare dichiara l'appalto 'non suddiviso in lotti', ma il CSA parla di 'Lotto n. 1 e N. 2' e il Gantt riporta Lotto 1 e Lotto 2: non è chiaro se esistano lotti o un lotto unico.",
+   "Il CSA contiene molti passaggi di modello non compilati (alternative 'Oppure', note (1)(2)(3), 'gioni', 'Euro 30%'): per garanzie, penali e SAL il testo non è utilizzabile senza chiarimento.",
+   "STR 17 INT.B: la DPSH2 risulta eseguita il 15/06/2026, successiva alla data di revisione della relazione (12/06/2026).",
+   "Diversi elaborati dell'intervento A e B di Ortona riportano nel cartiglio la dicitura di Gioia dei Marsi (Piazza Risorgimento, Casali d'Aschi): probabile copia di modello, da non confondere con la localizzazione reale delle opere.",
+   "Le citazioni non ritrovate negli originali (analisi n. 18, LEX 93,0, tabelle rumore, CIG del portale) non sono state usate come prova."
+  ]
+ }
+}
