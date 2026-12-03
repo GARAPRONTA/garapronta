@@ -1545,7 +1545,8 @@ def lista(tsv, outdir):
 def vps_giro(falliti, unici, titoli, base):
     """Manda le gare fallite al server italiano, le fa leggere lì e riporta indietro i testi."""
     host, d = os.environ["VPS_HOST"], os.path.dirname(os.path.abspath(__file__))
-    tag = re.sub(r"\W", "", base)[-8:]          # cartelle separate per giorno: più giorni possono girare insieme
+    # cartelle separate per giorno E per giro: la passata completa e una gara rifatta a mano possono girare insieme
+    tag = re.sub(r"\W", "", base)[-8:] + f"_{os.environ.get('GITHUB_RUN_ID', os.getpid())}"
     ssh = ["sshpass", "-e", "ssh", "-o", "StrictHostKeyChecking=no", "-o", "ConnectTimeout=20", f"root@{host}"]
     scp = ["sshpass", "-e", "scp", "-o", "StrictHostKeyChecking=no"]
     with open(f"/tmp/vps_{tag}.tsv", "w", encoding="utf-8") as f:
@@ -1568,6 +1569,8 @@ def vps_giro(falliti, unici, titoli, base):
                 out[u] = json.loads(j)
             except Exception:
                 pass
+    if not out:
+        print("  VPS nessun risultato; ultime righe: " + " | ".join((r.stderr or "").strip().splitlines()[-6:])[:600], file=sys.stderr)
     ok = {u: x for u, x in out.items() if x.get("file", 0) > 0}
     if ok:
         os.makedirs(base, exist_ok=True)
