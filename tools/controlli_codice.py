@@ -147,12 +147,25 @@ def main(cig, suf=""):
             x["spiegazione_codice"] = spiegazione
             controlli.append({"tipo": "discordanza spiegata", "esito": "declassata", "testo": f"{x.get('titolo')}: {spiegazione}"})
 
-    # 4. date
+    # 4. date — la scadenza che vale è quella che la pagina della gara scrive OGGI (rettifiche e proroghe comprese)
     sc = (B.get("scadenza_offerte") or {}).get("valore", "")
     d_sc = date_in(sc)
+    rap = {}
+    for f in glob.glob(f"testi/{anno}/{mese}/{giorno}/rapporto.json"):
+        rap = next((r for r in json.load(open(f)) if r.get("cig") == cig), {})
+    if rap.get("scadenza_portale"):
+        d_por = dt.date.fromisoformat(rap["scadenza_portale"][:10])
+        if d_sc and d_sc[0] != d_por:
+            controlli.append({"tipo": "scadenza", "esito": "CORRETTA", "testo": f"La scheda dice {d_sc[0]:%d/%m/%Y}, la pagina della gara oggi {d_por:%d/%m/%Y} ({rap['scadenza_portale'][11:16]}): vale quella del portale."})
+            correzioni["scadenza_offerte"] = f"{d_por:%d/%m/%Y} ore {rap['scadenza_portale'][11:16]} (pagina della gara, rettifiche comprese)"
+            d_sc = [d_por]
+        elif d_sc:
+            controlli.append({"tipo": "scadenza", "esito": "ok", "testo": f"Scadenza {d_sc[0]:%d/%m/%Y} uguale a quella scritta oggi sulla pagina della gara."})
     if A.get("s"):
         d_anac = dt.date.fromisoformat(A["s"])
-        if d_sc and d_sc[0] != d_anac:
+        if d_sc and d_sc[0] != d_anac and rap.get("scadenza_portale"):
+            controlli.append({"tipo": "scadenza", "esito": "info", "testo": f"Il dato ANAC ({d_anac:%d/%m/%Y}) non è aggiornato: la pagina della gara dice {d_sc[0]:%d/%m/%Y}."})
+        elif d_sc and d_sc[0] != d_anac:
             controlli.append({"tipo": "scadenza", "esito": "DISCORDE", "testo": f"Scadenza nei documenti {d_sc[0]:%d/%m/%Y}, su ANAC {d_anac:%d/%m/%Y}: verificare rettifiche sul portale."})
         elif d_sc:
             controlli.append({"tipo": "scadenza", "esito": "ok", "testo": f"Scadenza {d_sc[0]:%d/%m/%Y} ({GIORNI[d_sc[0].weekday()]}) uguale a quella ANAC."})
@@ -162,6 +175,8 @@ def main(cig, suf=""):
         for d in date_in(v.get("valore", "")):
             if campo in ("scadenza_offerte", "scadenza_quesiti") and d < OGGI:
                 controlli.append({"tipo": "data", "esito": "IMPOSSIBILE", "testo": f"{campo}: {d:%d/%m/%Y} è già passata (refuso? pubblicata il {pubblicata:%d/%m/%Y})."})
+            if campo == "scadenza_offerte" and "scadenza_offerte" in correzioni:
+                continue
             if campo == "scadenza_offerte" and d.weekday() >= 5:
                 controlli.append({"tipo": "data", "esito": "attenzione", "testo": f"{campo}: {d:%d/%m/%Y} cade di {GIORNI[d.weekday()]}."})
 

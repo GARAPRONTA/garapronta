@@ -26,12 +26,16 @@ Scrivi SOLO un oggetto JSON valido con:
   lista di {{"titolo": "...", "dettaglio": "...", "citazioni": [almeno due, una per versione]}}. Nel dubbio includila:
   un controllo successivo la verificherà sugli originali.
 - "da_chiarire": punti poco chiari o mancanti utili a chi fa l'offerta, con citazioni.
+Le RETTIFICHE e le comunicazioni della "PAGINA DELLA GARA SUL PORTALE" sono successive e PREVALGONO su bando e disciplinare:
+il valore del campo è quello rettificato, e nel valore va detto che è stato rettificato (con la data); il valore vecchio non è una contraddizione.
 Ogni "testo" di citazione deve essere copiato ESATTAMENTE da una CIT degli appunti. Non inventare nulla."""
 
 SYS_VERIFICA = """Sei il revisore finale di GaraPronta: le schede vanno a imprese edili che devono decidere se e come fare
 l'offerta, e devono essere impeccabili. Ricevi i dati chiave e le discordanze candidate di una gara; per ogni
 citazione hai il CONTESTO copiato dai documenti originali (oppure la nota che la citazione NON è stata ritrovata).
-Giudica SOLO sui contesti originali. Rispondi SOLO con un JSON valido:
+Giudica SOLO sui contesti originali. Le rettifiche e comunicazioni della "PAGINA DELLA GARA SUL PORTALE" prevalgono sui documenti
+precedenti: un valore cambiato da una rettifica non è una contraddizione, ma il dato vale nella versione rettificata.
+Rispondi SOLO con un JSON valido:
 {"dati_chiave": {campo: {"esito": "confermato" | "dubbio", "nota": "..."}},
  "contraddizioni": [{"titolo": "...", "esito": "vera_rilevante" | "vera_minore" | "falsa", "motivo": "...",
                      "perche_conta": "...", "domanda_alla_stazione_appaltante": "..."}],

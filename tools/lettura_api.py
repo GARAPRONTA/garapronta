@@ -37,6 +37,8 @@ ALTRO_IMPORTANTE = clausole, obblighi, oneri a carico dell'impresa, vincoli di c
 Regole: la CIT deve essere copiata esattamente come nel testo (stesse parole, stessi numeri). Non inventare, non dedurre, non riassumere dentro CIT.
 Se nella parte uno stesso dato compare con valori diversi, scrivi anche una riga
 - CONTRADDIZIONE | descrizione | CIT1: "..." (DOC: ...) | CIT2: "..." (DOC: ...)
+Il documento "PAGINA DELLA GARA SUL PORTALE" contiene comunicazioni e rettifiche pubblicate DOPO bando e disciplinare
+(scadenze spostate, sopralluogo cambiato, chiarimenti): annota ogni rettifica con il campo RETTIFICA e la data di pubblicazione.
 Se la parte non contiene dati specifici della gara scrivi solo: nessun dato specifico."""
 
 SYS_SINTESI = f"""Sei l'analista di GaraPronta. Ricevi gli appunti completi di una gara d'appalto, scritti leggendo per intero
