@@ -1,0 +1,363 @@
+{
+ "cig": "BDF5AB80BC",
+ "pubblicata": "2026-11-25",
+ "anac": {
+  "importo": 451512,
+  "scadenza": "2026-12-28"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 451.512,25 € = 451.512,25 € (bando/disciplinare); coincide con il valore ANAC (451.512,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: D.02 Computo metrico estimativo.PDF.p7m 451.512,25 €"
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 28/12/2026 (lunedì) uguale a quella ANAC."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "451.512,25 € = 451.512,25 €"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "451.512,25 € IVA esclusa (443.098,25 + 8.414,00) confermato dal disciplinare e dal quadro economico. Il 625.000,00 € è l'importo complessivo del progetto con IVA e somme a disposizione, non l'importo dei lavori."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "443.098,25 € soggetti a ribasso confermato da disciplinare e quadro economico."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "74.388,29 € stimati confermati. La qualifica come voce non soggetta a ribasso nell'art. 1.4 del capitolato è contraddittoria con la formula 'di cui' (vedi contraddizioni)."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "8.414,00 € non soggetti a ribasso confermato. I 22.099,49 € di costi di sicurezza aziendali sono una voce diversa, inclusa nei lavori a ribasso."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Contratto a misura confermato da disciplinare, intestazione del capitolato e schema di contratto."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "270 giorni naturali e consecutivi dalla consegna confermati da disciplinare e capitolato. La citazione sui 9 mesi di sola lavorazione non è stata ritrovata, quindi i 34 mesi della relazione tecnica non sono verificati."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "OG3 cl. II o superiore confermata come requisito. La tabella riporta per OG3 e OS21 classifica I, mentre il testo del disciplinare richiede solo OG3 cl. II. Nel contesto non compare l'alternativa 'OG3 Cl. I + OS21 Cl. I' indicata nel valore. Da verificare anche l'obbligo di OS21 e le sue modalità di qualificazione o subappalto."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV qualità/prezzo con 90 punti all'offerta tecnica e 10 all'economica, e inversione procedimentale confermata. La composizione della commissione (3 membri) non risulta dai contesti forniti."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Il sopralluogo non è obbligatorio."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "28/12/2026 ore 09:00 confermata e ancora futura. L'ora di apertura buste è stampata in modo incompleto: 12:00 nel primo contesto, '00' nel secondo."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "21/12/2026 ore 10:00 confermata. Il termine è incoerente con la regola dei 10 giorni (vedi contraddizioni)."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria non richiesta (disciplinare) e definitiva 5% senza riduzioni confermate. La citazione del capitolato sulla provvisoria 2% non è stata ritrovata. Il capitolato prevede la definitiva al 10%. I dettagli su CAR, RCT e maggiorazione per ribasso non sono pienamente confermati dai contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Teramo, Area 3, confermata. Il RUP di fase di affidamento è Antoccia, il RUP del progetto è Paoletti: le due figure sono presenti nello stesso disciplinare."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il TAR Abruzzo (procedura) e il Foro di Chieti (esecuzione) sono confermati. Non risulta confermato il 'tribunale di Teramo' dello schema di contratto: il contesto dello schema G.02 indica Chieti. Il ricorso entro 10 giorni non è verificato nei contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto ammesso ex art. 119, da indicare nel DGUE altrimenti vietato, con divieto di affidamento integrale o prevalente. I dettagli su 20 giorni e pagamenti non sono verificabili nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo complessivo: 451.512,25 euro o 625.000,00 euro",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato. 451.512,25 € è l'importo lavori IVA esclusa. 625.000,00 € è il totale del progetto comprensivo di IVA e somme a disposizione, come mostra il quadro economico (A5 + B12).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'appalto",
+    "esito": "falsa",
+    "motivo": "La citazione sui 9 mesi non è stata ritrovata negli originali. I 270 giorni sono coerenti tra disciplinare, capitolato e PSC. I 34 mesi complessivi comprendono progettazione e collaudo, quindi sono un dato diverso dal tempo di esecuzione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Incidenza della manodopera: compresa nei lavori o non soggetta a ribasso",
+    "esito": "vera_rilevante",
+    "motivo": "Il quadro economico e il disciplinare indicano la manodopera come 'di cui' dentro i 443.098,25 € soggetti a ribasso. L'art. 1.4 del capitolato la elenca insieme alla sicurezza tra le voci NON soggette a ribasso. La tabella dell'art. 1.4 ripete la stessa impostazione.",
+    "perche_conta": "Cambia la base su cui calcolare il ribasso: 443.098,25 € oppure 368.709,96 € (443.098,25 − 74.388,29). Incide sul prezzo offerto e sul margine.",
+    "domanda_alla_stazione_appaltante": "Il ribasso si applica a 443.098,25 € comprensivi del costo della manodopera (74.388,29 €), oppure la manodopera è esclusa dal ribasso come indicato all'art. 1.4 del capitolato?"
+   },
+   {
+    "titolo": "Tipologia di appalto: a misura o a corpo",
+    "esito": "vera_minore",
+    "motivo": "L'art. 1.3 descrive in modo generico sia l'appalto a corpo sia quello a misura (definizioni di principio). Intestazione del capitolato, disciplinare e schema di contratto indicano chiaramente 'a misura'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CUP dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "Il CUP della relazione tecnica (E47H24001290002) si riferisce a un progetto diverso, citato come fonte degli studi geologici ('mitigazione del rischio idrogeologico'). Il CUP dell'intervento resta E27H24001140002.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Comune di ubicazione dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "La relazione tecnica indica Castelli, confermato da PSC e fascicolo. La relazione sismica indica Colledimezzo, probabile refuso da progetto diverso. Non cambia prezzo né lavorazioni, ma i dati sismici potrebbero non essere quelli del sito.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Responsabile unico del procedimento",
+    "esito": "falsa",
+    "motivo": "Non è una discordanza: il disciplinare indica Paoletti come RUP del progetto e Antoccia come responsabile della fase di affidamento. Le due figure coesistono con ruoli diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Stazione appaltante nei documenti di contratto",
+    "esito": "vera_minore",
+    "motivo": "Lo schema di contratto G.02 è un modello con 'Comune di ____' non compilato, mentre i documenti indicano la Provincia di Teramo. Si tratta di un residuo di modello, non di un committente diverso.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede il 5% senza riduzioni. Il capitolato (art. 2.11) richiede il 10%.",
+    "perche_conta": "Cambia l'importo della garanzia da prestare alla stipula (circa 22.600 € contro 45.200 €) e il relativo costo fideiussorio.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva è pari al 5% (disciplinare) o al 10% (capitolato)? Quale documento prevale?"
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "falsa",
+    "motivo": "La citazione del capitolato sul 2% non è stata ritrovata negli originali. Il contesto conferma solo che il disciplinare non richiede la garanzia provvisoria.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Patente richiesta",
+    "esito": "falsa",
+    "motivo": "La patente a punti ex art. 27 D.Lgs. 81/2008 e la patente a crediti (D.M. 132/2024) sono lo stesso istituto. L'allegato D e il disciplinare richiamano la stessa norma.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente",
+    "esito": "vera_rilevante",
+    "motivo": "Il TAR Abruzzo riguarda la procedura di gara, il Foro di Chieti le controversie di esecuzione, quindi non sono in conflitto. Resta però incerto il riferimento al tribunale di Teramo, non confermato dal contesto dello schema G.02 (indica Chieti). Chieti, inoltre, non è il foro naturale della Provincia di Teramo ed è probabile un residuo di modello.",
+    "perche_conta": "Il foro incide sul rischio e sui costi di un eventuale contenzioso in fase esecutiva.",
+    "domanda_alla_stazione_appaltante": "Confermate che per le controversie di esecuzione il foro competente è quello di Chieti (come da G.02) o di Teramo?"
+   },
+   {
+    "titolo": "Termine quesiti rispetto alla scadenza offerte",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede quesiti almeno 10 giorni prima della scadenza, ma il timing fissa il termine al 21/12/2026, 7 giorni prima del 28/12/2026.",
+    "perche_conta": "Va chiarito se i quesiti si possono inviare fino al 21/12 o solo fino al 18/12. Oggi è il 3/12, quindi c'è ancora tempo utile per scegliere il termine più cautelativo.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine ultimo per i quesiti: 10 giorni prima della scadenza (18/12/2026) o il 21/12/2026 indicato nel timing di gara?"
+   },
+   {
+    "titolo": "Accordo bonario: soglia delle riserve",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato indica il range 5-15%, lo schema di contratto richiede riserve non inferiori al 10%. Le soglie sono diverse, ma riguardano la sola fase di contenzioso e non incidono sull'offerta.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fine lavori previsti",
+    "esito": "falsa",
+    "motivo": "Il contesto del fascicolo dell'opera riporta fine lavori 26/11/2026, coerente con il PSC. La presunta data '02/03/2026' di fine lavori non è confermata. Le date 02/03–26/11/2026 sono comunque già passate.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata della realizzazione della viabilità di cantiere",
+    "esito": "falsa",
+    "motivo": "Le interferenze del PSC riguardano fasi diverse (viabilità e allestimento su strada) con periodi propri. Non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP nel disciplinare e nel progetto",
+    "esito": "falsa",
+    "motivo": "Duplicato della contraddizione sul RUP, non una discordanza (ruoli diversi).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rapporto acqua-cemento",
+    "esito": "falsa",
+    "motivo": "La citazione sullo 0,55 non è stata ritrovata. Il valore 0,45 riguarda le superfici a vista e ha una funzione diversa, quindi non c'è contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di bitume per lo strato di base",
+    "esito": "falsa",
+    "motivo": "Il contesto spiega che il bitume è di penetrazione 60-70, con requisiti CNR del tipo 60/80 salvo la penetrazione. Non è una contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Diametro e tipo di rete di protezione",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato indica rete a doppia torsione 8x10 con filo 3 mm (altrove 2,7/3,7), mentre la tavola B.03 riporta filo 2,7 mm (STEELGRID) e una rete a tripla torsione 16x16 filo 0,70. Le tavole possono riguardare lavorazioni distinte, ma i diametri del filo del capitolato e delle sezioni sono diversi.",
+    "perche_conta": "Il tipo e il diametro del filo incidono sul costo di fornitura del materiale e sulla conformità del prodotto.",
+    "domanda_alla_stazione_appaltante": "Qual è la specifica della rete da fornire (doppia torsione 8x10, filo 2,7 o 3 mm; o tripla torsione 16x16)? La rete a tripla torsione 16x16 è una lavorazione distinta?"
+   },
+   {
+    "titolo": "Riferimento normativo per le prove di carico dei tiranti",
+    "esito": "vera_minore",
+    "motivo": "Il DM 17/01/2018 ha sostituito il DM 14/01/2008. Il riferimento al 2008 è un residuo normativo e, di fatto, vale il 2018. Non cambia l'esecuzione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo CAM",
+    "esito": "vera_minore",
+    "motivo": "Il DM 256/2022 è citato come riferimento generale, il DM 5 agosto 2024 come CAM specifici per le infrastrutture stradali. Il secondo è quello applicabile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Carattere dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "Il contrasto riguarda una relazione paesaggistica (descrizione qualitativa) e non incide su prezzo o lavorazioni.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ambito dei lavori",
+    "esito": "vera_minore",
+    "motivo": "Differenza descrittiva tra due relazioni ambientali: 'sede stradale e pertinenze' o 'sede stradale e versanti adiacenti'. Le opere (paramassi, reti) interessano comunque i versanti, ma non cambia l'offerta.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tutela paesaggistica dell'area",
+    "esito": "falsa",
+    "motivo": "La citazione della relazione di fattibilità ambientale non è stata ritrovata. Non è possibile confermare la discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sistema di riferimento del rilievo topografico",
+    "esito": "vera_minore",
+    "motivo": "Roma40 Gauss-Boaga ed ED1950 Gauss-Boaga sono sistemi di riferimento diversi. Dettaglio tecnico di rilievo, irrilevante per l'offerta.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rumore: livello di esposizione dell'addetto al taglio alberi",
+    "esito": "falsa",
+    "motivo": "Il contesto mostra LEX 95,0 come valore nominale e LEX(effettivo) 80,0 con i DPI. La tabella riepilogativa riporta il valore effettivo, quindi sono grandezze diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "CIG non compilato",
+    "esito": "scartare",
+    "motivo": "Il campo vuoto nel capitolato è un residuo di modello. Il CIG della gara è noto e non incide sull'offerta."
+   },
+   {
+    "titolo": "Costi della sicurezza aziendali e manodopera nello schema di contratto",
+    "esito": "tenere",
+    "motivo": "Il capitolato espone 22.099,49 € di costi di sicurezza aziendali, voce non presente nel disciplinare. Va chiarito se coincide con quanto da indicare nell'offerta (art. 108 c.9). Gli importi vuoti dello schema di contratto sono invece residui di modello."
+   },
+   {
+    "titolo": "Soglie di qualificazione SOA e classifica",
+    "esito": "tenere",
+    "motivo": "La tabella del disciplinare riporta classifica I per OG3 e OS21, mentre il testo richiede OG3 cl. II. Requisito di partecipazione da chiarire, anche per OS21 (obbligatoria, subappalto necessario o qualificazione propria). La citazione del capitolato non è stata ritrovata."
+   },
+   {
+    "titolo": "Ribasso e importo di oneri in economia nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Campi vuoti tipici dello schema, da compilare alla stipula; non danno informazioni utili per l'offerta."
+   },
+   {
+    "titolo": "Durata in giorni dell'ultimazione nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Campi vuoti dello schema; la durata di 270 giorni è confermata altrove."
+   },
+   {
+    "titolo": "Valore delle barre e dei tiranti non compreso nei prezzi",
+    "esito": "tenere",
+    "motivo": "L'elenco prezzi dei tiranti esclude la fornitura delle barre GEWI, testate, bulbo e ponteggi. Va verificato che siano computate a parte, perché incidono sul costo effettivo."
+   },
+   {
+    "titolo": "Garanzie e polizze da compilare",
+    "esito": "tenere",
+    "motivo": "Massimali CAR e RCT, e polizza decennale, sono vuoti sia nel capitolato sia nello schema. Servono per stimare il costo delle polizze."
+   },
+   {
+    "titolo": "Committente nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Residuo del modello (Comune non compilato), già trattato nelle contraddizioni."
+   },
+   {
+    "titolo": "Ritenuta sui pagamenti",
+    "esito": "scartare",
+    "motivo": "Sono previsioni distinte (ritenuta in alternativa alla garanzia e ritenuta 0,50% di legge), non in conflitto. La ritenuta aggiuntiva della relazione di pagamento non è verificata."
+   },
+   {
+    "titolo": "Modalità di presentazione della documentazione tecnica e firma",
+    "esito": "tenere",
+    "motivo": "Limiti di 5 pagine e 2 elaborati A3 per criterio. Il superamento comporta la mancata valutazione delle parti eccedenti. Utile per chi prepara l'offerta tecnica (90 punti)."
+   },
+   {
+    "titolo": "Obbligo di occupazione giovanile e stabilità occupazionale",
+    "esito": "tenere",
+    "motivo": "Impegno del 30% di occupazione giovanile per tutta l'esecuzione, con modalità da dichiarare. È un obbligo con impatto sul personale impiegato."
+   },
+   {
+    "titolo": "Esclusione per garanzie e patto d'integrità",
+    "esito": "tenere",
+    "motivo": "Il patto d'integrità va firmato in ogni pagina, pena esclusione. Adempimento formale rilevante."
+   },
+   {
+    "titolo": "Documentazione tecnica non compilata nei moduli",
+    "esito": "tenere",
+    "motivo": "Penali, premio di accelerazione e importi minimi SAL sono vuoti nel capitolato; incidono sul rischio economico del contratto."
+   },
+   {
+    "titolo": "Date di sottoscrizione e di DURC non compilate",
+    "esito": "scartare",
+    "motivo": "La data del disciplinare (25/11/2026) è normale e il DURC vuoto è un campo di modello."
+   }
+  ],
+  "segnalazioni": [
+   "Le date di cantiere del PSC e del fascicolo (inizio 02/03/2026, fine 26/11/2026) sono già passate rispetto a oggi (3/12/2026): cronoprogramma non coerente con una gara con offerte al 28/12/2026. I 270 giorni decorrono dalla consegna, non dalle date del PSC.",
+   "L'ora di apertura delle buste tecniche compare come '12:00' o '00' a seconda del punto: da confermare.",
+   "Lo schema di contratto G.02 richiama il D.M. 123/2004 per le polizze, norma abrogata/superata: riferimento da verificare.",
+   "Il capitolato (art. 1.3) richiama la procedura negoziata dell'art. 50 D.Lgs. 36/2023, ma la gara è bandita con procedura aperta con disciplinare: residuo di modello.",
+   "Il quadro economico indica il totale progetto 625.000,00 €, ma il testo dell'art. 1.4 descrive la manodopera come parte dei 451.512,25 € 'non soggetta a ribasso', in contrasto con la formula 'di cui'.",
+   "Il capitolato (art. 1.4 e schema) lascia vuoto il CIG e richiama l'appalto 'di sola esecuzione': nessun errore sulle cifre, ma i riferimenti ai modelli non sono stati aggiornati."
+  ]
+ }
+}

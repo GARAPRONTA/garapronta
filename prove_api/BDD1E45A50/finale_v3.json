@@ -1,0 +1,286 @@
+{
+ "cig": "BDD1E45A50",
+ "pubblicata": "2026-11-17",
+ "anac": {
+  "importo": 1070176,
+  "scadenza": "2026-12-20"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 1.070.175,71 € = 1.070.175,71 € (bando/disciplinare); coincide con il valore ANAC (1.070.176,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 20/12/2026 (domenica) uguale a quella ANAC."
+  },
+  {
+   "tipo": "data",
+   "esito": "attenzione",
+   "testo": "scadenza_offerte: 20/12/2026 cade di domenica."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (2 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "1.070.175,71 € = 1.070.175,71 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 1.070.175,71 confermato da bando e disciplinare. Il dato comprende 1.053.750,00 lavori + 16.425,71 sicurezza. Il bando riporta una riga manodopera (142.079,31) che nel totale non va sommata: è una quota già inclusa nell'importo lavori."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 1.053.750,00 confermato da disciplinare, bando e quadro economico. Il costo della manodopera è compreso in questo importo e non va sommato."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 142.079,31 confermato da disciplinare, bando e TAV 4. Nel bando il campo non è vuoto: l'importo è presente. La nota va corretta. L'obbligo di indicare i propri costi in offerta a pena di esclusione risulta dal disciplinare."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 16.425,71 non soggetti a ribasso, confermato."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "A misura, confermato in disciplinare e bando."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "120 giorni confermati dal disciplinare e dal capitolato (art. consegna). La relazione tecnica indica 220 giorni: discordanza reale."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG 3, almeno III-bis; soglia III-bis fino a € 1.500.000 confermata dal capitolato."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Prezzo più basso confermato. Il sorteggio è confermato dal disciplinare. L'inversione procedimentale ex art. 107 è confermata dal bando."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio a pena di esclusione, autonomo e senza attestazione. L'allegato è F nel bando e C nel disciplinare: nota da non appiattire, va chiarito."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "20 dicembre 2026 ore 23:59; prima seduta 12 gennaio 2027 ore 11:00. Date future rispetto al 3 dicembre 2026."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Data non presente nei documenti: rinvia alla tabella 'Tempistica di gara' non estratta."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Definitiva 5% confermata. Provvisoria: bando 'non richiesta', capitolato 1%. Polizze CAR e RCT confermate dal capitolato."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Celano confermato. Il RUP ing. Andrea Pandolfi risulta dal disciplinare e dal bando (firma), quindi è supportato."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Avezzano, arbitrato escluso nel disciplinare e nel bando; TAR L'Aquila per il bando. Il capitolato prevede invece l'arbitrato."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Prevalente subappaltabile fino al 50%, nessun subappalto a cascata per OG3; scorporabili secondo il capitolato."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo complessivo dei lavori",
+    "esito": "falsa",
+    "motivo": "La relazione tecnica riporta nella tabella 1.053.750,00 + 16.425,71 = 1.070.175,71, coerente con il bando. Il '1.080.000 + oneri' è una dicitura generica. Il 1.400.000 è il totale del quadro economico con somme a disposizione e IVA: base di calcolo diversa.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata contrattuale",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare e capitolato indicano 120 giorni, la relazione tecnica 220 giorni.",
+    "perche_conta": "Incide su cronoprogramma, costi di cantiere, organizzazione e penali.",
+    "domanda_alla_stazione_appaltante": "Confermate che la durata contrattuale è di 120 giorni e non 220 come nella relazione tecnica?"
+   },
+   {
+    "titolo": "Fonte di finanziamento",
+    "esito": "vera_minore",
+    "motivo": "Bando: mutuo CDP; relazione tecnica: fondi propri. Discordanza reale, ma non incide su offerta o esecuzione (resta l'anticipazione del 20%).",
+    "perche_conta": "Potrebbe toccare la certezza dei pagamenti, ma gli atti di gara prevalgono.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine dilatorio per la stipula",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare esclude il termine dilatorio, il capitolato prevede 32 giorni. Per un appalto sotto soglia (art. 55 c.2) il termine non si applica.",
+    "perche_conta": "Incide solo sui tempi di stipula.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando esclude la garanzia provvisoria, il capitolato la fissa all'1%. Il contesto sul soccorso istruttorio non è citato.",
+    "perche_conta": "Una garanzia non presentata potrebbe comportare esclusione o soccorso; costo di fideiussione.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è richiesta o no? Prevale il bando (non richiesta) sul capitolato (1%)?"
+   },
+   {
+    "titolo": "Importo del contributo ANAC",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare € 165,00, domanda di partecipazione € 167,00. Il pagamento è a pena di esclusione.",
+    "perche_conta": "Un versamento errato può portare all'esclusione.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto del contributo ANAC: 165 o 167 euro?"
+   },
+   {
+    "titolo": "Modalità di gara",
+    "esito": "vera_minore",
+    "motivo": "Il modello di domanda usa un riferimento generico a 'nota PEC di invito', ma la procedura è aperta, come da bando e oggetto della stessa domanda. Refuso di modulistica.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente e arbitrato",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare e bando escludono l'arbitrato, il capitolato (art. 56) prevede il procedimento arbitrale, con facoltà di ricusare la clausola entro 20 giorni. Il TAR del bando riguarda il ricorso contro il bando, non il contratto.",
+    "perche_conta": "Cambia la sede di risoluzione delle controversie e il rischio di costi.",
+    "domanda_alla_stazione_appaltante": "Per le controversie contrattuali vale il Foro di Avezzano (arbitrato escluso) o la clausola compromissoria del capitolato?"
+   },
+   {
+    "titolo": "Rate di acconto",
+    "esito": "vera_rilevante",
+    "motivo": "Bando: rate di € 150.000; capitolato: SAL al raggiungimento del 25% dell'importo contrattuale. Il bando rinvia peraltro al CSA.",
+    "perche_conta": "Incide sul flusso di cassa del cantiere.",
+    "domanda_alla_stazione_appaltante": "Gli acconti sono dovuti a rate di 150.000 euro o al raggiungimento del 25% dell'importo contrattuale?"
+   },
+   {
+    "titolo": "Sopralluogo: riferimento all'allegato",
+    "esito": "vera_minore",
+    "motivo": "Il bando cita l'Allegato F, il disciplinare l'Allegato C. La citazione del capitolato è inappropriata (modello di dichiarazione), ma la discordanza sull'allegato è reale. Cambia solo il modulo da usare.",
+    "perche_conta": "Il sopralluogo è a pena di esclusione: occorre usare il modello corretto.",
+    "domanda_alla_stazione_appaltante": "Quale modello va usato per la dichiarazione di sopralluogo, Allegato C o F?"
+   },
+   {
+    "titolo": "Massimale RC verso terzi",
+    "esito": "vera_rilevante",
+    "motivo": "Un articolo fissa il massimale al 5% con minimo 500.000 e massimo 5.000.000 euro, un altro non meno di 1.500.000.",
+    "perche_conta": "Cambia il massimale della polizza e il costo.",
+    "domanda_alla_stazione_appaltante": "Qual è il massimale RCT richiesto: 5% (min 500.000) o almeno 1.500.000 euro?"
+   },
+   {
+    "titolo": "Coefficiente di levigabilità dell'aggregato",
+    "esito": "falsa",
+    "motivo": "Sono materiali diversi: requisito generale per aggregati e voce specifica della miscela drenante, con requisiti distinti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Perdita Los Angeles dell'aggregato grosso",
+    "esito": "falsa",
+    "motivo": "Requisiti per materiali diversi (aggregati in generale e miscela drenante).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento incrociato al criterio emissione acustica",
+    "esito": "vera_minore",
+    "motivo": "Rimando 2.3.4 vs 2.2.4: refuso di rinvio normativo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza e larghezza di Via San Giovanni Gualberto",
+    "esito": "vera_minore",
+    "motivo": "Larghezza 4,660 vs 4,500: la differenza sul binder è lieve, ma le voci computo sono misurate e a misura.",
+    "perche_conta": "Impatto contenuto sulle quantità; appalto a misura.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza di Via Pitagora",
+    "esito": "vera_minore",
+    "motivo": "194,10 vs 194,91 m: scarto minimo; appalto a misura.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza di Via Fuori Mercato",
+    "esito": "vera_minore",
+    "motivo": "80,00 per lo scavo e 77,16 per la fondazione: potrebbero essere misure di strati diversi; scarto modesto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tempi di annotazione dei rifiuti sul registro di carico e scarico",
+    "esito": "vera_minore",
+    "motivo": "Una settimana vs 24 ore nello stesso PSC: discordanza vera su un dettaglio del PSC.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Massimale e garanzie: quadro economico e capitolato sul CAR",
+    "esito": "vera_minore",
+    "motivo": "CAR sull'importo delle opere di 1.080.000 euro contro 1.070.175,71: scarto di circa 10.000 euro sulla partita 1, coperta dalla somma assicurata minima.",
+    "perche_conta": "Influisce marginalmente sul premio.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Costo della manodopera nel bando",
+    "esito": "scartare",
+    "motivo": "Nel bando l'importo è presente (142.079,31) e coincide con disciplinare e TAV 4: non c'è nulla da chiarire."
+   },
+   {
+    "titolo": "Data di scadenza dei quesiti",
+    "esito": "tenere",
+    "motivo": "La data non è nei documenti estratti e serve per pianificare le richieste di chiarimento."
+   },
+   {
+    "titolo": "CIG non compilato",
+    "esito": "tenere",
+    "motivo": "Il capitolato ha il CIG in bianco e il CUP indicato (G27H250004) differisce da quello del bando (G21B21005100004)."
+   },
+   {
+    "titolo": "Quadro economico: IVA e somme a disposizione",
+    "esito": "scartare",
+    "motivo": "Riguarda le somme a disposizione della stazione appaltante, irrilevante per l'offerta."
+   },
+   {
+    "titolo": "Costi aziendali da indicare in offerta",
+    "esito": "tenere",
+    "motivo": "Obbligo a pena di esclusione di indicare i costi aziendali di manodopera e sicurezza, da non dimenticare nel modello."
+   },
+   {
+    "titolo": "Classifica II per esonero SOA",
+    "esito": "scartare",
+    "motivo": "Riguarda le riduzioni per certificazione di qualità; per la gara vale il disciplinare (III-bis)."
+   },
+   {
+    "titolo": "Dati mancanti nel capitolato",
+    "esito": "tenere",
+    "motivo": "La data di inizio è in bianco, mentre il termine di 120 giorni è presente. Il segnaposto $NUMERO-GIORNI-ULTIMAZIONE non è stato ritrovato negli originali."
+   },
+   {
+    "titolo": "Requisiti del file DGUE",
+    "esito": "scartare",
+    "motivo": "Non ritrovata la citazione sul file vuoto; la guida eDGUE è generica."
+   },
+   {
+    "titolo": "Responsabile del procedimento",
+    "esito": "scartare",
+    "motivo": "Il RUP ing. Andrea Pandolfi risulta dal disciplinare e dal bando."
+   }
+  ],
+  "segnalazioni": [
+   "Il CUP del capitolato (G27H250004) è diverso da quello del bando (G21B21005100004): verificare.",
+   "La relazione tecnica è denominata 'VARIANTE' ma il resto degli atti non ne parla: verificare la versione vigente del progetto.",
+   "Il numero di telefono nel disciplinare (0863.79542026) differisce da quello del bando (0863.7954206): probabile refuso.",
+   "Nella nota sul campo manodopera si afferma che il bando è vuoto, ma il bando riporta 142.079,31."
+  ]
+ }
+}
