@@ -1,7 +1,12 @@
 name: Catena di analisi (API)
 # Legge per intero le gare degli abbonati ancora senza scheda e scrive la scheda (resoconti/, coerenza2/).
-# Gira da sola dentro "Gare degli abbonati complete"; qui si lancia a mano (con o senza CIG).
+# Gira da sola appena finisce "Gare degli abbonati complete" (documenti scaricati e controllo certosino fatto);
+# si lancia anche a mano, con o senza CIG.
 on:
+  workflow_run:
+    workflows: ["Gare degli abbonati complete"]
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
     inputs:
       cig: { description: "CIG separati da spazio (vuoto = tutte quelle da fare)", required: false, default: "" }
@@ -19,7 +24,7 @@ jobs:
       - name: Catena
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python tools/catena.py ${{ inputs.cig }}
+        run: python tools/catena.py ${{ inputs.cig || '' }}
       - name: Schede
         run: python tools/abbonati.py schede | tail -2 || true
       - name: Salva

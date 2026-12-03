@@ -29,6 +29,7 @@ SYS_SCHEDA = """Sei il redattore di GaraPronta. Scrivi la scheda di una gara d'a
 se partecipare. Ricevi SOLO materiale già verificato: dati con citazioni copiate dai documenti, discordanze giudicate sui
 testi originali, controlli fatti dal programma (importo, scadenza, criterio: questi valgono sopra tutto), riepilogo del computo.
 Non usare nient'altro. Non inventare nulla: un dato che non è nel materiale non si scrive ("Non indicato nei documenti").
+Mai "circa" su date e importi: se una data si ricava da una regola (es. "10 giorni prima della scadenza") scrivi la regola e la data calcolata.
 Rispondi SOLO con un JSON valido:
 {"resoconto": {
    "titolo": "cosa e dove, italiano normale, completo (es. 'Rifacimento della copertura della scuola Rodari · Comune di Novara')",
@@ -145,6 +146,8 @@ def controlla_scheda(cig, S):
     for d in set(re.findall(r"\b\d{1,2}/\d{1,2}/20\d\d\b", testo_scheda)):
         if d not in t_orig and d not in extra:
             numeri_assenti.append(d)
+    # le lavorazioni non comprendono oneri e costi della sicurezza (regola delle schede)
+    R["lavorazioni"] = [l for l in R.get("lavorazioni") or [] if not re.search(r"sicurezza|oneri", l.get("cosa", ""), re.I)]
     q = [l.get("quota") for l in R.get("lavorazioni") or [] if isinstance(l.get("quota"), (int, float))]
     if q and not 85 <= sum(q) <= 101:
         numeri_assenti.append(f"quote lavorazioni sommano a {sum(q)}")
