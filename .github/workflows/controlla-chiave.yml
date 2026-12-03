@@ -1,0 +1,18 @@
+name: Controlla chiave API
+# Dice solo se il segreto ANTHROPIC_API_KEY esiste e se Anthropic lo accetta. Non stampa mai la chiave.
+# La chiamata (elenco dei modelli) non consuma token.
+on:
+  workflow_dispatch:
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Controllo
+        env:
+          K: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$K" ]; then echo "CHIAVE: assente"; exit 0; fi
+          echo "CHIAVE: presente"
+          code=$(curl -s -o /dev/null -w "%{http_code}" https://api.anthropic.com/v1/models \
+                 -H "x-api-key: $K" -H "anthropic-version: 2023-06-01")
+          echo "RISPOSTA ANTHROPIC: $code (200 = chiave valida)"
