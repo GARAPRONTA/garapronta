@@ -815,6 +815,7 @@ def digitalpa_pubblicazioni(url):
     return files
 
 
+PAGINA_TESTO = [None]     # testo della pagina della gara: comunicazioni, rettifiche, chiarimenti, scadenze precedenti
 STATO_PORTALE = [None]     # "In corso", "Conclusa - Annullata/revocata ...", "Aggiudicata"... come lo scrive la pagina della gara
 MESI = {m: i + 1 for i, m in enumerate(["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
                                         "settembre", "ottobre", "novembre", "dicembre"])}
@@ -828,6 +829,8 @@ def scadenza_portale(url):
     if st != 200 or "html" not in hd.get("content-type", ""):
         return None
     t = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", body.decode("utf-8", "ignore"))))
+    PAGINA_TESTO[0] = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ",
+                                                                                   body.decode("utf-8", "ignore")))))
     st_m = re.search(r"\bStato\s*:\s*([^:]{3,90}?)(?=\s+(?:Riferimento|Centro di costo|Data|Lotti|Termine|Importo|CIG|Tipologia)\b|$)", t)
     STATO_PORTALE[0] = st_m.group(1).strip() if st_m else None
     m = re.search(r"(?:(?:Data (?:di )?scadenza|Termine (?:ultimo )?(?:di |per la )?presentazione (?:delle )?offert[ae])\s*:\s*|Scadenza presentazione\s+)"
@@ -1481,6 +1484,18 @@ def una(url, cart, cig="", titolo=""):
             print(f"[cloud] browser: {len(fb)} file", file=sys.stderr)
         except Exception as e:
             print(f"[cloud] browser errore {e!r}"[:200], file=sys.stderr)
+    try:
+        scad_p = scadenza_portale(url) if url.startswith("http") else None
+    except Exception:
+        scad_p = None
+    # REGOLA: le rettifiche e le comunicazioni pubblicate sulla PAGINA della gara (non come file) sono documenti di gara:
+    # sopralluogo diventato obbligatorio, scadenze spostate, chiarimenti. Il testo della pagina si salva e si legge.
+    pag = PAGINA_TESTO[0] or ""
+    if len(pag) > 500 and re.search(r"rettific|comunicazion|chiariment|avvis|scadenz|proroga|sopralluog", pag, re.I) \
+            and (files or os.path.exists(f"{cart}/testi.json.gz")):
+        from datetime import date as _d
+        files.append(("PAGINA DELLA GARA SUL PORTALE.txt",
+                      f"Pagina della gara sul portale {url} (letta il {_d.today():%d/%m/%Y})\n\n{pag}".encode("utf-8")))
     nf = 0
     if files:
         docs = salva_gara(files, cart)
@@ -1494,10 +1509,6 @@ def una(url, cart, cig="", titolo=""):
     elencati = len(lettori.ELENCATI)
     scaricati_pagina += sum(1 for c in cloud_pagina if cloud_diretto(c) in presi_url)   # cartelle cloud della pagina
     mancanti = max(0, elencati - scaricati_pagina)
-    try:
-        scad_p = scadenza_portale(url) if url.startswith("http") else None
-    except Exception:
-        scad_p = None
     print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
                       "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:300]}))
 
