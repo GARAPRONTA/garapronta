@@ -269,7 +269,9 @@ def per_iscritto(avvisi, u):
     soa = set(u["soa"])
     altro = "ALTRA" in soa or not soa
     regs = set(regioni_di(u))
-    vicine = {v for r in regs for v in CONFINANTI.get(r, [])} - regs
+    # SOLO le regioni scelte dall'abbonato (Pierfranco, 3/12/2026: "solo Lazio e Abruzzo").
+    # Le regioni confinanti entrano solo se l'abbonato lo chiede esplicitamente nel profilo ("vicine": true).
+    vicine = ({v for r in regs for v in CONFINANTI.get(r, [])} - regs) if u.get("vicine") else set()
 
     def zona(it):
         if tutta:
