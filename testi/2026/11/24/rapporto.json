@@ -152,6 +152,20 @@
   "file": 9
  },
  {
+  "cig": "BDED1B1C9D",
+  "url": "https://start.toscana.it/tendering/tenders/047667-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/api-start",
+  "file": 10,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BDE4D1D473",
   "url": "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_lombardia/_azienda_lombardia_per_l__edilizia_residenziale_di_brescia_cremona_mantova/110_ban_gar_con/020_att_amm_agg_pro/2026/Documenti_1795082386531/",
   "piattaforma": "Traspare",
@@ -304,90 +318,6 @@
   "file": 0
  },
  {
-  "cig": "BDEE968E8F",
-  "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00494",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDEC190D41",
-  "url": "https://uc.casentino.toscana.it/trasparenza",
-  "piattaforma": "Traspare",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDECF2E9FF",
-  "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G12005",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "sito non raggiungibile ora (riprovo)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDECEB0207",
-  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
-  "piattaforma": "acquisti.stradeanas.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDEF6E4F3D",
-  "url": "https://procurement-gruppoacea.app.jaggaer.com/esop/guest/go/opportunity/detail?opportunityId=20436",
-  "piattaforma": "procurement-gruppoacea.app.jaggaer.com",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDEC8F89E3",
-  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
-  "piattaforma": "acquisti.stradeanas.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
   "cig": "BDEC4F38BB",
   "url": "https://appalti-bonificachiana.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00748",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -402,18 +332,116 @@
   "non_letti": []
  },
  {
+  "cig": "BDEE968E8F",
+  "url": "https://comunesantantonioabate-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00494",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "scadenza_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDEC190D41",
+  "url": "https://uc.casentino.toscana.it/trasparenza",
+  "piattaforma": "Traspare",
+  "scadenza_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDECF2E9FF",
+  "url": "https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G12005",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "scadenza_portale": null,
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDECEB0207",
+  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
+  "piattaforma": "acquisti.stradeanas.it",
+  "scadenza_portale": null,
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDEF6E4F3D",
+  "url": "https://procurement-gruppoacea.app.jaggaer.com/esop/guest/go/opportunity/detail?opportunityId=20436",
+  "piattaforma": "procurement-gruppoacea.app.jaggaer.com",
+  "scadenza_portale": null,
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDEC8F89E3",
+  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
+  "piattaforma": "acquisti.stradeanas.it",
+  "scadenza_portale": null,
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
   "cig": "BDED97A94B",
   "url": "https://provincia-rieti.acquistitelematici.it/tender-esiti/dettaglio/2700",
   "piattaforma": "provincia-rieti.acquistitelematici.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 404)",
   "metodo": "diretto",
   "file": 0,
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
-  "non_letti": []
+  "non_letti": [],
+  "stato_portale": null
+ },
+ {
+  "cig": "BDEF8C18E1",
+  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
+  "piattaforma": "acquisti.stradeanas.it",
+  "scadenza_portale": null,
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "stato_portale": null
  },
  {
   "cig": "BDEB9D9F6E",
@@ -430,39 +458,10 @@
   "non_letti": []
  },
  {
-  "cig": "BDED1B1C9D",
-  "url": "https://start.toscana.it/tendering/tenders/047667-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "bloccata (START non raggiungibile: URLError)",
-  "metodo": "api-start",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDEF8C18E1",
-  "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
-  "piattaforma": "acquisti.stradeanas.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
   "cig": "BDECEB12DA",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -470,14 +469,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDECEB0207"
+  "lotto_di": "BDECEB0207",
+  "stato_portale": null
  },
  {
   "cig": "BDECEB23AD",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -485,14 +484,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDECEB0207"
+  "lotto_di": "BDECEB0207",
+  "stato_portale": null
  },
  {
   "cig": "BDECEB3480",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26304",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -500,14 +499,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDECEB0207"
+  "lotto_di": "BDECEB0207",
+  "stato_portale": null
  },
  {
   "cig": "BDEC8F9AB6",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -515,14 +514,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDEC8F89E3"
+  "lotto_di": "BDEC8F89E3",
+  "stato_portale": null
  },
  {
   "cig": "BDEC8FAB89",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -530,14 +529,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDEC8F89E3"
+  "lotto_di": "BDEC8F89E3",
+  "stato_portale": null
  },
  {
   "cig": "BDEC8FBC5C",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26306",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -545,14 +544,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDEC8F89E3"
+  "lotto_di": "BDEC8F89E3",
+  "stato_portale": null
  },
  {
   "cig": "BDEF8C29B4",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -560,14 +559,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDEF8C18E1"
+  "lotto_di": "BDEF8C18E1",
+  "stato_portale": null
  },
  {
   "cig": "BDEF8C3A87",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -575,14 +574,14 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDEF8C18E1"
+  "lotto_di": "BDEF8C18E1",
+  "stato_portale": null
  },
  {
   "cig": "BDEF8C4B5A",
   "url": "https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=26305",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
-  "stato_portale": null,
   "esito": "bloccata (HTTP 500)",
   "metodo": "diretto",
   "file": 0,
@@ -590,6 +589,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
-  "lotto_di": "BDEF8C18E1"
+  "lotto_di": "BDEF8C18E1",
+  "stato_portale": null
  }
 ]

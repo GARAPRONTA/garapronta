@@ -88,6 +88,20 @@
   "file": 4
  },
  {
+  "cig": "BDF5AAC6D3",
+  "url": "https://start.toscana.it/tendering/tenders/049221-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "server-IT/api-start",
+  "file": 15,
+  "elencati": 0,
+  "scaricati": 22,
+  "mancanti": 0,
+  "non_letti": []
+ },
+ {
   "cig": "BDF99CE023",
   "url": "https://start.toscana.it/tendering/tenders/048578-2026/view/detail/1",
   "piattaforma": "start.toscana.it",
@@ -172,6 +186,20 @@
   "stato_portale": "Conclusa - Annullata/revocata dopo l'avvio della procedura di selezione"
  },
  {
+  "cig": "BDF223E59C",
+  "url": "https://appalti.ater.umbria.it/PortaleAppalti/it/procedure/codice/G01927",
+  "piattaforma": "Maggioli PortaleAppalti",
+  "esito": "ok",
+  "metodo": "diretto+pagina",
+  "file": 20,
+  "elencati": 19,
+  "scaricati": 19,
+  "mancanti": 0,
+  "scadenza_portale": "2027-01-13T12:00:00+01:00",
+  "non_letti": [],
+  "stato_portale": "In corso"
+ },
+ {
   "cig": "BDF68F50AF",
   "url": "https://www.ats-brianza.it",
   "piattaforma": "www.ats-brianza.it",
@@ -214,6 +242,36 @@
   "non_letti": []
  },
  {
+  "cig": "BDF018FCEF",
+  "url": "http://eprocurement.gruppofs.it",
+  "piattaforma": "eprocurement.gruppofs.it",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "lotto_di": "BDF018EC1C",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "non_letti": []
+ },
+ {
+  "cig": "BDF0190DC2",
+  "url": "http://eprocurement.gruppofs.it",
+  "piattaforma": "eprocurement.gruppofs.it",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "lotto_di": "BDF018EC1C",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "non_letti": []
+ },
+ {
   "cig": "BDFA9C5CD2",
   "url": "https://provinciadilatina.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01368",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -232,71 +290,13 @@
   "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125902",
   "piattaforma": "piattaforma.asmecomm.it",
   "scadenza_portale": "2026-12-21T09:00:00+01:00",
-  "stato_portale": null,
   "esito": "ok",
   "metodo": "diretto",
   "file": 13,
   "elencati": 14,
   "scaricati": 13,
   "mancanti": 1,
-  "non_letti": []
- },
- {
-  "cig": "BDF5AAC6D3",
-  "url": "https://start.toscana.it/tendering/tenders/049221-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "bloccata (START non raggiungibile: URLError)",
-  "metodo": "api-start",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDF223E59C",
-  "url": "https://appalti.ater.umbria.it/PortaleAppalti/it/procedure/codice/G01927",
-  "piattaforma": "Maggioli PortaleAppalti",
-  "scadenza_portale": "2027-01-13T12:00:00+01:00",
-  "stato_portale": "In corso",
-  "esito": "ok",
-  "metodo": "diretto+pagina",
-  "file": 20,
-  "elencati": 19,
-  "scaricati": 19,
-  "mancanti": 0,
-  "non_letti": []
- },
- {
-  "cig": "BDF018FCEF",
-  "url": "http://eprocurement.gruppofs.it",
-  "piattaforma": "eprocurement.gruppofs.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "scadenza_portale": null,
-  "stato_portale": null,
   "non_letti": [],
-  "lotto_di": "BDF018EC1C"
- },
- {
-  "cig": "BDF0190DC2",
-  "url": "http://eprocurement.gruppofs.it",
-  "piattaforma": "eprocurement.gruppofs.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "non_letti": [],
-  "lotto_di": "BDF018EC1C"
+  "stato_portale": null
  }
 ]
