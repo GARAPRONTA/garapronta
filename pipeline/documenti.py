@@ -22,7 +22,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 MAX_FILE = 250 * 1024 * 1024   # singolo documento (relazioni di calcolo anche da 110 MB: si leggono)
 MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
 MAX_FILES = 2000    # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
-MAX_TESTO = 20_000_000          # caratteri salvati per gara
+MAX_TESTO = 150_000_000         # caratteri salvati per gara (Cortona: 54 milioni, 111 file di progetto)
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
 
 PIATTAFORME = [  # (nome, test sul dominio/percorso, pattern dei link ai file)
