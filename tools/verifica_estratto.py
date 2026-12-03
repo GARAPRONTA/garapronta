@@ -6,7 +6,7 @@ cig, f = sys.argv[1], sys.argv[2]
 orig = ""
 for p in glob.glob(f"testi/2026/*/*/{cig}/*.json.gz"):
     orig += "\n".join(d.get("testo") or "" for d in json.load(gzip.open(p)))
-norm = lambda s: re.sub(r"\s+", " ", s).strip().lower()
+norm = lambda s: re.sub(r"\s+", " ", re.sub(r"[‘’´`]", "'", re.sub(r"[“”«»]", '"', s))).strip().lower().replace(" -", "-").replace("- ", "-")
 O = norm(orig)
 E = json.load(open(f))
 ok = ko = 0
