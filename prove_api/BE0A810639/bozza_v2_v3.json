@@ -1,0 +1,459 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 575.344,43 oltre IVA (valore stimato), di cui € 558.084,10 per lavori a base di gara e € 17.260,33 per sicurezza. Progetto complessivo € 841.714,29 IVA inclusa, con somme a disposizione.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "è pari a € 575.344,43."},
+      {"doc": "BANDO ALBO.pdf", "testo": "Valore stimato: € 575.344,43 oltre Iva di cui € 558.084,10 per lavori posti a base di gara e € 17.260,43 per costi della sicurezza non soggetti a ribasso."}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 558.084,10 a base di gara, soggetti a ribasso unico percentuale, al netto dei costi della sicurezza. Il ribasso va espresso con massimo cinque cifre decimali.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "di cui € 558.084,10 per lavori posti a base di gara"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "Verranno prese in considerazione fino a cinque cifre decimali dopo la virgola."}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 167.425,23 stimati dalla stazione appaltante. Il disciplinare ammette il ribasso solo con dimostrazione di efficiente organizzazione; lo schema di contratto la indica come non soggetta a ribasso (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "la Stazione Appaltante ha stimato pari ad € 167.425,23 calcolati sulla base degli elementi indicati"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "I costi della manodopera sono ribassabili se l’operatore economico dimostra che il ribasso deriva da una più efficiente organizzazione aziendale."}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 17.260,33 (disciplinare e determina) oppure € 17.260,43 (bando), non soggetti a ribasso. Importo da verificare (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "€ 17.260,33 per costi della sicurezza non soggetti a ribasso"},
+      {"doc": "BANDO ALBO.pdf", "testo": "€ 17.260,43 per costi della sicurezza non soggetti a ribasso."}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura: si liquidano le prestazioni richieste ed effettivamente rese, con prezzo per unità di misura. Lavori stimati sull'elenco prezzi con ribasso. Nessun importo a corpo.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "il corrispettivo è da intendersi a misura, in quanto saranno liquidate le prestazioni richieste ed effettivamente rese."},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "b) Per lavori a MISURA Euro 558.084,10"}
+    ]
+  },
+  "durata": {
+    "valore": "Tre anni (1095 giorni) dalla stipula, o fino a esaurimento risorse se anteriore. Proroga possibile, durata massima 36 mesi salvo casi eccezionali motivati. Termine di ultimazione dei singoli contratti da compilare.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "L'accordo quadro ha una durata di tre anni (millenovantacinque giorni) decorrenti dalla data di stipula del contratto"},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "In ogni caso l'accordo quadro non avrà durata superiore 36 mesi, salvo casi eccezionali debitamente motivati"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Accordo quadro con unico operatore (lotto unico), attuato con contratti applicativi come ordini di appalto specifico. Importo non impegnativo, nessun minimo garantito; recesso con 2 mesi di preavviso fatto salvo il minimo.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "I contratti applicativi, avranno la forma di ordine di appalto specifico"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "non è impegnativa in ordine all’affidamento a quest’ultimo dei singoli lavori per un quantitativo minimo predefinito."}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "Categoria prevalente OG8, classifica III (o superiore), qualificazione obbligatoria, 100% dell'importo. Avvalimento ammesso con contratto e certificazione SOA o ANAC.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "Attestazione di qualificazione nella categoria prevalente OG8 classifica III in corso di validità"},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "L’impresa deve essere in possesso di qualificazione nella categoria OG 8 Classe III (o superiore)."}
+    ]
+  },
+  "subappalto": {
+    "valore": "Subappaltabile fino al 49,9% della OG8; affidatario esegue direttamente il 50,1%. Quota minima del 20% a PMI. Indicazione in offerta obbligatoria, pena divieto. Subappalto a cascata vietato, autorizzazione SA sempre necessaria.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "nella misura del 49,9%"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa sul miglior rapporto qualità/prezzo (art. 108 D.Lgs. 36/2023), con inversione procedimentale: prima offerta tecnica, poi economica, poi verifica amministrativa del primo.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo, ai sensi dell’art."},
+      {"doc": "DISCIPLINARE.pdf", "testo": "Poiché la Stazione Appaltante farà ricorso all’inversione procedimentale di cui all’art. 107 comma 3 del Codice"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Offerta tecnica 80 punti, economica 20 punti. Soglia di sbarramento tecnica 48 punti, prima della riparametrazione. Formula con interpolazione lineare; riparametrazione se nessuno raggiunge il massimo.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "OFFERTA TECNICA 80 OFFERTA ECONOMICA 20 TOTALE 100"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "soglia minima di sbarramento pari a 48 punti, così come indicato nell’allegato denominato “criteri di aggiudicazione dell’appalto”"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Verifica di anomalia (la fonte indica il ribasso più alto oppure il primo in graduatoria: vedi contraddizioni). Esclusione per offerte in aumento, condizionate o indeterminate. Termine giustificazioni non superiore a 15 giorni.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "la valutazione della congruità sarà effettuata sulle offerte la cui percentuale di ribasso offerta sia la più alta rispetto a tutti i partecipanti ammessi."},
+      {"doc": "DISCIPLINARE.pdf", "testo": "Si precisa che non sono ammesse offerte in aumento, condizionate, anche indirettamente, o con riserva e quelle espresse in modo indeterminato."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Non obbligatorio. Il modulo domanda chiede di barrare se il sopralluogo è avvenuto; scelta da compilare. Dichiarazione di verifica disponibilità manodopera e attrezzature richiesta.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "Il sopralluogo nelle aree oggetto dell’esecuzione dei lavori non è obbligatorio"},
+      {"doc": "MODULO dichiarazioni integrative del concorrente.pdf", "testo": "di essersi recati sul luogo di esecuzione dei lavori"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "07/01/2026 ore 13:00 secondo bando e disciplinare, a pena di irricevibilità. La determina indica invece 30 giorni dalla pubblicazione (vedi contraddizioni). Offerta vincolante 180 giorni.",
+    "citazioni": [
+      {"doc": "BANDO ALBO.pdf", "testo": "IV.2.2) Termine per il ricevimento delle offerte: 07/01/2026 ore 13,00."},
+      {"doc": "DISCIPLINARE.pdf", "testo": "L’offerta deve pervenire entro e non oltre le ore 13:00 del giorno 07/01/2026 a pena di irricevibilità."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Quesiti almeno sei giorni prima della scadenza offerte; risposte almeno quattro giorni prima.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "da inoltrare almeno sei giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 1% pari a € 5.753,44, validità 180 giorni, nativa digitale firmata digitalmente. Garanzia definitiva 5% (con sostituzione con ritenuta 10% possibile). Polizza CAR e RC terzi (massimale 500.000 euro).",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "di importo pari ad € 5.753,44"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "la garanzia deve essere nativa digitale pertanto la stessa deve essere emessa e firmata digitalmente dal fideiussore e dal contraente"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% entro 15 giorni dall'inizio, con garanzia fideiussoria maggiorata del tasso legale. Acconti ogni 50.000 euro di credito, pagamento entro 30 giorni dal SAL; ritenuta 0,50%; saldo entro 30 giorni dal collaudo.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "l’importo dell’anticipazione del prezzo pari al 20% da corrispondere all’appaltatore entro 15 giorni"},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "sono effettuati nel termine di 30 giorni decorrenti dall’adozione di ogni SAL"}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera per ritardo 0,6‰ dell'importo netto contrattuale, tetto 10% del valore netto. Premio di accelerazione 0,6‰ per giorno di anticipo. Penale 1‰ per violazioni gravi nei contratti attuativi (massimo 10%). Fonti con range diversi (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "viene applicata una penale giornaliera di 0,6‰ dell'importo netto contrattuale."},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "fino a un massimo del 10% dell’importo del contratto attuativo"}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 77,00 per il concorrente (disciplinare), mancato pagamento non sanabile. Bollo domanda € 16,00 (F24 o marca). La determina indica un contributo a carico della S.A. di € 410,00 e bollo contrattuale di € 120,00 a carico dell'appaltatore.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "per un importo pari a € 77,00"},
+      {"doc": "DISCIPLINARE.pdf", "testo": "di avere assolto l'imposta di bollo sulla domanda di partecipazione di importo pari ad € 16,00"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Requisiti di ordine generale e SOA in corso di validità, mantenuti per tutta la durata. Iscrizione alla piattaforma obbligatoria. Dichiarazioni su IA, L. 68/1999, patto di integrità (esclusione se non accettato), patente a crediti solo per SOA I o II.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "Tale requisito è richiesto solo agli operatori economici in possesso dell’attestazione di qualificazione SOA con classifica I o II."},
+      {"doc": "DISCIPLINARE.pdf", "testo": "L’utilizzo della piattaforma telematica da parte degli operatori interessati a partecipare è subordinato alla registrazione degli stessi ai fini di accedere all’Area Riservata."}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo tramite piattaforma telematica (Appalti&Contratti, vedi contraddizioni), in forma singola o associata. Tre buste A, B, C. Busta B con relazione tecnica max 8 pagine A4 Times New Roman 12. Busta C con computo metrico dei prezzi delle migliorie.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "devono essere presentate esclusivamente attraverso la Piattaforma telematica denominata Appalti&Contratti e-Procurement"},
+      {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "dovrà essere composta da un numero massimo di 8 (otto) pagine di formato A4."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Accordo quadro per la manutenzione ordinaria e straordinaria del reticolo idrografico minore, fossi Grande e Mazzocco, nel Comune di Pescara (CUP J28H25000390007). Categoria prevalente OG8, procedura aperta.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "relativo all’esecuzione dei lavori di manutenzione dei fossi."},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "Il presente Capitolato Speciale d’Appalto disciplina l’Accordo Quadro per i “Lavori di manutenzione del reticolo idrografico minore – Fossi Grande e Mazzocco”."}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Quantità non predeterminabili in accordo quadro, precisate con ogni ordine. Tipologie: sfalcio, alberature fino a 5 cm, rimozione sedimenti, espurgo, ricavatura alveo, muretti in mattoni (25 cm, max 50 cm), pendenze fondo 1-2‰, pareti max 45°.",
+    "citazioni": [
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "Muretti di sponda: mattoni pieni cementati, spessore circa 25 cm, altezza massima 50 cm;"},
+      {"doc": "PROGETTO+DI+FATTIBILITA'/17_Prime indicazioni per piano di sicurezza_signed.pdf", "testo": "quantità e ubicazione precisa delle lavorazioni non sono tutte predeterminabili in sede di Accordo Quadro"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Smaltimento sedimenti in discarica o impianto autorizzato, con campionamento e analisi obbligatori. Cartelli di cantiere minimi 1,00 x 2,00 m. Tasse e oneri per concessioni comunali a carico impresa. Determina a contrarre n. 2091 del 05/10/2026.",
+    "citazioni": [
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "Trasporto e smaltimento/recupero dei materiali a discarica o impianto autorizzato;"},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "il pagamento delle tasse e di altri oneri per concessioni comunali (titoli abilitativi per la costruzione,"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Lavori in alveo con rischio piene improvvise: interruzione immediata su ordine di DL o RUP. Divieto di cingolati in alveo ove si possa operare dalla sommità spondale. Divieto di diserbanti chimici. Interferenze con sottoservizi non cartografati; linea aerea A.T. nel Fosso Grande; gabbionate esistenti.",
+    "citazioni": [
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "interruzione immediata dei lavori in alveo in caso di previsione o insorgenza di piena, su ordine della D.L. o del RUP"},
+      {"doc": "17_Prime indicazioni per piano di sicurezza_signed.pdf", "testo": "interferenza con linee aeree, condutture sotterranee, scarichi e sottoservizi non sempre cartografati"}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Pescara, Settore Gare e Contratti (Piazza Italia n.1). RUP Geom. Daniele Forese. Dirigente Settore Lavori Pubblici Ing. Giuliano Rossi (punto ordinante). Ente competente del reticolo indicato anche come Provincia (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "Il Responsabile Unico del Progetto, ai sensi dell’art. 15 del Codice, è il Geom. Daniele Forese."},
+      {"doc": "BANDO ALBO.pdf", "testo": "Comune di Pescara - Settore Gare e Contratti - Servizio Procedure Ordinarie di Gara - Piazza Italia, n.1"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Competenza esclusiva del Tribunale Amministrativo di Pescara (TAR Abruzzo, sezione di Pescara); ricorsi entro 30 giorni. Il contratto attuativo richiama il Foro di Pescara.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente esclusivamente il Tribunale Amministrativo di Pescara."},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "devoluta alla competenza esclusiva dell'Autorità Giudiziaria del Foro di Pescara."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Varianti vietate. Revisione prezzi oltre 3% con compensazione 90%. Modifica contratti attuativi fino a 1/5. CCNL Edili Industria e Cooperative F012, CAM edilizia (DM 24/11/2025) e DNSH. Intervento urgente entro 24 ore, ordinario entro 5 giorni lavorativi. Patto di integrità da firmare pena esclusione. Avvalimento limitato. Accesso agli atti via piattaforma.",
+    "citazioni": [
+      {"doc": "DISCIPLINARE.pdf", "testo": "non potranno presentare offerte che siano in variante rispetto al progetto posto a base di gara"},
+      {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "L’impresa dovrà intervenire entro 24 ore dalla notifica (anche in orario notturno/festivo se necessario)."}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo massimo dell'accordo quadro",
+      "dettaglio": "Il bando indica € 575.344,43; la relazione tecnica indica € 575 344,46 nel quadro economico, con formattazione diversa.",
+      "citazioni": [
+        {"doc": "BANDO ALBO.pdf", "testo": "Valore stimato: € 575.344,43 oltre Iva"},
+        {"doc": "PROGETTO+DI+FATTIBILITA'/01_Relazione Tecnica-signed.pdf", "testo": "IVI COMPRESI I € 575 344,46 COSTI DELLA SICUREZZA"}
+      ]
+    },
+    {
+      "titolo": "Importo costi della sicurezza",
+      "dettaglio": "Disciplinare e capitolato indicano € 17.260,33; il bando indica € 17.260,43.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "€ 17.260,33 per costi della sicurezza non soggetti a ribasso"},
+        {"doc": "BANDO ALBO.pdf", "testo": "€ 17.260,43 per costi della sicurezza non soggetti a ribasso."}
+      ]
+    },
+    {
+      "titolo": "Totale lavori e importo qualificazione SOA",
+      "dettaglio": "Il quadro economico indica Totale dei Lavori € 575.344,43; la tabella qualificazione indica € 575.344,33.",
+      "citazioni": [
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "Totale dei Lavori Euro 575.344,43"},
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "SISTEMAZIONE OG 8 III si 575.344,33 100%"}
+      ]
+    },
+    {
+      "titolo": "Importo lavori in copertina e nel quadro economico",
+      "dettaglio": "In copertina importo lavori € 558.084,10; nel quadro economico 'Totale dei Lavori' € 575.344,43.",
+      "citazioni": [
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "Importo dei lavori € 558.084,10"},
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "Totale dei Lavori Euro 575.344,43"}
+      ]
+    },
+    {
+      "titolo": "Data della prima seduta pubblica",
+      "dettaglio": "Il bando indica 11/01/2026; il disciplinare indica 11/07/2026.",
+      "citazioni": [
+        {"doc": "BANDO ALBO.pdf", "testo": "11/01/2026 ore 10,00 - luogo: sede comunale"},
+        {"doc": "DISCIPLINARE.pdf", "testo": "La prima sessione ha luogo il giorno 11/07/2026 alle ore 10:00."}
+      ]
+    },
+    {
+      "titolo": "Ente titolare del reticolo idrografico",
+      "dettaglio": "La relazione e il capitolato indicano la Provincia di Pescara come competente; il bando e l'elenco prezzi indicano il Comune di Pescara.",
+      "citazioni": [
+        {"doc": "PROGETTO+DI+FATTIBILITA'/01_Relazione Tecnica-signed.pdf", "testo": "reticolo idrografico minore di competenza della Provincia di Pescara"},
+        {"doc": "BANDO ALBO.pdf", "testo": "Comune di Pescara - Settore Gare e Contratti"}
+      ]
+    },
+    {
+      "titolo": "Termine di ricezione delle offerte",
+      "dettaglio": "Bando e disciplinare indicano 07/01/2026 ore 13:00; la determina indica 30 giorni dalla pubblicazione del bando.",
+      "citazioni": [
+        {"doc": "BANDO ALBO.pdf", "testo": "IV.2.2) Termine per il ricevimento delle offerte: 07/01/2026 ore 13,00."},
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "il termine di ricezione delle offerte è fissato in 30 giorni dalla pubblicazione del bando di gara;"}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC a carico del concorrente o della stazione appaltante",
+      "dettaglio": "Il disciplinare indica € 77,00 per il concorrente; la determina indica € 410,00 a carico della S.A.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "per un importo pari a € 77,00"},
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "il contributo a carico della S.A. per la presente procedura è pari a 410,00 euro"}
+      ]
+    },
+    {
+      "titolo": "Imposta di bollo sulla domanda",
+      "dettaglio": "Il disciplinare richiede bollo di € 16,00; il modulo dichiarazioni riporta l'intestazione ESENTE BOLLO.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "di avere assolto l'imposta di bollo sulla domanda di partecipazione di importo pari ad € 16,00"},
+        {"doc": "MODULO dichiarazioni integrative del concorrente.pdf", "testo": "ESENTE BOLLO"}
+      ]
+    },
+    {
+      "titolo": "Ribassabilità dei costi della manodopera",
+      "dettaglio": "Il disciplinare ammette il ribasso della manodopera solo con dimostrazione di efficienza; lo schema di contratto la indica come non soggetta a ribasso.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "I costi della manodopera sono ribassabili se l’operatore economico dimostra che il ribasso deriva da una più efficiente organizzazione aziendale."},
+        {"doc": "18_Schema di contratto_signed.pdf", "testo": "€ ______________ per costi della manodopera, non soggetti a ribasso ai sensi dell'art. 41, commi 13 e 14"}
+      ]
+    },
+    {
+      "titolo": "Penale giornaliera per ritardo",
+      "dettaglio": "Una fonte indica una penale tra 0,5 e 1,5 per mille con tetto 10%; il capitolato indica 0,6 per mille.",
+      "citazioni": [
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "viene applicata una penale giornaliera di 0,6‰ dell'importo netto contrattuale."},
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "non può superare il 10% del valore netto contrattuale, salvo il maggior danno."}
+      ]
+    },
+    {
+      "titolo": "Oggetto della verifica di anomalia",
+      "dettaglio": "Il disciplinare verifica l'offerta con ribasso più alto; la determina verifica il primo classificato dopo la verifica amministrativa.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "la valutazione della congruità sarà effettuata sulle offerte la cui percentuale di ribasso offerta sia la più alta rispetto a tutti i partecipanti ammessi."},
+        {"doc": "det_02636_01-12-2026.pdf", "testo": "La verifica dell’anomalia verrà effettuata sul concorrente primo classificato al termine delle operazioni di verifica della documentazione amministrativa."}
+      ]
+    },
+    {
+      "titolo": "Codice CUP della procedura",
+      "dettaglio": "Il CUP J28H25000390007 nel disciplinare e nelle determine; il CUP J28H2500039007 (un carattere in meno) nelle tavole rilievi.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "J28H25000390007”"},
+        {"doc": "07_FOSSO GRANDE PLANIMETRIA DELLO STATO DI FATTO TAV 2", "testo": "CUP: J28H2500039007"}
+      ]
+    },
+    {
+      "titolo": "CAP dell'indirizzo del Comune",
+      "dettaglio": "Il CAP è 65100 in una tavola, 65121 nel modulo domanda.",
+      "citazioni": [
+        {"doc": "13_ FOSSO MAZZOCCO RILIEVO PLANOALTIMETRICO TAV.3 DI 3", "testo": "Piazza Italia,1 - 65100 PESCARA"},
+        {"doc": "MODULO domanda di partecipazione.pdf", "testo": "Piazza Italia n.1 - 65121 Pescara"}
+      ]
+    },
+    {
+      "titolo": "Ambito territoriale del punteggio di prossimità",
+      "dettaglio": "Il testo generale fa riferimento all'ambito di esecuzione del lavoro; la lettera a) alla provincia di Pescara.",
+      "citazioni": [
+        {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "con sede legale o operativa nell’ambito territoriale di esecuzione del lavoro, da almeno un anno"},
+        {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "in caso di sede legale o operativa sita nell’ambito della provincia di Pescara da almeno un anno"}
+      ]
+    },
+    {
+      "titolo": "Sub-criteri qualitativi",
+      "dettaglio": "Nell'elenco compare A1.1-2.1, che non esiste, e manca A1.1-1.2.",
+      "citazioni": [
+        {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "A1.1-1.1, A1.1-2.1, A1.2"},
+        {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "SUB CRITERIO A1.1-1.2 MIGLIORIE PER LA RIDUZIONE DEGLI IMPATTI DI CANTIERE E MIGLIORAMENTO"}
+      ]
+    },
+    {
+      "titolo": "Oggetto della relazione tecnica",
+      "dettaglio": "La relazione è indicata solo per il criterio A.1.1, ma il sub-criterio A1.2 deve essere coperto.",
+      "citazioni": [
+        {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "relativa ai criteri e sub-criteri di valutazione dell’offerta tecnica qualitativa di cui al criterio A.1.1"},
+        {"doc": "20_criteri di aggiudicazione_signed.pdf", "testo": "A1.2) MIGLIORIE DELLE CARATTERISTICHE TECNICHE E PRESTAZIONALI DEI MATERIALI"}
+      ]
+    },
+    {
+      "titolo": "Energia di classe 8 delle barriere paramassi",
+      "dettaglio": "La voce 1105 riporta MEL 5000 kJ; le voci 1106 e 1108 riportano MEL 9000 kJ per la stessa classe.",
+      "citazioni": [
+        {"doc": "03_Elenco prezzi lavorazioni fossi-signed.pdf", "testo": "Per classe di livello di energia 8 (MEL >= KJ 5000)"},
+        {"doc": "03_Elenco prezzi lavorazioni fossi-signed.pdf", "testo": "Per classe di livello di energia 8 (MEL >= KJ 9000)"}
+      ]
+    },
+    {
+      "titolo": "Energia di classe 2 delle barriere paramassi",
+      "dettaglio": "La stessa classe 2 compare con MEL 750 kJ (€ 315,72/mq) e con MEL 100 kJ (€ 261,51/mq).",
+      "citazioni": [
+        {"doc": "03_Elenco prezzi lavorazioni fossi-signed.pdf", "testo": "Per classe di livello di energia 2 (MEL >= kJ 750)"},
+        {"doc": "03_Elenco prezzi lavorazioni fossi-signed.pdf", "testo": "Per classe di livello di energia 2 (MEL >= KJ 100)"}
+      ]
+    },
+    {
+      "titolo": "Fonte di finanziamento dei € 589.200,00",
+      "dettaglio": "La determina indica la stessa somma come risorse regionali in un punto e provinciali in un altro.",
+      "citazioni": [
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "di cui € 589.200,00 finanziati con risorse regionali e €"},
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "di cui € 589.200,00 finanziati con risorse provinciali e €"}
+      ]
+    },
+    {
+      "titolo": "Annualità dei fondi comunali",
+      "dettaglio": "Le annualità di imputazione dei € 252.514,00 comunali differiscono tra due passaggi della determina.",
+      "citazioni": [
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "€ 120.000,00 per il 2025, € 60.000,00 per il 2026 e € 72.514,29 per il 2027"},
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "€ 120.000,00 per il 2026 finanziati con fondo pluriennale vincolato da avanzo corrente, € 60.000,00 per il 2027 e € 72.514,29 per il 2028"}
+      ]
+    },
+    {
+      "titolo": "Nome del progettista",
+      "dettaglio": "Il nome del Geom. Forese compare come Daniela in un punto e come Daniele in un altro.",
+      "citazioni": [
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "Geom. Daniela Forese, pertanto la data di pubblicazione"},
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "redatto dal Geom. Daniele Forese ai sensi dell’art. 41"}
+      ]
+    },
+    {
+      "titolo": "Codice di comportamento vigente",
+      "dettaglio": "La determina cita il codice approvato con DGC 768 del 02/10/2025; il codice aggiornato dice di sostituire quello del DGC 1007 del 29/12/2021.",
+      "citazioni": [
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "il “Codice di comportamento dei dipendenti” approvato con deliberazione di G.C. n. 768 del 02/10/2025"},
+        {"doc": "Codice di Comportamento aggiornato.pdf", "testo": "Il presente codice sostituisce il Codice di comportamento approvato con Deliberazione di G.C. n. 1007 del 29.12.2021"}
+      ]
+    },
+    {
+      "titolo": "Riferimento normativo del codice CCNL F012",
+      "dettaglio": "Il disciplinare cita l'art. 16 quater DL 76/20; il modulo cita art. 76/20.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "il cui codice alfanumerico unico, di cui all’art. 16 quater del Decreto Legge n. 76/20 convertito con modificazioni in Legge 11 settembre 2020, n. 120, è F012"},
+        {"doc": "MODULO dichiarazioni integrative del concorrente.pdf", "testo": "il cui codice alfanumerico unico, di cui all’art. 76/20 convertito con modificazioni in Legge 11 settembre 2020, n. 120, è F012"}
+      ]
+    },
+    {
+      "titolo": "Piattaforma di gara",
+      "dettaglio": "Il disciplinare indica la piattaforma Appalti&Contratti (Maggioli); la determina indica la piattaforma del Comune di Pescara.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "devono essere presentate esclusivamente attraverso la Piattaforma telematica denominata Appalti&Contratti e-Procurement"},
+        {"doc": "det_02091_05-10-2026.pdf", "testo": "la procedura verrà espletata mediante utilizzo della piattaforma telematica di negoziazione certificata del Comune di Pescara"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "titolo": "Requisito manodopera nell'offerta",
+      "dettaglio": "Non è chiaro se il ribasso sulla manodopera è ammesso e come va indicato il valore in euro; il modulo offerta richiede importo in euro, non percentuale.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "c) stima dei costi della manodopera, ai sensi dell’art. 108, comma 9, del Codice."},
+        {"doc": "Presentazione_Offerte_Telematiche.docx.pdf", "testo": "Dovrà inoltre essere inserito il valore dei costi della manodopera (in €, non in percentuale)."}
+      ]
+    },
+    {
+      "titolo": "Norma CAM applicabile",
+      "dettaglio": "Il disciplinare richiama i CAM per ristorazione collettiva; il capitolato e la determina richiamano i CAM edilizia (DM 24/11/2025). Verificare il riferimento corretto.",
+      "citazioni": [
+        {"doc": "DISCIPLINARE.pdf", "testo": "Criteri ambientali minimi per il servizio di ristorazione collettiva e la fornitura di derrate alimentari”"},
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "DM 24 novembre 2025 (CAM Edilizia), limitatamente a cantiere, macchine operatrici, lubrificanti"}
+      ]
+    },
+    {
+      "titolo": "Elenco prezzi sicurezza incompleto",
+      "dettaglio": "Nelle parti lette il totale dell'elenco prezzi sicurezza risulta 0,00 e molte voci non hanno prezzo. Il valore reale degli oneri di sicurezza non è verificabile da questi appunti.",
+      "citazioni": [
+        {"doc": "04_Elenco prezzi sicurezza fossi-signed.pdf", "testo": "T O T A L E euro 0,00"},
+        {"doc": "04_Elenco prezzi sicurezza fossi-signed.pdf", "testo": "SOMMANO mq 0,00 14,37 0,00"}
+      ]
+    },
+    {
+      "titolo": "Ribasso e scheda offerta nello schema di contratto",
+      "dettaglio": "Lo schema di contratto lascia in bianco il ribasso e il termine di ultimazione: vanno definiti dalla documentazione di gara aggiornata.",
+      "citazioni": [
+        {"doc": "18_Schema di contratto_signed.pdf", "testo": "il ribasso unico e incondizionato del ______ % offerto in sede di gara."},
+        {"doc": "18_Schema di contratto_signed.pdf", "testo": "entro ______ (________________) giorni naturali e consecutivi decorrenti dalla data del"}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo e dichiarazione del modulo",
+      "dettaglio": "Il modulo domanda richiede di barrare se il sopralluogo è stato effettuato; la scelta non è compilata nell'estratto.",
+      "citazioni": [
+        {"doc": "MODULO dichiarazioni integrative del concorrente.pdf", "testo": "di essersi recati sul luogo di esecuzione dei lavori"},
+        {"doc": "DISCIPLINARE.pdf", "testo": "Il sopralluogo nelle aree oggetto dell’esecuzione dei lavori non è obbligatorio"}
+      ]
+    },
+    {
+      "titolo": "Voci di prezzo incomplete o senza valore",
+      "dettaglio": "Diverse voci dell'elenco prezzi (es. voce 892 PRFV, voce 609 PP SN 8, voce 1156 preconsolidamento, voci sicurezza senza SOMMANO) risultano troncate o senza prezzo nei testi letti.",
+      "citazioni": [
+        {"doc": "03_Elenco prezzi lavorazioni fossi-signed.pdf", "testo": "Intervento di preconsolidamento per la messa in sicurezza di porzioni di muratura, roccia lesionata o masse instabili da chiodare"},
+        {"doc": "04_Elenco prezzi sicurezza fossi-signed.pdf", "testo": "Occhiali antiappannanti astine regolabili, EN 166 classe ottica 1"}
+      ]
+    },
+    {
+      "titolo": "Penali per violazioni gravi nei contratti attuativi",
+      "dettaglio": "Il capitolato prevede una penale 1‰ per violazione grave nei contratti attuativi; la base di applicazione e le modalità di contestazione vanno verificate.",
+      "citazioni": [
+        {"doc": "02_capitolato speciale d'appalto-signed.pdf", "testo": "si applica una penale specifica di 1‰ (uno per mille) dell’importo del contratto attuativo per ogni violazione grave"},
+        {"doc": "18_Schema di contratto_signed.pdf", "testo": "penali ambientali ex art. 4.8 Parte Terza del Capitolato"}
+      ]
+    }
+  ]
+}
+```

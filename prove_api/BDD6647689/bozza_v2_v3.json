@@ -1,0 +1,540 @@
+```json
+{
+  "importo_totale": {
+    "valore": "Valore della gara € 1.363.550,20 IVA esclusa (lavori a ribasso € 1.292.699,95 + oneri sicurezza € 70.850,25). Il punto 2.2 del disciplinare riporta invece € 1.051.080,91; il progetto approvato è € 2.000.000,00. Vedi contraddizioni.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "VALORE DELLA GARA € 1.363.550,20"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "L’importo complessivo dell’appalto IVA esclusa, ammonta ad € 1.051.080,91così ripartito:"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 1.292.699,95 soggetto a ribasso, al lordo della manodopera. Nel QTE iniziale dt.183 compare € 1.273.358,14 (lavori + sicurezza). Ribasso percentuale da inserire in offerta.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "IMPORTO LAVORI SOGGETTO A RIBASSO AL LORDO DELLA € 1.292.699,95"},
+      {"doc": "offerta.economica.1.docx", "testo": "SI SPECIFICA CHE IL SUDDETTO RIBASSO SARÀ APPLICATO ALL’IMPORTO POSTO A BASE DI GARA OVVERO ALL’IMPORTO COMPRENDENTE LA PARTE LAVORI E LA PARTE MANODOPERA"}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 312.849,89 (incidenza 22,944% sul totale, da cs04/cs11). Il concorrente deve indicare i propri costi della manodopera; può indicare importo diverso da quello progettuale motivando.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "DI CUI MANODOPERA € 312.849,89"},
+      {"doc": "offerta.economica.1.docx", "testo": "Resta ferma la possibilità del concorrente di indicare un importo della manodopera diverso rispetto all’importo di manodopera stabilito negli atti progettuali."}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 70.850,25 non soggetti a ribasso (riconosciuti per quantità effettivamente eseguite). Il QTE 2023 di dt.183 riporta € 53.947,01. Oneri aziendali da indicare in offerta (campo vuoto).",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "ONERI PER LA SICUREZZA NON SOGGETTI A RIBASSO € 70.850,25"},
+      {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "A2 Oneri della Sicurezza € 53 947,01"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura, contabilizzato a prezzi unitari dell'elenco prezzi al netto del ribasso. Oneri sicurezza speciali a corpo al 100%.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "L’appalto è stipulato a misura."},
+      {"doc": "cs04.pdf", "testo": "I lavori sono a misura."}
+    ]
+  },
+  "durata": {
+    "valore": "9 mesi naturali e consecutivi dalla data del verbale di consegna dei lavori (ps07/cs04, cs13, bando). Il progetto r001 riporta circa 9 mesi.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Il termine per l’ultimazione dei lavori è stabilito in nove mesi, naturali e consecutivi, decorrenti dalla data del verbale di consegna dei lavori"},
+      {"doc": "cs04.pdf", "testo": "Tutte le opere appaltate dovranno essere completamente ultimate nel termine di 9 mesi (Nove/00) dalla data del verbale di consegna dei lavori."}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "non indicato nei documenti",
+    "citazioni": []
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OS21 Opere strutturali speciali, categoria prevalente 100%, classifica III bis (obbligatoria). Non sono previste categorie scorporabili. Classifica IV citata per esecuzione diretta: contraddizione.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "OS21 Opere strutturali € 1.363.550,20, III bis Sì"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Non sono previste categorie scorporabili."}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso ai sensi art. 119 D.Lgs. 36/2023 previa autorizzazione della stazione appaltante (entro 30 gg); indicare % e lavorazioni in DGUE e domanda; in assenza di dichiarazione è vietato; lavorazioni sensibili con imprese in White List; responsabilità solidale; costi sicurezza e manodopera senza ribasso; deposito contratto 20 gg prima.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "È ammesso il subappalto secondo le disposizioni dell’art. 119 del Dlgs 36/2023"},
+      {"doc": "cs04.pdf", "testo": "L'affidamento in subappalto è subordinato al rispetto delle disposizioni di cui all'art. 119 del D. 36/2023 e deve essere sempre autorizzato dalla stazione appaltante."}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa (OEPV), miglior rapporto qualità/prezzo, art. 108 Codice; tecnica 80 punti, economica 20 punti. Il contratto schema (cs13) richiama procedura aperta art. 35 da verificare nel bando.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Offerta economicamente più vantaggiosa (OEPV), individuata sulla base del miglior"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Offerta TECNICA 80 Offerta ECONOMICA 20 TOTALE 100"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Prezzo peso 20 punti; formula Pi = Pmax × (Ri / Rmax). Metodo tecnico a coefficienti 0-1 con riparametrazione sulla migliore offerta. Somma sub-criteri tecnici da verificare (contraddizione).",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Pi = Pmax * (Ri / Rmax)"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "qualora nessuna offerta abbia ottenuto il coefficiente 1, tale coefficiente viene attribuito alla migliore offerta e le altre vengono conseguentemente riparametrate"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Verifica di congruità sulla migliore offerta se appare anormalmente bassa; il RUP esclude le offerte nel complesso inaffidabili (art. 110 D.Lgs. 36/2023).",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "la stazione appaltante sottopone a verifica di congruità la migliore offerta che, sulla base di elementi specifici, inclusi i costi della manodopera e gli oneri aziendali della sicurezza dichiarati, appaia anormalmente bassa."},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Il RUP esclude, ai sensi dell’art. 110 D.Lgs. 36/2023, le offerte che, in base all’esame degli elementi forniti con le spiegazioni risultino, nel complesso, inaffidabili."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Contraddizione: nel disciplinare il sopralluogo è obbligatorio non assistito e certificato (3.6.3); altrove è facoltativo. Se obbligatorio, attestazione di presa visione da allegare. Assenza non causa esclusione solo se sopralluogo assistito accertato d'ufficio.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "3.6.3 SOPRALLUOGO OBBLIGATORIO NON ASSISTITO E CERTIFICATO COME DI SEGUITO SPECIFICATO"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Sopralluogo presso le aree interessate dai lavori è facoltativo."}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Ore 10:00 del 17/12/2026, termine perentorio. Apertura pubblica in videoconferenza ore 10:30 del 17/12/2026.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "il termine ultimo per la presentazione dell’offerta le ORE 10:00 DEL 17/12/2026;"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "DATA APERTURA ORE 10:30 DEL 17/12/2026"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Evasione dei quesiti entro 6 giorni prima della scadenza offerte (punto 1.1 lettera a), con quesiti esclusivamente sulla piattaforma telematica. Data esatta non indicata.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "entro 6 (sei) giorni antecedenti la data di scadenza di cui al punto 1.1, lettera a);"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "devono essere presentate esclusivamente sulla Piattaforma telematica di cui al punto 1.2.1"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 2% (€ 27.271,00), riducibile all'1% o aumentabile al 4% con motivazione; garanzia definitiva 10% (aumenti per ribassi oltre 10% e 20%); cauzione emessa con data successiva alla scadenza = esclusione; polizza danni pari all'importo del contratto; RC terzi 5% (min 500.000, max 5.000.000); polizza decennale per saldo; fideiussione per anticipazione.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "la mancanza della cauzione o meglio la cauzione emessa con data successiva alla data di scadenza della gara comporterà l’esclusione dell’offerente dalla procedura."},
+      {"doc": "parte_003", "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto, e quindi pari a € 27.271,00."}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% entro 15 giorni dall'inizio prestazione (incrementabile al 30% nel capitolato CS04), subordinata a fideiussione. SAL con acconti solo sopra 100.000 euro; pagamento entro 30 giorni; ritenuta 0,50% sugli SAL (contraddizione con 10%). Saldo entro 90 gg dal collaudo provvisorio (contraddizione). Revisione prezzi: soglia 3% al 90% (contraddizione con 5% e 80%).",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "l'anticipazione del prezzo pari al 20 per cento del valore del contratto da corrispondere all'appaltatore entro quindici giorni dall'effettivo inizio della prestazione"},
+      {"doc": "cs04.pdf", "testo": "In ogni caso sull’importo netto progressivo delle prestazioni è operata una ritenuta dello 0,50%"}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera 0,60‰-1‰ dell'ammontare netto contrattuale (CS04); 1‰ nello schema contratto CS13 (contraddizione). Tetto 20% dell'importo contrattuale. Penale 10% sui pagamenti per inadempimento agli obblighi di pagamento.",
+    "citazioni": [
+      {"doc": "cs04.pdf", "testo": "La penale pecuniaria viene stabilita nella misura compresa tra lo 0,60 per mille e l’1 per mille dell’ammontare netto contrattuale, per ogni giorno di ritardo nell'ultimazione dei lavori"},
+      {"doc": "cs04.pdf", "testo": "L’importo complessivo delle penali irrogate non può superare il 20 per cento dell’importo contrattuale;"}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 165,00 per CIG BDD6647689, quietanza da allegare (mancato versamento = esclusione irrimediabile). Marca da bollo € 16,00 sulla domanda. Nel QTE compare contributo Autorità € 3.000,00 (somme a disposizione).",
+    "citazioni": [
+      {"doc": "parte_003", "testo": "contributo ANAC di euro 165,00 per il CIG BDD6647689"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "sulla quale apporre marca da bollo da 16,00"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Operatori ex art. 65 e lettere a)-e) ammessi. Requisito SOA OS21 III bis a pena di esclusione, in alternativa requisiti art. 100/28 All. II.12 (costo personale ≥15% dei lavori nel quinquennio; lavori analoghi ≥ importo contratto). Black list: autorizzazione ex art. 37 DL 78/2010. DGUE firmato da tutti i soggetti obbligati. Cause di esclusione artt. 94-98.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "I concorrenti devono possedere, a pena di esclusione, l’attestazione di qualificazione SOA nella categoria"},
+      {"doc": "01_Modello 1_Domanda di partecipazione e Dichiarazioni.doc", "testo": "costo complessivo sostenuto per il personale dipendente non inferiore al quindici per cento dell'importo dei lavori eseguiti nel quinquennio antecedente la data di pubblicazione del presente avviso."}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Procedura solo telematica sulla piattaforma Tutto Gare, buste A (amministrativa), B (tecnica), C (economica). Offerta vincolante 180 giorni. Avvalimento ammesso (contratto digitale, firmato digitalmente). RTI orizzontale ammesso; cessione contratto vietata a pena di nullità; associazione in partecipazione vietata. Termine 30 giorni dall'aggiudicazione per adempimenti.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "La procedura si svolge esclusivamente attraverso l’utilizzo della Piattaforma telematica di e-"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "L’offerta è vincolante per il concorrente per 180 (centottanta) giorni decorrenti dalla"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Ripristino della viabilità su via Lungo Liri (Pontecorvo) e stabilizzazione del versante in frana: paratia di pali Ø600 mm interasse 90 cm per 45 m, muro tirantato su due punti, riprofilatura scarpata con banche e micropalificata Ø300 mm, drenaggi, ripristino sede stradale. Secondo stralcio su intervento già realizzato.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Affidamento dei lavori di ripristino della viabilità su via Lungo Liri e stabilizzazione"},
+      {"doc": "r001.pdf", "testo": "la realizzazione di una pista di cantiere e la realizzazione di una paratia di pali di diametro 600mm ad un interasse di 90 cm per 45 m su cui ricostruire il paramento murario tirantato su due punti."}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Pali Ø600 mm (900 m in computo; 18 m per palo); micropali 700 m; tiranti 930 m; scavo in roccia 6.950 m³; fresatura 16.500 m²; rilevato 4.320 m³; geostuoie 1.575 m². Materiali di scavo: 6.950 m³ (rev. 01) vs 5.674,30 m³ (rev. 00). Tratto stradale circa 150 m o 250 m (contraddizione).",
+    "citazioni": [
+      {"doc": "cs11.pdf", "testo": "SOMMANO m³ 6´950,00 7,25 50´387,50"},
+      {"doc": "cs11.pdf", "testo": "SOMMANO m 700,00 185,02 129´514,00"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Nulla osta vincolo idrogeologico RDL 3267/1923 riacquisito (nuovo nulla osta Regione Lazio 23/10/2026; precedente decaduto 27/02/2026). Autorizzazione sismica prot. 2023-0000218083. Relazione paesaggistica D.Lgs. 42/2004 (area tutelata art. 142 c.1 lett. g). Occupazione suolo pubblico a carico impresa. Assistenza archeologica prescritta dalla Soprintendenza.",
+    "citazioni": [
+      {"doc": "0000.pdf.zip/verbale.di.validazione.progetto.esecutivo.dissesto.lungo.liri.versione.2.0.signed.pdf", "testo": "Acquisito nuovamente anche il Nulla Osta ai fini del Vincolo idrogeologico"},
+      {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "prescrizioni di competenza archeologica: assistenza in corso d’opera"}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Area a rischio frana R3 secondo PAI (esito contraddittorio nello stesso documento). Interferenze con fognature, pubblica illuminazione, reti elettriche, acqua, gas: verifica puntuale prima dell'avvio. Chiusura strada totale o parziale con accesso mezzi di soccorso. Fiume Liri sottostante. Cantiere su circa 250 m.",
+    "citazioni": [
+      {"doc": "r001.pdf", "testo": "da cui l’area risulta ricadere in area a rischio elevato R3."},
+      {"doc": "0000.pdf.zip/r001.pdf.p7m", "testo": "Prima dell’avvio delle lavorazioni dovrà essere effettuata la verifica puntuale della posizione delle reti, mediante acquisizione della documentazione disponibile presso gli enti gestori"}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Pontecorvo, Area Tecnica, Piazza IV Novembre 1, 03037 Pontecorvo (FR); RUP Geom. Giovanni Zonfrilli. Gara gestita dalla SUA Provincia di Frosinone (Piazza Gramsci 13, Frosinone). Nel piano di sicurezza compare anche Ferentino (contraddizione).",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Comune di Pontecorvo – Area Tecnica, Piazza IV Novembre 1, 03037 Pontecorvo"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "all’Albo Pretorio on–line della Provincia Di Frosinone quale S.U.A. FR e del comune di PONTECORVO"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Ricorso al TAR Lazio sezione di Latina (30 giorni perentori). Controversie contrattuali all'Autorità giudiziaria ordinaria, esclusa clausola compromissoria; accordo bonario come primo strumento. Foro nello schema contratto lasciato in bianco; CS04 indica giudice del luogo di stipula.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "ricorso al Tribunale Amministrativo Regionale (T.A.R.) del Lazio sezione di Latina"},
+      {"doc": "cs04.pdf", "testo": "È esclusa la clausola compromissoria."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Finanziamento DM 399/2025 (€ 2.000.000,00 progetto, codice ReNDiS 12IR132/MT). Tracciabilità flussi a pena di nullità. Contratto entro 30 gg. CCNL Edilizia Industria. Avvalimento: contratto scritto a pena di nullità, ausiliaria non partecipante, soccorso istruttorio. Non avvalimento per requisiti generali e per certificazioni. Offerta tecnica senza computo non estimativo = inammissibile; divieto di palese offerta economica nella tecnica. Inversione procedimentale art. 107. Clausola di non aggiudicazione entro 30 giorni. Sostituzione della ditta aggiudicataria in caso di revoca. Dichiarazione impegno a sostenere costi di adeguamento per migliorie. Antimafia prima della stipula. Penale per mancata relazione di genere: divieto 12 mesi PNRR.",
+    "citazioni": [
+      {"doc": "su.38624.2026.prot.pdf", "testo": "L’aggiudicatario deve garantire la tracciabilità dei flussi finanziari a pena di nullità del contratto"},
+      {"doc": "su.38624.2026.prot.pdf", "testo": "Il Contratto deve essere stipulato entro 30 gg"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo complessivo dell'appalto",
+      "dettaglio": "Valore gara 1.363.550,20 nel riepilogo; 1.051.080,91 IVA esclusa nel punto 2.2 del disciplinare. Nello schema contratto cs13 compare 1.363.699,95 (differenza 149,05 euro rispetto a 1.363.550,20). Il progetto approvato riporta 2.000.000,00.",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "VALORE DELLA GARA € 1.363.550,20"},
+        {"doc": "su.38624.2026.prot.pdf", "testo": "L’importo complessivo dell’appalto IVA esclusa, ammonta ad € 1.051.080,91così ripartito:"}
+      ]
+    },
+    {
+      "titolo": "Importo progetto contro importo appalto (schema contratto)",
+      "dettaglio": "2.000.000,00 € è l'importo del progetto; 1.363.699,95 € è l'importo dell'appalto nello schema. Va verificata la base d'asta.",
+      "citazioni": [
+        {"doc": "cs13.pdf", "testo": "per l'importo totale di € 2.000.000,00"},
+        {"doc": "cs13.pdf", "testo": "importo complessivo dell'appalto - compresi oneri non soggetti a ribasso (sicurezza): € 1.363.699,95"}
+      ]
+    },
+    {
+      "titolo": "Importo lavori a base di gara",
+      "dettaglio": "1.292.699,95 € nel progetto aggiornato; 1.273.358,14 € nel QTE iniziale (lavori + sicurezza) di dt.183.",
+      "citazioni": [
+        {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "TOTALE LAVORI+SICUREZZA"},
+        {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "A.1) IMPORTO DEI LAVORI A BASE DI GARA € 1 292 699,95"}
+      ]
+    },
+    {
+      "titolo": "Oneri della sicurezza",
+      "dettaglio": "70.850,25 € nel bando e nei computi; 53.947,01 € nel QTE 2023 della determina.",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "ONERI PER LA SICUREZZA NON SOGGETTI A RIBASSO € 70.850,25"},
+        {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "A2 Oneri della Sicurezza € 53 947,01"}
+      ]
+    },
+    {
+      "titolo": "Classifica SOA richiesta",
+      "dettaglio": "Il requisito è III bis obbligatorio, ma per esecuzione diretta si richiede almeno IV.",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "possono essere eseguiti direttamente dall'affidatario se in possesso di attestazione SOA in categoria OS 21 almeno classe IV"},
+        {"doc": "su.38624.2026.prot.pdf", "testo": "I concorrenti devono possedere, a pena di esclusione, l’attestazione di qualificazione SOA nella categoria OS21, classifica III bis o superiore"}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo obbligatorio o facoltativo",
+      "dettaglio": "Il disciplinare lo rende obbligatorio e certificato; altro passaggio lo dichiara facoltativo.",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "3.6.3 SOPRALLUOGO OBBLIGATORIO NON ASSISTITO E CERTIFICATO COME DI SEGUITO SPECIFICATO"},
+        {"doc": "su.38624.2026.prot.pdf", "testo": "Sopralluogo presso le aree interessate dai lavori è facoltativo."}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC",
+      "dettaglio": "165,00 € per il CIG nel disciplinare; 3.000,00 € come contributo Autorità nel QTE (somme a disposizione). Possibile voce diversa, da verificare.",
+      "citazioni": [
+        {"doc": "parte_003", "testo": "contributo ANAC di euro 165,00 per il CIG BDD6647689"},
+        {"doc": "cs03.pdf", "testo": "6) Contributo a favore dell'Autorità di Vigilanza € 3 000,00"}
+      ]
+    },
+    {
+      "titolo": "Soccorso istruttorio",
+      "dettaglio": "Termine di 5 giorni nel disciplinare; termine perentorio di 3 giorni nel modello domanda per la copia della segretezza.",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "Ai fini del soccorso istruttorio è assegnato al concorrente un termine di 5 giorni affinché siano rese, integrate o regolarizzate le dichiarazioni necessarie"},
+        {"doc": "01_Modello 1_Domanda di partecipazione e Dichiarazioni.doc", "testo": "In caso di assenza si procederà alla richiesta dell’inoltro della stessa, mediante soccorso istruttorio, assegnando il termine perentorio di 3 (tre) giorni"}
+      ]
+    },
+    {
+      "titolo": "Sub-criteri tecnici",
+      "dettaglio": "La somma dei sub-criteri (A.1 50 + A.2 15 + A.3 25) e B, C non coincide con 80 punti; da verificare.",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "max 50 punti"},
+        {"doc": "su.38624.2026.prot.pdf", "testo": "Totale offerta tecnica 80"}
+      ]
+    },
+    {
+      "titolo": "Penali di ritardo",
+      "dettaglio": "0,60‰-1‰ nel CSA; 1‰ nello schema di contratto.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "La penale pecuniaria viene stabilita nella misura compresa tra lo 0,60 per mille e l’1 per mille dell’ammontare netto contrattuale, per ogni giorno di ritardo nell'ultimazione dei lavori"},
+        {"doc": "cs13.pdf", "testo": "per ogni giorno di ritardo nell'ultimazione dei lavori sarà applicata una penale corrispondente all'1‰ (uno per mille) dell'importo contrattuale"}
+      ]
+    },
+    {
+      "titolo": "Revisione prezzi",
+      "dettaglio": "Soglia 3% con operatività al 90% nel CSA (art. 60); soglia 5% con 80% in altro capitolato.",
+      "citazioni": [
+        {"doc": "0000.pdf.zip/cs04.pdf (1).p7m", "testo": "superiore al 3 per cento dell'importo complessivo del contratto."},
+        {"doc": "cs04.pdf", "testo": "in misura pari all'80% di detta eccedenza."}
+      ]
+    },
+    {
+      "titolo": "Ritenute sui SAL",
+      "dettaglio": "Ritenuta 10% in alternativa alla garanzia definitiva; ritenuta 0,50% su ogni SAL.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "con l’applicazione di una ritenuta a valere sugli stati di avanzamento pari al 10% degli stessi"},
+        {"doc": "cs04.pdf", "testo": "In ogni caso sull’importo netto progressivo delle prestazioni è operata una ritenuta dello 0,50%"}
+      ]
+    },
+    {
+      "titolo": "Termine di pagamento rata di saldo",
+      "dettaglio": "90 giorni dal certificato di collaudo provvisorio; 30 giorni dall'esito positivo del collaudo.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "viene pagata entro 90 giorni dall'avvenuta emissione del certificato di collaudo provvisorio"},
+        {"doc": "cs04.pdf", "testo": "Il pagamento è effettuato nel termine di 30 giorni decorrenti dall'esito positivo del collaudo"}
+      ]
+    },
+    {
+      "titolo": "Termine firma conto finale",
+      "dettaglio": "Firma entro 10 giorni perentori oppure entro 30 giorni.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "Il conto finale dei lavori deve essere sottoscritto dall’appaltatore, su richiesta del R.U.P., entro il termine perentorio di 10 giorni."},
+        {"doc": "cs04.pdf", "testo": "Se l'Appaltatore non firma il conto finale nel termine indicato, non superiore a 30 giorni"}
+      ]
+    },
+    {
+      "titolo": "Redazione conto finale",
+      "dettaglio": "Entro 90 giorni dall'ultimazione oppure entro 3 mesi.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "Il conto finale dei lavori viene redatto entro 90 giorni dalla data della loro ultimazione"},
+        {"doc": "cs04.pdf", "testo": "Si stabilisce che il conto finale viene compilato entro 3 (tre) mesi dalla data dell'ultimazione dei lavori."}
+      ]
+    },
+    {
+      "titolo": "Forma della garanzia provvisoria",
+      "dettaglio": "Cauzione con bonifico oppure fideiussione, senza indicazione di alternativa.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "La garanzia provvisoria è costituita sotto forma di cauzione con bonifico"},
+        {"doc": "cs04.pdf", "testo": "La garazia provvisoria è costituita sotto forma di fideiussione ed è rilasciata da istituto di credito autorizzato"}
+      ]
+    },
+    {
+      "titolo": "Soglia antimafia",
+      "dettaglio": "Il testo riporta due formulazioni (superiore a / pari o inferiore a 150.000 euro).",
+      "citazioni": [
+        {"doc": "su.38624.2026.prot.pdf", "testo": "se il contratto da stipulare sia pari o inferiore a 150.000 euro"}
+      ]
+    },
+    {
+      "titolo": "Committente",
+      "dettaglio": "Comune di Pontecorvo nella copertina del piano di sicurezza, Comune di Ferentino nell'elenco dei soggetti.",
+      "citazioni": [
+        {"doc": "ps07.pdf", "testo": "COMMITTENTE: COMUNE DI PONTECORVO"},
+        {"doc": "ps07.pdf", "testo": "COMUNE DI FERENTINO, Piazza G. MATTEOTTI 17 - 03035 FROSINONE"}
+      ]
+    },
+    {
+      "titolo": "Lunghezza del tratto interessato",
+      "dettaglio": "Circa 250 m in un punto, circa 150 m in un altro.",
+      "citazioni": [
+        {"doc": "r001.pdf", "testo": "si snoda su circa 250 m di lunghezza"},
+        {"doc": "r001.pdf", "testo": "Il tratto interessa via Lungoliri per circa 150 metri"}
+      ]
+    },
+    {
+      "titolo": "Produzione di materiali di scavo",
+      "dettaglio": "5.674,30 mc (rev. 00) contro 6.950,00 m³ (rev. 01 e relazione P008).",
+      "citazioni": [
+        {"doc": "r001.pdf", "testo": "determina la produzione complessiva di 5674,30 mc (in banco) di materiali di scavo."},
+        {"doc": "0000.pdf.zip/r001.pdf.p7m", "testo": "La realizzazione delle opere determina una produzione complessiva di materiali di scavo stimata in 6.950,00 m³ in banco"}
+      ]
+    },
+    {
+      "titolo": "Materiale riutilizzabile in cantiere",
+      "dettaglio": "4.539,44 mc contro 6.660,00 m³.",
+      "citazioni": [
+        {"doc": "r001.pdf", "testo": "ammontano a 4.539.44 mc (in banco);"},
+        {"doc": "0000.pdf.zip/r001.pdf.p7m", "testo": "si prevede il riutilizzo interno di 6.660,00 m³ di materiale"}
+      ]
+    },
+    {
+      "titolo": "Esubero da gestire come rifiuto",
+      "dettaglio": "1.134,86 mc contro 290,00 m³.",
+      "citazioni": [
+        {"doc": "r001.pdf", "testo": "ammontano a 1.134,86 mc (in banco)"},
+        {"doc": "0000.pdf.zip/r001.pdf.p7m", "testo": "il quantitativo residuo pari a 290,00 m³ sarà gestito in conformità alla disciplina vigente"}
+      ]
+    },
+    {
+      "titolo": "Esito verifica PAI",
+      "dettaglio": "Area a rischio elevato R3 in un passaggio; intervento non ricade nell'area di rischio in un altro.",
+      "citazioni": [
+        {"doc": "r001.pdf", "testo": "da cui l’area risulta ricadere in area a rischio elevato R3."},
+        {"doc": "r001.pdf", "testo": "da cui si evince che l’intervento non ricade nell’area di rischio."}
+      ]
+    },
+    {
+      "titolo": "Data del sondaggio geognostico",
+      "dettaglio": "Marzo 2013 nel piezometro; settembre 2013 nel sondaggio a carotaggio continuo.",
+      "citazioni": [
+        {"doc": "0000.pdf.zip/open.php.pdf", "testo": "all’interno del foro del Sondaggio 1, effettuato nel Marzo 2013, attestato a -16 m dal p.c.."},
+        {"doc": "0000.pdf.zip/open.php.pdf", "testo": "Nel periodo 09/09/2013 - 11/09/2013 è stato realizzato un sondaggio a carotaggio continuo"}
+      ]
+    },
+    {
+      "titolo": "Coefficiente R3 capacità portante",
+      "dettaglio": "Testo γR=2,3; tabella 1,40 (statici) e 1,20 (sismici).",
+      "citazioni": [
+        {"doc": "ps04.pdf", "testo": "il coefficiente R3 per la verifica della capacità portante γR=2,3."},
+        {"doc": "ps04.pdf", "testo": "Capacita' Portante 1.40 1.20"}
+      ]
+    },
+    {
+      "titolo": "Quota del sito",
+      "dettaglio": "100 m s.l.m. nel PSC; 65 m s.l.m. nella relazione geologica.",
+      "citazioni": [
+        {"doc": "cs07.pdf", "testo": "L’area interessata è, indicativamente, ad una quota di circa 100 m.s.l.m"},
+        {"doc": "ps01.pdf", "testo": "ad una quota altimetrica media di 65 m s.l.m."}
+      ]
+    },
+    {
+      "titolo": "Numero di elaborati del progetto",
+      "dettaglio": "38 nel dispositivo; 40 nella premessa della determina.",
+      "citazioni": [
+        {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "composto da n° 38 elaborati di cui in premessa"},
+        {"doc": "0000.pdf.zip/dt.183.2026.approvazione.definitiva.esecutivo.signed.pdf", "testo": "Visto il progetto esecutivo, integrato con le richieste del verificatore, composto dai N° 40 elaborati progettuali"}
+      ]
+    },
+    {
+      "titolo": "Riferimento al D.Lgs. 36",
+      "dettaglio": "Data 31 marzo 2023 in un punto, 31/03/2021 in un altro.",
+      "citazioni": [
+        {"doc": "ps08.pdf", "testo": "dal nuovo D.Lgs. N° 36 del 31 Marzo 2023 e s.m.i.;"},
+        {"doc": "ps08.pdf", "testo": "I contenuti dello studio rispondono a quanto stabilito dal D.Lgs. n. 36 del 31/03/2021 e s.m.i"}
+      ]
+    },
+    {
+      "titolo": "Ubicazione dell'opera",
+      "dettaglio": "Comune di Pontecorvo nel testo, Sora in altro punto dello stesso documento.",
+      "citazioni": [
+        {"doc": "ps09.pdf", "testo": "nel comune di Pontecorvo (FR)."},
+        {"doc": "ps09.pdf", "testo": "ubicato al margine nord del centro del comune di Sora."}
+      ]
+    },
+    {
+      "titolo": "Fasi di impianto del cantiere",
+      "dettaglio": "In due fasi in un punto; in unica fase per apprestamenti e doppia fase per lavorazioni in un altro.",
+      "citazioni": [
+        {"doc": "cs05.pdf", "testo": "Il cantiere è stato impiantato in due fasi, per permettere la normale fruizione del tratto viario."},
+        {"doc": "cs05.pdf", "testo": "Il cantiere sarà impiantato in un'unica fase per quanto riguarda gli apprestamenti ma in una doppia fase per le lavorazioni"}
+      ]
+    },
+    {
+      "titolo": "Quantitativo di materiale riutilizzato (relazione)",
+      "dettaglio": "6.660,00 m³ nel testo; 6.600,00 m³ nella tabella originaria, errore dichiarato nel documento.",
+      "citazioni": [
+        {"doc": "0000.pdf.zip/p008.pdf.p7m", "testo": "Nel documento originario la tabella indicava erroneamente 6.600,00 m³ di materiale riutilizzato, in difformità rispetto al valore riportato nel testo."},
+        {"doc": "0000.pdf.zip/p008.pdf.p7m", "testo": "Nell’ambito dell’intervento è previsto il riutilizzo, all’interno del medesimo sito di produzione, di un quantitativo stimato pari a 6.660,00 m³ in banco di terre e rocce"}
+      ]
+    },
+    {
+      "titolo": "Lavorazioni micropali (sottofase)",
+      "dettaglio": "Stessa sottofase con 10 uomini/80 ore e con 6 uomini/48 ore; addetto con 50 e 80 ore massime.",
+      "citazioni": [
+        {"doc": "cs06.pdf", "testo": "Realizzazione di micropali in acciaio (sottofase) <Nessuna impresa definita> (max. presenti 10.00 uomini al giorno, per max. ore complessive 80.00)"},
+        {"doc": "cs06.pdf", "testo": "Realizzazione di micropali in acciaio (sottofase) <Nessuna impresa definita> (max. presenti 6.00 uomini al giorno, per max. ore complessive 48.00)"}
+      ]
+    },
+    {
+      "titolo": "Pressione bombola di azoto",
+      "dettaglio": "300 bar in un punto, 200 bar in un altro dello stesso documento.",
+      "citazioni": [
+        {"doc": "ps01.pdf", "testo": "Energizzatore: bombola di azoto compresso a 300 bar"},
+        {"doc": "ps01.pdf", "testo": "collegato al sistema di energizzazione rappresentato da una bombola di azoto a 200 bar."}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Base d'asta e importo di riferimento",
+      "dettaglio": "Verificare quale importo (1.363.550,20; 1.051.080,91; 1.363.699,95; 2.000.000,00) è la base d'asta e se il ribasso si applica anche alla manodopera come indicato nell'offerta economica.",
+      "citazioni": [
+        {"doc": "offerta.economica.1.docx", "testo": "SI SPECIFICA CHE IL SUDDETTO RIBASSO SARÀ APPLICATO ALL’IMPORTO POSTO A BASE DI GARA OVVERO ALL’IMPORTO COMPRENDENTE LA PARTE LAVORI E LA PARTE MANODOPERA"}
+      ]
+    },
+    {
+      "punto": "Garanzia definitiva e svincolo",
+      "dettaglio": "CSA prevede garanzia definitiva 10%; schema contratto prevede importo da compilare e svincolo fino all'80%. Importo da confermare.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "ed è pari al 10% dell'importo contrattuale."},
+        {"doc": "cs13.pdf", "testo": "nel limite massimo dell'80% dell'iniziale importo garantito. L'ammontare residuo, pari al 20% dell'iniziale importo garantito, sarà svincolato secondo la normativa vigente."}
+      ]
+    },
+    {
+      "punto": "Criterio di aggiudicazione nello schema contratto",
+      "dettaglio": "Lo schema richiama procedura aperta art. 35 con consultazione di almeno dieci operatori, diverso dal criterio OEPV del disciplinare. Verificare nel bando.",
+      "citazioni": [
+        {"doc": "cs13.pdf", "testo": "mediante la procedura aperta di cui all'articolo 35 previa consultazione, ove esistenti, di almeno dieci operatori economici"},
+        {"doc": "su.38624.2026.prot.pdf", "testo": "Offerta economicamente più vantaggiosa (OEPV), individuata sulla base del miglior"}
+      ]
+    },
+    {
+      "punto": "Foro competente",
+      "dettaglio": "Nello schema contratto il foro è in bianco; CSA indica giudice del luogo di stipula; il bando indica TAR Latina per i ricorsi.",
+      "citazioni": [
+        {"doc": "cs13.pdf", "testo": "il foro competente è …"},
+        {"doc": "cs04.pdf", "testo": "Per la definizione delle controversie è pertanto competente il giudice del luogo ove il contratto è stato stipulato."}
+      ]
+    },
+    {
+      "punto": "Manodopera nel computo",
+      "dettaglio": "Il computo riporta incidenza 22,944% sul totale e 24,201% sui lavori a misura; l'importo manodopera del QTE non è chiaro. Verificare la base di calcolo.",
+      "citazioni": [
+        {"doc": "cs11.pdf", "testo": "T O T A L E euro 1´363´550,20 312´849,89 22,944"},
+        {"doc": "cs04.pdf", "testo": "Costo presunto incidenza mano d’opera Categoria OS21 22,944%"}
+      ]
+    },
+    {
+      "punto": "Contratto con dati vuoti",
+      "dettaglio": "Nello schema mancano CIG, ribasso, domicilio, PEC, massimali assicurativi, numero del provvedimento di approvazione; da compilare in gara.",
+      "citazioni": [
+        {"doc": "cs13.pdf", "testo": "codice identificativo di gara (CIG) n. …………………….……"},
+        {"doc": "cs13.pdf", "testo": "con il ribasso del ……………..….. % sull'importo a base d'asta di"}
+      ]
+    },
+    {
+      "punto": "Anticipazione: incremento al 30%",
+      "dettaglio": "Il CSA consente di incrementare l'anticipazione al 30%: condizioni da verificare in bando.",
+      "citazioni": [
+        {"doc": "cs04.pdf", "testo": "Quest’ultima potrà essere incrementata fino al 30 %"}
+      ]
+    },
+    {
+      "punto": "Tiranti: dati incoerenti nel tabulato",
+      "dettaglio": "Il tirante n.2 riporta unità 'm' per inclinazione e pretensione; da verificare sul tabulato originale.",
+      "citazioni": [
+        {"doc": "ps02.pdf", "testo": "Inclinazione del tirante (positivo se si abbassa verso monte): 35.00 m"}
+      ]
+    },
+    {
+      "punto": "Soglie di monitoraggio",
+      "dettaglio": "Soglia di attenzione 80% nel testo e 2,8 cm in tabella (70%); soglia di allarme 20% nel testo e 5,2 cm in tabella; base dello spostamento di riferimento incoerente.",
+      "citazioni": [
+        {"doc": "pm01.pdf", "testo": "lo spostamento orizzontale si considera pari al 80% del valore di riferimento per la fase esecutiva in esame."},
+        {"doc": "pm01.pdf", "testo": "cedimento massimo residuo richiesto pari a 4.0 cm"}
+      ]
+    },
+    {
+      "punto": "Verifica di sopralluogo",
+      "dettaglio": "Il modello attestato consente sopralluogo da rappresentante legale o direttore tecnico, o soggetto delegato dipendente; per i consorzi, a cura del consorzio o del consorziato. Verificare la documentazione richiesta.",
+      "citazioni": [
+        {"doc": "07_Modello Attestato di sopralluogo autonomo.docx", "testo": "Il sopralluogo potrà essere effettuato da un rappresentante legale o da un direttore tecnico del concorrente, come risultanti da certificato CCIAA/Albo/Registro o da soggetto diverso munito di delega, purché dipendente dell’operatore economico concorrente."}
+      ]
+    }
+  ]
+}
+```
