@@ -91,16 +91,6 @@
   ],
   "computi": []
  },
- "BD8391E801": {
-  "ente": "Consorzio di Bonifica Nord Bacino del Tronto-tordino e Vomano",
-  "giorno": "2026/10/27",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (nessun file trovato)"
-  ],
-  "computi": []
- },
  "BD80210944": {
   "ente": "Azienda Sanitaria Locale Viterbo",
   "giorno": "2026/10/28",
@@ -195,6 +185,7 @@
   "certa": false,
   "problemi": [
    "documenti non scaricati (bloccata (HTTP 403))",
+   "mancano 112 documenti dei 112 elencati sulla pagina",
    "testo salvato solo in parte per: MO - Procedura OEPV - Senza Marca.pdf"
   ],
   "computi": []
@@ -216,25 +207,6 @@
    }
   ]
  },
- "BD999DE13B": {
-  "ente": "Centrale Unica di Committenza dei Comuni di Torre del Greco e Trecase",
-  "giorno": "2026/11/02",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "mancano 1 documenti dei 5 elencati sulla pagina"
-  ],
-  "computi": [
-   {
-    "file": "3.1_Computo metrico_man_strade_avanzo_2025.PDF",
-    "voci": 134,
-    "somma": 998745.04,
-    "totale_scritto": 998745.04,
-    "torna": true
-   }
-  ],
-  "valore_gara": 998745.04
- },
  "BD9C91BCAD": {
   "ente": "Comune di Itri",
   "giorno": "2026/11/03",
@@ -251,16 +223,6 @@
    }
   ],
   "valore_gara": 281910.38
- },
- "BD9C3E2D59": {
-  "ente": "Comune di Castelfranco Piandisco'",
-  "giorno": "2026/11/03",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
-  ],
-  "computi": []
  },
  "BD99A51022": {
   "ente": "Ufficio Speciale per la Ricostruzione Post Sisma 2016 per la Regione Abruzzo",
@@ -353,8 +315,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "mancano 2 documenti dei 13 elencati sulla pagina",
-   "testo salvato solo in parte per: RISPOSTE_CHIARIMENTI_AL 26-11-2026.PDF, DGUE fac simile.docx",
+   "mancano 100 documenti dei 112 elencati sulla pagina",
    "la documentazione è indicata su un link non ancora letto: https://www.dropbox.com/scl/fi/05yednf004em3imu39c4a/Progetto-esecutivo-REV-"
   ],
   "non_pubblicati": [
@@ -407,16 +368,28 @@
   "certa": false,
   "problemi": [
    "documenti non scaricati (sito non raggiungibile ora (riprovo))",
-   "testo salvato solo in parte per: ALLEGATO-protocollo di legalit_.pdf"
+   "testo salvato solo in parte per: ALLEGATO-protocollo di legalit_.pdf",
+   "computo 2 calcolo sommario dei lavori.pdf.p7m.p7m: le voci lette sommano 2.400.000,00 €, il documento scrive 2.200.000,00 €"
   ],
-  "computi": []
+  "computi": [
+   {
+    "file": "2 calcolo sommario dei lavori.pdf.p7m.p7m",
+    "voci": 354,
+    "somma": 2400000.0,
+    "totale_scritto": 2200000.0,
+    "torna": false
+   }
+  ],
+  "valore_gara": 2200000.0
  },
  "BDAB011501": {
   "ente": "Centrale Unica di Committenza Val di Cecina e Val di Fine",
   "giorno": "2026/11/06",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "mancano 23 documenti dei 29 elencati sulla pagina"
+  ],
   "computi": []
  },
  "BDA408DE70": {
@@ -521,7 +494,8 @@
   "certa": false,
   "problemi": [
    "documenti non scaricati (bloccata (START non raggiungibile: URLError))",
-   "testo salvato solo in parte per: Disciplinare di gara Tramvia_Linea 2.2_signed.pdf, 2026_11_16_Criteri_signed.pdf, FL22.PD.CDP.pdf.p7m .p7m, ALLEGATO_1.pdf.p7m"
+   "mancano 5 documenti dei 5 elencati sulla pagina",
+   "testo salvato solo in parte per: FL22.PD.CDP.pdf.p7m .p7m, ALLEGATO_1.pdf.p7m, ALLEGATO_2.pdf.p7m, ALLEGATO_3.pdf.p7m"
   ],
   "computi": []
  },
@@ -531,8 +505,10 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
    "mancano 100 documenti dei 112 elencati sulla pagina"
+  ],
+  "non_pubblicati": [
+   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
   ],
   "computi": []
  },
@@ -585,20 +561,6 @@
   "problemi": [
    "documenti non scaricati (sito non raggiungibile ora (riprovo))",
    "testo salvato solo in parte per: DIP_Gualdo_PE-signed.pdf, All_5_Criteri di valutazione_GU.pdf, All_2_MODELLO 2_Dichiarazioni del progettista indicato o associato.pdf"
-  ],
-  "computi": []
- },
- "BDC4BB0335": {
-  "ente": "Comune di Castel Volturno",
-  "giorno": "2026/11/13",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "mancano 1 documenti dei 5 elencati sulla pagina",
-   "la documentazione è indicata su un link non ancora letto: https://www.comune.castelvolturno.ce.it/sito/pagina/242024-amministrazione-trasparente"
-  ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
   ],
   "computi": []
  },
@@ -881,7 +843,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
   ],
   "computi": []
  },
@@ -889,10 +851,8 @@
   "ente": "Comune di Pietramelara",
   "giorno": "2026/11/16",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": [
    {
     "file": "R.02_COMPUTO METRICO ESTIMATIVO.pdf",
@@ -937,9 +897,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (progetto su cloud da scaricare dall'Italia)",
-   "mancano 96 documenti dei 112 elencati sulla pagina",
-   "testo salvato solo in parte per: 37. EC1 Capitolato Speciale d'Appalto e Schema Contratto - AGG. LUG. 2026.pdf, 28. E2 Elenco Prezzi - AGG. LUG 2026.pdf, 27. E1 Computo metrico estimativo - AGG. LUG. 2026.pdf, Parere DNSH.pdf"
+   "mancano 96 documenti dei 112 elencati sulla pagina"
   ],
   "computi": [
    {
@@ -982,7 +940,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
+   "documenti non scaricati (nessun file trovato)"
   ],
   "computi": []
  },
@@ -1126,10 +1084,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "la documentazione è indicata su un link non ancora letto: https://provincia.arezzo.it/novita/profilo-del-committente,"
-  ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
+   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
   ],
   "computi": []
  },
@@ -1185,23 +1140,6 @@
   ],
   "valore_gara": 484312.07
  },
- "BDDE076AC7": {
-  "ente": "Comune di Pastena",
-  "giorno": "2026/11/19",
-  "regione": "",
-  "certa": true,
-  "problemi": [],
-  "computi": [
-   {
-    "file": "tav14.pdf.p7m",
-    "voci": 37,
-    "somma": 491485.81,
-    "totale_scritto": 491485.81,
-    "torna": true
-   }
-  ],
-  "valore_gara": 511964.39
- },
  "BDE4A6239E": {
   "ente": "Comune di Settefrati",
   "giorno": "2026/11/20",
@@ -1225,7 +1163,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 500))"
+   "documenti non scaricati (nessun file trovato)"
   ],
   "computi": []
  },
@@ -1260,7 +1198,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
+   "documenti non scaricati (nessun file trovato)"
   ],
   "computi": []
  },
@@ -1400,7 +1338,6 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "mancano 40 documenti dei 49 elencati sulla pagina",
    "testo salvato solo in parte per: All_A_1_Relazione generale_Rev.2.pdf, All_A_2.1_Carta Geologica.pdf"
   ],
   "computi": [
@@ -1447,7 +1384,6 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (START non raggiungibile: URLError))",
    "testo salvato solo in parte per: E.ES.01_Relazione generale tecnico-illustrativa e inquadramento autorizzativo.pdf, E.ES.23_Capitolato Speciale d’AppaltoPE.pdf, E.ES.19_Elenco prezzi unitari e analisi dei nuovi prezzi.pdf, E.ES.18_Computo metrico estimativo.pdf"
   ],
   "computi": [
@@ -1664,20 +1600,25 @@
   "ente": "Provincia di Arezzo",
   "giorno": "2026/11/25",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (START non raggiungibile: URLError))"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "2420_E_X3_CCE01_00.pdf",
+    "voci": 720,
+    "somma": 1904301.37,
+    "totale_scritto": 1904301.37,
+    "torna": true
+   }
   ],
-  "computi": []
+  "valore_gara": 1904301.37
  },
  "BDF61DE6E4": {
   "ente": "Comune di S.antonio Abate",
   "giorno": "2026/11/25",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BDEA04A7FC": {
@@ -1803,14 +1744,18 @@
   "ente": "Cuc-ix Comunita' Montana del Lazio",
   "giorno": "2026/11/27",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "la documentazione è indicata su un link non ancora letto: http://www.comunedicastelmadama.it"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "2_4725-G-CME-signed.pdf",
+    "voci": 195,
+    "somma": 830153.85,
+    "totale_scritto": 830153.85,
+    "torna": true
+   }
   ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
-  ],
-  "computi": []
+  "valore_gara": 830153.85
  },
  "BDF80BCFD1": {
   "ente": "Comune di Sesto Fiorentino",
@@ -1826,7 +1771,8 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+   "documenti non scaricati (bloccata (HTTP 403))",
+   "mancano 112 documenti dei 112 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -1878,16 +1824,6 @@
    }
   ],
   "valore_gara": 218300.0
- },
- "BDEA5594A8": {
-  "ente": "Comune di Piobbico",
-  "giorno": "2026/11/27",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (documenti riservati agli invitati)"
-  ],
-  "computi": []
  },
  "BE03263A48": {
   "ente": "Provincia di Caserta",

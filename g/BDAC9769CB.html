@@ -80,7 +80,7 @@ function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261210T080000"}],T="Ba
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDAC9769CB.ics";a.click();}
 </script>
-<h2>Il cantiere</h2><table><tr><th>Durata dei lavori</th><td>1080 giorni · circa 2.194 € di lavori al giorno</td></tr></table>
+<h2>Il cantiere</h2><table><tr><th>Penale per ritardo</th><td>1‰ dell'importo al giorno · circa 2.370 € per ogni giorno</td></tr><tr><th>Anticipazione</th><td>20% del contratto · circa 474.000 € all'avvio dei lavori</td></tr></table>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal disciplinare e dagli altri documenti di gara: controlla sempre le date sui documenti ufficiali.</p></div>
 <div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">38,62%</div><p class="uff">Ribasso che ha vinto, a metà, nelle 60 procedure aperte più simili a questa (stesso ente, stesso tipo di lavoro e importo vicino). Metà di queste gare è stata vinta tra <b>18,47%</b> e <b>39,18%</b> · di solito 63 offerte.</p>
