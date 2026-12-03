@@ -1,48 +1,59 @@
 {
   "importo_totale": {
-    "valore": "Gli importi non coincidono tra i documenti. Il quadro economico del capitolato indica Totale (A+B) € 470.285,26, che comprende le somme a disposizione. Per i soli lavori a corpo si trovano tre valori: € 328.001,88 (CME), € 329.317,44 (analisi incidenza sicurezza) e € 343.616,00 (cronoprogramma). Vedi contraddizioni.",
+    "valore": "Importo dell'appalto € 343.616,00 oltre IVA, comprensivo di € 15.614,12 di costi della sicurezza non ribassabili. Il computo metrico dei lavori a corpo è € 328.001,88. Il totale A+B del quadro economico (con somme a disposizione) è € 470.285,26. La relazione descrittiva stima invece € 344.931,56 (vedi contraddizioni).",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Totale (A+B) € 470 285,26"},
-      {"doc": "15_CME.pdf.p7m", "testo": "C LAVORI A CORPO euro 328´001,88 100,000"},
-      {"doc": "21_INCIDENZA DELLA SICUREZZA.PDF.p7m", "testo": "Parziale LAVORI A CORPO euro 329´317,44 10´132,22 3,077"},
-      {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "SOMMANO I LAVORI € 343 616,00 1 244,00"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "ammonta ad € 343.616,00 (trecentoquarantatremilaseicentosedici/00), oltre IVA di cui:"},
+      {"doc": "Avviso avvio consultazione parch s domenico_signed.pdf", "testo": "per un valore globale stimato pari ad € 343.616,00."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "ammonta ad Euro 343.616,00 (trecentoquarantatremilaseicentosedici/00), oltre IVA."},
+      {"doc": "15_CME.pdf.p7m", "testo": "T O T A L E euro 328´001,88"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Totale (A+B) € 470 285,26"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "L'importo soggetto a ribasso non è indicato in modo esplicito. Il capitolato dice che il ribasso percentuale offerto dall'aggiudicatario si applica ai prezzi.",
+    "valore": "L'avviso indica lavori a base d'asta per € 328.001,88. Il capitolato indica come «Lavori a base d'asta» € 249.348,67, con manodopera e sicurezza fuori ribasso. Il ribasso offerto si applica ai prezzi unitari in elenco, utilizzabili solo per varianti, addizioni o detrazioni. Le due basi vanno chiarite (vedi da_chiarire).",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Il ribasso percentuale offerto dall’aggiudicatario in sede di gara si estende e si applica ai prezzi"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "LAVORI A BASE D'ASTA €. 328.001,88"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "a) Lavori a base d’asta Euro 249.348,67"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Le voci b) e c) relative sia alla incidenza della manodopera sia ai costi della sicurezza, ai sensi del Regolamento generale non sono sottoposte a ribasso d'asta."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Il ribasso percentuale offerto dall’aggiudicatario in sede di gara si estende e si applica ai prezzi unitari in elenco, utilizzabili esclusivamente per la definizione, valutazione e contabilizzazione di"}
     ]
   },
   "manodopera": {
-    "valore": "Costo della manodopera: € 78.653,21 (documento 20_COSTI MANODOPERA).",
+    "valore": "Incidenza della manodopera € 78.653,21, pari al 22,89%. Non è soggetta a ribasso. Nei subappalti va riconosciuta ai prezzi di contratto senza ribasso.",
     "citazioni": [
-      {"doc": "20_COSTI MANODOPERA.pdf.p7m", "testo": "Costo Manodopera € 78'653.21"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Incidenza della manodopera €. 78.653,21 pari al 22,89%."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "e) Incidenza manodopera Euro 78.653,21 22,89 % di d)"},
+      {"doc": "20_COSTI MANODOPERA.pdf.p7m", "testo": "Costo Manodopera € 78'653.21"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "b) l’indicazione dei costi della manodopera ai prezzi di contratto senza alcun ribasso;"}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "Gli oneri per la sicurezza hanno due valori discordanti: € 15.614,12 nel computo dei costi speciali e nel PSC, € 11.980,89 nel cronoprogramma. L'analisi di incidenza riporta inoltre € 10.132,22 (3,077%). La quota di sicurezza viene liquidata a ogni SAL previo benestare del CSE.",
+    "valore": "€ 15.614,12 di costi speciali della sicurezza, non soggetti a ribasso (4,54% secondo l'avviso). Nel cronoprogramma compare una voce «Oneri della sicurezza del cantiere» di € 11.980,89 (vedi da_chiarire).",
     "citazioni": [
-      {"doc": "17_COMPUTO COSTI SPECIALI SICUREZZA.PDF.p7m", "testo": "TOTALE euro 15´614,12 100,000"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Eseguita analiticamente ed indicato su capitolo dedicato nel Computo Metrico Estimativo: € 15.614,12"},
-      {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "Oneri della sicurezza del cantiere 11 980,89 € 114,00 4,00 456,00"},
-      {"doc": "21_INCIDENZA DELLA SICUREZZA.PDF.p7m", "testo": "T O T A L E euro 329´317,44 10´132,22 3,077"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "ad ogni stato di Avanzamento Lavori verrà corrisposta all’Impresa anche la quota relativa agli oneri per la sicurezza previo benestare rilasciato dal coordinatore per la sicurezza in fase esecutiva"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "di cui: € 15.614,12 per costi della sicurezza \"speciali\" non soggetti a ribasso d'asta."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Incidenza della sicurezza (costi speciali) Euro 15.614,12"},
+      {"doc": "17_COMPUTO COSTI SPECIALI SICUREZZA.PDF.p7m", "testo": "T O T A L E euro 15´614,12"},
+      {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "Oneri della sicurezza del cantiere 11 980,89 € 114,00 4,00 456,00"}
     ]
   },
   "corpo_misura": {
-    "valore": "Contratto a corpo; lavori a misura non previsti.",
+    "valore": "Appalto a corpo, con corrispettivo fisso e invariabile e senza lavori a misura. Il computo è però intestato «LAVORI A CORPO» e contiene voci con quantità e prezzi unitari. Il disciplinare prevede alcune misurazioni al m² o al m³, e le eccedenze non sono contabilizzate. Allestimento di cantiere e oneri del pubblico transito sono compensati a corpo.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Il contratto è stipulato a “CORPO” di seguito si riporta uno stralcio riassuntivo delle opere con i loro"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "28 – LAVORI A MISURA NON PREVISTI"},
-      {"doc": "15_CME.pdf.p7m", "testo": "C LAVORI A CORPO euro 328´001,88 100,000"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Il presente appalto è stipulato: \"A CORPO\"."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "28 – LAVORI A MISURA NON PREVISTI"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "il corrispettivo rimane fisso e invariabile; è esclusa qualsiasi richiesta di verifica delle quantità o dei prezzi"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "I conglomerati cementizi di qualunque genere, saranno contabilizzati a metro cubo, in base alle dimensioni prescritte, esclusa quindi ogni eventuale eccedenza"},
+      {"doc": "24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "Tutti gli oneri cagionati all'impresa dal pubblico transito sulla strada, durante la sua costruzione, sono compensati con la somma a corpo offerta in fase di gara."},
+      {"doc": "15_CME.pdf.p7m", "testo": "LAVORI A CORPO"}
     ]
   },
   "durata": {
-    "valore": "114 giorni naturali e consecutivi dal verbale di consegna lavori. Il PSC conferma 114 gg continuativi.",
+    "valore": "114 giorni naturali e consecutivi dal verbale di consegna lavori. La consegna avviene entro 45 giorni dalla stipula. Nello schema di contratto il termine di ultimazione è lasciato in bianco.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "I lavori oggetto del presente appalto dovranno essere ultimati entro, 114 gg (centoquattordici), giorni naturali e consecutivi, decorrenti dalla data del verbale di consegna lavori."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "I lavori avranno durata di 114 gg continuativi"}
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "I lavori oggetto del presente appalto dovranno essere ultimati entro, 114 gg (centoquattordici), giorni naturali e consecutivi, decorrenti dalla data del verbale di consegna lavori."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Il termine per l'ultimazione dei lavori è fissato in 114 (CENTOQUATTORDICI) giorni naturali e consecutivi decorrenti dalla data del verbale di consegna dei lavori"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "da effettuarsi non oltre 45 giorni dalla stipula stessa"},
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "Il termine di ultimazione degli stessi è pari a n. …………..."}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
@@ -50,274 +61,170 @@
     "citazioni": []
   },
   "soa_categorie_classifiche": {
-    "valore": "Attestazione SOA obbligatoria, categoria prevalente OG3. La classifica richiesta non è indicata negli appunti. Il modulo di manifestazione di interesse richiede la SOA per le lavorazioni dell'avviso, in alternativa i requisiti dell'art. 28 dell'Allegato II.12. Per le imprese con SOA in classifica I o II è richiesta la \"patente a punti\".",
+    "valore": "Categoria prevalente OG3, classifica II o superiore. Nessuna categoria scorporabile. Le imprese con SOA in classifica I o II devono avere la «patente a punti». In alternativa alla SOA sono ammessi i requisiti dell'art. 28 dell'Allegato II.12.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "è obbligatoria l’attestazione di qualificazione SOA (nella categoria prevalente OG3."},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "di possedere la qualificazione SOA con riferimento alle lavorazioni di cui all’avviso (in alternativa, possesso dei requisiti di cui all’art. 28 dell’Allegato II.12 al Codice)."},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "Per le imprese in possesso dell’attestazione di qualificazione SOA in classifica I o II"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Categoria prevalente SOA OG3, classifica II o superiore: possesso della relativa certificazione in corso di validità per le ipotesi di rinnovo sopra indicate;"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Le imprese in possesso dell'attestazione di qualificazione SOA in classifica I o II devono essere in possesso della c.d. \"patente a punti\""},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La categoria di lavoro PREVALENTE prevista nell’appalto è la OG3 (*) e non si ravvede la necessità di individuare categorie scorporabili."},
+      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "di possedere la qualificazione SOA con riferimento alle lavorazioni di cui all’avviso (in alternativa, possesso dei requisiti di cui all’art. 28 dell’Allegato II.12 al Codice)"}
     ]
   },
   "subappalto": {
-    "valore": "Limiti e quote di subappalto non indicati negli appunti. Il capitolato impone di comunicare la documentazione previdenziale dei subappaltatori entro 10 giorni dall'autorizzazione. Il PSC prevede che gli apprestamenti di cantiere siano usati anche dai subappaltatori.",
+    "valore": "Non è ammesso il subappalto integrale né quello prevalente della categoria prevalente. Il subappalto richiede autorizzazione preventiva della SA, entro 30 giorni (15 giorni per subappalti sotto il 2% o sotto 100.000 €). Le lavorazioni da subappaltare vanno indicate in offerta, altrimenti non è autorizzabile. Costi di manodopera e sicurezza dei subappaltatori sono senza ribasso. Le forniture con posa e i noli a caldo sono considerati subappalto se la manodopera supera il 50%.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "comunque non oltre dieci giorni dalla data dell'autorizzazione, da parte della Stazione Appaltante, del subappalto o cottimo."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "In caso di sub-appalto, degli apprestamenti potranno usufruire tutti gli addetti al cantiere."}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Non può essere affidata in subappalto l'integrale esecuzione delle lavorazioni appaltate, né la prevalente esecuzione delle lavorazioni della categoria prevalente."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Il subappalto e l’affidamento in cottimo devono essere autorizzati preventivamente all’inizio dei relativi lavori dalla Stazione appaltante, previa richiesta scritta dell’appaltatore"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "l’autorizzazione è rilasciata entro 30 giorni dal ricevimento della richiesta"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "il termine per il rilascio dell’autorizzazione è di quindici giorni per i subappalti di importo inferiore al 2 per cento dell’importo delle prestazioni affidate o di importo inferiore a 100.000 euro."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "L’omissione delle indicazioni sta a significare che il ricorso al subappalto non può essere autorizzato"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "se l'incidenza del costo della manodopera e del personale è superiore al 50 per cento dell'importo del contratto da affidare"}
     ]
   },
   "criterio": {
-    "valore": "Il criterio di aggiudicazione dell'offerta non è indicato negli appunti. La procedura è negoziata, preceduta da manifestazione di interesse. Se le manifestazioni superano 5, si forma una graduatoria con quattro criteri: (1) numero di appalti conclusi nell'ultimo quinquennio di importo ≥ 343.616,00; (2) numero medio annuo di dipendenti; (3) numero medio annuo di tecnici di cantiere/operai; (4) certificazioni di sistema di gestione.",
+    "valore": "Minor prezzo (art. 108 c.1 D.Lgs. 36/2023), con procedura negoziata ex art. 50 c.1 lett. c). Per la selezione dei candidati da invitare, se le manifestazioni superano il numero previsto, si usa una graduatoria su 4 criteri: esperienza, struttura, cantiere, certificazioni.",
     "citazioni": [
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "ai fini della formazione della graduatoria di cui all’art. 11 dell’Avviso, saranno valutati gli elementi riferibili all’operatore economico"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "Numero di appalti conclusi nell’ultimo quinquennio di importo ≥ 343.616,00"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "Numero medio annuo di dipendenti (operai, tecnici e amministrativi) in forza all’azienda."},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "Numero medio annuo di dipendenti appartenenti alle categorie di Tecnici di cantiere"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "Possesso di certificazioni in corso di validità di sistema di gestione rilasciate da organismi di certificazione accreditati"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "I lavori saranno aggiudicati sulla base del criterio del minor prezzo, ai sensi dell'art. 108 comma 1 del Codice,"},
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "con applicazione del criterio del minor prezzo"},
+      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "Numero di appalti conclusi nell’ultimo quinquennio di importo ≥ 343.616,00"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Il punteggio (max 100) serve solo a graduare le manifestazioni di interesse, non l'offerta: esperienza specifica fino a 45 punti (≥3 appalti analoghi), consistenza struttura 20 punti (oltre 10 dipendenti), struttura operativa di cantiere 20 punti (oltre 6 unità), certificazioni ISO 9001 e ISO 14001 15 punti. L'offerta economica è a minor prezzo, senza formula a punteggio indicata. Sono valutati gli elementi dell'operatore e degli eventuali soggetti RTI/avvalimento.",
+    "citazioni": [
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "TOTALE PUNTEGGIO MASSIMO 100 PUNTI"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "ciascuno di importo non inferiore a quello a base di gara conclusi nel quinquennio antecedente la data di pubblicazione dell'avviso di manifestazione di interesse"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "oltre 10 20 punti"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "oltre 6 unità 20 punti"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "e di Certificazione ISO 14001 15 punti"},
+      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "saranno valutati gli elementi riferibili all’operatore economico che presenta la manifestazione di interesse"}
+    ]
   },
   "esclusione_anomale": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Esclusione automatica delle offerte anomale, con soglia calcolata con il metodo A dell'allegato II.2 al Codice.",
+    "citazioni": [
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "con applicazione del metodo A di cui all'allegato II.2 al Codice come criterio di calcolo della soglia di anomalia, e con ESCLUSIONE AUTOMATICA DELLE OFFERTE ANOMALE"}
+    ]
   },
   "sopralluogo": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Sopralluogo obbligatorio, che sarà richiesto nella lettera d'invito. Modalità e date non indicate.",
+    "citazioni": [
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Nella lettera d'invito sarà richiesto di effettuare il sopralluogo obbligatorio."}
+    ]
   },
   "scadenza_offerte": {
-    "valore": "non indicato nei documenti (il modulo rinvia al termine di presentazione della manifestazione di interesse, senza indicare la data)",
+    "valore": "Nessuna data né ora nei documenti. Le manifestazioni di interesse vanno inviate entro il termine perentorio indicato sulla PAD, con avviso pubblicato per 15 giorni naturali consecutivi. Il termine per l'offerta sarà nella lettera d'invito.",
     "citazioni": [
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "alla data di scadenza del termine di presentazione della manifestazione di interesse;"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "devono pervenire sulla citata PAD entro il termine perentorio indicato nella PAD."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "la durata della pubblicazione viene stabilita in giorni 15 (quindici) naturali consecutivi dalla data di pubblicazione del presente avviso"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Termine non indicato nei documenti: rinvio ai termini specificati sulla PAD. Quesiti in lingua italiana.",
+    "citazioni": [
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "entro e non oltre i termini meglio specificati nella PAD, in lingua italiana"}
+    ]
   },
   "garanzie_polizze": {
-    "valore": "Importi e percentuali delle garanzie non indicati negli appunti. Prima del pagamento della rata di saldo l'Appaltatore deve presentare la garanzia fideiussoria. La polizza RC è obbligatoria: la sua mancata attivazione comporta la sospensione degli acconti.",
+    "valore": "Garanzia provvisoria 2% del prezzo base. Garanzia definitiva (art. 117 nel CSA, art. 53 c.4 nello schema di contratto) con scheda tecnica 1.2 o 1.2.1, svincolo progressivo fino all'80%, reintegrabile. Polizza RC con massimale pari al 5% della somma assicurata per le opere (min. 500.000 €, max 5.000.000 €). Polizza di assicurazione opere da consegnare almeno 10 giorni prima della consegna lavori. Garanzia fideiussoria per la rata di saldo. Certificati di garanzia dei componenti dell'illuminazione. RCT/RCO con massimali in bianco nello schema.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Il pagamento della rata di saldo sarà disposto previa presentazione da parte dell'Appaltatore di"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "a) per mancata attivazione della polizza di RC all’insorgenza di danni arrecati alle opere"}
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "garanzia fideiussoria, denominata \"garanzia provvisoria\" pari al 2 per cento del prezzo base indicato nel bando o nell'invito"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La garanzia definitiva dovrà essere emessa tramite la Scheda tecnica 1.2 o1.2.1 allegata al D.M. 193 del 16 settembre 2022 del Ministero dello Sviluppo Economico"},
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "nel limite massimo dell’80% dell’iniziale importo garantito, previa consegna dei S.A.L. da parte dell’Appaltatore"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "il cui massimale è pari al cinque per cento della somma assicurata per le opere con un minimo di 500.000 euro ed un massimo di 5.000.000 di euro"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "costituire e consegnare alla Stazione Appaltante almeno dieci giorni prima della consegna dei lavori anche una polizza di assicurazione"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "il pagamento della rata di saldo sarà disposto previa presentazione da parte dell'Appaltatore di garanzia fideiussoria"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "L’amministrazione richiede al soggetto aggiudicatario la reintegrazione della garanzia ove questa sia venuta meno in tutto o in parte"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "SAL previsti: I-VI più SAL finale. Pagamento entro 30 giorni dal certificato. Ritenuta a garanzia dello 0,5% sull'importo netto progressivo. Conto finale entro 60 giorni dall'ultimazione. Rata di saldo entro 60 giorni dal certificato di collaudo provvisorio o di regolare esecuzione. Anticipazione: il capitolato rinvia alle norme dell'art. 125 (testo troncato negli appunti).",
+    "valore": "Anticipazione del 20% dell'importo contrattuale, subordinata a garanzia fideiussoria (il CSA richiama l'art. 125 del D.Lgs., testo troncato). Pagamenti in acconto al raggiungimento degli importi del cronoprogramma (SAL I-VI e saldo). Il RUP emette il certificato e la SA paga entro 30 giorni. Ritenuta dello 0,5% sull'importo netto progressivo. Conto finale entro 60 giorni dall'ultimazione, firma entro 30 giorni. Rata di saldo entro 60 giorni dal collaudo o CRE, subordinata a DURC e garanzia fideiussoria. Pagamento diretto dei subappaltatori in occasione del SAL.",
     "citazioni": [
-      {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "SAL I SAL II SAL III SAL IV SAL V SAL VI SAL SF"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La Stazione appaltante provvederà al pagamento del predetto certificato entro i successivi 30 giorni"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "sull'importo netto progressivo dei lavori è operata una ritenuta dello 0,5 per cento."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Si stabilisce che il conto finale sarà compilato entro 60 (sessanta) giorni dalla data dell'ultimazione"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "è pagata entro 60 giorni dopo l’avvenuta emissione del certificato di collaudo provvisorio o del"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Si applicano le norme previste dall’art."}
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "l’anticipazione del 20% dell’importo contrattuale."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Si applicano le norme previste dall’art. 125 del D."},
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "L’Appaltatore avrà diritto a pagamenti in acconto, in corso d’opera , al raggiungimento degli importi indicati nel cronoprogramma (art. ….. del C.S.A.)."},
+      {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "cumulativa €/1000 11,45 22,89 34,34 46,67 48,34"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La Stazione appaltante provvederà al pagamento del predetto certificato entro i successivi 30 giorni"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "sull'importo netto progressivo dei lavori è operata una ritenuta dello 0,5 per cento."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "il conto finale sarà compilato entro 60 (sessanta) giorni dalla data dell'ultimazione"},
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "la Stazione Appaltante dovrà procedere al pagamento della rata di saldo entro i sessanta giorni successivi al suo ricevimento."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "l'amministrazione aggiudicatrice procede al pagamento diretto del subappaltatore, in occasione dello stato di avanzamento"}
     ]
   },
   "penali": {
-    "valore": "Penale giornaliera nel range ordinario 0,5‰–1,5‰ dell'ammontare netto contrattuale; per questo appalto è indicata l'applicazione di 1‰ dell'importo contrattuale. Tetto complessivo 10% dell'importo del contratto, oltre il quale scatta la risoluzione. La penale si applica anche al ritardo nell'inizio lavori e nella ripresa dopo una sospensione.",
+    "valore": "Penale giornaliera 1‰ dell'importo contrattuale (range ordinario 0,5‰–1,5‰), massimo 10%. Si applica anche per ritardo nell'inizio e nella ripresa dei lavori e non esclude il risarcimento danni. Il disciplinare prevede inoltre detrazioni contabili sui conglomerati bituminosi (frantumazione, indice dei vuoti, bitume e additivo sotto il minimo), con valori incoerenti (vedi contraddizioni).",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "range ordinario 0.5 0/00 – 1.5 0/00 dell’ammontare netto contrattuale."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "potrà essere applicata una penale giornaliera pari a 1‰ dell’importo contrattuale."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La misura complessiva della penale non può superare il 10% dell’importo del contratto, pena la"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "trova applicazione anche in caso di ritardo nell’inizio dei lavori e nella ripresa dei lavori seguente un verbale di sospensione."}
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "una penale giornaliera pari all'1 per mille dell'ammontare netto contrattuale correlato all'esecuzione lavori, per un importo massimo pari al 10%"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "potrà essere applicata una penale giornaliera pari a 1‰ dell’importo contrattuale."},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La misura complessiva della penale non può superare il 10% dell’importo del contratto, pena la"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "La penale, di cui al comma 1 del presente articolo, trova applicazione anche in caso di ritardo"},
+      {"doc": "43101_Schema_di_Contratto.pdf", "testo": "L'applicazione delle penali non pregiudica il risarcimento di eventuali danni o ulteriori oneri sostenuti dalla Stazione Appaltante"},
+      {"doc": "24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "sarà operata contabilmente a titolo di penale una detrazione pari a 2,50 volte la differenza in peso fra l'accertato e il minimo prescritto"}
     ]
   },
   "anac_bollo": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Il contributo ANAC di € 250,00 è inserito tra le somme a disposizione del quadro economico. Non è indicato se e quanto debba versare l'operatore economico. Le richieste di autorizzazione al subappalto sono soggette a bollo. Le spese di bollo per gli atti di gestione fino al collaudo sono a carico dell'appaltatore.",
+    "citazioni": [
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "12 Contributo ANAC € 250,00"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Richiesta di autorizzazione al subappalto, in regola con l’imposta di bollo"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "tutte le spese di bollo per gli atti occorrenti per la gestione del lavoro, dalla consegna alla data di emissione del certificato di collaudo"}
+    ]
   },
   "condizioni_partecipazione": {
-    "valore": "Il modulo di manifestazione richiede la dichiarazione di non incorrere nelle cause di esclusione degli artt. 94, 95 e seguenti del D.Lgs. 36/2023. Chiede inoltre l'iscrizione alla White List della Prefettura (o domanda di iscrizione); nel modulo il campo non è compilato.",
+    "valore": "Cause di esclusione ex art. 94 (e 95) del Codice come esclusione automatica. Iscrizione alla White List (o domanda di iscrizione) a pena di esclusione. Requisiti di idoneità professionale a pena di esclusione. Avvalimento non ammesso per i requisiti generali. Rispetto dei CAM Strade. Impegno, a pena di esclusione, ad assicurare almeno il 30% di assunzioni giovanili e femminili. Esclusione per chi ha oltre 50 dipendenti e non consegna il rapporto sul personale. Obbligo di iscrizione alla piattaforma gare della Provincia di Latina. Nessuna integrazione documentale per omissioni.",
     "citazioni": [
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "di non incorrere nelle clausole di esclusione di cui all’art. 94, 95 e seguenti del D.Lgs. 36/2023"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "elenco dei fornitori, prestatori di servizi ed esecutori di lavori non soggetti a tentativo di infiltrazione mafiosa (c.d. White List)"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Le circostanze di cui all'articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Gli operatori economici devono possedere, pena l'esclusione dalla gara, l'iscrizione, o rinnovo iscrizione dopo scadenza, nell'elenco dei fornitori"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "I concorrenti devono essere in possesso, a pena di esclusione, dei seguenti requisiti di idoneità professionale:"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Non è consentito l'avvalimento per soddisfare i requisiti di ordine generale"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Rispetto prescrizioni minime di cui al DECRETO CAM STRADE."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "ad assicurare una quota pari almeno al 30 per cento delle assunzioni necessarie per l'esecuzione del contratto"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta dipendenti, che non consegnano"},
+      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "dovrà risultare iscritto sulla piattaforma delle gare telematiche della Provincia di Latina"}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Procedura negoziata preceduta da manifestazione di interesse. Per ricevere l'invito occorre essere iscritti alla piattaforma gare telematiche della Provincia di Latina (PortaleAppalti Maggioli). Raggruppamento temporaneo ammesso solo come mandataria; avvalimento solo come ausiliata. In caso di invito l'offerta va presentata nella stessa forma di partecipazione dichiarata. Se le manifestazioni sono più di 5, si applica la graduatoria prevista dall'avviso.",
+    "valore": "Procedura negoziata senza bando (art. 50 c.1 lett. c) D.Lgs. 36/2023) gestita dalla SUA/CUC della Provincia di Latina, interamente telematica. Si invitano almeno 5 operatori, selezionati per graduatoria con divieto di sorteggio. Se le candidature sono meno di 5, l'elenco non viene integrato. La manifestazione di interesse va inviata solo tramite PAD con allegato A, firmata digitalmente dal titolare o legale rappresentante (o procuratore con procura). In RTI si può partecipare solo come mandataria. I lavori senza CEL non sono valutati. La domanda deve includere anche le dichiarazioni d'impegno CAM.",
     "citazioni": [
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "MANIFESTA IL PROPRIO INTERESSE AD ESSERE INVITATO ALLA EVENTUALE SUCCESSIVA PROCEDURA NEGOZIATA"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "il soggetto da me rappresentato dovrà risultare iscritto sulla piattaforma delle gare telematiche della Provincia di Latina"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "https://provinciadilatina.maggiolicloud.it/PortaleAppalti/it/homepage.wp;"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "partecipare in forma di raggruppamento temporaneo, ma esclusivamente nel ruolo di MANDATARIA;"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "ricorrere all’istituto dell’avvalimento, ma esclusivamente nel ruolo di AUSILIATA;"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "di impegnarsi, in caso di invito alla successiva procedura negoziata, a presentare offerta nella medesima forma di partecipazione dichiarata"}
+      {"doc": "Avviso avvio consultazione parch s domenico_signed.pdf", "testo": "procedura negoziata, senza previa pubblicazione di un bando di gara, di cui all'art. 50 co.1 lett. c) del D.Lgs. 36/2023"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "intende invitare almeno n. 5 (cinque) operatori economici."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "con espresso divieto del ricorso al sorteggio"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "QUALORA IL NUMERO DI CANDIDATURE PERVENUTE SIA INFERIORE A 5, NON SI PROCEDERÀ ALL'INTEGRAZIONE DELL'ELENCO DEGLI OPERATORI ECONOMICI DA INVITARE"},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "La manifestazione d'interesse dovrà pervenire esclusivamente tramite la PAD, entro e non oltre i termini riportati sulla medesima PAD."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "firmato digitalmente dal titolare o dal legale rappresentante dell'impresa (o da soggetto munito di procura, allegando la procura)."},
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "partecipare in forma di raggruppamento temporaneo, ma esclusivamente nel ruolo di MANDATARIA;"},
+      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "i lavori sprovvisti di cel non verranno valutati ai fini della selezione"},
+      {"doc": "23_APPENDICE CAM AL CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "L’offerente allega alla domanda di partecipazione alla gara una dichiarazione di impegno a rifornirsi in impianti con le caratteristiche indicate."}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Programma integrato per la mobilità sostenibile nel centro storico alto di Terracina, Secondo stralcio – III lotto: parcheggio a raso/terrazzato in via dei Domenicani (zona S. Domenico) con muri di sostegno in c.a. Il PSC lo descrive come due terrazzamenti con dislivello di 2,00 m collegati da rampa. Il disciplinare tecnico cita anche una torre ascensore e opere di collegamento tra via Posterula e Piazza Domitilla, oltre a opere di \"Completamento zona agip\". Vedi da_chiarire.",
+    "valore": "Completamento del programma integrato per la mobilità sostenibile nel centro storico alto di Terracina, II stralcio, III lotto. Si realizza un nuovo parcheggio per autoveicoli in zona S. Domenico, via dei Domenicani. Comprende scavi e rinterri, muri di sostegno in c.a. su due terrazzamenti con rampa carrabile, pavimentazione in asfalto e viabilità pedonale, drenaggio acque pluviali con allaccio alla fognatura esistente, impianto di illuminazione a LED, opere in ferro e parapetti. I rivestimenti dei muri non sono compresi. Il disciplinare tecnico include anche lavorazioni di altri interventi del programma (ascensore, zona Agip, ecc.): vedi da_chiarire.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "in particolare prevede la costruzione di un parcheggio a raso in via dei Domenicani e della costruzione di una torre ascensore e delle opere di collegamento fra via Posterula e Piazza Domitilla."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "SECONDO STRALCIO – III LOTTO REALIZZAZIONE DEL PARCHEGGIO PER AUTOVEICOLI IN ZONA S."},
-      {"doc": "21_INCIDENZA DELLA SICUREZZA.PDF.p7m", "testo": "Lavori di completamento di un programma integrato per la mobilità del centro storico del comune di terracina - II stralcio - III Lotto \"Parcheggio via dei Domenicani\""},
-      {"doc": "10_RELAZIONE TECNICA ILLUSTRATIVA E DI CALCOLO.pdf.p7m", "testo": "al fine di realizzare un parcheggio pubblico terrazzato in via dei Domenicani."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "L’impianto strutturale è formato da due terrazzamenti con dislivello di 2,00 m, collegati tra loro a mezzo rampa"}
+      {"doc": "AVVISO MANIFESTAZIONE DI INTERESSE mob sost Terracina_signed_signed.pdf", "testo": "Esecuzione del parcheggio in zona S. Domenico presso via dei Domenicani"},
+      {"doc": "43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Lavori di completamento di un programma integrato per la mobilità sostenibile nel centro storico alto di Terracina"},
+      {"doc": "1_RELAZIONE DESCRITTIVA DELLE OPERE.pdf.p7m", "testo": "collegati tra loro a mezzo rampa interna carrabile con pendenza 19.43% e larghezza 5 mt"},
+      {"doc": "6_20260122_Verbale_verifica_Terracina_lotto_III - Documenti Google.pdf_Marcato.pdf", "testo": "realizzazione della pavimentazione in asfalto e realizzazione della viabilità pedonale."},
+      {"doc": "6_20260122_Verbale_verifica_Terracina_lotto_III - Documenti Google.pdf_Marcato.pdf", "testo": "tramite la posa in opera di griglie, chiusini e tubazioni in PVC, verrà collegato alla fognatura esistente in Via dei Domenicani."},
+      {"doc": "6_20260122_Verbale_verifica_Terracina_lotto_III - Documenti Google.pdf_Marcato.pdf", "testo": "L’intervento prevede inoltre la realizzazione di un impianto di illuminazione."},
+      {"doc": "15_CME.pdf.p7m", "testo": "SpCat 1 - Parcheggio via dei Domenicani"},
+      {"doc": "1_RELAZIONE DESCRITTIVA DELLE OPERE.pdf.p7m", "testo": "In questo lotto non verranno realizzati i rivestimenti dei muri ma, in caso di ulteriore finanziamento si prevede"}
     ]
   },
   "quantita_principali": {
-    "valore": "Posti auto: 56 secondo il PSC, 57 (di cui 2 per disabili) secondo il Fascicolo (vedi contraddizioni). 7 pali di illuminazione alti 8 m, tre a doppio sbraccio. Acciaio in barre B450 lavorato: 12.989,58 kg. 4 tipi di muro di sostegno a mensola in c.a. 2 pensiline in vetro stratificato per l'ascensore (disciplinare). Superficie di intervento circa 1600 mq (PSC).",
+    "valore": "Superficie circa 1.450 mq (altrove 1.600 mq) con 55-57 stalli, di cui 2 per disabili. Scavi 1.860 mc, massicciata 1.305 mq. Conglomerato bituminoso 1.356,25 mq nel CME. 7 pali a 1.260 € e 3 pali a 1.700 € nel CME (altrove 7 o 10 pali, vedi contraddizioni). 14 pozzetti 60x60. Parapetto in acciaio 1.155 kg (circa 83 m). Muri in c.a. con allineamenti 1-6. Collettori pluviali in PVC.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Ha una capacità di parcamento di 56 autoveicoli."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/7_FASCICOLO TECNICO DELLE OPERE.pdf.p7m", "testo": "realizzazione di un parcheggio a raso di superficie complessiva pari a circa 1.450 m², per un totale di 57 stalli auto"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "prevede 7 pali di cui tre a doppio sbraccio, di altezza nominale “fuori terra” 8 m"},
-      {"doc": "21_INCIDENZA DELLA SICUREZZA.PDF.p7m", "testo": "SOMMANO kg 12´989,58 2,29 29´746,15"},
-      {"doc": "10_RELAZIONE TECNICA ILLUSTRATIVA E DI CALCOLO.pdf.p7m", "testo": "il seguente progetto prevede la verifica, il calcolo e il disegno di 4 tipi di Muro di Sostegno, del tipo a Mensola in cemento armato"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "Installazione n. 2 pensiline imbarco/sbarco ascensore in vetro stratificato di sicurezza;"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "l’opera interesserà una superficie di circa 1600 mq."}
+      {"doc": "1_RELAZIONE DESCRITTIVA DELLE OPERE.pdf.p7m", "testo": "Ha una capacità di parcamento di 55 autoveicoli di cui 2 per disabili"},
+      {"doc": "1_RELAZIONE DESCRITTIVA DELLE OPERE.pdf.p7m", "testo": "L’opera interesserà globalmente una superficie di circa 1450 mq su un terreno acclive"},
+      {"doc": "31_PLANIMETRIA GENERALE.pdf.p7m", "testo": "Volume degli scavi : 1860 mc"},
+      {"doc": "31_PLANIMETRIA GENERALE.pdf.p7m", "testo": "Massicciata sp: 1305 mq"},
+      {"doc": "15_CME.pdf.p7m", "testo": "SOMMANO m2 1´356,25 8,92 12´097,75"},
+      {"doc": "15_CME.pdf.p7m", "testo": "SOMMANO cadauno 7,00 1´260,00 8´820,00"},
+      {"doc": "15_CME.pdf.p7m", "testo": "SOMMANO cad 14,00 169,04 2´366,56"},
+      {"doc": "15_CME.pdf.p7m", "testo": "SOMMANO kg 1´155,00 10,82 12´497,10"},
+      {"doc": "31_PLANIMETRIA GENERALE.pdf.p7m", "testo": "Parapetto in acciaio zincato (satinato) - L: 83 m"},
+      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/15_CME.pdf.p7m", "testo": "C:001.002.001 Allineamento muro 1 euro 46´848,36 14,283"}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Terre di scavo non riutilizzabili: stoccaggio in cantiere max 30 mc, poi trasferimento al deposito autorizzato. Distanza minima di 5 m dalle linee elettriche aeree a conduttori nudi. Attraversamento di via dei Domenicani per l'allaccio alla fognatura pubblica, con segnaletica di cantiere e semafori. Segnalazione stradale del luogo di lavoro almeno 150 m prima. Interventi da concordare con la committenza evitando interferenze con altre lavorazioni.",
+    "valore": "Autorizzazioni già acquisite: Autorizzazione Paesaggistica prot. 3763/2018 con parere congiunto in variante (prot. 3946/2019), Conferenza di servizi conclusa positivamente il 29/08/2024 e riconoscimento regionale (Det. G 17638 del 20/12/2024). La Soprintendenza ha dato parere favorevole prescrivendo l'assistenza archeologica in corso d'opera. Per lavori che interferiscono con la strada serve la segnaletica del Codice della Strada. L'impresa deve acquisire le autorizzazioni per ponti di servizio, passerelle, accessi e recinzioni. Per i trasportatori di rifiuti è richiesta la verifica dell'iscrizione all'Albo Gestori Ambientali. Per l'impianto elettrico l'installatore richiede approvazioni e collaudi e rilascia la dichiarazione di conformità.",
     "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "non potrà essere stoccato in misura superiore a 30 mc; raggiunto detto volume, saranno trasferiti nel deposito autorizzato"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Mantenere la distanza di sicurezza (minimo 5 metri) dalle linee elettriche aeree a conduttori nudi, salvo la messa fuori servizio della linee o la messa in opera di idonee protezioni."},
-      {"doc": "17_COMPUTO COSTI SPECIALI SICUREZZA.PDF.p7m", "testo": "Mezzi e servizi di protezione collettiva: segnaletica del cantiere durante la fase di attraversamento di via dei Domenicani per allaccio alla"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/8_PIANO DI MANUTENZIONE.pdf.p7m", "testo": "Il luogo in cui si devono effettuare i lavori deve essere accuratamente segnalato, almeno 150 mt prima con apposita segnaletica stradale"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/7_FASCICOLO TECNICO DELLE OPERE.pdf.p7m", "testo": "Concordare sempre con la committenza i momenti dell'intervento, evitando possibilmente interferenze con altre lavorazioni presenti"}
-    ]
-  },
-  "committente": {
-    "valore": "Comune di Terracina (Provincia di Latina). RUP: Ing. Veronica Soave. La gara è gestita tramite la piattaforma della Provincia di Latina.",
-    "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Il committente dell'opera è il Comune Terracina, il RUP è l’Ing. Veronica Soave"},
-      {"doc": "10_RELAZIONE TECNICA ILLUSTRATIVA E DI CALCOLO.pdf.p7m", "testo": "COMUNE DI TERRACINA PROVINCIA DI LATINA"}
-    ]
-  },
-  "foro_controversie": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "ALTRO_IMPORTANTE": {
-    "valore": "1) Somme a disposizione per completamento: € 126.669,26. 2) Selezione degli invitati: lavori senza CEL non valutati; nessuna integrazione documentale (la valutazione avviene solo sui documenti caricati). 3) Manifestazione di interesse non vincolante. 4) Consegna lavori entro 45 giorni dalla stipula; programma esecutivo entro 10 giorni dalla sottoscrizione del contratto. 5) Responsabilità per vizi denunciati entro 24 mesi (testo troncato). 6) Spese per le prove sui materiali a carico dell'impresa. 7) Relazione CAM prevista per il progetto esecutivo (DM 5 agosto 2024 per i lavori stradali). 8) Sondaggi geologici: terreno di riporto sciolto negli strati superficiali e strato \"TORBA\" a 0,2 m nella prova DPSH1; falda non rilevata.",
-    "citazioni": [
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Totale somme a disposizione per completamento € 126 669,26"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "i lavori sprovvisti di cel non verranno valutati ai fini della selezione."},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "non darà luogo a richieste di integrazione documentale e, pertanto, la valutazione avverrà unicamente sulla base delle informazioni e dei documenti indicati dal concorrente"},
-      {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "di non considerare la presente manifestazione di interesse vincolante ai fini della formulazione dell’offerta"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "da effettuarsi non oltre 45 giorni dalla stipula stessa ai sensi"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Entro 10 (dieci) giorni dalla sottoscrizione del contratto, salvo diverse indicazioni della Stazione"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "denunciati dalla Stazione Appaltante entro 24"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "L'impresa sarà tenuta a pagare le spese per dette prove, secondo le tariffe degli istituti stessi."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/23_APPENDICE CAM AL CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "è prevista l'elaborazione di una Relazione CAM per il progetto esecutivo e redatta in forma preliminare fin dal progetto di fattibilità tecnico economica."},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/37_RELAZIONE GEOLOGICA PARCHEGGIO VIA DEI DOMENICANI.pdf.p7m", "testo": "[1] - Terreno di riporto sciolto"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/37_RELAZIONE GEOLOGICA PARCHEGGIO VIA DEI DOMENICANI.pdf.p7m", "testo": "TORBA"},
-      {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/37_RELAZIONE GEOLOGICA PARCHEGGIO VIA DEI DOMENICANI.pdf.p7m", "testo": "Falda non rilevata"}
-    ]
-  },
-  "contraddizioni": [
-    {
-      "titolo": "Importo dei lavori a corpo: tre valori diversi",
-      "dettaglio": "Il CME riporta € 328.001,88, l'analisi di incidenza della sicurezza € 329.317,44 e il cronoprogramma € 343.616,00. Il valore di € 343.616,00 coincide con la soglia di esperienza richiesta nel modulo di manifestazione di interesse. Come verifica aritmetica: 470.285,26 (A+B) meno 126.669,26 (somme a disposizione) dà 343.616,00. Chi prepara l'offerta deve sapere su quale base calcolare il ribasso, i requisiti e le garanzie.",
-      "citazioni": [
-        {"doc": "15_CME.pdf.p7m", "testo": "C LAVORI A CORPO euro 328´001,88 100,000"},
-        {"doc": "21_INCIDENZA DELLA SICUREZZA.PDF.p7m", "testo": "Parziale LAVORI A CORPO euro 329´317,44 10´132,22 3,077"},
-        {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "SOMMANO I LAVORI € 343 616,00 1 244,00"}
-      ]
-    },
-    {
-      "titolo": "Oneri della sicurezza: € 15.614,12 contro € 11.980,89",
-      "dettaglio": "Il computo dei costi speciali e il PSC riportano € 15.614,12, mentre il cronoprogramma indica € 11.980,89. Gli oneri di sicurezza non sono ribassabili e incidono sull'importo a base di gara e sull'offerta.",
-      "citazioni": [
-        {"doc": "17_COMPUTO COSTI SPECIALI SICUREZZA.PDF.p7m", "testo": "TOTALE euro 15´614,12 100,000"},
-        {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "Oneri della sicurezza del cantiere 11 980,89 € 114,00 4,00 456,00"}
-      ]
-    },
-    {
-      "titolo": "Numero di posti auto del parcheggio: 56 contro 57",
-      "dettaglio": "Il PSC indica una capacità di 56 autoveicoli, il Fascicolo tecnico 57 stalli. La differenza può incidere su segnaletica orizzontale/verticale, pavimentazioni e computo.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Ha una capacità di parcamento di 56 autoveicoli."},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/7_FASCICOLO TECNICO DELLE OPERE.pdf.p7m", "testo": "realizzazione di un parcheggio a raso di superficie complessiva pari a circa 1.450 m², per un totale di 57 stalli auto"}
-      ]
-    },
-    {
-      "titolo": "Oggetto dell'appalto: \"realizzazione\" contro \"completamento\"",
-      "dettaglio": "Nello stesso disciplinare tecnico il titolo parla di realizzazione del programma integrato, il riquadro \"Oggetto\" di completamento. Non è chiaro se si tratti di un intervento nuovo o del completamento di opere esistenti (rilevante per interferenze, stato dei luoghi e lavorazioni).",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "LAVORI DI REALIZZAZIONE DI UN PROGRAMMA INTEGRATO PER LA MOBILITA’ SOSTENIBILE NEL CENTRO STORICO ALTO DI TERRACINA"},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "LAVORI DI COMPLETAMENTO DI UN PROGRAMMA INTEGRATO PER LA MOBILITA’ SOSTENIBILE NEL CENTRO STORICO ALTO DI TERRACINA"}
-      ]
-    },
-    {
-      "titolo": "Relazione idrologica: riempimento della sezione con evento trentennale",
-      "dettaglio": "Lo stesso dato è espresso come coefficiente di riempimento 0,4 (40%) e come riempimento del 50% della sezione. Incide sul dimensionamento della tubazione di drenaggio.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/5_RELAZIONE IDROLOGICA.pdf.p7m", "testo": "che assumono rispettivamente i valori di 1.3 m/s e 0.4."},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/5_RELAZIONE IDROLOGICA.pdf.p7m", "testo": "la massima altezza d’acqua che potrà realizzarsi con l’evento trentennale, è il riempimento del 50% della sezione."}
-      ]
-    }
-  ],
-  "da_chiarire": [
-    {
-      "titolo": "Quale importo dei lavori è a base di gara e soggetto a ribasso",
-      "dettaglio": "Nei documenti compaiono € 328.001,88, € 329.317,44 e € 343.616,00 per i lavori, e € 470.285,26 per il totale A+B. Occorre l'importo a base di gara, la parte non ribassabile (sicurezza) e la parte relativa alla manodopera.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Totale (A+B) € 470 285,26"},
-        {"doc": "14_CRONOPROGRAMMA.pdf.p7m", "testo": "SOMMANO I LAVORI € 343 616,00 1 244,00"}
-      ]
-    },
-    {
-      "titolo": "Importo oneri sicurezza di riferimento e significato di € 10.132,22",
-      "dettaglio": "Oltre ai due valori in contraddizione (15.614,12 e 11.980,89), l'analisi di incidenza indica € 10.132,22 (3,077%). Va chiarito quale cifra è l'onere di sicurezza non ribassabile.",
-      "citazioni": [
-        {"doc": "21_INCIDENZA DELLA SICUREZZA.PDF.p7m", "testo": "T O T A L E euro 329´317,44 10´132,22 3,077"},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Eseguita analiticamente ed indicato su capitolo dedicato nel Computo Metrico Estimativo: € 15.614,12"}
-      ]
-    },
-    {
-      "titolo": "Classifica SOA richiesta, criterio di aggiudicazione e termini",
-      "dettaglio": "Gli appunti indicano la categoria prevalente OG3 ma non la classifica. Non risultano il criterio di aggiudicazione dell'offerta, la formula del prezzo, il trattamento delle offerte anomale, il sopralluogo, i termini per i quesiti e la data di scadenza della manifestazione di interesse. Conviene chiederli alla stazione appaltante.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "è obbligatoria l’attestazione di qualificazione SOA (nella categoria prevalente OG3."},
-        {"doc": "01 allegato A - domanda Manifestazione di interesse.docx", "testo": "alla data di scadenza del termine di presentazione della manifestazione di interesse;"}
-      ]
-    },
-    {
-      "titolo": "Perimetro dei lavori: torre ascensore e \"Completamento zona agip\"",
-      "dettaglio": "Il disciplinare tecnico include torre ascensore, pensiline in vetro, impianti e pitture dell'ascensore. Il CME, il PSC e il Fascicolo descrivono solo il parcheggio di via dei Domenicani. Va chiarito se queste opere rientrano nell'appalto e nel prezzo.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "Installazione n. 2 pensiline imbarco/sbarco ascensore in vetro stratificato di sicurezza;"},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/24_DISCIPLINARE TECNICO.pdf.p7m", "testo": "Integrazione dell’impianto elettrico di gestione e controllo per l’aggiornamento all’ascensore alla normativa vigente;"},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "la costruzione di un parcheggio a raso in via dei Domenicani."}
-      ]
-    },
-    {
-      "titolo": "Altezze dei muri di sostegno: relazione di calcolo e computo materiali",
-      "dettaglio": "La relazione di calcolo riporta sezioni fino a un'altezza parete di 250 cm. Il computo materiali parla di muro con H = 250-330. Verificare che tutte le tipologie di muro siano calcolate e computate, e quanti muri sono previsti (4 tipi nella relazione, macrofasi sui muri 1,2,3 nel PSC).",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/10_RELAZIONE TECNICA ILLUSTRATIVA E DI CALCOLO.pdf.p7m", "testo": "Altezza Parete Muro [cm] 250" "Larghezza Fondazione [cm] 155" "Larghezza Mensola Interna Fondazione [cm] 95"},
-        {"doc": "16_COMPUTO MATERIALI PER MURO IN CA.pdf.p7m", "testo": "MURO terracina H= 250-330"},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "6.3 - III Macrofase – CASSERATURA, POSA DELLE ARMATURE E GETTO DELL FONDAZIONE – MURI 1,2,3"}
-      ]
-    },
-    {
-      "titolo": "Superficie di intervento: 1600 mq contro 1.450 m² di parcheggio",
-      "dettaglio": "Il PSC indica circa 1600 mq di superficie interessata, il Fascicolo circa 1.450 m² di parcheggio. Potrebbero essere superfici diverse (area di intervento e area parcheggio), ma conviene verificare.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "l’opera interesserà una superficie di circa 1600 mq."},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/7_FASCICOLO TECNICO DELLE OPERE.pdf.p7m", "testo": "realizzazione di un parcheggio a raso di superficie complessiva pari a circa 1.450 m², per un totale di 57 stalli auto"}
-      ]
-    },
-    {
-      "titolo": "Natura del terreno (riporto sciolto, torba) e gestione delle terre",
-      "dettaglio": "La relazione geologica segnala terreno di riporto sciolto e uno strato di torba. Il PSC limita lo stoccaggio delle terre non riutilizzabili a 30 mc. Chiedere come gestire e classificare le terre di scavo e se sono previsti oneri di smaltimento nel computo.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/37_RELAZIONE GEOLOGICA PARCHEGGIO VIA DEI DOMENICANI.pdf.p7m", "testo": "TORBA"},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/6_PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "non potrà essere stoccato in misura superiore a 30 mc; raggiunto detto volume, saranno trasferiti nel deposito autorizzato"}
-      ]
-    },
-    {
-      "titolo": "Anticipazione del prezzo e subappalto: dati mancanti o troncati",
-      "dettaglio": "Il capitolato rinvia alle norme dell'art. 125 (testo troncato) per l'anticipazione senza indicarne la percentuale. Non risultano limiti o quote di subappalto.",
-      "citazioni": [
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "Si applicano le norme previste dall’art."},
-        {"doc": "DOC_PROGETTUALE_DEF_Sosten.zip/DOC PROGETTUALE DEF/43101_sub_2001286656715159636_capitolato.pdf.p7m", "testo": "comunque non oltre dieci giorni dalla data dell'autorizzazione, da parte della Stazione Appaltante, del subappalto o cottimo."}
-      ]
-    }
-  ]
-}
+      {"doc": "1_RELAZIONE DESCRITTIVA DELLE OPERE.pdf.p7m", "testo": "Autorizzazione Paesaggistica – PARERE CONGIUNTO ai sensi dell’art. 16 DPR 31/2017 - (prot. 3946 del 17/09/19 in variante alla Determ.ne paesaggistica prot. 3763 del 19/06/2018)."}
