@@ -150,8 +150,14 @@ def ocr_pdf(percorso):
 
 
 def testo_da(nome, data):
-    """Estrae il testo da pdf, p7m (firma digitale), zip, doc/docx."""
+    """Estrae il testo da pdf, p7m (firma digitale), zip, doc/docx, xls/xlsx/ods, txt/csv."""
     n = nome.lower()
+    if n.endswith((".txt", ".csv")):           # testo semplice: si legge tutto
+        for cod in ("utf-8", "cp1252", "latin-1"):
+            try:
+                return "txt", data.decode(cod)
+            except UnicodeDecodeError:
+                continue
     if data[:2] == b"PK" and not n.endswith((".docx", ".xlsx", ".odt")):
         out = []
         with zipfile.ZipFile(io.BytesIO(data)) as z:
@@ -1416,8 +1422,17 @@ def una(url, cart, cig="", titolo=""):
     # progetto su cloud esterno (link dentro un PDF di gara)
     # le pagine generiche dell'ente le seguo solo se il computo non c'è già (costano tempo)
     cloud_pagina = list(dict.fromkeys(PAGINA_CLOUD + [u for u in lettori.ELENCATI if CONDIVISI.match(u or "")]))
+    # anche i documenti già salvati nei giri precedenti: se oggi il portale non risponde, i loro link si seguono lo stesso
+    gia = []
+    try:
+        if not files and os.path.exists(f"{cart}/testi.json.gz"):
+            gia = [(f"{os.path.basename(d.get('nome') or 'doc')}.txt", (d.get("testo") or "").encode())
+                   for d in json.load(gzip.open(f"{cart}/testi.json.gz", "rt")) if d.get("testo")]
+            print(f"[cloud] portale senza file oggi: cerco i link in {len(gia)} documenti già salvati", file=sys.stderr)
+    except Exception:
+        gia = []
     esterni = [d for d in map(cloud_diretto, cloud_pagina) if d] + \
-        link_esterni(files, True)     # REGOLA: i link alla documentazione si seguono sempre
+        link_esterni(files + gia, True)     # REGOLA: i link alla documentazione si seguono sempre
     esterni, presi, presi_url = list(dict.fromkeys(esterni)), 0, set()
     if cloud_pagina:
         print(f"[cloud] link cloud nella pagina della gara: {cloud_pagina[:3]}", file=sys.stderr)
