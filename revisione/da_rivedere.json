@@ -425,8 +425,8 @@
  },
  "BE1AEFCE88": {
   "giorno": "2026/12/03",
-  "scritta": "2026-12-04 07:08",
-  "costo_$": 0.064,
+  "scritta": "2026-12-04 18:33",
+  "costo_$": 0.069,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
   "rivista": true,
@@ -435,20 +435,21 @@
   "documenti_riletti": 3,
   "documenti_non_entrati": [],
   "correzioni": [
-   "Tolto «Mancano 3 giorni»: dipende dalla data di lettura; la pagina è del 04/12/2026.",
-   "Corretta la descrizione del tratto Infernetto-Grotta di Piastra (solo ponticello-Grotta e porzioni fino al ponticello), non «in parte».",
-   "Importo: precisato che la manodopera è compresa nei lavori e aggiunto l'importo complessivo intervento 2.350.018,11 € (e relativo punto da chiarire).",
-   "Subappalto: aggiunto che la tabella riporta «si» per OG3.",
-   "Aggiunti i criteri di selezione dei 12 invitati, cause di non ammissione RTI e riserva di non indire la gara; sostituito «Punti facili» non indicato.",
-   "Chiarimenti: aggiunto help desk; tolta la regola di calcolo data non supportata dai documenti (08/12, 05/12).",
-   "Specificato che l'avviso è un'indagine di mercato, non l'offerta."
+   "Lavori: elencate tutte e quattro le strade come da avviso (la scheda ne citava solo alcune e ometteva Fabbricato Castello–Infernetto e Fontanile–Chalet).",
+   "Importo: tolto \"sicurezza (non ribassabile)\" come dato certo e \"Compresa manodopera\"; l'avviso dice \"non soggetti a ribasso\" in forma ambigua, ora segnalato.",
+   "Requisiti: tolta la frase \"Nessuna causa di esclusione\" ambigua, aggiunta idoneità professionale art. 100 e SOA richiesta alla data di invio dell'adesione; tolto il rinvio errato \"§4\" a sostegno di requisiti non pertinenti.",
+   "Subappalto: tolto \"obbligatorio della categoria scorporabile non posseduta\" come affermazione semplificata; riportato il testo effettivo dell'avviso e la tabella.",
+   "Criterio: precisato che l'OEPV viene dal portale e riportato il meccanismo delle graduatorie (2 più alti + 2 vicini alla media).",
+   "Offerta: tolto \"(lunedì)\" non presente nei documenti; aggiunto che non si considerano documenti diversi dal modello.",
+   "Attenzione: aggiunte decurtazione annualità/triennio non differenziato, regole RTI e facoltà di non procedere.",
+   "Chiarire: aggiunto dubbio sulla sicurezza inclusa o aggiunta ai 1.483.463,93 €."
   ],
   "dubbi": [
-   "Non è disponibile la lettera d'invito della successiva procedura negoziata: sopralluogo, garanzia, criteri OEPV, termini e durata saranno probabilmente lì.",
-   "La colonna «incidenza 49,99%» e subappalto «si» della tabella non sono chiaramente interpretabili."
+   "Il portale indica come criterio l'offerta economicamente più vantaggiosa, ma l'avviso non lo dice: i criteri della successiva procedura negoziata arriveranno con la lettera di invito.",
+   "Durata, sopralluogo, garanzia provvisoria e termine quesiti non sono presenti nei documenti forniti."
   ],
   "citazioni_scartate_revisione": [],
-  "costo_revisione_$": 0.041
+  "costo_revisione_$": 0.042
  },
  "BE19F58656": {
   "giorno": "2026/12/03",
@@ -512,5 +513,42 @@
   ],
   "citazioni_scartate_revisione": [],
   "costo_revisione_$": 0.299
+ },
+ "BC9F6F206E": {
+  "giorno": "2026/08/06",
+  "scritta": "2026-12-04 18:33",
+  "costo_$": 0.249,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [
+   "18/12/2026",
+   "09/10/2026",
+   "11/10/2026",
+   "06/11/2026",
+   "05/10/2026"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 4,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Titolo/lavori: aggiunta la qualificazione come proposta PPP ex art. 193 c.16 e il dettaglio degli interventi minimi per cluster; tolto 'full risk ... Cluster A e B' impreciso e 'interventi opzionali tra cui climatizzazione estiva e telecontrollo' (non nell'avviso, sono le palestre, BESS ecc.).",
+   "Lavori: l'8° anno è un limite del cronoprogramma interventi (allegato tecnico), la durata 30 anni decorre dalla sottoscrizione.",
+   "Sopralluogo: la fonte è l'avviso del 07/10/2026, non una 'rettifica'; corretta la citazione.",
+   "Garanzia: aggiunto che la garanzia provvisoria non è prevista (assente nei documenti); aggiunte cauzione penali e svincolo residuo.",
+   "Criterio: la scheda indicava OEPV su delibera; l'avviso prevede valutazione comparativa di pubblica utilità con sei criteri (OEPV è della bozza per la successiva gara); elencati i criteri.",
+   "Requisiti: aggiunti pantouflage e UNI 11352.",
+   "Attenzione: tolto 'quesiti scadono oggi' (non verificabile) e 'senza attestato si rischia l'esclusione' sostituito con formulazione supportata (proposta incompleta, carenze sanabili a discrezione); aggiunta assenza prelazione.",
+   "Chiarire: eliminate le voci su valore contratto e penali (tutti campi in bianco, già indicati nei punti) e sostituite con voci su centrali termiche, perimetro e durata; citazioni ricopiate dall'avviso.",
+   "Importo: aggiunto il riferimento al §1.5 sulla discordanza complessivo/per lotto."
+  ],
+  "dubbi": [
+   "Testo di bozza di convenzione, allegato tecnico e penali non ricevuti per intero: subappalto, garanzie e fideiussioni sono verificati solo tramite gli appunti.",
+   "Il dato 215 centrali termiche e i target di risparmio derivano dagli appunti sull'allegato tecnico, non dal testo integrale.",
+   "SOA e classifiche non risultano nei documenti ricevuti.",
+   "Manca la comunicazione del portale sulle eventuali ulteriori rettifiche: il programma segnala scadenza ANAC 31/12/2026 discorde con la proroga al 18/01/2027."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.224
  }
 }

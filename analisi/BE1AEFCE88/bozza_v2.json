@@ -1,217 +1,45 @@
-```json
 {
-  "importo_totale": {
-    "valore": "Base d'asta lavori 1.483.463,93 € più oneri sicurezza 51.034,66 € = totale 1.534.498,59 €. Il portale indica 1.534.498,59 € come importo a base di gara. Discordanza: vedi contraddizioni.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Importo a base di gara: €. 1.483.463,93 di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 1.534.498,59 €"}
-    ]
-  },
-  "lavori_a_ribasso": {
-    "valore": "Non indicato in modo esplicito. Gli oneri per la sicurezza (51.034,66 €) sono dichiarati non soggetti a ribasso; non è chiarito se la manodopera rientri nell'importo ribassabile.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Importo a base di gara: €. 1.483.463,93 di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}
-    ]
-  },
-  "manodopera": {
-    "valore": "204.272,98 €",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}
-    ]
-  },
-  "oneri_sicurezza": {
-    "valore": "51.034,66 €, non soggetti a ribasso",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "€. 51.034,66 per oneri per la sicurezza non soggetti a ribasso"}
-    ]
-  },
-  "corpo_misura": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "durata": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "accordo_quadro_e_contratti_applicativi": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "soa_categorie_classifiche": {
-    "valore": "OG3 categoria prevalente (100% del lavoro), attestazione SOA classifica III bis.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Per la categoria OG3 è richiesta attestazione SOA classifica III bis."},
-      {"doc": "modello_adesione_indagine_mercato_castel porziano.docx", "testo": "Attestazione SOA categoria OG3 – classifica III bis (prevalente),"}
-    ]
-  },
-  "subappalto": {
-    "valore": "La categoria scorporabile deve essere obbligatoriamente subappaltata. Non è indicata la categoria né la quota percentuale.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "la suddetta categoria scorporabile poi deve essere obbligatoriamente subappaltata"}
-    ]
-  },
-  "criterio": {
-    "valore": "Offerta economicamente più vantaggiosa, come dichiarato sul portale. L'avviso rinvia al modello di adesione per i criteri, ma il modello non li contiene.",
-    "citazioni": [
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Criterio di aggiudicazione : Offerta economicamente più vantaggiosa"},
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "i criteri di aggiudicazione e tutte le specifiche di partecipazione, si rinvia al documento “Modello di adesione indagine di mercato”"}
-    ]
-  },
-  "punteggi_formula_prezzo": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "esclusione_anomale": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "sopralluogo": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "scadenza_offerte": {
-    "valore": "Candidature entro le ore 10:00 del 07/12/2026, a pena di irricevibilità; fa fede l'orario registrato dalla piattaforma. Data incoerente con il termine del quinto giorno: vedi contraddizioni.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "a pena di irricevibilità."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza : 07/12/2026 entro le 10:00"}
-    ]
-  },
-  "scadenza_quesiti": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "garanzie_polizze": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "pagamenti_anticipazione_sal": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "penali": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "anac_bollo": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "condizioni_partecipazione": {
-    "valore": "Soggetti dell'art. 65, comma 1, D.Lgs. 36/2023, senza cause di esclusione (artt. 94, 95, 97, 98), iscritti alla CCIAA, qualificati OG3 classifica III bis. Patente a crediti oppure SOA III o superiore in una categoria OG1-OG13 o OS1-OS35. Avvalimento non consentito.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "i quali non si trovino in alcuna delle cause di esclusione previste dagli artt. 94, 95, 97 e 98 del D.Lgs. 36/2023"},
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Gli OO.EE. devono inoltre essere in possesso della patente a crediti per la sicurezza nei cantieri edili"}
-    ]
-  },
-  "come_candidarsi_e_imprese_invitate": {
-    "valore": "Candidatura obbligatoria sulla piattaforma Maggioli Appalti&Contratti, con modello di adesione compilato in ogni parte. Saranno selezionati 12 operatori, con graduatorie su fatturato, lavori OG3 e dipendenti.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "allegando obbligatoriamente il modello di adesione disponibile sul portale, compilato in ogni sua parte."},
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "saranno selezionati n. 12 (dodici) operatori economici tra le candidature fatte pervenire nel termine stabilito dal presente avviso."}
-    ]
-  },
-  "descrizione_lavori": {
-    "valore": "Manutenzione di segmenti viari nella Tenuta di Castelporziano, su quattro tratti: Strada dal Fabbricato Castello all'ingresso Infernetto (tratto alberato); Strada dal Fontanile allo Chalet; Strada dall'ingresso Infernetto a Grotta di Piastra (in parte); Strada da Villa delle Ginestre a Malpasso.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Strada dal Fontanile allo Chalet: tutto il tratto;"},
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Strada dal Fabbricato Castello all'ingresso Infernetto: tratto alberato;"}
-    ]
-  },
-  "quantita_principali": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "autorizzazioni_permessi": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "vincoli_e_interferenze_di_cantiere": {
-    "valore": "La Tenuta di Castelporziano è un bene tutelato. Non sono indicati altri vincoli o interferenze di cantiere.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Trattandosi di un bene tutelato, non è consentito l’avvalimento"}
-    ]
-  },
-  "committente": {
-    "valore": "Ministero delle Infrastrutture e dei Trasporti, Direzione generale per l'edilizia statale e gli interventi speciali.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Ministero delle Infrastrutture e dei Trasporti"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Direzione generale per l'edilizia statale e gli interventi speciali"}
-    ]
-  },
-  "foro_controversie": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
-  },
-  "ALTRO_IMPORTANTE": {
-    "valore": "RUP ing. Fabio Mazzarella. Procedura negoziata senza bando (art. 50, c. 1, lett. d, D.Lgs. 36/2023) con consultazione di almeno dieci operatori; determina prot. 35770 del 27/11/2026; CUP D82F22001800001. L'avviso non indice una gara concorsuale. Portale: nessuna comunicazione rettificativa alla data di lettura.",
-    "citazioni": [
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Il Responsabile unico del progetto è l’ing."},
-      {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "previa consultazione di almeno dieci operatori economici, ai sensi dell'art. 50, comma 1, lett. d), del D.lgs. n. 36/2023"}
-    ]
-  },
+  "importo_totale": {"valore": "1.534.498,59 € importo a base di gara e valore complessivo dell'appalto. Rettificato/confermato dalla FAQ del 04/12/2026. L'avviso lo scompone in 1.483.463,93 € più 51.034,66 € di oneri per la sicurezza.", "citazioni": [{"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 1.534.498,59 €"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Pubblicato il 04/12/2026 FAQ_indagine di mercato"}]},
+  "lavori_a_ribasso": {"valore": "Non indicato in modo esplicito. Il testo indica che manodopera e oneri per la sicurezza non sono soggetti a ribasso.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "€. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}]},
+  "manodopera": {"valore": "204.272,98 €, compresi nell'importo a base di gara.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}]},
+  "oneri_sicurezza": {"valore": "51.034,66 €, non soggetti a ribasso.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "€. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}]},
+  "corpo_misura": {"valore": "non indicato nei documenti", "citazioni": []},
+  "durata": {"valore": "non indicato nei documenti", "citazioni": []},
+  "accordo_quadro_e_contratti_applicativi": {"valore": "non indicato nei documenti", "citazioni": []},
+  "soa_categorie_classifiche": {"valore": "OG3 Strade, categoria prevalente al 100%, classifica III bis richiesta alla data di invio dell'adesione. La FAQ del 04/12/2026 conferma che la classifica III-bis è sufficiente (rettifica).", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Per la categoria OG3 è richiesta attestazione SOA classifica III bis."}, {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "siano in possesso - alla data di invio dell’adesione all’avviso di indagine di mercato - della qualificazione per la categoria OG3 – classifica IIIbis"}]},
+  "subappalto": {"valore": "La categoria scorporabile non posseduta dal concorrente va posseduta nella prevalente e deve obbligatoriamente essere subappaltata. Quota non indicata.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "la suddetta categoria scorporabile poi deve essere obbligatoriamente subappaltata"}]},
+  "criterio": {"valore": "Offerta economicamente più vantaggiosa (indicato sul portale). Per la selezione degli invitati: graduatorie su a) fatturato, b) lavori OG3 nel triennio, c) numero dipendenti; vengono selezionati 12 operatori.", "citazioni": [{"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Criterio di aggiudicazione : Offerta economicamente più vantaggiosa"}, {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "saranno selezionati n. 12 (dodici) operatori economici tra le candidature fatte pervenire nel termine stabilito dal presente avviso."}]},
+  "punteggi_formula_prezzo": {"valore": "non indicato nei documenti", "citazioni": []},
+  "esclusione_anomale": {"valore": "non indicato nei documenti", "citazioni": []},
+  "sopralluogo": {"valore": "non indicato nei documenti", "citazioni": []},
+  "scadenza_offerte": {"valore": "07/12/2026 entro le ore 10:00, a pena di irricevibilità. Si tratta del termine per la candidatura (adesione all'indagine).", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "entro le ore 10 del : 07/12/2026 a pena di irricevibilità."}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza : 07/12/2026 entro le 10:00"}]},
+  "scadenza_quesiti": {"valore": "non indicato nei documenti", "citazioni": []},
+  "garanzie_polizze": {"valore": "non indicato nei documenti", "citazioni": []},
+  "pagamenti_anticipazione_sal": {"valore": "non indicato nei documenti", "citazioni": []},
+  "penali": {"valore": "non indicato nei documenti", "citazioni": []},
+  "anac_bollo": {"valore": "non indicato nei documenti", "citazioni": []},
+  "condizioni_partecipazione": {"valore": "Assenza delle cause di esclusione (artt. 94, 95, 97, 98 D.Lgs. 36/2023); iscrizione CCIAA per attività inerenti; patente a crediti obbligatoria, salvo esonero FAQ con SOA III o superiore; requisiti economici su fatturato, lavori OG3 e dipendenti nel triennio 2023-2025.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "i quali non si trovino in alcuna delle cause di esclusione previste dagli artt. 94, 95, 97 e 98 del D.Lgs. 36/2023"}, {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Gli OO.EE. devono inoltre essere in possesso della patente a crediti per la sicurezza nei cantieri edili ai sensi del Decreto Ministeriale 18 settembre 2024 n. 132"}]},
+  "come_candidarsi_e_imprese_invitate": {"valore": "Adesione obbligatoria sulla piattaforma Maggioli Appalti&Contratti, con modello compilato in ogni sua parte; nessun altro documento è considerato. Vietata la candidatura sia singola sia in raggruppamento (pena la non ammissione). In RTI ogni impresa compila il proprio modello.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "allegando obbligatoriamente il modello di adesione disponibile sul portale, compilato in ogni sua parte."}, {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Costituisce causa di non ammissione alla successiva procedura negoziata la presentazione della manifestazione di interesse sia in forma individuale sia, contemporaneamente, quale componente di un raggruppamento"}]},
+  "descrizione_lavori": {"valore": "Manutenzione di segmenti viari nella Tenuta di Castelporziano. L'avviso ne elenca quattro tratti; il portale indica solo Villa delle Ginestre–ingresso di Malpasso.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Lavori di manutenzione di segmenti viari:"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Lavori di manutenzione di segmenti viari: Strada da Villa delle Ginestre fino all'ingresso di Malpasso."}]},
+  "quantita_principali": {"valore": "non indicato nei documenti", "citazioni": []},
+  "autorizzazioni_permessi": {"valore": "non indicato nei documenti", "citazioni": []},
+  "vincoli_e_interferenze_di_cantiere": {"valore": "Bene tutelato: non è consentito l'avvalimento ai sensi dell'art. 132 comma 2 del Codice.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Trattandosi di un bene tutelato, non è consentito l’avvalimento ai sensi dell’art. 132 comma 2 del Codice."}]},
+  "committente": {"valore": "Ministero delle Infrastrutture e dei Trasporti, Direzione generale per l'edilizia statale e gli interventi speciali. Intervento presso la Presidenza della Repubblica, Tenuta di Castelporziano.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Ministero delle Infrastrutture e dei Trasporti"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Direzione generale per l'edilizia statale e gli interventi speciali"}]},
+  "foro_controversie": {"valore": "non indicato nei documenti", "citazioni": []},
+  "ALTRO_IMPORTANTE": {"valore": "Indagine di mercato preliminare alla negoziata, non gara. CUP D82F22001800001; RUP ing. Fabio Mazzarella; determina a contrarre prot. 35770 del 27/11/2026. Dati mancanti nel modello comportano esclusione dalla graduatoria.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Determina di autorizzazione a contrarre prot. n. 35770 del 27/11/2026"}, {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Il Responsabile unico del progetto è l’ing. Fabio Mazzarella"}]}
+  ,
   "contraddizioni": [
-    {
-      "titolo": "Importo a base di gara",
-      "dettaglio": "L'avviso indica 1.483.463,93 € come importo dei lavori (sicurezza esclusa). Il portale indica 1.534.498,59 € come importo a base di gara, comprensivo della sicurezza.",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Importo a base di gara: €. 1.483.463,93 di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 1.534.498,59 €"}
-      ]
-    },
-    {
-      "titolo": "Oggetto dei lavori (tratti)",
-      "dettaglio": "L'avviso elenca quattro tratti di manutenzione. Il titolo sul portale riporta solo il tratto da Villa delle Ginestre a Malpasso.",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Lavori di manutenzione di segmenti viari: Strada dal Fabbricato Castello all'ingresso Infernetto: tratto alberato;"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Lavori di manutenzione di segmenti viari: Strada da Villa delle Ginestre fino all'ingresso di Malpasso."}
-      ]
-    },
-    {
-      "titolo": "Termine di scadenza delle candidature",
-      "dettaglio": "L'avviso fissa il termine al quinto giorno dalla pubblicazione, ma la data indicata (07/12/2026) non corrisponde al quinto giorno né dalla firma (30/11/2026) né dalla pubblicazione sul portale (03/12/2026).",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "entro e non oltre il quinto giorno dalla data di pubblicazione del presente avviso"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza : 07/12/2026 entro le 10:00"}
-      ]
-    },
-    {
-      "titolo": "Criteri di aggiudicazione",
-      "dettaglio": "Il portale dichiara l'offerta economicamente più vantaggiosa. L'avviso rinvia al modello di adesione per i criteri, ma il modello non li contiene.",
-      "citazioni": [
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Criterio di aggiudicazione : Offerta economicamente più vantaggiosa"},
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "i criteri di aggiudicazione e tutte le specifiche di partecipazione, si rinvia al documento “Modello di adesione indagine di mercato”"}
-      ]
-    }
+    {"titolo": "Importo a base di gara", "dettaglio": "L'avviso indica 1.483.463,93 € (oneri esclusi); il portale indica 1.534.498,59 €. Prevale il valore del portale, confermato dalla FAQ del 04/12/2026.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Importo a base di gara: €. 1.483.463,93 di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 1.534.498,59 €"}]},
+    {"titolo": "Importo complessivo dell'intervento", "dettaglio": "Il portale indica 1.534.498,59 € come valore complessivo dell'appalto; la FAQ indica 2.350.018,11 € come totale dell'intervento. Gli importi si riferiscono a perimetri diversi e vanno verificati.", "citazioni": [{"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Valore complessivo dell’Appalto : 1.534.498,59 €"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "l’importo di 2.350.018,11 è il totale dell’intervento"}]},
+    {"titolo": "Patente a crediti", "dettaglio": "L'avviso la richiede senza eccezioni; la FAQ del 04/12/2026 prevede che non sia obbligatoria per chi possiede SOA classifica III o superiore. Prevale la FAQ.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Gli OO.EE. devono inoltre essere in possesso della patente a crediti per la sicurezza nei cantieri edili"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "in questo caso la patente a crediti non è obbligatoria"}]},
+    {"titolo": "Descrizione dei lavori (numero di segmenti)", "dettaglio": "L'avviso elenca quattro segmenti viari; il portale indica solo il tratto Villa delle Ginestre–ingresso di Malpasso come oggetto della gara.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Lavori di manutenzione di segmenti viari:"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Lavori di manutenzione di segmenti viari: Strada da Villa delle Ginestre fino all'ingresso di Malpasso."}]},
+    {"titolo": "Denominazione della stazione appaltante", "dettaglio": "L'avviso indica il Ministero delle Infrastrutture e dei Trasporti; il portale indica la Direzione generale per l'edilizia statale e gli interventi speciali. Probabilmente la stessa entità, ma da verificare.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Ministero delle Infrastrutture e dei Trasporti"}, {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Direzione generale per l'edilizia statale e gli interventi speciali"}]}
   ],
   "da_chiarire": [
-    {
-      "punto": "Manodopera e ribasso: non è chiaro se i 204.272,98 € di manodopera siano compresi nell'importo soggetto a ribasso (1.483.463,93 €). Va verificato prima di formulare l'offerta.",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "Importo a base di gara: €. 1.483.463,93 di cui €. 204.272,98 per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}
-      ]
-    },
-    {
-      "punto": "Criteri di aggiudicazione e formula dei punteggi: non presenti nel modello di adesione; il portale indica OEPV ma non sono indicati pesi né formula per il prezzo.",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "i criteri di aggiudicazione e tutte le specifiche di partecipazione, si rinvia al documento “Modello di adesione indagine di mercato”"}
-      ]
-    },
-    {
-      "punto": "Termine effettivo di presentazione delle candidature: occorre verificare sulla piattaforma la data e l'ora di scadenza, dato il contrasto con il termine del quinto giorno.",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "entro e non oltre il quinto giorno dalla data di pubblicazione del presente avviso"}
-      ]
-    },
-    {
-      "punto": "Categoria scorporabile non identificata nei documenti: non è indicata quale sia né la quota da subappaltare.",
-      "citazioni": [
-        {"doc": "indagine_base_rev_castel porziano.pdf", "testo": "la suddetta categoria scorporabile poi deve essere obbligatoriamente subappaltata"}
-      ]
-    },
-    {
-      "punto": "Elementi non indicati nei documenti: durata, corpo d'opera e quantità, sopralluogo, garanzie, pagamenti, penali, scadenza quesiti, foro competente, bollo e ANAC.",
-      "citazioni": []
-    }
+    {"titolo": "Ribasso non definito", "dettaglio": "Non è indicato l'importo soggetto a ribasso né la modalità di ribasso. Il testo indica solo che manodopera e oneri per la sicurezza non sono soggetti a ribasso.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "per manodopera ed €. 51.034,66 per oneri per la sicurezza non soggetti a ribasso."}]},
+    {"titolo": "Natura della procedura e dati di gara mancanti", "dettaglio": "Il documento è un'indagine di mercato preliminare: corpo/misura, durata, sopralluogo, criterio di prezzo, penali, garanzie, pagamenti, quantità e foro competente non sono indicati. Vanno reperiti nella eventuale lettera di invito.", "citazioni": []},
+    {"titolo": "Ambito di applicazione della patente e della SOA", "dettaglio": "Il modello di adesione ammette la patente a crediti oppure la SOA III in almeno una categoria OG1-OG13 o OS1-OS35, mentre l'avviso richiede OG3 classifica III bis. Va chiarito quale requisito sia effettivamente richiesto.", "citazioni": [{"doc": "modello_adesione_indagine_mercato_castel porziano.docx", "testo": "di essere in possesso della patente a crediti per la sicurezza nei cantieri edili ai sensi del Decreto Ministeriale 18 settembre 2024 n."}]},
+    {"titolo": "Requisiti economici da compilare", "dettaglio": "Nel modello i campi di fatturato annuo (2023, 2024, 2025), lavori OG3 e dipendenti sono da compilare. Dati mancanti o incompleti comportano la non inclusione in graduatoria.", "citazioni": [{"doc": "modello_adesione_indagine_mercato_castel porziano.docx", "testo": "ANNUALITA’ 2023 FATTURATO € ___________________"}]},
+    {"titolo": "Subappalto della categoria scorporabile", "dettaglio": "Il subappalto della scorporabile è obbligatorio, ma non è indicata la percentuale massima né l'eventuale quota di subappalto consentita sulla prevalente.", "citazioni": [{"doc": "indagine_base_rev_castel porziano.pdf", "testo": "la suddetta categoria scorporabile poi deve essere obbligatoriamente subappaltata"}]}
   ]
 }
-```
