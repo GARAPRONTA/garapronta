@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune di Settefrati · Frosinone · Lazio</div>
 <h1>Efficientamento energetico della palestra comunale nella frazione di Pietrafitta · Comune di Settefrati (FR)</h1>
 <div class="imp">168.360 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 04/12/2026 10:00 · tra 1 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 04/12/2026 10:00 · tra 0 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Efficientamento della palestra comunale di Pietrafitta (Settefrati), edificio a un piano in c.a. con infissi in alluminio senza taglio termico e caldaia a gas da 32 kW. Si smontano infissi (circa 60 m²) e controsoffitto (230 m²), poi si posano 14 serramenti in alluminio a taglio termico con vetro antisfondamento, portoni coibentati (16 m²), 10 motori per vasistas e un controsoffitto antiurto in lana di roccia (230 m²) con 32 plafoniere LED. In copertura fotovoltaico da 6 kWp con accumulo e solare termico con bollitore da 400 l; pompa di calore da 22 kW abbinata alla caldaia; pergola bioclimatica all&#x27;ingresso su platea in c.a. Durata 150 giorni.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Chiarimenti (6 giorni prima della scadenza)</th><td>28/11/2026 ore 10:00 <span style="color:#86868b">· passata</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>04/12/2026 ore 10:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Chiarimenti (6 giorni prima della scadenza)</th><td>28/11/2026 ore 10:00 <span style="color:#86868b">· passata</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>04/12/2026 ore 10:00 <span style="color:#c2410c">· oggi</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261128T100000"}, {"t": "Scadenza offerta", "d": "20261204T100000"}],T="GARA SUA 120/2026: Procedura aperta per l\u2019esecuzione degli interventi di efficie \u00b7 CIG BDE4A6239E",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDE4A6239E.ics";a.click();}

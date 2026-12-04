@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Libero Consorzio Comunale di Trapani · Trapani · Sicilia</div>
 <h1>Efficientamento energetico del Conservatorio di musica A. Scontrino in via Sceusa · Trapani (Libero Consorzio Comunale di Trapani)</h1>
 <div class="imp">828.125 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 9 · OS 28 · OS 7</span><span class="pill">Scadenza 28/12/2026 10:00 · tra 25 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 9 · OS 28 · OS 7</span><span class="pill">Scadenza 28/12/2026 10:00 · tra 24 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Nel Conservatorio di via Francesco Sceusa a Trapani (edificio in c.a. di tre piani, circa 3.500 m² in pianta), oggi servito da un vecchio generatore e da split, si realizza un impianto centralizzato di riscaldamento e raffrescamento VRF: 6 unità esterne in copertura, 69 unità interne a cassetta e 13 altre unità interne, circa 3.900 m di tubazioni in rame, quadri e controllo centralizzato. Per far passare gli impianti si smontano e rifanno i controsoffitti (circa 2.100 m²). Sulla copertura piana si installa un fotovoltaico da 98 kW (196 moduli su zavorre, 5 inverter). Serve l&#x27;autogru. Durata 150 giorni.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>28/12/2026 ore 10:00 <span style="color:#86868b">· tra 25 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>28/12/2026 ore 10:00 <span style="color:#86868b">· tra 24 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261228T100000"}],T="Efficientamento energetico presso il conservatorio di musica \"a.scontrino\" di tr \u00b7 CIG BDF4535037",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDF4535037.ics";a.click();}

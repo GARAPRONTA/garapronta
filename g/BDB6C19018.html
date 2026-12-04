@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Gestione Acqua Societa&#x27; per Azioni - Siglabile In Gestione Acqua Spa · Novi Ligure · Piemonte</div>
 <h1>Interconnessione di novi ligure (al) – var 004. wbs: riva rilevato interconnessione dispari da pk 1 + 732, 326 a pk 2+626,406 ed innesto su linea storica. risoluzione interferenza: fognatura dn400 nel comune di Novi Ligure (al)</h1>
 <div class="imp">989.221 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 35 · OG 6</span><span class="pill">Scadenza 16/12/2026 12:00 · tra 13 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 35 · OG 6</span><span class="pill">Scadenza 16/12/2026 12:00 · tra 12 giorni</span>
 <p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ Documenti in verifica: tra quelli scaricati non ci sono ancora bando o disciplinare. Il riassunto compare solo quando li abbiamo letti.</p>
 
 
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>16/12/2026 ore 12:00 <span style="color:#86868b">· tra 13 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>16/12/2026 ore 12:00 <span style="color:#86868b">· tra 12 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261216T120000"}],T="Interconnessione di novi ligure (al) \u2013 var 004. wbs: riva rilevato interconnessi \u00b7 CIG BDB6C19018",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDB6C19018.ics";a.click();}

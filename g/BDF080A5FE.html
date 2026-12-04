@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune di Ragusa · Ragusa · Sicilia</div>
 <h1>Percorsi accessibili tra Ibla e Ragusa Centro e nodo di interscambio della fermata Carmine (stralcio 3) · Comune di Ragusa</h1>
 <div class="imp">1.199.984 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 15/12/2026 09:00 · tra 12 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 15/12/2026 09:00 · tra 11 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Riqualificazione delle strade del centro storico di Ragusa a monte di Corso Italia (Corso Italia, via Matteotti, via Diaz, via San Vito, via Odierna, via De Stefano, via Scuole, via Ecce Homo, via Rapisardi), con marciapiedi stretti, basole consumate e dislivelli. Si bocciardano circa 4.400 m² di basole in pietra di Modica, si revisionano circa 1.100 m² di basolato e zanelle e 860 m di dentelli, si posano circa 1.400 m² di marciapiedi in masselli e 26 rampe di raccordo; fresatura (circa 11.300 m²) e riasfaltatura delle strade, nuova segnaletica. Lavori per fasi e tratti brevi, con negozi e residenti serviti. Durata 150 giorni.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>15/12/2026 ore 09:00 <span style="color:#86868b">· tra 12 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>15/12/2026 ore 09:00 <span style="color:#86868b">· tra 11 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261215T090000"}],T="Ascensori San Paolo, Carmine - Abbattimento barriere architettoniche tra Ibla e  \u00b7 CIG BDF080A5FE",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDF080A5FE.ics";a.click();}
