@@ -28,6 +28,10 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RIPRENDI: ${{ inputs.riprendi }}
         run: python tools/catena.py ${{ inputs.cig || '' }}
+      - name: Revisione via API (Sonnet rilegge per intero i documenti che decidono e corregge la scheda)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/revisione_api.py
       - name: Schede
         run: python tools/abbonati.py schede | tail -2 || true
       - name: Salva
