@@ -823,82 +823,87 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Appalto a corpo o a misura?",
-    "dettaglio": "Disciplinare e CSA dicono che l'appalto è a corpo, con importo fisso e invariabile. Il Modello 1, da firmare, fa dichiarare di prendere atto che si tratta di appalto a misura. Cambia chi sopporta il rischio sulle quantità. Firmare la dichiarazione errata può creare contestazioni.",
-    "domanda": "Confermate che l'appalto è a corpo e che la dichiarazione AC del Modello 1 (“appalto a misura”) va corretta o ignorata?",
+    "titolo": "Sopralluogo: facoltativo, ma attestazione tra i documenti?",
+    "dettaglio": "La sezione sul sopralluogo lo dichiara facoltativo e privo di effetto escludente. L'elenco dei documenti da inserire nella documentazione amministrativa include però l'attestazione di avvenuto sopralluogo. Va chiarito se manca l'attestazione e se questo comporta esclusione o soccorso istruttorio.",
+    "domanda": "Confermate che il sopralluogo è facoltativo e che l'assenza dell'attestazione di sopralluogo non comporta esclusione dalla gara?",
     "citazioni": [
      {
       "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
-      "dove": "Disciplinare, contabilizzazione",
-      "testo": "L’appalto è stipulato a corpo."
+      "dove": "Disciplinare, sopralluogo",
+      "testo": "Sopralluogo presso le aree interessate dai lavori è facoltativo."
      },
      {
-      "doc": "01_Modello 1_Domanda di partecipazione e Dichiarazioni.doc",
-      "dove": "Modello 1, dichiarazione AC",
-      "testo": "di prendere atto che si tratta di appalto a misura."
-     }
-    ]
-   },
-   {
-    "titolo": "CSA parla di generatore a gas, il progetto di pompa di calore",
-    "dettaglio": "Il CSA, documento contrattuale, cita “il nuovo generatore alimentato a gas” nelle prescrizioni per la pompa di calore. L'elenco prezzi e le relazioni prevedono invece pompe di calore aria-acqua elettriche. Un generatore a gas comporterebbe lavorazioni, norme e costi diversi.",
-    "domanda": "Confermate che l'unico generatore previsto per la palestra è la pompa di calore elettrica e che il riferimento al gas nel CSA è un refuso?",
-    "citazioni": [
-     {
-      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni Rev Finale(1).pdf.p7m",
-      "dove": "CSA, prescrizioni per l'installazione della pompa di calore",
-      "testo": "in sede di installazione e messa in servizio del nuovo generatore alimentato a gas"
-     },
-     {
-      "doc": "Elenco Prezzi Unitari e Analisi Prezzi Scuola Campo Coni Rev Finale.pdf.p7m",
-      "dove": "Elenco prezzi, impianto palestra",
-      "testo": "Fornitura e posa in opera di pompa di calore aria-acqua inverter monoblocco trifase ad"
-     }
-    ]
-   },
-   {
-    "titolo": "Carico termico palestra: 45-50 kW o 65 kW?",
-    "dettaglio": "La relazione generale indica un carico di 45-50 kW, quella esecutiva assume 65 kW. Le due pompe di calore danno 52 kW a A7/W45 e circa 42,9 kW a -7/W45. Con 65 kW l'impianto sarebbe sottodimensionato e l'impresa risponde delle prestazioni al collaudo.",
-    "domanda": "Qual è il carico termico di progetto della palestra (45-50 kW o 65 kW) e la potenza installata di 52 kW è confermata?",
-    "citazioni": [
-     {
-      "doc": "Relazione Tecnica Progetto Esecutivo Scuola_Campo_Coni 29.05.2026.pdf",
-      "dove": "Relazione tecnica 29.05.2026, tabella 11",
-      "testo": "Carico termico di progetto 45-50 kW termici"
-     },
-     {
-      "doc": "progetto.esecutivo.campo.coni.zip/PROGETTO ESECUTIVO CAMPO CONI/Relazione Esecutiva Impianto Termico Palestra Campo Coni Rev Finale.pdf.p7m",
-      "dove": "Relazione esecutiva impianto termico palestra",
-      "testo": "Il valore centrale assunto, 65 kW, è coerente"
-     }
-    ]
-   },
-   {
-    "titolo": "Superficie lastrico da coibentare: 1.110 m² o 1220 m²?",
-    "dettaglio": "CSA e CME computano 1.110 m² di coibentazione orizzontale. La relazione del 29.05 indica 1220 m², circa il 10% in più. Riguarda XPS, massetto e guaine, lavorazioni pesanti. Il riferimento va fissato prima di offrire.",
-    "domanda": "Confermate che la superficie da coibentare è 1.110 m² come da CME e che 1220 m² è un residuo di versione precedente?",
-    "citazioni": [
-     {
-      "doc": "Relazione Tecnica Progetto Esecutivo Scuola_Campo_Coni 29.05.2026.pdf.p7m",
-      "dove": "Relazione tecnica 29.05.2026, coibentazione superfici orizzontali",
-      "testo": "per una superficie complessiva di 1220 metri quadrati"
-     },
-     {
-      "doc": "progetto.esecutivo.campo.coni.zip/PROGETTO ESECUTIVO CAMPO CONI/Capitolato Speciale di Appalto Progetto Scuola Campo Coni Rev Finale(1).pdf.p7m",
-      "dove": "CSA, macro opere",
-      "testo": "isolamento estradosso del solaio piano di copertura con pannello XPS ( 1.110 m2);"
+      "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
+      "dove": "Disciplinare, documentazione amministrativa",
+      "testo": "l’attestazione di avvenuto sopralluogo in sito;"
      }
     ]
    },
    {
     "titolo": "Impresa con sola OG1: chi esegue OS28 e OG9?",
-    "dettaglio": "Il disciplinare dice che il concorrente singolo può partecipare con la sola OG1 per l'intero importo. Un altro passo vieta di eseguire direttamente le scorporabili (OS28 € 81.874,27, OG9 € 33.427,61) senza qualificazione. Serve sapere se vanno subappaltate a imprese qualificate.",
-    "domanda": "L'impresa con sola OG1 classifica III può partecipare, e le lavorazioni OS28 e OG9 devono essere subappaltate a imprese qualificate o possono essere eseguite direttamente?",
+    "dettaglio": "Il disciplinare dice che il concorrente singolo può partecipare con la sola OG1 per l'intero importo. Un altro passo vieta all'affidatario con la sola prevalente di eseguire direttamente le scorporabili (OS28 € 81.874,27, OG9 € 33.427,61) senza le relative qualificazioni. Serve sapere se vanno subappaltate a imprese qualificate.",
+    "domanda": "L'impresa con sola OG1 classifica III può partecipare, e OS28 e OG9 devono essere subappaltate a imprese qualificate o possono essere eseguite direttamente?",
     "citazioni": [
      {
       "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
-      "dove": "Disciplinare, qualificazione, scorporabili",
-      "testo": "non possono essere eseguite direttamente dall’affidatario in possesso della qualificazione per la sola categoria prevalente, se privo delle relative adeguate qualificazioni"
+      "dove": "Disciplinare, qualificazione dei lavori",
+      "testo": "€ 150.000, il concorrente singolo può partecipare con la qualificazione posseduta nella categoria prevalente per l’intero"
+     },
+     {
+      "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
+      "dove": "Disciplinare, qualificazione dei lavori, lettera b)",
+      "testo": "se privo delle relative adeguate qualificazioni, le lavorazioni riconducibili alle categorie indicate, negli"
+     }
+    ]
+   },
+   {
+    "titolo": "Revisione prezzi: ammessa o esclusa?",
+    "dettaglio": "Il CSA esclude la revisione prezzi salvo casi di legge. Il disciplinare ne disciplina l'attivazione oltre il 3% con misura del 90% dell'eccedenza. Incide sul rischio di prezzo dell'offerta.",
+    "domanda": "Confermate che si applica la clausola di revisione prezzi del disciplinare (soglia 3%, 90% dell'eccedenza) e che l'art. 38 del CSA è superato?",
+    "citazioni": [
+     {
+      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni Rev Finale(1).pdf.p7m",
+      "dove": "CSA, art. 38",
+      "testo": "Non è ammessa la revisione prezzi salvo casi particolari previsti dalla normativa vigente."
+     },
+     {
+      "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
+      "dove": "Disciplinare, revisione prezzi",
+      "testo": "Per i lavori, la revisione è attivata qualora la variazione, in aumento o in diminuzione, del costo dell’opera"
+     }
+    ]
+   },
+   {
+    "titolo": "Data della seduta pubblica: 13/11/2026 o 15/12/2026?",
+    "dettaglio": "Il frontespizio fissa l'apertura al 15/12/2026 ore 10:30. Il paragrafo sull'individuazione degli offerenti indica invece una seduta il 13/11/2026 ore 10:30, data precedente alla scadenza delle offerte.",
+    "domanda": "Confermate che la prima seduta pubblica è il 15/12/2026 alle ore 10:30 e che la data del 13/11/2026 è un refuso?",
+    "citazioni": [
+     {
+      "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
+      "dove": "Disciplinare, riepilogo dati principali",
+      "testo": "DATA APERTURA ore 10:30 del giorno 15/12/2026"
+     },
+     {
+      "doc": "def.disciplinare.lavori.frosinone.rev.signed.signed.pdf",
+      "dove": "Disciplinare, individuazione degli offerenti",
+      "testo": "Nel giorno 13/11/2026 alle ore 10:30attraverso sistema di videoconferenza"
+     }
+    ]
+   },
+   {
+    "titolo": "CSA parla di generatore a gas, il progetto è una pompa di calore",
+    "dettaglio": "Il CSA, documento contrattuale, nelle prescrizioni per la pompa di calore cita «il nuovo generatore alimentato a gas», mentre la macro-opera è una pompa di calore aria-acqua. Un generatore a gas comporterebbe lavorazioni, norme e costi diversi.",
+    "domanda": "Confermate che l'unico generatore previsto per la palestra è la pompa di calore aria-acqua elettrica e che il riferimento al gas nel CSA è un refuso?",
+    "citazioni": [
+     {
+      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni Rev Finale(1).pdf.p7m",
+      "dove": "CSA, art. 48, prescrizioni per l'installazione della pompa di calore",
+      "testo": "di installazione e messa in servizio del nuovo generatore alimentato a gas ad attenersi scrupolosamente"
+     },
+     {
+      "doc": "Capitolato Speciale di Appalto Progetto Scuola Campo Coni Rev Finale(1).pdf.p7m",
+      "dove": "CSA, art. 1, macro opere",
+      "testo": "Sistema di riscaldamento dedicato della palestra con pompa di calore aria-acqua (52 kW th);"
      }
     ]
    }

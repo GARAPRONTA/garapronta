@@ -90,8 +90,8 @@
   "chiarire": [
    {
     "titolo": "Subappalto: nominativo o rosa di subappaltatori?",
-    "dettaglio": "Il quesito 8366 conferma l'indicazione del nominativo già in gara. Il quesito 8370, pubblicato il 03.12.2026, parla invece di lavorazioni e rosa dei subappaltatori potenziali. Senza indicazione corretta il subappalto è vietato. Chi non ha già un subappaltatore individuato rischia di perdere la possibilità di subappaltare.",
-    "domanda": "In offerta va indicato il nominativo del singolo subappaltatore (disciplinare, quesito 8366) o è sufficiente la rosa di subappaltatori potenziali (quesito 8370)? Quale risposta prevale?",
+    "dettaglio": "Il quesito 8366 (risposta firmata il 01.12.2026) conferma l'indicazione del nominativo già in gara. Il quesito 8370 (risposta firmata il 03.12.2026) parla di lavorazioni e rosa dei subappaltatori potenziali. Senza indicazione corretta il subappalto è vietato. Chi non ha un subappaltatore già individuato rischia di perdere la possibilità di subappaltare.",
+    "domanda": "In offerta va indicato il nominativo del singolo subappaltatore (disciplinare, quesito 8366) o basta la rosa di subappaltatori potenziali (quesito 8370)? Quale risposta prevale?",
     "citazioni": [
      {
       "doc": "RISPOSTA AI QUESITI N 8349-8351-8354-8361-8362-8363-8366.PDF",
@@ -101,70 +101,75 @@
      {
       "doc": "PROT_PAR 0019308 DEL 03-12-2026 - DOCUMENTO QUESITO N 8370_SIGNED.PDF",
       "dove": "Risposta quesito 8370",
-      "testo": "la rosa dei subappaltatori potenziali"
+      "testo": "la rosa dei subappaltatori"
      }
     ]
    },
    {
-    "titolo": "Taglia della pompa di calore: 201, 151 o 97 kW?",
-    "dettaglio": "La voce di CME, pagata 50.203,32 €, è una macchina da 165 kW frigoriferi e 201 kW termici. La relazione impianti riepiloga 151 kW. La relazione energetica L10 riporta 97 kW termici utili. La taglia incide su costo, peso da sollevare, potenza elettrica e Conto Termico.",
-    "domanda": "Qual è la taglia della pompa di calore da fornire: quella del CME (165 kW frigoriferi, 201 kW termici), quella della relazione impianti (151 kW) o quella della relazione energetica (97 kW)? È ammessa una taglia diversa?",
+    "titolo": "Pompa di calore: quale taglia è vincolante?",
+    "dettaglio": "Il CSA dice che i dati generici della voce di CME non vincolano e rinvia al progetto IM-SF per la macchina PC01. L'impresa deve quindi dimensionare l'offerta su un elaborato la cui taglia non risulta dai documenti di gara forniti. La taglia incide su costo, peso, potenza elettrica e Conto Termico.",
+    "domanda": "Qual è la taglia (potenza termica e frigorifera) della pompa di calore PC01 vincolante per l'offerta, e le proposte migliorative possono prevedere una taglia diversa?",
     "citazioni": [
      {
-      "doc": "2_4725-G-CME-signed.pdf",
-      "dove": "CME, voce pompa di calore aria/acqua",
-      "testo": "resa frigorifera 165 kW, EER 2,10; resa termica 201 kW, COP 3,03"
+      "doc": "4_9_4725-G-CSA-signed.pdf",
+      "dove": "CSA, art. 64",
+      "testo": "non costituiscono specifica vincolante della macchina da installare"
      },
      {
-      "doc": "17_4725_IM-RT-signed.pdf",
-      "dove": "Relazione di calcolo impianti, riepilogo generale",
-      "testo": "Pompe di calore 151,00 kW"
+      "doc": "4_9_4725-G-CSA-signed.pdf",
+      "dove": "CSA, art. 64",
+      "testo": "devono essere quelle definite nel progetto IM-SF"
      }
     ]
    },
    {
     "titolo": "Accumulo 30 kWh: 4,62 moduli da 6,5 kWh non esistono",
-    "dettaglio": "Il CME computa 4,62 moduli da 6,5 kWh a 4.788,98 € l'uno, cioè 22.125,09 €. Con 4 moduli si hanno 26 kWh (circa 19.156 €), con 5 si hanno 32,5 kWh (circa 23.945 €). Il CSA rinvia la scelta del numero intero a prima della fornitura. L'impresa non sa che capacità offrire né quanto verrà pagato.",
+    "dettaglio": "Il CME computa 4,62 moduli da 6,5 kWh. Con 4 moduli si hanno 26 kWh, con 5 si hanno 32,5 kWh. Il CSA rinvia la scelta del numero intero a prima della fornitura. L'impresa non sa che capacità offrire né come verrà contabilizzata la differenza.",
     "domanda": "Quanti moduli da 6,5 kWh vanno forniti (4 o 5) e come sarà contabilizzata la differenza rispetto alla voce di CME a 4,62 unità?",
     "citazioni": [
      {
-      "doc": "2_4725-G-CME-signed.pdf",
-      "dove": "CME, voce batterie di accumulo",
-      "testo": "BATTERIE DI ACCUMULO 30 kWh *(par.ug.=30/6,5) 4,62 4,62"
+      "doc": "4_9_4725-G-CSA-signed.pdf",
+      "dove": "CSA, art. 43",
+      "testo": "derivante dalla divisione 30/6,5"
      },
      {
       "doc": "4_9_4725-G-CSA-signed.pdf",
       "dove": "CSA, art. 72",
-      "testo": "un sistema di accumulo di riferimento pari a 30 kWh, utilizzando moduli di 6,5 kWh nelle voci di prezzo."
+      "testo": "dovranno essere definiti il numero intero di moduli"
      }
     ]
    },
    {
     "titolo": "Cappotto: lana di vetro o EPS grafitato?",
-    "dettaglio": "Il CME prevede lana di vetro da 12 cm, la relazione preliminare EPS grafitato da 12 cm. Il CSA dice che il tipo definitivo va confermato dalla DL. Il cappotto vale 218.535,75 € nel CME (pareti esterne). Il materiale cambia prezzo, forniture e tempi di posa.",
-    "domanda": "Per il cappotto vale il CME/TAV 20 (lana di vetro 100 kg/m³, 12 cm) o la relazione preliminare (EPS grafitato)? Gli elaborati esecutivi saranno aggiornati prima della scadenza?",
+    "dettaglio": "Il CME prevede lana di vetro da 12 cm, la relazione preliminare EPS grafitato da 12 cm. Il CSA dice che il tipo definitivo va confermato dalla DL. Nel CME le pareti esterne valgono 218.535,75 €. Il materiale cambia prezzo, forniture e tempi di posa.",
+    "domanda": "Per il cappotto vale il CME (lana di vetro 100 kg/m³, 12 cm) o la relazione preliminare (EPS grafitato)? Gli elaborati esecutivi saranno aggiornati prima della scadenza?",
     "citazioni": [
      {
       "doc": "4_9_4725-G-CSA-signed.pdf",
       "dove": "CSA, art. 52",
-      "testo": "Il CME esecutivo riporta un isolamento termico a cappotto con pannelli in lana di vetro di densità indicativa 100 kg/m³ e spessore complessivo di 12 cm"
+      "testo": "con pannelli in lana di vetro di densità indicativa 100 kg/m³"
      },
      {
       "doc": "4_9_4725-G-CSA-signed.pdf",
       "dove": "CSA, art. 52",
-      "testo": "La relazione preliminare contiene una diversa scelta di EPS grafitato da 12 cm"
+      "testo": "diversa scelta di EPS grafitato da 12 cm"
      }
     ]
    },
    {
-    "titolo": "Formula del prezzo non selezionata nel disciplinare",
-    "dettaglio": "Il par. 17.3 contiene il segnaposto non risolto sulla formula del coefficiente economico. Il testo mostra l'interpolazione lineare sul ribasso. L'offerta economica vale 20 punti su 100, quindi la formula incide sulla strategia di ribasso.",
-    "domanda": "Quale formula si applica al coefficiente dell'offerta economica (par. 17.3)? Si conferma l'interpolazione lineare sul ribasso percentuale più conveniente?",
+    "titolo": "Penali e condizioni del CSA ancora in bozza",
+    "dettaglio": "Il CSA propone una penale dell'1 per mille giornaliero da confermare negli atti di gara e si dichiara bozza da completare (CIG, soglia SAL, ripartizione dei costi di sicurezza e manodopera). L'impresa non sa quali condizioni varranno nel contratto.",
+    "domanda": "Quali condizioni valgono per penale, soglia SAL e ripartizione dei costi di sicurezza: quelle del CSA in bozza o quelle dello schema di contratto? Verrà pubblicata una versione definitiva prima della scadenza?",
     "citazioni": [
      {
-      "doc": "00 Disciplinare di gara .pdf",
-      "dove": "Disciplinare, par. 17.3",
-      "testo": "calcolato tramite la [selezionare una delle formule di seguito indicate]:"
+      "doc": "4_9_4725-G-CSA-signed.pdf",
+      "dove": "CSA, art. 27",
+      "testo": "Tale aliquota è proposta per il presente CSA"
+     },
+     {
+      "doc": "4_9_4725-G-CSA-signed.pdf",
+      "dove": "CSA, art. 92",
+      "testo": "Il presente elaborato costituisce bozza tecnica adattata ai documenti disponibili"
      }
     ]
    }

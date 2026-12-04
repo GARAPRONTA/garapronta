@@ -4,8 +4,8 @@
   "chiarire": [
    {
     "titolo": "Su quale importo si applica il ribasso",
-    "dettaglio": "L'avviso indica 1.483.463,93 € come importo a base di gara, di cui 204.272,98 € di manodopera e 51.034,66 € di oneri per la sicurezza non ribassabili. Non dice però su quale cifra si calcola il ribasso. Conta per costruire il prezzo. Il portale indica invece 1.534.498,59 € come importo a base di gara.",
-    "domanda": "Si chiede di indicare l'importo esatto soggetto a ribasso e se la manodopera (204.272,98 €) e gli oneri per la sicurezza (51.034,66 €) sono compresi o esclusi dai 1.483.463,93 € a base di gara.",
+    "dettaglio": "Il testo dell'avviso indica 1.483.463,93 € come importo a base di gara, comprensivo di manodopera e oneri per la sicurezza. La tabella e il portale trattano invece la sicurezza come aggiunta: 1.483.463,93 € lavori + 51.034,66 € = 1.534.498,59 €. Non è chiaro se la manodopera (204.272,98 €) sia ribassabile. Serve per costruire il prezzo.",
+    "domanda": "Si chiede di indicare l'importo esatto soggetto a ribasso, se gli oneri per la sicurezza (51.034,66 €) siano compresi o aggiuntivi rispetto a 1.483.463,93 €, e se la manodopera (204.272,98 €) sia non ribassabile.",
     "citazioni": [
      {
       "doc": "indagine_base_rev_castel porziano.pdf",
@@ -20,21 +20,26 @@
     ]
    },
    {
-    "titolo": "Categoria scorporabile da subappaltare: quale?",
-    "dettaglio": "L'avviso dice che la categoria scorporabile non posseduta va subappaltata obbligatoriamente. Ma la tabella ha solo OG3 al 100%. La clausola sembra standard e non applicabile. Conta per sapere se serve un subappaltatore.",
-    "domanda": "Si chiede se esiste una categoria scorporabile e, in caso affermativo, quale e per quale importo; in caso contrario, se la clausola sul subappalto obbligatorio vada considerata non applicabile.",
+    "titolo": "Categoria scorporabile e subappalto: cosa vale",
+    "dettaglio": "L'avviso dice che la categoria scorporabile non posseduta va subappaltata obbligatoriamente, ma la tabella ha solo OG3. Nella riga OG3 compaiono inoltre «si» e «49,99 %» nelle colonne del subappalto, senza legenda. Conta per sapere se serve un subappaltatore e quanta parte si può subappaltare.",
+    "domanda": "Si chiede se esista una categoria scorporabile e, in caso contrario, se la clausola sul subappalto obbligatorio sia inapplicabile; si chiede inoltre di chiarire il significato di «si» e «49,99 %» nella riga OG3 (limite di subappalto?).",
     "citazioni": [
      {
       "doc": "indagine_base_rev_castel porziano.pdf",
       "dove": "Avviso, §3",
       "testo": "la suddetta categoria scorporabile poi deve essere obbligatoriamente subappaltata"
+     },
+     {
+      "doc": "indagine_base_rev_castel porziano.pdf",
+      "dove": "Avviso, §3, tabella categorie",
+      "testo": "OG3 Strade Attestazione si 49,99 % 1.483.463,93"
      }
     ]
    },
    {
     "titolo": "Patente a crediti o SOA: quale requisito vale",
     "dettaglio": "L'avviso richiede la patente a crediti. Il modello di adesione la ammette in alternativa alla SOA III o superiore. Chi ha la SOA OG3 III bis dovrebbe rientrare, ma conviene averne conferma scritta.",
-    "domanda": "La patente a crediti è sostituibile dalla SOA III o superiore, come indicato nel modello di adesione?",
+    "domanda": "La patente a crediti è sostituibile dalla SOA classifica III o superiore, come indicato nel modello di adesione?",
     "citazioni": [
      {
       "doc": "indagine_base_rev_castel porziano.pdf",
@@ -44,13 +49,13 @@
      {
       "doc": "modello_adesione_indagine_mercato_castel porziano.docx",
       "dove": "Modello di adesione, dichiarazioni",
-      "testo": "oppure essere in possesso di qualificazione SOA classifica III o superiore in almeno una categoria da OG1 ad OG13 o da OS1 a OS35)."
+      "testo": "oppure essere in possesso di qualificazione SOA classifica III o superiore in almeno una categoria da OG1 ad OG13"
      }
     ]
    },
    {
     "titolo": "Conferma del termine di scadenza della candidatura",
-    "dettaglio": "L'avviso parla del quinto giorno dalla pubblicazione, ma indica anche il 07/12/2026 ore 10:00, come il portale (pubblicazione 03/12/2026). Il termine esplicito prevale, ma la pena è l'irricevibilità.",
+    "dettaglio": "L'avviso parla del quinto giorno dalla pubblicazione, ma indica anche il 07/12/2026 ore 10:00, come il portale. Il portale dà pubblicazione al 03/12/2026, e il quinto giorno successivo sarebbe l'08/12/2026: le due indicazioni non coincidono. Il termine esplicito del 07/12 sembra prevalere, ma la pena è l'irricevibilità.",
     "domanda": "Si conferma che il termine ultimo per la candidatura è il 07/12/2026 ore 10:00?",
     "citazioni": [
      {
