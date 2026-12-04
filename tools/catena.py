@@ -58,6 +58,8 @@ def firma(cig, giorno):
             t = d.get("testo") or ""
             if "PAGINA DELLA GARA" in (d.get("nome") or ""):
                 t = re.sub(r"\(letta il \d\d/\d\d/\d{4}\)", "", t)
+                # orologio della pagina (es. Maggioli "Sezione data e ora ufficiale: 04/12/2026 07:51"): cambia a ogni lettura
+                t = re.sub(r"(?i)data e ora (ufficiale|corrente|attuale)\s*:?\s*\d{1,2}/\d{1,2}/\d{4}\s*\d{1,2}:\d{2}(:\d{2})?", "", t)
             h.update((d.get("nome", "") + t).encode())
     return h.hexdigest()[:16]
 

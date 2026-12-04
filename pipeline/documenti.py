@@ -1490,7 +1490,7 @@ def una(url, cart, cig="", titolo=""):
         scad_p = None
     # REGOLA: le rettifiche e le comunicazioni pubblicate sulla PAGINA della gara (non come file) sono documenti di gara:
     # sopralluogo diventato obbligatorio, scadenze spostate, chiarimenti. Il testo della pagina si salva e si legge.
-    pag = PAGINA_TESTO[0] or ""
+    pag = re.sub(r"(?i)data e ora (ufficiale|corrente|attuale)\s*:?\s*\d{1,2}/\d{1,2}/\d{4}\s*\d{1,2}:\d{2}(:\d{2})?", "", PAGINA_TESTO[0] or "")
     if len(pag) > 500 and re.search(r"rettific|comunicazion|chiariment|avvis|scadenz|proroga|sopralluog", pag, re.I) \
             and (files or os.path.exists(f"{cart}/testi.json.gz")):
         from datetime import date as _d
