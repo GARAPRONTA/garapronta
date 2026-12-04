@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 04/12/2026 00:02 · 25 giorni · 753 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 04/12/2026 06:00 · 25 giorni · 753 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 514 su 753 (68%)**
 - Sulle gare con documenti pubblici (escluse 33 a inviti): **71%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 04/12/2026 00:02 · 25 giorni · 753 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 514 |
-| nessun file trovato | 114 |
+| nessun file trovato | 112 |
 | bloccata | 70 |
 | documenti riservati agli invitati | 33 |
-| sito non raggiungibile ora | 14 |
+| sito non raggiungibile ora | 16 |
 | link senza file | 3 |
 | sito con certificato non valido | 2 |
 | file senza testo | 2 |
@@ -24,17 +24,17 @@ Ultimo aggiornamento: 04/12/2026 00:02 · 25 giorni · 753 gare di lavori (bandi
 | Motivo | Gare |
 |---|---|
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
-| da sistemare (lettore o sito) | 62 |
+| da sistemare (lettore o sito) | 60 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 58 |
 | gara a inviti (documenti solo agli invitati) | 33 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 16 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 18 |
 | gara già chiusa: l'ente ha tolto i documenti | 8 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 56 | 55 | nessun file trovato 27, bloccata 19, sito non raggiungibile ora 6, documenti riservati agli invitati 2, link senza file 1 |
+| Traspare | 56 | 55 | nessun file trovato 25, bloccata 19, sito non raggiungibile ora 8, documenti riservati agli invitati 2, link senza file 1 |
 | TuttoGare | 66 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 22 | bloccata 19, nessun file trovato 3 |
 | www.acquistinretepa.it | 2 | 17 | nessun file trovato 17 |
@@ -88,8 +88,8 @@ Ultimo aggiornamento: 04/12/2026 00:02 · 25 giorni · 753 gare di lavori (bandi
 | 2026/12/02 | BE0EA8D466 | Traspare | bloccata (HTTP 403) | https://montedoro.traspare.com/announcements/31412 |
 | 2026/12/02 | BE0E793F90 | Traspare | bloccata (HTTP 403) | https://montedoro.traspare.com/announcements/31409 |
 | 2026/12/02 | BE0DB916D4 | cloud.urbi.it | nessun file trovato | https://cloud.urbi.it/urbi/progs/urp/ur1UR038.sto?DB_NAME=l200130&headerAT=S&NodoSel=173 |
-| 2026/12/02 | BE086749F9 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_3f595ff1-10ca-47a7-1 |
-| 2026/12/02 | BE08638876 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_0fd3f7ee-8503-4849-8 |
+| 2026/12/02 | BE086749F9 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_3f595ff1-10ca-47a7-1 |
+| 2026/12/02 | BE08638876 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_0fd3f7ee-8503-4849-8 |
 | 2026/12/01 | BE0D446223 | Traspare | nessun file trovato | https://voghera.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_ |
 | 2026/12/01 | BE0C85683D | www.comune.monte-marenzo.lc.it | nessun file trovato | https://www.comune.monte-marenzo.lc.it |
 | 2026/12/01 | BE0BE91859 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8265 |
