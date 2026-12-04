@@ -2518,6 +2518,19 @@ def main():
     utenti = iscritti(key, os.environ.get("BREVO_LIST_ID", "5"))
     live, dry = os.environ.get("LIVE") == "1", os.environ.get("DRY") == "1"
     print(f"Iscritti: {len(utenti)} · modalità {'LIVE' if live else 'PROVA (solo +test)'}{' · DRY' if dry else ''}")
+    if not live:
+        # PROVA (Pierfranco, 4/12/2026): l'indirizzo +test riceve ESATTAMENTE la mail dell'abbonato di prova (Codimar:
+        # solo Lazio e Abruzzo, le sue SOA e classifiche), non quella del suo profilo Brevo (che è "Tutta Italia").
+        try:
+            prova = json.load(open("pipeline/abbonati.json"))["abbonati"][0]
+            soa_p, classi_p = leggi_soa(prova.get("soa") or "")
+            for u in utenti:
+                if "+test" in u["email"]:
+                    u.update({"soa": soa_p, "classi": classi_p, "regione": prova.get("regione") or "",
+                              "settore": "Lavori edili", "nome_prova": prova.get("nome")})
+                    print(f"  {u['email']}: profilo dell'abbonato di prova {prova.get('nome')} ({u['regione']})")
+        except Exception as e:
+            print(f"  profilo dell'abbonato di prova non letto: {e!r}")
     os.makedirs("anteprime", exist_ok=True)
     inviate = 0
     attesa = [u for u in utenti if u["settore"] != "Lavori edili"]
