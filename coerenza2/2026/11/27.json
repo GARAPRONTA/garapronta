@@ -91,7 +91,7 @@
    {
     "titolo": "Subappalto: nominativo o rosa di subappaltatori?",
     "dettaglio": "Il quesito 8366 conferma l'indicazione del nominativo già in gara. Il quesito 8370, pubblicato il 03.12.2026, parla invece di lavorazioni e rosa dei subappaltatori potenziali. Senza indicazione corretta il subappalto è vietato. Chi non ha già un subappaltatore individuato rischia di perdere la possibilità di subappaltare.",
-    "domanda": "In offerta va indicato il nominativo del singolo subappaltatore (disciplinare, quesito 8366) o è sufficiente la rosa di subappaltatori potenziali (quesito 8370)? Quale risposta prevale?",
+    "domanda": "In offerta va indicato il nominativo del singolo subappaltatore (quesito 8366) o è sufficiente la rosa di subappaltatori potenziali (quesito 8370)? Quale risposta prevale?",
     "citazioni": [
      {
       "doc": "RISPOSTA AI QUESITI N 8349-8351-8354-8361-8362-8363-8366.PDF",
@@ -107,7 +107,7 @@
    },
    {
     "titolo": "Taglia della pompa di calore: 201, 151 o 97 kW?",
-    "dettaglio": "La voce di CME, pagata 50.203,32 €, è una macchina da 165 kW frigoriferi e 201 kW termici. La relazione impianti riepiloga 151 kW. La relazione energetica L10 riporta 97 kW termici utili. La taglia incide su costo, peso da sollevare, potenza elettrica e Conto Termico.",
+    "dettaglio": "La voce di CME è una macchina da 165 kW frigoriferi e 201 kW termici. La relazione impianti riepiloga 151 kW, la relazione energetica L10 riporta 97 kW termici utili. Il CSA dice che i dati della voce di CME non sono vincolanti e che valgono le specifiche del progetto IM-SF. La taglia incide su costo, peso da sollevare, potenza elettrica e Conto Termico.",
     "domanda": "Qual è la taglia della pompa di calore da fornire: quella del CME (165 kW frigoriferi, 201 kW termici), quella della relazione impianti (151 kW) o quella della relazione energetica (97 kW)? È ammessa una taglia diversa?",
     "citazioni": [
      {
@@ -119,12 +119,17 @@
       "doc": "17_4725_IM-RT-signed.pdf",
       "dove": "Relazione di calcolo impianti, riepilogo generale",
       "testo": "Pompe di calore 151,00 kW"
+     },
+     {
+      "doc": "4_9_4725-G-CSA-signed.pdf",
+      "dove": "CSA, art. 64",
+      "testo": "devono essere quelle definite nel progetto IM-SF"
      }
     ]
    },
    {
     "titolo": "Accumulo 30 kWh: 4,62 moduli da 6,5 kWh non esistono",
-    "dettaglio": "Il CME computa 4,62 moduli da 6,5 kWh a 4.788,98 € l'uno, cioè 22.125,09 €. Con 4 moduli si hanno 26 kWh (circa 19.156 €), con 5 si hanno 32,5 kWh (circa 23.945 €). Il CSA rinvia la scelta del numero intero a prima della fornitura. L'impresa non sa che capacità offrire né quanto verrà pagato.",
+    "dettaglio": "Il CME computa 4,62 moduli da 6,5 kWh a 4.788,98 € l'uno, cioè 22.125,09 €. Con 4 moduli si hanno 26 kWh (19.155,92 €), con 5 si hanno 32,5 kWh (23.944,90 €). Il CSA rinvia la scelta del numero intero a prima della fornitura. L'impresa non sa che capacità offrire né quanto verrà pagato.",
     "domanda": "Quanti moduli da 6,5 kWh vanno forniti (4 o 5) e come sarà contabilizzata la differenza rispetto alla voce di CME a 4,62 unità?",
     "citazioni": [
      {
@@ -147,7 +152,7 @@
      {
       "doc": "4_9_4725-G-CSA-signed.pdf",
       "dove": "CSA, art. 52",
-      "testo": "Il CME esecutivo riporta un isolamento termico a cappotto con pannelli in lana di vetro di densità indicativa 100 kg/m³ e spessore complessivo di 12 cm"
+      "testo": "pannelli in lana di vetro di densità indicativa 100 kg/m³"
      },
      {
       "doc": "4_9_4725-G-CSA-signed.pdf",
@@ -164,7 +169,7 @@
      {
       "doc": "00 Disciplinare di gara .pdf",
       "dove": "Disciplinare, par. 17.3",
-      "testo": "calcolato tramite la [selezionare una delle formule di seguito indicate]:"
+      "testo": "[selezionare una delle formule di seguito indicate]"
      }
     ]
    }

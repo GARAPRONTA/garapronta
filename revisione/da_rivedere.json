@@ -14,9 +14,39 @@
   "costo_$": 0.693,
   "citazioni_scartate": [],
   "numeri_da_verificare": [
-   "30/11/2026"
+   "30/11/2026",
+   "28/11/2026"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 16,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Importo: tolta la frase \"il programma non fa tornare le somme\": 96.000,00 + 34.502,27 + 552.920,86 = 683.423,13 come nel disciplinare; il valore ANAC differisce di 0,13 €. Aggiunti manodopera, oneri sicurezza e rimborso spese 17.532,51 € + IVA.",
+   "Lavori: la gestione è di 6 anni, non \"fino a 6\". Aggiunto il progetto esecutivo a carico dell'aggiudicatario (60 giorni). Edificio \"in esercizio\" reso condizionale, come nei documenti. Cavedio e pompe di calore segnalati come dati da accertare.",
+   "Lavorazioni: nella sesta voce inserita la sicurezza, inclusa nel 9% con ponteggi, cavedio e bike sharing.",
+   "Subappalto: aggiunte le quote subappaltabili del disciplinare (OG1 49,99%, OG9 100%).",
+   "Garanzia: aggiunti l'Impegno cauzionale al 2,5% (discordante dal 2%) e la cauzione del 10% sulle penali di gestione. Il criterio ora riporta i pesi B1-B4.",
+   "Chiarimenti: la data 30/11/2026 è ora scritta con la regola (4 giorni prima della scadenza offerte). Segnalato che il disciplinare (6 giorni prima, cioè 28/11) non coincide con il bando (27/11).",
+   "Offerta e attenzione: tolto \"domani\", non verificabile. La data di scadenza è riportata con il dato del bando. Corretta la frase sulle \"ricevute\": il sopralluogo dà un'attestazione. Aggiunti ANAC e bollo.",
+   "Chiarire n. 1: corretto il percorso del documento del Modello A (era indicato dentro pfte.pef.zip) e ripristinata la citazione esatta con l'apostrofo originale.",
+   "Chiarire n. 2: il Modello A.6 compare nell'elenco della Busta A (par. 19) del disciplinare, non nella \"serie amministrativa\" dei modelli.",
+   "Chiarire (decorrenza della concessione): tolto perché il dettaglio citava date PEF (gennaio 2027-dicembre 2032) non sostenute da alcuna fonte. Il punto è ora nei dubbi.",
+   "Chiarire (cavedio): tolto per fare spazio a punti più rilevanti, perché il capitolato tecnico rinvia la finitura al progetto esecutivo. Il punto è ora nei dubbi.",
+   "Pompe di calore: aggiunti computo e relazione generale (18 kW) e il carico di progetto di 23,9 kW. La domanda sul computo era superflua, perché il computo usa 2 × 9 kW.",
+   "Aggiunte due discordanze reali che cambiano l'offerta: isolante (lana di vetro del computo contro celle chiuse del capitolato tecnico) e manodopera ribassabile nel modello di offerta."
+  ],
+  "dubbi": [
+   "La pagina del portale con rettifiche e comunicazioni non è tra i documenti ricevuti: scadenza offerte, scadenza quesiti e prima seduta sono verificati solo su bando e disciplinare.",
+   "La bozza di convenzione dice che la concessione decorre dal collaudo e poi dalla stipula, e lascia in bianco la durata. Il PEF cita un riscatto del bene nel 2036, incompatibile con i 6 anni. Non è verificabile quale decorrenza valga.",
+   "Cavedio: il computo prevede porfido 3 cm più tappeto 3 cm, l'analisi prezzi binder 4 cm più tappeto 3 cm. Il capitolato tecnico (§ 15.3) rinvia la finitura al progetto esecutivo. Il capitolato speciale (art. 66) lo misura a voci singole, mentre il computo lo prezza a opera compiuta (847,24 €/m).",
+   "Il disciplinare cita una soglia di sbarramento per l'offerta tecnica ma non ne indica il valore. Il termine per eseguire il sopralluogo non è indicato.",
+   "Il contributo richiede l'affidamento entro il 31/12/2026, ma il contratto non può essere stipulato prima di 35 giorni dalle comunicazioni di aggiudicazione: i tempi vanno verificati con la stazione appaltante.",
+   "Il capitolato speciale descrive un appalto di lavori e rinvia al bando per le categorie SOA, mentre la gara è una concessione e le categorie sono nel disciplinare."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.52
  },
  "BDD8E030BE": {
   "giorno": "2026/11/18",
@@ -24,9 +54,31 @@
   "costo_$": 0.179,
   "citazioni_scartate": [],
   "numeri_da_verificare": [
-   "24/11/2026"
+   "24/11/2026",
+   "28/11/2026"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 3,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Lavori: tolto 'circa 07:30-17:00', sostituito con l'orario scritto nei documenti (07:30/08:00 – 16:30/17:00); aggiunte maggiorazioni 25%-60%, assenza di minimo garantito e interventi nei comuni confinanti.",
+   "Requisiti: la SOA OG1 non è rigidamente 'a pena di esclusione' per chi può andare in RTI o dichiarare il subappalto necessario nel DGUE; aggiunto che l'omissione della dichiarazione comporta l'esclusione senza soccorso istruttorio. Precisato che la White List grava su chi esegue le attività a rischio.",
+   "Subappalto: tolto il riferimento 'Schema di contratto, art. 23', non verificabile (appunti: art. 25 non esaminato). Aggiunto che il subappalto non è ulteriormente subappaltabile.",
+   "Garanzia: precisato che i 180 giorni di validità decorrono dalla presentazione dell'offerta e che la definitiva va costituita alla stipula.",
+   "Chiarimenti: la data 24/11/2026 è calcolata, quindi scritta con la regola (10 giorni prima del 04/12/2026); aggiunto il termine di pubblicazione delle risposte (6 giorni prima, 28/11/2026).",
+   "Offerta: aggiunti a pena di esclusione la stima dei costi aziendali di sicurezza e manodopera e il contributo ANAC di 220,00 €.",
+   "Attenzione: aggiunta l'esclusione anche per giustificazioni della manodopera ritenute insufficienti e il rischio di esclusione per omessa dichiarazione di subappalto necessario OG1.",
+   "Chiarire: nella voce penali aggiunta la citazione del capitolato; nella voce durata accorciate le citazioni per evitare problemi di a capo."
+  ],
+  "dubbi": [
+   "Non è stata fornita la pagina del portale con eventuali rettifiche e comunicazioni: la scadenza del 04/12/2026 ore 09:00 va confermata lì, perché il bando la rinvia alla piattaforma.",
+   "Il testo del disciplinare fornito si interrompe al §25: eventuali clausole successive non sono verificabili.",
+   "Il disciplinare riporta, per la fase esecutiva, requisiti come abilitazione UNI EN 1176-7 per aree ludiche e agronomo, che non sembrano coerenti con l'oggetto (probabile testo copiato): da verificare."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.174
  },
  "BDDB5B0E8C": {
   "giorno": "2026/11/19",
@@ -34,7 +86,29 @@
   "costo_$": 0.191,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 2,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Durata: decorre dal verbale di consegna (CSA art. 2.8), non genericamente dalla consegna.",
+   "Requisiti: aggiunta iscrizione CCIAA 'per attività coerenti' e documenti da allegare; la patente a crediti è del CSA art. 2.5 (15 crediti), non requisito dell'avviso.",
+   "Rimosso 'circa 47.550 kg' e 'circa' sulle date; 47.550 kg viene dal computo.",
+   "Subappalto: precisato che l'avviso indica OG6 'NO' e che serve autorizzazione; aggiunta discordanza.",
+   "Garanzia: aggiunta durata 180 giorni e maggiorazione per ribassi; chiarito che il CSA è incoerente sulla soglia.",
+   "Chiarimenti e criterio: aggiunti criteri di selezione degli invitati, rotazione, sorteggio.",
+   "Tolta la scadenza chiarimenti 'tra 2 giorni' e 'tra 6 giorni' (non verificabili).",
+   "Chiarire: tolte le domande su staffaggi, saldature e ripristini (citazioni da documenti non forniti per intero, le citazioni non erano verificabili sul testo); staffaggi 170/176 resta in attenzione dagli appunti.",
+   "Citazione quadro economico corretta: il testo si trova nel CSA, art. 1.3.1."
+  ],
+  "dubbi": [
+   "Le discordanze su staffaggi (170/176), saldature in opera, ripristini e bonifiche escluse derivano da elaborati non forniti per intero; sono sostenute dagli appunti ma non ricontrollabili qui.",
+   "Lavorazioni (61/21/18%) derivano dal computo non fornito per intero.",
+   "Non è nota la data di pubblicazione del termine dell'offerta economica."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.238
  },
  "BDBD9DE5C4": {
   "giorno": "2026/11/11",
@@ -42,10 +116,32 @@
   "costo_$": 0.391,
   "citazioni_scartate": [],
   "numeri_da_verificare": [
-   "2.898,50",
-   "2.007,50"
+   "2.007,50",
+   "2.898,50"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 5,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Tolto \"Mancano 11 giorni\": dipende dalla data di lettura e nessun documento la fissa; resta la scadenza 14 dicembre 2026 ore 12:00.",
+   "Scadenza quesiti e risposte scritte con la regola: 6 giorni prima del 14/12 = 8/12; risposte almeno 4 giorni prima = entro il 10/12.",
+   "Punto di attenzione: la discordanza a corpo/a misura è tra disciplinare e bando (non CSA); aggiunto il riferimento ai chiarimenti entro l'8 dicembre 2026.",
+   "Subappalto: il limite del 50% è nel CSA di progetto (la copia del CSA non lo contiene); fonte corretta.",
+   "Quesito categoria: il CSA di progetto non indica OG3 come \"prevalente\" in senso proprio, ma come unica categoria con OS24.",
+   "Quesito cauzione: tolta la stima \"decine di migliaia di euro\" non sostenuta dai documenti; indicato l'articolo 36 del CSA.",
+   "Quesito cubetti: tolto il riferimento \"voce 34\" non confermato dal computo."
+  ],
+  "dubbi": [
+   "Durata dei lavori: disciplinare, bando e CSA dicono 207 giorni, ma la determina a contrarre riporta 212 e il documento dei criteri di valutazione 210: verificare.",
+   "Codici di gara: il CIG del bando è BDBD9DE5C4, mentre il CSA e le tavole riportano B77AF9AB01 come CIG; la determina cita anche un CUP intervento diverso.",
+   "Gli appunti segnalano differenze interne al computo (quantità di tratti, voce a 424 t) e tra sicurezza SIS (€ 38.766,35) e SC.04 PSC (€ 20.655,79): somma non verificabile sul computo completo.",
+   "L'importo ribassabile € 1.140.946,18 non coincide con la formula del quadro economico (A.3-A.1.a-A.1.b = € 1.161.601,97): da verificare.",
+   "Il cronoprogramma e il PSC riportano date del 2025-2026, incoerenti con i termini di gara."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.47
  },
  "BE03460E51": {
   "giorno": "2026/11/30",
@@ -53,10 +149,33 @@
   "costo_$": 0.396,
   "citazioni_scartate": [],
   "numeri_da_verificare": [
-   "11/12/2026",
-   "08/12/2026"
+   "08/12/2026",
+   "11/12/2026"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 4,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Manodopera scritta 202.768,77 (i documenti di gara hanno il refuso 202.768.77; il CSA e il computo SIM riportano 202.768,77).",
+   "Subappalto: il disciplinare §11.2 non pone soglie; il 20% PMI è nel CSA art. 2.15 (non 'pag. 24'), con possibilità di percentuale diversa.",
+   "Sopralluogo: la richiesta va al RUP all'indirizzo indicato; tolto il riferimento a 'Allegato 3' non sostenuto per la modalità e aggiunti i riferimenti §7.10 e §19.1.9.",
+   "Garanzia: aggiunta validità 180 giorni; fonte CSA art. 2.13 conservata.",
+   "Chiarimenti: eliminato il 'mancano 12 giorni' (dipende dalla data di consultazione e non è nei documenti).",
+   "Offerta valida 180 giorni dalla scadenza del termine (disciplinare §12.5).",
+   "Punto 'Punti facili' rinominato Offerta tempo e completato con il limite oltre 30 giorni e l'obbligo di 6 giorni/doppio turno.",
+   "Aggiunta causa di esclusione dell'offerta tecnica; senza soccorso istruttorio per sicurezza aziendale e manodopera.",
+   "Tolto il quesito sulla pompa di calore (133/266 kW): il PCLIM indica 133 kW in due moduli, discordanza non rilevante per l'offerta; la domanda sulla soglia riformulata.",
+   "Durata: aggiunto 'naturali e consecutivi'."
+  ],
+  "dubbi": [
+   "Il computo non è stato riesaminato nel testo fornito: le quantità (453,86 m², 198,00 m², 91 plafoniere, 39 ventilconvettori) si basano sugli appunti.",
+   "Il bando cita l'art. 91 c.5 e il disciplinare l'art. 108 c.9 per i costi aziendali di sicurezza: stessa sostanza, riferimento normativo diverso.",
+   "Le percentuali delle lavorazioni (44/21/7/7/6/8) sono derivate dal riepilogo del computo e non sono state ricalcolate."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.393
  },
  "BE098C791C": {
   "giorno": "2026/12/01",
@@ -66,7 +185,26 @@
   "numeri_da_verificare": [
    "11/12/2026"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 3,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Sopralluogo: il disciplinare lo dichiara facoltativo (non causa di esclusione); la scheda lo dava obbligatorio.",
+   "Chiarimenti: aggiunta la regola (3 giorni feriali / 4 giorni prima della scadenza) e riferimento corretto 9.3.2.",
+   "Requisiti: aggiunto importo OG1 e precisazione sulle soglie delle scorporabili.",
+   "Offerta: indicati gli elementi a pena di esclusione (ribasso, oneri sicurezza aziendali, manodopera) e che il ribasso si applica all'importo comprensivo di manodopera.",
+   "Criterio: precisato il sorteggio del metodo di anomalia.",
+   "Chiarire: tolte citazioni non verificabili nei testi forniti (elenco prezzi, relazione esecutiva 65 kW, CSA 1.110 per file diverso) lasciando solo quelle ritrovate; nel CSA art. 2 ricordata la discordanza di somme (904.750,04) non rilevante."
+  ],
+  "dubbi": [
+   "Le citazioni su carico 65 kW ed elenco prezzi provengono dagli appunti, non dai testi forniti per intero.",
+   "Il disciplinare riporta una seduta del 13/11/2026 per l'individuazione degli offerenti, incoerente con l'apertura del 15/12/2026: non verificabile se rettificata dal portale.",
+   "Non è fornita la pagina del portale con eventuali rettifiche."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.396
  },
  "BDFCAFB4E7": {
   "giorno": "2026/11/27",
@@ -74,7 +212,31 @@
   "costo_$": 0.465,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 11,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Sopralluogo: la scheda indicava solo l'accompagnamento del 10.12.2026; i quesiti 8372, 8380 e 8381 precisano che è possibile anche in autonomia dall'esterno e che il 10.12 è improcrastinabile solo per entrare nell'edificio (spostamento all'11 non concesso). Aggiunta l'attestazione Mod. 07.",
+   "Lavorazioni: aggiunta la voce sicurezza speciale (59.164,71 €, 7%), mancante nel riparto.",
+   "Chiarire pompa di calore: tolto il prezzo di 50.203,32 €, non sostenuto da alcuna fonte; aggiunta la precisazione del CSA art. 64 sulle specifiche IM-SF.",
+   "Chiarire accumulo: sostituiti i 'circa' sugli importi con i valori esatti (19.155,92 € e 23.944,90 €).",
+   "Citazioni accorciate (cappotto e formula) per evitare a-capo nel testo originale.",
+   "Requisiti: aggiunti l'esito dei quesiti su OG9/OG11 (nessuna scorporabile) e la white list.",
+   "Garanzia: aggiunti intestazione al Comune, validità 180 giorni e riduzioni.",
+   "Aggiunti ANAC 90 € e vincolo di 180 giorni dell'offerta.",
+   "Attenzione: aggiunte le discordanze sul progetto di assorbimento (disciplinare vs quesito 8338), le cause di esclusione (protocollo di legalità, patto di integrità, prezzi fuori busta) e il refuso PNRR con la clausola occupazionale del 30%.",
+   "Punti facili: riscritto con i sub-criteri 1.1, 1.2 e 1.3 e i chiarimenti 8366 e 8388."
+  ],
+  "dubbi": [
+   "La classifica OG1 III copre importi fino a 1.033.000 €, ma i documenti non riportano il limite: non verificabile dai testi forniti.",
+   "Il CSA si dichiara bozza tecnica da completare (categorie SOA, CIG, soglia SAL, accumulo, materiali isolanti): non è chiaro se sarà aggiornato prima della scadenza.",
+   "Il PSC risulta da completare dal CSP, con computo analitico della sicurezza ancora da definire: non è chiaro se i 59.164,71 € cambieranno.",
+   "Il CIG lavori è indicato come BDFCAFB4E7 nei quesiti, ma il CSA e il PSC lo riportano ancora come da definire."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.25
  },
  "BDEA04A7FC": {
   "giorno": "2026/11/25",
@@ -82,10 +244,36 @@
   "costo_$": 0.406,
   "citazioni_scartate": [],
   "numeri_da_verificare": [
-   "05/01/2027",
-   "01/01/2027"
+   "01/01/2027",
+   "12/01/2027",
+   "05/01/2027"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 4,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Lavori: i 21.668 mq di pavimentazioni non sono tutti in terra stabilizzata; la relazione tecnica elenca terra stabilizzata, misto stabilizzato, conglomerato drenante, ghiaia e gomma colata.",
+   "Requisiti: la ISO 9001 è richiesta per classifiche pari o superiori alla III (disciplinare § 6.2), non 'da verificare'. Aggiunti white list a pena di esclusione, divieto di avvalimento per OS25, sede operativa a Roma e Albo Gestori Ambientali (condizioni di esecuzione).",
+   "Subappalto: aggiunti il limite del 49,99% per OS24, la possibilità di soglia PMI diversa e il divieto di ulteriore subappalto.",
+   "Garanzia: aggiunte la validità di 180 giorni e le percentuali di riduzione.",
+   "Criterio e offerta: aggiunte la prima seduta del 12/01/2027 ore 14:00, l'indicazione di oneri aziendali e manodopera in offerta e l'inammissibilità delle offerte sopra base d'asta.",
+   "Chiarimenti: precisata la regola di calcolo delle due date (10 e 6 giorni prima di 11/01/2027).",
+   "Punto da chiarire sui motori: le date 2022/2024/2026 sono nell'art. 16 del CSA, non in una 'premessa'.",
+   "Punto da chiarire sulla durata: tolto '§ 3' per la relazione generale (non verificabile); aggiunti bando e art. 07 del CSA tra le fonti della decorrenza dal primo contratto applicativo.",
+   "Riferimento della firma digitale: la citazione sta nel § 13 del disciplinare, non in sezioni con titoli diversi."
+  ],
+  "dubbi": [
+   "Non è stata fornita la pagina della gara sul portale con rettifiche e comunicazioni: eventuali modifiche a scadenze o documenti non sono verificabili.",
+   "Le date 01/01/2027 e 05/01/2027 sono calcolate dalla regola del disciplinare e non compaiono come date esplicite.",
+   "Relazione generale troncata nel testo ricevuto: la decorrenza dei 48 mesi e le sezioni sui prezzi non sono verificabili per intero.",
+   "Il CIG del modulo di domanda non è leggibile: verificare BDEA04A7FC sul bando.",
+   "Il costo dello smaltimento rifiuti resta incerto finché non arriva la risposta al quesito sul CSA.",
+   "Le quantità del computo (lampioni, altalene, alberi, ecc.) non sono verificabili sul testo originale completo."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.477
  },
  "BE0EE99B53": {
   "giorno": "2026/12/02",
@@ -95,10 +283,31 @@
   "numeri_da_verificare": [
    "478.892,53",
    "473.584,91",
-   "08/01/2027",
-   "12/01/2027"
+   "12/01/2027",
+   "08/01/2027"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 4,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Lavori: aggiunto che la superficie 2250 mq è della relazione e il CSA dice 2252 mq; durata precisata come dal verbale di consegna.",
+   "Requisiti: white list ammessa anche con sola domanda di iscrizione; riferimenti §15-16.",
+   "Sopralluogo: aggiunta la precisazione che nessun termine è indicato e che è rilasciata attestazione.",
+   "Garanzia: precisato che la validità decorre dalla presentazione dell'offerta e che non si applicano riduzioni.",
+   "Soglia tecnica: precisato che vale sui punteggi non riparametrati; A.1.1 è discrezionale, non un punto facile.",
+   "Offerta: aggiunti prima seduta (19/01/2027 ore 10:00) e vincolo 180 giorni.",
+   "Chiarire: tolte citazioni non verificabili parola per parola nei documenti forniti (relazione generale, disciplinare 2040 mq, schema di contratto, penali dello schema); citazioni ricollegate a testi presenti (disciplinare §13, CSA 2252 mq, art. 2.27.1); aggiunta discordanza 32/35 giorni per la stipula.",
+   "Importo: il CSA scrive che 463.054,77 comprende la sicurezza, mentre il disciplinare somma sicurezza a parte; discordanza già segnalata."
+  ],
+  "dubbi": [
+   "Quantità (2250, 2346, 2040 mq), lista lavorazioni, schema di contratto e relazione generale non sono nel testo fornito: verificate solo tramite appunti.",
+   "Il disciplinare indica una determina del 01.12.2026, successiva a date di progetto del 2025: non verificabile.",
+   "Rettifiche e comunicazioni della pagina del portale non fornite in testo: la scadenza del 18/01/2027 si basa sul controllo del programma."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.319
  },
  "BA32C117F7": {
   "giorno": "2026/02/02",
@@ -107,10 +316,29 @@
   "citazioni_scartate": [],
   "numeri_da_verificare": [
    "28/02/2026",
-   "25/02/2026",
-   "03/12/2026"
+   "25/02/2026"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 2,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Tolto che l'aggiudicazione definitiva sia a Laghetto Conglomerati: gli appunti dicono che la comunicazione con la determina CQ/1656/2026 non indica l'aggiudicataria. Laghetto risulta solo seconda in graduatoria (40,823%).",
+   "Eliminato il punto da chiarire su 'proposta a RXP, definitiva a Laghetto': il nome dell'impresa proposta nel verbale non è compilato e il ribasso 44,903 di RXP non è in nessuna fonte.",
+   "Eliminata la data 'oggi, 03/12/2026', che nessun documento riporta.",
+   "Corretta l'avvertenza sull'esclusione automatica: 'Con 7 offerte valide scatta' è stato sostituito da 'almeno cinque offerte valide'. Le offerte valide e la soglia di anomalia non risultano dal verbale.",
+   "Chiarimenti: aggiunto 'naturali' ai 7 giorni, come nella lettera di invito.",
+   "Penale: 'molto diversi' ridotto a 'diversi', perché non c'è un calcolo che lo dimostri.",
+   "Citazioni dei punti da chiarire: indicati gli articoli del capitolato (058, 071, 066, 072)."
+  ],
+  "dubbi": [
+   "La pagina del portale con rettifiche e comunicazioni non è stata fornita per intero: scadenza 04/03/2026 ore 14:00, plichi, soccorso istruttorio e verbale sono verificati solo tramite gli appunti.",
+   "Non risultano nei documenti il termine e le modalità di prenotazione del sopralluogo.",
+   "Il nome dell'aggiudicataria e la soglia di anomalia non risultano dai documenti."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.19
  },
  "BE1073389A": {
   "giorno": "2026/12/02",
@@ -135,19 +363,65 @@
   "costo_$": 0.732,
   "citazioni_scartate": [],
   "numeri_da_verificare": [
-   "3.498.005,46",
+   "917.390,38",
    "3.419.909,78",
+   "3.045.554,71",
+   "3.498.005,46",
    "03/12/2026"
   ],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 2,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Rimosso dalla scheda 'Punti facili' B.2 5/6 e B.3 'max 4' erano ok, ma aggiunte B.4 e B.5 (certificazioni tabellari)",
+   "Aggiunta manodopera tra i punti (discordanza vera 1.070.920,36 vs 917.390,38)",
+   "Aggiunti dettagli sopralluogo (modalità, termine, 3 giorni, attestato) e validità offerta/garanzia 270 giorni",
+   "Corretta la fonte della manodopera nel chiarire (art. 3 disciplinare, art. 1.3 capitolato)",
+   "Descrizione lavori: aggiunti pianta circolare, 16 posti letto, accesso solo sterrato; non c'è un ristoro previsto",
+   "Punteggi: segnalata discordanza 80/70 anche nel punto Offerta e citazione 'TOTALE 70' aggiunta",
+   "Sostituito 'Disciplinare art. subappalto' con riferimenti di articolo esatti"
+  ],
+  "dubbi": [
+   "Scadenza offerte e termini quesiti non indicati nei documenti forniti; la pagina del portale con rettifiche non è stata fornita.",
+   "Il bando non è tra i documenti forniti: eventuali rettifiche o differenze non verificabili.",
+   "Disciplinare e capitolato richiamano ospedale 'S. Rosa' e 'Belcolle' per lo stesso sito; non verificabile il perimetro esatto.",
+   "Il valore ANAC 5.596.809,00 € non è riconducibile ai documenti (valore globale stimato 5.518.713,06 €)."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.6
  },
  "BDE9F6AF20": {
   "giorno": "2026/11/25",
   "scritta": "2026-12-03 18:18",
   "costo_$": 0.165,
   "citazioni_scartate": [],
-  "numeri_da_verificare": [],
-  "rivista": false
+  "numeri_da_verificare": [
+   "201.991,49"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 3,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Rimossa l'attenzione sulla scadenza discorde: portale e disciplinare coincidono (12/01/2027 offerte, 13/01/2027 prima seduta).",
+   "Importo: aggiunto quinto d'obbligo €1.683.262,40 e oneri interferenze non quantificati.",
+   "Patente a crediti: richiesta a chi non ha SOA classifica III o superiore (la scheda era ambigua).",
+   "Sopralluogo: fonte corretta; aggiunta qualifica dell'incaricato e attestazione tra i documenti.",
+   "Garanzia: aggiunta validità 240 giorni e sanabilità dell'errato ammontare (art. 15).",
+   "Punti facili: specificati i punteggi tabellari.",
+   "Lavori: aggiunti servizio tecnico/gestionale e tempi 2h/24h.",
+   "Citazione penali: articolo corretto (art. 34) e testo esatto; citazioni di garanzia e oneri rese esatte.",
+   "Aggiunti contributo ANAC e foro (discordanza TAR/Foro di Pescara)."
+  ],
+  "dubbi": [
+   "Termine di richiesta sopralluogo non presente nei documenti forniti (forse nei chiarimenti sul portale, non visibili).",
+   "Il disciplinare dice ANAC €220,00 mentre gli appunti riportano oneri ANAC €880,00 nella delibera (probabilmente stazione appaltante): da verificare."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.17
  },
  "BE1AEFCE88": {
   "giorno": "2026/12/03",
@@ -155,7 +429,28 @@
   "costo_$": 0.064,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 3,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Rimosso 'tra 3 giorni' dall'attenzione: data relativa non verificabile dai documenti; resta la data fissa.",
+   "Importo: la scheda indicava manodopera come 'di cui' dei 1.534.498,59 €; l'avviso la lega ai 1.483.463,93 € a base di gara. Riportata la discordanza avviso/portale e rimossa l'equivalenza implicita.",
+   "'Al 100% dell'importo lavori' sostituito con 'prevalente': la tabella mostra anche 49,99% in modo incoerente, non va affermato come dato certo.",
+   "Lavori: descrizione completa del tratto Infernetto–Grotta di Piastra (solo ponticello e porzioni).",
+   "Requisiti: aggiunti iscrizione CCIAA e assenza cause di esclusione, mancanti.",
+   "Criterio: precisato che i punteggi non sono indicati e che la selezione dei 12 avviene con graduatorie; fonte aggiunta.",
+   "Attenzione: aggiunte la causa di non ammissione per doppia partecipazione e le regole sulle annualità; aggiunta la nota sull'assenza di un importo a ribasso esplicito.",
+   "Chiarimenti: aggiunta l'assistenza Help Desk, che non risponde a quesiti di gara.",
+   "Citazione portale del primo quesito accorciata per essere copia esatta del testo."
+  ],
+  "dubbi": [
+   "La tabella dell'avviso riporta incidenza 49,99% e 100 per OG3: non verificabile quale valga.",
+   "Data di scadenza dei quesiti, sopralluogo, garanzia provvisoria, durata e punteggi di valutazione non sono presenti nei documenti forniti (verranno nella lettera di invito)."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.041
  },
  "BE19F58656": {
   "giorno": "2026/12/03",
@@ -163,7 +458,31 @@
   "costo_$": 0.505,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 3,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Lavori: «circa 20 posti auto» corretto in 20 posti auto (18 ordinari, 2 per disabili), come da CSA art. 32.",
+   "Lavori e chiarimenti: aggiunta la discordanza sulla durata, 181 giorni naturali (disciplinare) contro sei mesi di calendario (CSA art. 10), e nuovo punto da chiarire.",
+   "Requisiti: la fonte «rettifica portale 03/12/2026» era errata, perché si tratta della risposta al quesito #1. Aggiunta l'alternativa OG3 classifica III e specificato che l'incremento del quinto viene dalla risposta al quesito.",
+   "Sopralluogo: aggiunti termine (entro la scadenza della gara) e soggetti abilitati. Tolto il rinvio a una sezione non riportata, che è un residuo del documento.",
+   "Garanzia: precisato che la provvisoria è «non prevista» e che il richiamo all'incameramento è il punto discordante. Aggiunta la garanzia definitiva 5%.",
+   "Criterio: aggiunta l'inversione procedimentale.",
+   "Base di ribasso: il disciplinare stesso dice che il ribasso si applica a lavori più quota manodopera, quindi la formulazione «incerta» è stata precisata. La citazione dello schema di contratto, che non è tra i testi forniti, è sostituita con CSA art. 4 e disciplinare.",
+   "Soglia di anomalia: le citazioni sono state riportate esattamente come nel testo, con riga intera.",
+   "Tolto il punto su fotinie e irrigazione (120/220 fotinie, 12/16 stazioni) perché le citazioni non erano copiabili dai documenti forniti. Il dato resta in «lavori»; il CSA fissa 120 fotinie come riferimento contrattuale.",
+   "Aggiunti punti su bollo e ANAC (€ 77,00), pagamenti e penali, cure del verde dopo l'ultimazione e discordanza sul numero della gara (SUA 124 sul portale, 125 nel disciplinare)."
+  ],
+  "dubbi": [
+   "Il campo «lavorazioni» è vuoto: i documenti forniti non permettono di ricostruirlo con certezza nel formato atteso.",
+   "Il CSA richiede la polizza «per l'affidamento sotto soglia», ma il valore supera la soglia di legge per la sola garanzia definitiva: la lettura va verificata nello schema di contratto, non fornito.",
+   "Il contributo ANAC è € 77,00 nel disciplinare e € 445,00 nel quadro economico: nella scheda vale il disciplinare.",
+   "Gli importi delle categorie SOA e la ripartizione per voci richiedono l'attribuzione analitica delle voci del computo, ancora da completare secondo il CSA."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.364
  },
  "BE176A939C": {
   "giorno": "2026/12/03",
@@ -171,6 +490,29 @@
   "costo_$": 0.313,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
-  "rivista": false
+  "rivista": true,
+  "rivista_il": "2026-12-04",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 4,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Titolo: tolto 'Comune di Fondi (LT)' non toccato; invariato nella sostanza (titolo già corretto).",
+   "Lavori: aggiunto 'su strada comunale' per Gegni e Moi, durata 'naturali e consecutivi' e il limite 4/5 giorni consecutivi.",
+   "Requisiti: la patente a crediti non è nel disciplinare ma nel CSA; riferimenti corretti a CSA artt. 2.4 e 2.6, rimossa l'imprecisione 'esenzione solo con SOA'.",
+   "Sopralluogo: precisato che si può prenotare una sola giornata.",
+   "Garanzia: aggiunti validità 180 giorni, riduzioni e aumento della definitiva per ribassi oltre 10%; fonte disciplinare §12.",
+   "Criterio: aggiunti riferimenti §21 e metodo A.",
+   "Offerta: aggiunti obbligo di ricevuta ANAC anche nella busta economica e indicazione di costi manodopera e sicurezza aziendale; inserito punto di attenzione.",
+   "Revisione prezzi: citazione disciplinare completata con 'art. 60 D. Lgs 36/2023'; citazione CSA corretta a copiare il testo esatto (art. 2.30).",
+   "Tubazioni: la domanda precedente (PVC DE 630 in elenco prezzi) era imprecisa; l'elenco prezzi riporta PE-AD DE 630 per Gegni, non PVC. Domanda e citazioni riscritte su fonti presenti nel testo.",
+   "Fonti: importo riferito all'art. 5 del disciplinare."
+  ],
+  "dubbi": [
+   "Il computo, l'elenco prezzi e il PSC (non disponibili per intero) usano DE 630 / DN 900 / DN400 per Capocroce, in contrasto con il CSA: non verificabile qui.",
+   "Il PSC cita per Capocroce DN400 contro DN315 del CSA; da confermare con la stazione appaltante.",
+   "La data di pubblicazione dei documenti e l'eventuale presenza di rettifiche sul portale non risultano dalla pagina fornita."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.299
  }
 }

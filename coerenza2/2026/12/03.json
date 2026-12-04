@@ -4,8 +4,8 @@
   "chiarire": [
    {
     "titolo": "Su quale importo si applica il ribasso",
-    "dettaglio": "L'avviso indica 1.483.463,93 € come importo a base di gara, di cui 204.272,98 € di manodopera e 51.034,66 € di oneri per la sicurezza non ribassabili. Non dice però su quale cifra si calcola il ribasso. Conta per costruire il prezzo. Il portale indica invece 1.534.498,59 € come importo a base di gara.",
-    "domanda": "Si chiede di indicare l'importo esatto soggetto a ribasso e se la manodopera (204.272,98 €) e gli oneri per la sicurezza (51.034,66 €) sono compresi o esclusi dai 1.483.463,93 € a base di gara.",
+    "dettaglio": "L'avviso indica 1.483.463,93 € come importo a base di gara, di cui 204.272,98 € di manodopera e 51.034,66 € di oneri per la sicurezza non soggetti a ribasso. La tabella però somma 1.483.463,93 € di lavori e 51.034,66 € di sicurezza in 1.534.498,59 €, cifra che il portale indica come base di gara. Non è chiaro se la manodopera e la sicurezza siano comprese nei 1.483.463,93 €. Conta per costruire il prezzo.",
+    "domanda": "Si chiede di indicare l'importo esatto soggetto a ribasso e se manodopera (204.272,98 €) e oneri per la sicurezza (51.034,66 €) sono compresi o esclusi dai 1.483.463,93 €.",
     "citazioni": [
      {
       "doc": "indagine_base_rev_castel porziano.pdf",
@@ -15,13 +15,13 @@
      {
       "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
       "dove": "Portale, dati generali",
-      "testo": "Importo a base di gara : 1.534.498,59 € Valore complessivo dell’Appalto : 1.534.498,59 €"
+      "testo": "Importo a base di gara : 1.534.498,59 €"
      }
     ]
    },
    {
     "titolo": "Categoria scorporabile da subappaltare: quale?",
-    "dettaglio": "L'avviso dice che la categoria scorporabile non posseduta va subappaltata obbligatoriamente. Ma la tabella ha solo OG3 al 100%. La clausola sembra standard e non applicabile. Conta per sapere se serve un subappaltatore.",
+    "dettaglio": "L'avviso dice che la categoria scorporabile non posseduta va subappaltata obbligatoriamente. Ma la tabella ha solo OG3. La clausola sembra standard e non applicabile. Conta per sapere se serve un subappaltatore.",
     "domanda": "Si chiede se esiste una categoria scorporabile e, in caso affermativo, quale e per quale importo; in caso contrario, se la clausola sul subappalto obbligatorio vada considerata non applicabile.",
     "citazioni": [
      {
@@ -50,7 +50,7 @@
    },
    {
     "titolo": "Conferma del termine di scadenza della candidatura",
-    "dettaglio": "L'avviso parla del quinto giorno dalla pubblicazione, ma indica anche il 07/12/2026 ore 10:00, come il portale (pubblicazione 03/12/2026). Il termine esplicito prevale, ma la pena è l'irricevibilità.",
+    "dettaglio": "L'avviso parla del quinto giorno dalla pubblicazione, ma indica anche il 07/12/2026 ore 10:00, come il portale (pubblicazione 03/12/2026, il quinto giorno sarebbe l'08/12). Il termine esplicito prevale, ma la pena è l'irricevibilità.",
     "domanda": "Si conferma che il termine ultimo per la candidatura è il 07/12/2026 ore 10:00?",
     "citazioni": [
      {
@@ -73,8 +73,8 @@
   "chiarire": [
    {
     "titolo": "Base di ribasso: € 587.277,75 o € 422.093,78?",
-    "dettaglio": "Il portale indica come importo base € 587.277,75, che comprende la manodopera. Il bando indica € 422.093,78, esclusa la manodopera di € 165.183,97. Lo schema di contratto dice che la base va ancora determinata, e le voci 53, 56 e 57 della manodopera sono da quantificare. Cambiano il prezzo di offerta e il calcolo dell'anomalia.",
-    "domanda": "Il ribasso percentuale si applica a € 587.277,75 (comprensivo della manodopera) o a € 422.093,78 (esclusa la manodopera)? Qual è la base definitiva di ribasso, con le voci 53, 56 e 57 quantificate?",
+    "dettaglio": "Il portale indica come importo base € 587.277,75, che comprende la manodopera. Il disciplinare riporta € 422.093,78 esclusa la manodopera di € 165.183,97. Dice anche che il ribasso si applica all'importo comprensivo della quota manodopera, ma che la manodopera non è ribassabile. Il capitolato rinvia a prima della gara per completare la stima della manodopera (voci 53, 56 e 57). Cambiano il prezzo di offerta e il calcolo dell'anomalia.",
+    "domanda": "Il ribasso percentuale si applica a € 587.277,75 o a € 422.093,78? Qual è la base definitiva, con le voci di manodopera 53, 56 e 57 quantificate?",
     "citazioni": [
      {
       "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
@@ -87,21 +87,31 @@
       "testo": "IMPORTO LAVORI (esclusa manodopera) € 422.093,78"
      },
      {
-      "doc": "59.pe.eco.contr..schema.contratt.rev.01.pdf.p7m",
-      "dove": "Schema di contratto",
-      "testo": "Prima della gara la stazione appaltante completa la stima e determina la base di ribasso"
+      "doc": "su.40766.2026.prot.pdf",
+      "dove": "Disciplinare, offerta",
+      "testo": "Si ribadisce che il ribasso d’asta offerto verrà applicato all’importo posto a base di gara composto dalla quota lavori"
+     },
+     {
+      "doc": "58.pe.eco.csa.capitolato.speciale.appalto.rev.01.pdf.p7m",
+      "dove": "CSA, art. 4",
+      "testo": "Prima della gara, la stazione appaltante completa la Tav. 55 e individua separatamente il costo"
      }
     ]
    },
    {
     "titolo": "Sopralluogo facoltativo, ma attestazione richiesta",
-    "dettaglio": "Il bando dice che il sopralluogo è facoltativo e non esclude. L'elenco dei documenti chiede però l'attestazione di avvenuto sopralluogo. Un altro passaggio rinvia a una sezione non riportata. Senza attestazione si rischia l'incompletezza documentale.",
-    "domanda": "Il sopralluogo è obbligatorio o facoltativo? In caso di mancato sopralluogo, l'attestazione va comunque allegata?",
+    "dettaglio": "Il disciplinare dice che il sopralluogo è facoltativo e non esclude. L'elenco dei documenti chiede però l'attestazione di avvenuto sopralluogo, e con l'offerta si dichiara di essersi recati sul luogo. Senza attestazione si rischia l'incompletezza documentale.",
+    "domanda": "Il sopralluogo è obbligatorio o facoltativo? Se non lo si fa, l'attestazione va comunque allegata o basta la dichiarazione di presa visione?",
     "citazioni": [
      {
       "doc": "su.40766.2026.prot.pdf",
       "dove": "Disciplinare, sopralluogo",
-      "testo": "Sopralluogo presso le aree interessate dai lavori è facoltativo. La mancata effettuazione del sopralluogo non costituisce causa di esclusione"
+      "testo": "Sopralluogo presso le aree interessate dai lavori è facoltativo."
+     },
+     {
+      "doc": "su.40766.2026.prot.pdf",
+      "dove": "Disciplinare, sopralluogo",
+      "testo": "La mancata effettuazione del sopralluogo non costituisce causa di esclusione"
      },
      {
       "doc": "su.40766.2026.prot.pdf",
@@ -112,9 +122,14 @@
    },
    {
     "titolo": "Garanzia provvisoria: richiesta o no?",
-    "dettaglio": "Una parte del bando indica la garanzia provvisoria come non prevista. Un'altra parla di incameramento della garanzia provvisoria in caso di mancata stipula. Cambia l'obbligo di presentarla con l'offerta e il costo.",
-    "domanda": "È richiesta la garanzia provvisoria? In caso affermativo, in quale importo?",
+    "dettaglio": "Il disciplinare indica la garanzia provvisoria come non prevista. Il testo sulla stipula parla però di incameramento della garanzia provvisoria. Cambia l'obbligo di presentarla con l'offerta e il costo.",
+    "domanda": "Conferma che la garanzia provvisoria non è richiesta?",
     "citazioni": [
+     {
+      "doc": "su.40766.2026.prot.pdf",
+      "dove": "Disciplinare, garanzia provvisoria",
+      "testo": "non prevista"
+     },
      {
       "doc": "su.40766.2026.prot.pdf",
       "dove": "Disciplinare, stipula del contratto",
@@ -124,35 +139,35 @@
    },
    {
     "titolo": "Soglia di anomalia: «pari o superiore» o «superiore»",
-    "dettaglio": "Una parte esclude le offerte con ribasso pari o superiore alla soglia, il testo del metodo dice solo «superiori». Con un ribasso uguale alla soglia l'esito è opposto. Il metodo B paga inoltre lo sconto del secondo.",
+    "dettaglio": "All'apertura si escludono le offerte con ribasso pari o superiore alla soglia. Il testo del metodo A dice invece che sono esclusi gli sconti «superiori». Nel metodo B sono non anomali gli sconti pari o inferiori. Con un ribasso uguale alla soglia l'esito cambia. Il metodo B paga inoltre lo sconto del secondo.",
     "domanda": "Un'offerta con ribasso esattamente pari alla soglia di anomalia viene esclusa? Conferma che il metodo è sorteggiato tra A e B e che con il metodo B vale il secondo prezzo?",
     "citazioni": [
      {
       "doc": "su.40766.2026.prot.pdf",
       "dove": "Disciplinare, apertura offerte",
-      "testo": "all’esclusione automatica dalla gara delle offerte che presentano una percentuale di ribasso pari o superiore alla soglia di anomalia"
+      "testo": "e) all’esclusione automatica dalla gara delle offerte che presentano una percentuale di ribasso pari o superiore"
      },
      {
       "doc": "su.40766.2026.prot.pdf",
-      "dove": "Disciplinare, allegato metodi di anomalia",
+      "dove": "Disciplinare, metodo A",
       "testo": "Tutti gli sconti superiori alla soglia di anomalia sono automaticamente esclusi."
      }
     ]
    },
    {
-    "titolo": "Fotinie 120 o 220 e impianto irriguo 12 o 16 stazioni",
-    "dettaglio": "Computo e CSA indicano 120 fotinie (191 piante), la relazione CAM 220 (291 piante). La relazione generale dà priorità a 120. Il programmatore irriguo è a 12 stazioni nel computo, a 16 nella relazione del verde, con 15 elettrovalvole. Cambiano fornitura, prezzo e cure per 24 mesi.",
-    "domanda": "Le fotinie sono 120 o 220? Il programmatore irriguo è a 12 o a 16 stazioni? Il computo sarà corretto?",
+    "titolo": "Durata: 181 giorni o sei mesi di calendario?",
+    "dettaglio": "Il disciplinare fissa 181 giorni naturali dalla consegna. Il capitolato fissa sei mesi di calendario dal verbale di consegna e cita 181 giorni solo nell'ipotesi di consegna al 15/01/2027. A seconda della data di consegna i due termini possono differire. Pesa su penali (1 per mille al giorno) e programma.",
+    "domanda": "Il termine contrattuale è 181 giorni naturali o sei mesi di calendario dalla consegna? Quale prevale?",
     "citazioni": [
      {
-      "doc": "45.p.e..spe..cam.relazione.cam.pdf.p7m",
-      "dove": "Relazione CAM, §10",
-      "testo": "Le 291 nuove piante comprendono 31 soggetti arborei, 220 fotinie e 40 lavande"
+      "doc": "su.40766.2026.prot.pdf",
+      "dove": "Disciplinare, durata lavori",
+      "testo": "il termine utile per l’ultimazione di tutti i lavori compresi nell’appalto è fissato in 181 giorni"
      },
      {
-      "doc": "01.pe.relazione.generale.progetto.rev01.pdf.p7m",
-      "dove": "Relazione generale",
-      "testo": "52 computa un programmatore a 12 stazioni e 15 elettrovalvole."
+      "doc": "58.pe.eco.csa.capitolato.speciale.appalto.rev.01.pdf.p7m",
+      "dove": "CSA, art. 10",
+      "testo": "Il termine per ultimare i lavori è fissato in sei mesi di calendario dalla data di consegna risultante dal verbale."
      }
     ]
    }
@@ -164,8 +179,8 @@
   "chiarire": [
    {
     "titolo": "Base del ribasso: 470.624,74 € o 298.124,08 €",
-    "dettaglio": "Disciplinare, bando, QE a.1.1 e Allegato B indicano 470.624,74 € soggetti a ribasso. CSA e QE a.1.3 indicano 298.124,08 € come base d'asta. La differenza è la manodopera, 172.500,66 €. Cambia l'importo su cui si calcola il ribasso e l'offerta.",
-    "domanda": "Il ribasso offerto va applicato a 470.624,74 € (manodopera inclusa) o a 298.124,08 € (manodopera esclusa)? In che modo vanno indicati i costi della manodopera nell'offerta?",
+    "dettaglio": "Disciplinare, bando e Allegato B indicano 470.624,74 € soggetti a ribasso. Il CSA (art. 1.3) e il QE a.1.3 indicano 298.124,08 € come base d'asta. La differenza è la manodopera, 172.500,66 €.",
+    "domanda": "Il ribasso offerto va applicato a 470.624,74 € (manodopera inclusa) o a 298.124,08 € (manodopera esclusa)?",
     "citazioni": [
      {
       "doc": "Lotto_683_-_Disciplinare_di_gara.pdf",
@@ -181,8 +196,8 @@
    },
    {
     "titolo": "Manodopera ribassabile o no",
-    "dettaglio": "Il QE e il CSA dicono che i 172.500,66 € di manodopera non sono soggetti a ribasso. L'Allegato B li indica compresi nell'importo soggetto a ribasso. Il modello di offerta è a pena di esclusione.",
-    "domanda": "La manodopera di 172.500,66 € è ribassabile? Come va compilata la voce 'costi della manodopera' nell'Allegato B?",
+    "dettaglio": "Il QE e il CSA dicono che i 172.500,66 € non sono soggetti a ribasso; l'Allegato B li indica compresi nell'importo soggetto a ribasso.",
+    "domanda": "La manodopera di 172.500,66 € è ribassabile? Come va compilata la voce nell'Allegato B?",
     "citazioni": [
      {
       "doc": "L683 Progetto Esecutivo.zip/PE-01-00-QE_Quadro economico.pdf",
@@ -198,25 +213,25 @@
    },
    {
     "titolo": "Revisione prezzi: applicabile o esclusa?",
-    "dettaglio": "Il disciplinare applica la revisione prezzi dell'art. 60 D.Lgs. 36/2023. Il CSA esclude ogni revisione e dichiara i prezzi fissi e invariabili. L'appalto è a corpo e dura 120 giorni: pesa sul rischio sui prezzi dei tubi.",
-    "domanda": "La clausola di revisione prezzi dell'art. 60 D.Lgs. 36/2023 indicata nel disciplinare si applica al contratto, nonostante l'esclusione nel CSA?",
+    "dettaglio": "Il disciplinare applica la revisione prezzi dell'art. 60 D.Lgs. 36/2023. Il CSA dichiara i prezzi fissi e invariabili ed esclude ogni revisione (pur richiamando poi l'art. 60 in 2.30.2).",
+    "domanda": "La clausola di revisione prezzi dell'art. 60 si applica al contratto nonostante la clausola di invariabilità del CSA?",
     "citazioni": [
      {
       "doc": "Lotto_683_-_Disciplinare_di_gara.pdf",
       "dove": "Disciplinare, §3",
-      "testo": "Alla presente procedura si applica la clausola di revisione prezzi prevista dall’art."
+      "testo": "Alla presente procedura si applica la clausola di revisione prezzi prevista dall’art. 60 D. Lgs 36/2023"
      },
      {
       "doc": "L683 Progetto Esecutivo.zip/PE-01-00-CSA_Capitolato Speciale d’Appalto.pdf",
-      "dove": "CSA, prezzi",
-      "testo": "È esclusa ogni forma di revisione prezzi se per le modifiche del contratto, a prescindere dal loro valore"
+      "dove": "CSA, art. 2.30",
+      "testo": "È esclusa ogni forma di revisione prezzi se per le modifiche del contratto"
      }
     ]
    },
    {
-    "titolo": "Materiale delle tubazioni: CSA ed elenco prezzi",
-    "dettaglio": "CSA e relazione prevedono PEAD DN600 e DN400 e PVC DN315. L'elenco prezzi riporta PVC rigido di diametro esterno 630 mm. Nel CSA compare anche la posa di tubi di cemento. La fornitura dei tubi pesa sul prezzo a corpo.",
-    "domanda": "Confermate che le nuove condotte sono PEAD PE100 DN600 (Gegni) e DN400 (Moi) e PVC-U DN315 (Capocroce)? Come si concilia l'elenco prezzi che prevede PVC DE 630?",
+    "titolo": "Tubazioni: PEAD DN600 o DE 630?",
+    "dettaglio": "CSA e relazione prevedono PEAD DN600 e DN400 e PVC DN315. Computo ed elenco prezzi usano PE-AD DE 630 e DE 400 (PE100 PN10) per Gegni e Moi. Il CSA cita anche la posa di tubi di cemento.",
+    "domanda": "Confermate le nuove condotte PEAD PE100 DN600 (Gegni), DN400 (Moi) e PVC-U DN315 (Capocroce)? Come si concilia il DE 630 del computo?",
     "citazioni": [
      {
       "doc": "L683 Progetto Esecutivo.zip/PE-01-00-CSA_Capitolato Speciale d’Appalto.pdf",
@@ -224,26 +239,26 @@
       "testo": "Prima di dare inizio ai lavori concernenti la posa dei tubi di cemento confezionati fuori opera e dei pezzi speciali relativi"
      },
      {
-      "doc": "L683 Progetto Esecutivo.zip/PE-01-00-EL-P_Elenco dei prezzi unitari.pdf",
-      "dove": "Elenco prezzi, Nr. 14",
-      "testo": "Tubazioni in PVC rigido atossico per acquedotti, fabbricate secondo le norme UNI EN 1452"
+      "doc": "L683 Progetto Esecutivo.zip/PE-01-00-CSA_Capitolato Speciale d’Appalto.pdf",
+      "dove": "CSA, art. 1.1.1",
+      "testo": "Via Gegni: sostituzione di n.2 tratti di condotta esistente in PRFV con nuova condotta in PEAD – DN 600, per complessivi 300 m"
      }
     ]
    },
    {
     "titolo": "Fermo dell'impianto irriguo: 4 o 5 giorni",
-    "dettaglio": "Il CSA indica in un punto un massimo di 5 giorni consecutivi, in un altro 4 giorni. Oltre il limite scatta l'obbligo di gruppo elettrogeno a carico dell'impresa, oppure serve l'autorizzazione della DL. Incide sull'organizzazione e sui costi.",
-    "domanda": "Il fermo massimo dell'impianto irriguo è 4 o 5 giorni consecutivi? Oltre tale limite, valgono sia l'autorizzazione della DL sia l'obbligo di gruppo elettrogeno a carico dell'impresa?",
+    "dettaglio": "Il CSA indica in un punto un massimo di 5 giorni consecutivi, in un altro 4. Le conseguenze oltre il limite differiscono (gruppo elettrogeno oppure autorizzazione DL e più squadre).",
+    "domanda": "Il fermo massimo è 4 o 5 giorni consecutivi? Oltre il limite, cosa vale tra gruppo elettrogeno e autorizzazione DL con più squadre?",
     "citazioni": [
      {
       "doc": "L683 Progetto Esecutivo.zip/PE-01-00-CSA_Capitolato Speciale d’Appalto.pdf",
-      "dove": "CSA, fermo impianto",
+      "dove": "CSA, art. 2.10",
       "testo": "la durata massima del fermo dell’impianto irriguo è fissata in massimo 5 giorni consecutivi."
      },
      {
       "doc": "L683 Progetto Esecutivo.zip/PE-01-00-CSA_Capitolato Speciale d’Appalto.pdf",
-      "dove": "CSA, art. 50",
-      "testo": "per esigenze di servizio la durata massima del fermo impianti è fissata in massimo 4 giorni"
+      "dove": "CSA, art. 2.24 n.74",
+      "testo": "la durata massima del fermo impianti è fissata in massimo 4 giorni"
      }
     ]
    }
