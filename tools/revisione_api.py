@@ -31,7 +31,12 @@ Leggi TUTTO il testo dei documenti, dall'inizio alla fine. Poi controlla OGNI af
 manodopera, categorie SOA e classifiche, requisiti, subappalto, sopralluogo (obbligo, modalità, termine), garanzia provvisoria,
 criterio e punteggi, scadenze di quesiti e offerte, durata, foro, descrizione dei lavori, lavorazioni, punti di attenzione,
 punti da chiarire. Le rettifiche e comunicazioni della pagina del portale prevalgono su bando e disciplinare.
-Correggi ciò che è sbagliato o impreciso, togli ciò che i documenti non dicono, aggiungi ciò che manca e cambia l'offerta
+Ricevi anche gli APPUNTI della lettura completa di TUTTI gli altri documenti (computo, relazioni, tavole, PSC...), con citazioni
+copiate parola per parola dagli originali, e l'elenco degli importi e delle date della scheda che il programma NON ha ritrovato
+negli originali. Un dato della scheda che viene da documenti che non hai per intero (quantità del computo, materiali delle
+relazioni) NON va tolto se è sostenuto dagli appunti o se non è nell'elenco dei numeri non ritrovati: è già stato letto e
+verificato. Togli o correggi un dato solo se i documenti o gli appunti lo contraddicono, o se nessuna fonte lo sostiene.
+Correggi ciò che è sbagliato o impreciso, togli ciò che nessuna fonte dice, aggiungi ciò che manca e cambia l'offerta
 (cause di esclusione, discordanze vere tra documenti su importi, manodopera, garanzie, scadenze, requisiti).
 Niente "circa" su date e importi; una data calcolata da una regola va scritta con la regola.
 Rispondi SOLO con un JSON valido:
@@ -54,6 +59,16 @@ def docs_decisivi(cig, giorno):
             fuori.append(n); continue
         testo += f"\n\n##### DOCUMENTO: {n}\n{t}"
     return testo, [n for n, _ in scelti if n not in fuori], fuori
+
+
+def appunti_altri(cig):
+    """Appunti (con citazioni) della lettura completa: solo le righe dei documenti che il revisore non riceve per intero."""
+    f = f"{BASE}/{cig}/appunti_compatti_v2.md"
+    if not os.path.exists(f):
+        return ""
+    righe = [r for r in open(f).read().splitlines()
+             if r.startswith("- ") and not re.search(r"DOC:\s*[^|]*(PAGINA DELLA GARA|bando|disciplinar|invito|avviso|capitolato|csa)", r, re.I)]
+    return "\n".join(righe)[:300_000]
 
 
 def main(argv):
@@ -81,7 +96,9 @@ def main(argv):
         info[c] = (g, letti, fuori)
         materiale = {"scheda": {"resoconto": {k: v for k, v in reso.items() if k != "fonte"}, "chiarire": c2.get("chiarire", [])},
                      "controlli_del_programma": fin.get("controlli"), "correzioni_del_programma": fin.get("correzioni"),
-                     "riepilogo_computo": computo_riepilogo(c, g)}
+                     "riepilogo_computo": computo_riepilogo(c, g),
+                     "numeri_non_ritrovati_dal_programma": rev[c].get("numeri_da_verificare") or [],
+                     "appunti_lettura_completa_altri_documenti": appunti_altri(c)}
         pacchi.append({"custom_id": c, "params": {"model": SINTESI, "max_tokens": 48000, "system": SYS,
                        "output_config": {"effort": "medium"},
                        "messages": [{"role": "user", "content": json.dumps(materiale, ensure_ascii=False)
@@ -95,6 +112,13 @@ def main(argv):
         spesa += spesa_c
         try:
             S = CC.js_testo(t)
+            S["resoconto"] = S.get("resoconto") if isinstance(S.get("resoconto"), dict) else {}
+            S["chiarire"] = [x for x in S.get("chiarire") or [] if isinstance(x, dict)]
+            for x in S["chiarire"]:
+                x["citazioni"] = [k for k in x.get("citazioni") or [] if isinstance(k, dict)]
+            R0 = S["resoconto"]
+            R0["punti"] = [x for x in R0.get("punti") or [] if isinstance(x, dict)]
+            R0["lavorazioni"] = [x for x in R0.get("lavorazioni") or [] if isinstance(x, dict)]
         except Exception as e:
             print(f"[revisione] {c}: risposta non valida ({stop}) {e!r}", flush=True)
             continue
@@ -102,7 +126,11 @@ def main(argv):
         if not reso.get("titolo") or not reso.get("punti"):
             print(f"[revisione] {c}: scheda corretta incompleta, non scritta", flush=True)
             continue
-        scartati, assenti = controlla_scheda(c, S)
+        try:
+            scartati, assenti = controlla_scheda(c, S)
+        except Exception as e:
+            print(f"[revisione] {c}: controllo della scheda non riuscito {e!r}", flush=True)
+            continue
         reso["fonte"] = "catena"
         tutti = json.load(open(f"resoconti/{g}.json"))
         if (tutti.get(c) or {}).get("fonte", "catena") != "catena":
@@ -120,7 +148,8 @@ def main(argv):
                        "costo_revisione_$": round(spesa_c, 3)})
         print(f"[revisione] {c}: {len(S.get('correzioni') or [])} correzioni · numeri non ritrovati {assenti} · {spesa_c:.3f} $", flush=True)
         for x in S.get("correzioni") or []:
-            print(f"      - {x[:220]}", flush=True)
+            print(f"      - {str(x)[:220]}", flush=True)
+        json.dump(rev, open("revisione/da_rivedere.json", "w"), ensure_ascii=False, indent=1)
     json.dump(rev, open("revisione/da_rivedere.json", "w"), ensure_ascii=False, indent=1)
     print(f"[revisione] SPESA: {spesa:.3f} $ per {len(lista)} gare", flush=True)
 
