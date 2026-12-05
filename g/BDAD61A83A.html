@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune di Caselle In Pittari · Caselle In Pittari · Campania</div>
 <h1>Messa in sicurezza e manutenzione della strada comunale di Via Sandro Pertini · Comune di Caselle in Pittari (SA)</h1>
 <div class="imp">129.617 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 05/12/2026 12:00 · tra 1 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 05/12/2026 12:00 · tra 0 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Si interviene sulla strada comunale di Via Sandro Pertini, in centro abitato, con il traffico aperto. Si sistema il manto stradale: fresatura (13.797,30 mq/cm) e nuovo tappeto d&#x27;usura in conglomerato bituminoso (17.734,30 mq/cm). Si rifanno le zanelle in cls e si regimentano le acque piovane. Si posano 112 ml di barriera laterale N2 e 115 ml di cordoli. Si realizzano i dossi rialzati con attraversamento pedonale in conglomerato stampato (152,65 mq a computo) e si restringe il marciapiede accanto agli spalti dell&#x27;impianto sportivo. Si rifà la segnaletica orizzontale (2.100,18 ml). Il contratto è a misura. Durata: 60 giorni dal verbale di inizio lavori; lo schema di contratto dice 90.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>05/12/2026 ore 12:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>05/12/2026 ore 12:00 <span style="color:#c2410c">· oggi</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261205T120000"}],T="Messa in sicurezza e manutenzione della strada comunale di via Sandro Pertini \u00b7 CIG BDAD61A83A",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDAD61A83A.ics";a.click();}

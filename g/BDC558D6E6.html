@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Provincia di Avellino · Avellino · Campania</div>
 <h1>Manutenzione, sgombero neve e trattamento antighiaccio delle strade provinciali, Ambito Sud, Lotto 5 (sottoambito O.05) · Provincia di Avellino</h1>
 <div class="imp">43.800 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 06/12/2026 10:00 · tra 2 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 06/12/2026 10:00 · tra 1 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Accordo quadro di un anno per la manutenzione ordinaria delle strade provinciali dell&#x27;Ambito Sud (7 sottoambiti, circa 351 km in tutto), con sgombero neve e trattamento antighiaccio. Il lotto 5 è un sottoambito con un unico operatore. I singoli contratti si affidano a misura, con il ribasso offerto su tutti i prezzi dell&#x27;elenco. Servono due automezzi per lotto, con spargisale e lama o vomere, e reperibilità 24 ore su 24. Lo sgombero deve iniziare entro 30 minuti dall&#x27;ordine della direzione lavori. I mezzi cingolati sono vietati. Non c&#x27;è obbligo di importo minimo: la stazione appaltante può non affidare lavori. Durata: 1 anno.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>06/12/2026 ore 10:00 <span style="color:#c2410c">· tra 2 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>06/12/2026 ore 10:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261206T100000"}],T="Lotto 5 \u2013 ambito sud \u2013 sottoambito o.05 \u00b7 CIG BDC558D6E6",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDC558D6E6.ics";a.click();}

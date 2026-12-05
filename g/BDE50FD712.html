@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune di Castelfranci · Avellino · Campania</div>
 <h1>Messa in sicurezza e riammagliamento stradale tra la SP 164 (Castelfranci) e la SP 428 (Torella dei Lombardi) · Comune di Castelfranci</h1>
 <div class="imp">2.025.380 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 22/12/2026 09:00 · tra 18 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 22/12/2026 09:00 · tra 17 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Strade in zone rurali, in gran parte con vincolo idrogeologico, tra la SP 164 (Castelfranci) e la SP 428 (Torella dei Lombardi). Si fresa il conglomerato bituminoso fino a 10 cm e si rifanno binder e tappetino, con geogriglia di rinforzo, segnaletica e barriere. Poi muri di sostegno, palificate, paratia di pali Ø60, gabbionate, cordoli e zanelle, pulizia degli impluvi e una piazzola di sosta a Vallicelli. Sviluppo complessivo 12.993,25 m. Si lavora con traffico in esercizio: la segnaletica di deviazione è a carico dell&#x27;impresa. Durata 365 giorni naturali e consecutivi.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>22/12/2026 ore 09:00 <span style="color:#86868b">· tra 18 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>22/12/2026 ore 09:00 <span style="color:#86868b">· tra 17 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261222T090000"}],T="Messa in sicurezza e riammagliamento stradale tra la sp 164 nel comune di Castel \u00b7 CIG BDE50FD712",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDE50FD712.ics";a.click();}
