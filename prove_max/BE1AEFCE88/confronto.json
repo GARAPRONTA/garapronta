@@ -1,0 +1,55 @@
+{
+ "cig": "BE1AEFCE88",
+ "passaggi_completati": [
+  "appunti.md",
+  "bozza_v2.json",
+  "verifica_v2.json",
+  "finale.json",
+  "scheda.json",
+  "revisione.json"
+ ],
+ "punti_max": {
+  "Importo": "1.534.498,59 € a base di gara, pari a lavori 1.483.463,93 € + oneri sicurezza 51.034,66 € non soggetti a ribasso. L'avviso indica anche 204.272,98 € di manodopera, ma non chiarisce su quale importo sia calcolata. Il totale intervento di 2.350.018,11 € non è la base di gara (chiarimento del portale del 04/12/2026).",
+  "Requisiti": "SOA OG3 classifica III bis posseduta alla data di invio dell'adesione; iscrizione CCIAA per attività inerenti all'appalto; assenza cause di esclusione artt. 94, 95, 97, 98 D.Lgs. 36/2023; patente a crediti (non obbligatoria con SOA classifica III o superiore in una categoria OG1-OG13 o OS1-OS35, come risposto dal portale); avvalimento vietato (bene tutelato); è causa di non ammissione presentare l'adesione sia da soli sia come componente di raggruppamento, consorzio o aggregazione. Nella fase negoziata ammessi singoli, raggruppamenti e consorzi con la qualificazione richiesta.",
+  "Subappalto": "Non chiaro: il testo dice che la 'categoria scorporabile' non posseduta deve essere obbligatoriamente subappaltata, ma in tabella c'è solo OG3 (prevalente, incidenza 100 %); nella tabella compare 'si' (attestazione) e 49,99 % nella colonna subappalto, senza altra spiegazione.",
+  "Sopralluogo": "Non indicato nei documenti",
+  "Garanzia": "Non indicato nei documenti",
+  "Criterio": "Il portale indica 'Offerta economicamente più vantaggiosa'. L'avviso rinvia al modello di adesione per i criteri di aggiudicazione, ma il modello non li contiene: punteggi e formula non sono indicati.",
+  "Chiarimenti": "Nessuna scadenza indicata per i quesiti sulla gara. L'help desk della piattaforma assiste fino a 48 ore prima del termine (dal lunedì al venerdì, 8:30-13:00 e 14:00-17:30), ma non dà chiarimenti sulla gara.",
+  "Offerta": "Per ora solo candidatura: adesione sulla piattaforma Maggioli Appalti&Contratti entro le ore 10:00 del 07/12/2026 (lunedì), a pena di irricevibilità, allegando solo il modello di adesione compilato e firmato digitalmente (altri documenti non sono presi in considerazione). Poi 12 operatori invitati da tre graduatorie (fatturato globale 2023-2025, lavori OG3 2023-2025, numero dipendenti): per ciascuna i 2 con valore più alto e i 2 più vicini alla media; a parità, sorteggio. In caso di RTI/ATI ogni impresa compila il proprio modello e i valori si sommano. L'amministrazione può non indire la procedura negoziata."
+ },
+ "punti_api": {
+  "Importo": "1.534.498,59 € = 1.483.463,93 € lavori + 51.034,66 € oneri per la sicurezza. Nell'importo a base di gara di 1.483.463,93 € sono indicati 204.272,98 € di manodopera. L'avviso dice che manodopera e sicurezza sono \"non soggetti a ribasso\" (formulazione ambigua, vedi chiarimento). I 2.350.018,11 € sono il totale dell'intervento, non dell'appalto.",
+  "Requisiti": "Assenza delle cause di esclusione (artt. 94, 95, 97, 98 D.Lgs. 36/2023). Idoneità professionale con iscrizione CCIAA per attività inerenti all'appalto. SOA OG3 classifica III bis posseduta alla data di invio dell'adesione. Patente a crediti: obbligatoria secondo l'avviso, ma la FAQ del 04/12/2026 la esclude per chi ha SOA di classifica III o superiore (vedi chiarimento). Avvalimento non consentito (bene tutelato, art. 132 c.2 Codice).",
+  "Subappalto": "Il concorrente singolo che non possiede i requisiti della categoria scorporabile li deve possedere nella prevalente, e la categoria scorporabile deve essere obbligatoriamente subappaltata. In tabella compare solo OG3 con subappalto obbligatorio \"si\" e incidenza 49,99%. Quota di subappalto non chiarita.",
+  "Sopralluogo": "Non indicato nei documenti",
+  "Garanzia": "Non indicata nei documenti",
+  "Criterio": "Il portale indica come criterio dell'eventuale procedura negoziata l'offerta economicamente più vantaggiosa; formula e punteggi non sono indicati. Per l'indagine, i 12 invitati sono scelti con tre graduatorie (fatturato 2023-2025, lavori OG3 2023-2025, numero dipendenti): per ciascuna i 2 con valore più alto e i 2 più vicini alla media (superiormente e inferiormente). Parità: sorteggio.",
+  "Chiarimenti": "Scadenza quesiti non indicata nei documenti. Una FAQ è pubblicata nelle comunicazioni del portale (04/12/2026). L'Help Desk della piattaforma non risponde su chiarimenti sulla documentazione.",
+  "Offerta": "Nessuna offerta ora: solo la candidatura (manifestazione di interesse). Scadenza 07/12/2026 ore 10:00, a pena di irricevibilità, sulla piattaforma Maggioli Appalti&Contratti, allegando il modello di adesione compilato in ogni parte. Non sono presi in considerazione documenti diversi dal modello. Fa fede l'orario registrato dalla piattaforma."
+ },
+ "chiarire_max": [
+  "Categoria scorporabile e subappalto obbligatorio",
+  "Criteri di aggiudicazione della procedura negoziata",
+  "Base di gara e manodopera"
+ ],
+ "chiarire_api": [
+  "Patente a crediti: l'avviso e la FAQ dicono cose diverse",
+  "Importo a ribasso e manodopera non ribassabile?",
+  "Quale categoria scorporabile va subappaltata?"
+ ],
+ "correzioni_revisione_max": [
+  "Subappalto: la 'si' in tabella non è nella colonna subappalto (è l'attestazione obbligatoria) e il 49,99 % è la colonna subappalto; corretto testo di punto e quesito.",
+  "Lavori: tolta la frase 'di questo si deve tenere conto nel prezzo', che nessun documento dice; indicato invece il vero effetto del bene tutelato (avvalimento vietato, art. 132 c.2).",
+  "Importo: tolta la dicitura 'lavori a ribasso con manodopera inclusa', non sostenuta chiaramente (l'avviso dice 'di cui' sull'importo 1.483.463,93 che nella tabella esclude gli oneri); aggiunto il quesito sulla base di gara e manodopera.",
+  "Criterio: la scheda diceva che l'OEPV è scritta solo sul portale; in realtà l'avviso (§8) rinvia al modello di adesione per i criteri di aggiudicazione, che però non li contiene. Corretti punto e quesito.",
+  "Requisiti: aggiunti CCIAA con attività inerenti, assenza cause di esclusione, ammissione di RTI e consorzi nella fase negoziata; precisata la patente a crediti (SOA III o superiore in OG1-OG13 o OS1-OS35).",
+  "Chiarimenti: aggiunti giorni e orari dell'help desk (lunedì-venerdì); tolta l'espressione 'assistenza tecnica' non letterale.",
+  "Offerta: aggiunti documento unico richiesto (modello firmato digitalmente), regola per RTI/ATI, riserva di non procedere dell'amministrazione.",
+  "Attenzione: aggiunta la regola della mancata/incompleta compilazione e della decurtazione per annualità diversa; sostituito il quesito sul triennio (il modello ha già una riga per ogni annualità 2023-2025) con quello sulla base di gara e manodopera."
+ ],
+ "controllo_programma_max": {
+  "citazioni_scartate": [],
+  "numeri_non_ritrovati": []
+ }
+}

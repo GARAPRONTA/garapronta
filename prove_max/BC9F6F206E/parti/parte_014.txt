@@ -1,0 +1,918 @@
+Gara CIG BC9F6F206E, parte 14 di 15.
+
+
+
+##### DOCUMENTO: allegato.1.tecnico.pdf (tipo modulistica, 199118 caratteri originali) (continua)
+preventiva dovranno essere indicati tutti gli interventi necessari alla sostituzione degli impianti o parte
+degli stessi, causa raggiungimento del fine ciclo di vita, nell’intero periodo di durata della concessione.
+All’interno del “Piano di Manutenzione” dovranno altresì essere precisati:
+• le modalità di espletamento del servizio richiesto;
+• l'organico del personale;
+• le dotazioni, le strumentazioni e le attrezzature;
+• il servizio di reperibilità e di pronto intervento;
+• ogni notizia utile a caratterizzare la qualità del servizio da rendere, indicando le risorse umane,
+ tecniche ed organizzative addette alle attività di gestione degli Impianti.
+SISTEMA DI MISURA E VERIFICA (M&V)
+Quadro normativo e metodologico
+Il sistema di Misura e Verifica (M&V) descritto nel presente capitolo si applica a tutti gli edifici del Cluster
+A, Cluster B e Cluster C, differenziato in funzione della tipologia di intervento eseguito.
+Il sistema di Misura e Verifica (M&V) costituisce il presupposto tecnico indispensabile per la verifica del
+risparmio energetico garantito; la misura di miglioramento dell'efficienza energetica deve essere
+verificata e monitorata durante l'intera durata della concessione, anche avvalendosi di apposite
+piattaforme informatiche.
+Il sistema M&V è progettato, installato, gestito e finanziato dall'OE per tutta la durata contrattuale, in
+conformità con:
+• UNI CEI EN 17669:2023 — Contratti di prestazione energetica: requisiti minimi per i sistemi di
+ M&V;
+• IPMVP (International Performance Measurement and Verification Protocol) — protocollo
+ internazionale di riferimento per la misura e verifica dei risparmi energetici negli EPC; l'OE
+ adotta preferibilmente l'Opzione C (misura a livello di intero edificio);
+• Capitolato Tecnico EPC per gli edifici pubblici (ANAC Delibera 349/2024, cap.
+• CAM EPC (D.M.
+12/08/2024) per quanto attiene ai requisiti di monitoraggio e rendicontazione.
+Piano di Misura e Verifica
+L'OE predispone un Piano di Misura e Verifica (Piano M&V) che descrive la metodologia e l'architettura
+del sistema di monitoraggio adottato.
+Il Piano M&V deve contenere almeno:
+• Descrizione dell'architettura del sistema di monitoraggio (strumentazione, protocolli di
+ comunicazione, architettura BEMS di lotto);
+• Elenco delle grandezze misurate per edificio e per lotto, con indicazione della frequenza di
+ acquisizione;
+• Metodologia di calcolo del risparmio energetico garantito (Opzione IPMVP adottata) e di
+ applicazione dei Fattori di Aggiustamento di cui al § 3.2.3;
+• Modalità di calcolo e verifica della produzione FV garantita;
+• Modalità di calcolo e verifica del rendimento delle pompe di calore;
+• Struttura e contenuto del Rapporto M&V periodico;
+• Procedura di gestione delle anomalie di misura e dei dati mancanti;
+• Modalità di accesso remoto dell'Ente Concedente al sistema.
+Architettura del sistema di monitoraggio
+Il sistema di monitoraggio è strutturato su due livelli funzionali gerarchicamente integrati:
+• Livello 1 — BACS di edificio
+ il sistema di automazione e controllo installato in ciascun edificio del Cluster A, del Cluster B e
+ del Cluster C (cfr. § 4.6) acquisisce in tempo reale i dati di consumo energetico, di produzione
+ FV e i parametri di comfort microclimatico.
+Il BACS trasmette i dati al BEMS di lotto tramite
+ protocollo aperto (BACnet/IP, Modbus TCP o equivalente interoperabile).
+• Livello 2 — BEMS di lotto
+ la piattaforma di Building Energy Management System gestita dall'OE a livello di lotto aggrega
+ i dati provenienti dai BACS di tutti gli edifici, calcola gli indicatori di prestazione, genera i rapporti
+ M&V e li rende disponibili all'Ente Concedente.
+Il BEMS di lotto costituisce la fonte ufficiale dei
+ dati per la verifica del risparmio garantito, per il calcolo delle decurtazioni/penali.
+L'Ente Concedente si riserva la facoltà di mantenere in esercizio il proprio sistema BEMS
+ attualmente presente, utilizzandolo come piattaforma di supervisione energetica del portafoglio
+ in affiancamento al sistema BEMS dell'OE.
+In tale evenienza, il BEMS dell’OE deve essere in
+ grado di dialogare con il sistema BEMS dell'Ente Concedente attraverso protocolli di
+ comunicazione aperti e standardizzati (BACnet/IP, Modbus TCP o equivalenti), garantendo la
+ trasmissione di tutti i dati di consumo, comfort e disponibilità degli impianti richiesti dal sistema
+ M&V di cui al § 0.
+La responsabilità del corretto funzionamento dei connettori tra il sistema BEMS proposto
+ dall’OE e il sistema BEMS dell’Ente Concedente è in capo all'OE per tutta la durata contrattuale.
+L'Ente Concedente ha diritto di accesso remoto, in sola lettura, al BEMS di edificio e di lotto in qualsiasi
+momento e comunque dispone di un report completo al termine di ogni periodo di riferimento, in
+conformità con il Capitolato Tecnico ANAC (art.
+L'accesso avviene tramite piattaforma web sicura
+(HTTPS) o applicazione dedicata, senza necessità di installazioni specifiche presso l'Ente Concedente.
+Nel caso in cui l'Ente Concedente utilizzi il proprio sistema BEMS, il diritto di accesso remoto si intende
+già garantito dalla gestione diretta della piattaforma.
+Strumentazione e grandezze misurate
+Contatori e strumenti di misura obbligatori
+Per ciascun edificio il sistema M&V include obbligatoriamente la seguente strumentazione minima,
+differenziata in base alla tipologia di intervento eseguito, ulteriore rispetto ai contatori fiscali del DSO:
+Energia termica:
+• Contatore di calore MID MI-004 (Classe 2) sul circuito idronico primario della pompa di calore,
+ per la misura dell'energia termica prodotta dalla pompa di calore; laddove applicabile, contatore
+ separato per la quota di resistenza elettrica di integrazione.
+Si applica agli edifici dotati di pompa
+ di calore con distribuzione idronica.
+• Per gli edifici dotati di sistemi VRF/VRV la metodologia di misurazione o stima dell'energia
+ termica prodotta è definita dall'OE nel Piano M&V di cui al § 8.2, in conformità con il protocollo
+ IPMVP, con indicazione esplicita del metodo adottato e dell'incertezza stimata;
+Energia elettrica:
+• Contatore bidirezionale MID MI-003 (Classe B, ±1%) sul POD dell'edificio, per la misura
+ separata di energia prelevata dalla rete ed energia immessa in rete.
+Si applica a tutti gli edifici
+ del portafoglio;
+• Contatore di produzione sull'inverter FV (lato AC), per la misura dell'energia prodotta
+ dall'impianto fotovoltaico.
+Si applica agli edifici dotati di impianto FV;
+• Sotto-misuratori elettrici dedicati per i carichi principali (pompa di calore, VMC e altri impianti
+ previsti dal Piano degli Interventi), per la disaggregazione dei consumi per uso ai fini
+ dell'applicazione dei Fattori di Aggiustamento (cfr. § 3.2.3) e la verifica delle garanzie minime di
+ prestazione (cfr. § 0).
+Si applicano agli edifici nei quali vengono installati i nuovi impianti oggetto
+ del contratto
+Parametri microclimatici e qualità dell'aria (cfr. anche § 9.4.2):
+• Sensore di temperatura ambiente per le aule monitorate.
+Si applica a tutti gli edifici del
+ portafoglio, inclusi quelli per i quali non sono previsti interventi obbligatori;
+• Sensore CO₂ per le aule monitorate dotate di VMC.
+Si applica agli edifici nei quali viene
+ installato il sistema VMC;
+• Sonda di temperatura esterna.
+Si applica agli edifici dotati di pompa di calore o di sistema FV;
+Per gli edifici per i quali non sono previsti interventi obbligatori, il sistema M&V si limita alla
+strumentazione strettamente necessaria per la verifica del consumo rispetto alla baseline contrattuale
+e per il monitoraggio delle condizioni microclimatiche ai fini delle garanzie di comfort: contatori fiscali
+del DSO per la verifica della baseline ed almeno un sensore di temperatura ambiente per le aule
+monitorate.
+Non sono richiesti contatori MID aggiuntivi sul POD né altra strumentazione dedicata in
+assenza di nuovi impianti installati.
+Frequenza di acquisizione
+Periodo di aggregazione
+Grandezza Frequenza di acquisizione
+ per M&V
+Orario, giornaliero, mensile,
+Energia elettrica prelevata/immessa rete 15 minuti
+ annuale
+Orario, giornaliero, mensile,
+Energia FV prodotta 15 minuti
+ annuale
+Orario, giornaliero, mensile,
+Energia elettrica per i carichi principali 15 minuti
+ annuale
+Orario, giornaliero, mensile,
+Energia termica prodotta (Pompe di calore idroniche) 15 minuti
+ annuale
+Temperatura ambiente per zona 15 minuti Orario, giornaliero
+CO₂ in aula (aule monitorate dotate di VMC) 15 minuti Orario
+Giornaliero (per calcolo GG
+Temperatura esterna 15 minuti
+ reali)
+I dati sono conservati dall'OE per tutta la durata contrattuale e resi disponibili all'Ente Concedente su
+richiesta per qualsiasi periodo storico.
+Il sistema BEMS monitora in continuo la disponibilità operativa dei principali sistemi installati negli
+edifici.
+Le seguenti soglie definiscono i livelli minimi attesi di funzionamento: al loro superamento il
+BEMS genera automaticamente una segnalazione di anomalia trasmessa in tempo reale all'OE e
+all'Ente Concedente, che attiva gli obblighi di intervento dell'OE ai sensi del § 9.4.3.
+Sistema / opera KPI di disponibilità Soglia minima garantita Periodo di misura
+Pompa di Calore Ore di funzionamento ≥ 97% durante la stagione Stagione (nov–apr)
+ effettivo / ore richieste × 100 di riscaldamento
+Sistema VMC (nidi e scuole Ore VMC attiva / ore ≥ 95% durante le ore Mensile (mesi scolastici)
+ infanzia) scolastiche × 100 scolastiche
+BACS Uptime sistema / ore totali × ≥ 99% continuativo Mensile
+ 100
+Impianto fotovoltaico Ore produzione / ore ≥ 99% durante le ore di Mensile
+ irradiazione (GHI > 50 irraggiamento solare
+ W/m²) × 100 significativo
+Caldaia a combustibile Ore di funzionamento ≥ 97% durante la stagione Stagione (nov–apr)
+ fossile effettivo / ore richieste × 100 di riscaldamento
+Responsabilità sulla strumentazione
+L'OE ha la responsabilità dell'intero sistema e deve garantire la taratura e l'affidabilità di tutte le
+apparecchiature di misura installate per l'intera durata della concessione.
+• I contatori MID devono essere verificati e tarati con periodicità conforme alla normativa
+ metrologica (D.Lgs.
+22/2007 e successive disposizioni attuative);
+• In caso di malfunzionamento di un contatore, l'OE provvede alla sostituzione entro [15] giorni
+ dalla rilevazione dell'anomalia; per il periodo di malfunzionamento documentato, i consumi sono
+ stimati con metodologia proxy approvata nel Piano M&V.
+Al fine di garantire l'oggettività della stima dei dati mancanti o palesemente errati a causa di un guasto,
+il Piano di M&V proposto dall'Operatore Economico dovrà descrivere le formule matematiche di stima
+(metodologia proxy) rispettando la seguente gerarchia metodologica IPMVP:
+• Metodo della Ridondanza (Sotto-misura):
+Utilizzo di dati provenienti da misuratori secondari o
+ integrati nelle macchine (es. i dati della scheda logica della Pompa di Calore o dell'inverter FV),
+ validati dal sistema BEMS;
+• Metodo della Correlazione Matematica:
+Ricostruzione del dato tramite modelli di regressione
+ lineare basati sulle variabili esogene reali del periodo di guasto (Gradi Giorno reali per la parte
+ termica, irraggiamento solare per il fotovoltaico).
+• Metodo del Periodo Omologo (Historical Proxy):
+Utilizzo dei dati storici misurati nell'edificio in
+ un periodo dell'anno precedente avente le medesime caratteristiche operative (stessi giorni
+ della settimana, stesso calendario scolastico e condizioni climatiche simili), opportunamente
+ normalizzati.
+Le formule matematiche specifiche per ciascun vettore e strumento dovranno
+ essere chiaramente esplicitate dall'OE nel Piano di M&V.
+La mancata o ritardata sostituzione dei contatori guasti è soggetta alle penali come indicato
+nell’Allegato Decurtazioni e Penali.
+Rapporto M&V periodico
+L'OE produce e trasmette all'Ente Concedente i seguenti rapporti M&V, accessibili anche tramite il
+BEMS di lotto:
+Rapporto M&V mensile: entro il [5°] giorno lavorativo del mese successivo al mese di
+ riferimento.
+Contenuto minimo: consumi energetici per vettore per edificio e per lotto (Cluster A, B e C
+ separati), produzione FV per edificio, energia autoconsumata e immessa in rete, temperature
+ medie esterne rilevate, ore di apertura effettiva per edificio, anomalie di misura rilevate e azioni
+ correttive adottate.
+Rapporto M&V annuale: entro [30] giorni dalla chiusura dell'anno contrattuale.
+Contenuto minimo: calcolo del risparmio energetico conseguito nell'anno (RSn) per lotto con
+ applicazione dei Fattori di Aggiustamento, verifica della produzione FV per edificio, verifica del
+ rendimento della pompa di calore, verifica dell'IGP per edificio, calcolo delle decurtazioni
+ applicabili, confronto con i target garantiti, analisi degli scostamenti con indicazione delle cause
+ e delle azioni correttive previste, aggiornamento delle previsioni per l'anno contrattuale
+ successivo.
+La verifica del raggiungimento del risparmio minimo garantito viene effettuata attraverso l'analisi e la
+valutazione dei dati reperiti dal sistema di monitoraggio, trascorso un anno a far data dalla messa in
+esercizio dell'edificio riqualificato.
+Per gli edifici riqualificati in anni diversi, la verifica è condotta pro-rata
+sull'anno contrattuale di riferimento.
+GARANZIE MINIME DI PRESTAZIONE
+Sono previste categorie distinte di garanzia di prestazione, ciascuna con propri indicatori, metodologia
+di calcolo, soglie minime e meccanismi di compensazione o penale.
+I dati prodotti dal sistema M&V di
+cui al capitolo 0 costituiscono l'unica base per la verifica di tutte le garanzie.
+Garanzia di risparmio energetico
+La garanzia di risparmio energetico è da intendersi applicabile a livello di lotto, valutata sommando i
+risparmi energetici dei singoli Cluster A, Cluster B e Cluster C, ovvero rispettivamente REAn, REBn,
+RECn, con riferimento all’anno contrattuale n.
+Per il Cluster A e Cluster B i risparmi energetici garantiti sono verificati includendo progressivamente
+gli edifici per i quali i lavori sono stati completati (certificato di collaudo) ed è valutata a livello aggregato
+separatamente per gli edifici del Cluster A e del Cluster B.
+Indicatore e formula di calcolo
+La garanzia di risparmio energetico nell’anno contrattuale n è verificata attraverso il calcolo della
+quantità di energia risparmiata per i tre Cluster A, Cluster B e Cluster C (REAn, REBn, RECn).
+Le formule
+per i singoli Cluster sono riportate a seguire.
+I valori dei singoli Cluster sono quindi sommati a livello di
+lotto.
+Cluster A
+La quantità di energia risparmiata per il Cluster A conseguita nell’anno contrattuale n (REAn) è calcolata
+secondo le seguenti formule:
+ 𝑗
+𝑅𝐸𝐴𝑛 = 𝐸𝑃_𝐴𝑡𝑜𝑡,𝐵𝐿 × (1 − %𝑅𝐸𝑂𝐴 ) − 𝐸𝑃_𝐴𝑡𝑜𝑡𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑛
+Dove:
+• 𝐸𝑃_𝐴𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑘,𝑛 = Energia Primaria totale post-intervento per l’edificio k-esimo del Cluster A,
+ su cui sono stati completati gli interventi nell'anno n, calcolata applicando i medesimi fattori di
+ conversione fp,tot18 ai soli vettori energetici acquistati dall'esterno e normalizzata alle condizioni
+ standard.
+L'energia elettrica prodotta dall'impianto FV e non autoconsumata istantaneamente è
+ esclusa dal calcolo — essa non contribuisce al raggiungimento di REAn.
+18 Fattori di conversione di cui alla Tabella 1 del D.M.
+• 𝐸𝑃_𝐴𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑛 = Energia Primaria totale post-intervento, calcolata come somma della
+ medesima quantità per tutti gli edifici j del Cluster A su cui sono stati completati gli interventi
+ nell'anno n.
+• 𝐸𝑃_𝐴𝑡𝑜𝑡,𝐵𝐿,𝑘 = Energia Primaria totale della baseline contrattuale di cui al § 3.2, calcolata per
+ l’edificio k-esimo del Cluster A su cui sono stati realizzati interventi, applicando i fattori di
+ conversione fp,tot19 ai soli vettori energetici acquistati, normalizzata alle condizioni standard
+• 𝐸𝑃_𝐴𝑡𝑜𝑡,𝐵𝐿 = Energia Primaria totale della baseline contrattuale di cui al § 3.2, calcolata come
+ somma della medesima quantità per tutti gli edifici j del Cluster A su cui sono stati completati gli
+ interventi nell'anno n.
+• %𝑅𝐸𝑂𝐴 = risparmio energetico % offerto in sede di gara per il Cluster A, superiore al target
+ minimo di lotto di cui al § 5.1.
+La grandezza REAn è:
+• positiva se l’energia consumata è inferiore a quella obiettivo dell’Offerta e si considera perciò
+ raggiunto il risparmio energetico per il Cluster A.
+La grandezza positiva viene poi utilizzata per
+ la premialità relativa al sovra-risparmio o ulteriore risparmio;
+• nulla se l’energia consumata è quella obbiettivo dell’Offerta e si considera perciò raggiunto il
+ risparmio energetico per il Cluster A;
+• negativa se l’energia consumata è superiore a quella obbiettivo dell’Offerta e ciò rende NON
+ conseguito il risparmio energetico per il Cluster A.
+La grandezza negativa viene poi utilizzata
+ per la decurtazione per mancato raggiungimento del risparmio energetico minimo garantito
+ (Allegato Decurtazioni e Penali).
+Cluster B
+La quantità di energia risparmiata per il Cluster B conseguita nell’anno contrattuale n (REBn) è calcolata
+secondo le seguenti formule:
+ 𝑗
+𝑅𝐸𝐵𝑛 = 𝐸𝑃_𝐵𝑡𝑜𝑡,𝐵𝐿 × (1 − %𝑅𝐸𝑂𝐵 ) − 𝐸𝑃_𝐵𝑡𝑜𝑡𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑛
+Dove:
+• 𝐸𝑃_𝐵𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑘,𝑛 = Energia Primaria totale post-intervento per l’edificio k-esimo del Cluster B,
+ su cui sono stati completati gli interventi nell'anno n, calcolata applicando i medesimi fattori di
+ conversione fp,tot20 ai soli vettori energetici acquistati dall'esterno e normalizzata alle condizioni
+ standard.
+L'energia elettrica prodotta dall'impianto FV (nel caso di impianti opzionali e facoltativi
+19 Fattori di conversione di cui alla Tabella 1 del D.M.
+20 Fattori di conversione di cui alla Tabella 1 del D.M.
+proposti dall’OE) e non autoconsumata istantaneamente è esclusa dal calcolo — essa non
+ contribuisce al raggiungimento di REBn.
+• 𝐸𝑃_𝐵𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑛 = Energia Primaria totale post-intervento, calcolata come somma della
+ medesima quantità per tutti gli edifici j del Cluster B su cui sono stati completati gli interventi
+ nell'anno n.
+• 𝐸𝑃_𝐵𝑡𝑜𝑡,𝐵𝐿,𝑘 = Energia Primaria totale della baseline contrattuale di cui al § 3.2, calcolata per
+ l’edificio k-esimo del Cluster B su cui sono stati realizzati interventi, applicando i fattori di
+ conversione fp,tot21 ai soli vettori energetici acquistati, normalizzata alle condizioni standard
+• 𝐸𝑃_𝐵𝑡𝑜𝑡,𝐵𝐿 = Energia Primaria totale della baseline contrattuale di cui al § 3.2, calcolata come
+ somma della medesima quantità per tutti gli edifici j del Cluster B su cui sono stati completati gli
+ interventi nell'anno n.
+• %𝑅𝐸𝑂𝐵 = risparmio energetico % offerto in sede di gara per il Cluster B, superiore al target
+ minimo di lotto di cui al § 5.2.
+La grandezza REBn è:
+• positiva se l’energia consumata è inferiore a quella obiettivo dell’Offerta e si considera perciò
+ raggiunto il risparmio energetico per il Cluster B.
+• nulla se l’energia consumata è quella obbiettivo dell’Offerta e si considera perciò raggiunto il
+ risparmio energetico per il Cluster B;
+• negativa se l’energia consumata è superiore a quella obbiettivo dell’Offerta e ciò rende NON
+ conseguito il risparmio energetico per il Cluster B.
+Cluster C
+La quantità di energia risparmiata per il Cluster C conseguita nell’anno contrattuale n (RECn) è calcolata
+secondo le seguenti formule:
+ 𝑗
+𝑅𝐸𝐶𝑛 = 𝐸𝑃_𝐶𝑡𝑜𝑡,𝐵𝐿 × (1 − %𝑅𝐸𝑂𝐶 ) − 𝐸𝑃_𝐶𝑡𝑜𝑡𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑛
+Dove:
+21 Fattori di conversione di cui alla Tabella 1 del D.M.
+• 𝐸𝑃_𝐶𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑘,𝑛 = Energia Primaria totale per l’edificio k-esimo del Cluster C nell'anno n,
+ calcolata applicando i medesimi fattori di conversione fp,tot22 ai soli vettori energetici acquistati
+ dall'esterno e normalizzata alle condizioni standard.
+• 𝐸𝑃_𝐶𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑛 = Energia Primaria totale, calcolata come somma della medesima quantità
+ per tutti gli edifici j del Cluster C nell’anno n.
+• 𝐸𝑃_𝐶𝑡𝑜𝑡,𝐵𝐿,𝑘 = Energia Primaria totale della baseline contrattuale di cui al § 3.2, calcolata per
+ l’edificio k-esimo del Cluster C, applicando i fattori di conversione fp,tot23 ai soli vettori energetici
+ acquistati, normalizzata alle condizioni standard.
+• 𝐸𝑃_𝐶𝑡𝑜𝑡,𝐵𝐿 = Energia Primaria totale della baseline contrattuale di cui al § 3.2, calcolata come
+ somma della medesima quantità per tutti gli edifici j del Cluster C.
+• %𝑅𝐸𝑂𝑐 = risparmio energetico % offerto in sede di gara per il Cluster C, in accordo a quanto
+ indicato nel § 5.3.
+La grandezza RECn è:
+• positiva se l’energia consumata è inferiore a quella obiettivo dell’Offerta e si considera perciò
+ raggiunto il risparmio energetico per il Cluster C.
+• nulla se l’energia consumata è quella obbiettivo dell’Offerta e si considera perciò raggiunto il
+ risparmio energetico per il Cluster C;
+• negativa se l’energia consumata è superiore a quella obbiettivo dell’Offerta e ciò rende NON
+ conseguito il risparmio energetico per il Cluster C.
+La grandezza negativa viene poi utilizzata
+ per la decurtazione per mancato raggiungimento del risparmio energetico minimo garantito
+ (Allegato Decurtazioni e Penali.).
+Aggregazione dei Cluster per Lotto
+Le somma dei tre contributi REAn, REBn, RECn per ogni Lotto nell’anno contrattuale n può dar luogo
+ad un sovra-rispamio o ulteriore risparmio, denominato UREn, oppure al mancato raggiungimento del
+risparmio energetico garantito di Lotto, denominata MREn.
+• UREn - Sovra-risparmio o ulteriore risparmio di Lotto, che si verifica solo se tutti e tre REAn,
+ REBn, RECn > 0
+ La quantificazione dell’ulteriore risparmio viene effettuata mediante la somma della quantità di
+ energia risparmiata per singolo Cluster, dove TUTTI gli addendi devono essere positivi.
+Nel
+ caso di un addendo negativo la somma non viene svolta e l’ulteriore risparmio del Lotto è posto
+ pari a 0.
+La grandezza UREn viene utilizzata per il calcolo delle premialità di condivisione (Allegato
+ Decurtazioni e Penali.).
+22 Fattori di conversione di cui alla Tabella 1 del D.M.
+28/10/2025
+23 Fattori di conversione di cui alla Tabella 1 del D.M.
+• MREn - Mancato raggiungimento del risparmio di Lotto, almeno 1 tra REAn, REBn, RECn è < 0
+ La quantificazione del mancato raggiungimento dell’obbiettivo di Risparmio energetico del Lotto
+ si effettua mediante la somma della quantità di energia risparmiata per singolo Cluster, dove gli
+ addendi della somma possono essere positivi o negativi.
+La grandezza MREn viene utilizzata per il calcolo delle decurtazioni per mancato
+ raggiungimento della garanzia di risparmio energetico (Allegato Decurtazioni e Penali.).
+Soglia minima
+La verifica del risparmio energetico avviene esclusivamente nell’anno di riferimento contrattuale
+successivo alla conclusione dei lavori per almeno un edificio all’interno del lotto ed ha una frequenza
+annuale.
+Le soglie minime si applicano distintamente per i tre cluster secondo le seguenti casistiche:
+Il risparmio minimo garantito per ciascun lotto è il target minimo fissato dall'Ente Concedente ai sensi
+del §5.1, eventualmente migliorato dall'OE in sede di proposta mediante individuazione di un target
+superiore.
+La soglia minima contrattualmente vincolante è quella offerta dall'OE, purché non inferiore
+al target minimo di lotto stabilito dall'Ente Concedente.
+Cluster B:
+Il risparmio minimo garantito per ciascun lotto è il target minimo fissato dall'Ente Concedente e pari al
+5%, eventualmente migliorato dall'OE in sede di proposta mediante individuazione di un target
+superiore.
+La soglia minima contrattualmente vincolante è quella offerta dall'OE, purché non inferiore
+al sopracitato 5%.
+Cluster C:
+Il risparmio minimo garantito, superiore o uguale a 0%, per ciascun lotto è il target liberamente proposto
+dall'OE in sede di proposta ai sensi del § 5.2 che diventa contrattualmente vincolante all'atto
+dell'aggiudicazione.
+Garanzia di produzione minima FV
+La garanzia di produzione minima dell'impianto fotovoltaico è verificata annualmente a livello di singolo
+impianto FV per gli edifici del Cluster A e per gli edifici del Cluster B e Cluster C per i quali è proposto
+l’intervento di installazione dell’impianto FV.
+La verifica a livello di impianto FV— e non di lotto
+aggregato — è scelta deliberata dell'Ente Concedente per garantire che ogni impianto installato
+nell'ambito sia mantenuto in efficienza per tutta la durata contrattuale.
+La garanzia decorre per ciascun impianto FV dalla data del Verbale di Collaudo, al netto del periodo di
+grazia di 90 giorni.
+Il primo anno contrattuale utile ai fini della verifica è il primo anno contrattuale di
+riferimento completo, successivo al collaudo dell'impianto FV.
+Formula di calcolo
+La produzione minima annua garantita per ciascun impianto FV j-esimo all'anno n della concessione,
+denominata Emin,n,j, è:
+• 𝑃𝑝𝑒𝑎𝑘,𝑗 = potenza di picco installata per l’impianto j-esimo, certificata al collaudo [kWp];
+• 𝐻𝑆𝑇𝐶,𝑙𝑜𝑐,𝑗 = ore equivalenti di irradiazione STC per l’impianto j-esimo per la specifica ubicazione
+ (PVGIS);
+• 𝑃𝑅𝑚𝑖𝑛 = Performance Ratio minimo garantito = 0,8 (anno 1) e riduzione ≤ 0,002/anno;
+• 𝑑= tasso di degradazione annuo massimo garantito = 0,005 (0,50%/anno)
+• 𝑛= anno di esercizio (n=1 primo anno completo post-collaudo)
+Correzione meteo
+Se l'irradiazione reale misurata, come sotto definito, è inferiore al 95% oppure superiore al 105% del
+valore PVGIS di riferimento, la produzione minima annua garantita corretta per ogni impianto FV j-
+esimo, denominata Emin,corretta,j, è ridefinita proporzionalmente mediante la seguente formula:
+𝐺𝐻𝐼𝑟𝑒𝑎𝑙𝑒,𝑛
+ 𝐸𝑚𝑖𝑛,𝑛,𝑐𝑜𝑟𝑟𝑒𝑡𝑡𝑎,𝑗 = 𝐸𝑚𝑖𝑛,𝑛,𝑗 ×
+ 𝐺𝐻𝐼𝑎𝑡𝑡𝑒𝑠𝑜,𝑛
+Dove:
+• Emin,n,j = produzione minima annua garantita per ciascun impianto FV j-esimo all'anno n
+• 𝐺𝐻𝐼𝑟𝑒𝑎𝑙𝑒,𝑛 = Global Horizontal Irradiance reale dell'anno n: irradianza globale orizzontale
+ cumulata annua misurata dalla stazione di riferimento per il Comune di ubicazione dell'edificio,
+ espressa in kWh/m²/anno.
+Rappresenta l'energia solare totale ricevuta su una superficie
+ orizzontale per unità di area nell'anno di verifica.
+La stazione meteo-climatica dovrà essere
+ indicata dall’OE in fase di proposta, presa a riferimento per l’intera durata della concessione e
+ soggetta a modifica solo dietro motivazione scritta accordata dall’Amministrazione;
+• 𝐺𝐻𝐼𝑎𝑡𝑡𝑒𝑠𝑜,𝑛 = irradianza globale orizzontale media di lungo periodo per la medesima ubicazione,
+ ricavata dal database PVGIS, espressa in kWh/m²/anno.
+Costituisce il valore di riferimento
+ climatico atteso per quella specifica ubicazione geografica.
+Soglia minima
+Parametro Valore minimo
+PR minimo garantito anno 1 0,8
+Degradazione massima garantita 0,50%/anno lineare
+Se la produzione reale è inferiore a 𝐸𝑚𝑖𝑛,𝑛,𝑐𝑜𝑟𝑟𝑒𝑡𝑡𝑎,𝑗 si applicano le compensazioni come indicate
+nell’Allegato Decurtazioni e Penali.
+Garanzia di rendimento della pompa di calore
+La garanzia di rendimento della pompa di calore è verificata annualmente a livello di singolo impianto
+per gli edifici del Cluster A e per gli edifici del Cluster B e Cluster C per i quali è proposto l’intervento di
+installazione di una pompa di calore.
+La verifica a livello di impianto risponde al medesimo obiettivo
+della garanzia di produzione FV: garantire la buona gestione tecnica di ogni singolo impianto per tutta
+la durata contrattuale, evitando inefficienze sistemiche su singoli edifici.
+La garanzia decorre per ciascun edificio dalla data del Verbale di Collaudo del relativo impianto, al
+netto del periodo di grazia di 90 giorni.
+Il primo anno contrattuale utile ai fini della verifica è il primo
+anno contrattuale di riferimento completo successivo al collaudo dell'impianto.
+Formula di calcolo
+Lo SCOP stagionale effettivo è calcolato annualmente per ciascun impianto j-esimo:
+Dove, l’energia termica prodotta (Qtermica_prodotta,j) e l’energia elettrica consumata dalla pompa di calore
+j-esima (Eelettrica,j) sono determinati mediante la strumentazione di misura descritta al § 8.4.
+Il contributo della resistenza elettrica di integrazione è monitorato separatamente e concorre al calcolo
+dello SCOP effettivo.
+Soglia minima
+L'indicatore non produce una garanzia autonoma con penale immediata, ma consente di identificare le
+cause di eventuali scostamenti nel risparmio energetico conseguito e di attribuire le responsabilità tra
+la performance degli impianti e i fattori esogeni.
+Laddove lo SCOP effettivo risulti inferiore allo SCOP garantito per due anni contrattuali, anche non
+consecutivi, e tale scostamento non sia riconducibile a cause esterne documentate (condizioni
+climatiche estreme, variazioni significative del profilo di carico dell'edificio), l'OE è tenuto a:
+• Presentare entro [10] giorni dalla chiusura del secondo Rapporto M&V annuale un'analisi
+ tecnica delle cause dello scostamento, con indicazione degli interventi correttivi previsti
+• Eseguire gli interventi correttivi entro i termini concordati e comunque prima della successiva
+ stagione termica
+Il persistente mancato raggiungimento dello SCOP garantito per più di due anni consecutivi — ove non
+giustificato da cause esterne documentate e in assenza di piano di azione correttivo accettato
+dall’Amministrazione — è soggetto alla penale come indicata nell’Allegato Decurtazioni e Penali,
+applicabile per impianto per anno di inadempimento), fatto salvo il caso in cui il disallineamento dello
+SCOP abbia già trovato integrale ed esaustiva sanzione attraverso le decurtazioni applicate sul
+Risparmio Energetico Garantito.
+Per gli edifici che hanno anche il servizio di raffrescamento (nidi e scuole dell'infanzia), lo SCOP è
+calcolato separatamente per la modalità riscaldamento (SCOPinv) e per la modalità raffrescamento
+(SCOPest) facendo riferimento rispettivamente al periodo invernale e al periodo estivo, con confronto
+rispetto ai rispettivi valori garantiti.
+In tal caso, quindi, il periodo di riferimento per il rispetto della
+garanzia non è l’anno contrattuale bensì il periodo invernale per lo SCOPinv e il periodo estivo per lo
+SCOPest.
+Indicatore Globale di Prestazione (IGP)
+Struttura e riferimento normativo
+In conformità con il Capitolato Tecnico ANAC (Delibera 349/2024, cap.
+12), la qualità complessiva del
+servizio è sintetizzata nell'IGP, composto da tre indicatori parziali (IPCM, IPTI, IPPO) calcolati
+mensilmente per ciascun edificio come precisato al § 9.4.5 per tutti gli edifici del Cluster A, Cluster B e
+Cluster C.
+IPCM – Indicatore di Prestazione delle Condizioni Microclimatiche
+L'IPCM misura il rispetto delle condizioni microclimatiche oggetto di monitoraggio (temperatura e CO₂
+indoor) attraverso i sensori del BACS/BEMS che saranno installati.
+Nello specifico, il calcolo tiene conto
+di due parametri micro-climatici: temperatura ambiente e livelli di CO2 :
+Per il singolo edificio i-esimo sui cui sono stati realizzati interventi:
+𝐼𝑃𝐶𝑀𝑖 = a ∗ ICO2 + (1 − 𝑎) ∗ IT
+Dove
+ 𝑋𝑇
+ 𝐼𝑇 = 1 −
+ 𝐻𝑇
+ 𝑋𝐶𝑂2
+ 𝐼𝐶𝑂2 = 1 −
+ 𝐻𝐶𝑂2
+– a = 0,35 per gli edifici in cui è prevista la misura del livello di CO 2 ed è pari a 0 per tutti gli altri
+ edifici;
+– IPMCi = Indicatore di Prestazione delle Condizioni Microclimatiche per l’edificio i-esimo;
+– IT = Indicatore di Temperatura Ambiente;
+– ICO2 = Indicatore del livello di CO2 ;
+– XT,CO2 = numero di ore nel mese per ogni aula monitorata per le quali è stato registrato
+ rispettivamente uno scostamento della temperatura erogata e livelli di CO2 rispetto alle condizioni
+ microclimatiche minime garantite;
+– HT, CO2 = numero di ore totali del mese in cui è richiesto il mantenimento del comfort micro-
+ climatico del plesso scolastico;
+– IPCM = 1 in assenza di scostamenti;
+IPCM < 1 in presenza di fuori-comfort.
+Nell’ipotesi di mancata rilevazione dei parametri micro-climatici (ad es. causa malfunzionamento dei
+sensori), i valori XT e/o XCO2 devono essere incrementati delle ore-mese di mancata rilevazione.
+Per il lotto
+ ∑𝑘𝑖=1 𝐼𝑃𝐶𝑀𝑖 ∗ 𝐸𝑃𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑖
+ 𝐼𝑃𝐶𝑀 =
+ 𝐸𝑃𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚
+Dove:
+• IPMC = Indicatore di Prestazione delle Condizioni Microclimatiche di lotto.
+• 𝐸𝑃𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚,𝑖 = energia primaria totale dell’edificio i-esimo su cui sono stati realizzati interventi,
+ applicando i fattori fp,tot ai soli vettori energetici acquistati dall'esterno, normalizzata alle
+ condizioni standard.
+• 𝐸𝑃𝑡𝑜𝑡,𝑝𝑜𝑠𝑡,𝑛𝑜𝑟𝑚 = energia primaria totale post-intervento per tutti gli edifici su cui sono stati
+ realizzati interventi, aggregati per lotto, applicando i medesimi fattori fp,tot ai soli vettori
+ energetici acquistati dall'esterno, normalizzata alle medesime condizioni standard.
+La verifica dell’indicatore deve essere effettuata su un numero minimo di aule didattiche pari al 50%
+del totale che siano rappresentative anche delle condizioni climatiche più critiche dell'edificio.
+La scelta
+dovrà includere:
+• almeno un'aula esposta a Nord;
+• almeno un'aula all'ultimo piano sotto il solaio di copertura;
+• almeno un'aula al piano terra/primo piano;
+escludendo le aule frequentate saltuariamente (ad es. laboratori informatici o scientifici se occupati solo
+parzialmente nell’arco della giornata).
+Non sono imputate all'OE e non concorrono al calcolo dell'IPCM le ore di indisponibilità dovute a:
+• interruzioni della fornitura di energia elettrica dalla rete non imputabili all'OE con durata
+ superiore a 30 minuti ore;
+• condizioni climatiche estreme documentate (temperature esterne < −10°C per il riscaldamento
+ o > 38°C per il raffrescamento);
+• chiusure degli edifici disposte dall'autorità scolastica o dall'Ente Concedente per cause non
+ legate agli impianti;
+• interventi di manutenzione programmata preventivamente comunicati.
+Le condizioni microclimatiche minime da garantire sono le seguenti:
+Parametro Valore garantito Tolleranza Applicazione
+20°C, o in alternativa
+ valore fissato da
+ Temperatura ambiente
+ Ordinanza comunale del +2°C Tutti gli edifici
+ invernale
+ Sindaco di Roma Capitale,
+ in accordo al DPR 74/2013
+26°C, o in alternativa
+ valore fissato da
+ Temperatura ambiente Solo edifici con
+ Ordinanza comunale del ±2°C
+ estiva raffrescamento
+ Sindaco di Roma Capitale,
+ in accordo al DPR 74/2013
+Temperatura ACS 48°C ±5°C Tutti gli edifici
+CO2 < 1.100 ppm - Solo edifici con VMC
+IPTI — Indicatore Prestazione Tempi di Intervento
+L'IPTI è la media pesata di due sotto-indicatori relativi al rispetto dei tempi di sopralluogo (IPTI1) e di
+inizio esecuzione dell'intervento (IPTI2):
+𝐼𝑃𝑇𝐼 = 𝐼𝑃𝑇𝐼1 ∗ 0,5 + 𝐼𝑃𝑇𝐼2 ∗ 0,5
+Dove,
+ 𝑁𝑡𝑐𝑖𝑛𝑟
+ 𝐼𝑃𝑇𝐼1 = 1 −
+ 𝑁𝑡𝑐
+– Ntcinr = numero di interventi completati nel mese per cui il sopralluogo è avvenuto in ritardo rispetto
+ al tempo massimo contrattuale;
+– Ntcfnr = numero di interventi completati nel mese per cui l'inizio dell'esecuzione è avvenuto in
+ ritardo rispetto al tempo massimo contrattuale;
+– Ntc = numero totale di interventi completati nel mese.
+Livello Definizione Tempo massimo Tempo
+ sopralluogo massimo
+ inizio
+ esecuzione
+Emergenza Guasto che compromette la sicurezza degli utenti o la 30 minuti 30 minuti
+ funzionalità dell'edificio in condizioni critiche
+Urgenza Guasto che compromette parzialmente le condizioni di 2 ore 4 ore lavorative
+ comfort o la funzionalità degli impianti
+Ordinaria Intervento di manutenzione ordinaria, adeguamento o 24 ore 5 giorni
+ riparazione non urgente lavorativi
+L'obbligo di sopralluogo e di intervento decorre dalla segnalazione automatica del BEMS o dalla notifica
+scritta dell'Ente Concedente, anche nei casi di superamento delle soglie di disponibilità degli impianti
+rilevate dal sistema di monitoraggio di cui al § 8.4.2.
+L'OE è tenuto a classificare l'anomalia di disponibilità secondo i livelli di urgenza definiti nel presente
+paragrafo e ad avviare il sopralluogo nei tempi massimi previsti per il livello di urgenza attribuito.
+La mancata classificazione dell'anomalia entro 30 minuti dalla segnalazione del BEMS è equiparata a
+mancato avvio del sopralluogo di emergenza ai fini del calcolo dell'IPTI1.
+IPPO — Indicatore Prestazione Programmi Operativi
+L'IPPO misura il rispetto della programmazione operativa (date di inizio e fine degli interventi di
+manutenzione ordinaria e straordinaria):
+ 𝑁𝑡𝑟
+ 𝐼𝑃𝑃𝑂 = 1 −
+ 𝑁𝑡
+– Ntr = numero di interventi di manutenzione la cui data di inizio o fine ricadente nel mese è diversa
+ da quella effettiva;
+– Nt = numero totale di interventi di manutenzione la cui data di inizio o fine ricade nel mese.
+Formula IGP e pesi
+Al termine di ciascun mese di riferimento, l'OE calcola l'Indicatore Globale di Prestazione per ciascun
+edificio i-esimo secondo la seguente formula:
+– IGPi = Indicatore Globale di Prestazione del mese per l‘edificio i-esimo (valore obiettivo → 1);
+– IPCMi = Indicatore di Prestazione per il Mantenimento delle Condizioni Microclimatiche
+ (temperatura + CO₂) per l‘edificio i-esimo;
+– IPTIi = Indicatore di Prestazione per il Rispetto dei Tempi di Intervento per l‘edificio i-esimo;
+– IPPOi = Indicatore di Prestazione per il Rispetto dei Programmi Operativi per l‘edificio i-esimo.
+
+
+##### DOCUMENTO: allegato.2.economico.finanziario.pdf (tipo modulistica, 22629 caratteri originali)
+Scuole Verdi | Allegato 2
+ALLEGATO ECONOMICO FINANZIARIO
+Indicazioni metodologiche per la redazione del piano economico -finanziario e
+della relazione illustrativa
+PREMESSE E FINALITÀ.........................................................................................................
+COMPOSIZIONE DEL PEF .....................................................................................................
+CONDIZIONE DI EQUILIBRIO ECONOMICO-FINANZIARIO..................................................
+ASPETTI METODOLOGICI .....................................................................................................
+Ipotesi generali e fiscalità.....................................................................................................
+Investimenti, contributo pubblico e ammortamenti ...............................................................
+Fonti di finanziamento..........................................................................................................
+Costo del capitale ................................................................................................................
+Ricavi e costi di gestione .....................................................................................................
+Risultati di sintesi del PEF ...................................................................................................
+Richiesta informazioni sintetiche in excel .............................................................................
+PREMESSE E FINALITÀ
+Il presente “Allegato Economico Finanziario” (nel seguito anche “Allegato 2”) costituisce parte
+integrante dell’avviso esplorativo pubblicato da Roma Capitale ai sensi dell’art.
+36/2023 (nel seguito anche “Codice”) per sollecitare la presentazione di proposte di PPP (nel seguito
+anche le “Proposte”) aventi a oggetto la progettazione, realizzazione e gestione di interventi di
+riqualificazione energetica, inclusa la fornitura dei vettori energetici, propedeutici all’efficientamento
+degli edifici scolastici ricompresi nel perimetro dell’operazione.
+L’obiettivo dell’Allegato 2 è quello di illustrare le modalità per la predisposizione del piano economico-
+finanziario (nel seguito anche il “PEF”) e della relativa relazione illustrativa (nel seguito anche la
+“Relazione”) che gli operatori economici (nel seguito anche “OE”) dovranno predisporre nell’ambito
+delle proprie Proposte.
+Ciascun OE dovrà predisporre il PEF e la Relazione basandosi sui dati resi disponibili da Roma Capitale
+attraverso il presente avviso, sulla propria esperienza e in relazione alle condizioni economiche che
+stima di trovare sul mercato.
+Ogni responsabilità resta comunque in capo al soggetto proponente in
+relazione ai presupposti alla base del PEF, al suo sviluppo e al modello di calcolo.
+Il PEF e la Relazione dovranno essere adeguatamente coordinati con il progetto tecnico e con la bozza
+di convenzione contenuti nelle Proposte.
+Si richiama inoltre la necessità di presentare un PEF asseverato, come richiesto dall’art.
+Il PEF dovrà essere fornito anche in formato aperto (i.e. excel), con formule in chiaro, eventuali macro
+attive e consultabili e con i necessari collegamenti ai fogli contenenti i sottostanti dati economici e
+patrimoniali.
+COMPOSIZIONE DEL PEF
+Si richiede che il PEF contenga i seguenti documenti, eventualmente integrabili a cura del proponente:
+ ▪ conto economico;
+ ▪ stato patrimoniale;
+ ▪ rendiconto finanziario (prospetto dei flussi di cassa);
+ ▪ fabbisogno finanziario (prospetto fonte-impieghi);
+ ▪ quadro economico degli investimenti, coerente con l’allegato i.7 art 5 del Codice;
+ ▪ piano temporale degli investimenti;
+ ▪ calcolo degli indici di redditività e degli indici di bancabilità.
+Le assunzioni principali e le risultanze del PEF dovranno essere descritte all’interno della Relazione.
+CONDIZIONE DI EQUILIBRIO ECONOMICO-FINANZIARIO
+Il PEF dovrà esplicitare le condizioni di equilibrio economico-finanziario, che si fondano su:
+ ▪ costi di investimento;
+ ▪ ricavi e costi di gestione;
+ ▪ struttura finanziaria;
+▪ durata della concessione suddividendo la “fase di realizzazione degli interventi di
+ efficientamento”1 e la “fase di gestione”2.
+177, comma 5 del Codice, “l’assetto di interessi dedotto nel contratto di concessione
+deve garantire la conservazione dell’equilibrio economico-finanziario, intendendosi per tale la
+contemporanea presenza delle condizioni di convenienza economica e sostenibilità finanziaria.
+L’equilibrio economico-finanziario sussiste quando i ricavi attesi del progetto sono in grado di coprire i
+costi operativi e i costi di investimento, di remunerare e rimborsare il capitale di debito e di remunerare
+il capitale di rischio”.
+Dovranno essere indicati nel PEF gli elementi idonei a dare evidenza delle predette condizioni di
+equilibrio, quali il valore attuale netto (“VAN”) del progetto e dell’equity, il tasso interno di rendimento
+(“TIR”) del progetto e dell’equity, il debt service coverage ratio (“DSCR”).
+In particolare, il rispetto delle
+condizioni di equilibrio dovrà essere verificabile constatando:
+ ▪ la prossimità del TIR di progetto e del TIR dell’azionista rispettivamente al costo medio
+ ponderato del capitale (“WACC”) e al costo del capitale proprio (“Ke”);
+ ▪ la prossimità allo 0 del VAN di progetto e dell’azionista;
+ ▪ il rispetto di valori minimi prestabiliti da parte del DSCR tali da garantire la bancabilità del
+ progetto alla luce delle condizioni di finanziamento attualmente praticate dal sistema bancario.
+La verifica della condizione di equilibrio economico-finanziario regge sulla bontà delle assunzioni e
+delle stime formulate dall’OE in merito sia ai costi di investimento, ai ricavi e costi di gestione, alla
+struttura finanziaria e alla durata della concessione, sia al costo del capitale.
+1 Per “fase di realizzazione degli interventi di efficientamento” si intendono i primi anni della concessione in cui verranno
+realizzati gli interventi di efficientamento congiuntamente alla conduzione e manutenzione di tutti gli impianti.
+2 Per “fase di gestione” si intendono gli anni successivi alla fase di realizzazione degli interventi di efficientamento.
+ASPETTI METODOLOGICI
+Nella costruzione del PEF e nella redazione della Relazione l’OE dovrà attenersi alle seguenti modalità,
+formulando ipotesi e assunzioni coerenti con il concept e il modello di business proposti.
+Ipotesi generali e fiscalità
+Si richiede di sviluppare il PEF a passo annuale a partire dalla data convenzionale del 01/01/2030.
+INFLAZIONE.
+Il PEF dovrà essere sviluppato a valori nominali, ovvero esponendo le singole poste di
+ricavo e costo non corrette per l’inflazione di periodo.
+L’effettiva rivalutazione all’inflazione verrà
+determinata annualmente durante il periodo di concessione, come disciplinato dall’Allegato Bozza di
+Convenzione.
+PREZZO VETTORI ENERGETICI.
+Ai fini della valorizzazione del PEF, i prezzi dei vettori energetici
+devono essere considerati fissi per l’intera durata della concessione e pari a:
+ ▪ 287 €/MWh per l’energia elettrica3;
+ ▪ 125 €/MWh per il gas4;
+ ▪ 75 €/MWh per l’energia immessa in rete.
+L’effettivo adeguamento al prezzo dei vettori energetici verrà determinato annualmente durante il
+periodo di concessione, come disciplinato dall’Allegato Bozza di Convenzione.
+IMPOSTE DIRETTE.
+Le imposte sui redditi (IRES E IRAP) devono essere calcolate secondo le regole
+fiscali in vigore al momento della redazione del PEF.
+IMPOSTE INDIRETTE.
+La determinazione dell’IVA deve rispettare le regole fiscali in vigore al momento
+della redazione del PEF.
+Si richiede di applicare il regime di split payment.
+Investimenti, contributo pubblico e ammortamenti
+INVESTIMENTI: in questa sezione deve essere riportato il quadro degli investimenti complessivi
+necessari per la realizzazione degli interventi al netto e al lordo di IVA, con indicazione delle seguenti
+tipologie, ove presenti:
+ ▪ investimenti da realizzarsi nella fase di esecuzione degli interventi di efficientamento, con
+ evidenza degli interventi minimi obbligatori e degli interventi opzionali;
+ ▪ investimenti in corso d’opera legati al piano di sostituzione degli impianti esistenti che l’OE non
+ riterrà di sostituire nei primi anni della concessione;
+ ▪ investimenti in corso d’opera necessari per la sostituzione parziale o totale di elementi tecnici
+ per fine ciclo di vita o per obsolescenza durante l’intera durata della concessione, ovvero la
+ manutenzione straordinaria preventiva descritta all’interno dell’Allegato Tecnico;
+ ▪ i costi di avvio del progetto, ed eventuali oneri finanziari capitalizzati;
+ ▪ i costi sostenuti, nei limiti di cui all'art.
+193 comma 12, per la predisposizione della proposta, per
+ l’integrazione del progetto di fattibilità prevista dall’art 193 comma 7 e per la realizzazione delle
+ diagnosi energetiche e delle APE.
+3 Il valore include spesa per l’energia elettrica verde, gli oneri di sistema, spese per il trasporto e la distribuzione, la marginalità
+/ spread, accise e altri oneri presenti in bolletta, al netto dell’IVA.
+4 Il valore include spesa per la materia gas naturale, gli oneri di sistema, spese per il trasporto e la distribuzione, la
+marginalità / spread, accise e altri oneri presenti in bolletta, al netto dell’IVA.
+Gli investimenti dovranno essere riportati all’interno di una tabella recante i valori e corredata da un
+cronoprogramma realizzativo coerente con il progetto tecnico.
+Non potranno essere inseriti all’interno degli investimenti del PEF le somme a disposizione
+dell’Amministrazione previste nel quadro economico ad eccezione delle spese di progettazione
+necessarie all’elevazione a PFTE e afferenti al progetto esecutivo.
+Ai fini della determinazione degli ammortamenti, si richiede che gli investimenti riportati nello stato
+patrimoniale siano esposti al netto dei contributi pubblici.
+CONTRIBUTO PUBBLICO IN CONTO CAPITALE.
+Ai fini della predisposizione del PEF sono previste
+due tipologie distinte di contributo pubblico a fondo perduto:
+ ▪ contributo messo a disposizione da Roma Capitale, pari a complessivi 150 €/mln, suddiviso
+ per lotto, da erogarsi a stato avanzamento lavori.
+Si ricorda che, coerentemente alla risoluzione
+ N.
+21/E dell’Agenzia delle Entrate, il contributo a fondo assume rilevanza ai fini IVA (cit. “assume
+ rilevanza ai fini Iva se erogato a fronte di un’obbligazione di dare, fare, non fare o permettere,
+ ossia quando si è in presenza di un rapporto obbligatorio a prestazioni corrispettive.
+In altri
+ termini, il contributo assume natura onerosa e configura un'operazione rilevante agli effetti
+ dell'Iva quando tra le parti intercorre un rapporto giuridico sinallagmatico nel quale il contributo
+ ricevuto dal beneficiario costituisce il compenso per il servizio effettuato o per il bene ceduto”).
+L’OE dovrà inserire all’interno del proprio PEF la quota parte del contributo pubblico afferente
+ al lotto al netto dell’IVA di competenza;
+ ▪ contributo erogato dal GSE.
+L’OE dovrà riportare all’interno del PEF il contributo sulla base degli
+ interventi ipotizzati e coerentemente con il regolamento degli interventi incentivabili dal Conto
+ Termico 3.0.
+All’interno della Relazione l’OE dovrà dare indicazione degli investimenti oggetto
+ di contributo con evidenza degli importi residui rimasti a carico dell’OE.
+Le erogazioni del
+ contributo dovranno rispettare le modalità previste dal Conto Termico-.
+AMMORTAMENTI: in questa sezione deve essere riportato il prospetto degli ammortanti, suddivisi per
+tipologia di investimento effettuato.
+La sommatoria degli ammortamenti dovrà essere pari agli
+investimenti decurtati del contributo pubblico, pertanto, non è prevista la possibilità di includere un
+Terminal Value.
+Fonti di finanziamento
+MEZZI PROPRI: l’OE dovrà dare evidenza della tipologia di mezzi propri utilizzati e del relativo costo:
+ ▪ capitale sociale, pari ad almeno 3.000.000,00 €;
+ ▪ riserve;
+ ▪ prestito soci.
+Non è possibile prevedere lo stesso costo del capitale per le diverse forme di equity.
+L’OE descrive puntualmente le eventuali fonti di finanziamento da terzi ipotizzate per la copertura del
+fabbisogno finanziario durante la fase di investimento e per gli eventuali successivi investimenti durante
+la fase di gestione, unitamente al periodo di rimborso e al costo della fonte.
+Per ciascuna modalità di finanziamento dovranno essere forniti almeno i seguenti elementi di dettaglio:
+ ▪ tasso fisso o variabile;
+ ▪ dettaglio del tasso base e dello spread ipotizzato;
+ ▪ eventuali commissioni (e.g. commissione di strutturazione, commissione di mancato utilizzo);
+▪ modalità di rimborso.
+L’OE potrà prevedere linee di finanziamento dedicate alla copertura degli investimenti a suo carico,
+dell’IVA, delle anticipazioni per gli interventi incentivati dal GSE, etc.
+Costo del capitale
+COSTO DELL’EQUITY (Ke): si raccomanda l’adozione del Capital Asset Pricing Model (“CAPM”),
+eventualmente avvalorata da ulteriori metodologie di controllo.
+Si riportano nel seguito i principali
+elementi da valorizzare nell’ambito della stima, per ciascuno dei quali dovrà essere fornito apposito
+dettaglio con indicazione della fonte:
+ ▪ tasso di interesse risk-free;
+ ▪ β unlevered del progetto;
+ ▪ β re-levered del progetto;
+ ▪ rapporto D/E medio del progetto;
+ ▪ tax rate;
+ ▪ premio al rischio di mercato;
+ ▪ eventuale premio di illiquidità.
+Per quanto attiene il calcolo del β unlevered è necessario indicare il paniere dei comparable prescelti.
+È possibile correggere il β levered tramite la formula di Blume per tenere conto della lunga durata della
+concessione.
+Nel caso in cui il tasso di interesse risk-free includa una componente di rischio paese specifica per
+l’Italia, il premio al rischio di mercato non dovrà includere la stessa componente onde evitare una
+sovrastima.
+COSTO MEDIO PONDERATO DEL CAPITALE (WACC): deve essere calcolato valorizzando il Ke e il
+costo del debito, comprensivo degli oneri accessori e delle commissioni.
+Nel calcolo del WACC deve
+essere utilizzata la leva finanziaria media del progetto (i.e. rapporti D/(D+E) e E/(D+E) medi lungo la
+durata del PEF).
+Nel caso in cui siano previsti finanziamenti soci o altre forme di debito subordinato
+anch’esse devono essere contemplate nel calcolo del WACC.
+Ricavi e costi di gestione
+Il PEF dovrà consentire di individuare analiticamente i ricavi e i costi di gestione.
+All’interno del PEF e
+della Relazione Illustrativa sarà necessario fornire adeguata esposizione dei dati di input e delle
+assunzioni formulate in relazione al trend dei ricavi e dei costi operativi e di manutenzione ed esplicitare
+i driver delle funzioni di calcolo.
+Ogni voce – dove applicabile – dovrà essere funzione di una quantità
+e di un prezzo unitario.
+RICAVI DI GESTIONE:
+Tra le voci di ricavo l’OE dovrà specificate le seguenti tipologie.
+Canone per il servizio di prestazioni energetica, che dovrà essere articolato in tre
+ componenti:
+ ▪ Quota Energia, remunera integralmente i costi legati ai vettori energetici.
+Tale componente
+ dovrà essere pari ai costi stimati dall’OE per i vettori energetici senza prevedere alcun
+ margine tra ricavi e costi (i.e. costi passati).
+La valorizzazione della quota energia dovrà
+ essere effettuata sulla base del prezzo medio come riportato nel paragrafo 4.1, senza
+ prevedere il coefficiente inflattivo;
+▪ Quota OPEX, remunera integralmente tutti i costi legati al funzionamento del servizio
+ energia.
+Tale componente dovrà essere pari ai costi stimati dall’Operatore Economico per
+ la conduzione e manutenzione degli impianti, senza prevedere alcun margine tra ricavi e
+ costi (i.e. costi passati); la valorizzazione della quota OPEX dovrà essere effettuata senza
+ prevedere il coefficiente inflattivo;
+ ▪ Quota CAPEX, remunera gli investimenti.
+La valorizzazione della quota CAPEX dovrà
+ essere effettuata senza prevedere un coefficiente inflattivo.
+Nella fase di realizzazione degli
+ interventi di efficientamento, la quota CAPEX dovrà essere crescente e proporzionale agli
+ investimenti netti effettuati.
+Nella fase di gestione, la quota CAPEX dovrà essere costante,
+ tenendo conto dell’energia immessa in rete e al netto degli incrementi legati agli
+ “investimenti in corso d’opera” previsti nel piano degli investimenti.
+Energia immessa in rete, rappresentata dalla valorizzazione dei ricavi derivanti dalla vendita
+ di energia prodotta dagli impianti installati e non autoconsumata sul posto.
+La quantificazione
+ dovrà essere determinata dal prodotto tra l’energia prodotta non autoconsumata in loco e il
+ prezzo comunicato dall’Amministrazione.
+L’Operatore Economico dovrà considerare tale voce
+ come propri ricavi, riducendo proporzionalmente il valore della quota Capex del canone
+ dell’anno;
+Ulteriori ricavi, rappresentano gli eventuali ulteriori ricavi che l’OE si impegna a conseguire.
+Il
+ rischio di ottenimento di tali ricavi è in capo all’OE, pertanto, il mancato conseguimento di tali
+ ricavi non potrà comportare un incremento del canone e/o un incremento del contributo
+ pubblico.
+Tali ricavi devono essere adeguatamente esposti nel PEF in modo che contribuiscano
+ alla redditività complessiva del progetto e degli azionisti (es: a riduzione della quota CAPEX del
+ canone).
+COSTI DI GESTIONE:
+Tra le voci di costo l’OE dovrà specificate le seguenti tipologie.
+Vettori energetici, per ciascun vettore energetico l’OE dovrà riportare:
+ ▪ consumi espressi nell’unità di misura di riferimento;
+ ▪ prezzo unitario medio del vettore energetico come riportato nel paragrafo 4.1.
+I costi legati ai vettori energetici dovranno essere integralmente coperti dalla quota energia
+ del Canone per il servizio di prestazione energetica.
+Costi operativi, costi legati al funzionamento del servizio energia.
+Per ciascuna tipologia di
+ costo l’OE dovrà riportare il dettaglio dei costi coerente con le modalità di svolgimento (es:
+ personale interno, costo per servizi, etc).
+Tra i costi operativi l’OE dovrà specificare almeno le
+ seguenti tipologie:
+ ▪ manutenzione ordinaria periodica, suddivisa per macro-tipologia di impianto (e.g. pompe
+ di calore, fotovoltaico, etc.);
+ ▪ conduzione degli impianti, suddivisa per macro-tipologia di costo;
+ ▪ assicurazioni e fideiussioni;
+ ▪ società di scopo;
+ ▪ eventuali ulteriori tipologie di costo.
+Non potranno essere incluse in tale tipologia di costo le seguenti voci:
+ ▪ manutenzioni straordinaria preventiva, da valorizzata all’interno delle CAPEX all’interno
+ della categoria “investimenti in corso d’opera necessari per la sostituzione di
+ componentistica necessaria al mantenimento delle funzionalità degli impianti installati”;
+▪ manutenzioni straordinaria a guasto, non valorizzabile all’interno del PEF in quanto in
+ quanto trasferito all’OE.
+I Costi Operativi dovranno essere integralmente coperti dalla quota OPEX del Canone per il
+ servizio di prestazioni energetica.
+CAPITALE CIRCOLANTE: devono essere esplicitate le assunzioni utilizzate in termini di giorni medi di
+pagamento e di incasso, con un livello di dettaglio congruo rispetto a quello adottato nell’articolazione
+dei ricavi e dei costi del PEF.
+È inoltre necessario includere la dinamica del credito/debito IVA e le
+modalità di regolazione del rapporto con l’Erario.
+Risultati di sintesi del PEF
+L’OE dovrà presentare i risultati del PEF, elaborati sulla base delle ipotesi indicate in modo dettagliato
+nella Relazione Illustrativa.
+I dati di sintesi devono evidenziare la condizione di equilibrio economico-
+finanziario del PEF, per la quale si rimanda al capitolo 3 del presente Allegato.
+Con specifico riferimento
+alla determinazione del TIR si raccomanda di calcolare:
+• il TIR di progetto sul flusso di cassa operativo dopo gli investimenti (FCFO);
+• il TIR dell’azionista sul flusso di cassa disponibile per gli azionisti (FCFE) prima dei dividendi
+ distribuiti (c.d. dividend discount model), al fine di sterilizzare la discrezionalità potenzialmente
+ implicita nella definizione di una politica di distribuzione dei dividendi.
+Richiesta informazioni sintetiche in excel
+L’OE dovrà valorizzare la tabella excel allegata all’Avviso e denominata “Roma Capitale_Scuole
+Verdi_databook” con le seguenti informazioni e nel rispetto del format fornito:
+- progressione annuale degli investimenti realizzati;
+- progressione annuale degli incassi legati al Conto Termico;
+- progressione annuale degli incassi legati al contributo a fondo perduto di Roma Capitale;
+- progressione annuale del canone per il servizio di prestazione energetica suddiviso nelle
+ relative componenti;
+- progressione annuale dell’energia immessa in rete;
+- progressione annuale degli eventuali ulteriori ricavi;
+- progressione annuale dei consumi per vettore energetico;
+- progressione annuale dell’energia prodotta da fotovoltaico (espressa in MWh) con indicazione
+ della quota autoconsumata ed immessa;
+- progressione annuale dei costi operativi;
+- indicazione degli elementi principali della struttura finanziaria prevista.
+
+
+##### DOCUMENTO: allegato.6.modello.istanza.di.partecipazione.scuole.verdi.fase.2.docx (tipo modulistica, 8414 caratteri originali)
+Avviso pubblico finalizzato alla sollecitazione di operatori economici interessati alla presentazione di proposte di partenariato pubblico-privato ai sensi dell’art.
+36/2023 e s.m.i., aventi ad oggetto la progettazione e realizzazione degli interventi di efficientamento energetico degli edifici scolastici di proprietà e pertinenza di Roma Capitale e dei servizi di gestione, esercizio, conduzione e manutenzione totale in logica full risk del patrimonio impiantistico nonché la fornitura dei vettori energetici.
+Modello istanza di partecipazione
+Spettabile
+Roma Capitale
+Dipartimento Centrale Appalti
+Oggetto:Istanza di partecipazione di cui al paragrafo 3.4 dell’avviso pubblico finalizzato alla sollecitazione di operatori economici interessati alla presentazione di proposte di partenariato pubblico-privato ai sensi dell’art.
+Le dichiarazioni sostitutive di certificazioni e dell’atto di notorietà sono rese ai sensi degli articoli 46 e 47 del Testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa approvato con decreto del Presidente della Repubblica 28.12.2000, n.
+Il/La sottoscritto/a ________________________________, nella sua qualifica di → Selezionare un elemento dal presente menu a tendina avente i poteri necessari per impegnare l’operatore economico ________________________________ che rappresenta, iscritto nel Registro delle Imprese di ________________________________ al n. ________________________________, con Partita IVA/Codice fiscale ________________________________
+preso atto dell’avviso recante prot.. n. _____________ del ________________, finalizzato alla sollecitazione di operatori economici interessati alla presentazione di proposte di partenariato pubblico-privato ai sensi dell’art.
+consapevole del limite previsto al paragrafo 1.6 dell’Avviso secondo cui gli operatori economici potranno presentare delle proposte su un numero massimo di 2 lotti;
+COMUNICA 
+l’intenzione in qualità di → Selezionare un elemento dal presente menu a tendina di farsi proponente per il/i lotto/i:
+(Selezionare il lotto o i due lotti per i quali si intende presentare proposta)
+☐Lotto 1: [Municipi interessati I, VII, VIII];
+☐Lotto 2: [Municipi interessati II, III, IV]; 
+☐Lotto 3: [Municipi interessati V, VI]; 

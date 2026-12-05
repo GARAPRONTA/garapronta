@@ -1,0 +1,51 @@
+{
+  "dati_chiave": {
+    "importo_totale": {"esito": "confermato", "nota": "Il portale riporta base di gara e valore complessivo di 1.534.498,59 €, e la tabella dell'avviso somma 1.483.463,93 + 51.034,66 = 1.534.498,59. Il chiarimento sul portale precisa che 2.350.018,11 € è il totale dell'intervento, non la base di gara."},
+    "lavori_a_ribasso": {"esito": "confermato", "nota": "1.534.498,59 - 51.034,66 = 1.483.463,93, coerente con la tabella delle categorie dell'avviso (importo lavori 1.483.463,93, sicurezza 51.034,66)."},
+    "manodopera": {"esito": "confermato", "nota": "204.272,98 € è riportato testualmente nell'avviso come costo della manodopera."},
+    "oneri_sicurezza": {"esito": "confermato", "nota": "51.034,66 € non soggetti a ribasso, riportati nell'avviso e nella colonna Sicurezza della tabella."},
+    "corpo_misura": {"esito": "confermato", "nota": "Nessuna citazione: il dato non risulta nei documenti esaminati."},
+    "durata": {"esito": "confermato", "nota": "Nessuna citazione: la durata non risulta indicata nell'avviso (la fase è solo l'indagine di mercato)."},
+    "soa_categorie_classifiche": {"esito": "confermato", "nota": "La tabella riporta solo OG3 Strade, con attestazione SOA III bis. Il chiarimento del portale conferma che la III bis copre l'importo di 1.534.498,59 €. Nessuna categoria scorporabile in tabella."},
+    "criterio": {"esito": "dubbio", "nota": "L'OEPV compare solo nella scheda del portale. L'avviso riguarda un'indagine di mercato con graduatorie per selezionare gli invitati, quindi il criterio della successiva fase negoziata non è confermato dai contesti."},
+    "sopralluogo": {"esito": "confermato", "nota": "Nessuna citazione: non risulta indicato."},
+    "scadenza_offerte": {"esito": "confermato", "nota": "Il dato è la scadenza per l'adesione all'indagine (ore 10:00 del 07/12/2026, a pena di irricevibilità, fa fede l'orario della piattaforma), non quella dell'offerta. La scheda del portale riporta la stessa data e ora."},
+    "scadenza_quesiti": {"esito": "confermato", "nota": "Nessun termine per i quesiti. Il contesto parla solo dell'assistenza tecnica Help Desk fino a 48 ore prima del termine, che non è un servizio di chiarimenti sulla gara."},
+    "garanzie_polizze": {"esito": "confermato", "nota": "Nessuna citazione: non risultano indicate."},
+    "committente": {"esito": "confermato", "nota": "L'avviso è del MIT, Direzione generale per l'edilizia statale e gli interventi speciali, RUP ing. Fabio Mazzarella. L'oggetto riguarda la Tenuta di Castelporziano della Presidenza della Repubblica, che è il luogo dei lavori."},
+    "foro_controversie": {"esito": "confermato", "nota": "Nessuna citazione: non risulta indicato."},
+    "subappalto": {"esito": "dubbio", "nota": "Il testo impone di subappaltare obbligatoriamente 'la suddetta categoria scorporabile', ma la tabella ha solo OG3 e nessuna scorporabile. La colonna SUBAPP. riporta 'si' con 49,99 %, quindi la regola effettiva non è chiara."}
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo a base di gara: con o senza oneri sicurezza",
+      "esito": "vera_rilevante",
+      "motivo": "L'avviso scrive 'base di gara 1.483.463,93 di cui 204.272,98 manodopera e 51.034,66 oneri sicurezza', cioè gli oneri sembrano compresi nei 1.483.463,93. La tabella dell'avviso invece somma 1.483.463,93 (lavori) + 51.034,66 (sicurezza) = 1.534.498,59. Il portale e il chiarimento indicano 1.534.498,59 come base di gara. Prevale la versione del portale (1.534.498,59 oneri compresi), ma il testo dell'avviso resta incoerente.",
+      "perche_conta": "Il ribasso si applica ai 1.483.463,93 e non agli oneri. Se la base fosse solo 1.483.463,93 con gli oneri dentro, il prezzo ribassabile sarebbe 1.432.429,27. La differenza cambia il calcolo dell'offerta e anche la verifica della classifica SOA.",
+      "domanda_alla_stazione_appaltante": "Confermate che l'importo a base di gara è 1.534.498,59 €, di cui 1.483.463,93 € per lavori soggetti a ribasso (compresa la manodopera di 204.272,98 €) e 51.034,66 € di oneri per la sicurezza non soggetti a ribasso?"
+    },
+    {
+      "titolo": "Incidenza della categoria OG3: 100% o 49,99%",
+      "esito": "falsa",
+      "motivo": "Non è lo stesso dato. Nella riga della tabella, 49,99 % sta nella colonna del subappalto (SUBAPP. si 49,99 %), mentre l'incidenza della categoria è 100 (OG3 è l'unica categoria, importo 1.483.463,93 pari al totale lavori). Il contesto non mostra due valori di incidenza discordanti.",
+      "perche_conta": "",
+      "domanda_alla_stazione_appaltante": ""
+    }
+  ],
+  "da_chiarire": [
+    {"titolo": "Percentuale di ribasso non indicata", "esito": "scartare", "motivo": "Il ribasso lo offre il concorrente nella fase di offerta, quindi non è un'informazione mancante dell'avviso. Il dubbio sulla base è già nella contraddizione sull'importo."},
+    {"titolo": "Importo complessivo dell'intervento assente nell'avviso", "esito": "scartare", "motivo": "Il contesto mostra che l'avviso riporta 'Importo complessivo intervento: 2.350.018,11' e il portale lo chiarisce come totale dell'intervento. Non manca nulla."},
+    {"titolo": "Categoria scorporabile e subappalto obbligatorio", "esito": "tenere", "motivo": "Il testo richiama una categoria scorporabile da subappaltare obbligatoriamente, ma la tabella ha solo OG3. Cambia requisiti e possibilità di subappalto per l'impresa."},
+    {"titolo": "Criterio di aggiudicazione della procedura negoziata", "esito": "tenere", "motivo": "L'OEPV è indicata solo sul portale, mentre l'avviso descrive una selezione con graduatorie. I criteri della fase negoziata non sono definiti e incidono sull'impostazione dell'offerta."},
+    {"titolo": "Data e ora della selezione degli invitati non indicate", "esito": "scartare", "motivo": "Il contesto dice che la selezione avviene 'nel giorno fissato' dopo la scadenza, senza date. È un dettaglio procedurale che non cambia la decisione di aderire."},
+    {"titolo": "Triennio non differenziato nel modello", "esito": "tenere", "motivo": "Se il triennio non è differenziato per annualità, l'impresa è 'non valutabile' per le graduatorie a) e b) e rischia di non essere invitata. Conta per la compilazione dell'adesione."},
+    {"titolo": "Possibile non indizione o annullamento della procedura", "esito": "scartare", "motivo": "Clausola standard delle indagini di mercato, non una lacuna dell'avviso."},
+    {"titolo": "Trattamento dati personali prima della consegna", "esito": "scartare", "motivo": "Adempimento generico che non incide sulla decisione di aderire né sul prezzo."}
+  ],
+  "segnalazioni": [
+    "Date: la rettifica/chiarimento è indicata come del 04/12/2026, cioè successiva alla data di revisione (3 dicembre 2026). I contesti ritrovati non riportano la data del chiarimento, quindi va verificata sul portale.",
+    "Termine di adesione: l'avviso fissa il termine al 'quinto giorno dalla data di pubblicazione', ore 10 del 07/12/2026. Il portale indica pubblicazione il 03/12/2026 (il quinto giorno sarebbe l'08/12), mentre l'avviso è firmato il 30/11/2026 e protocollato il 27/11. Il conteggio non torna: conviene fare riferimento alla data esplicita 07/12/2026 ore 10:00 e verificarla sul portale.",
+    "Il termine 07/12/2026 ore 10:00 è a pochi giorni dalla data di revisione: l'impresa deve decidere subito sull'adesione, e l'assistenza tecnica è garantita solo fino a 48 ore prima.",
+    "L'importo 2.350.018,11 € è il totale dell'intervento e non va usato come base di gara né per la classifica SOA."
+  ]
+}
