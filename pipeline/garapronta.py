@@ -386,6 +386,8 @@ def giorni_a(s):
             from zoneinfo import ZoneInfo
             d = d.astimezone(ZoneInfo("Europe/Rome"))
             return d, (d.date() - datetime.now(ZoneInfo("Europe/Rome")).date()).days
+        # data senza fuso (es. scadenza letta dalla pagina del portale): è già ora italiana
+        return d, (d.date() - datetime.now().date()).days
     except Exception:
         return None, None
 
