@@ -1,0 +1,185 @@
+```json
+{
+  "dati_chiave": {
+    "importo_totale": {"esito": "confermato", "nota": "229.344,20 € = 227.043,38 + 2.300,82. La somma torna e il disciplinare, il capitolato e la pagina del portale concordano."},
+    "lavori_a_ribasso": {"esito": "confermato", "nota": "227.043,38 € al netto di IVA e sicurezza. Per il numero di decimali del ribasso vedi la contraddizione dedicata."},
+    "manodopera": {"esito": "dubbio", "nota": "Il valore di 28.455,65 € e la non ribassabilità (salvo dimostrate ragioni) sono confermati. Non è provato dai contesti che la mancata motivazione 'non esclude': il disciplinare dice che indicare la stima dei costi è richiesto a pena di esclusione. Togliere o verificare quell'affermazione."},
+    "oneri_sicurezza": {"esito": "confermato", "nota": "2.300,82 € non ribassabili. La liquidazione è subordinata all'assenso del CSE. L'obbligo di indicare i costi aziendali di sicurezza è nel modello di offerta (Allegato 16)."},
+    "corpo_misura": {"esito": "confermato", "nota": "Appalto a corpo, prezzo fisso. Le norme di misurazione valgono solo per le varianti."},
+    "durata": {"esito": "dubbio", "nota": "I 155 giorni naturali e consecutivi dal verbale di consegna sono confermati. Il termine di 'consegna entro 45 giorni dalla stipula' non compare in nessun contesto: verificare o togliere."},
+    "soa_categorie_classifiche": {"esito": "dubbio", "nota": "Categorie, importi e percentuali sono confermati (la somma fa 229.344,20 €). La Classifica I risulta dalla pagina del portale. Non è provata dai contesti l'affermazione che la SOA OG11 abiliti OS28 e OS30: verificare o togliere. Per la discordanza prevalente/scorporabili vedi le contraddizioni."},
+    "criterio": {"esito": "confermato", "nota": "OEPV con miglior rapporto qualità/prezzo (art. 108), 70 punti tecnica e 30 economica. Che la piattaforma sia U-BUY risulta dal disciplinare, ma il testo cita anche Acquistinretepa."},
+    "sopralluogo": {"esito": "dubbio", "nota": "Obbligatorio, a pena di esclusione. Termine 16/12/2026 e prenotazione tassativa entro l'11/12/2026 sono confermati. Non sono nei contesti il ritardo oltre 60 minuti e il divieto di delegato per più concorrenti: verificare. Attenzione: la prenotazione scade 7 giorni dopo la pubblicazione e prima del termine dei quesiti (18/12)."},
+    "scadenza_offerte": {"esito": "confermato", "nota": "12/01/2027 ore 13:00, confermato dal disciplinare e dalla pagina del portale."},
+    "scadenza_quesiti": {"esito": "confermato", "nota": "Quesiti entro il 18/12/2026 alle 15:00 (l'ora è solo nel disciplinare), risposte entro il 22/12/2026."},
+    "garanzie_polizze": {"esito": "dubbio", "nota": "Provvisoria 1% = 2.293,44 € (corretto) a pena di esclusione, con data certa anteriore alla scadenza. Definitiva 5%. Non sono nei contesti la validità di 180 giorni, i massimali CAR/RC (5%, 500.000–5.000.000 €) e la fideiussione per l'anticipazione: verificare."},
+    "committente": {"esito": "confermato", "nota": "INAF-IAPS, Via del Fosso del Cavaliere 100, Roma; PEC e RUP Marco Mizzoni confermati. Il CNR è solo l'ente ospitante dell'Area di Ricerca (vedi contraddizioni)."},
+    "foro_controversie": {"esito": "confermato", "nota": "Foro di Roma, competenza esclusiva; arbitrato escluso. Il capitolato e il disciplinare sono coerenti."},
+    "subappalto": {"esito": "dubbio", "nota": "Confermati: subappalto vietato se non indicato in offerta, esclusione se manca la volontà di subappaltare le scorporabili a qualificazione obbligatoria non possedute, divieto di ulteriore subappalto per le categorie citate. Non sono nei contesti il limite del 20% per i cooptati e l'impegno PMI al 20%: verificare. Il divieto di ulteriore subappalto vale per 'le suddette categorie' (tabella non visibile): precisare quali."}
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Oggetto dell'appalto: facility AIVT criogenica (titolo disciplinare) vs cleanroom ISO 7",
+      "esito": "vera_minore",
+      "motivo": "Il frontespizio del disciplinare riporta il nome del programma (facility AIVT criogenica per il laboratorio ATHENA). L'oggetto della procedura è chiaramente la cleanroom ISO 7. Il problema operativo è trattato nella voce sul Capitolato art. 1.",
+      "perche_conta": "Da solo è un titolo di progetto, ma conferma che i documenti sono stati copiati da altro contesto.",
+      "domanda_alla_stazione_appaltante": "Si conferma che l'oggetto contrattuale è esclusivamente la realizzazione della cleanroom ISO 7 e che il titolo 'facility AIVT criogenica' è solo la denominazione del programma?"
+    },
+    {
+      "titolo": "Oggetto dell'appalto nel Capitolato art. 1: facility AIVT criogenica vs cleanroom ISO 7",
+      "esito": "vera_rilevante",
+      "motivo": "L'art. 1 del Capitolato definisce l'oggetto contrattuale come sviluppo di una facility AIVT criogenica. Titolo e atti di gara, nonché il resto del Capitolato (HVAC, camere bianche), riguardano la cleanroom ISO 7. L'articolo che definisce l'oggetto dovrebbe coincidere con il lavoro da eseguire.",
+      "perche_conta": "L'art. 1 definisce cosa si deve eseguire 'completamente compiuto'. Un'ambiguità sull'oggetto può far pretendere opere criogeniche non prezzate in un appalto a corpo.",
+      "domanda_alla_stazione_appaltante": "L'art. 1 del Capitolato è un refuso? Sono escluse dall'appalto opere e forniture criogeniche (criostato, linee criogeniche) oltre alla cleanroom e ai relativi impianti?"
+    },
+    {
+      "titolo": "Committente: INAF nel Disciplinare, CNR nel Capitolato",
+      "esito": "falsa",
+      "motivo": "Il committente è INAF-IAPS in entrambi i documenti. Il CNR compare solo come ente titolare dell'Area di Ricerca Roma 2 dove si trovano i lavori. Il primo contesto riportato riguarda inoltre la sede INAF per la privacy, non il CNR.",
+      "perche_conta": "Nessun effetto: non c'è un doppio committente.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Sede INAF: Via del Fosso del Cavaliere vs Viale del Parco Mellini",
+      "esito": "falsa",
+      "motivo": "Sono due indirizzi di enti diversi. Via del Fosso del Cavaliere 100 è la sede dello IAPS, stazione appaltante. Viale del Parco Mellini 84 è la sede dell'INAF centrale, indicata solo per i diritti privacy.",
+      "perche_conta": "Nessun effetto sull'offerta.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Denominazione: INAF-IAPS vs INAF-OACA (Allegato 2a)",
+      "esito": "vera_minore",
+      "motivo": "Il modello di avvalimento nomina 'INAF-OACA' (altro istituto) come soggetto per cui si tratta il dato. Sembra un residuo copiato da un'altra gara.",
+      "perche_conta": "Va compilato un allegato che nomina un ente non coinvolto. Non cambia l'offerta, ma conviene evitare dichiarazioni a un soggetto sbagliato.",
+      "domanda_alla_stazione_appaltante": "Nell'Allegato 2a, 'INAF-OACA' è un refuso da leggere come 'INAF-IAPS'? Si può pubblicare il modello corretto?"
+    },
+    {
+      "titolo": "Piattaforma: U-BUY vs Acquistinretepa",
+      "esito": "vera_minore",
+      "motivo": "L'offerta si presenta su U-BUY (Cineca), citata più volte con link. Una frase richiama le comunicazioni sul portale 'Acquistinretepa', verosimilmente un residuo di modello.",
+      "perche_conta": "Rischio di cercare comunicazioni e rettifiche sul portale sbagliato. Va monitorato U-BUY.",
+      "domanda_alla_stazione_appaltante": "Si conferma che tutte le comunicazioni e i chiarimenti sono pubblicati solo su U-BUY e che il riferimento ad Acquistinretepa è un refuso?"
+    },
+    {
+      "titolo": "Superficie: laboratorio di 45 mq vs area di 37 mq",
+      "esito": "falsa",
+      "motivo": "Il primo dato è la superficie del laboratorio esistente, il secondo l'area messa a disposizione per le camere bianche (37 mq, coerente con il totale di 36,80 mq). Sono grandezze diverse.",
+      "perche_conta": "Nessuna contraddizione sull'area di intervento.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Totale area nelle tabelle: 2,10 mq vs 36,80 mq",
+      "esito": "vera_minore",
+      "motivo": "Le righe sommano 4,2 + 30,5 + 1,0 + 1,1 = 36,8 mq (il volume 128,80 mc torna). Il totale di 2,10 mq è un errore materiale.",
+      "perche_conta": "Refuso evidente, nessun effetto sul prezzo a corpo. Vale 36,80 mq.",
+      "domanda_alla_stazione_appaltante": "Si conferma che il totale corretto è 36,80 mq e che 2,10 mq è un errore di trascrizione?"
+    },
+    {
+      "titolo": "CCNL: metalmeccanico per OS28/OS30 ed edile per OG1 (Disciplinare) vs CCNL edile per tutti (Capitolato)",
+      "esito": "vera_rilevante",
+      "motivo": "Il disciplinare assegna il CCNL metalmeccanico industria (C011) alle prestazioni OS28/OS30 e il CCNL edile (F012) alla sola OG1. L'art. 37 del Capitolato impone di applicare integralmente il CCNL edile a tutti gli operai.",
+      "perche_conta": "Il costo del lavoro degli impiantisti cambia a seconda del CCNL. Incide sulla stima della manodopera da indicare in offerta, sulla congruità e sull'equivalenza delle tutele.",
+      "domanda_alla_stazione_appaltante": "Per il personale impiegato nelle lavorazioni OS28 e OS30, quale CCNL si applica: C011 metalmeccanico (disciplinare) o il CCNL edile (art. 37 del Capitolato)? Prevale il disciplinare?"
+    },
+    {
+      "titolo": "Categorie SOA: OS28 prevalente e OG1/OS30 scorporabili vs tutte 'prevalenti' nel portale",
+      "esito": "vera_minore",
+      "motivo": "Il disciplinare è chiaro: OS28 prevalente (42,86%), OS30 e OG1 scorporabili. La pagina del portale etichetta tutte e tre come 'categoria prevalente', verosimilmente per la struttura della scheda documentale.",
+      "perche_conta": "Il requisito non cambia: serve SOA in Classifica I (o subappalto/avvalimento) per tutte e tre, perché le scorporabili sono a qualificazione obbligatoria. Il rischio è confondere ruolo e limiti di subappalto.",
+      "domanda_alla_stazione_appaltante": "Si conferma che OS28 è l'unica categoria prevalente e che OG1 e OS30 sono scorporabili a qualificazione obbligatoria, come nel disciplinare?"
+    },
+    {
+      "titolo": "Decimali del ribasso: tre (Disciplinare) vs due (modello di offerta)",
+      "esito": "vera_rilevante",
+      "motivo": "Il disciplinare considera fino a tre decimali e tronca oltre il terzo. Il modello Allegato 16 ammette un massimo di due decimali.",
+      "perche_conta": "Incide direttamente sulla compilazione dell'offerta economica (elemento a pena di esclusione) e sul punteggio: con la formula economica anche un decimale pesa. Il rischio è un'offerta formalmente difforme dal modello.",
+      "domanda_alla_stazione_appaltante": "Il ribasso va indicato con due o tre cifre decimali? Si può pubblicare il modello Allegato 16 allineato al disciplinare?"
+    },
+    {
+      "titolo": "Codice tributo del bollo sulla domanda: 1562 vs 1552",
+      "esito": "vera_minore",
+      "motivo": "Il disciplinare indica il codice 1562, l'Allegato 7 indica il 1552 (con anno di riferimento 2024). I due documenti non coincidono.",
+      "perche_conta": "Un codice errato rende il pagamento del bollo irregolare (di norma sanabile, ma meglio evitare). Costo di 16 €.",
+      "domanda_alla_stazione_appaltante": "Quale codice tributo F24 va usato per il bollo da 16 €, e va indicato l'anno 2026 invece del 2024 nell'Allegato 7?"
+    },
+    {
+      "titolo": "Soglia subappalto: 150.000 € (verifica SOA subappaltatore) vs 2% o 100.000 € (definizione di subappalto)",
+      "esito": "falsa",
+      "motivo": "Sono due regole diverse. L'Allegato 12 riguarda la SOA richiesta al subappaltatore per i lavori sopra 150.000 €. Il Capitolato definisce quando una fornitura con posa o un nolo a caldo costituisce subappalto.",
+      "perche_conta": "Nessun conflitto sulla stessa grandezza.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Velocità dell'aria: 6-8 m/s nei canali vs inferiore a 2,8 m/s nelle sezioni UTA",
+      "esito": "falsa",
+      "motivo": "Si tratta di componenti diversi: i canali di distribuzione e le sezioni interne delle UTA. Velocità diverse sono normali.",
+      "perche_conta": "Nessuna contraddizione.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Funzionamento invernale del refrigeratore: solo acqua refrigerata vs pompa di calore",
+      "esito": "falsa",
+      "motivo": "Il testo descrive la modalità normale (solo acqua refrigerata, riscaldamento affidato alla batteria elettrica) e la possibilità di passare a pompa di calore in caso di basse temperature esterne (sbrinamento). Sono modalità alternative previste.",
+      "perche_conta": "Nessuna contraddizione.",
+      "domanda_alla_stazione_appaltante": ""
+    },
+    {
+      "titolo": "Portelle di ispezione dei canali: lungo tutto il percorso vs solo tratti esterni alle camere bianche",
+      "esito": "vera_minore",
+      "motivo": "Una frase prevede portelli distribuiti lungo il percorso secondo EN 12097, l'altra li prevede solo sui tratti esterni in prossimità delle UTA.",
+      "perche_conta": "Cambia il numero di portelle, voce piccola. Ma in camera bianca l'ispezionabilità dei canali interni incide sul collaudo e sulla manutenzione.",
+      "domanda_alla_stazione_appaltante": "Le portelle di ispezione vanno previste solo sui tratti esterni alle camere bianche o anche lungo i canali interni, come da EN 12097?"
+    },
+    {
+      "titolo": "Tubazioni: serie media UNI 10255 vs solo tubi S-P",
+      "esito": "vera_rilevante",
+      "motivo": "Il capitolato prescrive tubi di serie media (M) UNI 10255. Subito dopo accetta solo tubi con sigle 'S – P'. Nel capitolato S indica il processo senza saldatura e P la serie pesante, quindi la serie media M risulterebbe esclusa. Il testo è ambiguo: o è un refuso, o richiede serie pesante.",
+      "perche_conta": "La serie pesante ha spessori e costi maggiori. È una scelta di materiale da prezzare e che il DL potrebbe contestare in cantiere.",
+      "domanda_alla_stazione_appaltante": "Le tubazioni vanno fornite in serie media (M) o pesante (P)? 'S – P' va letto come 'S' (senza saldatura) e 'M'?"
+    },
+    {
+      "titolo": "Valvole filettate: fino a DN65 vs solo sotto DN50 (flange oltre DN50)",
+      "esito": "vera_minore",
+      "motivo": "Una frase ammette valvole filettate fino a DN65, l'altra (sui collettori) prescrive filettate sotto DN50 e flangiate sopra. Le due regole divergono nell'intervallo DN50-DN65.",
+      "perche_conta": "Differenza di costo e di montaggio limitata a pochi pezzi.",
+      "domanda_alla_stazione_appaltante": "Per i diametri tra DN50 e DN65, specie sui collettori, sono ammesse valvole filettate o vanno flangiate?"
+    },
+    {
+      "titolo": "Scatole di protezione delle sonde esterne: ABS vs PVC",
+      "esito": "vera_minore",
+      "motivo": "Due sezioni indicano materiali diversi (ABS e PVC serie media) per scatole con la stessa protezione IP55.",
+      "perche_conta": "Differenza di materiale di costo trascurabile, nessun effetto sull'offerta.",
+      "domanda_alla_stazione_appaltante": "Le scatole di protezione delle sonde esterne devono essere in ABS o in PVC?"
+    },
+    {
+      "titolo": "Durata della prova idraulica: 2 ore, 12 ore, 24 ore",
+      "esito": "vera_minore",
+      "motivo": "Il capitolato indica tre durate diverse (2 ore, 12 ore, minimo 24 ore) per prove di pressione/tenuta, forse riferite a fasi o impianti diversi, ma il testo non lo chiarisce.",
+      "perche_conta": "Incide sui tempi di collaudo entro i 155 giorni, non sul prezzo.",
+      "domanda_alla_stazione_appaltante": "Quale durata si applica alla prova idraulica delle tubazioni (2, 12 o 24 ore)? Le tre durate si riferiscono a prove diverse?"
+    }
+  ],
+  "da_chiarire": [
+    {"titolo": "Oggetto dell'appalto: facility AIVT criogenica (Capitolato art. 1)", "esito": "scartare", "motivo": "Già trattato tra le contraddizioni (oggetto del Capitolato)."},
+    {"titolo": "Nullità dell'affidamento della prevalente (Capitolato, riferimento all'art. 3)", "esito": "scartare", "motivo": "È una clausola standard sul subappalto e non presenta discordanze."},
+    {"titolo": "Indicazione in offerta dei costi di manodopera e sicurezza aziendale (Allegato 16)", "esito": "scartare", "motivo": "È solo il testo dell'obbligo già richiesto dal disciplinare, senza discordanze."},
+    {"titolo": "Dichiarazione ex art. 108 c. 9 nel modello di offerta", "esito": "scartare", "motivo": "Duplicato del punto precedente, nessuna discordanza."},
+    {"titolo": "Liquidazione degli oneri di sicurezza subordinata all'assenso del CSE", "esito": "scartare", "motivo": "Clausola ordinaria, già riportata nei dati chiave."},
+    {"titolo": "Quantità del computo metrico non vincolanti e verifica a carico dell'appaltatore", "esito": "tenere", "motivo": "Rischio rilevante per l'offerta: appalto a corpo con obbligo di verificare voci e quantità, senza richieste di maggiori oneri. Da valutare con il sopralluogo."},
+    {"titolo": "Potenza del quadro QGCR (50 kW) da verificare, confermare o modificare", "esito": "tenere", "motivo": "Dimensionamento elettrico ancora aperto a carico dell'appaltatore: può cambiare costo di linea e quadro in un appalto a corpo."},
+    {"titolo": "Impianto di rivelazione gas (sottossigenazione/azoto) escluso dal progetto", "esito": "tenere", "motivo": "Tema di sicurezza: il supervisore deve ricevere i segnali di allarme, ma l'impianto è escluso. Chiarire chi lo fornisce e i confini di interfaccia."},
+    {"titolo": "Impianto di terra escluso e 'supposto idoneo'", "esito": "tenere", "motivo": "Il rischio ricade sull'appaltatore se l'impianto esistente non è idoneo. Chiarire la verifica o le responsabilità."},
+    {"titolo": "Integrazione progettuale REV1 del 12/11/2026 dopo la validazione", "esito": "scartare", "motivo": "Date coerenti (precedenti a oggi) e integrazione dichiarata non sostanziale: nessuna anomalia."},
+    {"titolo": "Slot per contratto di avvalimento nella pagina del portale", "esito": "scartare", "motivo": "Voce del form di caricamento, senza discordanze."},
+    {"titolo": "Penale 1-4% per mancato rispetto della quota di assunzioni (30% giovani e donne)", "esito": "tenere", "motivo": "È un'obbligazione con penale economica significativa. Va verificato nel disciplinare come si applica a questo appalto."},
+    {"titolo": "Impegno a mantenere valida l'offerta 'per il periodo previsto nel bando'", "esito": "scartare", "motivo": "Rimando standard. Il periodo non è nei contesti, ma la garanzia provvisoria è riferita a 180 giorni."}
+  ],
+  "segnalazioni": [
+    "Data di pubblicazione sul portale 04/12/2026, successiva a oggi (03/12/2026), mentre lo stato è 'In corso'. La determina a contrarre è del 03/12/2026. Verificare l'effettiva apertura della gara, perché da essa decorrono sopralluogo e quesiti.",
+    "Calendario stretto: prenotazione del sopralluogo entro l'11/12/2026 (7 giorni dalla pubblicazione), sopralluogo entro il 16/12/2026, quesiti entro il 18/12/2026. Il termine di prenotazione cade prima di quello dei quesiti: eventuali dubbi sul sopralluogo vanno chiariti subito.",
+    "L'Allegato 7 indica l'anno di riferimento 2024 per il versamento del bollo, incoerente con una gara del 2026: refuso da far correggere.",
+    "Capitolato: l'art. 1 parla di 'presente Capitolato e Capitolato Speciale', e il frontespizio del disciplinare risulta riprodotto nel documento Capitolato. Possibili copie/incolli tra documenti di altre gare (come anche 'INAF-OACA').",
+    "Alcune informazioni dei dati chiave non sono verificabili dai contesti: 45 giorni di consegna, OG11 che abilita OS28/OS30, 60 minuti di ritardo al sopralluogo, delegato unico, validità e massimali delle polizze, limiti 20% (cooptati e PMI). Non vanno pubblicate nella scheda senza verifica sui documenti."
+  ]
+}
+```
