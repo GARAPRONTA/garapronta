@@ -1,22 +1,22 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 05/12/2026 22:22 · 26 giorni · 771 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 06/12/2026 05:11 · 25 giorni · 737 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 524 su 771 (68%)**
-- Sulle gare con documenti pubblici (escluse 36 a inviti): **71%**
+- **Lette con i documenti: 499 su 737 (68%)**
+- Sulle gare con documenti pubblici (escluse 35 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 524 |
-| nessun file trovato | 121 |
-| bloccata | 62 |
-| documenti riservati agli invitati | 36 |
-| sito non raggiungibile ora | 19 |
+| ok | 499 |
+| nessun file trovato | 118 |
+| bloccata | 59 |
+| documenti riservati agli invitati | 35 |
+| sito non raggiungibile ora | 18 |
 | link senza file | 3 |
-| file senza testo | 2 |
 | troppo lenta | 2 |
+| file senza testo | 1 |
 | sito con certificato non valido | 1 |
 | progetto su cloud da scaricare dall'Italia | 1 |
 
@@ -24,26 +24,26 @@ Ultimo aggiornamento: 05/12/2026 22:22 · 26 giorni · 771 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 70 |
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 59 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 55 |
-| gara a inviti (documenti solo agli invitati) | 36 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 20 |
-| gara già chiusa: l'ente ha tolto i documenti | 7 |
+| da sistemare (lettore o sito) | 67 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 58 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 54 |
+| gara a inviti (documenti solo agli invitati) | 35 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 19 |
+| gara già chiusa: l'ente ha tolto i documenti | 5 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 57 | 54 | nessun file trovato 27, bloccata 16, sito non raggiungibile ora 6, documenti riservati agli invitati 4, link senza file 1 |
-| TuttoGare | 64 | 27 | documenti riservati agli invitati 23, nessun file trovato 4 |
+| Traspare | 54 | 52 | nessun file trovato 27, bloccata 15, sito non raggiungibile ora 5, documenti riservati agli invitati 4, link senza file 1 |
+| TuttoGare | 60 | 26 | documenti riservati agli invitati 22, nessun file trovato 4 |
 | acquisti.stradeanas.it | 0 | 21 | bloccata 18, nessun file trovato 3 |
-| Maggioli PortaleAppalti | 134 | 19 | sito non raggiungibile ora 9, nessun file trovato 6, file senza testo 2, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
-| www.acquistinretepa.it | 2 | 18 | nessun file trovato 17, troppo lenta 1 |
+| Maggioli PortaleAppalti | 128 | 18 | sito non raggiungibile ora 9, nessun file trovato 6, file senza testo 1, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
+| www.acquistinretepa.it | 2 | 17 | nessun file trovato 16, troppo lenta 1 |
 | www.sintel.regione.lombardia.it | 5 | 10 | nessun file trovato 10 |
-| intercenter.regione.emilia-romagna.it | 28 | 7 | nessun file trovato 7 |
-| app.albofornitori.it | 0 | 7 | nessun file trovato 7 |
-| piattaforma.asmecomm.it | 30 | 5 | documenti riservati agli invitati 5 |
+| intercenter.regione.emilia-romagna.it | 25 | 7 | nessun file trovato 7 |
+| app.albofornitori.it | 0 | 6 | nessun file trovato 6 |
+| piattaforma.asmecomm.it | 27 | 5 | documenti riservati agli invitati 5 |
 | eappalti.regione.fvg.it | 0 | 4 | bloccata 3, nessun file trovato 1 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 4 | documenti riservati agli invitati 4 |
 | www.fvgstrade.it | 0 | 4 | nessun file trovato 4 |
@@ -52,8 +52,8 @@ Ultimo aggiornamento: 05/12/2026 22:22 · 26 giorni · 771 gare di lavori (bandi
 | www.ariaspa.it | 2 | 3 | nessun file trovato 3 |
 | www.empulia.it | 0 | 3 | nessun file trovato 3 |
 | procurement-gruppoacea.app.jaggaer.com | 0 | 3 | bloccata 2, nessun file trovato 1 |
-| start.toscana.it | 29 | 2 | bloccata 2 |
-| sardegnacat.regione.sardegna.it | 42 | 2 | bloccata 1, nessun file trovato 1 |
+| start.toscana.it | 28 | 2 | bloccata 2 |
+| sardegnacat.regione.sardegna.it | 41 | 2 | bloccata 1, nessun file trovato 1 |
 | cloudanac.cittametropolitana.na.it:9191 | 1 | 2 | sito non raggiungibile ora 2 |
 | vigevano.e-pal.it | 0 | 2 | nessun file trovato 2 |
 | www.comune.verona.it | 0 | 2 | nessun file trovato 2 |
@@ -61,10 +61,10 @@ Ultimo aggiornamento: 05/12/2026 22:22 · 26 giorni · 771 gare di lavori (bandi
 | autobrennero.acquistitelematici.it | 1 | 2 | bloccata 2 |
 | sac3.halleysac.it | 0 | 2 | sito non raggiungibile ora 2 |
 | www.comune.monte-marenzo.lc.it | 0 | 2 | nessun file trovato 2 |
-| www.halleyweb.com | 1 | 1 | nessun file trovato 1 |
-| associazioneconsortile.acquistitelematici.it | 0 | 1 | nessun file trovato 1 |
-| civillacidro.acquistitelematici.it | 0 | 1 | bloccata 1 |
-| dati.anticorruzione.it | 0 | 1 | bloccata 1 |
+| portalegare.cittametropolitanaroma.it | 0 | 1 | nessun file trovato 1 |
+| supplier.snam.it | 5 | 1 | bloccata 1 |
+| gruppoastea.acquistitelematici.it | 0 | 1 | bloccata 1 |
+| www.agisupply.it | 0 | 1 | bloccata 1 |
 
 ## Ultime gare perse (più recenti prima)
 
