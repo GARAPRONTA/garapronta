@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Consorzio di Bonifica Bacchiglione · Padova · Veneto</div>
 <h1>Procedura aperta di rilevanza europea per l&#x27;affidamento dell&#x27;appalto di lavori in modalità BIM per gli &quot;Interventi di messa in sicurezza idraulica ed idrogeologica dei canali San Gregorio e Piovego dal Sostegno Scaricatore di Voltabarozzo alla confluenza nel fiume Brenta nei comuni di Padova, Noventa Padovana (PD) e Vigonovo (VE) e interventi di difesa idraulica locale correlati</h1>
 <div class="imp">12.117.572 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 21 · OG 8 · OG 3</span><span class="pill">Scadenza 22/12/2026 01:00 · tra 17 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 21 · OG 8 · OG 3</span><span class="pill">Scadenza 22/12/2026 01:00 · tra 16 giorni</span>
 
 
 
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Chiarimenti (15 giorni prima della scadenza)</th><td>07/12/2026 ore 01:00 <span style="color:#c2410c">· tra 2 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>22/12/2026 ore 01:00 <span style="color:#86868b">· tra 17 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Chiarimenti (15 giorni prima della scadenza)</th><td>07/12/2026 ore 01:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>22/12/2026 ore 01:00 <span style="color:#86868b">· tra 16 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261207T010000"}, {"t": "Scadenza offerta", "d": "20261222T010000"}],T="Procedura aperta di rilevanza europea per l'affidamento dell'appalto di lavori i \u00b7 CIG BDD4BF6EFA",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDD4BF6EFA.ics";a.click();}
