@@ -384,77 +384,55 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: importo e base di calcolo non coincidono",
-    "dettaglio": "Il disciplinare dice 2% dell'importo comprensivo del quinto d'obbligo, cioè 2% di €10.099.574,40 = €201.991,49. Ma scrive €154.133,60. La garanzia è a pena di esclusione.",
-    "domanda": "La garanzia provvisoria va calcolata sul 2% di €10.099.574,40 (€201.991,49) o corrisponde a €154.133,60? Qual è l'importo corretto?",
+    "titolo": "Importo corretto della garanzia provvisoria",
+    "dettaglio": "Il Disciplinare indica €154.133,60 come 2% dell'importo comprensivo del quinto d'obbligo. Ma il 2% di €10.099.574,40 è €201.991,49; il 2% della sola base di €8.416.312,00 è €168.326,24. Nessuna base spiega €154.133,60.",
+    "domanda": "Qual è l'importo corretto della garanzia provvisoria e su quale base è calcolato il 2%? Vale €154.133,60 o il 2% di €10.099.574,40?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
       "dove": "Disciplinare, art. 11",
-      "testo": "pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo)"
+      "testo": "pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."
      },
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 11",
-      "testo": "pari ad € 154.133,60."
+      "dove": "Disciplinare, art. 4.3",
+      "testo": "Il valore globale stimato dell’appalto è pari ad € 10.099.574,40, al netto di Iva:"
      }
     ]
    },
    {
-    "titolo": "Tetto del 10% delle penali: contratto attuativo o accordo quadro?",
-    "dettaglio": "Il Capitolato fissa il tetto al 10% in un punto sull'importo del contratto attuativo e in un altro sull'importo contrattuale. Cambiano rischio di penali e soglia di risoluzione.",
-    "domanda": "Il tetto del 10% delle penali va calcolato sull'importo del singolo contratto attuativo o sull'importo complessivo dell'accordo quadro?",
+    "titolo": "Pagamenti: acconti trimestrali o dopo il collaudo",
+    "dettaglio": "Il Capitolato prevede acconti ogni trimestre a prescindere dall'importo eseguito. Lo schema di accordo prevede pagamenti dopo un ordine elettronico emesso dopo i collaudi del Direttore Lavori. Cambia il flusso di cassa.",
+    "domanda": "Quale disciplina di pagamento vale: acconti trimestrali (Capitolato art. 23) o pagamento dopo collaudo (schema di accordo art. 14)?",
     "citazioni": [
      {
       "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 19 c. 7",
+      "dove": "Capitolato, art. 23",
+      "testo": "Le rate di acconto sono dovute, con le limitazioni di cui al comma 7, ogni trimestre a prescindere dall’importo dei lavori eseguiti"
+     }
+    ]
+   },
+   {
+    "titolo": "Tetto del 10% delle penali: su quale importo",
+    "dettaglio": "Il Capitolato fissa il tetto del 10% sul singolo contratto attuativo (art. 19) e sull'importo contrattuale (art. 34); lo schema prevede la risoluzione se le penali superano il 10% del valore contrattualizzato.",
+    "domanda": "Il 10% di penali che provoca la risoluzione si calcola sul singolo contratto attuativo o sul valore complessivo contrattualizzato?",
+    "citazioni": [
+     {
+      "doc": "Allegato C - Capitolato Tecnico.pdf",
+      "dove": "Capitolato, art. 19 comma 7",
       "testo": "non può superare il 10 per cento dell’importo del contratto attuativo"
-     },
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 34 c. 7",
-      "testo": "non può superare il 10 per cento dell’importo contrattuale"
      }
     ]
    },
    {
-    "titolo": "Relazione di genere: esclusione dalla gara o solo obbligo dopo la stipula?",
-    "dettaglio": "Il disciplinare chiede la relazione entro sei mesi dalla stipula, ma l'art. 6 esclude dalla gara chi non l'ha prodotta in un precedente appalto nei 12 mesi.",
-    "domanda": "Le imprese con 15-50 dipendenti che non hanno prodotto la relazione in un precedente appalto sono escluse, o devono solo presentarla entro sei mesi dalla stipula?",
+    "titolo": "Foro competente",
+    "dettaglio": "Il Disciplinare indica il TAR Abruzzo sez. Pescara per la gara; il Capitolato devolve le controversie al Foro di Pescara.",
+    "domanda": "Si conferma che il Foro di Pescara è competente per le controversie contrattuali e il TAR Pescara per la gara?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 10",
-      "testo": "entro sei mesi dalla stipulazione della convenzione di Accordo Quadro, a consegnare alla stazione appaltante una relazione di genere"
-     },
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 6",
-      "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano un numero di dipendenti pari o superiore a quindici e non superiore a cinquanta"
-     }
-    ]
-   },
-   {
-    "titolo": "Oneri di sicurezza da interferenze senza importo",
-    "dettaglio": "Nel quadro economico la voce B non ha importo; vengono fissati per ogni contratto attuativo.",
-    "domanda": "A quanto ammontano gli oneri per la sicurezza da interferenze compresi nell'importo di €8.416.312,00 e come verranno determinati?",
-    "citazioni": [
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 3",
-      "testo": "L’importo degli oneri per la sicurezza da interferenze verrà determinato con riferimento a ciascun contratto attuativo."
-     }
-    ]
-   },
-   {
-    "titolo": "Revisione prezzi: soglia 3% o 5%?",
-    "dettaglio": "Per i lavori la revisione scatta oltre il 3% (90% della variazione), per i servizi oltre il 5% (80% dell'eccedenza).",
-    "domanda": "Si conferma che le soglie di revisione sono 3% per i contratti attuativi di lavori e 5% per i servizi gestionali?",
-    "citazioni": [
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 4.2",
-      "testo": "superiore al tre per cento, dell’importo complessivo"
+      "dove": "Disciplinare, art. 29",
+      "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il TAR Abruzzo"
      }
     ]
    }
