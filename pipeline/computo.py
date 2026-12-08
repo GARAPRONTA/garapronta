@@ -41,6 +41,13 @@ def totali_dichiarati(testo):
         d = n(m.group(1))
         if d:
             cand.add(d)
+    # "Totale A MISURA Euro 633.500,00" (Montesilvano): solo se il computo non scrive un totale generale, perché
+    # altrimenti è un parziale e farebbe "tornare" un computo a cui mancano le voci a corpo
+    if not cand:
+        for m in re.finditer(r"(?im)^\s*(?:Totale (?:Lavori )?a (?:misura|corpo)|Importo Lavori)\s*(?:euro|€)?\s*([\d´.°]+,\d\d)\s*$", testo):
+            d = n(m.group(1))
+            if d:
+                cand.add(d)
     cap = {}
     for m in re.finditer(r"(?m)^\s*(\d{1,3})\)\s*Totale\s+(\S[^\n]*?)\s+([\d´.]+,\d\d)\s*$", testo):
         cap[(m.group(1), m.group(2).strip())] = n(m.group(3)) or 0
@@ -88,6 +95,21 @@ def voci(testo):
     for k in range(len(righe) - 1):
         if "SOMMANO" in righe[k] and not re.search(r"\d,\d{2}", righe[k]) and re.search(r"\d,\d{2,3}\s*%?\s*$", righe[k + 1]):
             righe[k], righe[k + 1] = righe[k].rstrip() + " " + righe[k + 1].strip(), ""
+    # computi con la riga "Totale <unità>  quantità  prezzo  [% manodopera]  importo" al posto di "SOMMANO"
+    # (Comune di Montesilvano/Pescara BE22974F05, 8/12/2026: "Totale mc   26,80   7,32   27,19   196,18")
+    for k, r in enumerate(righe):
+        mt = TOTALE_UM.match(r)
+        if mt and "SOMMANO" not in r:
+            n = [num(x) for x in re.findall(r"-?(?:" + NUM + r")", mt.group("n"))]
+            # l'ultimo numero è l'importo; quantità (la prima che torna) x prezzo = importo. Gli altri numeri sono
+            # incidenza % della manodopera o colonne vuote e si tolgono. Se nessuna coppia torna, la riga non è una voce.
+            if None in n or len(n) < 3:
+                continue
+            coppia = next(((a, b) for a in range(len(n) - 1) for b in range(a + 1, len(n) - 1)
+                           if n[a] and n[b] and abs(n[a] * n[b] - n[-1]) <= max(0.05, 0.001 * abs(n[-1]))), None)
+            if coppia:
+                n = [n[coppia[0]], n[coppia[1]], n[-1]]
+                righe[k] = f"SOMMANO {mt.group('um')}   " + "   ".join(f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") for x in n)
     out, blocco = [], []
     for r in righe:
         m = SOMMANO.search(r)
@@ -146,6 +168,7 @@ def voci(testo):
 
 
 FOGLIO = "[[foglio di calcolo]]"
+TOTALE_UM = re.compile(r"^\s{10,}Totale\s+(?P<um>(?!euro\b)[^\d\s][^\s]{0,11}(?: (?!euro\b)[^\d\s][^\s]{0,9}){0,2})\s+(?P<n>(?:-?(?:" + NUM + r")\s+){2,6}-?(?:" + NUM + r"))\s*$", re.I)
 UM_RE = re.compile(r"^(?:m[23²³]?|mq|mc|ml|kg|q\.?li|t|n\.?|nr\.?|cad\.?|corpo|a\.?c\.?|h|ore|ora|lt|l|km|cm|dm|giorn\w*|mese|mesi|%|ha)$", re.I)
 NUM_RE = re.compile(r"^-?(?:" + NUM + r")$")
 COD_RE = re.compile(r"^[A-Z0-9][A-Za-z0-9_.\-/]*\d[A-Za-z0-9_.\-/]*$")
