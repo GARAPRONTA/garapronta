@@ -29,207 +29,212 @@
  "verifica": {
   "dati_chiave": {
    "importo_totale": {
-    "esito": "confermato",
-    "nota": "Base quadriennale €8.416.312,00 IVA esclusa e valore globale stimato €10.099.574,40 con il quinto (8.416.312 + 1.683.262,40) sono confermati dai contesti. Il totale di €10.437.106,88 della delibera comprende IVA e somme a disposizione. Sono basi di calcolo diverse, non una contraddizione."
+    "esito": "risolto_dal_codice",
+    "nota": "Disciplinare: base di gara quadriennale €8.416.312,00 IVA esclusa. Il portale indica €10.099.574,40 (valore con quinto d'obbligo). Sono due basi di calcolo diverse: va indicato chiaramente quale è la base d'asta e quale il valore globale stimato.",
+    "valore_codice": "10.099.574,40 € = 1.683.262,40 € + 8.416.312,00 €"
    },
    "lavori_a_ribasso": {
     "esito": "confermato",
-    "nota": "Lavori €7.800.000 + pronto intervento €616.312 = €8.416.312. Ribasso unico sul Prezziario Regione Abruzzo, DEI solo in subordine. Confermato dai contesti."
+    "nota": "Ribasso unico sul Prezziario Regione Abruzzo, DEI solo in subordine; maggiorazione del 25% per spese generali e utili soggetta a ribasso: confermati dai contesti."
    },
    "manodopera": {
     "esito": "confermato",
-    "nota": "Stima di €3.200.000 non ribassabile ex art. 41 c.14, confermata dal disciplinare. Il passaggio sulla dichiarazione giustificativa è plausibile ma il contesto è troncato."
+    "nota": "Costo manodopera stimato €3.200.000,00, non soggetto a ribasso (art. 41 c. 14): confermato."
    },
    "oneri_sicurezza": {
-    "esito": "dubbio",
-    "nota": "L'importo degli oneri da interferenze non è indicato: sarà determinato per ciascun contratto attuativo. Non soggetti a ribasso in entrambi i documenti."
+    "esito": "confermato",
+    "nota": "Oneri da interferenze non quantificati, determinati per ciascun contratto attuativo, non soggetti a ribasso. L'offerta deve indicare i costi aziendali di sicurezza."
    },
    "corpo_misura": {
     "esito": "confermato",
-    "nota": "Voci, CPV e importi confermati. Limite del 20% per le opere in economia per ogni ordine di lavoro confermato dal capitolato."
+    "nota": "Lavori €7.800.000,00 (CPV 45452000-0) e servizi €616.312,00 (CPV 71312000-8) confermati; lavori in economia max 20% del singolo ordine confermato."
    },
    "durata": {
     "esito": "confermato",
-    "nota": "4 anni dalla stipula, proroga di 6 mesi se i fondi non sono stati impegnati: confermato dal disciplinare e dallo schema. Il termine di 9 mesi del procedimento è nei contesti. Le altre indicazioni della scheda (tempi dell'Ordine di Lavoro, documentazione finale entro 30 giorni) non sono verificabili sui contesti."
+    "nota": "4 anni dalla stipula, prorogabili di 6 mesi se non impegnati tutti i fondi: confermato nel disciplinare e nello schema di accordo."
    },
    "soa_categorie_classifiche": {
     "esito": "confermato",
-    "nota": "OG1 classifica VI, comprova tramite FVOE, confermato."
+    "nota": "OG1 classifica VI confermata. Le parti su FVOE e avvalimento non sono verificabili dai contesti forniti."
    },
    "criterio": {
     "esito": "confermato",
-    "nota": "OEPV con miglior rapporto qualità/prezzo, 75 punti tecnica e 25 economica, confermato."
+    "nota": "OEPV con miglior rapporto qualità/prezzo (75 tecnica, 25 economica), confermato anche dal portale."
    },
    "sopralluogo": {
-    "esito": "dubbio",
-    "nota": "L'obbligo e l'esclusione sono confermati. Il termine per la richiesta non è indicato, perché il disciplinare rinvia ai documenti di gara. Da chiarire."
+    "esito": "confermato",
+    "nota": "Il disciplinare rettificato (art. 12) dice che il sopralluogo non è previsto, in linea con la rettifica che lo ha eliminato. La presa visione nel Capitolato è una dichiarazione da rendere in fase esecutiva sui singoli contratti attuativi, non un sopralluogo di gara."
    },
    "scadenza_offerte": {
     "esito": "confermato",
-    "nota": "12/01/2027 ore 16:00 dalla pagina del portale, successiva a oggi (03/12/2026). Prima seduta 13/01/2027."
+    "nota": "Offerte entro il 12/01/2027 ore 16:00, prima seduta il 13/01/2027 ore 10:00: confermati dal portale. Il termine è futuro rispetto a oggi (03/12/2026)."
    },
    "scadenza_quesiti": {
     "esito": "confermato",
-    "nota": "29/12/2026 ore 16:00 dal portale, che prevale. Il termine di 14 giorni prima dell'offerta del disciplinare darebbe il 29/12/2026, quindi coincide. La scadenza di 6 giorni per le risposte non è verificabile sui contesti."
+    "nota": "Termine quesiti 29/12/2026 ore 16:00 confermato dal portale. Risposte almeno 6 giorni prima della scadenza offerte confermato dal disciplinare. Il vincolo 'almeno 14 giorni prima' non è verificabile dai contesti, ma è coerente con le date (29/12 → 12/01 = 14 giorni)."
    },
    "garanzie_polizze": {
     "esito": "dubbio",
-    "nota": "La garanzia provvisoria è fissata al 2% ma l'importo dichiarato di €154.133,60 non corrisponde al 2% di nessuna base. Gli altri dettagli (validità 240 giorni, RCT €5.000.000, CAR, garanzia saldo per 2 anni) non sono verificabili sui contesti."
+    "nota": "L'importo €154.133,60 non corrisponde al 2% della base d'asta (€168.326,24) né del valore con quinto d'obbligo (€201.991,49). Riduzioni 30% e 10% non verificabili integralmente dai contesti; il 50% PMI è confermato."
    },
    "committente": {
     "esito": "confermato",
-    "nota": "ASL Lanciano-Vasto-Chieti, via dei Vestini, Chieti; RUP Ing. Filippo Manci. DL e CSE da nominare."
+    "nota": "ASL Lanciano-Vasto-Chieti, P.IVA 02307130696, RUP Ing. Filippo Manci, firmatario Mauro Palmieri come Direttore Generale: confermati."
    },
    "foro_controversie": {
     "esito": "confermato",
-    "nota": "TAR Abruzzo, sez. Pescara, per la gara; Foro di Pescara per l'accordo. Il riferimento della scheda alle riserve non risolte con accordo bonario non è verificato."
+    "nota": "TAR Abruzzo (sez. staccata di Pescara) per la gara; Foro di Pescara per il contratto: confermati."
    },
    "subappalto": {
-    "esito": "dubbio",
-    "nota": "Confermati: consentito solo se indicato in offerta, non subappaltabile la prevalente esecuzione di OG1. Il disciplinare vieta la prevalente esecuzione, non l'intera OG1: la scheda ('OG1 non subappaltabile') è troppo drastica. Gli altri dettagli (30 giorni, 20 giorni, quota PMI 20%, White List) non sono verificabili."
+    "esito": "confermato",
+    "nota": "Subappalto ammesso solo se indicato in offerta, prevalente OG1 non subappaltabile: confermato. Le altre parti (30 giorni, 20 giorni, quota 20% PMI) non sono verificate dai contesti; il 20% PMI risulta dall'Allegato B."
    }
   },
   "contraddizioni": [
    {
-    "titolo": "Importo totale dell'appalto",
-    "esito": "falsa",
-    "motivo": "Non è lo stesso dato: €8.416.312 è la base quadriennale, €10.099.574,40 include il quinto d'obbligo, €10.437.106,88 include IVA e somme a disposizione.",
-    "perche_conta": "Nessuna incoerenza sull'importo, ma l'impresa deve usare la base corretta per i calcoli.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
     "titolo": "Importo della garanzia provvisoria",
     "esito": "vera_rilevante",
-    "motivo": "Il disciplinare dichiara il 2% dell'importo comprensivo del quinto pari a €154.133,60. Il 2% di €10.099.574,40 è €201.991,49 e il 2% di €8.416.312 è €168.326,24. L'importo non coincide con nessuna base. Il disciplinare è anche internamente incoerente.",
-    "perche_conta": "La garanzia è richiesta a pena di esclusione: una cifra errata per difetto o eccesso può causare l'esclusione o un costo inutile.",
-    "domanda_alla_stazione_appaltante": "Qual è l'importo esatto della garanzia provvisoria da prestare e su quale base di calcolo (€154.133,60 o 2% del valore globale stimato)?"
+    "motivo": "Il disciplinare dice 2% dell'importo comprensivo del quinto d'obbligo e indica €154.133,60. Il 2% di €10.099.574,40 è €201.991,49; il 2% di €8.416.312,00 è €168.326,24. La cifra non corrisponde a nessuno dei due.",
+    "perche_conta": "Una garanzia sottodimensionata comporta esclusione a pena del disciplinare; una sovradimensionata costa inutilmente. L'importo da prestare cambia le condizioni di offerta.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto della garanzia provvisoria da prestare, e su quale base (base d'asta o valore con quinto d'obbligo) è calcolato?"
    },
    {
-    "titolo": "Contributo ANAC",
+    "titolo": "Importo a base di gara",
     "esito": "falsa",
-    "motivo": "Il contributo di €220 è quello dovuto dai concorrenti. Gli €880 nel quadro economico della delibera sono oneri ANAC a carico della stazione appaltante, quindi cose diverse.",
-    "perche_conta": "Per l'offerta vale €220.",
+    "motivo": "Non è lo stesso dato: €8.416.312,00 è la base di gara quadriennale; €10.099.574,40 è il valore globale stimato con il quinto d'obbligo (8.416.312 × 1,2).",
+    "perche_conta": "Nessuna incoerenza sull'offerta, ma va tenuto presente per la base di calcolo di garanzia e requisiti.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Durata dell'affidamento",
+    "titolo": "Importo ANAC",
+    "esito": "falsa",
+    "motivo": "Il disciplinare rettificato indica €220,00; la delibera di indizione precedente indicava €880,00. La rettifica prevale, quindi vale €220,00.",
+    "perche_conta": "Vale il dato rettificato.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di esclusione delle offerte economiche",
+    "esito": "falsa",
+    "motivo": "Le due soglie riguardano oggetti diversi: €616.312,00 è il limite per il valore offerto dei servizi gestionali; €8.416.312,00 è il limite dell'importo complessivo quadriennale. Non sono incompatibili.",
+    "perche_conta": "Nessuna contraddizione: l'offerta deve rispettare entrambi i limiti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'accordo quadro",
     "esito": "vera_minore",
-    "motivo": "La premessa dello schema parla di affidamento 'triennale', ma l'art. 5 e il disciplinare fissano 4 anni. È un refuso nelle premesse del modello.",
-    "perche_conta": "La durata vincolante è di 4 anni; conviene farlo correggere nel contratto.",
-    "domanda_alla_stazione_appaltante": "Si conferma che la durata è di 4 anni e che 'triennale' nelle premesse dello schema è un refuso?"
+    "motivo": "Lo schema di accordo usa nelle premesse 'affidamento triennale' ma all'art. 5 indica 4 anni, come il disciplinare. Refuso nelle premesse.",
+    "perche_conta": "La durata operativa è di 4 anni; il refuso non cambia l'offerta.",
+    "domanda_alla_stazione_appaltante": "Confermare che la durata è di 4 anni e che 'triennale' nelle premesse è un refuso."
    },
    {
-    "titolo": "Oneri di sicurezza da interferenze e costi della sicurezza",
+    "titolo": "Codice CPV principale",
     "esito": "vera_minore",
-    "motivo": "Sono due categorie diverse: gli oneri da interferenze (non ribassabili, determinati nei contratti attuativi) e i costi aziendali di sicurezza stimati dall'offerente. Resta il fatto che l'importo degli oneri da interferenze non è quantificato.",
-    "perche_conta": "Occorre sapere come indicare e calcolare i costi aziendali, ma la regola non contraddice.",
-    "domanda_alla_stazione_appaltante": "Qual è l'importo degli oneri da interferenze e a quali importi si applica la quota non ribassabile?"
-   },
-   {
-    "titolo": "Riduzioni della garanzia provvisoria",
-    "esito": "falsa",
-    "motivo": "Sono riduzioni distinte e cumulabili previste dall'art. 106 c.8: il 10% per la fideiussione digitale è una voce diversa da quelle per le certificazioni. Non c'è contraddizione.",
-    "perche_conta": "Nessun effetto.",
+    "motivo": "Il portale riporta CPV 45453000-7 mentre disciplinare e delibera indicano 45452000-0. Dato di classificazione del portale, senza effetti su requisiti o offerta.",
+    "perche_conta": "Non cambia prezzo o requisiti.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Pagamenti e acconti",
-    "esito": "vera_rilevante",
-    "motivo": "Il capitolato prevede acconti trimestrali dei lavori, lo schema pagamenti nei termini di legge dopo i collaudi del DL. I regimi di pagamento non coincidono.",
-    "perche_conta": "Incide sul flusso di cassa dell'impresa per un appalto da oltre 8 milioni.",
-    "domanda_alla_stazione_appaltante": "Per i lavori, valgono gli acconti trimestrali del capitolato (art. 23) o i pagamenti dopo collaudo dello schema di accordo (art. 14)?"
-   },
-   {
-    "titolo": "Base del tetto delle penali",
-    "esito": "vera_rilevante",
-    "motivo": "Il capitolato fissa il tetto del 10% sull'importo del contratto attuativo in un articolo e sull'importo contrattuale in un altro. Se è l'importo dell'accordo quadro, il tetto è molto più alto.",
-    "perche_conta": "Cambia il rischio economico massimo dell'impresa per le penali.",
-    "domanda_alla_stazione_appaltante": "Il tetto del 10% delle penali si calcola sul singolo contratto attuativo o sull'importo complessivo dell'accordo quadro?"
-   },
-   {
-    "titolo": "Modalità di prova del sopralluogo",
-    "esito": "vera_rilevante",
-    "motivo": "Il disciplinare prevede una richiesta via PAD entro un termine non indicato. L'Allegato B richiede un certificato rilasciato dalla stazione appaltante, mentre l'Allegato G è una dichiarazione dell'impresa. Il modulo G fa riferimento a un 'servizio' e ai 'locali'.",
-    "perche_conta": "Il sopralluogo è obbligatorio a pena di esclusione e il termine non è noto.",
-    "domanda_alla_stazione_appaltante": "Entro quale data e ora va richiesto il sopralluogo e quale documento va allegato all'offerta (attestato rilasciato o dichiarazione)?"
-   },
-   {
-    "titolo": "Dipendenti oltre 50 e rapporto di genere",
+    "titolo": "Sopralluogo",
     "esito": "falsa",
-    "motivo": "Le regole riguardano fasce diverse: oltre 50 dipendenti con rapporto da caricare in offerta; tra 15 e 50 con relazione di genere entro sei mesi dalla stipula. Non è lo stesso dato.",
-    "perche_conta": "Nessuna incoerenza: va rispettata la regola della propria fascia.",
+    "motivo": "Il disciplinare rettificato esclude il sopralluogo. La presa visione nel Capitolato è una dichiarazione dell'appaltatore all'accettazione dei singoli lavori attuativi, non un obbligo di gara.",
+    "perche_conta": "Nessun obbligo di sopralluogo per partecipare.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Data della delibera di programmazione",
+    "titolo": "Data della deliberazione di programmazione",
     "esito": "vera_minore",
-    "motivo": "La stessa delibera n. 1548/2026 risulta del 30/09/2026 nel dispositivo e del 30/11/2026 nella scheda contabile, data successiva alla delibera di indizione del 13/11/2026. Probabile refuso, senza effetti sull'offerta.",
-    "perche_conta": "Non incide sull'offerta, ma segnala un errore formale negli atti.",
+    "motivo": "La delibera n. 1548/2026 è datata 30/09/2026 nel dispositivo e 30/11/2026 nella scheda contabile. Possibile refuso interno, irrilevante per l'offerta.",
+    "perche_conta": "Nessun effetto sull'offerta o sul cantiere.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Presenza di scadenze sul portale",
-    "esito": "falsa",
-    "motivo": "I contesti mostrano che la pagina del portale riporta le scadenze (quesiti, offerte, prima seduta). Il problema era nelle note, non nei documenti.",
-    "perche_conta": "Nessun effetto: valgono le date del portale.",
-    "domanda_alla_stazione_appaltante": ""
+    "titolo": "Modalità di pagamento",
+    "esito": "vera_rilevante",
+    "motivo": "Il Capitolato prevede acconti trimestrali a prescindere dall'importo dei lavori; lo schema di accordo prevede pagamenti nei termini di legge dopo ordine elettronico emesso a seguito dei collaudi del D.L. Le due logiche di pagamento sono diverse.",
+    "perche_conta": "Incide su flussi di cassa e finanziamento del cantiere.",
+    "domanda_alla_stazione_appaltante": "Quale regime di pagamento si applica: acconti trimestrali del Capitolato o pagamento dopo collaudo secondo lo schema di accordo? Quali sono i termini di pagamento?"
+   },
+   {
+    "titolo": "Tetto delle penali",
+    "esito": "vera_rilevante",
+    "motivo": "Il Capitolato fissa il tetto del 10% sull'importo contrattuale; lo schema di accordo sul singolo contratto attuativo. La base di calcolo è diversa.",
+    "perche_conta": "Cambia il rischio economico e la soglia di risoluzione.",
+    "domanda_alla_stazione_appaltante": "Il tetto del 10% delle penali si calcola sull'importo del singolo contratto attuativo o su quello complessivo dell'accordo quadro?"
+   },
+   {
+    "titolo": "Criteri di risoluzione per penali",
+    "esito": "vera_rilevante",
+    "motivo": "Il Capitolato prevede la risoluzione per ritardo oltre il 30% dei tempi dell'Ordine di Lavoro; lo schema di accordo la prevede con almeno 2 penali in un mese o più di 5 totali nell'accordo. Sono criteri diversi e cumulabili, con il secondo molto severo.",
+    "perche_conta": "Rischio di risoluzione dell'accordo quadro per soglie molto basse di penali.",
+    "domanda_alla_stazione_appaltante": "Quali criteri di risoluzione si applicano? Il limite di 5 penali totali si riferisce all'intero accordo quadro di 4 anni?"
    }
   ],
   "da_chiarire": [
    {
-    "titolo": "Ribasso unico non quantificato nello schema",
-    "esito": "scartare",
-    "motivo": "È un modello da compilare dopo l'aggiudicazione: il ribasso è l'offerta del concorrente, non un dato mancante."
-   },
-   {
-    "titolo": "Importi vuoti nello schema di accordo",
-    "esito": "scartare",
-    "motivo": "Sono campi del modello, compilati in fase di stipula."
-   },
-   {
-    "titolo": "Termine e modulo del sopralluogo",
+    "titolo": "Importo oneri per la sicurezza da interferenze",
     "esito": "tenere",
-    "motivo": "Il termine non è noto e il modulo G fa riferimento a un 'servizio'. L'esclusione dipende da questo."
+    "motivo": "Importo non quantificato, determinato per ciascun contratto attuativo: serve per il calcolo dell'offerta."
    },
    {
-    "titolo": "Proroga di 6 mesi",
-    "esito": "scartare",
-    "motivo": "La proroga è confermata nel capitolato (art. 4) e nello schema, con la stessa condizione sui fondi."
-   },
-   {
-    "titolo": "Corrispondenza delibera a contrarre",
-    "esito": "scartare",
-    "motivo": "La delibera n. 1788 del 13/11/2026 è coerente con il file allegato sul portale."
-   },
-   {
-    "titolo": "Firmatario SA nell'Allegato B",
-    "esito": "scartare",
-    "motivo": "Il contesto riportato non mostra alcun Mauro Palmieri: non confermato."
-   },
-   {
-    "titolo": "DL e CSE da nominare",
+    "titolo": "Costi aziendali della sicurezza da indicare in offerta",
     "esito": "tenere",
-    "motivo": "Le figure saranno nominate dopo la gara; è un'informazione utile ma non bloccante."
+    "motivo": "Obbligo a pena di esclusione senza parametri di riferimento: rilevante per l'offerta."
    },
    {
-    "titolo": "Tabella siti con refusi",
-    "esito": "tenere",
-    "motivo": "L'elenco è indicativo e non esaustivo, quindi il perimetro dei lavori non è pienamente definito."
-   },
-   {
-    "titolo": "CIG/CUP vuoti nel patto di integrità",
+    "titolo": "Ribasso da compilare",
     "esito": "scartare",
-    "motivo": "Sono campi del modello da compilare."
+    "motivo": "Spazio in bianco nello schema, normale: è il dato che l'operatore offre."
    },
    {
-    "titolo": "Base di calcolo costi sicurezza",
+    "titolo": "Cauzione definitiva non quantificata nello schema",
+    "esito": "scartare",
+    "motivo": "Il disciplinare la calcola sull'importo contrattuale ex art. 117: il bianco dello schema è normale."
+   },
+   {
+    "titolo": "Elenco dei subappalti non compilato",
+    "esito": "scartare",
+    "motivo": "Campo da compilare con quanto dichiarato in gara: normale in uno schema."
+   },
+   {
+    "titolo": "Riduzioni della garanzia provvisoria",
     "esito": "tenere",
-    "motivo": "L'importo da interferenze non è quantificato e la quota non ribassabile non è chiara."
+    "motivo": "Allegato B e disciplinare descrivono riduzioni diverse (10% per fideiussione telematica); cumulabilità da chiarire, incide sull'importo della garanzia."
+   },
+   {
+    "titolo": "Quota di subappalto alle PMI",
+    "esito": "tenere",
+    "motivo": "L'Allegato B impone un impegno sul 20% alle PMI che il disciplinare letto non menziona; rilevante per il subappalto."
+   },
+   {
+    "titolo": "CIG del singolo affidamento e lotto",
+    "esito": "scartare",
+    "motivo": "Campi in bianco di schemi/moduli; il CIG è BDE9F6AF20 e il lotto è unico."
+   },
+   {
+    "titolo": "Direzione lavori e coordinatore sicurezza",
+    "esito": "scartare",
+    "motivo": "Nominativi a nomina successiva, normale; la citazione dello schema non è stata ritrovata."
+   },
+   {
+    "titolo": "Importo complessivo dell'accordo e somme a disposizione",
+    "esito": "scartare",
+    "motivo": "Quadro economico coerente (8.416.312 + 2.020.794,88 = 10.437.106,88); non incide sull'offerta."
+   },
+   {
+    "titolo": "Tabella siti: possibile duplicazione",
+    "esito": "tenere",
+    "motivo": "Lo stesso immobile compare due volte (righe 12 e 23): può influire sul perimetro degli interventi."
+   },
+   {
+    "titolo": "Responsabile unico del procedimento",
+    "esito": "scartare",
+    "motivo": "Il RUP è l'Ing. Manci, confermato dal disciplinare e dalla delibera; nessuna discordanza reale."
    }
   ],
   "segnalazioni": [
-   "Nello stesso art. 11 del disciplinare la garanzia provvisoria è dichiarata pari a €154.133,60, non coerente con il 2% di nessuna delle basi indicate.",
-   "La premessa dello schema di accordo cita un affidamento 'triennale', in contrasto con i 4 anni."
+   "Delibera n. 1944/2026 del 04/12/2026 e rettifica pubblicata sul portale il 07/12/2026: date successive a oggi (03/12/2026), incoerenti. Verificare le date di rettifica.",
+   "Il disciplinare parla di 'quinto d'obbligo' ma importo massimo e valore globale non sono spiegati in modo coerente con la garanzia provvisoria.",
+   "Il portale indica come data di pubblicazione 24/11/2026 mentre la delibera di indizione cita pubblicazione del bando in tale data ma è datata 04/12/2026 nel file: possibile incoerenza di date."
   ]
  }
 }
