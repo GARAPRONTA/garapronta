@@ -1485,6 +1485,9 @@ def documenti_completi(it):
     cig = it.get("cig") or ""
     esito_documenti(it)
     r = _RAPPORTI.get(cig) or {}
+    sd = (_controllo_certosino().get(cig) or {}).get("senza_documenti")
+    if sd and not (r and r.get("esito") == "ok"):
+        return False, "📄 Cosa manca: " + sd
     if not r or r.get("esito") != "ok":
         return False, ""
     if cig not in _TIPI_DOC:
@@ -1512,6 +1515,8 @@ def documenti_completi(it):
                        "non è pubblicato. Il riassunto compare solo quando abbiamo letto anche il progetto.")
     # controllo certosino complessivo (tools/controllo_certosino.py): documenti tutti letti e computo che torna al centesimo
     cc = _controllo_certosino().get(cig)
+    if cc and not cc.get("certa") and cc.get("senza_documenti"):
+        return False, "📄 Cosa manca: " + cc["senza_documenti"]
     if cc and not cc.get("certa"):
         return False, ("Documenti in verifica: " + "; ".join(cc.get("problemi") or [])[:400] +
                        ". Il riassunto compare solo quando tutto torna.")

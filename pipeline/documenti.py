@@ -338,7 +338,19 @@ def _ssl_completo(url):
 
 
 def _get(url, method="GET", data=None, headers=None, _ctx=None):
-    """get() per i lettori: sessione con cookie e referer, come un browser."""
+    """get() per i lettori: sessione con cookie e referer, come un browser.
+    Maggioli PortaleAppalti: se il PDF 'senza busta di firma' (pos=1) non c'è, il portale offre solo il file firmato
+    (pos=0, .p7m): si prende quello, che il programma apre lo stesso (Pescara, Patto di integrità di Montesilvano, 8/12/2026)."""
+    r = _get1(url, method, data, headers, _ctx)
+    if (r[0] != 200 or not r[2] or "text/html" in r[1].get("content-type", "")) and \
+            "FirmaDigitale/downloadDocumentoPubblico.action" in url and "pos=1" in url:
+        r0 = _get1(url.replace("pos=1", "pos=0"), method, data, headers, _ctx)
+        if r0[0] == 200 and r0[2]:
+            return r0
+    return r
+
+
+def _get1(url, method="GET", data=None, headers=None, _ctx=None):
     h = {"user-agent": UA, "accept-language": "it-IT,it;q=0.9",
          "accept": "text/html,application/xhtml+xml,application/pdf,application/json,*/*;q=0.8"}
     if _referer[0]:

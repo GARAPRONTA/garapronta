@@ -28,6 +28,19 @@ def controlla(cig, info, valore=None):
     problemi, dettagli = [], {}
     if info.get("documenti") != "ok":
         problemi.append(f"documenti non scaricati ({info.get('documenti')})")
+        # Nessun documento pubblico dopo almeno 2 giorni di tentativi automatici (ogni giorno: sito diretto, server italiano,
+        # Apify): la gara non resta "in verifica" per sempre. La mail lo dice in chiaro, con il link dove l'ente la gestisce
+        # (es. Consorzio Bonifica Nord Teramo su albofornitori.it: gara non presente nell'elenco pubblico, 8/12/2026).
+        # Il programma continua a riprovare ogni giorno: appena i documenti compaiono, la scheda completa si fa da sola.
+        try:
+            import datetime as _dt
+            giorni = (_dt.date.today() - _dt.date(*map(int, info.get("giorno", "").split("/")))).days
+        except Exception:
+            giorni = 0
+        if info.get("documenti") in ("nessun file trovato", "link senza file") and giorni >= 2:
+            dettagli["senza_documenti"] = (f"dopo {giorni} giorni di tentativi automatici, i documenti di gara non sono "
+                                           f"pubblicati in forma pubblica alla pagina indicata dall'ente ({info.get('link')}). "
+                                           "Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.")
     if info.get("mancanti"):
         problemi.append(f"mancano {info['mancanti']} documenti dei {info.get('elencati')} elencati sulla pagina")
     tipi = set(info.get("tipi") or [])
