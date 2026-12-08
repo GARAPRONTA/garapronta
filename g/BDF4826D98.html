@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Centrale Unica di Committenza del Lago di Occhito · Fontegreca · Campania</div>
 <h1>Sistemazione, adeguamento e messa in sicurezza della viabilità comunale di Fontegreca e Prata Sannita · Comune di Fontegreca (gara della CUC del Lago di Occhito)</h1>
 <div class="imp">2.066.203 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 09/12/2026 09:00 · tra 2 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 09/12/2026 09:00 · tra 1 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Si rifà la viabilità comunale dei due paesi (Caserta). Si fresa e si ripavimenta: circa 97.400 mq/cm di fresatura, 174.500 di binder e 119.000 di usura. Si sistemano le acque piovane con canali, si rifanno muri e gabbionate (375 mc di gabbioni, 581 mc di demolizione di calcestruzzo, acciaio B450C 11.377 kg) e si montano barriere e segnaletica. Il cantiere è accanto a un altro cantiere con gru e a una strada molto trafficata, con strade chiuse o a traffico alternato. Dei sottoservizi non si conosce bene la posizione. Durata: 240 giorni naturali.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>09/12/2026 ore 09:00 <span style="color:#c2410c">· tra 2 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>09/12/2026 ore 09:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261209T090000"}],T="Sistemazione, adeguamento e messa in sicurezza della viabilit\u00e0 comunale, ambito  \u00b7 CIG BDF4826D98",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDF4826D98.ics";a.click();}

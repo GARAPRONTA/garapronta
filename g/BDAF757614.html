@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Societa&#x27; Abruzzese per Servizio Idrico Integrato Spa - In Breve S.a.s.i. - S.p.a. · Chieti · Abruzzo</div>
 <h1>FESR 2021-2027. Interv. “Riparaz. e sostit.reti idriche nel comprens. teatino - I str. funz., Interconn. schemi idrici - stralcio funz., Interventi di efficient. su pozzi esistenti” - CLP: 2025FESR02 “Aumento e stab. della disp. idrica nel Comune di Guardiagrele e nei comuni limitrofi attraverso un efficient. e miglior utilizzo della risorsa prelevata dal pozzo di Bocca di Valle</h1>
 <div class="imp">1.059.191 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 22 · OS 30 · OG 6 · OG 1 · OG 3</span><span class="pill">Scadenza 09/12/2026 12:00 · tra 2 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 22 · OS 30 · OG 6 · OG 1 · OG 3</span><span class="pill">Scadenza 09/12/2026 12:00 · tra 1 giorni</span>
 <p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ Documenti in verifica: la pagina della gara ne elenca 13, ne abbiamo letti 12. Il riassunto compare solo quando li abbiamo letti tutti.</p>
 
 
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Ultimo giorno per i chiarimenti</th><td>02/12/2026 <span style="color:#86868b">· passata</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>09/12/2026 ore 12:00 <span style="color:#c2410c">· tra 2 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Ultimo giorno per i chiarimenti</th><td>02/12/2026 <span style="color:#86868b">· passata</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>09/12/2026 ore 12:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261202T000000"}, {"t": "Scadenza offerta", "d": "20261209T120000"}],T="FESR 2021-2027. Interv. \u201cRiparaz. e sostit.reti idriche nel comprens. teatino -  \u00b7 CIG BDAF757614",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDAF757614.ics";a.click();}

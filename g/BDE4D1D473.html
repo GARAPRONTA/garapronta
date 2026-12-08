@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Aler Brescia-mantova-cremona · Brescia · Lombardia</div>
 <h1>Accordo quadro, con più operatori per ogni singolo lotto, per gli interventi di manutenzione straordinaria finalizzati al recupero di unità immobiliari di proprietà ALER Brescia-Cremona-Mantova, sparse in edifici vari nelle tre provincie, nell’ambito dei finanziamenti di cui al Piano Casa Nazionale, Legge 2 luglio 2026, n. 116</h1>
 <div class="imp">6.000.000 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 3 · OS 30 · OS 28 · OG 1 · OS 6</span><span class="pill">Scadenza 15/12/2026 01:00 · tra 8 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 3 · OS 30 · OS 28 · OG 1 · OS 6</span><span class="pill">Scadenza 15/12/2026 01:00 · tra 7 giorni</span>
 
 
 
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>15/12/2026 ore 01:00 <span style="color:#86868b">· tra 8 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>15/12/2026 ore 01:00 <span style="color:#86868b">· tra 7 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261215T010000"}],T="Accordo quadro, con pi\u00f9 operatori per ogni singolo lotto, per gli interventi di  \u00b7 CIG BDE4D1D473",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDE4D1D473.ics";a.click();}

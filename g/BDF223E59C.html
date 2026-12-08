@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Azienda Territoriale per L&#x27;edilizia Residenziale della Regione Umbria · Terni · Umbria</div>
 <h1>Accordo quadro con più operatori per la manutenzione ordinaria e straordinaria degli alloggi ERP · ATER Umbria (CIG BDF223E59C)</h1>
 <div class="imp">41.379.310 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 13/01/2027 12:00 · tra 37 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 13/01/2027 12:00 · tra 36 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Manutenzione ordinaria e straordinaria, pronto intervento e ripristino di alloggi e pertinenze del patrimonio ATER in Umbria. Rientrano anche gli alloggi abbandonati da rendere di nuovo assegnabili e le parti comuni dei fabbricati. I lavori si ordinano con Contratti Applicativi a misura e/o a corpo, fino a € 615.000 ciascuno. Si lavora di norma in edifici abitati: servono accortezza con gli assegnatari, polveri e rumori contenuti, e coordinamento con altre ditte senza compensi. Per i primi pacchetti la Relazione cita 276 alloggi FESR, circa 200 del Piano Casa e circa 138 con risorse ATER. L&#x27;accordo dura 36 mesi, prorogabili di 12. Non c&#x27;è un minimo garantito. Tecniche e materiali: non indicati nei documenti.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Ultimo giorno per i chiarimenti</th><td>05/01/2027 ore 17:00 <span style="color:#86868b">· tra 29 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>13/01/2027 ore 12:00 <span style="color:#86868b">· tra 37 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Ultimo giorno per i chiarimenti</th><td>05/01/2027 ore 17:00 <span style="color:#86868b">· tra 28 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>13/01/2027 ore 12:00 <span style="color:#86868b">· tra 36 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20270105T170000"}, {"t": "Scadenza offerta", "d": "20270113T120000"}],T="Gara europea a procedura aperta ai sensi dellart. 71 del d.lgs. 36/2023 per l'af \u00b7 CIG BDF223E59C",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDF223E59C.ics";a.click();}
