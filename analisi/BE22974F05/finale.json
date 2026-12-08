@@ -1,0 +1,448 @@
+{
+ "cig": "BE22974F05",
+ "pubblicata": "2026-12-04",
+ "anac": {
+  "importo": 760100,
+  "scadenza": "2027-01-11"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 760.100,00 € = 126.600,00 € + 633.500,00 € (bando/disciplinare); coincide con il valore ANAC (760.100,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: Computo metrico estimativo 16-03-26.pdf.p7m 633.500,00 €"
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo a base di gara: 633.000 nel bando, 633.500 nella determina: 633.500,00 € = 599.500,00 € + 34.000,00 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo complessivo del progetto: 792.000 contro 792.500: 792.000,00 € = 158.500,00 € + 633.500,00 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 12/01/2027, la pagina della gara oggi 11/01/2027 (13:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 11/01/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (4 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "760.100,00 € = 126.600,00 € + 633.500,00 €",
+  "scadenza_offerte": "11/01/2027 ore 13:00 (pagina della gara, rettifiche comprese)",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 633.500,00 (599.500 + 34.000) confermato da determina e portale; il valore con opzione quinto (€ 760.100,00) è confermato dal disciplinare. La nota 'alla data del 08/12/2026' è una data futura rispetto a oggi (03/12/2026) e va tolta. Il '633.000' del bando è un refuso (599.500 + 34.000 = 633.500)."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 599.500,00 a ribasso confermato dalla relazione tecnica e dal disciplinare. Resta aperta la ribassabilità della manodopera (vedi contraddizioni)."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "€ 229.829,63 confermato da disciplinare, CSA e computo. Il disciplinare li dice non ribassabili salvo dimostrate ragioni, il CSA li dice ribassabili. Il PSC riporta un importo diverso (€ 226.829)."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 34.000,00 non soggetti a ribasso, coerente con 599.500 + 34.000 = 633.500. Gli 'Oneri Speciali € 15.000' della relazione tecnica non sono spiegati. L'affermazione 'congrui' non risulta dai contesti."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura confermato dal CSA e dal quadro economico. L'affermazione che la sicurezza sia 'a corpo nel computo allegato' non risulta dai contesti e va tolta o verificata."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "240 giorni dal verbale di consegna e inizio entro 5 giorni confermati da disciplinare e CSA."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG1 classifica III confermata da disciplinare e CSA. L'incremento di un quinto e il richiamo alla patente a crediti non risultano dai contesti: verificare o togliere."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con ribasso unico sull'elenco prezzi, confermato da disciplinare e portale. L'inversione procedimentale (art. 107 c.3) non è confermata: la citazione non è stata ritrovata."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Sopralluogo non obbligatorio. È però richiesta una visita autonoma, attestata con dichiarazione. Le due frasi non sono in contraddizione."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "11/01/2027 ore 13:00 confermata da disciplinare, bando e portale. Prima seduta 12/01/2027 ore 10:00 dal bando. Il '30 giorni' della determina è solo un termine minimo, non in conflitto."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Portale: quesiti entro il 30/12/2026, risposte entro il 04/01/2027. Contando i giorni lavorativi prima dell'11/01/2027 (festivi 1 e 6 gennaio esclusi) le date coincidono con i 6 e 4 giorni lavorativi del disciplinare. Non c'è discordanza, quindi la dicitura 'vedi contraddizioni' va tolta."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria 2% = € 15.202,00 (2% di 760.100) e definitiva 10% confermate. Le riduzioni, la maggiorazione per ribassi oltre il 10% e le polizze del CSA non risultano dai contesti forniti."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Comune di Montesilvano come SA delegante e Comune di Pescara come centrale di committenza sono confermati. L'affermazione 'contratto in forma pubblica amministrativa' non è confermata: il contesto parla di scrittura privata stipulata con l'ufficiale rogante."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Abruzzo, sezione di Pescara, e ricorso entro 30 giorni (art. 120 c.2) confermati. Il termine di 10 giorni per le decisioni di gara non risulta dai contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Ammesso. L'affidatario deve eseguire direttamente il 49,9% della prevalente OG1. Senza indicazione in offerta il subappalto è vietato. Quota a PMI non inferiore al 20% salvo diversa misura motivata. Subappalto a cascata e trattamento di sicurezza e manodopera non risultano dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "CIG della gara diverso nei documenti tecnici",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare e portale riportano BE22974F05. Gli elaborati tecnici e la relazione CAM riportano B87FDEAB60, probabilmente il CIG del precedente appalto (progetto 'da riappaltare').",
+    "perche_conta": "Per l'offerta vale il CIG del portale (BE22974F05), da usare per PASSOE e contributo ANAC. Il CIG vecchio negli elaborati tecnici non cambia nulla.",
+    "domanda_alla_stazione_appaltante": "Confermate che il CIG valido è BE22974F05 e che B87FDEAB60 negli elaborati tecnici è un residuo del precedente appalto?"
+   },
+   {
+    "titolo": "Importo a base di gara: 633.000 nel bando, 633.500 nella determina",
+    "esito": "vera_minore",
+    "motivo": "Il bando (II.2.6) scrive 633.000, ma 599.500 + 34.000 = 633.500, come in determina, disciplinare e portale. È un refuso evidente.",
+    "perche_conta": "L'importo a base di gara valido è € 633.500,00. Il refuso nel bando può dare adito a contestazioni formali.",
+    "domanda_alla_stazione_appaltante": "Confermate che il valore stimato del bando è € 633.500,00 e che 633.000 è un refuso?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "633.500,00 € = 599.500,00 € + 34.000,00 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Importo complessivo del progetto: 792.000 contro 792.500",
+    "esito": "vera_minore",
+    "motivo": "La relazione CAM scrive 792.500, ma la somma 633.500 + 158.500 dà 792.000, come nel quadro economico. È un refuso.",
+    "perche_conta": "L'importo del progetto non incide sull'offerta, che si basa sull'importo lavori.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "792.000,00 € = 158.500,00 € + 633.500,00 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Importo complessivo nel quadro economico e sul portale",
+    "esito": "falsa",
+    "motivo": "Sono dati diversi: il portale indica il valore complessivo con l'opzione quinto (760.100), mentre il quadro economico riguarda il progetto. Il '292.000' è probabilmente un refuso di 792.000, ma non si confronta con 760.100.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri di sicurezza non soggetti a ribasso: 34.000 contro 15.000",
+    "esito": "vera_minore",
+    "motivo": "Gli oneri della sicurezza sono € 34.000 in bando, disciplinare, CSA e computo. Nella stessa riga della relazione tecnica i lavori a ribasso (599.500) sono coerenti con 34.000. Gli 'Oneri Speciali € 15.000' sono una voce non spiegata, probabilmente residuo del progetto precedente.",
+    "perche_conta": "L'offerta deve indicare € 34.000 non ribassabili. Se invece valessero 15.000, la quota ribassabile cambierebbe.",
+    "domanda_alla_stazione_appaltante": "Gli 'Oneri Speciali € 15.000' della relazione tecnica sono una voce a parte o un residuo? Confermate che gli oneri non ribassabili sono € 34.000?"
+   },
+   {
+    "titolo": "Ribassabilità dei costi della manodopera",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare dice che i costi della manodopera non sono ribassabili se non per dimostrate ragioni. Il CSA dice espressamente che sono assoggettati a ribasso, citando una sentenza del Consiglio di Stato.",
+    "perche_conta": "Incide sul calcolo del ribasso e sul rischio di esclusione o anomalia: la manodopera è € 229.829,63 su € 599.500.",
+    "domanda_alla_stazione_appaltante": "I costi della manodopera (€ 229.829,63) sono ribassabili? Quale documento prevale tra disciplinare e CSA?"
+   },
+   {
+    "titolo": "Importo manodopera nel PSC",
+    "esito": "vera_minore",
+    "motivo": "Il PSC riporta € 226.829 come stima dell'entità presunta dei lavori (per calcolare gli uomini-giorno). Disciplinare, CSA e computo indicano € 229.829,63. Differenza di € 3.000, probabile refuso o stima non aggiornata.",
+    "perche_conta": "Per l'offerta vale il dato del computo e del disciplinare (€ 229.829,63).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Criterio di aggiudicazione",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA art. 1.3 prevede il minor prezzo, ma nella parte sulla contabilità richiama l'offerta economicamente più vantaggiosa. Disciplinare e portale indicano il minor prezzo, probabilmente un residuo di modello nel CSA.",
+    "perche_conta": "Il criterio determina il contenuto dell'offerta: solo economica oppure anche tecnica.",
+    "domanda_alla_stazione_appaltante": "Confermate che il criterio è il solo minor prezzo e che il richiamo all'OEPV nel CSA è un refuso?"
+   },
+   {
+    "titolo": "Riferimento normativo del criterio",
+    "esito": "falsa",
+    "motivo": "La citazione dell'art. 107 c.3 non è stata ritrovata negli originali. Inoltre l'art. 107 (inversione procedimentale) e l'art. 108 (criterio) riguardano cose diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Suddivisione in lotti",
+    "esito": "falsa",
+    "motivo": "'5° lotto funzionale' è il nome del progetto (quinto lotto funzionale dell'opera). Il CSA dice che questo appalto non è suddiviso in lotti di gara. Sono cose diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di loculi",
+    "esito": "vera_minore",
+    "motivo": "Il piano di manutenzione riporta 380 loculi, mentre fascicolo e progetto riportano 384. La struttura (2 padiglioni, 3 piani, 4 file) è coerente con 384. 380 è probabilmente un refuso.",
+    "perche_conta": "L'appalto è a misura sul computo, ma la quantità dei loculi è l'oggetto dell'opera.",
+    "domanda_alla_stazione_appaltante": "Confermate che i loculi da realizzare sono 384?"
+   },
+   {
+    "titolo": "Padiglioni oggetto dei lavori",
+    "esito": "vera_minore",
+    "motivo": "La scheda dati storici del piano di manutenzione parla di padiglioni C/2 e C/3 e del 'quarto lotto', mentre l'opera riguarda C/4 e C/5, quinto lotto. È un residuo di un elaborato precedente.",
+    "perche_conta": "Segnala un elaborato riciclato, ma non cambia lavori o prezzo.",
+    "domanda_alla_stazione_appaltante": "Confermate che il piano di manutenzione va riferito ai padiglioni C/4 e C/5?"
+   },
+   {
+    "titolo": "Stato di avanzamento: scavi già eseguiti o da eseguire",
+    "esito": "vera_rilevante",
+    "motivo": "Il PSC include nell'oggetto scavi e movimenti terra con trasporto a discarica. La relazione CAM dice che scavi e magroni di sottofondazione risultano già realizzati dal precedente appaltatore.",
+    "perche_conta": "Cambia lavorazioni, quantità e prezzo: scavi e magroni sono o non sono da fare e da offrire.",
+    "domanda_alla_stazione_appaltante": "Scavi e magroni di sottofondazione sono già eseguiti? Se sì, quali voci del computo restano da eseguire? Esiste un verbale di consistenza dello stato dei luoghi?"
+   },
+   {
+    "titolo": "Linea elettrica di media tensione nel cantiere",
+    "esito": "falsa",
+    "motivo": "Il PSC dice che la linea MT è distante dall'area di cantiere. Il contesto della Tav. 33 indica solo la legenda 'palo linea elettrica M.T.', senza dire che sia dentro l'area di cantiere. Non c'è discordanza dimostrata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sopralluogo obbligatorio o no",
+    "esito": "falsa",
+    "motivo": "Il disciplinare esclude un sopralluogo obbligatorio con la SA, ma impone una visita autonoma attestata da dichiarazione. Le due frasi sono compatibili.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine di scadenza delle offerte",
+    "esito": "vera_minore",
+    "motivo": "La determina dice 30 giorni dalla pubblicazione (circa 03/01/2027). Bando, disciplinare e portale indicano 11/01/2027, quindi più di 30 giorni. 30 giorni è il minimo; la data esplicita prevale.",
+    "perche_conta": "Vale 11/01/2027 ore 13:00. Nessun rischio, purché non ci si basi sulla determina.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termini per i quesiti",
+    "esito": "falsa",
+    "motivo": "Con scadenza 11/01/2027 (festivi 1 e 6 gennaio esclusi), 6 giorni lavorativi prima è il 30/12/2026 e 4 giorni lavorativi prima è il 04/01/2027. Le date del portale coincidono con il disciplinare.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Luogo della seduta di apertura",
+    "esito": "falsa",
+    "motivo": "La seduta si tiene in sede comunale, con pubblicità garantita da collegamento remoto Webex. Non è contraddittorio.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Penali di ritardo",
+    "esito": "falsa",
+    "motivo": "Il CSA indica il range generale 0,5‰–1,5‰ e fissa poi la penale per questo appalto a 0,5‰, dentro il range. Resta però un'incongruenza interna: '0,5‰ (uno per mille)', perché uno per mille è 1‰ (vedi segnalazioni).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Penale per danno nel Patto di integrità",
+    "esito": "falsa",
+    "motivo": "Sono due patti di enti diversi (Pescara 2%, Montesilvano 8%), entrambi da accettare secondo il disciplinare. Non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Il € 77,00 è il contributo a carico del concorrente. Il € 410,00 è una voce delle somme a disposizione dell'amministrazione, cioè il contributo della SA. Dati diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Imposta di bollo sulla domanda",
+    "esito": "falsa",
+    "motivo": "'ESENTE BOLLO' è l'intestazione del modulo di dichiarazioni integrative, mentre il bollo di € 16,00 riguarda la domanda di partecipazione. Il punto 41 prevede già l'alternativa 'oppure esente'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data di entrata in vigore dei CAM",
+    "esito": "vera_minore",
+    "motivo": "Il modulo dice 1° febbraio 2026, la relazione CAM dice 2 febbraio 2026. Il DM del 24/11/2025 è già in vigore in ogni caso.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice ATECO dei lavori",
+    "esito": "vera_minore",
+    "motivo": "La determina riporta F43 nel richiamo al CCNL e F41 negli elementi essenziali. Non cambia il CCNL edile applicabile.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Determina a contrarre: numero e data",
+    "esito": "vera_minore",
+    "motivo": "La determina di approvazione richiama la determina a contrarre come 'Reg. Gen 1702 del 12/08/2026' e altrove come 'Reg. 765 del 26/08/2026'. La 1702 è confermata in più atti, quindi la 765 è un riferimento errato.",
+    "perche_conta": "Errore formale, nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Delibera di committenza ausiliaria di Montesilvano",
+    "esito": "falsa",
+    "motivo": "La seconda citazione ('Comune di Montesilvano n. 58 del 26/03/2024') non è stata ritrovata negli originali. Nell'altro atto la n. 58 è riferita a Spoltore e la n. 79/2024 a Montesilvano, quindi non c'è discordanza dimostrata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Responsabile Unico del Progetto",
+    "esito": "vera_minore",
+    "motivo": "L'atto 1702 indica come RUP l'ing. Di Marco, quelli successivi il P.I. Maggiore (probabile sostituzione). La dott.ssa Pollio è RUP della fase di affidamento e coordinamento, un ruolo diverso.",
+    "perche_conta": "Il RUP di riferimento è Maggiore, con cui scrivere i quesiti. Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Estremi del Patto di integrità di Pescara",
+    "esito": "falsa",
+    "motivo": "Il contesto originale non conferma la discordanza: il disciplinare attribuisce coerentemente a Pescara la delibera GC n. 197 del 17/03/2023 e a Montesilvano la n. 124 del 20/12/2012. La citazione riportata è un'attribuzione errata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Stazione appaltante nei patti di integrità",
+    "esito": "falsa",
+    "motivo": "Ogni patto nomina il proprio ente (Pescara, Montesilvano). Sono due documenti distinti, non lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Qualificazione e servizio di Pescara che gestisce la gara",
+    "esito": "vera_minore",
+    "motivo": "La determina nomina il 'Servizio Procedure Aperte' in un punto e il 'Servizio Procedure Ordinarie di Gara' in un altro. Si tratta dello stesso ufficio con nome diverso; bando e disciplinare usano 'Procedure Ordinarie di Gara'.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Copriferro delle solette",
+    "esito": "falsa",
+    "motivo": "Le due tavole riguardano elementi diversi: la Tav. 22 la piastra di impalcato di fondazione (Ø16/15, h=70), la Tav. 23 una piastra di spessore 20 cm (Ø10/20). Copriferri diversi non sono in contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Getti a temperatura sotto zero",
+    "esito": "vera_minore",
+    "motivo": "Il CSA vieta i getti sotto zero e poi concede alla DL la facoltà di autorizzarli fino a -5 °C con precauzioni. È una formulazione a eccezione, poco chiara ma non decisiva.",
+    "perche_conta": "Gestione del cantiere in inverno (lavori da gennaio): la DL decide caso per caso, con responsabilità dell'appaltatore.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Circolare di riferimento NTC 2018",
+    "esito": "vera_minore",
+    "motivo": "Il CSA cita sia la Circolare n. 7/2019 sia la n. 617/2009, precisando che i progetti sono del 2018. È un riferimento tecnico ripetuto, non incide su prezzo o cantiere.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Casseri in legno: applicabilità CAM",
+    "esito": "falsa",
+    "motivo": "Un criterio riguarda i casseri a perdere in fondazione (elemento permanente), l'altro i casseri temporanei di cantiere (attrezzatura provvisionale). Sono elementi diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contenuto minimo di riciclato dell'acciaio",
+    "esito": "falsa",
+    "motivo": "La prima citazione ('> 70%') non è stata ritrovata negli originali (nell'inventario compare solo come 'Barre d'armatura con contenuto riciclato > 70%'). Il confronto non è dimostrabile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità di laterizi Volterranea",
+    "esito": "vera_minore",
+    "motivo": "La relazione CAM riporta 3.800 kg nell'inventario e 1.900 kg nel piano di decostruzione. Ha effetto solo sul calcolo CAM, non sul prezzo a misura.",
+    "perche_conta": "Eventuale quantità da certificare come riciclata, ininfluente sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento CAM nell'asseverazione",
+    "esito": "vera_minore",
+    "motivo": "La relazione richiama il DM 23 giugno 2022 nel close-out, mentre l'asseverazione cita il DM 24 novembre 2025. Il primo è un refuso di un modello precedente.",
+    "perche_conta": "Nessun effetto sull'offerta, si applica il DM 2025.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CIG nell'intestazione della parte 32 e nella relazione CAM",
+    "esito": "falsa",
+    "motivo": "La citazione dell'intestazione ('Gara CIG BE22974F05, parte 32 di 34') non è stata ritrovata negli originali. Il tema del CIG diverso nella relazione CAM è già trattato nella prima contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Sopralluogo e dichiarazioni",
+    "esito": "scartare",
+    "motivo": "Il disciplinare è chiaro: sopralluogo con la SA non obbligatorio, visita autonoma attestata con dichiarazione. Il modulo è coerente."
+   },
+   {
+    "titolo": "Criterio di aggiudicazione effettivo",
+    "esito": "scartare",
+    "motivo": "Duplicato della contraddizione sul criterio, già trattata."
+   },
+   {
+    "titolo": "Rettifiche già intervenute",
+    "esito": "tenere",
+    "motivo": "La determina 1702 del 12/08/2026 richiama una rettifica del 06/10/2025, data anteriore all'atto stesso: impossibile. Il portale non riporta comunicazioni. Va chiesto se esistono rettifiche e quale versione degli atti sia definitiva."
+   },
+   {
+    "titolo": "Modalità di compilazione dell'offerta economica",
+    "esito": "scartare",
+    "motivo": "Informazione generica della piattaforma, la piattaforma guida la compilazione. Non è una discordanza."
+   },
+   {
+    "titolo": "Opzione quinto e valore complessivo",
+    "esito": "scartare",
+    "motivo": "Il disciplinare dettaglia 633.500 + 126.600 = 760.100, con ribasso unico sull'elenco prezzi. Non c'è ambiguità sul valore."
+   },
+   {
+    "titolo": "Elaborati di gara e DGUE",
+    "esito": "tenere",
+    "motivo": "L'elenco degli elaborati include 'Prescrizione sui materiali e modalità di posa Corpo C/1 e C/2', di altri corpi: va verificata la completezza. La citazione sul DGUE vuoto non è stata ritrovata, quindi quel punto non è confermato."
+   },
+   {
+    "titolo": "Codice di procedura",
+    "esito": "scartare",
+    "motivo": "G1708 e G01708 sono la stessa procedura scritta in due forme."
+   },
+   {
+    "titolo": "Analisi prezzi e voci di prezzo incoerenti",
+    "esito": "scartare",
+    "motivo": "Si conferma solo un refuso (0,55 × 20 cm = € 11,00, non 11,50, con totale manodopera € 12,00 corretto). Gli altri punti non sono verificabili dai contesti. L'offerta è un ribasso unico sull'elenco prezzi."
+   },
+   {
+    "titolo": "Imposta di bollo e documentazione dell'avvalimento",
+    "esito": "scartare",
+    "motivo": "Non è una discordanza: il portale parla di avvalimento premiale, il disciplinare del contratto di avvalimento in generale. Il titolo non c'entra con il contenuto."
+   },
+   {
+    "titolo": "Fondazioni e sottofondazioni",
+    "esito": "scartare",
+    "motivo": "Tav. 16 (C25/30) riguarda le fondazioni, Tav. 19 (C28/35) le strutture in elevazione. Elementi diversi, non c'è conflitto."
+   }
+  ],
+  "segnalazioni": [
+   "Date future rispetto a oggi (03/12/2026): il portale è 'aggiornato al 04/12/2026', la pubblicazione è indicata 04/12/2026 (anche nel bando, VI.5) e la nota dell'importo parla del 08/12/2026. Il termine di 30 giorni va conteggiato dalla pubblicazione effettiva.",
+   "La determina 1702 del 12/08/2026 richiama una rettifica 'Reg. Gen. n. 1863 del 06/10/2025', anteriore all'atto stesso: data impossibile (probabile errore di anno).",
+   "Il CSA scrive 'penale giornaliera di 0,5‰ (uno per mille)': 0,5‰ non è uno per mille. L'entità della penale (0,5‰ o 1‰) incide sul rischio contrattuale e va chiarita.",
+   "Il quadro economico riporta 'Importo complessivo dell'opera Euro 292.000,00', probabile refuso di 792.000.",
+   "Il bando riporta un valore stimato di 633.000 invece di 633.500.",
+   "Nella determina di approvazione la determina a contrarre è citata anche come 'Reg. Gen. n. 765 del 26/08/2026' e in un altro punto come '1702 del 26/08/2026', mentre la data corretta è 12/08/2026.",
+   "Nell'analisi prezzi, 'Costo €0,55 x 20 cm = € 11.50' è riportato come € 11,00 nella colonna dei totali: 0,55 × 20 = 11,00.",
+   "Nei dati chiave l'importo totale cita 'alla data del 08/12/2026' e la voce quesiti dice 'vedi contraddizioni' pur essendo coerente: correggere la scheda."
+  ]
+ }
+}
