@@ -79,7 +79,7 @@
   "problemi": [
    "documenti non scaricati (nessun file trovato)"
   ],
-  "senza_documenti": "dopo 84 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://procurement-gruppoacea.app.jaggaer.com/web/login.shtml). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
+  "senza_documenti": "dopo 85 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://procurement-gruppoacea.app.jaggaer.com/web/login.shtml). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BDA589968A": {
@@ -90,7 +90,7 @@
   "problemi": [
    "documenti non scaricati (nessun file trovato)"
   ],
-  "senza_documenti": "dopo 34 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
+  "senza_documenti": "dopo 35 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BDBD9DE5C4": {
@@ -118,7 +118,7 @@
   "problemi": [
    "documenti non scaricati (nessun file trovato)"
   ],
-  "senza_documenti": "dopo 23 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://trasparenza.aci.it/aci/informatica/page/10/details/54929/lav0194l26.html). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
+  "senza_documenti": "dopo 24 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://trasparenza.aci.it/aci/informatica/page/10/details/54929/lav0194l26.html). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BDD1E45A50": {
@@ -647,7 +647,7 @@
   "problemi": [
    "documenti non scaricati (nessun file trovato)"
   ],
-  "senza_documenti": "dopo 5 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://app.albofornitori.it/alboeproc/albo_anbiabruzzo). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
+  "senza_documenti": "dopo 6 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://app.albofornitori.it/alboeproc/albo_anbiabruzzo). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BE22974F05": {
@@ -697,11 +697,24 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "la documentazione è indicata su un link non ancora letto: https://mail.tarquinia.net/files/public/link/access/gkihG9nUqVKVMqGGfIvnv72UWcNZPTizNrQN"
+   "computo E3_Computo Metrico Estimativo.pdf: le voci lette sommano 406.488,21 €, il documento scrive 383.460,42 €"
   ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
+  "computi": [
+   {
+    "file": "E3_Computo Metrico Estimativo.pdf",
+    "voci": 157,
+    "somma": 406488.21,
+    "totale_scritto": 383460.42,
+    "torna": false
+   },
+   {
+    "file": "P3_PSC Costi della Sicurezza.pdf",
+    "voci": 56,
+    "somma": 23027.79,
+    "totale_scritto": 23027.79,
+    "torna": true
+   }
   ],
-  "computi": []
+  "valore_gara": 406488.21
  }
 }
