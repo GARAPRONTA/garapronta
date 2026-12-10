@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 09/12/2026 23:11 · 27 giorni · 730 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 10/12/2026 06:23 · 27 giorni · 730 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 488 su 730 (67%)**
+- **Lette con i documenti: 491 su 730 (67%)**
 - Sulle gare con documenti pubblici (escluse 40 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 488 |
+| ok | 491 |
 | nessun file trovato | 112 |
 | bloccata | 60 |
 | documenti riservati agli invitati | 40 |
-| sito non raggiungibile ora | 21 |
+| sito non raggiungibile ora | 18 |
 | link senza file | 3 |
 | troppo lenta | 3 |
 | file senza testo | 1 |
@@ -28,7 +28,7 @@ Ultimo aggiornamento: 09/12/2026 23:11 · 27 giorni · 730 gare di lavori (bandi
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 55 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 50 |
 | gara a inviti (documenti solo agli invitati) | 40 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 22 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 19 |
 | gara già chiusa: l'ente ha tolto i documenti | 8 |
 
 ## Piattaforme con più gare perse
@@ -37,7 +37,7 @@ Ultimo aggiornamento: 09/12/2026 23:11 · 27 giorni · 730 gare di lavori (bandi
 |---|---|---|---|
 | Traspare | 54 | 49 | nessun file trovato 25, bloccata 14, sito non raggiungibile ora 5, documenti riservati agli invitati 4, link senza file 1 |
 | TuttoGare | 56 | 30 | documenti riservati agli invitati 26, nessun file trovato 4 |
-| Maggioli PortaleAppalti | 124 | 23 | sito non raggiungibile ora 13, nessun file trovato 7, file senza testo 1, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
+| Maggioli PortaleAppalti | 127 | 20 | sito non raggiungibile ora 10, nessun file trovato 7, file senza testo 1, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
 | acquisti.stradeanas.it | 0 | 20 | bloccata 18, nessun file trovato 2 |
 | www.acquistinretepa.it | 2 | 17 | nessun file trovato 15, troppo lenta 2 |
 | www.sintel.regione.lombardia.it | 9 | 8 | nessun file trovato 8 |
@@ -71,10 +71,7 @@ Ultimo aggiornamento: 09/12/2026 23:11 · 27 giorni · 730 gare di lavori (bandi
 | Giorno | CIG | Piattaforma | Esito | Link |
 |---|---|---|---|---|
 | 2026/12/09 | BE2C3F5F30 | rioneroinvulture.acquistitelematici.it | bloccata (HTTP 404) | https://rioneroinvulture.acquistitelematici.it/tender-esiti/dettaglio/423 |
-| 2026/12/09 | BE2BC83A50 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://appalti.cittametropolitana.me.it/PortaleAppalti/it/procedure/codice/G00548 |
-| 2026/12/09 | BE2BBA0EFB | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://appalti.cittametropolitana.me.it/PortaleAppalti/it/procedure/codice/G00550 |
 | 2026/12/09 | BE2B8A7AFD | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8491 |
-| 2026/12/09 | BE2B7A4543 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://appalti.cittametropolitana.me.it/PortaleAppalti/it/procedure/codice/G00549 |
 | 2026/12/09 | BE2B4D53ED | Maggioli PortaleAppalti | nessun file trovato | https://comunequarto-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00056 |
 | 2026/12/09 | BE2AE97D34 | publicasaspa.acquistitelematici.it | bloccata (HTTP 404) | https://publicasaspa.acquistitelematici.it/tender-esiti/dettaglio/459 |
 | 2026/12/09 | BE2AE96C61 | publicasaspa.acquistitelematici.it | bloccata (HTTP 404) | https://publicasaspa.acquistitelematici.it/tender-esiti/dettaglio/459 |
@@ -150,3 +147,6 @@ Ultimo aggiornamento: 09/12/2026 23:11 · 27 giorni · 730 gare di lavori (bandi
 | 2026/11/30 | BE057AE0BA | Traspare | sito non raggiungibile ora (riprovo) | http://jcity.comune.villafranca.vr.it/web/trasparenza/papca-g/-/papca/display/99385?p_p_st |
 | 2026/11/30 | BE04E4D35B | TuttoGare | documenti riservati agli invitati | https://comunefrosinone.tuttogare.it/gare/dettaglio.php?codice=221 |
 | 2026/11/30 | BE04798A6F | www.arca.regione.lombardia.it | nessun file trovato | https://www.arca.regione.lombardia.it/wps/portal/ARCA/Home/e-procurement/piattaforma-sinte |
+| 2026/11/30 | BE045D12F7 | www.portalegare.societagiubileo2025.it | bloccata (HTTP 500) | https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunit |
+| 2026/11/27 | BE029B0C80 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/29cade40f39ca284 |
+| 2026/11/27 | BE0194E782 | Traspare | link senza file | https://www.cittametropolitana.mi.it/_cmmi_ext/amministrazione-trasparente/scheda/?id=AT39 |
