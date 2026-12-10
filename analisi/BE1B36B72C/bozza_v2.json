@@ -1,44 +1,45 @@
 ```json
 {
   "importo_totale": {
-    "valore": "229.344,20 € IVA esclusa (lavori 227.043,38 € soggetti a ribasso + sicurezza 2.300,82 €). Confermato dalla pagina gara sul portale; nessuna rettifica pubblicata.",
+    "valore": "229.344,20 € IVA esclusa (lavori a corpo 227.043,38 € più oneri sicurezza 2.300,82 €). La pagina di gara sul portale riporta lo stesso importo come base di gara e valore complessivo. Nessuna rettifica sull'importo.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’importo complessivo dell’appalto, IVA esclusa, ammonta ad euro 229.344,20 (duecentoventinovemila-trecentoquarantaquattro/20)"},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "L’importo complessivo dell’appalto, IVA esclusa, ammonta ad euro 229.344,20"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’importo complessivo dell’appalto, IVA esclusa, ammonta ad euro 229.344,20"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 229.344,20 € Valore complessivo dellAppalto : 229.344,20 €"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "227.043,38 € soggetti a ribasso, IVA e costi della sicurezza esclusi. Ribasso percentuale unico offerto in gara (numero di decimali: vedi contraddizioni).",
+    "valore": "227.043,38 € soggetti a ribasso, IVA e sicurezza esclusi. Il ribasso percentuale offerto non è compilato nei documenti (schema di contratto con campo in bianco). Decimali del ribasso: vedi contraddizioni.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’importo a base di gara, soggetto a ribasso, ammonta ad € 227.043,38 (duecentoventisettemilaquarantatré/38), IVA e costi della sicurezza non soggetti a ribasso esclusi."}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’importo a base di gara, soggetto a ribasso, ammonta ad € 227.043,38"},
+      {"doc": "GEN08-SCHEMA DI CONTRATTO_rev1.pdf.p7m", "testo": "per lavori al netto del ribasso offerto del __,__% e euro"}
     ]
   },
   "manodopera": {
-    "valore": "28.455,65 € stimati dalla Stazione Appaltante; non ribassabili salvo dimostrate ragioni. Offerta deve indicare la stima dei costi; mancata motivazione non esclude.",
+    "valore": "28.455,65 € stimati dalla stazione appaltante (12,533% dei lavori a corpo). Non ribassabili salvo dimostrate ragioni di efficienza aziendale. L'offerta deve indicarne l'ammontare in euro.",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’importo a base di gara comprende i costi della manodopera che la Stazione Appaltante ha stimato pari ad € 28.455,65"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "I costi della manodopera non sono ribassabili se non per dimostrate ragioni attinenti ad una più efficiente organizzazione aziendale o a condizioni fiscali e contributive di maggior favore"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "I costi della manodopera non sono ribassabili se non per dimostrate ragioni attinenti ad una più efficiente organizzazione aziendale"}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "2.300,82 € non soggetti a ribasso. In offerta va indicata la stima dei costi aziendali per salute e sicurezza. Liquidazione subordinata all'assenso del CSE.",
+    "valore": "2.300,82 € non soggetti a ribasso (S.01 540,82 € e SIC.04.05.005 1.760,00 €). Nel CSA sono contabilizzati a corpo separatamente; liquidazione subordinata all'assenso del CSE. L'offerta deve indicare i costi aziendali sicurezza in euro.",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "euro 2.300,82 (duemilatrecento/82) per costi della sicurezza non soggetti a ribasso."},
       {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "La liquidazione di tali oneri è subordinata all'assenso del coordinatore per la sicurezza in fase di esecuzione."}
     ]
   },
   "corpo_misura": {
-    "valore": "Appalto a corpo, prezzo fisso e invariabile; nessuna valutazione delle lavorazioni a misura (norme di misurazione solo per perizie di variante).",
+    "valore": "Appalto a corpo con prezzo offerto fisso e invariabile, senza valutazione a misura. Le quantità del computo non hanno validità contrattuale; differenze di misura non danno diritto a maggiori oneri.",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il pagamento delle prestazioni contrattuali avverrà a corpo ai sensi dell’art. 3, lett. m) di cui all’Allegato I.7 del Codice."},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Il presente appalto infatti è a corpo e in alcun modo è prevista la valutazione delle lavorazioni a misura."}
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Le quantità indicate nel Computo metrico di Progetto non hanno validità contrattuale"}
     ]
   },
   "durata": {
-    "valore": "155 giorni naturali e consecutivi dalla sottoscrizione del verbale di consegna dei lavori. Consegna entro 45 giorni dalla stipula (capitolato).",
+    "valore": "155 giorni naturali e consecutivi dalla sottoscrizione del verbale di consegna (disciplinare e CSA); consegna entro 45 giorni dalla stipula. Il cronoprogramma indica 105 giorni, il PSC 87 giorni lavorativi: vedi contraddizioni.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "entro 155 (centocinquantacinque) giorni naturali e consecutivi, a decorrere dalla data di sottoscrizione del verbale di consegna dei Lavori."},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Il termine per l'ultimazione dei lavori è pari a 155 (centocinquantacinque) giorni naturali e consecutivi dalla sottoscrizione del verbale di consegna."}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "I Lavori oggetto del presente Affidamento dovranno essere eseguiti entro 155 (centocinquantacinque) giorni naturali"},
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "provvede alla consegna dei lavori non oltre 45 giorni a decorrere dalla data di stipula del contratto."}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
@@ -46,392 +47,788 @@
     "citazioni": []
   },
   "soa_categorie_classifiche": {
-    "valore": "OS28 prevalente, 98.294,02 € (42,86%); OS30 scorporabile, 44.076,98 € (19,22%); OG1 scorporabile, 86.973,20 € (37,92%). Qualificazione obbligatoria, Classifica I. SOA OG11 abilita OS28 e OS30. Portale: tutte indicate come prevalenti (vedi contraddizioni).",
+    "valore": "OS28 prevalente 98.294,02 € (42,86%), cl. I, qualificazione obbligatoria; OG1 scorporabile 86.973,20 € (37,92%), cl. I; OS30 scorporabile 44.076,98 € (19,22%), cl. I. SOA valida alla scadenza offerte. OG11 abilita a OS28 e OS30. Discordanze su OG1/OS30 e importi: vedi contraddizioni.",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "OS28 Impianti termici e di condizionamento 98.294,02 € 42,86% Prevalente SI"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "OG1 Edifici civili e industriali 86.973,20 € 37,92 % Scorporabile SI"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "la certificazione S.O.A. dovrà essere in corso di validità alla data di scadenza del termine per la presentazione delle offerte"}
     ]
   },
   "subappalto": {
-    "valore": "Subappalto ammesso solo se indicato in offerta; in mancanza è vietato. Scorporabili non possedute: subappalto qualificante obbligatorio, pena esclusione. Cooptati max 20%. Vietato ulteriore subappalto. Impegno PMI almeno 20%.",
+    "valore": "Scorporabili affidabili solo a imprese qualificate; OS30 e OG1 subappaltabili per intero, OS28 per meno del 50%. Subappalto vietato se non indicato in offerta; cessione vietata; quota 20% alle PMI; subappaltati non ulteriormente subappaltabili.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "in mancanza di indicazione, il subappalto è vietato."},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "le suddette categorie di lavori possono essere subappaltate secondo quanto previsto nella tabella precedente ma non possono, a loro volta, essere oggetto di ulteriore subappalto."}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "a subappaltare tali categorie per l’intero ad imprese in possesso della relativa qualificazione"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "in mancanza di indicazione, il subappalto è vietato."}
     ]
   },
   "criterio": {
-    "valore": "Procedura aperta telematica (piattaforma U-BUY) con offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, art. 108 del Codice. Tecnica 70 punti, economica 30 punti.",
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 D.Lgs. 36/2023). Punteggio tecnico 70 (45 discrezionali, 25 tabellari), economico 30.",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo, ai sensi dell’articolo 108 del Codice."},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Offerta tecnica 70 Offerta economica 30 Totale 100"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Offerta tecnica 70"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Tecnica 70 punti (45 discrezionali, 25 tabellari); economica 30 punti. Formula Ri/Rmax con esponente alfa 0,2; Rmax è il ribasso più conveniente. Ribasso considerato fino al terzo decimale, troncato.",
+    "valore": "Coefficiente economico con esponente alfa 0,2. Ribasso considerato fino a tre decimali (troncati); valutazione dell'offerta economica con due cifre decimali (da verificare in fase di offerta).",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "α = esponente alfa pari a 0,2"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Verranno prese in considerazione fino a tre cifre decimali; qualora il concorrente inserisca valori con un numero maggiore di decimali, tali valori saranno troncati al terzo decimale"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "La valutazione dell’offerta economica sarà effettuata con due cifre decimali"}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Offerta anomala se prezzo e altri elementi sono entrambi ≥ 4/5 dei punti massimi (calcolo con almeno tre offerte). Spiegazioni entro max 15 giorni. Offerte sopra la base d'asta inammissibili. Aggiudicazione anche con una sola offerta valida e congrua.",
+    "valore": "Circostanze art. 94 D.Lgs. 36/2023 causa di esclusione automatica; art. 95 con contraddittorio; self-cleaning ammesso (escluse irregolarità contributive e fiscali). Anomalia: punti prezzo e altri elementi entrambi ≥ 4/5 dei massimi; offerte oltre base d'asta inammissibili.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Sono considerate anormalmente basse le offerte che presentano sia i punti relativi al prezzo, sia la somma dei punti relativi agli altri elementi di valutazione, entrambi pari o superiori ai quattro quinti dei corrispondenti punti massimi."},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Sono inammissibili le offerte economiche che superino l’importo posto a base di gara."}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "entrambi pari o superiori ai quattro quinti dei corrispondenti punti massimi."}
     ]
   },
   "sopralluogo": {
-    "valore": "Obbligatorio; mancata effettuazione causa di esclusione. Termine ultimo 16/12/2026; prenotazione tassativa entro 11/12/2026 tramite PAD/U-BUY. Ritardo oltre 60 minuti: sopralluogo non garantito. Delegato non può servire più concorrenti.",
+    "valore": "Sopralluogo obbligatorio; prenotazione tassativa entro 11/12/2026 tramite Allegato 18; sopralluogo entro 16/12/2026; ritardo oltre 60 minuti non garantito; mancato sopralluogo causa di esclusione; attestato in busta amministrativa.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "il sopralluogo presso il luogo di esecuzione delle opere è obbligatorio. La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "il sopralluogo potrà essere effettuato entro il giorno 16 dicembre 2026, pertanto la prenotazione dovrà essere effettuata tassativamente entro il giorno 11 dicembre 2026."}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il sopralluogo potrà essere effettuato tassativamente entro il giorno 16 dicembre 2026."},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."}
     ]
   },
   "scadenza_offerte": {
-    "valore": "12/01/2027 entro le ore 13:00 (piattaforma non accetta offerte tardive). Confermato dalla pagina gara sul portale.",
+    "valore": "Ore 13:00 del 12/01/2027 (confermato dalla pagina di gara sul portale). La prima seduta telematica è indicata al 18/01/2026: data incoerente, vedi contraddizioni.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L'offerta deve pervenire entro e non oltre le ore 13:00 del giorno 12/01/2027"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’offerta deve pervenire entro e non oltre le ore 13:00 del giorno 12/01/2027"},
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza : 12/01/2027 entro le 13:00"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "Quesiti scritti entro 18/12/2026 ore 15:00 (in via telematica); risposte entro 22/12/2026. Conferma della pagina gara sul portale.",
+    "valore": "Richieste di chiarimento entro il 18/12/2026 ore 15:00, via piattaforma; risposte entro il 22/12/2026 in forma anonima (confermato dalla pagina di gara sul portale).",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "mediante la proposizione di quesiti scritti da inoltrare entro il giorno 18 dicembre 2026 alle ore 15:00 in via telematica"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data termine richiesta chiarimenti : 18/12/2026 Data termine risposta chiarimenti agli operatori : 22/12/2026"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "da inoltrare entro il giorno 18 dicembre 2026 alle ore 15:00 in via telematica"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data termine risposta chiarimenti agli operatori : 22/12/2026"}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Provvisoria 1% = 2.293,44 €, data certa anteriore alla scadenza, validità 180 giorni, a pena di esclusione. Definitiva 5% dell'importo contrattuale. Polizza CAR e RC terzi (massimale 5%, min 500.000 €, max 5.000.000 €). Fideiussione per anticipazione.",
+    "valore": "Garanzia provvisoria 1% = 2.293,44 €, validità 180 giorni, riduzioni art. 106 c.8 escluse. Definitiva 5% dell'importo contrattuale. Anticipazione garantita da fideiussione. Polizza danni/RC da produrre 10 giorni prima della consegna lavori.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "garanzia provvisoria pari all'1% del valore complessivo dell'appalto e precisamente di importo pari a euro 2.293,44, costituita in data certa anteriore al termine di presentazione delle offerte"},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "L’aggiudicatario è tenuto a costituire una garanzia definitiva pari al 5 per cento dell’importo contrattuale"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "pari all’1% del valore complessivo dell’appalto e precisamente di importo pari a euro 2.293,44"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "l’aggiudicatario deve presentare la garanzia definitiva ai sensi dell’art 117 D.Lgs.vo 36/2023, nella misura del 5% dell’importo contrattuale"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Anticipazione 20% (entro 15 giorni dall'inizio lavori, con garanzia). Acconti se credito netto ≥ 100.000 €, pagamento entro 30 giorni dallo SAL. Ritenuta 0,50%; saldo non inferiore al 5%, subordinato a fideiussione. DURC obbligatorio.",
+    "valore": "Anticipazione 20% dell'importo contrattuale con garanzia, erogata entro 15 giorni dall'inizio lavori. Ritenuta 0,50% svincolata a liquidazione finale. Acconti a 30 giorni dal SAL (minimo 100.000 €). Saldo non inferiore al 5%. Interessi moratori BCE +8 punti.",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "un’anticipazione pari al 20 % (venti per cento) dell’importo contrattuale."},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "I pagamenti relativi agli acconti del corrispettivo di appalto sono effettuati nel termine di 30 giorni decorrenti dall'adozione di ogni stato di avanzamento dei lavori"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Sull’importo netto progressivo delle prestazioni è operata una ritenuta dello 0,50 per cento"}
     ]
   },
   "penali": {
-    "valore": "1 per mille giornaliero dell'ammontare netto contrattuale, tetto 10%. Superamento del 10% o inadempienza protratta oltre un mese: risoluzione. Contestazione con osservazioni entro 5 giorni. Penali anche per ritardi di inizio lavori.",
+    "valore": "1 per mille giornaliero dell'ammontare netto contrattuale; tetto complessivo 10%; oltre il 10% o inadempienza oltre un mese: risoluzione. Contestazione scritta con osservazioni entro 5 giorni; compensazione senza diffida. Penale 10% per interdittiva antimafia sopravvenuta.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "calcolate in misura giornaliera dell’1 per mille dell’ammontare netto contrattuale, da determinare in relazione all’entità delle conseguenze legate al ritardo, e non possono comunque superare, complessivamente, il 10 per cento"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Qualora l’importo delle penali superi il 10% (dieci per cento) dell’ammontare netto contrattuale si procederà con la risoluzione del contratto"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "calcolate in misura giornaliera dell’1 per mille dell’ammontare netto contrattuale, da determinare in relazione all’entità delle conseguenze legate al ritardo"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "non possono comunque superare, complessivamente, il 10 per cento di detto ammontare netto contrattuale."}
     ]
   },
   "anac_bollo": {
-    "valore": "Contributo ANAC 18,00 € (Delibera n. 524 del 22/12/2025); mancata regolarizzazione = offerta inammissibile. Imposta di bollo domanda 16,00 € tramite F24 (codice tributo indicato in modo diverso: vedi contraddizioni).",
+    "valore": "Contributo ANAC 18,00 € (delibera n. 524 del 22/12/2025), verificato su FVOE; mancata regolarizzazione = offerta inammissibile. Bollo domanda 16,00 €, codice tributo indicato in modo diverso (vedi contraddizioni).",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "per un importo pari a € 18,00 [diciotto/00], secondo le modalità di cui alla delibera ANAC la Delibera n. 524 del 22 dicembre 2025"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato tramite F24 (codice tributo 1562)"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "In caso di mancata regolarizzazione nel termine assegnato, l’offerta è dichiarata inammissibile."}
     ]
   },
   "condizioni_partecipazione": {
-    "valore": "Operatori singoli e associati (art. 65 Codice). Qualificazione SOA in corso di validità alla scadenza offerte (pena esclusione) oppure requisiti diretti per OS28 (2 lavori analoghi in 5 anni, personale ≥15%). Prevalente deve coprire le scorporabili non possedute. Esclusioni art. 94-95, patto di integrità, FVOE per oltre 15 dipendenti.",
+    "valore": "Iscrizione Registro Imprese/Albo/ordine; per OS28 senza SOA: 2 lavori analoghi negli ultimi 5 anni e costo personale ≥15%; offerta vincolante 180 giorni; divieto di partecipazione plurima; esclusioni art. 53 c.16-ter e obblighi L. 68/1999 (vedi allegati).",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "il concorrente deve, a pena di esclusione: a) possedere la qualificazione relativa alla categoria prevalente, per un importo adeguato a coprire anche l’importo di ciascuna categoria scorporabile non posseduta"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "la certificazione S.O.A. dovrà essere in corso di validità alla data di scadenza del termine per la presentazione delle offerte di cui al successivo paragrafo 14.1, pena l’esclusione"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "esecuzione negli ultimi 5 anni di almeno n. 2 lavori analoghi"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "l’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta;"}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Offerta solo tramite piattaforma U-BUY (Cineca), accesso gratuito previa identificazione online. Firma digitale del legale rappresentante obbligatoria; hardware, PEC e connessione a carico dell'operatore. Buste: amministrativa, tecnica (eventuale), economica. Imprese invitate: non indicato.",
+    "valore": "Presentazione solo sulla PAD INAF-UBUY, con firma digitale su tutti i documenti. Offerta in buste amministrativa, tecnica ed economica; dati economici solo nella sezione dedicata (pena esclusione). FVOE in lingua italiana; sostituzione o ritiro offerta fino alla scadenza.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Per poter presentare offerta è necessario accedere alla Piattaforma U-BUY, gestita dal Cineca. L’accesso è gratuito ed è consentito a seguito dell’identificazione online dell’operatore economico."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Sezione Documentazione richiesta ai concorrenti Busta amministrativa Disciplinare di gara firmato per accettazione"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "devono essere presentate esclusivamente attraverso la PAD:"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "di non indicare o comunque fornire i dati dell’offerta economica in sezione diversa da quella relativa alla stessa, pena l’esclusione dalla procedura."}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Realizzazione di una cleanroom classe ISO 7 (camera bianca) presso edificio F, Area di Ricerca di Roma 2, Via del Fosso del Cavaliere 100, Roma (NUTS ITE43). CPV 45214631-2. Appalto unico non suddiviso in lotti. Oggetto nel Capitolato in parte discordante (vedi contraddizioni).",
+    "valore": "Realizzazione di una cleanroom ISO 7 (camera bianca ISO 7/8 in condizioni operative per integrazione prototipi) presso l'edificio F, Roma, via del Fosso del Cavaliere 100, NUTS ITE43; CPV 45214631-2. Impianti HVAC, elettrici, idraulici e supervisione. Oggetto descritto anche come facility criogenica (vedi contraddizioni).",
     "citazioni": [
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "LAVORI PER LA REALIZZAZIONE DI UNA CLEANROOM CLASSE ISO 7 PRESSO L’EDIFICO F DELL’AREA TERRITORIALE DI RICERCA DI ROMA 2 DEL CNR”"},
       {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il luogo di esecuzione dell’appalto è Roma, Via del Fosso del cavaliere n. 100 - codice NUTS ITE43."}
     ]
   },
   "quantita_principali": {
-    "valore": "Camera bianca ISO 7 operativa 30,5 mq, altezza 3,5 m; area complessiva circa 37 mq in tre ambienti. UTA 4.700 mc/h; refrigeratore 30 kW; potenza elettrica da predisporre 50 kW; 44 punti SCADA; 5 rivelatori d'incendio a controsoffitto. Computo non contrattuale.",
+    "valore": "Area circa 37 mq in tre ambienti (ingresso ISO 7, locale tecnico ISO 8, clean room ISO 7; dati di superficie discordanti); UTA 4.700 mc/h (1 pz); refrigeratore a pompa di calore 30 kW; 9 filtri H14; controsoffitto a 3500 mm; potenza elettrica indicativa 50 kW.",
     "citazioni": [
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "CB CAMERA BIANCA ISO 7 OP 30,5 3,5 106,75"},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "N.1 UTA multi-sezione idonea per ambienti a contaminazione controllata (portata 4.700mc/h)"}
+      {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "L’area messa a disposizione per la realizzazione delle camere bianche è di circa 37mq suddivisa in tre ambienti."},
+      {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "N.1 UTA multi-sezione idonea per ambienti a contaminazione controllata (portata 4.700mc/h), realizzata come descritto nell’apposito capitolo;"}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Richiesta tempestiva dei permessi per chiusura al transito di strade, a carico dell'appaltatore. Dichiarazione di attività ad inquinamento scarsamente rilevante presso il Comune per l'estrazione del locale tecnico. Oneri dei permessi a carico della Ditta.",
+    "valore": "Dichiarazione di attività in deroga ex art. 272 c.1 D.Lgs. 152/2006 per estrazione del locale tecnico (da valutare con l'Ente); verbale di messa in servizio gruppo frigo; dichiarazione di conformità DPR 37/08 a carico appaltatore; ponteggi con PIMUS; permessi di chiusura strade a spese appaltatore; vincoli archeologici e PTPR.",
     "citazioni": [
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "la richiesta tempestiva dei permessi, sostenendo i relativi oneri, per la chiusura al transito veicolare e pedonale delle strade interessate dalle opere oggetto dell’appalto"},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "si dovrà presentare al Comune di competenza relativa “dichiarazione di attività ad inquinamento scarsamente rilevante"}
+      {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "presentando relativa “dichiarazione di attività ad inquinamento scarsamente rilevante per l’esercizio di impianti/attività in deroga di cui all’art. 272 comma 1 del d.lgs. n. 152 del 03/04/2006,"},
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "la richiesta tempestiva dei permessi, sostenendo i relativi oneri, per la chiusura al transito veicolare e pedonale delle strade interessate dalle opere oggetto dell'appalto,"}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Edifici ricadenti nel PTPR (Tav. A art. 28, Tav. B art. 42), con vincolo di area archeologica per cisterna romana. Apparecchiatura scientifica non rimovibile in loco. Lucernario da modificare a carico appaltatore. Aree di stoccaggio da definire con la Committente. Magazzino o sede entro 50 km.",
+    "valore": "Lucernario da modificare per il passaggio delle condotte; impianti esistenti da spostare o intercettare; smontaggio controsoffitto/pavimento esistenti (a carico appaltatore o committente, vedi contraddizioni); locale in ambiente laboratorio operativo; ghiaia in copertura; rischio folgorazione da linee aeree.",
     "citazioni": [
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "All’interno del locale è presente un’apparecchiatura scientifica (cfr foto allegata) che non può essere rimossa."},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "dal luogo di esecuzione dell’appalto (Via del Fosso del Cavaliere n. 100 – 00133 Roma)."}
+      {"doc": "EL06 -IMPIANTI ELETTRICI-RELAZIONE TECNICA SPECIA", "testo": "Il loro passaggio verso la copertura sarà effettuato attraverso un lucernario presente in prossimità della camera bianca di dimensioni utili mm 1400x1400."},
+      {"doc": "GEN02-CRONOPROGRAMMA.pdf.p7m", "testo": "SMONTAGGIO CONTROSOFFITTO E PAVIMENTO ESISTENTI ( A CARICO COMMITTENTE)"}
     ]
   },
   "committente": {
-    "valore": "INAF – IAPS (Istituto di Astrofisica e Planetologia Spaziali), Via del Fosso del Cavaliere 100, 00133 Roma; PEC inafiaps@pcert.postecert.it. RUP Marco Mizzoni. Sede e Area CNR indicate in modo discordante (vedi contraddizioni).",
+    "valore": "INAF – IAPS (Istituto di Astrofisica e Planetologia Spaziali), Via del Fosso del Cavaliere 100, Roma, PEC inafiaps@pcert.postecert.it; piattaforma PAD INAF-UBUY. Indicazioni diverse su sede e ente (vedi contraddizioni).",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "INAF – IAPS “Istituto di Astrofisica e Planetologia Spaziali” Via del Fosso del Cavaliere, 100, 00133 Roma"},
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il Responsabile unico di Progetto (RUP), ai sensi dell’articolo 15 del D.Lgs.vo 36/2023: Marco Mizzoni"}
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’Amministrazione aggiudicatrice è: INAF – IAPS “Istituto di Astrofisica e Planetologia Spaziali”"},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "all'Istituto Nazionale di Astrofisica, con sede a Roma, in Viale del Parco Mellini numero 84, Codice di"}
     ]
   },
   "foro_controversie": {
-    "valore": "Foro di Roma, competenza territoriale esclusiva e inderogabile; competenza arbitrale esclusa. Prima dell'azione giudiziaria, rimedi alternativi (accordo bonario, transazione) se previsti.",
+    "valore": "Accordo bonario e transazione prima della giurisdizione (oltre 200.000 € parere organi art. 212 c.2). Foro di Roma competente in via esclusiva; esclusa la competenza arbitrale.",
     "citazioni": [
-      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "le parti di comune accordo indicano il Foro di Roma come avente competenza territoriale esclusiva e inderogabile con esclusione di ogni altro foro concorrente e/o alternativo."},
-      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "È esclusa la competenza arbitrale."}
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "è demandata al giudice ordinario presso il luogo ove il contratto è stipulato (Foro di Roma). È esclusa la competenza arbitrale."},
+      {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "il Foro di Roma come avente competenza territoriale esclusiva e inderogabile"}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Pagina gara: nessuna rettifica o comunicazione pubblicata (pubblicazione 04/12/2026). Determina a contrarre n. 461 del 03/12/2026. Patto di integrità obbligatorio (pena esclusione). CAM DM 256/2022. CCNL: OG1 F012 edili; OS28/OS30 C011 metalmeccanici (appunti, da verificare).",
+    "valore": "RETTIFICATO con avviso pubblicato il 09/12/2026: link della documentazione progettuale (par. 3.1) sostituito, non va più usato lo SharePoint. CIG BE1B36B72C, CUP C82B24000410001. RUP Ing. Marco Mizzoni (disciplinare). Patto di integrità obbligatorio, pena esclusione.",
     "citazioni": [
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data pubblicazione : 04/12/2026 Sezione Comunicazioni della stazione appaltante Nessuna comunicazione della stazione appaltante"},
-      {"doc": "Allegato 6_Patto di integrita.docx", "testo": "L’assenza di questo documento, debitamente sottoscritto, comporterà l'esclusione dalla gara."}
+      {"doc": "AVVISO DI RETTIFICA PER ERRORE MATERIALE.PDF", "testo": "https://drive.google.com/drive/folders/1lr4Z91VM_PZvWNkRx979KikktD5pxt1z"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "CIG : BE1B36B72C - CUP : C82B24000410001"}
     ]
   },
   "contraddizioni": [
     {
-      "titolo": "Oggetto dei lavori nel Disciplinare: facility AIVT criogenica vs cleanroom ISO 7",
-      "dettaglio": "Il titolo del Disciplinare parla di facility di AIVT criogenica per il laboratorio ATHENA; l'oggetto dei lavori indicato in altra parte è la realizzazione di una cleanroom ISO 7.",
+      "titolo": "Oggetto dell'appalto nel disciplinare (facility criogenica vs cleanroom)",
+      "dettaglio": "Il frontespizio descrive una facility di AIVT criogenica; la premessa e il titolo descrivono una cleanroom ISO 7.",
       "citazioni": [
         {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Sviluppo di una facility di AIVT CRIOGENICA per il laboratorio ATHENA dello IAPS"},
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "LAVORI PER LA REALIZZAZIONE DI UNA CLEANROOM CLASSE ISO 7 PRESSO L’EDIFICO F DELL’AREA TERRITORIALE DI RICERCA DI ROMA 2 DEL CNR”"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "LAVORI PER LA REALIZZAZIONE DI UNA CLEANROOM CLASSE ISO 7 PRESSO L’EDIFICO F"}
       ]
     },
     {
-      "titolo": "Oggetto dei lavori nel Capitolato: art. 1 facility AIVT vs art. 2 cleanroom ISO 7",
-      "dettaglio": "Il Capitolato descrive l'oggetto come facility AIVT criogenica, ma l'affidamento è indicato come lavori per cleanroom ISO 7.",
+      "titolo": "Riferimento normativo della procedura (art. 71 vs art. 36)",
+      "dettaglio": "In copertina si cita l'art. 71 del D.Lgs. 36/2023; nel paragrafo 4 l'art. 36.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "L’oggetto dell’appalto consiste nello Sviluppo di una facility di AIVT CRIOGENICA per il laboratorio ATHENA dello IAPS presso l’Edificio F dell’Area territoriale di Ricerca di Roma 2 – Tor Vergata."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "PER L’AFFIDAMENTO DEI “LAVORI PER LA REALIZZAZIONE DI UNA CLEANROOM CLASSE ISO 7"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023"},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "tramite PROCEDURA APERTA, AI SENSI DELL’ART. 36/2023, DEI"}
       ]
     },
     {
-      "titolo": "Committente: INAF nel Disciplinare, CNR nel Capitolato",
-      "dettaglio": "Il Disciplinare indica l'INAF come stazione appaltante; il Capitolato collega i lavori all'Area Territoriale di Ricerca di Roma 2 del CNR.",
+      "titolo": "Oggetto dell'appalto nel CSA (facility criogenica vs cleanroom)",
+      "dettaglio": "L'art. 1 del CSA descrive una facility di AIVT criogenica; titolo e art. 2 una cleanroom ISO 7.",
       "citazioni": [
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "all'Istituto Nazionale di Astrofisica, con sede a Roma, in Viale del Parco Mellini numero 84"},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "DELL’AREA TERRITORIALE DI RICERCA DI ROMA 2 DEL CNR”"}
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "L’oggetto dell’appalto consiste nello Sviluppo di una facility di AIVT CRIOGENICA per il laboratorio"},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "LAVORI PER LA REALIZZAZIONE DI UNA CLEANROOM CLASSE ISO 7"}
       ]
     },
     {
-      "titolo": "Sede della stazione appaltante INAF: Via del Fosso vs Viale del Parco Mellini",
-      "dettaglio": "L'indirizzo dell'INAF-IAPS non coincide tra le diverse parti del Disciplinare.",
+      "titolo": "Ente committente e luogo dell'intervento (CNR Roma 2 vs INAF Tor Vergata)",
+      "dettaglio": "Il CSA indica l'edificio F dell'Area di Ricerca Roma 2 del CNR; il computo indica INAF Area di Ricerca di Torvergata.",
       "citazioni": [
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "INAF – IAPS “Istituto di Astrofisica e Planetologia Spaziali” Via del Fosso del Cavaliere, 100, 00133 Roma"},
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "all'Istituto Nazionale di Astrofisica, con sede a Roma, in Viale del Parco Mellini numero 84"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "LAVORI PER LA REALIZZAZIONE DI UNA CLEANROOM CLASSE ISO 7 PRESSO L’EDIFICO F DELL’AREA TERRITORIALE DI RICERCA DI ROMA 2 DEL CNR”"},
+        {"doc": "CO02 - ELENCO PREZZI UNITARI.PDF.p7m", "testo": "INAF - ISTITUTO NAZIONALE DI ASTROFISICA E PLANETOLOGIA SPAZIALI- AREA DI RICERCA DI TORVERGATA - ROMA"}
       ]
     },
     {
-      "titolo": "Denominazione della stazione appaltante: INAF-IAPS vs INAF-OACA",
-      "dettaglio": "Nei moduli compare INAF-IAPS, in un impegno sul trattamento dati compare INAF-OACA.",
+      "titolo": "Sede della committente (Via del Fosso vs Viale del Parco Mellini)",
+      "dettaglio": "Il luogo di esecuzione e la PEC sono in Via del Fosso del Cavaliere 100; altrove la sede è in Viale del Parco Mellini 84.",
       "citazioni": [
-        {"doc": "Allegato 7_Modulo dichiarazione pagamento bollo sulla domanda di partecipazione.docx", "testo": "Spett.le INAF – IAPS"},
-        {"doc": "Allegato 2a_Avvalimento_Ausiliata_Athena.docx", "testo": "per conto dell’INAF-OACA"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il luogo di esecuzione dell’appalto è Roma, Via del Fosso del cavaliere n. 100 - codice NUTS ITE43."},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "all'Istituto Nazionale di Astrofisica, con sede a Roma, in Viale del Parco Mellini numero 84, Codice di"}
       ]
     },
     {
-      "titolo": "Piattaforma di comunicazione: U-BUY vs Acquistinretepa",
-      "dettaglio": "Il Disciplinare indica la piattaforma U-BUY per offerta e comunicazioni, ma cita anche il portale Acquistinretepa per le comunicazioni.",
+      "titolo": "Responsabile Unico di Progetto (Mizzoni vs Feroci)",
+      "dettaglio": "Il RUP è indicato come Ing. Marco Mizzoni nel disciplinare e sul portale; nelle tavole e nel contratto compare il Dott. Marco Feroci.",
       "citazioni": [
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "ivi comprese le comunicazioni/comunicati pubblicati dalla Stazione Appaltante sul Portale “Acquistinretepa”"},
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Per poter presentare offerta è necessario accedere alla Piattaforma U-BUY, gestita dal Cineca."}
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "RUP : MIZZONI MARCO"},
+        {"doc": "01.II_IMPIANTI MECCANICI MECC02-HVAC_CANALI E FILTRI ASSOLUTI.pdf.p7m", "testo": "MARCO FEROCI"}
       ]
     },
     {
-      "titolo": "Superficie dell'area di intervento: 45 mq vs 37 mq",
-      "dettaglio": "La premessa indica un laboratorio di circa 45 mq; la sezione A.2.3.2 indica circa 37 mq.",
+      "titolo": "Importo: IVA e totale CO04 vs base di gara",
+      "dettaglio": "Il totale della tabella incidenza manodopera (227.043,38 €) non coincide con l'importo a base di gara e valore complessivo (229.344,20 €); non è chiaro se la differenza dipenda da oneri esclusi.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "attualmente ospita un laboratorio di circa 45 mq."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "è di circa 37mq suddivisa in tre ambienti."}
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "TOTALE euro 227´043,38 28´455,65 12,533"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 229.344,20 € Valore complessivo dellAppalto : 229.344,20 €"}
       ]
     },
     {
-      "titolo": "Superficie totale nelle tabelle di area: 2,10 mq vs 36,80 mq",
-      "dettaglio": "Due tabelle del Capitolato riportano totali di area diversi.",
+      "titolo": "Importo nel PSC rispetto all'importo di gara",
+      "dettaglio": "Il PSC riporta un ammontare presunto dei lavori di 216.373,07, diverso da 227.043,38 e da 229.344,20.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "TOTALE AREA 2,10 128,80"},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "TOTALE AREA 36,80 128,80"}
+        {"doc": "GEN05-PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Ammontare presunto lavori [€] 216.373 07"},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’importo complessivo dell’appalto, IVA esclusa, ammonta ad euro 229.344,20"}
       ]
     },
     {
-      "titolo": "Contratto collettivo: CCNL edile per OG1 vs CCNL edile per tutto il personale",
-      "dettaglio": "Il Disciplinare assegna CCNL F012 edile alle prestazioni OG1 e C011 metalmeccanico a OS28/OS30; il Capitolato impone il CCNL edile per tutti gli operai.",
+      "titolo": "Durata dei lavori (155 giorni vs 105 giorni del cronoprogramma)",
+      "dettaglio": "Il disciplinare e il CSA fissano 155 giorni naturali; il cronoprogramma indica 105 giorni.",
       "citazioni": [
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il contratto collettivo nazionale di lavoro applicato al personale dipendente impiegato nelle prestazioni OG1 è il seguente: F012 - CCNL per i lavoratori dipendenti delle imprese edili ed affini e delle Cooperative."},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "I Lavori oggetto del presente Affidamento dovranno essere eseguiti entro 155 (centocinquantacinque) giorni naturali"},
+        {"doc": "GEN02-CRONOPROGRAMMA.pdf.p7m", "testo": "OPERE DI REALIZZAZIONE DELLE NUOVE CAMERE BIANCHE ISAF 105 g"}
+      ]
+    },
+    {
+      "titolo": "Durata presunta nel PSC (87 giorni lavorativi vs 155 giorni naturali)",
+      "dettaglio": "Il PSC indica 87 giorni lavorativi con fine al 25/01/2027; il disciplinare fissa 155 giorni naturali dal verbale di consegna.",
+      "citazioni": [
+        {"doc": "GEN05-PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Data presunta inizio lavori 21/09/2026 Data presunta fine lavori 25/01/2027 Durata presunta lavori 87 (gg lavorativi)"},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "I Lavori oggetto del presente Affidamento dovranno essere eseguiti entro 155 (centocinquantacinque) giorni naturali"}
+      ]
+    },
+    {
+      "titolo": "Data della prima seduta telematica vs scadenza offerte",
+      "dettaglio": "La prima seduta è indicata al 18/01/2026, anteriore alla scadenza delle offerte del 12/01/2027 e alla pubblicazione del bando (04/12/2026): probabile refuso.",
+      "citazioni": [
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "La prima seduta telematica avrà luogo il giorno 18/01/2026, alle ore 11:00"},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "L’offerta deve pervenire entro e non oltre le ore 13:00 del giorno 12/01/2027"}
+      ]
+    },
+    {
+      "titolo": "Qualificazione OG1 e OS30: prevalente o scorporabile",
+      "dettaglio": "Il portale indica OG1 e OS30 come categorie prevalenti in busta amministrativa; la domanda di partecipazione le indica come scorporabili (solo OS28 prevalente).",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "attestazione di qualificazione rilasciata da una SOA categoria prevalente OG1, nella Classifica I"},
+        {"doc": "Allegato 1_Domanda_Partecipazione_Athena.docx", "testo": "Per le opere ricadenti nella categoria di lavori OG1 – categoria scorporabile."}
+      ]
+    },
+    {
+      "titolo": "Importi SOA: disciplinare vs computo metrico (OS28)",
+      "dettaglio": "Il disciplinare attribuisce a OS28 98.294,02 €; il computo metrico 89.152,81 €.",
+      "citazioni": [
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "OS28 Impianti termici e di condizionamento 98.294,02 € 42,86% Prevalente SI"},
+        {"doc": "CO01- COMPUTO METRICO ESTIMATIVO.PDF.p7m", "testo": "OS28 - Impianti termici e di condizionamento 89´152,81"}
+      ]
+    },
+    {
+      "titolo": "Importi SOA: disciplinare vs computo metrico (OG1)",
+      "dettaglio": "Il disciplinare attribuisce a OG1 86.973,20 €; il computo metrico 86.100,73 €.",
+      "citazioni": [
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "OG1 Edifici civili e industriali 86.973,20 € 37,92 % Scorporabile SI"},
+        {"doc": "CO01- COMPUTO METRICO ESTIMATIVO.PDF.p7m", "testo": "OG1 - Edifici civili e industriali 86´100,73"}
+      ]
+    },
+    {
+      "titolo": "Importi SOA: disciplinare vs computo metrico (OS30)",
+      "dettaglio": "Il disciplinare attribuisce a OS30 44.076,98 €; il computo metrico 43.634,76 €.",
+      "citazioni": [
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "OS30 44.076,98 € 19,22 % Scorporabile SI"},
+        {"doc": "CO01- COMPUTO METRICO ESTIMATIVO.PDF.p7m", "testo": "OS30 - Impianti interni elettrici, telefonici, radiotelefonici, e televisivi 43´634,76"}
+      ]
+    },
+    {
+      "titolo": "CCNL applicabile (metalmeccanico vs edile)",
+      "dettaglio": "Il disciplinare indica il CCNL metalmeccanico per OS28/OS30 e il CCNL edile per OG1; il CSA impone l'applicazione integrale del CCNL edile.",
+      "citazioni": [
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "C011 - CCNL Metalmeccanici Industria."},
         {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "l'appaltatore si obbliga ad applicare integralmente il contratto nazionale di lavoro per gli operai dipendenti dalle aziende industriali edili e affini"}
       ]
     },
     {
-      "titolo": "Categorie SOA: prevalente/scorporabili nel Disciplinare vs tutte prevalenti nel portale",
-      "dettaglio": "Il Disciplinare classifica OS28 come prevalente e OG1/OS30 come scorporabili; la pagina gara indica tutte e tre come categoria prevalente.",
+      "titolo": "Decimali del ribasso offerto",
+      "dettaglio": "Il disciplinare considera il ribasso fino a tre decimali; il modello di offerta economica ammette al massimo due decimali.",
       "citazioni": [
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "attestazione di qualificazione rilasciata da una SOA categoria prevalente OG1, nella Classifica I"},
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "OG1 Edifici civili e industriali 86.973,20 € 37,92 % Scorporabile SI"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Verranno prese in considerazione fino a tre cifre decimali"},
+        {"doc": "Allegato 16_Modello offerta economica.docx", "testo": "il seguente ribasso percentuale (con un massimo di due cifre decimali dopo la virgola) rispetto al prezzo a base di gara"}
       ]
     },
     {
-      "titolo": "Numero di decimali del ribasso: tre vs due",
-      "dettaglio": "Il Disciplinare ammette fino a tre decimali (troncati al terzo); il modello offerta economica ammette massimo due decimali.",
-      "citazioni": [
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Verranno prese in considerazione fino a tre cifre decimali; qualora il concorrente inserisca valori con un numero maggiore di decimali, tali valori saranno troncati al terzo decimale"},
-        {"doc": "Allegato 16_Modello offerta economico.docx", "testo": "OFFRE il seguente ribasso percentuale (con un massimo di due cifre decimali dopo la virgola) rispetto al prezzo a base di gara"}
-      ]
-    },
-    {
-      "titolo": "Codice tributo dell'imposta di bollo sulla domanda: 1562 vs 1552",
-      "dettaglio": "Il Disciplinare indica F24 con codice tributo 1562; il modulo Allegato 7 indica codice tributo 1552.",
+      "titolo": "Bollo sulla domanda (codice tributo 1562 vs 1552)",
+      "dettaglio": "Il disciplinare indica F24 codice 1562 per 16,00 €; l'Allegato 7 indica codice 1552, anno 2024.",
       "citazioni": [
         {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato tramite F24 (codice tributo 1562)"},
         {"doc": "Allegato 7_Modulo dichiarazione pagamento bollo sulla domanda di partecipazione.docx", "testo": "mediante l’utilizzo modello di versamento F24 ELIDE al momento della presentazione dell’offerta, codice tributo “1552” denominato “Atti privati - Imposta di bollo”, anno di riferimento 2024;"}
       ]
     },
     {
-      "titolo": "Soglia di subappalto: 150.000 € (verifiche SOA) vs 2% o 100.000 €",
-      "dettaglio": "L'Allegato 12 usa la soglia di 150.000 € per le verifiche SOA nei subappalti di lavori; il Capitolato usa il 2% delle prestazioni o 100.000 € come soglia di contratto di subappalto.",
+      "titolo": "Ribasso e decimali nella valutazione economica",
+      "dettaglio": "Il disciplinare dice che la valutazione economica si fa a due decimali mentre il ribasso è considerato a tre decimali: il criterio di troncamento va verificato.",
       "citazioni": [
-        {"doc": "Allegato 12_Dichiarazione subappalto esecuzione.docx", "testo": "per i subappalti di lavori di importo superiore ad euro 150.000,00"},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "se singolarmente di importo superiore al 2 per cento dell'importo delle prestazioni affidate o di importo superiore a 100.000 euro"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Verranno prese in considerazione fino a tre cifre decimali"},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "La valutazione dell’offerta economica sarà effettuata con due cifre decimali"}
       ]
     },
     {
-      "titolo": "Velocità dell'aria nei canali: 6-8 m/s vs inferiore a 2,8 m/s",
-      "dettaglio": "Il dimensionamento dei canali indica 6-8 m/s; le sezioni UTA indicano velocità inferiori a 2,8 m/s.",
+      "titolo": "Oggetto nel documento di natura dell'intervento (laboratorio nuovo vs manutenzione ordinaria)",
+      "dettaglio": "La relazione CAM descrive un nuovo laboratorio e, in altro punto, manutenzione ordinaria senza ampliamenti.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Canali a bassa velocità, con velocità compresa tra 6 e 8 m/s."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Velocità dell’aria nelle varie sezioni inferiore a 2,8 m/sec."}
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "L’oggetto di intervento è la realizzazione di un laboratorio di ricerca"},
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "Il progetto prevede opere di manutenzione ordinaria di un edificio esistente senza alcun ampliamento o inserimento di nuovi volumi."}
       ]
     },
     {
-      "titolo": "Funzionamento invernale del refrigeratore",
-      "dettaglio": "Il Capitolato prevede produzione solo di acqua refrigerata anche in inverno, ma anche il passaggio a pompa di calore a basse temperature.",
+      "titolo": "Classe di pulizia della camera bianca (ISO 7 vs ISO 7 & 8)",
+      "dettaglio": "L'elenco elaborati indica classe ISO 7; altri documenti indicano ISO 7 & 8.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "dovrà produrre solo acqua refrigerata anche durante la stagione invernale"},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "In caso di basse temperature esterne il gruppo potrà passare in modalità di funzionamento a pompa di calore"}
+        {"doc": "ELENCO ELABORATI_PROGETTO ESECUTIVO_rev1.pdf.p7m", "testo": "CAMERA BIANCA IN CLASSE ISO 7 A NORME EN ISO 14644-1"},
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "secondo le norme ISO 14644-1 in classe ISO 7 & 8"}
       ]
     },
     {
-      "titolo": "Portelle di ispezione dei canali: lungo tutto il percorso vs solo tratti esterni",
-      "dettaglio": "Il Capitolato prevede portelli lungo tutto il percorso secondo EN 12097, ma altrove li limita ai tratti esterni alle camere bianche.",
+      "titolo": "Fase III A dei motori di cantiere (gennaio 2022 vs gennaio 2024)",
+      "dettaglio": "La relazione CAM indica la data della fase III A in due modi diversi.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "portelli per l’ispezione e la pulizia distribuiti lungo il percorso come previsto dalla norma EN 12097."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Sono previsti solo sui tratti esterni alle camere bianche in prossimità degli attacchi alla UTA."}
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "fase III A minimo a decorrere da gennaio 2022"},
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "di fase III A minimo, a decorrere da gennaio 2024"}
       ]
     },
     {
-      "titolo": "Serie dimensionale delle tubazioni: serie media vs solo tubi S-P",
-      "dettaglio": "Viene specificata la serie media UNI 10255, ma sono accettati solo tubi contrassegnati S-P.",
+      "titolo": "Fase IV dei motori di cantiere (gennaio 2024 vs gennaio 2026)",
+      "dettaglio": "La relazione CAM indica la fase IV dal gennaio 2024 in un punto e dal gennaio 2026 in un altro.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "serie media UNI 10255 del 2007, sottoposta a prova idraulica di tenuta alla pressione di 50 bar"},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Saranno accettati solo tubi contrassegnati dalle sigle S – P."}
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "Fase IV minimo a decorrere dal gennaio 2024"},
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "La fase minima impiegabile in cantiere sarà la fase IV a decorrere dal gennaio 2026"}
       ]
     },
     {
-      "titolo": "Impiego di valvole filettate: fino a DN65 vs solo sotto DN50",
-      "dettaglio": "Una parte ammette valvole filettate fino a DN65, un'altra solo sotto DN50 con flange oltre DN50.",
+      "titolo": "Demolizioni previste (nessuna vs gestione rifiuti di demolizione)",
+      "dettaglio": "La relazione CAM dichiara assenza di demolizioni, ma prevede la gestione dei rifiuti di demolizione; in altri documenti sono previste demolizioni.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Le valvole, fino a DN65, potranno essere filettate."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "valvole filettate con manicotti (per diametri inferiori a DN50) e valvole a flange per diametri superiori a DN50"}
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "Nel progetto non sono previste demolizioni."},
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "le demolizioni e le rimozioni dei materiali dovranno essere eseguite in modo da favorire, il trattamento e recupero delle varie frazioni di materiali"}
       ]
     },
     {
-      "titolo": "Materiale delle scatole di protezione sonde esterne: ABS vs PVC",
-      "dettaglio": "Il D.3.10 prevede scatole in ABS IP55; il D.4.3.3.7 prevede PVC IP55.",
+      "titolo": "Opere in calcestruzzo (assenti vs basamento in copertura)",
+      "dettaglio": "La relazione CAM esclude opere in calcestruzzo, ma cita il basamento sul tetto; altri documenti prevedono basamenti in cls.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "protette all’interno di scatole in ABS di grado di protezione almeno IP55."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "in PVC serie media non propaganti l’incendio grado di protezione IP55."}
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "Non sono previste opere in calcestruzzo."},
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "p. es per la realizzazione del basamento sul tetto ecc"}
       ]
     },
     {
-      "titolo": "Durata della prova idraulica degli impianti: 2 ore, 12 ore, 24 ore",
-      "dettaglio": "Il Capitolato indica durate diverse per la stessa prova di pressione (due ore, 12 ore, 24 ore minime).",
+      "titolo": "Smontaggio controsoffitto e pavimento esistenti: a carico appaltatore o committente",
+      "dettaglio": "La relazione generale pone lo smontaggio a carico dell'appaltatore; il cronoprogramma a carico del committente.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Il sistema sarà mantenuto in pressione per due ore;"},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Le tubazioni dovranno essere sottoposte a prova idraulica per la durata minima di 24 ore."},
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "lasciando il tutto sotto pressione per 12 ore."}
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Attualmente è dotato di un controsoffitto tipo Armstrong che verrà smantellato (a carico dell’Appaltatore) prima dell’inizio dell’intervento di posa della Camera Bianca."},
+        {"doc": "GEN02-CRONOPROGRAMMA.pdf.p7m", "testo": "SMONTAGGIO CONTROSOFFITTO E PAVIMENTO ESISTENTI ( A CARICO COMMITTENTE)"}
+      ]
+    },
+    {
+      "titolo": "Superficie della camera (37 mq vs 45 mq)",
+      "dettaglio": "La superficie utile è indicata come circa 37 mq in alcuni documenti e 45 mq in altri; il CSA riporta totale area 36,80 mq.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "L’area messa a disposizione per la realizzazione delle camere bianche è di circa 37mq suddivisa in tre ambienti."},
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "L'area dedicata avrà una superficie utile di 45mq circa."}
+      ]
+    },
+    {
+      "titolo": "Superficie totale nella tabella dei locali",
+      "dettaglio": "Il testo indica 37 mq ma la tabella dei locali (4,2+30,5+1,0) somma 35,7 mq; i totali sono illeggibili.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "TOTALE AREA 2,10 128,80"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "L’area messa a disposizione per la realizzazione delle camere bianche è di circa 37mq suddivisa in tre ambienti."}
+      ]
+    },
+    {
+      "titolo": "Numero di linee di scarico UTA/umidificatore",
+      "dettaglio": "Il testo dichiara quattro linee di scarico, ma l'elenco riporta tre voci.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Sono previste quattro linee di scarico"},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "scarico condensa sezione di deumidificazione ed umidificazione della UTA"}
+      ]
+    },
+    {
+      "titolo": "Ricircolo nella sezione: 1900 mc/h vs 2200 mc/h",
+      "dettaglio": "La portata di progetto del ricircolo cambia tra la sezione sovrapposta e la sezione bypass.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Ripresa aria di ricircolo dotata di n.1 serranda motorizzata; portata di progetto 1900 mc/h,"},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "ARicirc.;2200mc/h a °C/55% (condizioni di progetto in camera bianca)"}
+      ]
+    },
+    {
+      "titolo": "Classe dei filtri assoluti (H13 vs H14)",
+      "dettaglio": "La sezione bypass riporta filtri H13; i filtri terminali riportano H14.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "filtrazione su filtri assoluti H13"},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "filtri assoluti posti a controsoffitto come elementi terminali dell’impianto di trattamento aria con efficienza H14"}
+      ]
+    },
+    {
+      "titolo": "Velocità di progetto dei canali (6–8 m/s vs 11–13 m/s)",
+      "dettaglio": "Il testo indica bassa velocità 6–8 m/s, mentre la classificazione riporta per le mandate 11–13 m/s.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Canali a bassa velocità, con velocità compresa tra 6 e 8 m/s."},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Bassa velocità: fino a 13 m/s. Normalmente compresa tra gli 11 ed i 13 m/s;"}
+      ]
+    },
+    {
+      "titolo": "Modalità di funzionamento del gruppo frigo (solo refrigerato vs pompa di calore)",
+      "dettaglio": "Il gruppo dovrebbe produrre solo acqua refrigerata d'inverno, ma può passare in modalità pompa di calore a basse temperature.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "La macchina prevista, in via teorica, dovrà produrre solo acqua refrigerata anche durante la stagione invernale"},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "In caso di basse temperature esterne il gruppo potrà passare in modalità di funzionamento a pompa di calore"}
+      ]
+    },
+    {
+      "titolo": "Velocità dell'aria massima nelle sezioni UTA (2,8 vs 2,5 m/s)",
+      "dettaglio": "Due valori massimi diversi per la velocità nelle sezioni UTA.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Velocità dell’aria nelle varie sezioni inferiore a 2,8 m/sec."},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "velocità massima 2.5m/s."}
+      ]
+    },
+    {
+      "titolo": "Densità della schiuma dei pannelli (kg/mc vs kg/m²)",
+      "dettaglio": "La stessa densità è espressa con unità diverse.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "ad alta densità (48 kg/mc)"},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Densità della sola schiuma 48 kg/m²,"}
+      ]
+    },
+    {
+      "titolo": "Materiale e grado di protezione delle scatole delle sonde esterne (ABS IP55 vs PVC)",
+      "dettaglio": "Il documento HVAC indica scatole in ABS IP55; il documento elettrico indica PVC serie media.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Tutte le sonde poste all’esterno devono essere protette all’interno di scatole in ABS di grado di protezione almeno IP55."},
+        {"doc": "EL06 -IMPIANTI ELETTRICI-RELAZIONE TECNICA SPECIA", "testo": "le sonde di ogni tipo poste all’esterno dovranno essere ulteriormente protette all’interno di scatole (tipo scatole di derivazione) in PVC serie media"}
+      ]
+    },
+    {
+      "titolo": "Spessore del pavimento in PVC (2,5 mm vs 2 mm)",
+      "dettaglio": "La relazione generale indica 2,5 mm; la scheda prodotto indica 2 mm.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "in quadrotti di dimensioni 600x600mm, di spessore 2.5 mm, del tipo omogeneo"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Tipo Colorex Forbo EC sp. 2 mm o equivalente"}
+      ]
+    },
+    {
+      "titolo": "Diametro dei passanti per azoto e aria compressa (DN50 vs DN100)",
+      "dettaglio": "L'elenco dei passanti indica DN50 per l'azoto; le linee AC e N2 richiedono DN100.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Linea Azoto gassoso (DN50)"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Devono essere realizzati n.2 passanti DN 100 a parete in modo da poter interfacciare i terminali posti nel locale"}
+      ]
+    },
+    {
+      "titolo": "Responsabilità dell'indirizzamento dei sensori antincendio",
+      "dettaglio": "Il progetto elettrico attribuisce l'indirizzamento alla committenza; la relazione generale alla programmazione con i tecnici della committenza.",
+      "citazioni": [
+        {"doc": "EL06 -IMPIANTI ELETTRICI-RELAZIONE TECNICA SPECIA", "testo": "L’indirizzamento dei sensori (e/o della eventuale nuova centralina) resta a carico della Committente."},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Il sistema attuale verrà programmato per l’indirizzamento dei nuovi sensori in collaborazione con i tecnici della Committente."}
+      ]
+    },
+    {
+      "titolo": "Portata aria esterna dell'UTA (600 vs 1000 mc/h)",
+      "dettaglio": "La portata di aria esterna in miscela è 600 mc/h; il margine massimo è 1000 mc/h.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "sezione di miscela Aria Esterna (Q=600mc/h)/Aria di ricircolo"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Massima portata di aria esterna; Qae=1000mc/h"}
+      ]
+    },
+    {
+      "titolo": "Portata di ricircolo (1500 vs 2200 mc/h)",
+      "dettaglio": "Il ricircolo è 1500 mc/h come margine e 2200 mc/h come portata della sezione bypass.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Portata aria di ricircolo Qr=1500mc/h"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Portata Sezione Bypass; Qr=2200mc/h;"}
+      ]
+    },
+    {
+      "titolo": "Potenza frigorifera (28,7 kW vs 30 kW)",
+      "dettaglio": "Il refrigeratore è indicato con 28,7 kW a 35°C e 30 kW come disponibile.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Potenza frigorifera (Test.=35°C) kW 28.7(disponibile"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "P=30kW (DTacqua=5/10°C)"}
+      ]
+    },
+    {
+      "titolo": "Nome del quadro generale (QGCB vs QGCR)",
+      "dettaglio": "Lo stesso quadro è indicato come QGCB in una parte e QGCR in altre.",
+      "citazioni": [
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Quadro Generale delle camere bianche (QGCB)"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Il QGCR fornirà energia alle seguenti utenze:"}
+      ]
+    },
+    {
+      "titolo": "Vaso di espansione del circuito (18 lt vs 30 lt)",
+      "dettaglio": "La relazione HVAC indica 18 lt; la relazione generale 30 lt.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Vaso di espansione a bordo (o esterno) lt 18"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Vaso di espansione del tipo a diaframma da 30lt"}
+      ]
+    },
+    {
+      "titolo": "Portata nominale del filtro assoluto (510 vs 520 mc/h)",
+      "dettaglio": "Il CSA indica 510 mc/h a 0,45 m/s; il disegno filtri indica 520 mc/h alla stessa velocità.",
+      "citazioni": [
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "portata nominale (mc/h) a 0,45m/s 510"},
+        {"doc": "01.II_IMPIANTI MECCANICI MECC02-HVAC_CANALI E FILTRI ASSOLUTI.pdf.p7m", "testo": "PORTATA NOM. 520mc/h (v=0,45m/s)"}
+      ]
+    },
+    {
+      "titolo": "Numero di lucernari (4 vs 1)",
+      "dettaglio": "Il PSC rappresenta quattro lucernari; le relazioni impiantistiche citano un solo lucernario di passaggio.",
+      "citazioni": [
+        {"doc": "GEN05-PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Rappresentazioni grafiche Lucernario 1 Lucernario 2 Lucernario 3 Lucernario 4"},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "Il loro passaggio verso la copertura sarà effettuato attraverso un lucernario presente in prossimità della camera bianca di dimensioni utili mm 1400x1400."}
+      ]
+    },
+    {
+      "titolo": "Numero di plafoniere nella clean room (8 vs 10)",
+      "dettaglio": "Il calcolo illuminotecnico riporta 8 apparecchi; il computo metrico 10 plafoniere.",
+      "citazioni": [
+        {"doc": "EL05-IMPIANTI ELETTRICI-CALCOLI ILLUMINOTECNICI.p", "testo": "1 8 ACA/TS/LED/POLI/IP55 PLAFONIERA 4017 4017"},
+        {"doc": "CO01- COMPUTO METRICO ESTIMATIVO.PDF.p7m", "testo": "SOMMANO... cadauno 10,00 336,09 3´360,90"}
+      ]
+    },
+    {
+      "titolo": "Punti SCADA: somma diversa dal totale (44 vs 40)",
+      "dettaglio": "I punti per tipologia (16+11+8+5) sommano 40, mentre il totale dichiarato è 44.",
+      "citazioni": [
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "totale punti 44 di cui 16 11 8 5"},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "totale punti 44 di cui 16 11 8 5"}
+      ]
+    },
+    {
+      "titolo": "Illuminamento medio nei laboratori (500 lux vs 600/700 lux)",
+      "dettaglio": "Il progetto elettrico e il CSA richiedono 500 lux; la relazione generale 600/700 lux per i laboratori.",
+      "citazioni": [
+        {"doc": "EL06 -IMPIANTI ELETTRICI-RELAZIONE TECNICA SPECIA", "testo": "livello di illuminamento medio minimo pari a 500 lux nel laboratorio (come previsto dalla norma EN 12464-1) e 200-300 nell’ingresso"},
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "300/400lux per le zone di servizio e 600/700lux per i laboratori."}
+      ]
+    },
+    {
+      "titolo": "Barriera al vapore sotto il pavimento (esclusa vs richiesta)",
+      "dettaglio": "Il CSA dichiara escluso qualsiasi trattamento di barriera al vapore, ma poi prevede una barriera contro la risalita di vapore.",
+      "citazioni": [
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Inoltre, è stato escluso qualsiasi trattamento di barriera al vapore."},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "si dovrà prevedere la posa di una barriera per evitare la risalita del vapore acqueo."}
+      ]
+    },
+    {
+      "titolo": "Larghezza dei passaggi con materiali (1,20 cm vs 1,20 m)",
+      "dettaglio": "Lo stesso valore è espresso in centimetri in un punto e in metri in un altro.",
+      "citazioni": [
+        {"doc": "GEN05-PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "o 1,20 cm in caso di passaggio con materiali"},
+        {"doc": "GEN05-PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "la larghezza dovrà salire ad almeno 1,20 ml."}
+      ]
+    },
+    {
+      "titolo": "Valore minimo di n50 (<2 vs <3,5)",
+      "dettaglio": "Nel piano di manutenzione compaiono due valori minimi di n50 per nuove costruzioni, senza indicare a quale caso si applicano.",
+      "citazioni": [
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "- n50: < 2 – valore minimo"},
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "- n50: < 3,5 valore minimo"}
+      ]
+    },
+    {
+      "titolo": "Pressione di resistenza del controsoffitto BSL3 (+50/-50 Pa vs solo -50 Pa)",
+      "dettaglio": "Il documento richiede resistenza a +50 Pa e -50 Pa in un punto e solo a -50 Pa in un altro.",
+      "citazioni": [
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "Deve essere garantita la resistenza meccanica sotto l'azione di una pressione positiva tipica di questi laboratori fino a +50Pa e finoa -50Pa per il locale tecnico"},
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "Deve essere garantita la resistenza meccanica sotto l'azione di una pressione negativa fino a -50Pa tipica di questi laboratori."}
+      ]
+    },
+    {
+      "titolo": "Ispezionabilità del controsoffitto (nessun intervento regolare vs ispezionabilità minima 10%)",
+      "dettaglio": "Il controsoffitto è progettato per non richiedere interventi regolari, ma deve essere ispezionabile almeno al 10%.",
+      "citazioni": [
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "pertanto l’insieme è stato progettato in modo da non richiedere interventi di manutenzione con cadenze regolari all’interno del volume tecnico del controsoffitto"},
+        {"doc": "GEN04-PIANO DI MANUTENZIONE_rev1.pdf.p7m", "testo": "I controsoffitti dovranno essere ispezionabili, almeno in parte, nella misura min del 10% della superficie utilizzata."}
+      ]
+    },
+    {
+      "titolo": "Spese generali nelle analisi prezzi (14% vs 16%)",
+      "dettaglio": "Due analisi applicano percentuali diverse di spese generali.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "Spese Generali 14.00% * (50.30) euro 7,04"},
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "Spese Generali 16.00% * (118.24) euro 18,92"}
+      ]
+    },
+    {
+      "titolo": "Importo UTA (18.482,51 vs 19.406,64 €)",
+      "dettaglio": "Il totale dell'analisi e l'importo nel computo per la stessa voce non coincidono.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro a corpo 18´482,51"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO a corpo 1,00 19´406,64 19´406,64 479,30 2,470"}
+      ]
+    },
+    {
+      "titolo": "Importo gruppo refrigeratore (15.325,88 vs 16.092,17 €)",
+      "dettaglio": "Analisi e computo riportano importi diversi per lo stesso gruppo.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro 15´325,88"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO 1,00 16´092,17 16´092,17 239,65 1,489"}
+      ]
+    },
+    {
+      "titolo": "Prezzo controsoffitto (167,76 vs 176,15 €/mq)",
+      "dettaglio": "Il prezzo unitario del controsoffitto varia tra analisi e computo.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro m2 167,76"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO m2 37,00 176,15 6´517,55 815,47 12,512"}
+      ]
+    },
+    {
+      "titolo": "Prezzo plafoniera clean room (320,09 vs 336,09 €/cad)",
+      "dettaglio": "Il prezzo unitario della plafoniera varia tra analisi e computo.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro cadauno 320,09"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO cadauno 10,00 336,09 3´360,90 359,41 10,694"}
+      ]
+    },
+    {
+      "titolo": "Importo quadro QG CR (7.078,02 vs 7.431,92 €)",
+      "dettaglio": "Analisi e computo riportano importi diversi per il quadro.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro a corpo 7´078,02"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO a corpo 1,00 7´431,92 7´431,92 599,13 8,062"}
+      ]
+    },
+    {
+      "titolo": "Importo sistema SCADA (16.551,95 vs 17.379,55 €)",
+      "dettaglio": "Analisi e computo riportano importi diversi per il SCADA.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro a corpo 16´551,95"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO a corpo 1,00 17´379,55 17´379,55 1´797,39 10,342"}
+      ]
+    },
+    {
+      "titolo": "Importo impianto elettrico locale camera bianca (3.529,10 vs 3.705,56 €)",
+      "dettaglio": "Analisi e computo riportano importi diversi per la stessa voce.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro 3´529,10"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO 1,00 3´705,56 3´705,56 2´396,52 64,674"}
+      ]
+    },
+    {
+      "titolo": "Descrizione modifica quadro umidificatori (solo smontaggio vs nuovo interruttore 4x100A)",
+      "dettaglio": "L'analisi prevede solo smontaggio di interruttori e accessori; il computo prevede anche installazione di un nuovo interruttore 4x100A.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "Inclusi accessori di fissaggio e cablaggio"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "installazione di n. 1 interruttore magnetotermico differenziale 4x100A,"}
+      ]
+    },
+    {
+      "titolo": "Importo pulizie dei locali classificati (1.912,68 vs 2.008,31 €)",
+      "dettaglio": "Analisi e computo riportano importi diversi per le pulizie.",
+      "citazioni": [
+        {"doc": "CO03 - ANALISI DEI PREZZI.PDF.p7m", "testo": "T O T A L E euro a corpo 1´912,68"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "SOMMANO a corpo 1,00 2´008,31 2´008,31 1´469,58 73,175"}
+      ]
+    },
+    {
+      "titolo": "Plafoniere e kit emergenza (10 cad vs 8 pezzi)",
+      "dettaglio": "Il numero di apparecchi nella clean room differisce tra computo e calcolo illuminotecnico (vedi sopra).",
+      "citazioni": [
+        {"doc": "CO01- COMPUTO METRICO ESTIMATIVO.PDF.p7m", "testo": "SOMMANO... cadauno 10,00 336,09 3´360,90"},
+        {"doc": "EL05-IMPIANTI ELETTRICI-CALCOLI ILLUMINOTECNICI.p", "testo": "1 8 ACA/TS/LED/POLI/IP55 PLAFONIERA 4017 4017"}
+      ]
+    },
+    {
+      "titolo": "Importo CO04 vs base di gara (227.043,38 vs 229.344,20 €)",
+      "dettaglio": "Il totale della tabella incidenza manodopera non coincide con l'importo a base di gara; non è chiarito se la differenza è dovuta a oneri esclusi.",
+      "citazioni": [
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "TOTALE euro 227´043,38 28´455,65 12,533"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 229.344,20 € Valore complessivo dellAppalto : 229.344,20 €"}
+      ]
+    },
+    {
+      "titolo": "Qualificazione OG1 e OS30 (prevalente sul portale vs scorporabile nella domanda)",
+      "dettaglio": "Il portale indica OG1 come prevalente; la domanda di partecipazione la indica come scorporabile (solo OS28 prevalente).",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "attestazione di qualificazione rilasciata da una SOA categoria prevalente OG1, nella Classifica I"},
+        {"doc": "Allegato 1_Domanda_Partecipazione_Athena.docx", "testo": "Per le opere ricadenti nella categoria di lavori OG1 – categoria scorporabile."}
       ]
     }
   ],
   "da_chiarire": [
     {
-      "punto": "Oggetto reale dell'appalto: il titolo e il Capitolato parlano di facility AIVT criogenica, mentre la descrizione dei lavori è cleanroom ISO 7. Chiarire prima dell'offerta.",
+      "titolo": "Indice di revisione prezzi non coincidente",
+      "dettaglio": "Il disciplinare richiama l'indice costi di costruzione fabbricato residenziale; il CSA richiama gli indici TOL con DM 743 del 30/03/2026. Chiedere quale indice si applica. Percentuali (3% e 90%) coincidono.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "L’oggetto dell’appalto consiste nello Sviluppo di una facility di AIVT CRIOGENICA per il laboratorio ATHENA dello IAPS presso l’Edificio F dell’Area territoriale di Ricerca di Roma 2 – Tor Vergata."}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "superiore al 3 per cento dell’importo complessivo, i prezzi sono aggiornati nella misura del 90 per cento"},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "operano nella misura del 90 per cento del valore eccedente la variazione del 3 per cento applicata alle prestazioni da eseguire."}
       ]
     },
     {
-      "punto": "Categoria prevalente OS28: il Disciplinare ammette subappalto inferiore al 50% della categoria, il Capitolato vieta la prevalente esecuzione da terzi; quota effettiva da verificare.",
+      "titolo": "Categoria OS3 nel computo non qualificata nel bando",
+      "dettaglio": "Il computo metrico riporta una categoria OS3 per 8.155,08 €, che non compare tra le categorie di qualificazione del disciplinare: chiarire se è subappaltabile o da qualificare.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "nonché la prevalente esecuzione delle lavorazioni relative alla categoria prevalente indicata all'articolo Art. 3 del presente capitolato"}
+        {"doc": "CO01- COMPUTO METRICO ESTIMATIVO.PDF.p7m", "testo": "OS3 - Impianti idrico-sanitario, cucine, lavanderie 8´155,08"}
       ]
     },
     {
-      "punto": "Costi della sicurezza aziendali da indicare in offerta: importo non compilato nel modello; stima da fornire dall'operatore.",
+      "titolo": "Subappalto della categoria OS28 non chiaro",
+      "dettaglio": "Il disciplinare ammette il subappalto di OS28 per meno del 50%; il CSA dichiara nullo il subappalto della prevalente esecuzione della categoria prevalente. Chiarire il perimetro ammesso.",
       "citazioni": [
-        {"doc": "Allegato 16_Modello offerta economico.docx", "testo": "€ ……………… per costi relativi alla sicurezza da rischio specifico (o c.d. “aziendali”)."}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "Si, inferiore al 50% della categoria"},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "la prevalente esecuzione delle lavorazioni relative alla categoria prevalente indicata all'articolo Art. 3 del presente capitolato"}
       ]
     },
     {
-      "punto": "Costi della manodopera da indicare in offerta ai sensi dell'art. 108 comma 9: importo da compilare, verifica di congruità.",
+      "titolo": "Patto di integrità: riferimento alla Trattativa",
+      "dettaglio": "Il modulo del patto di integrità fa riferimento a una Trattativa, incoerente con la procedura aperta: verificare prima della firma.",
       "citazioni": [
-        {"doc": "Allegato 16_Modello offerta economico.docx", "testo": "ai sensi dell’art. 108, comma 9, del d.lgs. n. 36/2023 che l’ammontare dei costi della manodopera e dei costi relativi alla sicurezza da rischio specifico"}
+        {"doc": "Allegato 6_Patto di integrita.docx", "testo": "verificherà l'applicazione del \"Patto di Integrità\" sia da parte dei partecipanti alla Trattativa"}
       ]
     },
     {
-      "punto": "Importo degli oneri di sicurezza contabilizzati a corpo secondo tabella dell'art. 2 non riportato nel Capitolato: verificare la tabella.",
+      "titolo": "Data di inizio presunta anteriore alla pubblicazione del bando",
+      "dettaglio": "Il PSC indica inizio lavori al 21/09/2026, ma il bando è stato pubblicato il 04/12/2026 e la determina a contrarre è del 03/12/2026.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "La liquidazione di tali oneri è subordinata all'assenso del coordinatore per la sicurezza in fase di esecuzione."}
+        {"doc": "GEN05-PIANO DI SICUREZZA E COORDINAMENTO.pdf.p7m", "testo": "Data presunta inizio lavori 21/09/2026 Data presunta fine lavori 25/01/2027 Durata presunta lavori 87 (gg lavorativi)"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data pubblicazione : 04/12/2026"}
       ]
     },
     {
-      "punto": "Quantità del computo metrico non contrattuali: l'impresa deve verificare voci e quantità in sede di gara, con rischio di scostamenti.",
+      "titolo": "Maggiorazione per lavorazioni notturne",
+      "dettaglio": "Il computo indica una maggiorazione di 0,30 (riportata come %) mentre la tabella di incidenza applica il 30%: chiarire l'importo corretto.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Le quantità indicate nel Computo metrico di Progetto non hanno validità contrattuale, in quanto l'appaltatore è tenuto, in sede di partecipazione alla gara, a verificare le voci"}
+        {"doc": "CO02 - ELENCO PREZZI UNITARI.PDF.p7m", "testo": "euro (zero/30) % ora 0,30"},
+        {"doc": "CO04 - INCIDENZA MANODOPERA.PDF.p7m", "testo": "Montaggio di ponteggi o strutture o operazioni eseguibili soltanto in orari notturni per esigenze specifiche previste dal PSC."}
       ]
     },
     {
-      "punto": "Potenza elettrica da predisporre (50 kW) indicativa e da confermare in fase realizzativa in base alle apparecchiature.",
+      "titolo": "Canale di presentazione dell'offerta",
+      "dettaglio": "Il disciplinare indica la PAD INAF-UBUY; la guida parla di Portale Appalti e il modulo di comunicazioni di U-BUY INAF. Verificare la piattaforma corretta.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Potenza richiesta è pari a 50 Kw e dovrà essere verificata, confermata o modificare in funzione dei dati funzionali"}
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "devono essere presentate esclusivamente attraverso la PAD:"},
+        {"doc": "Guida Presentazione Offerte Ubuy.pdf", "testo": "dovrà accedere all’Area riservata del portale (vedi istruzioni documento 1"}
       ]
     },
     {
-      "punto": "Impianto di rivelazione gas (sottossigenazione da Azoto) escluso dal progetto: chiarire chi lo realizza e il collegamento con il supervisore.",
+      "titolo": "Dimensione delle piastre del pavimento PVC",
+      "dettaglio": "La relazione indica quadrotti 600x600 mm; il CSA piastre 60,8 x 60,8 cm. Chiedere la dimensione di riferimento.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "L’impianto di rivelazione gas, più specificatamente, sottossigenazione per la presenza di Azoto, è escluso dal presente progetto."}
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "in quadrotti di dimensioni 600x600mm, di spessore 2.5 mm, del tipo omogeneo"},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "spessore 2,0 mm, peso 2.800 g/m2, impronta residua 0,02 mm, in piastre da 60,8 x 60,8 cm,"}
       ]
     },
     {
-      "punto": "Impianto di terra escluso e supposto idoneo: non verificato; verifica a carico di chi.",
+      "titolo": "Capitolato GEN03 non leggibile nel fascicolo",
+      "dettaglio": "Il file GEN03 Capitolato rev1 risulta senza testo estraibile; il contenuto del CSA letto è altro file. Verificare la versione applicabile.",
       "citazioni": [
-        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf", "testo": "Si sottolinea ad ogni modo che l’impianto di terra è escluso e si suppone idoneo."}
+        {"doc": "GEN03-CAPITOLATO SPECIALE Dì_APPALTO_rev1.pdf.p7m", "testo": "(tipo capitolato, 0 caratteri originali)"}
       ]
     },
     {
-      "punto": "Elaborati progettuali con integrazione REV1 non sostanziale: verificare la versione aggiornata su link SharePoint.",
+      "titolo": "Tempi di prenotazione del sopralluogo",
+      "dettaglio": "L'Allegato 18 è stato pubblicato il 09/12/2026 e la prenotazione è tassativa entro l'11/12/2026: tempi molto stretti.",
       "citazioni": [
-        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "a cui ha fatto seguito la trasmissione da parte del Progettista di integrazione non sostanziale (in REV1) prot. 3862 del 12/11/2026"}
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Allegato 18_Richiesta_sopralluogo (Pubblicato il 09/12/2026)"},
+        {"doc": "Disciplinare di Gara Athena-signed.pdf", "testo": "la prenotazione dovrà essere effettuata tassativamente entro il giorno 11 dicembre 2026."}
       ]
     },
     {
-      "punto": "Modulo di avvalimento con slot liberi non chiariti: significato da verificare nel Disciplinare.",
+      "titolo": "Misure del lucernario da rilevare",
+      "dettaglio": "Le esatte misure del lucernario saranno rilevate solo dopo lo smontaggio della copertura: il prezzo offerto deve tenerne conto.",
       "citazioni": [
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "CONTRATTO DI AVVALIMENTO SLOT LIBERO AD UTILIZZO DELL'OE SLOT LIBERO AD UTILIZZO DELL'OE SLOT LIBERO AD UTILIZZO DELL'OE"}
+        {"doc": "CO02 - ELENCO PREZZI UNITARI.PDF.p7m", "testo": "(le esatte misure dovranno essere rilevate a valle dello smontaggio della copertura attuale del lucernaio)"}
       ]
     },
     {
-      "punto": "Penale per mancato rispetto delle quote di assunzione giovanile e femminile (1%-4% del valore della commessa): entità e criteri di gravità da chiarire.",
+      "titolo": "Scarico dell'umidificatore",
+      "dettaglio": "Lo scarico avviene per gravità e non può essere collegato direttamente a linea sifonata; la vasca di raccolta ha dimensioni minime 300x300x500 mm. Chiarire dimensioni e soluzione di collegamento indiretto.",
       "citazioni": [
-        {"doc": "Allegato 10_Dichiarazione Obblighi Assunzionali.docx", "testo": "comporterà l’applicazione di una penale quantificata tra il 1% ed il 4% del valore della commessa, a seconda della gravità dell’inadempimento;"}
+        {"doc": "GEN01-RELAZIONE GENERALE.pdf.p7m", "testo": "Lo scarico dell’umidificatore avviene per gravità e non può essere collegato direttamente ad un linea sifonata."},
+        {"doc": "MECC09-HVAC-RELAZIONE TECNICA SPECIALISTICA E DI CALCOLO.pdf.p7m", "testo": "E’ prevista allo scopo la fornitura di una vasca aperta, posta sotto l’umidificatore, di dimensioni minime mm 300x300x500 (lxhxp)"}
       ]
     },
     {
-      "punto": "Durata di validità dell'offerta: indicata 180 giorni nel Disciplinare, ma l'Allegato 1 rinvia al periodo previsto nel bando senza indicarlo.",
+      "titolo": "Nota di lavoro non chiusa nella relazione CAM",
+      "dettaglio": "La relazione CAM lascia aperta la valutazione di accorgimenti per ridurre la rumorosità dell'UTA.",
       "citazioni": [
-        {"doc": "Allegato 1_Domanda_Partecipazione_Athena.docx", "testo": "di impegnarsi a mantenere valida e vincolante la propria offerta per il periodo previsto nel bando di gara"}
+        {"doc": "GEN07-RELAZIONE CRITERI AMBIENTALI MINIMI.pdf.p7m", "testo": "Verificare se inserire accorgimenti riduzione rumorosità UTA"}
       ]
     }
   ]

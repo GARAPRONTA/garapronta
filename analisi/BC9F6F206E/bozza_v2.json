@@ -1,44 +1,42 @@
-```json
 {
   "importo_totale": {
-    "valore": "Contributo pubblico a fondo perduto di 150 milioni di euro IVA inclusa (avviso), da ripartire per lotto. Nella bozza l'importo del contributo e del valore del contratto è ancora da compilare. Lavori a base d'asta non indicati. CAPEX PPP stimato circa 600 €/mln (delibera).",
+    "valore": "Contributo pubblico a fondo perduto di complessivi 150 milioni di euro (IVA inclusa), ripartito tra i 5 lotti (32, 31, 31, 25, 31 mln). Nessun importo a base d'asta. Canone e valore dell'investimento in bozza non compilati. Stima PPP di circa 600 mln (CAPEX).",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "contributo a fondo perduto in conto investimenti pari a complessivi 150 milioni di euro (iva inclusa)"},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "L’Ente Concedente si impegna a corrispondere al Concessionario un Contributo per investimento pari a euro (indicare il valore numerico e in cifre), al netto dell’IVA"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "contributo a fondo perduto in conto investimenti pari a complessivi 150 milioni di euro (iva inclusa), che Roma Capitale mette a disposizione per ciascuno dei n. 5 Lotti"},
+      {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Investimenti necessari per un intervento massivo di efficientamento energetico su impianti, serramenti e sistemi di monitoraggio."}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "Nessun ribasso indicato. L'importo dei lavori è fisso e invariabile secondo il PEF allegato alla bozza di convenzione. I maggiori costi da errori di progettazione o inefficienze sono a carico del Concessionario.",
+    "valore": "Importo a base di gara non indicato. Bozza: importo dei lavori fisso e invariabile secondo il PEF; le modifiche sono contabilizzate al netto del ribasso offerto in gara (prezziari da elencare).",
     "citazioni": [
       {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "L'importo dei lavori e ogni altro onere connesso come risultante dal Piano Economico Finanziario allegato al presente Contratto, è da intendersi fisso e invariabile."},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "I maggiori costi che derivano da errori di progettazione o da inefficienze di costruzione sono a carico del Concessionario."}
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "al netto del ribasso offerto in sede di gara e in base a quanto"}
     ]
   },
   "manodopera": {
-    "valore": "Importo non indicato. Nella piattaforma l'operatore può caricare i documenti giustificativi dei costi di manodopera (riferimento art. 41 D.Lgs. 36/2023).",
+    "valore": "Costo della manodopera non quantificato. Il CCNL da applicare è da individuare nel bando (campo bianco in bozza). Giustificativi di manodopera da caricare in apposito slot della piattaforma.",
     "citazioni": [
-      {"doc": "norme.tecniche.pdf", "testo": "l’Operatore economico potrà caricare nell’apposito slot i documenti giustificativi per i costi di manodopera:"}
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il Concessionario si obbliga ad applicare integralmente per il personale con rapporto di lavoro subordinato tutte le norme previste dal CCNL (…) (individuato nel bando)."}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "A carico del Concessionario: oneri per eliminazione rischi da interferenza (DUVRI), rispetto D.Lgs. 81/2008 e piani di sicurezza e coordinamento. Importo non quantificato.",
+    "valore": "Importo oneri di sicurezza non indicato. Piani di sicurezza (PSC/POS) e DUVRI a carico del concessionario, che assume ogni onere relativo alle interferenze.",
     "citazioni": [
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "gli oneri derivanti dall'eliminazione dei rischi da interferenza dei lavori (DUVRI) e l'osservanza di quanto previsto dal D.Lgs. n. 81, del 9 aprile 2008"},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "ivi compresi quelli relativi ai piani di sicurezza e coordinamento degli stessi ai sensi del T.U. sulla sicurezza di cui al D.Lgs. n. 81 del 09 aprile 2008"}
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "gli oneri derivanti dall'eliminazione dei rischi da interferenza dei lavori (DUVRI) e l'osservanza di quanto previsto dal D.Lgs. n. 81, del 9 aprile 2008"}
     ]
   },
   "corpo_misura": {
-    "valore": "Non è previsto un corpo d'opera misurato. Perimetro indicato come oltre 1.000 edifici nell'avviso e 908 edifici nel perimetro preliminare della delibera (vedi contraddizioni). Quantità definitive in dataroom.",
+    "valore": "Perimetro di oltre 1.000 edifici scolastici. Le stime di consumo sono state fatte su un perimetro preliminare ridotto di 908 edifici (anno di riferimento 2024). Dati su correttivi da verificare in data-room.",
     "citazioni": [
       {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Il perimetro è costituito da oltre 1.000 edifici scolastici."},
       {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Le stime sono state effettuate su un perimetro preliminare ridotto di scuole (908 edifici) con consumi riferiti all'annualità 2024."}
     ]
   },
   "durata": {
-    "valore": "Durata massima della concessione di 30 anni dalla sottoscrizione (avviso). La bozza prevede lavori da ultimare entro massimo 8 anni dalla stipula, salvo minor termine offerto; durata complessiva da compilare.",
+    "valore": "Durata della concessione massima 30 anni dalla sottoscrizione del contratto (avviso). In bozza il numero di anni è in bianco; interventi da ultimare entro 8 anni dalla stipula, salvo minor termine offerto in gara. Scenario investimenti ipotizzato in 24 anni.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "è stabilita in un massimo di 30 anni2 a decorrere dalla data di sottoscrizione del contratto di concessione."},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "entro e non oltre il termine massimo di 8 (otto) anni, decorrente dalla stipula del contratto, salvo il diverso, minor termine, offerto in gara dal Concessionario"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "è stabilita in un massimo di 30 anni a decorrere dalla data di sottoscrizione del contratto di concessione."},
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "andranno comunque ultimati entro e non oltre il termine massimo di 8 (otto) anni, decorrente dalla stipula del contratto, salvo il diverso, minor termine, offerto in gara"}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
@@ -46,76 +44,78 @@
     "citazioni": []
   },
   "soa_categorie_classifiche": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Requisiti SOA non indicati. Per il Terzo Responsabile con impianti oltre 350 kW è richiesta certificazione UNI EN ISO 9001 per gestione e manutenzione impianti termici (alternativa OG 11/OS 28 da verificare).",
+    "citazioni": [
+      {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "Il Terzo Responsabile deve essere in possesso di certificazione UNI EN ISO 9001 relativa all’attività di gestione e manutenzione degli impianti termici"}
+    ]
   },
   "subappalto": {
-    "valore": "Subappalto sempre soggetto ad autorizzazione dell'Ente; contratto di subappalto depositato almeno 20 giorni prima dell'inizio; responsabilità in solido con il Concessionario. Pagamento diretto dell'Ente a PMI e cottimisti con detrazione dai canoni in caso di inadempienza.",
+    "valore": "Il subappalto deve sempre essere autorizzato dall'Ente; copia autentica del contratto di subappalto da depositare almeno 20 giorni prima dell'inizio. Concessionario e subappaltatore responsabili in solido. Il Terzo Responsabile può ricorrere solo occasionalmente al subappalto.",
     "citazioni": [
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il subappalto deve essere sempre autorizzato dall’Ente Concedente. Il subappalto non autorizzato comporta la segnalazione all’autorità giudiziaria"},
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il subappalto deve essere sempre autorizzato dall’Ente Concedente."},
       {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il Concessionario e il Subappaltatore sono responsabili in solido nei confronti dell’Ente Concedente per le prestazioni oggetto del contratto di subappalto."}
     ]
   },
   "criterio": {
-    "valore": "Offerta economicamente più vantaggiosa (miglior rapporto qualità-prezzo) con valutazione comparativa su sei criteri di apprezzamento della pubblica utilità. Base normativa citata in modo discordante (vedi contraddizioni).",
+    "valore": "Procedura PPP con apprezzamento della pubblica utilità (art. 193 c.6) su 6 criteri: qualità tecnica del progetto di fattibilità, interventi aggiuntivi, qualità gestione, convenienza economica e sostenibilità finanziaria, target di risparmio energetico, piano di gestione delle interferenze. Bozza: offerta economicamente più vantaggiosa (miglior rapporto qualità-prezzo).",
     "citazioni": [
       {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "i seguenti criteri di apprezzamento della pubblica utilità sulla base dei quali saranno valutate le proposte di P.P.P.:"},
       {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "da aggiudicare sulla base del criterio dell'offerta economicamente più vantaggiosa individuata in ragione del miglior rapporto qualità-prezzo"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Punteggi e formula prezzo non indicati. Valutazione qualitativa su: qualità tecnica, interventi aggiuntivi, qualità gestione, convenienza economica, target risparmio, piano interferenze. Formula automatica dell'Ente non specificata.",
+    "valore": "Punteggi e formula di valutazione del prezzo non indicati nei documenti letti. Le Norme Tecniche generali prevedono un'eventuale asta elettronica con rilancio minimo dell'1% (da verificare se applicata).",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Criteri di apprezzamento della pubblica utilità:"},
-      {"doc": "norme.tecniche.pdf", "testo": "Tale comando è visualizzabile esclusivamente per i criteri di tipo “Quantitativo” implicanti una valutazione automatica delle oﬀerte"}
+      {"doc": "norme.tecniche.pdf", "testo": "La Stazione Appaltante prevede che, in fase d’Asta, ciascun operatore debba eﬀettuare un rilancio minimo dell’1%."}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Non indicato nei documenti. Le proposte sono valutate in due step; nessuna soglia di anomalia individuata.",
+    "valore": "Criteri di anomalia dell'offerta non indicati. Violazione del Patto di integrità comporta esclusione dalla procedura e incameramento della cauzione provvisoria. Proposte pervenute oltre termine o con modalità difformi non sono valutate.",
     "citazioni": [
-      {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Le proposte pervenute dal mercato saranno valutate in due step."}
+      {"doc": "patto.integrita.2026.pdf", "testo": "l'esclusione dalla procedura di affidamento e l'incameramento della cauzione provvisoria"},
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Non saranno prese in considerazione le proposte pervenute oltre il termine stabilito o con modalità difformi da quelle previste dal presente Avviso."}
     ]
   },
   "sopralluogo": {
-    "valore": "Sopralluoghi obbligatori su campione per tipologia e lotto, richiedibili dal 06/10/2026 ed eseguiti entro 06/11/2026. RETTIFICATO (07/10/2026): richieste per sopralluoghi programmati entro 09/10/2026 ore 23:59; aggiuntivi entro 11/10/2026 ore 23:59. Attestato in busta amministrativa.",
+    "valore": "Sopralluogo obbligatorio per ogni operatore su alcuni edifici per tipologia in ciascun lotto; attestato da inserire in busta amministrativa (Allegato 7). RETTIFICATO 07/10/2026: richieste di sopralluoghi obbligatori programmati entro 23:59 del 9 ottobre 2026; sopralluoghi aggiuntivi entro 23:59 dell'11 ottobre 2026. Termini già scaduti alla data della proroga.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "I sopralluoghi, che potranno essere richiesti nella apposita sezione della PAD a partire dal 06 ottobre 2026 ed eseguiti fino al 06 novembre 2026"},
-      {"doc": "su20260012844.avviso.richieste.sopralluoghi.signed.firmato.pdf", "testo": "le relative richieste potranno essere presentate entro e non oltre le ore 23:59 dell’11 ottobre 2026."}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Ai fini della presentazione della proposta gli operatori economici dovranno obbligatoriamente effettuare i sopralluoghi presso alcuni degli edifici scolastici individuati dall’Amministrazione per tipologia all’interno di ciascun lotto."},
+      {"doc": "su20260012844.avviso.richieste.sopralluoghi.signed.firmato.pdf", "testo": "Per quanto riguarda, invece, gli eventuali sopralluoghi aggiuntivi, le relative richieste potranno essere presentate entro e non oltre le ore 23:59 dell’11 ottobre 2026."}
     ]
   },
   "scadenza_offerte": {
-    "valore": "RETTIFICATO con proroga pubblicata il 04/12/2026: presentazione proposte entro il 18/01/2027 ore 18:00 (in precedenza 31/12/2026 ore 12:00). Conferma di partecipazione (Allegato 5) entro 05/10/2026 ore 18:00.",
+    "valore": "RETTIFICATO con proroga del 04/12/2026: nuovo termine per le proposte 18 gennaio 2027 ore 18:00, in luogo del 31 dicembre 2026 ore 12:00. Apertura presentazione dal 06 ottobre 2026 ore 12:00. Tutte le altre disposizioni restano invariate.",
     "citazioni": [
       {"doc": "su20260015782.avviso.proroga.termini.scuole.verdi.signed.firmato.pdf", "testo": "il termine per la presentazione delle proposte è prorogato al 18 gennaio 2027 ore 18:00."},
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "La conferma di partecipazione alla presente Procedura dovrà essere manifestata, entro il 05 ottobre 2026, ore 18:00, inserendo all’interno della Busta amministrativa"}
+      {"doc": "su20260015781.determina.105019.04.12.2026.ab0100020101.firm.pdf", "testo": "fissando quale nuovo termine il 18 gennaio 2027, alle ore 18:00;"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "Quesiti entro il 04/12/2026 ore 12:00, solo via PAD nella sezione chiarimenti. Risposte entro il 18/12/2026. Termini invariati dalla proroga.",
+    "valore": "Quesiti scritti esclusivamente via PAD entro 4 dicembre 2026 ore 12:00 (termine non modificato dalla proroga). Risposte rese disponibili entro 18 dicembre 2026. Richiesta di accesso data-room e conferma di partecipazione entro 5 ottobre 2026 ore 18:00.",
     "citazioni": [
       {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "da inoltrare fino alla data del 04 dicembre 2026, ore 12:00, esclusivamente attraverso la sezione della PAD riservata alle richieste di chiarimenti."},
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Le risposte saranno rese disponibili, entro il termine del 18 dicembre 2026"}
+      {"doc": "su20260015781.determina.105019.04.12.2026.ab0100020101.firm.pdf", "testo": "la proroga riguarda esclusivamente il termine ultimo per la presentazione delle proposte e non comporta alcuna modifica dei termini previsti dall'Avviso pubblico per la formulazione delle richieste di chiarimento, che restano pertanto invariate;"}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Cauzione definitiva pari al 10% dell'importo degli interventi; cauzione per penali pari al 10% del costo annuo operativo; polizza RC e progettazione con massimali non compilati; fideiussione a garanzia dell'anticipazione Conto Termico. Regime nella bozza.",
+    "valore": "Cauzione definitiva pari al 10% dell'importo degli interventi, da prestare entro termine in bianco; svincolo progressivo fino all'80%, residuo dopo 12 mesi dal termine lavori. Cauzione a garanzia penali pari al 10% del costo annuo operativo. Polizze RC e progettazione con massimali in bianco. Regime garanzie nella Bozza (Allegato 3).",
     "citazioni": [
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "entro (…) giorni dalla sottoscrizione del verbale di Presa in Consegna ed è costituita mediante (…) (specificare tra cauzione o fideiussione bancaria o assicurativa), per l’ammontare pari al 10% dell’importo degli interventi oggetto del presente Contratto."},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "il rilascio di specifica fideiussione bancaria o assicurativa in favore dell'Ente Concedente a garanzia della restituzione dell'anticipazione"}
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "per l’ammontare pari al 10% dell’importo degli interventi oggetto del presente Contratto."},
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "il regime delle penali e delle garanzie, è contenuta nella Bozza di Convenzione (Allegato 3) e relativi allegati"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Pagamento a canone basato sulle performance (zero availability, zero payment). Canone periodico corrisposto dalla presa in consegna, salvo esito positivo del collaudo. Contributo pubblico a SAL e saldo a collaudo. Contributo Conto Termico: acconto 40%, intermedio 30%, saldo 30%.",
+    "valore": "Canone per il servizio decorre dalla presa in consegna, fatto salvo esito positivo del collaudo; pagato in proporzione al rispetto dei target di efficientamento. Contributo pubblico erogato a SAL (certificato entro 7 giorni) e saldo entro 60 giorni dal collaudo positivo. Conto Termico in 40% acconto, 30% intermedia, 30% saldo. Fatture canoni liquidate entro 30 giorni; vettori energetici fatturati separatamente.",
     "citazioni": [
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il canone è corrisposto a partire dalla presa in Consegna dell'impianto, fatto salvo l'esito positivo del collaudo dei lavori"},
-      {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Acconto (pari al 40%) all'avvio lavori, rata intermedia (30%) e saldo (30%) alla conclusione dell'intervento"}
+      {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Acconto (pari al 40%) all'avvio lavori, rata intermedia (30%) e saldo (30%) alla conclusione dell'intervento"},
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il canone è corrisposto a partire dalla presa in Consegna dell'impianto, fatto salvo l'esito positivo del collaudo dei lavori"}
     ]
   },
   "penali": {
-    "valore": "Penali e decurtazioni rinviate all'Allegato Penali e Decurtazioni, con importi [X] non compilati. Penale giornaliera sull'importo lavori netto IVA (cap. 13.3). Decurtazioni automatiche del canone su risparmio minimo, non soggette al tetto del 10%. Penale IGP mensile per edificio.",
+    "valore": "Importi unitari delle penali non quantificati in quasi tutti i documenti (placeholder). Penale per ritardo sull'importo lavori al netto IVA (cap. 13.3). Decurtazione automatica del canone PEE pari al mancato risparmio garantito; penale PC aggiuntiva; penali previa contestazione con termine di [10] giorni per controdeduzioni.",
     "citazioni": [
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "si applica una penale prevista dal Capitolato Tecnico al paragrafo 13.3 sull’importo totale dei lavori, al netto dell’IVA."},
-      {"doc": "3.4.penali.e.decurtazioni.pdf", "testo": "Non rientrano nel tetto del 10% dell'importo contrattuale."}
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Per ogni giorno di ritardo, riconducibile al Concessionario, rispetto al termine finale di consegna dell’Opera stabilito nel Cronoprogramma, si applica una penale prevista dal Capitolato Tecnico al paragrafo 13.3 sull’importo totale dei lavori, al netto dell’IVA."},
+      {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "La penale PEE comporta la decurtazione automatica del canone relativo al Servizio di Prestazione Energetica dovuto dall’ Ente Concedente nella stessa misura della percentuale del mancato risparmio energetico garantito."}
     ]
   },
   "anac_bollo": {
@@ -123,231 +123,243 @@
     "citazioni": []
   },
   "condizioni_partecipazione": {
-    "valore": "Operatori ex art. 193 iscritti alla CCIAA per attività coerenti e in possesso dei requisiti generali (artt. 94, 95, 98). Massimo 2 lotti. Possibilità di associarsi in gara successiva. Società di scopo con capitale minimo 3.000.000 €. PEF asseverato. Iscrizione albo professionale da documentare entro X giorni.",
+    "valore": "Iscrizione al Registro imprese per attività coerenti; assenza motivi di esclusione (artt. 94, 95, 98 D.lgs. 36/2023); assenza di pantouflage (art. 53 c.16-ter D.lgs. 165/2001); self cleaning se del caso; patto di integrità e codice di comportamento accettati. Max 2 lotti per operatore. Possibile associazione in gara se privi di requisiti.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Sono ammessi alla fase propositiva gli operatori economici di cui all’art. 193 del Codice, in possesso dei seguenti requisiti di ordine generale:"},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "capitale sociale interamente versato per un importo pari ad € _____________________ (non inferiore ad € 3.000.000,00)."}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "assenza dei motivi di esclusione di cui agli artt. 94, 95 e 98 del Codice;"},
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "insussistenza delle condizioni di cui all'art. 53, comma 16-ter, del D.lgs. 165/2001 (c.d. pantouflage)."}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Partecipazione solo tramite PAD (SUAFF) con registrazione. Richiesta accesso data-room con Allegato 4 entro 05/10/2026 ore 18:00. Conferma di partecipazione (Allegato 5). Busta amministrativa con istanza (Allegato 6), attestato di sopralluogo (Allegato 7) e DGUE; busta tecnica ed economica; set separato per ciascun lotto (max 2); proposte in lingua italiana.",
+    "valore": "Procedura via PAD (appalti.comune.roma.it), ID Gara #11737 SUAFF 002466/2026. Per ogni lotto (max 2) set separato con busta amministrativa (istanza Allegato 6, conferma Allegato 5, attestato sopralluogo Allegato 7, DGUE), tecnica (edifici tipo, max 30 pagine relazione) ed economica (PEF asseverato). Accreditamento data-room chiuso il 5 ottobre 2026.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "entro il 05 ottobre 2026, ore 18:00, la richiesta di accesso alla data-room tramite la PAD, allegando nella sezione “Chiarimenti” il modello precompilato (Allegato 4)"},
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "La BUSTA AMMINISTRATIVA dovrà contenere: l'istanza di partecipazione, redatta dal legale rappresentante dell'operatore economico"},
       {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Per ogni lotto al quale intende partecipare (massimo 2 lotti), l’operatore economico dovrà presentare separatamente l’intero set documentale."}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Concessione PPP (schema EPC) per progettazione e realizzazione di interventi di riqualificazione ed efficientamento energetico degli edifici scolastici di Roma Capitale, con gestione del servizio energia in logica full risk e fornitura vettori. Interventi minimi obbligatori per cluster A e B; interventi opzionali ammessi.",
+    "valore": "Progettazione e realizzazione di interventi di efficientamento energetico degli edifici scolastici di Roma Capitale, con gestione, esercizio, conduzione e manutenzione full risk e fornitura vettori energetici (concessione PPP ex art. 193 c.16 D.lgs. 36/2023, schema EPC). Cluster A, B e C con interventi minimi e opzionali.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "aventi ad oggetto la progettazione e la realizzazione di interventi di riqualificazione ed efficientamento energetico degli edifici scolastici di Roma Capitale e la gestione del servizio energia"},
-      {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "installazione di impianti di climatizzazione estiva, nonché introduzione di sistemi di telecontrollo,"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "per la progettazione e realizzazione degli interventi di efficientamento energetico degli edifici scolastici di proprietà e pertinenza di Roma Capitale"},
+      {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "dei servizi di gestione, esercizio, conduzione e manutenzione totale in logica full risk del patrimonio impiantistico nonché la fornitura dei vettori energetici"}
     ]
   },
   "quantita_principali": {
-    "valore": "Oltre 1.000 edifici scolastici, 5 lotti, cluster A, B e C. Lotto 1: 325 scuole; centrali termiche 246 nell'avviso e 215 nell'allegato tecnico. Consumi annui per lotto nell'allegato tecnico. Database edifici in dataroom.",
+    "valore": "Oltre 1.000 edifici scolastici in 5 lotti omogenei (Lotto 1: 325 scuole, 246 centrali; Lotto 2: 297/216; Lotto 3: 257/212; Lotto 4: 219/258; Lotto 5: 370/248). Consumi storici aggregati: energia elettrica 46.498.117 kWh/anno, gas 78.733.419 kWh/anno. Tabelle parzialmente illeggibili nel testo.",
     "citazioni": [
       {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Lotto 1 I, VII, VIII 325 246 32"},
-      {"doc": "allegato.1.tecnico.pdf", "testo": "TOTALE 46.498.117 78.733.419 1.352.677 162.461 809.412"}
+      {"doc": "allegato.1.tecnico.pdf", "testo": "Sono previsti 5 lotti omogenei; ogni lotto comprende al suo interno edifici appartenenti al Cluster A, al Cluster B e al Cluster C."}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Titoli, autorizzazioni e pareri a carico del concessionario (es. paesaggistica, Soprintendenza, VVF, ARPA); lavori avviabili solo dopo esito positivo. Conto Termico 3.0 (D.M. 7 agosto 2025) con concessionario soggetto responsabile e certificazione UNI/TS 11352. Approvazione progetto esecutivo dall'Ente entro (...) mesi.",
+    "valore": "Operazione subordinata a ulteriori adempimenti amministrativi, tecnici e autorizzativi non pienamente disponibili per l'Ente. Progettazione esecutiva a carico OE con pareri (Soprintendenza, VVF, sismica, ARPA). Conto Termico 3.0: OE autorizzato a richiedere incentivi, certificazione UNI 11352 obbligatoria. Ritardi autorizzativi imputabili al concessionario a suo carico.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "il concessionario rivestirà il ruolo di soggetto responsabile ed, anche in questa veste dovrà eseguire attività per le quali è richiesto obbligatoriamente il possesso della certificazione UNI:11352 e relativi aggiornamenti."},
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Sono a carico del Concessionario tutte le attività necessarie ai fini dell'ottenimento, nei tempi e nei modi previsti dalla normativa vigente, delle Autorizzazioni necessarie"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Gli operatori economici prendono atto che l’operazione potrà risultare subordinata al completamento di ulteriori adempimenti amministrativi, tecnici, programmatori e autorizzativi"},
+      {"doc": "allegato.1.tecnico.pdf", "testo": "acquisendo i necessari pareri e autorizzazioni [esempio a titolo non esaustivo: Paesaggistica - Soprintendenza - Vigili del Fuoco - Autorizzazione sismica – Arpa Lazio - ecc.]"}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Fabbricati messi a disposizione liberi da diritti di terzi alla presa in consegna. Ente evita modifiche al carico elettrico o termico. Gestione continuità didattica e rischi interferenziali. Amianto: benestare a procedere entro 10 giorni lavorativi. Edifici vincolati con tempi del Nulla Osta nel cronoprogramma.",
+    "valore": "Piano di gestione delle interferenze come criterio di valutazione: continuità didattica e minor durata dei lavori su edifici in uso. Cantieri, vie di accesso e illuminazione a carico concessionario. Edifici con vincoli paesaggistici; bonifica amianto e serbatoi con sospensione termini senza penali se interferenti.",
     "citazioni": [
-      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "mettere a disposizione del Concessionario, alla data di presa in consegna e per tutta la durata del Contratto, i fabbricati, gli impianti e le apparecchiature, liberi da diritti di terzi"},
-      {"doc": "allegato.1.tecnico.pdf", "testo": "entro 10 giorni lavorativi, il benestare a procedere"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "modalità adottate per garantire il minor impatto sulla continuità didattica e sui rischi interferenziali."},
+      {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "l'impianto, la manutenzione e l'illuminazione dei cantieri;"}
     ]
   },
   "committente": {
-    "valore": "Roma Capitale, Dipartimento Centrale Appalti e Direzione Lavori Pubblici (procedura gestita tramite SUAFF). Ente Concedente / Amministrazione. Supporto di Cassa Depositi e Prestiti indicato nella delibera.",
+    "valore": "Roma Capitale (Ente Concedente, nel seguito Amministrazione). Struttura indicata come Dipartimento Centrale Appalti – Direzione Lavori Pubblici; PEC protocollo.gabinettosindaco@pec.comune.roma.it. Supporto di Cassa Depositi e Prestiti per l'operazione.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Roma Capitale (nel seguito anche “Amministrazione”), a seguito della deliberazione dell’Assemblea Capitolina 119 del 09.07.2026"},
-      {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "Roma Capitale nell’ambito delle politiche di efficientamento del patrimonio pubblico, transizione energetica e miglioramento della qualità degli ambienti destinati all’istruzione"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Roma Capitale (nel seguito anche “Amministrazione”)"},
+      {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "Roma Capitale nell’ambito delle politiche di efficientamento del patrimonio pubblico"}
     ]
   },
   "foro_controversie": {
-    "valore": "Competenza esclusiva del TAR Lazio, sede di Roma, per la procedura. Nella bozza il foro del contratto è da indicare; prima sono previsti accordo bonario, transazione e Collegio Consultivo Tecnico con lodo contrattuale.",
+    "valore": "Per la procedura: TAR Roma (Tribunale Amministrativo Regionale di Roma). Nella bozza di contratto il foro è da specificare; prima rimedi alternativi (accordo bonario, transazione, Collegio Consultivo Tecnico).",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "è competente il Tribunale Amministrativo Regionale di Roma."},
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Per le controversie derivanti dalla presente procedura è competente il Tribunale Amministrativo Regionale di Roma."},
       {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Tutte le controversie derivanti dal contratto dovranno essere risolte in via preventiva con rimedi alternativi alla tutela giurisdizionale."}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Principali punti: nessun diritto di prelazione; proposte indivisibili, massimo 2 lotti per operatore; interventi minimi obbligatori per cluster A e B; motivazione obbligatoria per impedimenti tecnici; diagnosi e APE a carico dell'operatore (spesa max 2,5%); variazioni del perimetro; nessun compenso per la partecipazione; Patto di integrità e Codice di comportamento applicabili.",
+    "valore": "Partenariato PPP ad iniziativa pubblica, nessun compenso per partecipazione, Amministrazione può sospendere/revocare la procedura e non individuare promotore; Promotore individuabile anche con un solo operatore; nessun diritto di prelazione. Diagnosi energetiche e APE a carico promotore (costi rimborsabili entro 2,5% dell'investimento). Patto di integrità con penale 2% e 5%. CIG BC9F6F206E non trovato nei testi.",
     "citazioni": [
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "non è previsto il riconoscimento del diritto di prelazione in favore del promotore."},
-      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "La partecipazione al presente Avviso non dà diritto ad alcun compenso, indennizzo o rimborso per le attività svolte"}
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Ciascun operatore economico potrà presentare la propria proposta con riferimento a un massimo di n. 2 lotti."},
+      {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "La partecipazione al presente Avviso non dà diritto ad alcun compenso, indennizzo o rimborso per le attività svolte, gli studi eseguiti o la documentazione predisposta."}
     ]
   },
   "contraddizioni": [
     {
-      "titolo": "Contributo pubblico: 150 mln complessivi o per ciascun lotto",
-      "dettaglio": "Il testo dell'avviso indica 150 mln complessivi 'per ciascuno dei 5 lotti', mentre la tabella per lotto somma a 150 mln complessivi.",
+      "titolo": "Contributo pubblico: importo complessivo o per ciascun lotto",
+      "dettaglio": "Il testo dell'avviso dice 150 milioni complessivi, ma nello stesso passaggio li indica come disponibili per ciascuno dei 5 lotti. La tabella per lotto (32+31+31+25+31) somma a 150, quindi l'importo è verosimilmente complessivo. Da confermare sugli originali.",
       "citazioni": [
         {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "contributo a fondo perduto in conto investimenti pari a complessivi 150 milioni di euro (iva inclusa), che Roma Capitale mette a disposizione per ciascuno dei n. 5 Lotti"},
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Lotto 1 I, VII, VIII 325 246 32"}
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Lotto 4 IX, X 219 258 25"}
       ]
     },
     {
-      "titolo": "Lotto 1: numero di centrali termiche",
-      "dettaglio": "L'avviso riporta 246 centrali termiche per il Lotto 1; l'allegato tecnico riporta 215 centrali termiche nello stesso lotto. Il layout è irregolare.",
+      "titolo": "Contributo: IVA inclusa o al netto IVA",
+      "dettaglio": "L'avviso indica il contributo di 150 milioni IVA inclusa; l'allegato economico-finanziario chiede di riportare nel PEF la quota del contributo al netto dell'IVA di competenza.",
       "citazioni": [
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Lotto 1 I, VII, VIII 325 246 32"},
-        {"doc": "allegato.1.tecnico.pdf", "testo": "Tot:325 Tot:"}
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "contributo a fondo perduto in conto investimenti pari a complessivi 150 milioni di euro (iva inclusa), che Roma Capitale mette a disposizione per ciascuno dei n. 5 Lotti"},
+        {"doc": "allegato.2.economico.finanziario.pdf", "testo": "la quota parte del contributo pubblico afferente al lotto al netto dell’IVA di competenza"}
       ]
     },
     {
-      "titolo": "Perimetro: oltre 1.000 edifici o 908 edifici",
-      "dettaglio": "L'avviso indica un perimetro di oltre 1.000 edifici; la delibera indica un perimetro preliminare di 908 edifici.",
+      "titolo": "Riferimento normativo della procedura",
+      "dettaglio": "L'avviso richiama l'art. 193 comma 16 del Codice (PPP); la proroga richiama l'art. 36 e s.m.i.",
       "citazioni": [
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Il perimetro è costituito da oltre 1.000 edifici scolastici."},
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "ai sensi dell’art. 193 comma 16 del Codice"},
+        {"doc": "su20260015782.avviso.proroga.termini.scuole.verdi.signed.firmato.pdf", "testo": "ai sensi dell’art. 36 e s.m.i., per la “Progettazione e realizzazione"}
+      ]
+    },
+    {
+      "titolo": "Numero di edifici del perimetro",
+      "dettaglio": "Quadro generale: oltre 1.000 edifici scolastici. Perimetro preliminare di stima: 908 edifici, dichiarato ridotto.",
+      "citazioni": [
+        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "oltre 1.000 edifici scolastici"},
         {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Le stime sono state effettuate su un perimetro preliminare ridotto di scuole (908 edifici) con consumi riferiti all'annualità 2024."}
       ]
     },
     {
-      "titolo": "Durata della concessione: 30 anni o 24 anni",
-      "dettaglio": "L'avviso fissa un massimo di 30 anni dalla sottoscrizione; la delibera indica interventi nell'arco di 24 anni nello scenario PPP. Durata da verificare sulla bozza.",
+      "titolo": "Durata del programma di interventi",
+      "dettaglio": "La delibera ipotizza interventi nell'arco di 24 anni; la bozza di convenzione impone l'ultimazione degli interventi entro 8 anni dalla stipula (salvo minor termine offerto).",
       "citazioni": [
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "è stabilita in un massimo di 30 anni2 a decorrere dalla data di sottoscrizione del contratto di concessione."},
-        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "effettuati nell'arco di 24 anni"}
+        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "effettuati nell'arco di 24 anni."},
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "andranno comunque ultimati entro e non oltre il termine massimo di 8 (otto) anni, decorrente dalla stipula del contratto, salvo il diverso, minor termine, offerto in gara"}
       ]
     },
     {
-      "titolo": "Riferimento normativo della procedura PPP",
-      "dettaglio": "La delibera cita l'art. 36 nel titolo e l'art. 193 nel testo; la proroga cita l'art. 36; la bozza richiama gli artt. 174 c.3 e 185.",
+      "titolo": "Utile di impresa nel risarcimento per sospensione",
+      "dettaglio": "Nell'art. 17 della bozza l'utile è al 10% fisso; nell'art. 28 è indicato come misura massima del 10%.",
       "citazioni": [
-        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "procedure di partenariato pubblico-privato di cui all’art. 36 del 2023"},
-        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "ex art. 193, comma 16, D.lgs. 36/2023"},
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "ai sensi degli articoli 174, comma 3, e 185 del D.Lgs. n. 36 del 2023"}
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "sottraendo all’importo contrattuale l’utile di impresa nella misura del 10 per cento"},
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "sottraendo all’importo contrattuale l’utile di impresa nella misura massima del 10 per cento"}
       ]
     },
     {
-      "titolo": "Natura del Conto Termico e del BEMS: contributo o finanziamento BEI",
-      "dettaglio": "L'avviso prevede un contributo pubblico a fondo perduto di 150 mln; la delibera indica il contributo pubblico 'legato' al finanziamento BEI di circa 150 €/mln, che avrebbe natura di finanziamento.",
+      "titolo": "Contatori MID sul POD",
+      "dettaglio": "L'Allegato 1 prescrive un contatore bidirezionale MID sul POD di ogni edificio; in altro punto dello stesso allegato si esclude la strumentazione aggiuntiva sul POD in assenza di nuovi impianti.",
       "citazioni": [
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "contributo a fondo perduto in conto investimenti pari a complessivi 150 milioni di euro (iva inclusa)"},
-        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Gli interventi potranno contare sugli incentivi del Conto Termico (≈300 €/mln), su capitali privati (≈150 €/mln) e sul contributo pubblico anche legato al finanziamento BEI (≈150 €/mln2)"}
-      ]
-    },
-    {
-      "titolo": "Contingente Conto Termico PA: 400 o 450 M€",
-      "dettaglio": "La tabella della delibera riporta 400 M€ per PPP 18 mesi; il testo indica un contingente PA innalzato a 450 M€ per il 2026.",
-      "citazioni": [
-        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "400 M€ PPP 18 mesi"},
-        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Per l'anno 2026 il contingente destinato alla Pubblica Amministrazione è innalzato a 450 M€"}
-      ]
-    },
-    {
-      "titolo": "Baseline del risparmio: energia primaria o energia finale",
-      "dettaglio": "Il capitolato indica il risparmio minimo garantito riferito all'energia primaria totale; la bozza di convenzione lo riferisce a kWh annui.",
-      "citazioni": [
-        {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "minimo garantito pari a (x)% del consumo iniziale espresso in kWh riferito all’energia primaria totale"},
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il Servizio è finalizzato al conseguimento di un risparmio energetico minimo garantito pari a (X) % del consumo iniziale espresso in kWh annui"}
-      ]
-    },
-    {
-      "titolo": "Ammissibilità dei combustibili",
-      "dettaglio": "Il capitolato vieta i combustibili fossili solidi o liquidi (eccetto GPL dove non ci sono gasdotti), ma la formula prevede tipologie G (liquido) e M (anche solido).",
-      "citazioni": [
-        {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "non possono essere usati combustibili fossili solidi o liquidi, fatta eccezione per il GPL nei luoghi non raggiunti dai gasdotti"},
-        {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "“G” (combustibile liquido), “M” (metano, GPL o altro combustibile gassoso o solido)"}
-      ]
-    },
-    {
-      "titolo": "Troncamento del prezzo unitario dei vettori energetici",
-      "dettaglio": "In alcuni punti il prezzo è troncato alla quinta cifra decimale, in altri alla quarta.",
-      "citazioni": [
-        {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "troncati alla quinta cifra decimale"},
-        {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "troncato alla quarta cifra decimale"}
-      ]
-    },
-    {
-      "titolo": "Percentuali di utile e spese generali nel risarcimento per sospensione",
-      "dettaglio": "L'art. 17 fissa utile 10% e spese generali 15%; l'art. 28 li indica come massimi.",
-      "citazioni": [
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "l’utile di impresa nella misura del 10 per cento e le spese generali nella misura del 15 per cento"},
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "l’utile di impresa nella misura massima del 10 per cento e le spese generali nella misura massima del 15 per cento"}
-      ]
-    },
-    {
-      "titolo": "Fattori di conversione primaria: D.M. 28/10/2025 o Tabella 1",
-      "dettaglio": "Il documento richiama fattori di conversione del D.M. 28/10/2025 e della Tabella 1 del D.M. 26/06/2015 come aggiornato; occorre verificare quale si applichi.",
-      "citazioni": [
-        {"doc": "allegato.1.tecnico.pdf", "testo": "applicando ai soli vettori energetici acquistati dall'esterno del sistema edificio-impianto i fattori di"},
-        {"doc": "allegato.1.tecnico.pdf", "testo": "applicando i fattori di conversione di cui alla Tabella 1 del D.M."}
+        {"doc": "allegato.1.tecnico.pdf", "testo": "Contatore bidirezionale MID MI-003 (Classe B, ±1%) sul POD dell'edificio, per la misura separata di energia prelevata dalla rete ed energia immessa in rete."},
+        {"doc": "allegato.1.tecnico.pdf", "testo": "Non sono richiesti contatori MID aggiuntivi sul POD né altra strumentazione dedicata in assenza di nuovi impianti installati."}
       ]
     },
     {
       "titolo": "Responsabile del procedimento",
-      "dettaglio": "Nella determina 329/2026 il RUP è la dr.ssa Patrizia Assuntore; nella determina di proroga è indicato Amato Francesco Sgaramella.",
+      "dettaglio": "La determina di proroga indica AMATO FRANCESCO SGARAMELLA come responsabile del procedimento; la determina esecutiva indica la dr.ssa Patrizia Assuntore.",
       "citazioni": [
-        {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "il Responsabile del Procedimento, con particolare riferimento alla redazione e pubblicazione dell’Avviso e dei relativi allegati, è la dr.ssa Patrizia Assuntore"},
-        {"doc": "su20260015781.determina.105019.04.12.2026.ab0100020101.firm.pdf", "testo": "Responsabile del procedimento: AMATO FRANCESCO SGARAMELLA"}
+        {"doc": "su20260015781.determina.105019.04.12.2026.ab0100020101.firm.pdf", "testo": "Responsabile del procedimento: AMATO FRANCESCO SGARAMELLA"},
+        {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "il Responsabile del Procedimento, con particolare riferimento alla redazione e pubblicazione dell’Avviso e dei relativi allegati, è la dr.ssa Patrizia Assuntore"}
+      ]
+    },
+    {
+      "titolo": "Patto di divieto di pantouflage: norma richiamata",
+      "dettaglio": "L'avviso richiama l'art. 53 comma 16-ter del D.lgs. 165/2001; l'istanza modello richiama l'art. 165/2001.",
+      "citazioni": [
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "insussistenza delle condizioni di cui all'art. 53, comma 16-ter, del D.lgs. 165/2001 (c.d. pantouflage)."},
+        {"doc": "allegato.6.modello.istanza.di.partecipazione.scuole.verdi.fase.2.docx", "testo": "DICHIARA di non incorrere nelle condizioni di cui all'art. 165/2001 (c.d. pantouflage);"}
+      ]
+    },
+    {
+      "titolo": "Foro competente",
+      "dettaglio": "L'avviso indica il TAR Roma per le controversie della procedura; la bozza di convenzione lascia in bianco il foro competente per le controversie contrattuali.",
+      "citazioni": [
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Per le controversie derivanti dalla presente procedura è competente il Tribunale Amministrativo Regionale di Roma."},
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "In tale ipotesi, le Parti di comune accordo indicano il Foro di (…) (specificare) come avente competenza territoriale esclusiva e inderogabile."}
+      ]
+    },
+    {
+      "titolo": "Periodo di grazia: unità di misura e ambito",
+      "dettaglio": "Nel capitolato il periodo di grazia è espresso in mesi (cap. 12); nella parte 13.2 è espresso in giorni/mesi e riguarda solo la penale.",
+      "citazioni": [
+        {"doc": "3.4.penali.e.decurtazioni.pdf", "testo": "dopo una taratura/verifica nei primi (…) (specificare) mesi di contratto, periodo"},
+        {"doc": "3.2.elementi.per.capitolato.pdf", "testo": "dopo una taratura/verifica nei primi (x) giorni/mesi di contratto, periodo durante il"}
       ]
     }
   ],
   "da_chiarire": [
     {
-      "punto": "Importo del contratto, contributo per investimento e valore dell'investimento non quantificati nella bozza; lavori a base d'asta non indicati. Chiedere il valore definitivo prima dell'offerta.",
+      "titolo": "Identificativo di gara: CIG non trovato",
+      "dettaglio": "Il CIG indicato BC9F6F206E non compare nei testi letti; l'identificativo presente nelle proroghe e nelle determine è ID Gara #11737 - SUAFF 002466/2026. Verificare la corrispondenza sulla PAD.",
       "citazioni": [
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il valore del Contratto è complessivamente pari a Euro (…), oltre IVA."},
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il valore dell'investimento è pari a Euro (…), oltre IVA."}
+        {"doc": "su20260015782.avviso.proroga.termini.scuole.verdi.signed.firmato.pdf", "testo": "ID Gara #11737 - SUAFF 002466/2026,"},
+        {"doc": "su20260015781.determina.105019.04.12.2026.ab0100020101.firm.pdf", "testo": "ID Gara #11737 - SUAFF 002466/2026."}
       ]
     },
     {
-      "titolo": "Riferimento al divieto di pantouflage",
-      "punto": "L'avviso richiama l'assenza dei motivi di esclusione e il pantouflage nel modello di istanza fa riferimento all'art. 165/2001, mentre la norma citata nell'avviso è l'art. 53 c.16-ter D.lgs. 165/2001. Verificare il riferimento corretto.",
+      "titolo": "Determina esecutiva con termine superato",
+      "dettaglio": "La determina esecutiva (n. 329/2026) fissa ancora il 31 dicembre 2026 per le manifestazioni di interesse; il termine è stato rettificato dalla proroga del 04/12/2026 al 18 gennaio 2027 ore 18:00. Verificare che la PAD riporti la data aggiornata.",
       "citazioni": [
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "assenza dei motivi di esclusione di cui agli artt. 94, 95 e 98 del Codice;"},
-        {"doc": "allegat.6.modello.istanza.di.partecipazione.scuole.verdi.fase.2.docx", "testo": "DICHIARA di non incorrere nelle condizioni di cui all'art. 165/2001 (c.d. pantouflage);"}
+        {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "di fissare al 31 dicembre 2026 i termini per la ricezione delle manifestazioni di interesse"},
+        {"doc": "su20260015782.avviso.proroga.termini.scuole.verdi.signed.firmato.pdf", "testo": "il termine per la presentazione delle proposte è prorogato al 18 gennaio 2027 ore 18:00."}
       ]
     },
     {
-      "punto": "Durata complessiva del contratto non compilata nella bozza, con termini di realizzazione e di servizio da definire.",
+      "titolo": "Sopralluoghi già scaduti e accreditamento chiuso",
+      "dettaglio": "Le richieste di sopralluogo obbligatorio erano entro il 9 ottobre 2026 e quelle aggiuntive entro l'11 ottobre 2026; l'accesso alla data-room era entro il 5 ottobre 2026 ore 18:00 e la fase è già chiusa. Verificare se è ancora possibile accedere o integrare la documentazione.",
       "citazioni": [
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il Contratto ha la durata complessiva di (…) anni"}
+        {"doc": "su20260012844.avviso.richieste.sopralluoghi.signed.firmato.pdf", "testo": "le richieste relative ai sopralluoghi obbligatori programmati potranno essere effettuate entro e non oltre le ore 23:59 di venerdì 9 ottobre 2026"},
+        {"doc": "su20260015781.determina.105019.04.12.2026.ab0100020101.firm.pdf", "testo": "con scadenza alle ore 18:00 del 5 ottobre 2026"}
       ]
     },
     {
-      "punto": "Foro competente del contratto da indicare nella bozza, mentre per la procedura di gara è indicato il TAR Roma. Verificare la clausola finale.",
+      "titolo": "Sopralluogo: obbligatorio o eventuale",
+      "dettaglio": "L'avviso rende il sopralluogo obbligatorio per ogni operatore; le Norme Tecniche della piattaforma lo descrivono come eventuale, se configurato dalla Stazione Appaltante. Confermare la configurazione in PAD.",
       "citazioni": [
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "le Parti di comune accordo indicano il Foro di (…) (specificare) come avente competenza territoriale esclusiva e inderogabile."},
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "è competente il Tribunale Amministrativo Regionale di Roma."}
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Ai fini della presentazione della proposta gli operatori economici dovranno obbligatoriamente effettuare i sopralluoghi presso alcuni degli edifici scolastici individuati dall’Amministrazione per tipologia all’interno di ciascun lotto."},
+        {"doc": "norme.tecniche.pdf", "testo": "Richieste di sopralluogo (eventuale – se configurato dalla Stazione Appaltante): consente di inoltrare una richiesta di sopralluogo, se previsto."}
       ]
     },
     {
-      "punto": "Termini per la contestazione: 10 giorni lavorativi per le penali e 30 giorni per il codice di comportamento. Ambiti diversi, da confermare.",
+      "titolo": "Numero massimo di lotti non compilato nella delibera",
+      "dettaglio": "In un passaggio della delibera il numero massimo di lotti è riportato come n. 2; in un altro il valore è mancante. Il limite di 2 lotti risulta comunque dall'avviso e dall'istanza.",
       "citazioni": [
-        {"doc": "3.4.penali.e.decurtazioni.pdf", "testo": "[10] giorni lavorativi per la presentazione delle controdeduzioni"},
-        {"doc": "codice.comportamento.pdf", "testo": "assegnando un termine di 30 giorni per presentare le giustificazioni."}
+        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Ciascun operatore economico potrà presentare la propria proposta con riferimento a un massimo di n."},
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Ciascun operatore economico potrà presentare la propria proposta con riferimento a un massimo di n. 2 lotti."}
       ]
     },
     {
-      "punto": "Penali con importi [X] non compilati e revisione prezzi vettori con periodo (x) non definito.",
+      "titolo": "Lotto 5: somma dei cluster non coincide con il totale",
+      "dettaglio": "Nel testo estratto la somma dei cluster del Lotto 5 (171+53+79=303) non coincide con il totale di 370 scuole indicato nell'avviso. Verificare sul file originale.",
       "citazioni": [
-        {"doc": "allegato.1.tecnico.pdf", "testo": "Ritardo nella consegna del PFTE rispetto al termine contrattuale"},
-        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "La revisione dei prezzi relativa alla variazione dei prezzi dei vettori energetici non è ammessa per (x) (specificare) anni"}
+        {"doc": "allegato.1.tecnico.pdf", "testo": "Lotto 5 Municipi XI, XII, XIII, XIV, XV"},
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Lotto 5 XI, XII, XIII, XIV, XV 370 248 31"}
       ]
     },
     {
-      "punto": "Dati energetici forniti dall'Ente possono essere incompleti, parziali o non aggiornati: l'offerente deve verificarli con sopralluoghi e dataroom prima di quantificare l'offerta.",
+      "titolo": "Lotto 4: centrali termiche superiori alle scuole",
+      "dettaglio": "Per il Lotto 4 la tabella riporta 219 scuole e 258 centrali termiche: valore da verificare sull'originale.",
       "citazioni": [
-        {"doc": "allegato.1.tecnico.pdf", "testo": "I dati forniti dall'Ente Concedente possono essere incompleti, parziali o non aggiornati"},
-        {"doc": "allegato.1.tecnico.pdf", "testo": "Tot:325 Tot:"}
+        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Lotto 4 IX, X 219 258 25"}
       ]
     },
     {
-      "punto": "Criteri qualitativi senza punteggi né formula prezzo nell'avviso; i punteggi non sono ricavabili dai documenti letti. Chiedere chiarimenti in PAD entro 04/12/2026.",
+      "titolo": "Stazione appaltante: struttura competente",
+      "dettaglio": "Le fonti indicano strutture diverse (Dipartimento Centrale Appalti – Direzione Lavori Pubblici nella determina; Dipartimento Infrastrutture e Lavori Pubblici con CDP nella delibera). Verificare chi firma e a chi indirizzare i chiarimenti.",
       "citazioni": [
-        {"doc": "avviso.pubblico.scuole.verdi.signed.signed.firmato.pdf", "testo": "Criteri di apprezzamento della pubblica utilità:"}
+        {"doc": "esecutiva.determina.su.329.2026.pdf", "testo": "Roma Capitale nell’ambito delle politiche di efficientamento del patrimonio pubblico"},
+        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "Roma Capitale, in coerenza con gli indirizzi dell’Unione Europea in materia di transizione ecologica"}
+      ]
+    },
+    {
+      "titolo": "Campi di canone, investimento e cauzioni non compilati nella bozza",
+      "dettaglio": "Nella bozza di convenzione valore del contratto, valore dell'investimento, canone annuo, durata, percentuale di risparmio minimo garantito (X)% e polizze sono in bianco. Il valore economico dell'offerta non è ricavabile dai documenti.",
+      "citazioni": [
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il valore del Contratto è complessivamente pari a Euro (…), oltre IVA. Il valore dell'investimento è pari a Euro (…), oltre IVA."},
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "L’importo contrattuale del Canone per il Servizio di Prestazione Energetica è di complessivi €/anno (…) (specificare), al netto dell’IVA"}
+      ]
+    },
+    {
+      "titolo": "Testo della delibera troncato",
+      "dettaglio": "L'allegato 'Scuole Verdi' della delibera risulta troncato nella parte ricevuta: la descrizione del progetto è incompleta.",
+      "citazioni": [
+        {"doc": "deliberazione.assemblea.capitolina.n..119.2026.pdf", "testo": "(i) sul piano normativo, gli obiettivi europei di decarbonizzazione"}
+      ]
+    },
+    {
+      "titolo": "Manodopera: CCNL e slot documentale",
+      "dettaglio": "Il CCNL di riferimento è indicato nel bando ma non è riportato nei documenti letti; occorre verificare nel disciplinare il CCNL applicabile per la dichiarazione di costo della manodopera.",
+      "citazioni": [
+        {"doc": "allegat.3.bozza.di.convenzione.pdf", "testo": "Il Concessionario si obbliga ad applicare integralmente per il personale con rapporto di lavoro subordinato tutte le norme previste dal CCNL (…) (individuato nel bando)."}
       ]
     }
   ]
 }
-```
