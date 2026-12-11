@@ -242,36 +242,6 @@
   "non_letti": []
  },
  {
-  "cig": "BDF018FCEF",
-  "url": "http://eprocurement.gruppofs.it",
-  "piattaforma": "eprocurement.gruppofs.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "lotto_di": "BDF018EC1C",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "non_letti": []
- },
- {
-  "cig": "BDF0190DC2",
-  "url": "http://eprocurement.gruppofs.it",
-  "piattaforma": "eprocurement.gruppofs.it",
-  "esito": "bloccata (HTTP 500)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "lotto_di": "BDF018EC1C",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "non_letti": []
- },
- {
   "cig": "BDFA9C5CD2",
   "url": "https://provinciadilatina.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G01368",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -290,13 +260,43 @@
   "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=125902",
   "piattaforma": "piattaforma.asmecomm.it",
   "scadenza_portale": "2026-12-21T09:00:00+01:00",
+  "stato_portale": null,
   "esito": "ok",
-  "metodo": "diretto",
+  "metodo": "server-IT/diretto",
   "file": 14,
   "elencati": 14,
   "scaricati": 13,
   "mancanti": 1,
+  "non_letti": []
+ },
+ {
+  "cig": "BDF018FCEF",
+  "url": "http://eprocurement.gruppofs.it",
+  "piattaforma": "eprocurement.gruppofs.it",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "scadenza_portale": null,
+  "stato_portale": null,
   "non_letti": [],
-  "stato_portale": null
+  "lotto_di": "BDF018EC1C"
+ },
+ {
+  "cig": "BDF0190DC2",
+  "url": "http://eprocurement.gruppofs.it",
+  "piattaforma": "eprocurement.gruppofs.it",
+  "esito": "bloccata (HTTP 500)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "non_letti": [],
+  "lotto_di": "BDF018EC1C"
  }
 ]
