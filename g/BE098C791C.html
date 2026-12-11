@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune di Frosinone · Frosinone · Lazio</div>
 <h1>Efficientamento energetico della Scuola secondaria di primo grado “Campo Coni”, Via Grappelli 3 · Comune di Frosinone (gara SUA Provincia di Frosinone)</h1>
 <div class="imp">904.750 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 9 · OS 28 · OG 1</span><span class="pill">Scadenza 15/12/2026 10:00 · tra 5 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 9 · OS 28 · OG 1</span><span class="pill">Scadenza 15/12/2026 10:00 · tra 4 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Si lavora sulla scuola “Campo Coni”, edificio degli anni &#x27;60 con tre piani fuori terra, in esercizio. Le opere sono: cappotto esterno in EPS da 10 cm su circa 2.472 m²; coibentazione del lastrico con XPS, massetto delle pendenze e doppia guaina su circa 1.110 m²; impermeabilizzazione di torrini e lastrico sopra la palestra (385 m²); sostituzione di infissi in PVC e avvolgibili per 337,50 m²; 199 plafoniere LED; pompa di calore per la palestra (52 kW); fotovoltaico da circa 19,7 kWp con accumulo da 10 kWh netti; domotica. L&#x27;accesso è su strada stretta, con moviere obbligatorio. Durata: 201 giorni naturali e consecutivi dal verbale di consegna.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Chiarimenti (4 giorni prima della scadenza)</th><td>11/12/2026 ore 10:00 <span style="color:#c2410c">· tra 1 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>15/12/2026 ore 10:00 <span style="color:#c2410c">· tra 5 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Chiarimenti (4 giorni prima della scadenza)</th><td>11/12/2026 ore 10:00 <span style="color:#c2410c">· oggi</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>15/12/2026 ore 10:00 <span style="color:#c2410c">· tra 4 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261211T100000"}, {"t": "Scadenza offerta", "d": "20261215T100000"}],T="GARA SUA 122/2026: Procedura aperta per L\u2019 affidamento dei lavori relativi all\u2019i \u00b7 CIG BE098C791C",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE098C791C.ics";a.click();}

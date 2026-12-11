@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Citta&#x27; Metropolitana di Messina · Barcellona Pozzo Di Gotto · Sicilia</div>
 <h1>Procedura aperta, ai sensi degli att. 17 e 71 del Dlgs n. 36/2023, per l&#x27;affidamento dell&#x27;appalto denominato Lavori urgenti per il rifacimento dell&#x27;impermeabilizzazione del terrazzo di copertura per l&#x27;eliminazione delle infiltrazioni ed il ripristino del parapetto ammalorato da eseguire in una porzione dell&#x27;Istituto E. Ferrari di Barcellona P.G. (ME) Codice Intervento 976.201</h1>
 <div class="imp">425.394 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 23/12/2026 09:00 · tra 13 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 23/12/2026 09:00 · tra 12 giorni</span>
 <p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ Documenti in verifica: il disciplinare elenca il progetto esecutivo tra i documenti di gara, ma sul portale non è pubblicato. Il riassunto compare solo quando abbiamo letto anche il progetto.</p>
 
 
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>23/12/2026 ore 09:00 <span style="color:#86868b">· tra 13 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>23/12/2026 ore 09:00 <span style="color:#86868b">· tra 12 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261223T090000"}],T="Procedura aperta, ai sensi degli att. 17 e 71 del Dlgs n. 36/2023, per l'affidam \u00b7 CIG BE2BC83A50",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE2BC83A50.ics";a.click();}

@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Istituto Nazionale di Astrofisica · Roma · Lazio</div>
 <h1>Realizzazione di una cleanroom ISO 7 nell&#x27;edificio F, Area di Ricerca Roma 2 (Tor Vergata) · INAF – Istituto di Astrofisica e Planetologia Spaziali</h1>
 <div class="imp">229.344 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 30 · OG 1 · OS 28</span><span class="pill">Scadenza 12/01/2027 13:00 · tra 33 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 30 · OG 1 · OS 28</span><span class="pill">Scadenza 12/01/2027 13:00 · tra 32 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Si costruisce una camera bianca ISO 7 dentro un edificio esistente, in via del Fosso del Cavaliere 100 a Roma. L&#x27;area è di circa 37 mq in tre ambienti: ingresso, locale tecnico ISO 8 e camera bianca. Si montano pareti tecniche autoportanti, porte, controsoffitto a 3500 mm e pavimento in PVC conduttivo. In copertura vanno un&#x27;UTA da 4.700 mc/h e un refrigeratore a pompa di calore da 30 kW. Le condotte con 9 filtri H14 passano dal lucernario, da modificare. Seguono quadri, illuminazione, cavi e supervisione. Si lavora in un laboratorio operativo. Durata 155 giorni naturali e consecutivi dal verbale di consegna.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Sopralluogo obbligatorio entro</th><td>16/12/2026 <span style="color:#86868b">· tra 6 giorni</span></td></tr><tr><th>Ultimo giorno per i chiarimenti</th><td>18/12/2026 ore 15:00 <span style="color:#86868b">· tra 8 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>12/01/2027 ore 13:00 <span style="color:#86868b">· tra 33 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Sopralluogo obbligatorio entro</th><td>16/12/2026 <span style="color:#c2410c">· tra 5 giorni</span></td></tr><tr><th>Ultimo giorno per i chiarimenti</th><td>18/12/2026 ore 15:00 <span style="color:#86868b">· tra 7 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>12/01/2027 ore 13:00 <span style="color:#86868b">· tra 32 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Sopralluogo obbligatorio", "d": "20261216T000000"}, {"t": "Ultimo giorno chiarimenti", "d": "20261218T150000"}, {"t": "Scadenza offerta", "d": "20270112T130000"}],T="Procedura aperta, ai sensi dellart. 71 del d.lgs. 36/2023, per lo affidamento de \u00b7 CIG BE1B36B72C",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE1B36B72C.ics";a.click();}
