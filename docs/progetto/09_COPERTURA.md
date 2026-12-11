@@ -1,53 +1,53 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 11/12/2026 00:29 · 27 giorni · 735 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 11/12/2026 06:50 · 27 giorni · 735 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 486 su 735 (66%)**
-- Sulle gare con documenti pubblici (escluse 41 a inviti): **70%**
+- **Lette con i documenti: 490 su 735 (67%)**
+- Sulle gare con documenti pubblici (escluse 41 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 486 |
-| nessun file trovato | 110 |
-| bloccata | 62 |
+| ok | 490 |
+| nessun file trovato | 113 |
+| bloccata | 60 |
 | documenti riservati agli invitati | 41 |
-| sito non raggiungibile ora | 21 |
+| sito non raggiungibile ora | 19 |
 | troppo lenta | 6 |
-| progetto su cloud da scaricare dall'Italia | 4 |
 | link senza file | 3 |
 | file senza testo | 1 |
 | sito con certificato non valido | 1 |
+| progetto su cloud da scaricare dall'Italia | 1 |
 
 ## Perché mancano
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 72 |
+| da sistemare (lettore o sito) | 70 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 56 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 48 |
 | gara a inviti (documenti solo agli invitati) | 41 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 22 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 20 |
 | gara già chiusa: l'ente ha tolto i documenti | 10 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 52 | 52 | nessun file trovato 25, bloccata 14, sito non raggiungibile ora 8, documenti riservati agli invitati 4, link senza file 1 |
+| Traspare | 52 | 52 | nessun file trovato 27, bloccata 14, sito non raggiungibile ora 6, documenti riservati agli invitati 4, link senza file 1 |
 | TuttoGare | 53 | 31 | documenti riservati agli invitati 27, nessun file trovato 4 |
 | Maggioli PortaleAppalti | 130 | 20 | sito non raggiungibile ora 10, nessun file trovato 7, file senza testo 1, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
 | acquisti.stradeanas.it | 0 | 20 | bloccata 18, nessun file trovato 2 |
 | www.acquistinretepa.it | 2 | 20 | nessun file trovato 15, troppo lenta 5 |
 | www.sintel.regione.lombardia.it | 9 | 8 | nessun file trovato 8 |
-| intercenter.regione.emilia-romagna.it | 27 | 7 | nessun file trovato 6, progetto su cloud da scaricare dall'Italia 1 |
+| intercenter.regione.emilia-romagna.it | 28 | 6 | nessun file trovato 6 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 5 | documenti riservati agli invitati 5 |
 | piattaforma.asmecomm.it | 26 | 5 | documenti riservati agli invitati 5 |
 | app.albofornitori.it | 0 | 5 | nessun file trovato 5 |
-| start.toscana.it | 25 | 4 | bloccata 4 |
 | www.fvgstrade.it | 0 | 4 | nessun file trovato 4 |
 | eprocurement.gruppofs.it | 0 | 4 | bloccata 4 |
+| start.toscana.it | 26 | 3 | bloccata 3 |
 | www.comune.verona.it | 0 | 3 | nessun file trovato 2, bloccata 1 |
 | eappalti.regione.fvg.it | 0 | 3 | bloccata 2, nessun file trovato 1 |
 | www.ariaspa.it | 3 | 3 | nessun file trovato 3 |
@@ -56,7 +56,6 @@ Ultimo aggiornamento: 11/12/2026 00:29 · 27 giorni · 735 gare di lavori (bandi
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | publicasaspa.acquistitelematici.it | 0 | 3 | bloccata 3 |
 | sardegnacat.regione.sardegna.it | 43 | 2 | bloccata 1, nessun file trovato 1 |
-| sua.provincia.crotone.it | 4 | 2 | progetto su cloud da scaricare dall'Italia 2 |
 | www.muzza.it | 0 | 2 | link senza file 2 |
 | autobrennero.acquistitelematici.it | 1 | 2 | bloccata 2 |
 | www.portalegare.societagiubileo2025.it | 0 | 2 | bloccata 2 |
@@ -65,6 +64,7 @@ Ultimo aggiornamento: 11/12/2026 00:29 · 27 giorni · 735 gare di lavori (bandi
 | pgt.regione.campania.it | 0 | 1 | nessun file trovato 1 |
 | supplier.snam.it | 1 | 1 | bloccata 1 |
 | website.pa-online.it | 0 | 1 | nessun file trovato 1 |
+| www.comune.lonato.bs.it | 0 | 1 | nessun file trovato 1 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -74,16 +74,12 @@ Ultimo aggiornamento: 11/12/2026 00:29 · 27 giorni · 735 gare di lavori (bandi
 | 2026/12/10 | BE313D26F2 | www.acquistinretepa.it | troppo lenta | https://www.acquistinretepa.it/bandi/negoziata/adi/43b755d6c087ad95 |
 | 2026/12/10 | BE311699C7 | www.comune.verona.it | bloccata (HTTP 410) | https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e- |
 | 2026/12/10 | BE30F2AF44 | sabap-rc.acquistitelematici.it | nessun file trovato | https://sabap-rc.acquistitelematici.it/tender-esiti/dettaglio/41 |
-| 2026/12/10 | BE30D58EB6 | start.toscana.it | bloccata (START non raggiungibile: URLError) | https://start.toscana.it/tendering/tenders/051320-2026/view/detail/1 |
 | 2026/12/10 | BE30BAABDE | www.acquistinretepa.it | troppo lenta | https://www.acquistinretepa.it/bandi/negoziata/adi/0fd5362154944174 |
-| 2026/12/10 | BE30AAB970 | sua.provincia.crotone.it | progetto su cloud da scaricare dall'Italia | https://sua.provincia.crotone.it/gare/dettaglio.php?codice=1083 |
-| 2026/12/10 | BE30431139 | sua.provincia.crotone.it | progetto su cloud da scaricare dall'Italia | https://sua.provincia.crotone.it/gare/dettaglio.php?codice=1082 |
 | 2026/12/10 | BE2F9D0099 | www.acquistinretepa.it | troppo lenta | https://www.acquistinretepa.it/bandi/negoziata/adi/087f3cb9940f6164 |
-| 2026/12/10 | BE2F18CE67 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_64687145-07f8-498d-1 |
+| 2026/12/10 | BE2F18CE67 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_64687145-07f8-498d-1 |
 | 2026/12/10 | BE2EE04469 | start.toscana.it | bloccata (START non raggiungibile: URLError) | https://start.toscana.it/tendering/tenders/051331-2026/view/detail/1 |
 | 2026/12/10 | BE2E7A95C4 | Traspare | nessun file trovato | https://trasparenza.comune.sangimignano.si.it/L190/?idSezione=250840&amp;ricerca=1322-2026 |
-| 2026/12/10 | BE2E66E1D3 | intercenter.regione.emilia-romagna.it | progetto su cloud da scaricare dall'Italia | https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@18866136 |
-| 2026/12/10 | BE2E3A33C9 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_a6341f41-bcf5-4f3b-8 |
+| 2026/12/10 | BE2E3A33C9 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_a6341f41-bcf5-4f3b-8 |
 | 2026/12/10 | BE2DB61342 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
 | 2026/12/10 | BE2C516DAE | Traspare | bloccata (HTTP 403) | https://suamontidauni.traspare.com/announcements/6878 |
 | 2026/12/10 | BE29AB8749 | pettorano.acquistitelematici.it | nessun file trovato | https://pettorano.acquistitelematici.it/admin123/tender_wizard/315/edit |
@@ -150,3 +146,7 @@ Ultimo aggiornamento: 11/12/2026 00:29 · 27 giorni · 735 gare di lavori (bandi
 | 2026/12/01 | BE0D446223 | Traspare | nessun file trovato | https://voghera.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_ |
 | 2026/12/01 | BE0C85683D | www.comune.monte-marenzo.lc.it | nessun file trovato | https://www.comune.monte-marenzo.lc.it |
 | 2026/12/01 | BE0BE91859 | appalti.regionesiciliana.lavoripubblici.sicilia.it | documenti riservati agli invitati | https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8265 |
+| 2026/12/01 | BE0AB1A83F | TuttoGare | documenti riservati agli invitati | https://cucsimericrichi.tuttogare.it/gare/dettaglio.php?codice=391 |
+| 2026/12/01 | BE0A9B40D3 | Traspare | documenti riservati agli invitati | https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/63927 |
+| 2026/12/01 | BE0A95D905 | Traspare | documenti riservati agli invitati | https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/63920 |
+| 2026/12/01 | BE0A52A1E9 | pgt.acerpiacenza.it:442 | nessun file trovato | https://pgt.acerpiacenza.it:442/portalegare/ |
