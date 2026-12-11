@@ -384,72 +384,70 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: 154.133,60 € non corrisponde al 2%",
-    "dettaglio": "Il disciplinare dice 2% dell'importo con il quinto (10.099.574,40 €), che fa 201.991,49 €. Scrive però 154.133,60 €. Una garanzia insufficiente può portare all'esclusione, una eccessiva costa di più.",
-    "domanda": "La garanzia provvisoria va calcolata sul 2% di 10.099.574,40 € (201.991,49 €) o è corretto l'importo di 154.133,60 €? Quale base va usata?",
+    "titolo": "Garanzia provvisoria: €154.133,60 non è il 2% della base indicata",
+    "dettaglio": "Il disciplinare dice 2% dell'importo comprensivo del quinto d'obbligo (€10.099.574,40), cioè €201.991,49, ma scrive €154.133,60. Il 2% di €8.416.312,00 sarebbe €168.326,24. La garanzia è richiesta a pena di esclusione; il disciplinare considera sanabile il non corretto ammontare, ma una polizza sbagliata costringe a un soccorso istruttorio.",
+    "domanda": "Qual è l'importo corretto della garanzia provvisoria da prestare: €154.133,60 o il 2% del valore globale di €10.099.574,40 (€201.991,49)?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 11",
+      "dove": "Disciplinare rettificato, art. 11",
       "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."
+     },
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare rettificato, art. 4.3",
+      "testo": "Il valore globale stimato dell’appalto è pari ad € 10.099.574,40, al netto di Iva:"
      }
     ]
    },
    {
-    "titolo": "Pagamenti: acconti trimestrali o dopo collaudo?",
-    "dettaglio": "Il capitolato prevede acconti ogni trimestre a prescindere dall'importo eseguito. Lo schema di accordo prevede pagamenti dopo un ordine elettronico emesso a collaudi avvenuti. Cambiano i tempi di incasso e il fabbisogno finanziario.",
-    "domanda": "I pagamenti avvengono con acconti trimestrali (capitolato art. 23) o dopo collaudo con ordine elettronico (schema art. 14)? Quale prevale?",
+    "titolo": "Ribasso e maggiorazione del 25% su spese generali e utili",
+    "dettaglio": "Il disciplinare dice che i costi della manodopera (stima €3.200.000,00) non si ribassano. Il capitolato applica sui prezzi una maggiorazione del 25% per spese generali e utili, che invece è soggetta al ribasso. Non è chiaro come si calcoli il ribasso e quale quota di manodopera resti esclusa.",
+    "domanda": "Il ribasso si applica ai prezzi comprensivi della maggiorazione del 25% per spese generali e utili? La quota di manodopera contenuta nei prezzi unitari resta esclusa dal ribasso?",
+    "citazioni": [
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare rettificato, art. 3",
+      "testo": "I Costi della manodopera, ai sensi dell’art. 41, omma 14, del D.lgs, n. 36/2023, non sono soggetti a ribasso."
+     },
+     {
+      "doc": "Allegato C - Capitolato Tecnico.pdf",
+      "dove": "Capitolato Tecnico, art. 28",
+      "testo": "una maggiorazione per spese generali ed utili d’impresa pari al totale percentuale del 25% che sarà assoggettato al ribasso contrattuale"
+     }
+    ]
+   },
+   {
+    "titolo": "Pagamenti: acconti trimestrali o ordine elettronico dopo collaudo?",
+    "dettaglio": "Il capitolato prevede acconti ogni trimestre a prescindere dall'importo dei lavori. Lo schema di accordo quadro prevede pagamenti con ordine elettronico dopo i collaudi del Direttore dei Lavori. Cambia i tempi di incasso e quindi la liquidità dell'impresa.",
+    "domanda": "I pagamenti avvengono con acconti trimestrali a prescindere dall'importo (capitolato) o solo dopo il collaudo del Direttore dei Lavori con ordine elettronico (schema di accordo quadro)? Quale delle due regole prevale?",
     "citazioni": [
      {
       "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 23",
+      "dove": "Capitolato Tecnico, art. 23",
       "testo": "Le rate di acconto sono dovute, con le limitazioni di cui al comma 7, ogni trimestre a prescindere dall’importo dei lavori eseguiti"
-     }
-    ]
-   },
-   {
-    "titolo": "Tetto delle penali: sul contratto attuativo o sull'intero accordo?",
-    "dettaglio": "Il capitolato fissa il tetto al 10% in due punti con basi diverse: l'importo del contratto attuativo (art. 19) e l'importo contrattuale (art. 34). Il tetto decide anche la soglia di risoluzione.",
-    "domanda": "Il 10% di penali è calcolato sul singolo contratto attuativo o sull'importo complessivo dell'accordo quadro?",
-    "citazioni": [
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 19, c. 7",
-      "testo": "non può superare il 10 per cento dell’importo del contratto attuativo"
      },
      {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 34, c. 7",
-      "testo": "non può superare il 10 per cento dell’importo contrattuale"
+      "doc": "Allegato F - Schema di Accordo quadro.pdf",
+      "dove": "Schema di Accordo quadro, pagamenti",
+      "testo": "I pagamenti vengono disposti nei termini di legge a seguito di ordine elettronico che verrà emesso dalla ASL dopo il rilascio dei collaudi da parte del D.L."
      }
     ]
    },
    {
-    "titolo": "Lavori in economia: manodopera ANCE o Prezziario Abruzzo?",
-    "dettaglio": "Il capitolato liquida la manodopera in economia con i costi ANCE aggiornati ogni due mesi. Il disciplinare dice che per i contratti attuativi conta solo il Prezziario Regione Abruzzo. Le due fonti possono dare importi diversi.",
-    "domanda": "Per i lavori in economia, il costo della manodopera si liquida con i valori ANCE bimestrali o con il Prezziario Regione Abruzzo?",
-    "citazioni": [
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 28",
-      "testo": "Il costo della manodopera liquidato è quello aggiornato bimestralmente a cura dell’Associazione Nazionale Costruttori Edili (ANCE)"
-     },
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 4.2",
-      "testo": "si terrà, sempre ed esclusivamente, conto del Prezziario Regione Abruzzo"
-     }
-    ]
-   },
-   {
-    "titolo": "Durata: 4 anni o triennale?",
-    "dettaglio": "Disciplinare e capitolato dicono 4 anni; lo schema di accordo nelle premesse parla di affidamento triennale.",
-    "domanda": "Conferma che la durata è di 4 anni dalla stipula?",
+    "titolo": "Sopralluogo non previsto ma presa visione dei luoghi dichiarata",
+    "dettaglio": "Il disciplinare dice che il sopralluogo non è previsto. Il capitolato però fa dichiarare all'appaltatore, firmando ogni ordine di lavoro, di essersi recato sul luogo e di averne preso conoscenza. Non è chiaro se serva una visita e come documentarla.",
+    "domanda": "Si conferma che non serve alcun sopralluogo per partecipare e che la presa visione dei luoghi è solo una dichiarazione resa a ogni Ordine di Lavoro?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 4.1",
-      "testo": "La durata dell’appalto (accordo quadro) è di 4 (quattro) anni decorrenti dalla data di stipula"
+      "dove": "Disciplinare rettificato, art. 12",
+      "testo": "Il sopralluogo non è previsto."
+     },
+     {
+      "doc": "Allegato C - Capitolato Tecnico.pdf",
+      "dove": "Capitolato Tecnico, art. 6 c. 7",
+      "testo": "di essersi recato sul luogo di esecuzione delle prestazioni"
      }
     ]
    }
