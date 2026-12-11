@@ -384,26 +384,21 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Importo corretto della garanzia provvisoria",
-    "dettaglio": "Il Disciplinare indica €154.133,60 come 2% dell'importo comprensivo del quinto d'obbligo. Ma il 2% di €10.099.574,40 è €201.991,49; il 2% della sola base di €8.416.312,00 è €168.326,24. Nessuna base spiega €154.133,60.",
-    "domanda": "Qual è l'importo corretto della garanzia provvisoria e su quale base è calcolato il 2%? Vale €154.133,60 o il 2% di €10.099.574,40?",
+    "titolo": "Garanzia provvisoria: 154.133,60 € non corrisponde al 2%",
+    "dettaglio": "Il disciplinare dice 2% dell'importo con il quinto (10.099.574,40 €), che fa 201.991,49 €. Scrive però 154.133,60 €. Una garanzia insufficiente può portare all'esclusione, una eccessiva costa di più.",
+    "domanda": "La garanzia provvisoria va calcolata sul 2% di 10.099.574,40 € (201.991,49 €) o è corretto l'importo di 154.133,60 €? Quale base va usata?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
       "dove": "Disciplinare, art. 11",
-      "testo": "pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."
-     },
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 4.3",
-      "testo": "Il valore globale stimato dell’appalto è pari ad € 10.099.574,40, al netto di Iva:"
+      "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."
      }
     ]
    },
    {
-    "titolo": "Pagamenti: acconti trimestrali o dopo il collaudo",
-    "dettaglio": "Il Capitolato prevede acconti ogni trimestre a prescindere dall'importo eseguito. Lo schema di accordo prevede pagamenti dopo un ordine elettronico emesso dopo i collaudi del Direttore Lavori. Cambia il flusso di cassa.",
-    "domanda": "Quale disciplina di pagamento vale: acconti trimestrali (Capitolato art. 23) o pagamento dopo collaudo (schema di accordo art. 14)?",
+    "titolo": "Pagamenti: acconti trimestrali o dopo collaudo?",
+    "dettaglio": "Il capitolato prevede acconti ogni trimestre a prescindere dall'importo eseguito. Lo schema di accordo prevede pagamenti dopo un ordine elettronico emesso a collaudi avvenuti. Cambiano i tempi di incasso e il fabbisogno finanziario.",
+    "domanda": "I pagamenti avvengono con acconti trimestrali (capitolato art. 23) o dopo collaudo con ordine elettronico (schema art. 14)? Quale prevale?",
     "citazioni": [
      {
       "doc": "Allegato C - Capitolato Tecnico.pdf",
@@ -413,26 +408,48 @@
     ]
    },
    {
-    "titolo": "Tetto del 10% delle penali: su quale importo",
-    "dettaglio": "Il Capitolato fissa il tetto del 10% sul singolo contratto attuativo (art. 19) e sull'importo contrattuale (art. 34); lo schema prevede la risoluzione se le penali superano il 10% del valore contrattualizzato.",
-    "domanda": "Il 10% di penali che provoca la risoluzione si calcola sul singolo contratto attuativo o sul valore complessivo contrattualizzato?",
+    "titolo": "Tetto delle penali: sul contratto attuativo o sull'intero accordo?",
+    "dettaglio": "Il capitolato fissa il tetto al 10% in due punti con basi diverse: l'importo del contratto attuativo (art. 19) e l'importo contrattuale (art. 34). Il tetto decide anche la soglia di risoluzione.",
+    "domanda": "Il 10% di penali è calcolato sul singolo contratto attuativo o sull'importo complessivo dell'accordo quadro?",
     "citazioni": [
      {
       "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 19 comma 7",
+      "dove": "Capitolato, art. 19, c. 7",
       "testo": "non può superare il 10 per cento dell’importo del contratto attuativo"
+     },
+     {
+      "doc": "Allegato C - Capitolato Tecnico.pdf",
+      "dove": "Capitolato, art. 34, c. 7",
+      "testo": "non può superare il 10 per cento dell’importo contrattuale"
      }
     ]
    },
    {
-    "titolo": "Foro competente",
-    "dettaglio": "Il Disciplinare indica il TAR Abruzzo sez. Pescara per la gara; il Capitolato devolve le controversie al Foro di Pescara.",
-    "domanda": "Si conferma che il Foro di Pescara è competente per le controversie contrattuali e il TAR Pescara per la gara?",
+    "titolo": "Lavori in economia: manodopera ANCE o Prezziario Abruzzo?",
+    "dettaglio": "Il capitolato liquida la manodopera in economia con i costi ANCE aggiornati ogni due mesi. Il disciplinare dice che per i contratti attuativi conta solo il Prezziario Regione Abruzzo. Le due fonti possono dare importi diversi.",
+    "domanda": "Per i lavori in economia, il costo della manodopera si liquida con i valori ANCE bimestrali o con il Prezziario Regione Abruzzo?",
+    "citazioni": [
+     {
+      "doc": "Allegato C - Capitolato Tecnico.pdf",
+      "dove": "Capitolato, art. 28",
+      "testo": "Il costo della manodopera liquidato è quello aggiornato bimestralmente a cura dell’Associazione Nazionale Costruttori Edili (ANCE)"
+     },
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 4.2",
+      "testo": "si terrà, sempre ed esclusivamente, conto del Prezziario Regione Abruzzo"
+     }
+    ]
+   },
+   {
+    "titolo": "Durata: 4 anni o triennale?",
+    "dettaglio": "Disciplinare e capitolato dicono 4 anni; lo schema di accordo nelle premesse parla di affidamento triennale.",
+    "domanda": "Conferma che la durata è di 4 anni dalla stipula?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 29",
-      "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il TAR Abruzzo"
+      "dove": "Disciplinare, art. 4.1",
+      "testo": "La durata dell’appalto (accordo quadro) è di 4 (quattro) anni decorrenti dalla data di stipula"
      }
     ]
    }
