@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 12/12/2026 05:43 · 27 giorni · 741 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 12/12/2026 22:24 · 28 giorni · 741 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 487 su 741 (66%)**
 - Sulle gare con documenti pubblici (escluse 42 a inviti): **70%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 12/12/2026 05:43 · 27 giorni · 741 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 487 |
-| nessun file trovato | 124 |
+| nessun file trovato | 126 |
 | bloccata | 54 |
 | documenti riservati agli invitati | 42 |
-| sito non raggiungibile ora | 26 |
+| sito non raggiungibile ora | 24 |
 | link senza file | 3 |
 | troppo lenta | 2 |
 | file senza testo | 1 |
@@ -24,18 +24,18 @@ Ultimo aggiornamento: 12/12/2026 05:43 · 27 giorni · 741 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 68 |
+| da sistemare (lettore o sito) | 70 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 58 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 48 |
 | gara a inviti (documenti solo agli invitati) | 42 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 27 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 25 |
 | gara già chiusa: l'ente ha tolto i documenti | 11 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 50 | 52 | nessun file trovato 24, bloccata 15, sito non raggiungibile ora 8, documenti riservati agli invitati 4, link senza file 1 |
+| Traspare | 50 | 52 | nessun file trovato 26, bloccata 15, sito non raggiungibile ora 6, documenti riservati agli invitati 4, link senza file 1 |
 | TuttoGare | 53 | 29 | documenti riservati agli invitati 25, nessun file trovato 4 |
 | Maggioli PortaleAppalti | 127 | 22 | sito non raggiungibile ora 12, nessun file trovato 7, file senza testo 1, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
 | www.acquistinretepa.it | 2 | 22 | nessun file trovato 21, troppo lenta 1 |
@@ -95,9 +95,9 @@ Ultimo aggiornamento: 12/12/2026 05:43 · 27 giorni · 741 gare di lavori (bandi
 | 2026/12/10 | BE30F2AF44 | sabap-rc.acquistitelematici.it | nessun file trovato | https://sabap-rc.acquistitelematici.it/tender-esiti/dettaglio/41 |
 | 2026/12/10 | BE30BAABDE | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/0fd5362154944174 |
 | 2026/12/10 | BE2F9D0099 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/087f3cb9940f6164 |
-| 2026/12/10 | BE2F18CE67 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_64687145-07f8-498d-1 |
+| 2026/12/10 | BE2F18CE67 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_64687145-07f8-498d-1 |
 | 2026/12/10 | BE2E7A95C4 | Traspare | nessun file trovato | https://trasparenza.comune.sangimignano.si.it/L190/?idSezione=250840&amp;ricerca=1322-2026 |
-| 2026/12/10 | BE2E3A33C9 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_a6341f41-bcf5-4f3b-8 |
+| 2026/12/10 | BE2E3A33C9 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_a6341f41-bcf5-4f3b-8 |
 | 2026/12/10 | BE2DB61342 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
 | 2026/12/10 | BE2C516DAE | Traspare | bloccata (HTTP 403) | https://suamontidauni.traspare.com/announcements/6878 |
 | 2026/12/10 | BE29AB8749 | pettorano.acquistitelematici.it | nessun file trovato | https://pettorano.acquistitelematici.it/admin123/tender_wizard/315/edit |
