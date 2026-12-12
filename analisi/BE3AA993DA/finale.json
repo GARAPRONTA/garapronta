@@ -1,0 +1,402 @@
+{
+ "cig": "BE3AA993DA",
+ "pubblicata": "2026-12-11",
+ "anac": {
+  "importo": 330755,
+  "scadenza": "2026-12-29"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 330.755,00 €."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 29/12/2026 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 29/12/2026 (martedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (6 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "968.578,59 = 330.755,23 + 324.555,06 + 313.268,30, verificato. I valori della pagina portale per L1 (320.832,57) e L3 (303.870,25) sono la base al netto degli oneri di sicurezza (330.755,23 − 9.922,66; 313.268,30 − 9.398,05). Non sono una base diversa. L'etichetta 'Importo base' del portale è fuorviante."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "Base − manodopera − sicurezza torna per tutti i lotti: L1 250.249,40; L2 245.558,36; L3 237.018,79. Il 69.260,05 attribuito al L2 come 'soggetto a ribasso' non è ritrovato nei documenti: è l'importo della manodopera."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "Art. 41 c. 14 e quadro economico CSA L3 confermati. Importi L1 e L2 coerenti con bando e determine."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "9.922,66 (L1) è il 3% della base e compare in bando, CSA, DUVRI e portale. 9.992,66 nella determina è un refuso. 16.666,67 nel CSA è una clausola incoerente (vedi contraddizioni). La citazione del bando sulla non ribassabilità non è stata ritrovata, ma la sostanza è confermata dal CSA L3."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura e Tariffa Lazio luglio 2023 (DGR 101/2023) confermati dai contesti del bando."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Il bando indica 240 giorni dal verbale di consegna e il CSA L2 240 giorni. La determina L2 li fa decorrere dalla stipula e lo schema AQ L2 indica otto mesi da stipula e/o consegna. Prevale il bando, ma la decorrenza va chiarita."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "La tabella 3.3 del bando conferma OG1 prevalente 70% e OG11 scorporabile 30%, entrambe classifica I. Le due citazioni indicate non sono state ritrovate, ma la tabella è nel contesto di un'altra citazione. Piccoli scarti sugli importi L1 (OG1 231.528,86 invece di 231.528,66; OG11 99.226,57 contro 99.226,41 nel CSA)."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV qualità/prezzo con 30 punti tecnici e 70 economici, confermata. La clausola sulla parità non è stata ritrovata. La riserva di inversione procedimentale è confermata dalla nota del bando."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Disciplinare: sopralluogo non obbligatorio né attestazione. Il Modello 1 chiede comunque la dichiarazione di essersi recati sui luoghi."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Scadenza 29/12/2026 ore 10:00 e apertura 10:30 coincidono in bando e portale. Il bando è però protocollato l'11/12/2026 e i file del portale hanno la stessa data, successiva a oggi (3/12/2026): vedi segnalazioni."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "18/12/2026 ore 12:00 dal portale; i quesiti vanno posti solo in via telematica, come confermato dal bando."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria 2% a pena di esclusione e garanzia definitiva dell'AQ max 2% confermate. Gli importi 6.615,10, 6.491,10 e 6.265,37 sono il 2% delle basi. CAR, RCT, riduzioni e ritenuta del 10% non sono verificabili dai contesti forniti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "ATER della Provincia di Frosinone (Piazzale Europa 1) è l'ente aggiudicatore e la Provincia è SUA. Bompiani è il responsabile della fase di gara e Currà il RUP/responsabile del progetto: ruoli diversi. Il portale chiama Bompiani 'RUP'."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Il TAR Lazio sez. Latina per la gara è confermato dal bando. Il foro di Frosinone per i contratti non emerge dai contesti. Il presunto contrasto tra CSA L1 e L2 non esiste: entrambi riportano la stessa frase sugli arbitri e quella sull'arbitrato non ammesso, quindi la contraddizione è interna allo stesso testo."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "CSA L2 ammette il 50% sia per la prevalente sia per la scorporabile, mentre lo schema AQ L2 limita al 20% del singolo contratto attuativo. Le altre regole indicate non sono verificabili dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Somma componenti Lotto 1 diversa dal totale",
+    "esito": "vera_minore",
+    "motivo": "OG1 231.528,86 + OG11 99.226,57 = 330.755,43, contro il totale 330.755,23. Il 70% del totale dà 231.528,66, quindi il '86' è un refuso di 20 centesimi.",
+    "perche_conta": "Non incide su classifica I né sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Confermate che OG1 L1 è 231.528,66?"
+   },
+   {
+    "titolo": "OG11 Lotto 1: importo diverso",
+    "esito": "vera_minore",
+    "motivo": "Il bando riporta 99.226,57 (confermato dalla tabella 3.3) e il CSA L1 riporta 99.226,41. Lo scarto è di 16 centesimi.",
+    "perche_conta": "Non cambia categoria, classifica o offerta.",
+    "domanda_alla_stazione_appaltante": "Va applicato l'importo del bando (99.226,57)?"
+   },
+   {
+    "titolo": "OG1 Lotto 1: importo diverso nel CSA",
+    "esito": "vera_minore",
+    "motivo": "Il CSA L1 riporta 231.528,28 e il bando 231.528,86, mentre il valore coerente col 70% è 231.528,66. Sono refusi di pochi centesimi.",
+    "perche_conta": "Nessun effetto sulla qualificazione (classifica I).",
+    "domanda_alla_stazione_appaltante": "Rettificate le tabelle del CSA L1 con gli importi corretti?"
+   },
+   {
+    "titolo": "Totale categorie Lotto 1 diverso dalla base di gara",
+    "esito": "vera_minore",
+    "motivo": "Il CSA L1 indica 330.754,69 nella tabella categorie e 330.755,23 nel quadro economico. Il primo è la somma dei refusi 231.528,28 + 99.226,41.",
+    "perche_conta": "La base di gara resta 330.755,23 nel bando e nel quadro economico.",
+    "domanda_alla_stazione_appaltante": "Confermate che la base L1 è 330.755,23?"
+   },
+   {
+    "titolo": "Oneri sicurezza Lotto 1: 9.992,66 o 9.922,66",
+    "esito": "vera_minore",
+    "motivo": "La determina riporta 9.992,66, mentre bando, CSA, DUVRI e portale riportano 9.922,66, che è il 3% della base. Il refuso è nella determina, atto precedente alla gara.",
+    "perche_conta": "Riguarda l'importo non ribassabile; vale 9.922,66.",
+    "domanda_alla_stazione_appaltante": "Confermate 9.922,66 come oneri sicurezza L1?"
+   },
+   {
+    "titolo": "Oneri sicurezza Lotto 1: 9.922,66 o 16.666,67",
+    "esito": "vera_rilevante",
+    "motivo": "Il quadro economico del CSA L1 indica 9.922,66. La clausola del CSA, in cui il concorrente dichiara di aver adeguato l'offerta ai relativi oneri, parla invece di 16.666,67 per singolo lotto. È una cifra incompatibile con tutti i quadri economici e compare identica anche nel CSA L2.",
+    "perche_conta": "La dichiarazione sugli oneri non ribassabili è richiesta in offerta: con importi discordanti c'è rischio di dichiarazione errata.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo degli oneri di sicurezza non ribassabili per ciascun lotto? Il 16.666,67 va considerato un refuso?"
+   },
+   {
+    "titolo": "Importo base Lotto 1: determina vs portale",
+    "esito": "falsa",
+    "motivo": "Il portale riporta 320.832,57, che è 330.755,23 − 9.922,66, cioè la base al netto degli oneri di sicurezza. Non è la stessa base.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo base Lotto 3: determina vs portale",
+    "esito": "falsa",
+    "motivo": "Il portale riporta 303.870,25 = 313.268,30 − 9.398,05, cioè la base al netto degli oneri di sicurezza. Non è la stessa base.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 3: totale generale non quadra",
+    "esito": "vera_minore",
+    "motivo": "313.268,30 + 99.020,98 = 412.289,28, come nel QTE. Il 421.289,28 del CSA è un refuso (cifre scambiate).",
+    "perche_conta": "Riguarda le somme a disposizione della stazione appaltante, non il prezzo d'offerta.",
+    "domanda_alla_stazione_appaltante": "Va corretto il totale generale del CSA L3?"
+   },
+   {
+    "titolo": "Lotto 3: importo soggetto a ribasso",
+    "esito": "falsa",
+    "motivo": "237.018,79 è confermato dal quadro economico (313.268,30 − 66.851,46 − 9.398,05). La seconda citazione (9.398,05 come soggetto a ribasso) non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2: importo soggetto a ribasso",
+    "esito": "falsa",
+    "motivo": "245.558,36 è confermato da CSA e relazione. La seconda citazione (69.260,05 come soggetto a ribasso) non è stata ritrovata e 69.260,05 è la manodopera.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2: importo lavori a base d'asta scritto in due forme",
+    "esito": "vera_minore",
+    "motivo": "'324.55,06' nel dispositivo della determina è un refuso, perché l'importo in lettere e il resto della determina riportano 324.555,06.",
+    "perche_conta": "Nessun effetto sulla base di gara.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2: durata 240 giorni vs cronoprogramma 220",
+    "esito": "falsa",
+    "motivo": "220 è la voce 'Esecuzione dei lavori – SAL' del cronoprogramma di finanziamento ATER, che comprende anche rendicontazione e altre fasi. Non è la durata dell'accordo quadro.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2 AQ: 240 giorni vs otto mesi",
+    "esito": "vera_rilevante",
+    "motivo": "Lo schema AQ L2 indica 240 giorni all'art. 2 e otto mesi dalla stipula e/o dal verbale di consegna all'art. 3. Otto mesi non coincidono esattamente con 240 giorni e la decorrenza è ambigua, mentre il bando dice dalla consegna e la determina dalla stipula. L'art. 3 aggiunge che l'esaurimento dell'importo prevale sui 240 giorni.",
+    "perche_conta": "Incide sulla durata dell'impegno e sui tempi di esecuzione.",
+    "domanda_alla_stazione_appaltante": "La durata è di 240 giorni dal verbale di consegna, come nel bando? Prevale il bando sullo schema AQ?"
+   },
+   {
+    "titolo": "Lotto 2: subappalto 50% vs 20%",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA L2 ammette il subappalto fino al 50% per categoria prevalente e scorporabile. Lo schema AQ L2 lo limita al 20% del singolo contratto attuativo.",
+    "perche_conta": "Cambia come l'impresa può organizzare l'esecuzione (ad esempio OG11) e le dichiarazioni in offerta.",
+    "domanda_alla_stazione_appaltante": "Quale limite di subappalto si applica: 50% o 20% del contratto attuativo?"
+   },
+   {
+    "titolo": "Soglia SAL: 15% vs 20%",
+    "esito": "vera_minore",
+    "motivo": "Il CSA L2 prevede SAL 'almeno al 15%' e, in un altro punto, SAL ogni 20% o a fine annualità. Le due frasi sono in parte conciliabili, ma la cadenza non è chiara.",
+    "perche_conta": "Influisce sui flussi di cassa, non su prezzo o requisiti.",
+    "domanda_alla_stazione_appaltante": "Con quale soglia viene emesso il SAL: 15% o 20%?"
+   },
+   {
+    "titolo": "Lotto 2: numero alloggi",
+    "esito": "falsa",
+    "motivo": "Il '18' vicino a Piglio è il numero progressivo di riga dell'elenco alloggi, non un numero di alloggi. Il Lotto 2 è di 9 alloggi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2: alloggi 9 vs 30",
+    "esito": "falsa",
+    "motivo": "30 è il totale degli alloggi dei tre lotti dopo gli interventi d'urgenza (9 + 9 + 12), non quelli del Lotto 2. La seconda citazione non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2 QTE: superficie di riferimento",
+    "esito": "vera_minore",
+    "motivo": "324.555,06 / 580 €/mq = 559,58 mq, valore coerente con la tabella dati metrici. 1.669,97 mq non quadra ed è probabilmente un residuo del modello.",
+    "perche_conta": "Dato del quadro tecnico-economico, senza effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lotto 2 computo: date discordanti",
+    "esito": "vera_minore",
+    "motivo": "La copertina riporta 30/09/2026 e la chiusura del computo 29/08/2025, data precedente alla determina di finanziamento del 23/06/2026. Probabilmente è un residuo di un documento precedente.",
+    "perche_conta": "Non cambia quantità né prezzi.",
+    "domanda_alla_stazione_appaltante": "Il computo è quello approvato con il PFTE del 30/09/2026?"
+   },
+   {
+    "titolo": "Lotto 2 DUVRI: natura dei lavori",
+    "esito": "vera_minore",
+    "motivo": "Il DUVRI parla di pronto intervento e manutenzione ordinaria, mentre i lavori sono di manutenzione straordinaria. È un testo generico di modello.",
+    "perche_conta": "Il DUVRI contiene anche testi estranei (molo, torri faro): da verificare l'adeguatezza dei rischi.",
+    "domanda_alla_stazione_appaltante": "Sarà fornito un DUVRI aggiornato agli interventi in oggetto?"
+   },
+   {
+    "titolo": "Recapito fax dell'ente",
+    "esito": "vera_minore",
+    "motivo": "Il fax è 0775-293835 in un documento e 0775293735 nell'altro: un refuso.",
+    "perche_conta": "Nessuna incidenza, perché le comunicazioni avvengono via piattaforma.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Finanziamento regionale Lotto 2/3",
+    "esito": "vera_minore",
+    "motivo": "1.347.148,49 nel CSA e 1.347.128,49 nelle relazioni e nel QTE (20 euro di scarto, refuso).",
+    "perche_conta": "Riguarda il finanziamento della stazione appaltante, non l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Date minime di fase dei motori macchine operatrici",
+    "esito": "vera_minore",
+    "motivo": "Il CSA L2 indica la fase III A minima dal 2022 in un punto e dal 2024 in un altro, e fase V dal 2026 oppure dal 2028. Sono due testi ambientali discordanti.",
+    "perche_conta": "Può riguardare le macchine impiegabili in cantiere; l'impatto dipende dal parco mezzi.",
+    "domanda_alla_stazione_appaltante": "Quale fase minima dei motori si applica ai cantieri?"
+   },
+   {
+    "titolo": "Foro e arbitrato",
+    "esito": "falsa",
+    "motivo": "Entrambi i CSA riportano la stessa frase sugli arbitri e quella sull'arbitrato non ammesso, quindi non c'è contrasto tra lotti. L'incoerenza è nello stesso testo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ente nel Patto di integrità Lotto 2",
+    "esito": "vera_minore",
+    "motivo": "L'art. 5 nomina l'ATER della Provincia di Latina, mentre la sanzione e il resto del documento riguardano Frosinone. È un refuso evidente.",
+    "perche_conta": "Il patto è un documento da sottoscrivere, quindi va corretto.",
+    "domanda_alla_stazione_appaltante": "Va letto 'Provincia di Frosinone' all'art. 5 del Patto di integrità?"
+   },
+   {
+    "titolo": "Prefettura competente per comunicazioni antimafia",
+    "esito": "vera_minore",
+    "motivo": "Lo schema AQ L1 indica Roma e quello L2 Frosinone, ma i comuni del L1 sono in provincia di Frosinone. Roma sembra un refuso del modello.",
+    "perche_conta": "Riguarda gli adempimenti dopo l'aggiudicazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CUP scritto in due forme",
+    "esito": "vera_minore",
+    "motivo": "C57126000010002 (con '1') e C57I26000010002 (con 'I'). Il CUP corretto è quello con la 'I', usato in tutti gli altri documenti.",
+    "perche_conta": "Il CUP è richiesto per tracciabilità e pagamenti.",
+    "domanda_alla_stazione_appaltante": "Confermate il CUP C57I26000010002?"
+   },
+   {
+    "titolo": "Contenuto della Busta B",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare dice di inserire in Busta B la 'dichiarazione di offerta', rimandando al contenuto della Busta C (offerta economica). Altrove la Busta B è l'offerta tecnica e la C l'economica.",
+    "perche_conta": "Un'offerta economica nella busta tecnica può comportare l'esclusione.",
+    "domanda_alla_stazione_appaltante": "La Busta B contiene l'offerta tecnica e la Busta C l'offerta economica? Il riferimento alla 'dichiarazione di offerta' nella Busta B è un refuso?"
+   },
+   {
+    "titolo": "Termine per sostituzione ausiliario",
+    "esito": "falsa",
+    "motivo": "Il bando indica due giorni dalla richiesta, mentre la citazione sui dieci giorni non è stata ritrovata. Il contrasto non è confermato dai contesti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP: Bompiani o Currà",
+    "esito": "falsa",
+    "motivo": "Il bando distingue il responsabile del progetto (Currà) dal responsabile della fase di gara (Bompiani). Sono ruoli diversi; il portale chiama Bompiani 'RUP' in modo generico.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Importo lavori soggetto a ribasso L2 (relazione/QTE)",
+    "esito": "scartare",
+    "motivo": "245.558,36 è coerente con tutti i documenti."
+   },
+   {
+    "titolo": "Valore AQ lasciato in bianco nello schema",
+    "esito": "scartare",
+    "motivo": "È un modello da compilare alla stipula."
+   },
+   {
+    "titolo": "CIG vuoto nel CSA",
+    "esito": "scartare",
+    "motivo": "Campo da compilare; il CUP è presente."
+   },
+   {
+    "titolo": "Data di inizio lavori in bianco",
+    "esito": "scartare",
+    "motivo": "La data si determina con il verbale di consegna."
+   },
+   {
+    "titolo": "Campi $MANUAL$ nel CSA",
+    "esito": "scartare",
+    "motivo": "Sono parametri tecnici non compilati, senza effetto sull'offerta; vedi segnalazioni."
+   },
+   {
+    "titolo": "Testi estranei (condotte, molo/torri faro)",
+    "esito": "scartare",
+    "motivo": "Sono testi di modello non pertinenti; vedi segnalazioni."
+   },
+   {
+    "titolo": "Elenco prezzi",
+    "esito": "scartare",
+    "motivo": "Nessun elemento di contrasto."
+   },
+   {
+    "titolo": "Relazione L3: importo soggetto a ribasso",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata."
+   },
+   {
+    "titolo": "Contributo ANAC per lotto",
+    "esito": "scartare",
+    "motivo": "Nessuna incoerenza dai contesti."
+   },
+   {
+    "titolo": "Termine ex art. 17 c. 3 (15 giorni) nella determina L2",
+    "esito": "scartare",
+    "motivo": "Non emerge alcun contrasto con i termini del bando."
+   },
+   {
+    "titolo": "Sopralluogo nello schema ordine di lavoro",
+    "esito": "scartare",
+    "motivo": "Riguarda i sopralluoghi operativi in fase esecutiva."
+   },
+   {
+    "titolo": "Premio di accelerazione solo 'eventuale'",
+    "esito": "tenere",
+    "motivo": "Il CSA dice che la stazione appaltante 'può prevedere' un premio nel bando. Il bando non ne indica alcuno: conviene chiedere se è previsto."
+   },
+   {
+    "titolo": "Divieto di avvalimento (art. 104 c. 11)",
+    "esito": "scartare",
+    "motivo": "Testo normativo generico; la seconda citazione non è stata ritrovata."
+   },
+   {
+    "titolo": "Indice del CSA L2",
+    "esito": "scartare",
+    "motivo": "Nessuna informazione utile."
+   },
+   {
+    "titolo": "Aumento della garanzia per ribassi oltre 10%/20%",
+    "esito": "scartare",
+    "motivo": "CSA e schema AQ L2 sono coerenti."
+   }
+  ],
+  "segnalazioni": [
+   "Il bando è protocollato l'11/12/2026 e gli allegati del portale hanno data 11/12/2026 ore 11:17, successiva a oggi (3/12/2026). Verificare la data effettiva di pubblicazione e i termini di scadenza (18/12 quesiti, 29/12 offerte).",
+   "Il Modello 1 richiede la dichiarazione di essersi recati sui luoghi, anche se il sopralluogo non è obbligatorio e non è prevista attestazione.",
+   "Il CSA L1 riporta nell'intestazione l'importo 313.268,30 (quello del Lotto 3) anche se si riferisce al Lotto 1: residuo di copia.",
+   "I CSA contengono campi $MANUAL$ non compilati e testi estranei (norme per condotte, DUVRI con molo e torri faro). Il DUVRI andrebbe verificato per pertinenza.",
+   "Nello stesso CSA (L1 e L2) si dice che 'possono essere aditi gli arbitri' e che 'l'arbitrato non è ammesso': incoerenza interna da chiarire.",
+   "La determina L2 fa decorrere il contratto dalla stipula, mentre il bando lo fa decorrere dal verbale di consegna.",
+   "Il portale riporta nell'oggetto 'Gara prov. n. 127/2025' (anno 2025) per una procedura 2026; verificare."
+  ]
+ }
+}

@@ -1,0 +1,591 @@
+```json
+{
+  "importo_totale": {
+    "valore": "Valore massimo stimato degli accordi quadro, IVA esclusa: € 968.578,59. Lotto 1 € 330.755,23; Lotto 2 € 324.555,06; Lotto 3 € 313.268,30. Il portale riporta importi base diversi (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Valore di gara € 968.578,59"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Importo totale a base d’asta €. 324.555,06"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Ribasso sull'importo complessivo a base di gara, esclusi oneri sicurezza, con max 3 decimali troncati. Importi soggetti a ribasso: Lotto 1 € 250.249,40 (ma CSA testo: € 231.528,86); Lotto 2 € 245.558,36; Lotto 3 € 237.018,79 (da verificare).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "dell’incidenza percentuale dei ribassi offerti sull’importo complessivo posto a base di gara con esclusione oneri sicurezza"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "a.4) Importo lavori soggetti a ribasso 245.558,36"}
+    ]
+  },
+  "manodopera": {
+    "valore": "Costi della manodopera non ribassabili (art. 41 c.14). Lotto 1 € 70.583,17; Lotto 2 € 69.260,05; Lotto 3 € 66.851,46. Offerta con costo manodopera inferiore a quello stimato: presunzione di anomalia (verifica art. 110).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Ai sensi dell’articolo 41 comma 14 del Codice i costi della manodopera indicati al punto 4 del presente disciplinare non sono ribassabili."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "a.3) Costi di manodopera 69.260,05"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "Oneri della sicurezza non soggetti a ribasso: Lotto 1 € 9.922,66 (determina € 9.992,66); Lotto 2 € 9.736,65; Lotto 3 € 9.398,05. I CSA lotti 1 e 2 citano anche € 16.666,67 per lotto (da chiarire).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "restando fissi e non ribassabili gli oneri della sicurezza"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "a.2) Oneri per la sicurezza non soggetti a ribasso 9.736,65"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura: contabilizzazione su quantità effettive con prezzi unitari di elenco al netto del ribasso. Prezzi da Tariffa Regione Lazio 2023. CSA lotto 2 contiene una sezione a corpo (11.1) non compilata.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "L’appalto è stipulato a misura."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Il presente appalto è dato a misura con offerta economicamente più vantaggiosa."}
+    ]
+  },
+  "durata": {
+    "valore": "Bando: 240 giorni naturali e consecutivi dal verbale di consegna per ciascun accordo quadro. Altri documenti indicano termini diversi (240 gg dalla stipula, 220 gg di esecuzione nel cronoprogramma, otto mesi nello schema AQ lotto 2): vedi contraddizioni.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Ciascun accordo quadro avrà durata di 240 (duecentoquaranta) giorni naturali e consecutivi"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "L'Accordo Quadro avrà la durata di 240 (duecentoquaranta) giorni dalla data di sottoscrizione del contratto"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Accordo quadro con un unico operatore per lotto (art. 59 D.Lgs. 36/2023), lotti territoriali. Interventi con contratti attuativi o ordinativi, senza modifiche sostanziali a prezzi e condizioni. Stipula entro 60 giorni dall'efficacia dell'aggiudicazione.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Gli interventi saranno disposti mediante contratti attuativi o ordinativi di intervento, sottoscritti entro il termine di efficacia dell’accordo quadro."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "PROCEDURA APERTA TELEMATICA, SUDDIVISA IN TRE LOTTI TERRITORIALI, PER LA CONCLUSIONE DI ACCORDI QUADRO CON UN UNICO OPERATORE ECONOMICO PER CIASCUN LOTTO"}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG1 prevalente, classifica I, 70%; OG11 scorporabile, classifica I, 30%, per tutti i lotti. Lotto 1 OG11 € 99.226,57 (CSA: € 99.226,41); Lotto 2 OG11 € 97.366,52; Lotto 3 OG11 € 93.980,49. Non possedendo OG11 si può dichiarare subappalto del 100%.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "OG11 Impianti € 99.226,57 30% I Categoria tecnologici scorporabile"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "OG11 Opere tecnologiche 97.366,52 I 30%"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Ammesso solo se indicato in offerta; vietato l'integrale e la prevalente esecuzione; quota minima 20% a PMI (bando). CSA lotto 2: 50% per prevalente e scorporabile; schema AQ lotto 2: max 20% del singolo contratto attuativo (contrasto). Stesso CCNL del contraente principale.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Nello specifico si precisa che il subappalto è ammesso nel limite del 50% sia per la categoria prevalente che per la categoria scorporabile."}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 c.1 D.Lgs. 36/2023), procedura aperta telematica (art. 71). Tecnica max 30 punti, economica max 70 punti.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "con applicazione del criterio dell’offerta economicamente più vantaggiosa ai sensi dell’art.108, comma 1"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo."}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Tecnica 30 punti (criteri A, B, C da 10 ciascuno: organizzazione, disagio utenti, interferenze; miglioramenti; servizi). Economica 70 punti con formula non lineare, alfa 0,5; confronto a coppie se almeno 3 offerte. Parità: vince miglior punteggio tecnico.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Offerta tecnica 30 Offerta economica 70 TOTALE 100"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Alfa = esponente della parentesi uguale a 0,5"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Soglia di anomalia: punteggio superiore ai 4/5 del massimo sia per tecnica che per economica, calcolo solo con almeno tre offerte ammesse. Esclusione se mancano le giustificazioni nel termine assegnato.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Sono considerate anormalmente basse le offerte ottengano un punteggio superiore ai 4/5 del punteggio massimo conseguibile per l’offerta tecnica e per quella economica."},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "La Stazione appaltante esclude offerta se l’offerente non presenta le giustificazioni richieste entro il termine assegnatogli."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Non obbligatorio, nessuna attestazione rilasciata dalla stazione appaltante; documentazione progettuale allegata agli atti. La domanda contiene una dichiarazione di aver visitato i luoghi.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Non è previsto sopralluogo obbligatorio né rilascio di attestazione da parte della S.A."},
+      {"doc": "Modello 1 domanda", "testo": "di essersi recato sul luogo dove debbono eseguirsi i lavori di avere esaminato tutti gli elaborati progettuali"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "29/12/2026 ore 10:00, termine perentorio a pena di irricevibilità. Prima seduta telematica 29/12/2026 ore 10:30. Offerta vincolante per 180 giorni dalla scadenza.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "ORE 10:00 DEL GIORNO 29/12/2026"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "L’offerta e la documentazione devono pervenire entro il termine perentorio delle Ore 10:00 29/12/2026"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Pagina della gara sul portale: richiesta chiarimenti entro 18/12/2026 ore 12:00. Il bando prevede quesiti scritti in via telematica, senza indicare il termine.",
+    "citazioni": [
+      {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "Richiesta chiarimenti 18/12/2026 12:00"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "É possibile ottenere chiarimenti sulla presente procedura mediante la proposizione di quesiti scritti in via telematica"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Provvisoria 2% con riduzioni (30% ISO, 50% MPMI, 10% fideiussione digitale, 20% allegato II.13). Definitiva: 2% dell'AQ per tutti gli aggiudicatari nel bando; 10% sui contratti attuativi nel CSA (da chiarire). Polizza CAR e RCT 5% (min 500.000, max 5.000.000).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari al 2% del valore complessivo dell’appalto"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "ed è pari al 10% dell'importo contrattuale"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% entro 15 giorni dall'inizio effettivo, con garanzia fideiussoria. SAL ogni 20% dell'importo lavori o a chiusura annualità; acconti a 30 giorni dal SAL. Ritenuta 0,50%. Saldo a 30 giorni dal collaudo positivo.",
+    "citazioni": [
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "dell’anticipazione del prezzo pari al 20% da corrispondere all’appaltatore entro 15 giorni dall’effettivo inizio della prestazione."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "La Direzione lavori emetterà stato di avanzamento ogni 20% dell'importo lavori, o comunque, a chiusura di ogni annualità"}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera per ritardo nell'ultimazione: 1 per mille dell'importo netto contrattuale; penali tra 0,3 e 1 per mille, tetto complessivo del 10%. Premio di accelerazione previsto. AQ: rinvio all'art. 2.14 CSA.",
+    "citazioni": [
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "In caso di mancato rispetto del termine stabilito per l'ultimazione dei lavori, viene applicata una penale giornaliera di uno ‰ (unoxmille) dell'importo netto contrattuale ."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "calcolate in misura giornaliera compresa tra lo 0,3‰ e l'1‰ dell'ammontare netto contrattuale, da determinare in relazione all'entità delle conseguenze legate al ritardo, e non possono comunque superare, complessivamente, il 10% di detto ammontare netto contrattuale."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC 33,00 € per ciascun lotto per cui si presenta offerta, verifica su FVOE (inammissibile se non regolarizzato). Bollo domanda 16,00 €. Bollo sul contratto secondo tabella (40 € per fascia 40.000-150.000).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Il contributo è dovuto per ciascun lotto per il quale si presenta offerta secondo gli importi descritti nella sottostante tabella:"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "La domanda di partecipazione deve assolvere l’imposta di bollo di euro 16,00"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Requisiti economico-finanziari e tecnico-organizzativi per la categoria prevalente (importo totale) o per le singole categorie; SOA in corso di validità, offerte prive inammissibili; iscrizione CCIAA o Albo artigiani; 30% occupazione giovanile; relazione di genere; L. 68/1999.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Un operatore economico può partecipare alla gara qualora sia in possesso dei requisiti economico-finanziari e tecnico-organizzativi relativi alla categoria prevalente per l'importo totale dei lavori"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Ai sensi dell’art. 100, comma 4, del Codice, sono inammissibili le offerte prive della qualificazione richiesta"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Offerta solo telematica su piattaforma TuttoGare: busta A amministrativa, busta B tecnica (max 45 pagine A4), busta C economica (ribasso con max 3 decimali troncati). Domanda con bollo, DGUE, ricevuta ANAC, dichiarazione segreti tecnici.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "La procedura si svolge esclusivamente attraverso l’utilizzo della Piattaforma telematica di e-procurement"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "in modo da non superare le 45 pagine (ivi compresi eventuali immagini/tabelle/grafici) in formato A4"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Manutenzione straordinaria e recupero di alloggi ERP ATER della Provincia di Frosinone, non utilizzati per carenza manutentiva. Finanziamento Regione Lazio (DGR 148/2024). Categorie: edile, idraulica, elettrica, falegnameria, vetraio, pittore, amianto.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "LAVORI DI MANUTENZIONE STRAORDINARIA E RECUPERO DI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA DI PROPRIETÀ DELL’ATER"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Tali interventi sono di natura edile, idraulica ed elettrica nonché di falegnameria, di vetraio, di pittore,"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Lotto 1: 9 alloggi (Frosinone, Anagni, Ceprano), Sc 570,27 mq. Lotto 2: 9 alloggi (Alatri, Piglio, Sora, Pontecorvo, Roccasecca), ma CSA prevede 30 alloggi dopo 2 interventi d'urgenza. Lotto 3: 12 alloggi, Sc 540,12 mq.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Recupero e manutenzione straordinaria di 12 alloggi nei Comuni di Ausonia, Cassino, Esperia"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "A seguito dei 2 (due) interventi eseguiti in via d’urgenza il numero degli alloggi oggetto della presente progettazione passano a n. 30"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Permessi municipali e opere provvisionali a carico dell'appaltatore senza compenso. Amianto: piano di lavoro all'organo di vigilanza e ASL almeno 30 giorni prima. SCIA, CILA, CIL a carico appaltatore se necessarie. Dichiarazione LPS DPR 462/2001 a fine lavori.",
+    "citazioni": [
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "sia per permessi municipali, sia per opere di passaggio provvisorio, nonché di sicurezza o simili"},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Copia del piano di lavoro sarà inviata all’organo di vigilanza, almeno 30 giorni prima dell’inizio dei lavori."}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Alloggi in fabbricati condominiali già occupati: coordinamento delle fasi per interferenze, orari concordati con la DL, senza compensi aggiuntivi. Pulizia quotidiana. DUVRI: velocità cantiere max 40 km/h, 5-10 km/h in presenza di traffico.",
+    "citazioni": [
+      {"doc": "CSA lotto 2 (ATER FR_01)", "testo": "Gli alloggi sono dislocati in vari Comuni in fabbricati già occupati da altri assegnatari, per cui particolare importanza e attenzione va prestata nel coordinamento delle fasi lavorative dovute alle interferenze."},
+      {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "I lavori saranno eseguiti in fabbricati condominiali e tale situazione non costituisce impedimento all’esecuzione dei lavori e/o motivo per pretendere ulteriori compensi e oneri"}
+    ]
+  },
+  "committente": {
+    "valore": "ATER della Provincia di Frosinone, ente aggiudicatore, Piazzale Europa 1, Frosinone; gara svolta tramite SUA della Provincia di Frosinone. Finanziamento Regione Lazio.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Ente aggiudicatore: ATER della Provincia di Frosinone, con sede in Piazzale Europa n. 1, 03100 Frosinone."},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "ATER DELLA PROVINCIA DI FROSINONE Procedura APERTA"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Gara: TAR Lazio, sezione staccata di Latina. Contratto lotto 2 (schema AQ): arbitrato escluso, foro di Frosinone. Contratto attuativo: Tribunale di Frosinone (da verificare).",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo del Lazio – Sezione staccata di Latina."},
+      {"doc": "ATER FR_07 SCHEMA ACCORDO QUADRO (lotto 2)", "testo": "Per il presente appalto è espressamente esclusa la competenza arbitrale. Per ogni controversia ad esso inerente è competente il Foro di Frosinone."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Validità offerta 180 gg; CCNL Edilizia Industria, CPV 45453000-7; Tariffa Regione Lazio 2023; proroga tecnica art. 120 c.11; FVOE per imprese oltre 50 dipendenti; esclusione automatica art. 94; consegna anche prima della stipula; amianto e DUVRI; patto di integrità lotto 2.",
+    "citazioni": [
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Tariffa dei prezzi per le opere pubbliche edili e impiantistiche della Regione Lazio, edizione luglio 2023"},
+      {"doc": "su.41785.2026.prot.pdf", "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupando oltre cinquanta dipendenti non caricano nel FVOE"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "CIG della gara",
+      "dettaglio": "Il CIG BE3AA9B580 è indicato dal portale per il lotto 3, ma il pacchetto contiene documenti del lotto 2 e il CIG del lotto 2 risulta BE3AA9A4AD.",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "Numero 2 CIG BE3AA9A4AD"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "Numero 3 CIG BE3AA9B580"}
+      ]
+    },
+    {
+      "titolo": "Importo a base d'asta Lotto 1",
+      "dettaglio": "Determina e CSA indicano € 330.755,23; il portale indica € 320.832,57; il riepilogo categorie del CSA indica € 330.754,69.",
+      "citazioni": [
+        {"doc": "158 DG DETERMINA A CONTRARRE LOTTO 1", "testo": "per l’importo dei lavori a base d’asta di €. 330.755,23"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "Importo base € 320.832,57"}
+      ]
+    },
+    {
+      "titolo": "Importo a base d'asta Lotto 1 nel riepilogo",
+      "dettaglio": "Il quadro economico indica € 330.755,23; il riepilogo categorie indica € 330.754,69.",
+      "citazioni": [
+        {"doc": "CSA lotto 1", "testo": "a.1) Importo lavori a base d'asta 330.755,23"},
+        {"doc": "CSA lotto 1", "testo": "Totale 330.754,69 100%"}
+      ]
+    },
+    {
+      "titolo": "Importo a base d'asta Lotto 1 nella tabella lotti",
+      "dettaglio": "La relazione lotto 1 indica € 330.755,23; la tabella lotti del CSA lotto 2 indica € 324.555,06 accanto al Lotto 1 (possibile errore).",
+      "citazioni": [
+        {"doc": "RELAZIONE GENERALE lotto 1", "testo": "330.755,23 (diconsi euro"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "€. 324.555,06"}
+      ]
+    },
+    {
+      "titolo": "Importo a base d'asta Lotto 2",
+      "dettaglio": "Il portale indica € 314.818,41; determina e CSA indicano € 324.555,06. La determina riporta anche il refuso 324.55,06.",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "LOTTO 2 Importo base € 314.818,41"},
+        {"doc": "159 DG DETERMINA A CONTRARRE LOTTO 2", "testo": "324.55,06 (diconsi euro trecentoventiquattromilacinquecentocinquantacinque/06)"}
+      ]
+    },
+    {
+      "titolo": "Importo a base d'asta Lotto 3",
+      "dettaglio": "Determina e CSA indicano € 313.268,30; il portale indica € 303.870,25.",
+      "citazioni": [
+        {"doc": "160 DG DETERMINA A CONTRARRE LOTTO 3", "testo": "per l’importo dei lavori a base d’asta di €. 313.268,30 (diconsi euro trecentotredicimiladuecentosessantotto/30)"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "LOTTO 3 Importo base € 303.870,25"}
+      ]
+    },
+    {
+      "titolo": "Importo soggetto a ribasso Lotto 1",
+      "dettaglio": "Quadro economico € 250.249,40; testo del CSA € 231.528,86 (70%).",
+      "citazioni": [
+        {"doc": "CSA lotto 1", "testo": "a.4) Importo lavori soggetti a ribasso 250.249,40"},
+        {"doc": "CSA lotto 1", "testo": "Importo soggetto a ribasso €. 231.528,86 70%"}
+      ]
+    },
+    {
+      "titolo": "Importo soggetto a ribasso Lotto 2",
+      "dettaglio": "Quadro economico € 245.558,36; art. 1.7 del CSA indica € 69.260,05 (importo della manodopera).",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "a.4) Importo lavori soggetti a ribasso 245.558,36"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Importo soggetto a ribasso €. 69.260,05 e gli oneri della sicurezza di €. 9.736,65"}
+      ]
+    },
+    {
+      "titolo": "Importo soggetto a ribasso Lotto 3",
+      "dettaglio": "Quadro economico € 237.018,79; il paragrafo successivo indica € 9.398,05 (importo della sicurezza).",
+      "citazioni": [
+        {"doc": "CSA lotto 3", "testo": "a.4) Importo lavori soggetti a ribasso 237.018,79"},
+        {"doc": "CSA lotto 3", "testo": "Importo soggetto a ribasso €. 9.398,05"}
+      ]
+    },
+    {
+      "titolo": "Base di applicazione del ribasso e manodopera",
+      "dettaglio": "La manodopera è dichiarata non ribassabile, ma in un altro punto il ribasso si applica anche all'importo comprensivo della manodopera.",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "Ai sensi dell’articolo 41 comma 14 del Codice i costi della manodopera indicati al punto 4 del presente disciplinare non sono ribassabili."},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "il ribasso offerto viene applicato all’importo totale comprensivo dei costi della manodopera"}
+      ]
+    },
+    {
+      "titolo": "Oneri sicurezza Lotto 1",
+      "dettaglio": "CSA e DUVRI indicano € 9.922,66; la determina indica € 9.992,66; il CSA lotto 1 cita anche € 16.666,67 per singolo lotto.",
+      "citazioni": [
+        {"doc": "CSA lotto 1", "testo": "a.2) Oneri per la sicurezza non soggetti a ribasso 9.922,66"},
+        {"doc": "158 DG DETERMINA A CONTRARRE LOTTO 1", "testo": "€. 9.992,66 per oneri della sicurezza al netto dell’IVA"}
+      ]
+    },
+    {
+      "titolo": "Oneri sicurezza per lotto",
+      "dettaglio": "Il CSA lotto 2 indica € 9.736,65 nel quadro economico, ma nel testo cita € 16.666,67 per singolo lotto.",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "a.2) Oneri per la sicurezza non soggetti a ribasso 9.736,65"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "assommano all'importo di Euro 16.666,67 per il siongolo lotto di appalto."}
+      ]
+    },
+    {
+      "titolo": "OG11 Lotto 1",
+      "dettaglio": "Bando: € 99.226,57; CSA lotto 1: € 99.226,41.",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "OG11 Impianti € 99.226,57 30% I Categoria tecnologici scorporabile"},
+        {"doc": "CSA lotto 1", "testo": "OG11 Opere tecnologiche 99.226,41 I 30%"}
+      ]
+    },
+    {
+      "titolo": "Somma categorie Lotto 1",
+      "dettaglio": "La somma di OG1 e OG11 non coincide con il totale del lotto indicato nel bando.",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "1 OG1 Edifici civili e € 231.528,86 70%"},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "Lotto 1 € 330.755,23 € 70.583,17 € 9.922,66"}
+      ]
+    },
+    {
+      "titolo": "Totale generale Lotto 3",
+      "dettaglio": "CSA lotto 3 indica € 421.289,28; la somma 313.268,30 + 99.020,98 dà 412.289,28, come nel QTE.",
+      "citazioni": [
+        {"doc": "CSA lotto 3", "testo": "TOTALE GENERALE (A+B) 421.289,28"},
+        {"doc": "QTE lotto 3", "testo": "COSTO TOTALE (comprensivo di IVA ) - LOTTO 3 € 412.289,28"}
+      ]
+    },
+    {
+      "titolo": "Durata esecuzione lavori",
+      "dettaglio": "Determina lotto 2: 240 giorni dalla stipula; cronoprogramma: 220 giorni di esecuzione.",
+      "citazioni": [
+        {"doc": "159 DG DETERMINA A CONTRARRE LOTTO 2", "testo": "che il contratto avrà una durata di 240 giorni dalla data di stipula"},
+        {"doc": "CRONOPROGRAMMA lotto 2", "testo": "Esecuzione dei Lavori - SAL 220"}
+      ]
+    },
+    {
+      "titolo": "Durata accordo quadro lotto 2",
+      "dettaglio": "Schema AQ: 240 giorni a misura, e anche otto mesi dalla sottoscrizione, con esaurimento dell'importo come termine prioritario.",
+      "citazioni": [
+        {"doc": "ATER FR_07 SCHEMA ACCORDO QUADRO (lotto 2)", "testo": "per il periodo di 240 (duecentoquaranta) giorni, a corrispondere a misura"},
+        {"doc": "ATER FR_07 SCHEMA ACCORDO QUADRO (lotto 2)", "testo": "L’Accordo Quadro ha una durata temporale di otto mesi decorrenti dalla data di sottoscrizione"}
+      ]
+    },
+    {
+      "titolo": "Numero di lotti",
+      "dettaglio": "La determina lotto 2 parla di unico lotto, mentre la gara è divisa in tre lotti e il lotto 2 è citato come lotto.",
+      "citazioni": [
+        {"doc": "159 DG DETERMINA A CONTRARRE LOTTO 2", "testo": "l’appalto è costituito da un unico lotto"},
+        {"doc": "159 DG DETERMINA A CONTRARRE LOTTO 2", "testo": "“Lotto 2” per l’importo dei lavori a base d’asta"}
+      ]
+    },
+    {
+      "titolo": "Numero di alloggi lotto 2",
+      "dettaglio": "Il lotto 2 è descritto con 9 alloggi; il CSA prevede 30 alloggi dopo due interventi d'urgenza.",
+      "citazioni": [
+        {"doc": "RELAZIONE GENERALE lotto 2", "testo": "Lotto 2 Recupero n. 9 alloggi Comuni : Alatri – Piglio – Sora – Pontecorvo – Roccasecca"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "A seguito dei 2 (due) interventi eseguiti in via d’urgenza il numero degli alloggi oggetto della presente progettazione passano a n. 30"}
+      ]
+    },
+    {
+      "titolo": "Natura degli interventi",
+      "dettaglio": "Accordo quadro e ordine di lavoro: manutenzione straordinaria; DUVRI: pronto intervento e manutenzione ordinaria.",
+      "citazioni": [
+        {"doc": "CONTRATTO ATTUATIVO lotto 2", "testo": "interventi di manutenzione straordinaria ed in particolare di alloggi attualmente non utilizzati per carenza manutentiva."},
+        {"doc": "ATER FR_08 DUVRI lotto 2", "testo": "per i lavori di pronto intervento e manutenzione ordinaria degli edifici di edilizia residenziale pubblica"}
+      ]
+    },
+    {
+      "titolo": "Contenuto del DUVRI lotto 2",
+      "dettaglio": "Il DUVRI descrive demolizioni di una stalla, un impianto per torri faro e un fanale verde al molo, lavori non riconducibili agli alloggi ERP.",
+      "citazioni": [
+        {"doc": "ATER FR_08 DUVRI lotto 2", "testo": "Trattasi delle attività di demolizione della porzione di stalla e copertura da sostituire,"},
+        {"doc": "ATER FR_08 DUVRI lotto 2", "testo": "Lavori per la realizzazione di impianto elettrico per l'alimentazione provvisoria delle torri faro esistenti e del fanale verde, per garantire continuità di illuminazione al molo."}
+      ]
+    },
+    {
+      "titolo": "Modalità di esecuzione lotto 2 (a misura o a corpo)",
+      "dettaglio": "Il CSA dichiara appalto a misura con OEPV, ma la sezione 11.1 riguarda lavori a corpo.",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Il presente appalto è dato a misura con offerta economicamente più vantaggiosa."},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Per i lavori compensati a corpo si prescrive:"}
+      ]
+    },
+    {
+      "titolo": "Subappalto",
+      "dettaglio": "CSA lotto 2: 50% per prevalente e scorporabile; schema AQ lotto 2: max 20% del singolo contratto attuativo; bando: OG11 scorporabile con quota di subappalto legata alla SOA, nel testo bando non indicata con precisione.",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Nello specifico si precisa che il subappalto è ammesso nel limite del 50% sia per la categoria prevalente che per la categoria scorporabile."},
+        {"doc": "ATER FR_07 SCHEMA ACCORDO QUADRO (lotto 2)", "testo": "non può superare la quota del 20 % dell'importo complessivo del singolo contratto attuativo"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva",
+      "dettaglio": "Bando e schema AQ: 2% dell'importo dell'accordo quadro; CSA lotto 2: 10% dell'importo contrattuale (con aumento sopra il 20% di ribasso).",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "l'importo della garanzia per tutti gli operatori economici aggiudicatari è indicato nella misura massima del 2 per cento dell'importo"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "ed è pari al 10% dell'importo contrattuale"}
+      ]
+    },
+    {
+      "titolo": "Ritenuta sugli SAL",
+      "dettaglio": "Un punto del CSA prevede ritenuta dello 0,50% sul progressivo; un altro prevede ritenuta del 10% sugli SAL in alternativa alla garanzia definitiva (la nota segnalava 0,10: da verificare).",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "In ogni caso sull’importo netto progressivo delle prestazioni è operata una ritenuta dello 0,50%"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "l'applicazione di una ritenuta a valere sugli stati di avanzamento pari al 10% degli stessi"}
+      ]
+    },
+    {
+      "titolo": "Avvalimento",
+      "dettaglio": "Il bando ammette l'avvalimento per requisiti speciali; il CSA lotto 1 vieta l'avvalimento per opere di notevole contenuto tecnologico, come OG11.",
+      "citazioni": [
+        {"doc": "CSA lotto 1", "testo": "divieto di avvalimento in caso di opere per le quali sono necessari lavori o componenti di notevole contenuto tecnologico o di rilevante complessità tecnica"},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla Camera di commercio."}
+      ]
+    },
+    {
+      "titolo": "Prezzario di riferimento",
+      "dettaglio": "Il bando cita Listino Regione Lazio 2023 e prezziario DEI 2023; il CSA cita la Tariffa Regione Lazio edizione luglio 2023.",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "sia ai corrispettivi a sia ai corrispettivi a misura (importi recati dal “Listino Prezzi della Regione Lazio 2023” e sul prezziario “DEI anno 2023“"},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "Tariffa dei prezzi per le opere pubbliche edili e impiantistiche della Regione Lazio, edizione luglio 2023"}
+      ]
+    },
+    {
+      "titolo": "RUP",
+      "dettaglio": "La determina lotto 2 indica RUP Ing. Alessandro Currà; il portale indica RUP Bompiani Stefano. Il bando indica Bompiani come responsabile della fase di gara.",
+      "citazioni": [
+        {"doc": "159 DG DETERMINA A CONTRARRE LOTTO 2", "testo": "individuato quale Responsabile Unico del Progetto (RUP) dell’intervento in questione l’Ing. Alessandro Currà – Dirigente Area Tecnica"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "RUP BOMPIANI STEFANO Beneficiario Ater della Provincia di Frosinone"}
+      ]
+    },
+    {
+      "titolo": "Estremi della determina a contrarre",
+      "dettaglio": "Copertina del bando: determina G08611 del 23/06/2026; premessa del disciplinare: determina n. 158-159-160 del 06/11/2026. Possibili atti diversi, da verificare.",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "EDETERMINAZIONE DIRIGENZIALE N. G08611 DEL 23 GIUGNO 2026"},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "determinazione a contrarre n. 158-159-160 del 06/11/2026"}
+      ]
+    },
+    {
+      "titolo": "Importo del finanziamento regionale",
+      "dettaglio": "Il CSA lotto 2 indica € 1.347.148,49; il QTE lotto 3 indica € 1.347.128,49. Il QTE cita anche G09517 e G08611 con importi diversi (€ 1.023.583,87).",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "per un importo di €. 1.347.148,49, suddiviso in tre lotti di appalto."},
+        {"doc": "QTE lotto 3", "testo": "det G08611 23/06/2026 € 1.347.128,49"}
+      ]
+    },
+    {
+      "titolo": "Data del computo metrico lotto 2",
+      "dettaglio": "Intestazione 30/09/2026; piè di pagina 29/08/2025.",
+      "citazioni": [
+        {"doc": "ATER FR_05 COMPUTO METRICO BASE (lotto 2)", "testo": "Data 30/09/2026"},
+        {"doc": "ATER FR_05 COMPUTO METRICO BASE (lotto 2)", "testo": "Data, 29/08/2025"}
+      ]
+    },
+    {
+      "titolo": "Superficie recupero secondario lotto 2",
+      "dettaglio": "Il calcolo C.R.P. riporta 1.669,97 mq; la colonna Sc del recupero secondario risulta 0,00.",
+      "citazioni": [
+        {"doc": "FR_09 QTE lotto 2", "testo": "Superficie - mq - 1.669,97"},
+        {"doc": "FR_09 QTE lotto 2", "testo": "Sc sup complessiva Sc=Su+70%(Snr pertinenza alloggio+Sp)"}
+      ]
+    },
+    {
+      "titolo": "Prefettura competente per lotto 1",
+      "dettaglio": "Lo schema AQ lotto 1 indica Prefettura di Roma; lotti 2 e 3 indicano Frosinone.",
+      "citazioni": [
+        {"doc": "ATER FR_07 SCHEMA ACCORDO QUADRO (lotto 1)", "testo": "Prefettura di Roma, sono state acquisite le dichiarazioni sostitutive"},
+        {"doc": "ATER FR_07 SCHEMA accordo quadro (lotto 3)", "testo": "alla Prefettura di Frosinone, sono state acquisite le dichiarazioni"}
+      ]
+    },
+    {
+      "titolo": "Patto di integrità lotto 2: ente di riferimento",
+      "dettaglio": "Il patto cita in un punto la Provincia di Latina e in un altro la Provincia di Frosinone.",
+      "citazioni": [
+        {"doc": "ATER FR_PATTO INTEGRITA (lotto 2)", "testo": "Azienda Territoriale per l’Edilizia Residenziale Pubblica della Provincia di Latina qualsiasi tentativo di turbativa"},
+        {"doc": "ATER FR_PATTO INTEGRITA (lotto 2)", "testo": "Azienda Territoriale per l’Edilizia Residenziale Pubblica della Provincia di Frosinone nella misura dell’8%"}
+      ]
+    },
+    {
+      "titolo": "Quota occupazione giovanile",
+      "dettaglio": "Il modulo di domanda indica sia una quota fissa del 30% sia una quota nei limiti della legge di gara.",
+      "citazioni": [
+        {"doc": "Modello 1 domanda", "testo": "una quota pari al 30 per cento di occupazione giovanile;"},
+        {"doc": "Modello 1 domanda", "testo": "una quota nei limiti della legge di gara di occupazione giovanile;"}
+      ]
+    },
+    {
+      "titolo": "Riferimento temporale per condanne e rinvii a giudizio",
+      "dettaglio": "Il modulo indica sia la data del bando sia la data della lettera di invito.",
+      "citazioni": [
+        {"doc": "Modello 1 domanda", "testo": "nell’anno antecedente la data del bando di gara"},
+        {"doc": "Modello 1 domanda", "testo": "nell’anno antecedente la data della lettera di invito"}
+      ]
+    },
+    {
+      "titolo": "Foro competente",
+      "dettaglio": "Controversie di gara: TAR Latina. Contratto attuativo lotto 2: Tribunale di Frosinone.",
+      "citazioni": [
+        {"doc": "su.41785.2026.prot.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo del Lazio – Sezione staccata di Latina."},
+        {"doc": "ATER FR_06 CONTRATTO ATTUATIVO lotto 2", "testo": "è competente il Tribunale di Frosinone."}
+      ]
+    },
+    {
+      "titolo": "Importo dei lavori del lotto 2 nel contratto attuativo",
+      "dettaglio": "Il DUVRI e il contratto attuativo riportano il finanziamento come determina G08611 del 23/06/2026, data diversa dal quadro economico della determina lotto 2.",
+      "citazioni": [
+        {"doc": "ATER FR_06 CONTRATTO ATTUATIVO lotto 2", "testo": "Finanziamento D.G.R. G08611 del 23/06/2026"},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "EDETERMINAZIONE DIRIGENZIALE N. G08611 DEL 23 GIUGNO 2026"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "titolo": "Importi base da verificare sul portale",
+      "dettaglio": "Il portale mostra importi base per lotto diversi da determina e CSA. Prima dell'offerta occorre verificare quale valore sia quello di gara.",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "LOTTO 3 Importo base € 303.870,25"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "Valore complessivo € 968.578,59"}
+      ]
+    },
+    {
+      "titolo": "Segnaposti da compilare nel CSA lotto 2",
+      "dettaglio": "Data di inizio lavori, percentuale di materiali riciclati, parametri tecnici e dimensioni di estintori e impianti sono campi $MANUAL$ non compilati.",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "L'esecutore dà inizio ai lavori in data ____________$MANUAL$ e si prevede che l'ultimazione delle opere appaltate"},
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "nella misura complessiva del $MANUAL$ % del fabbisogno dell'opera da realizzare."}
+      ]
+    },
+    {
+      "titolo": "CIG del lotto 2 non compilato",
+      "dettaglio": "Nel CSA lotto 2 lo spazio del CIG è vuoto; il CUP è C57I26000010002.",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "è __________________e il Codice Unico di Progetto (CUP) dell’intervento è CUP:"},
+        {"doc": "RELAZIONE GENERALE lotto 2", "testo": "C57I26000010002 CIG:"}
+      ]
+    },
+    {
+      "titolo": "Campi vuoti nel quadro economico e nello schema AQ lotto 2",
+      "dettaglio": "Ribasso d'asta e importo di aggiudicazione non compilati; valore stimato dell'accordo quadro e importo soggetto a ribasso in bianco; oneri della sicurezza senza importo separato nel QTE.",
+      "citazioni": [
+        {"doc": "FR_09 QTE lotto 2", "testo": "Ribasso d'asta"},
+        {"doc": "ATER FR_07 SCHEMA ACCORDO QUADRO (lotto 2)", "testo": "Il valore complessivo stimato dell’Accordo Quadro nel suo periodo di validità è pari ad €."}
+      ]
+    },
+    {
+      "titolo": "Concessione edilizia non compilata",
+      "dettaglio": "Nel QTE lotto 2 il numero della concessione edilizia non è compilato.",
+      "citazioni": [
+        {"doc": "FR_09 QTE lotto 2", "testo": "CONCESSIONE EDILIZIA n°"}
+      ]
+    },
+    {
+      "titolo": "Termine dei quesiti",
+      "dettaglio": "Il bando non indica la data dei quesiti; il portale indica 18/12/2026 ore 12:00. Verificare.",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE", "testo": "Richiesta chiarimenti 18/12/2026 12:00"},
+        {"doc": "su.41785.2026.prot.pdf", "testo": "É possibile ottenere chiarimenti sulla presente procedura mediante la proposizione di quesiti scritti in via telematica"}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo",
+      "dettaglio": "Il bando esclude il sopralluogo obbligatorio, ma la modulistica prevede attestato di sopralluogo e il contratto attuativo prevede modulo di sopralluogo.",
+      "citazioni": [
+        {"doc": "Modello attestato sopralluogo", "testo": "Il sopralluogo potrà essere effettuato da un rappresentante legale o da un direttore tecnico del concorrente"},
+        {"doc": "ATER FR_06 SCHEMA CONTRATTO ATTUATIVO (lotto 1)", "testo": "SOPRALLUOGO EFFETTUATO DA Rappresentante Impresa DATA DATA NOTE DD.LL."}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria: riduzioni e variazioni",
+      "dettaglio": "Il CSA lotto 2 ammette riduzione fino all'1% o aumento fino al 4% con motivazione: verificare nel bando.",
+      "citazioni": [
+        {"doc": "CSA lotto 2 (ATER FR_03)", "testo": "Tale garanzia - art. 1, del codice - è pari al 2% del valore complessivo del presente appalto."}
+      ]
+    },
+    {
+      "titolo": "Patto di integrità incompleto",
+      "dettaglio": "Il modello del patto di integrità lotto 2 è in bianco nei campi di sede e dati; la parte letta si interrompe.",
+      "citazioni": [
+        {"doc": "ATER FR_PATTO INTEGRITA (lotto 2)", "testo": "con sede legale in ............................................"}
+      ]
+    },
+    {
+      "titolo": "Attestato di sopralluogo e modelli da compilare",
+      "dettaglio": "Verificare la documentazione richiesta (DGUE, domanda, ricevuta ANAC, dichiarazione titolare effettivo) e i moduli RTI e ausiliaria prima dell'invio.",
+      "citazioni": [
+        {"doc": "Modello dichiarazione titolare effettivo", "testo": "sulla base del presente criterio si individua il titolare/i effettivo/i quando una o più persone detengono una partecipazione del capitale societario superiore al 25%"}
+      ]
+    },
+    {
+      "titolo": "Termine di stipula e data fine lavori DUVRI",
+      "dettaglio": "La data inderogabile di fine lavori del DUVRI non è compilata.",
+      "citazioni": [
+        {"doc": "ATER FR_08 DUVRI lotto 2", "testo": "Data inderogabile di fine lavori"}
+      ]
+    }
+  ]
+}
+```
