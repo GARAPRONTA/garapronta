@@ -1,17 +1,17 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 13/12/2026 22:19 · 28 giorni · 720 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 476 su 720 (66%)**
-- Sulle gare con documenti pubblici (escluse 42 a inviti): **70%**
+- **Lette con i documenti: 479 su 720 (67%)**
+- Sulle gare con documenti pubblici (escluse 42 a inviti): **71%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 476 |
-| nessun file trovato | 122 |
-| bloccata | 46 |
+| ok | 479 |
+| nessun file trovato | 121 |
+| bloccata | 44 |
 | documenti riservati agli invitati | 42 |
 | sito non raggiungibile ora | 26 |
 | link senza file | 3 |
@@ -25,7 +25,7 @@ Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi
 | Motivo | Gare |
 |---|---|
 | da sistemare (lettore o sito) | 65 |
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 52 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 49 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 47 |
 | gara a inviti (documenti solo agli invitati) | 42 |
 | sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 27 |
@@ -35,7 +35,7 @@ Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 48 | 52 | nessun file trovato 25, bloccata 14, sito non raggiungibile ora 8, documenti riservati agli invitati 4, link senza file 1 |
+| Traspare | 51 | 49 | nessun file trovato 24, bloccata 12, sito non raggiungibile ora 8, documenti riservati agli invitati 4, link senza file 1 |
 | TuttoGare | 51 | 29 | documenti riservati agli invitati 25, nessun file trovato 4 |
 | Maggioli PortaleAppalti | 123 | 22 | sito non raggiungibile ora 12, nessun file trovato 7, file senza testo 1, sito con certificato non valido 1, progetto su cloud da scaricare dall'Italia 1 |
 | www.acquistinretepa.it | 2 | 21 | nessun file trovato 20, troppo lenta 1 |
@@ -70,7 +70,6 @@ Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi
 
 | Giorno | CIG | Piattaforma | Esito | Link |
 |---|---|---|---|---|
-| 2026/12/11 | BE3A725A58 | Traspare | bloccata (HTTP 403) | https://comunedirivaligure.traspare.com/announcements/90 |
 | 2026/12/11 | BE3A6B913B | TuttoGare | documenti riservati agli invitati | https://parmainfrastrutture.tuttogare.it/gare/dettaglio.php?codice=748 |
 | 2026/12/11 | BE39F6EC85 | autobrennero.acquistitelematici.it | nessun file trovato | https://autobrennero.acquistitelematici.it/tender-esiti/dettaglio/8800 |
 | 2026/12/11 | BE3949BDD1 | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/negoziata/adi/dc5c580388797673 |
@@ -98,8 +97,7 @@ Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi
 | 2026/12/10 | BE2F18CE67 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_64687145-07f8-498d-1 |
 | 2026/12/10 | BE2E7A95C4 | Traspare | nessun file trovato | https://trasparenza.comune.sangimignano.si.it/L190/?idSezione=250840&amp;ricerca=1322-2026 |
 | 2026/12/10 | BE2E3A33C9 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_a6341f41-bcf5-4f3b-8 |
-| 2026/12/10 | BE2DB61342 | Traspare | nessun file trovato | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
-| 2026/12/10 | BE2C516DAE | Traspare | bloccata (HTTP 403) | https://suamontidauni.traspare.com/announcements/6878 |
+| 2026/12/10 | BE2DB61342 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
 | 2026/12/10 | BE29AB8749 | pettorano.acquistitelematici.it | nessun file trovato | https://pettorano.acquistitelematici.it/admin123/tender_wizard/315/edit |
 | 2026/12/10 | BE1C430DDC | cacip.acquistitelematici.it | nessun file trovato | https://cacip.acquistitelematici.it/tender-esiti/dettaglio/1626 |
 | 2026/12/10 | BE1ADE25D4 | TuttoGare | documenti riservati agli invitati | https://esattospa.tuttogare.it/gare/dettaglio.php?codice=408 |
@@ -110,7 +108,6 @@ Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi
 | 2026/12/09 | BE2AE96C61 | publicasaspa.acquistitelematici.it | nessun file trovato | https://publicasaspa.acquistitelematici.it/tender-esiti/dettaglio/459 |
 | 2026/12/09 | BE2AE95B8E | publicasaspa.acquistitelematici.it | nessun file trovato | https://publicasaspa.acquistitelematici.it/tender-esiti/dettaglio/459 |
 | 2026/12/09 | BE2AB9D863 | TuttoGare | documenti riservati agli invitati | https://comuneacerra.tuttogare.it/gare/dettaglio.php?codice=671 |
-| 2026/12/09 | BE2A3563BD | Traspare | bloccata (HTTP 403) | https://cuctrasparenza.traspare.com/announcements/1110 |
 | 2026/12/07 | BE285EAC20 | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=7df364d5-bb97-49be-a |
 | 2026/12/07 | BE2561C903 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://gtprmc.regione.marche.it/PortaleAppalti/it/procedure/codice/G03656 |
 | 2026/12/07 | BE24D9A3AD | TuttoGare | documenti riservati agli invitati | https://aica.tuttogare.it/gare/dettaglio.php?codice=3600 |
@@ -150,3 +147,6 @@ Ultimo aggiornamento: 13/12/2026 05:50 · 27 giorni · 720 gare di lavori (bandi
 | 2026/12/03 | BE18600C43 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_agrorinasce |
 | 2026/12/03 | BE185B80DC | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it |
 | 2026/12/03 | BE17FE2FF4 | servizi.comune.seregno.mb.it | bloccata (HTTP 403) | https://servizi.comune.seregno.mb.it/openweb/pratiche/registri.php?sezione=2024docgara |
+| 2026/12/03 | BE1495D24A | Traspare | nessun file trovato | https://www.comune.dongo.co.it/amministrazione/trasparenza/bandi_di_gara/scheda_bando_nuov |
+| 2026/12/03 | BDFA902BE7 | procurement-gruppoacea.app.jaggaer.com | nessun file trovato | https://procurement-gruppoacea.app.jaggaer.com/web/login.shtml |
+| 2026/12/02 | BE1462E1BB | Traspare | nessun file trovato | https://www.comune.dongo.co.it/amministrazione/trasparenza/bandi_di_gara/scheda_bando_nuov |
