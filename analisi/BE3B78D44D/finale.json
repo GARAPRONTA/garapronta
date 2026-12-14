@@ -1,0 +1,360 @@
+{
+ "cig": "BE3B78D44D",
+ "pubblicata": "2026-12-14",
+ "anac": {
+  "importo": 381686,
+  "scadenza": "2027-01-11"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 381.686,03 € = 381.686,03 € (bando/disciplinare); coincide con il valore ANAC (381.686,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: PE.G.R.08_QUADRO TECNICO ECONOMICO.pdf 381.686,03 €"
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "CORRETTA",
+   "testo": "La scheda dice 12/01/2027, la pagina della gara oggi 11/01/2027 (10:00): vale quella del portale."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 11/01/2027 (lunedì) uguale a quella ANAC."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "381.686,03 € = 381.686,03 €",
+  "scadenza_offerte": "11/01/2027 ore 10:00 (pagina della gara, rettifiche comprese)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 381.686,03 escluso IVA confermato dal disciplinare. Il QTE conferma € 500.000,00 come importo complessivo del progetto (A+B), che è un dato diverso."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 371.149,69 nel disciplinare. Il valore € 359.424,95 del QTE (a.4) è una voce con base di calcolo diversa: esclude gli oneri di sicurezza diretti (11.724,74), mentre il CSA applica il ribasso a 371.149,69 comprensivo della manodopera. Va indicato nella scheda il valore del disciplinare."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 50.221,71 confermato in disciplinare, CSA e computo. Il 13,53% del CSA differisce dal 13,158% del computo (50.221,71/381.686,03 = 13,158%), ma non incide sull'importo."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 10.536,34 non soggetti a ribasso (disciplinare, CSA, computo). I € 11.724,74 sono oneri aziendali già inclusi nei prezzi unitari, quindi non sono lo stesso dato."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Contratto interamente a misura, secondo il CSA art. 3. Prezzario Abruzzo 2025 confermato."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "180 giorni dalla consegna confermati dal disciplinare. Non è verificabile dai contesti la sintesi su consegna entro 45 giorni e programma entro 30 giorni dalla stipula. La durata del procedimento di 9 mesi è confermata."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 classifica II, prevalente al 100%, a pena di esclusione. L'incremento di un quinto è sostenuto dal contesto (classifica incrementata di un quinto)."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV miglior rapporto qualità/prezzo (85 tecnica, 15 economica) con inversione procedimentale. Il prezzo più basso nello schema di contratto è un residuo di un modello (vedi contraddizioni)."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Il sopralluogo non è obbligatorio. Nello schema di contratto la dichiarazione del DL è un campo da compilare, non una prova di quanto già rilasciato: 'ha già rimesso' è formulazione di modello."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "11/01/2027 ore 10:00 confermato da disciplinare e portale; apertura offerte tecniche 12/01/2027 ore 12:00. Il portale non riporta comunicazioni di rettifica."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "4 gennaio 2027 ore 10:00 nel timing del disciplinare e sul portale. La regola dei 10 giorni indicherebbe il 1° gennaio (vedi contraddizioni)."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria non richiesta e definitiva 5% senza riduzioni sono confermate. Non sono verificabili dai contesti la garanzia per anticipazione del 20%, la polizza CAR e il massimale RC terzi."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Provincia di Teramo, Area 3 – Ufficio Appalti; RUP Crudeli; responsabile della fase di affidamento Antoccia. Il DL Ing. Colonna è confermato dal disciplinare (il ruolo di Colonna è oggetto di una contraddizione)."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Gara: TAR Abruzzo; contratto: Foro di Teramo, esclusa la competenza arbitrale. Il contesto TAR proviene da un testo del disciplinare riportato nella relazione tecnica. Il dettaglio su 'ricorso entro 10 giorni per l'accesso' e il CCT di 3 membri non è verificabile dai contesti."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Ammesso ex art. 119, indicazione nel DGUE obbligatoria (altrimenti vietato): confermato. Non sono verificabili dai contesti la quota minima del 20% a PMI, il DURC e il deposito del contratto 20 giorni prima."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Termine ultimo per i quesiti",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare richiede quesiti almeno 10 giorni prima della scadenza (cioè entro l'1/1/2027), ma il timing e il portale indicano il 4/1/2027. Il termine operativo è il 4/1, coerente tra timing e portale.",
+    "perche_conta": "Chi invia un quesito fra l'1 e il 4 gennaio rischia che sia dichiarato tardivo secondo la regola testuale. Conviene inviare i quesiti entro il 31/12/2026.",
+    "domanda_alla_stazione_appaltante": "Il termine per i chiarimenti è il 4/1/2027 ore 10:00 come da timing, o 10 giorni prima della scadenza ex punto 2.2?"
+   },
+   {
+    "titolo": "Responsabile Unico del Procedimento (RUP) indicato in modo diverso",
+    "esito": "falsa",
+    "motivo": "Le citazioni non sono ritrovate negli originali per Crudeli (PE.G.R.02) e Colonna (PE.P.T.03). Il bando distingue RUP (Crudeli) e responsabile della fase di affidamento (Antoccia): ruoli diversi, non una contraddizione. Le altre tavole riportano RUP Crudeli.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Criterio di aggiudicazione",
+    "esito": "vera_minore",
+    "motivo": "Lo schema di contratto cita il prezzo più basso e la procedura negoziata, ma è un modello con campi vuoti e determina da compilare. Bando e portale indicano OEPV, che prevale.",
+    "perche_conta": "Il criterio per l'offerta è l'OEPV (85/15); lo schema andrà corretto in sede di stipula.",
+    "domanda_alla_stazione_appaltante": "Confermate che vale l'OEPV del disciplinare e che lo schema di contratto sarà aggiornato (criterio e procedura)?"
+   },
+   {
+    "titolo": "Procedura di gara",
+    "esito": "vera_minore",
+    "motivo": "Il portale indica procedura aperta; lo schema di contratto richiama una procedura negoziata, residuo del modello. Vale la procedura aperta con inversione procedimentale.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dei lavori soggetti a ribasso",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato. Il QTE a.4 (359.424,95) è il netto di sicurezza diretta, mentre il disciplinare e il CSA usano 371.149,69 comprensivo di manodopera. Il computo riporta 371.149,69 per i lavori.",
+    "perche_conta": "Il ribasso va applicato al valore del disciplinare.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri della sicurezza",
+    "esito": "falsa",
+    "motivo": "Sono due voci diverse: 11.724,74 sono oneri aziendali inclusi nei prezzi unitari, 10.536,34 sono i costi della sicurezza del PSC non ribassabili. Il QTE li riporta separatamente come a.2 e d.",
+    "perche_conta": "Per l'offerta contano i 10.536,34 non ribassabili e la dichiarazione degli oneri aziendali.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Incidenza percentuale della manodopera",
+    "esito": "vera_minore",
+    "motivo": "Il CSA indica 13,53%, il computo 13,158%. L'importo (50.221,71) è identico; il calcolo 50.221,71/381.686,03 dà 13,158%. Il 13,53% sembra un errore.",
+    "perche_conta": "Non cambia l'importo, ma la percentuale errata può confondere nella giustificazione del costo della manodopera.",
+    "domanda_alla_stazione_appaltante": "L'incidenza è 13,158% come nel computo o 13,53% come nel CSA?"
+   },
+   {
+    "titolo": "Manodopera soggetta o non soggetta a ribasso",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA dice che la manodopera è scorporata dall'importo soggetto a ribasso, ma poi precisa che la percentuale si applica all'intero importo ribassabile di 371.149,69 comprensivo della manodopera. Il QTE la considera soggetta a ribasso. Lo schema di contratto la dice non soggetta a ribasso.",
+    "perche_conta": "Cambia il modo di costruire l'offerta economica e il calcolo del ribasso, con rischio di esclusione o anomalia.",
+    "domanda_alla_stazione_appaltante": "Il ribasso si applica a 371.149,69 comprensivo della manodopera (art. 41 c.14 e delibera ANAC 528/2023) o su un importo che la esclude? Lo schema di contratto sarà adeguato?"
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Sono due dati diversi: € 33,00 è il contributo a carico dei concorrenti; € 250,00 è una voce del quadro economico, a carico della stazione appaltante.",
+    "perche_conta": "Il concorrente paga € 33,00.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Patente richiesta ai concorrenti",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare cita la 'patente a punti' ex art. 27 D.Lgs. 81/2008, ma richiama il D.M. 132/2024 sulla patente a crediti, che è lo stesso istituto. L'allegato D usa 'patente a crediti': stesso istituto con nome diverso.",
+    "perche_conta": "Serve la patente a crediti; verificare solo di compilare l'allegato D correttamente.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva: durata residua",
+    "esito": "vera_minore",
+    "motivo": "Il CSA prevede la permanenza del residuo 20% fino al collaudo o 12 mesi dall'ultimazione; lo schema di contratto lo svincola all'emissione del collaudo provvisorio. Differenza di formulazione.",
+    "perche_conta": "Incide sulla durata e sul costo della cauzione definitiva.",
+    "domanda_alla_stazione_appaltante": "Il residuo 20% si svincola al collaudo provvisorio o al più tardi dopo 12 mesi dall'ultimazione?"
+   },
+   {
+    "titolo": "Soglia di risoluzione per ritardo",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA prevede due soglie diverse per la risoluzione per ritardo: 60 giorni (art. 18) e 90 giorni (art. 19).",
+    "perche_conta": "Incide sul rischio contrattuale e sul calcolo dei tempi di cantiere, specie con 180 giorni di durata.",
+    "domanda_alla_stazione_appaltante": "La risoluzione per ritardo scatta dopo 60 o 90 giorni?"
+   },
+   {
+    "titolo": "Fuso dello strato di usura",
+    "esito": "vera_minore",
+    "motivo": "Il CSA indica 'fuso B' nelle specifiche e consente alla DL di scegliere il fuso di volta in volta.",
+    "perche_conta": "Dettaglio tecnico; incide poco sui prezzi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore dello strato di usura",
+    "esito": "falsa",
+    "motivo": "Le due frasi si integrano: spessore da progetto e, di norma, quello dell'elenco prezzi. Il disegno riporta 3 cm.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità di segnaletica orizzontale 12 cm",
+    "esito": "vera_minore",
+    "motivo": "Il computo riporta 7.271 m e la stima della manodopera 7.692 m; la differenza di 421 m è spiegata come segnaletica gialla di cantiere ed è plausibile voci diverse nei due elaborati.",
+    "perche_conta": "Differenza di circa € 330, non rilevante.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Destinazione delle terre e rocce da scavo",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA impone il riutilizzo integrale in cantiere per mantenere la qualifica di sottoprodotto, mentre il computo prevede trasporto a rifiuto di quota parte del terreno non riutilizzato (50% della voce 5).",
+    "perche_conta": "Cambia costi di smaltimento e il regime normativo (sottoprodotto o rifiuto), con rischio di costi non remunerati.",
+    "domanda_alla_stazione_appaltante": "Le TRS vanno riutilizzate integralmente in cantiere o in parte conferite a rifiuto come nel computo? Gli oneri di discarica sono remunerati?"
+   },
+   {
+    "titolo": "Nome della S.P. 63",
+    "esito": "falsa",
+    "motivo": "Le citazioni non sono ritrovate negli originali. Un refuso nel PSC non è confermato dai contesti.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di canaletta di scolo",
+    "esito": "vera_rilevante",
+    "motivo": "Il PSC cita canaletta in gres ceramico, la planimetria canalette semicircolari in acciaio ondulato, mentre il computo prevede embrici in cls vibrocompresso. Tre materiali diversi per la stessa lavorazione.",
+    "perche_conta": "Cambia fornitura, prezzo e posa.",
+    "domanda_alla_stazione_appaltante": "Quale tipo di canaletta è previsto (acciaio ondulato, embrici in cls, gres)? Quale voce di elenco prezzi si applica?"
+   },
+   {
+    "titolo": "Classe minima dell'alta visibilità",
+    "esito": "vera_minore",
+    "motivo": "Il PSC prescrive classe 2 o 3 in generale e classe 3 obbligatoria sulle strade di categoria A-D; non sono vere contraddizioni, ma regole generale e specifica. Va applicata la classe 3 dove richiesto.",
+    "perche_conta": "Minimo costo di DPI; conviene adottare la classe 3.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Livello di rumore dell'operatore rifinitrice",
+    "esito": "falsa",
+    "motivo": "La seconda citazione non è stata ritrovata negli originali; la prima riguarda l'operatore dumper, non la rifinitrice.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di azione rumore per operatore autocarro",
+    "esito": "falsa",
+    "motivo": "I due valori sono riferiti a gruppi di mansioni diverse: il primo a una fascia 'minore dei valori inferiori', il secondo a un'altra fascia 'maggiore dei valori superiori'. Non è lo stesso dato.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "LEX per addetto alla demolizione di strutture in c.a.",
+    "esito": "falsa",
+    "motivo": "LEX 100,0 è il livello di emissione della macchina, LEX(effettivo) 74,0 è il livello con DPI e tempi di esposizione; il valore 74,0 coincide con la tabella di sintesi.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "LEX per escavatore con martello demolitore",
+    "esito": "falsa",
+    "motivo": "I contesti mostrano la scheda piastra battente (LEX 90,0 / effettivo 75,0), non un escavatore con martello, e la tabella di sintesi cita 75,0 come valore effettivo: stessa logica di valore nominale ed effettivo.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Opera di sostegno dell'Intervento 2",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione ambientale esclude opere rigide in c.a. e prevede gabbioni, ma la tavola dell'intervento 2 riporta 'Muro in c.a. secondo lo schema indicato'. Il contesto non chiarisce se sia un refuso o una lavorazione.",
+    "perche_conta": "Un muro in c.a. cambierebbe lavorazioni, prezzi e materiali rispetto ai gabbioni.",
+    "domanda_alla_stazione_appaltante": "L'opera di sostegno dell'Intervento 2 è in gabbioni (come nella relazione) o comprende un muro in c.a. (come nella tavola)? Quale voce di computo si applica?"
+   },
+   {
+    "titolo": "Pacchetto stradale dell'Intervento 1",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione ambientale indica misto riciclato e binder; la tavola PE.PR.T.04 indica fondazione in misto cementato, che ha costo e posa diversi dal misto riciclato.",
+    "perche_conta": "Cambia materiali, lavorazioni e prezzi dello strato di fondazione.",
+    "domanda_alla_stazione_appaltante": "Lo strato di fondazione dell'Intervento 1 è in misto cementato (tavola) o in misto riciclato (relazione)? Quale voce di elenco prezzi si applica?"
+   },
+   {
+    "titolo": "Coordinate dell'Intervento 2",
+    "esito": "vera_minore",
+    "motivo": "Le coordinate (42,513458; 13,624330) e (42,513386; 13,624383) differiscono di pochi metri circa 10 m: la seconda è il punto del calcolo dei gabbioni, la prima la localizzazione dell'intervento. Plausibilmente lo stesso sito.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "CIG non presente nel bando",
+    "esito": "scartare",
+    "motivo": "Il contesto del bando riporta il CIG BE3B78D44D subito dopo il CUI, coerente con il portale. La premessa non è fondata."
+   },
+   {
+    "titolo": "Campi vuoti nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Lo schema è un modello da compilare dopo l'aggiudicazione; i campi vuoti sono normali e non richiedono chiarimenti."
+   },
+   {
+    "titolo": "Importi di sicurezza e manodopera non compilati nello schema",
+    "esito": "scartare",
+    "motivo": "Duplicato del punto precedente: campi di modello compilati all'aggiudicazione."
+   },
+   {
+    "titolo": "Tempo utile non indicato nello schema",
+    "esito": "scartare",
+    "motivo": "I giorni sono nel disciplinare e nel CSA (180) e lo schema è un modello da compilare. Il confronto con il cronoprogramma del PSC (somma durate per singolo intervento) non è dimostrato dai contesti."
+   },
+   {
+    "titolo": "Articolo del CSA sul subappalto non leggibile",
+    "esito": "tenere",
+    "motivo": "L'art. 39 del CSA è nel documento solo come indice; per i dettagli (quote, pagamenti, DURC) si rimanda a disciplinare e art. 119."
+   },
+   {
+    "titolo": "Ubicazione dell'Intervento 3",
+    "esito": "scartare",
+    "motivo": "Il contesto del disegno con 'Varano' non è stato fornito; solo la relazione è confermata, quindi non si può confrontare."
+   },
+   {
+    "titolo": "Direttore dei Lavori e sottoscrittore del contratto",
+    "esito": "scartare",
+    "motivo": "Il dirigente firma il contratto come stazione appaltante, il DL è un altro ruolo: non c'è conflitto."
+   },
+   {
+    "titolo": "Elenco prezzi successivo al computo",
+    "esito": "tenere",
+    "motivo": "L'elenco prezzi (13/07/2026) è successivo al computo (19/06/2026) e il progetto è validato il 16/07/2026; è verosimile un aggiornamento, ma conviene verificare l'allineamento."
+   },
+   {
+    "titolo": "Somme a disposizione",
+    "esito": "scartare",
+    "motivo": "Differenza di 0,01 € per arrotondamenti, senza effetto sull'offerta; i valori citati non permettono di verificare la somma."
+   },
+   {
+    "titolo": "Documenti incompleti nei file forniti",
+    "esito": "tenere",
+    "motivo": "Le estratti risultano troncati o con testo illeggibile; i totali vanno controllati sugli originali prima di offrire."
+   },
+   {
+    "titolo": "Spessore minimo dello strato di collegamento",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta 'non inferiore a cm. 4', quindi il valore è leggibile; l'interruzione era nella citazione."
+   },
+   {
+    "titolo": "Versione dei CAM applicabile",
+    "esito": "tenere",
+    "motivo": "Il CSA richiama sia un DM del 23/09/2025 che il CAM strade pubblicato in GU 197 del 23/08/2024: serve chiarire quale versione si applica agli obblighi dell'aggiudicatario."
+   },
+   {
+    "titolo": "Rettifiche e comunicazioni della stazione appaltante",
+    "esito": "scartare",
+    "motivo": "Il portale indica nessuna comunicazione: non è una discordanza. Resta buona prassi controllare prima dell'invio."
+   },
+   {
+    "titolo": "Prima seduta di gara",
+    "esito": "scartare",
+    "motivo": "Il timing del disciplinare riporta l'apertura delle offerte tecniche il 12/01/2027 ore 12:00: il dato è disponibile."
+   }
+  ],
+  "segnalazioni": [
+   "Progetto validato il 16/07/2026 con computo del 19/06/2026, elenco prezzi del 13/07/2026 e pubblicazione del 11/12/2026: sequenza plausibile, ma verificare l'allineamento.",
+   "Nelle tavole e nel PSC compaiono due CUP diversi: E75F21000110002 (bando, portale, relazione) e B44E21012970001 (PSC). Il CUP corretto è quello del bando.",
+   "Il disciplinare cita la delibera ANAC n. 524 del 22 dicembre 2025 per il contributo di € 33,00: verificare l'importo corretto sul portale ANAC.",
+   "La nota 'Alla data di lettura della pagina del portale (14/12/2026)' è successiva alla pubblicazione e precedente a oggi (3/12/2026)? Oggi è il 3/12/2026 ma il bando è pubblicato l'11/12/2026 e firmato 11/12/2026: date successive alla data odierna, da verificare."
+  ]
+ }
+}
