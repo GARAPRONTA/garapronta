@@ -26,7 +26,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Azienda Territoriale per L&#x27;edilizia Residenziale Pubblica (ater) della Provincia di Frosinone · Frosinone · Lazio</div>
 <h1>Manutenzione straordinaria e recupero di alloggi ERP in tre lotti territoriali (accordi quadro) · ATER della Provincia di Frosinone</h1>
 <div class="imp">330.755 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 1</span><span class="pill">Scadenza 29/12/2026 10:00 · tra 14 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 1</span><span class="pill">Scadenza 29/12/2026 10:00 · tra 13 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Recupero di alloggi popolari ATER oggi inutilizzati per carenza di manutenzione, in tre lotti: Lotto 1 (9 alloggi a Frosinone, Anagni, Ceprano), Lotto 2 (9 alloggi ad Alatri, Piglio, Sora, Pontecorvo, Roccasecca), Lotto 3 (12 alloggi ad Ausonia, Cassino, Esperia, Pignataro Interamna, San Biagio Saracinisco, Sant&#x27;Andrea sul Garigliano, Sant&#x27;Elia Fiumerapido, San Vittore del Lazio, Strangolagalli). Si rifanno e si mettono a norma impianti, si montano caldaie, si sostituiscono gli infissi, si tinteggia, si sistemano i pavimenti, si bonifica l&#x27;amianto e si fanno impermeabilizzazioni. Le lavorazioni sono OG1 (70%) e OG11 (30%). Si lavora in fabbricati con inquilini presenti: serve coordinamento delle fasi per le interferenze. Ogni accordo quadro dura 240 giorni dal verbale di consegna, con contratti attuativi a misura.</p>
@@ -75,7 +75,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>29/12/2026 ore 10:00 <span style="color:#86868b">· tra 14 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>29/12/2026 ore 10:00 <span style="color:#86868b">· tra 13 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261229T100000"}],T="Gara prov. n. 127/2025. tre lotti territoriali, per la conclusione di accordi qu \u00b7 CIG BE3AA993DA",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE3AA993DA.ics";a.click();}
