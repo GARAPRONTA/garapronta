@@ -384,77 +384,60 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: €154.133,60 non è il 2% indicato",
-    "dettaglio": "Il Disciplinare dice 2% dell'importo comprensivo del quinto (€10.099.574,40) e lo quantifica in €154.133,60. Il 2% corretto sarebbe €201.991,49; sulla sola base di gara (€8.416.312,00) sarebbe €168.326,24. La garanzia è a pena di esclusione.",
-    "domanda": "Qual è l'importo esatto della garanzia provvisoria: €154.133,60 o il 2% di €10.099.574,40 (€201.991,49)?",
+    "titolo": "Durata dell'accordo: 4 anni o affidamento triennale?",
+    "dettaglio": "Il disciplinare fissa 4 anni dalla stipula, prorogabili di 6 mesi. Lo schema di accordo (Allegato F) parla di affidamento triennale.",
+    "domanda": "La durata dell'accordo quadro è di 4 anni come nel disciplinare? Lo schema di accordo (Allegato F), che parla di affidamento triennale, sarà corretto?",
+    "citazioni": [
+     {
+      "doc": "Allegato F - Schema di Accordo quadro.pdf",
+      "dove": "Allegato F, premesse",
+      "testo": "disponendo l’affidamento triennale dei lavori di manutenzione edile e degli accessori di gestione"
+     },
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 4.1",
+      "testo": "La durata dell’appalto (accordo quadro) è di 4 (quattro) anni decorrenti dalla data di stipula della Convenzione di Accordo Quadro."
+     }
+    ]
+   },
+   {
+    "titolo": "Garanzia provvisoria: €154.133,60 non corrisponde al 2%",
+    "dettaglio": "Il 2% di €10.099.574,40 è €201.991,49; il 2% di €8.416.312,00 è €168.326,24. Il disciplinare indica €154.133,60.",
+    "domanda": "Qual è l'importo esatto della garanzia provvisoria (prima delle riduzioni): €154.133,60 o il 2% del valore globale di €10.099.574,40, cioè €201.991,49?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
       "dove": "Disciplinare, art. 11",
-      "testo": "pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."
-     }
-    ]
-   },
-   {
-    "titolo": "Manodopera: non ribassabile o con maggiorazione del 25% ribassata",
-    "dettaglio": "Il Disciplinare stima la manodopera in €3.200.000,00 e dice che non è soggetta a ribasso. Il Capitolato applica una maggiorazione del 25% per spese generali e utili, soggetta al ribasso. Cambia il calcolo del prezzo offerto e il rischio di anomalia.",
-    "domanda": "Il ribasso offerto si applica alla maggiorazione del 25% su spese generali e utili, escludendo il costo della manodopera? Come si concilia con l'art. 41 c.14 D.lgs. 36/2023?",
-    "citazioni": [
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 3",
-      "testo": "non sono soggetti a ribasso."
-     },
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 28",
-      "testo": "che sarà assoggettato al ribasso contrattuale"
-     }
-    ]
-   },
-   {
-    "titolo": "Penali: tetto del 10% sul contratto attuativo o sul contratto",
-    "dettaglio": "Il Capitolato (art. 19) fissa il tetto del 10% sull'importo del contratto attuativo, l'art. 34 sull'importo contrattuale. In un accordo quadro la differenza è grande; il tetto è anche soglia di risoluzione.",
-    "domanda": "Il tetto del 10% delle penali si calcola sull'importo del singolo contratto attuativo o sull'importo complessivo dell'accordo quadro?",
-    "citazioni": [
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 19 c.7",
-      "testo": "non può superare il 10 per cento dell’importo del contratto attuativo"
-     },
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 34 c.7",
-      "testo": "non può superare il 10 per cento dell’importo contrattuale"
-     }
-    ]
-   },
-   {
-    "titolo": "Pagamenti: acconti trimestrali o solo dopo il collaudo",
-    "dettaglio": "Il Capitolato prevede acconti ogni trimestre a prescindere dai lavori eseguiti; lo schema di accordo quadro lega i pagamenti all'ordine elettronico emesso dopo i collaudi del D.L. Diversi tempi di incasso.",
-    "domanda": "I pagamenti avvengono con acconti trimestrali come da Capitolato o solo dopo il collaudo come da schema di accordo quadro?",
-    "citazioni": [
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 23",
-      "testo": "ogni trimestre a prescindere dall’importo dei lavori eseguiti"
-     }
-    ]
-   },
-   {
-    "titolo": "Soglia di esclusione dell'offerta: €616.312,00 o €8.416.312,00",
-    "dettaglio": "Le offerte che superano €616.312,00 sono escluse, ma è il valore dei soli servizi di pronto intervento. Altrove sono inammissibili le offerte sopra l'importo quadriennale a base d'asta. Un errore porta all'esclusione.",
-    "domanda": "Il limite di €616.312,00 si applica solo ai servizi di pronto intervento, mentre per i lavori vale il ribasso sul prezziario? Qual è il limite complessivo di ammissibilità?",
-    "citazioni": [
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 18",
-      "testo": "Saranno escluse le offerte che superano il valore a base d’asta pari a € 616.312,00;"
+      "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo)"
      },
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 18",
-      "testo": "sono inammissibili le offerte economiche che superino l’importo quadriennale a base d’asta;"
+      "dove": "Disciplinare, art. 11",
+      "testo": "e, quindi, pari ad € 154.133,60."
+     }
+    ]
+   },
+   {
+    "titolo": "Contributo ANAC: €220,00 nel disciplinare, €880,00 nella delibera",
+    "dettaglio": "Il disciplinare indica €220,00 di contributo ANAC; il quadro economico della delibera riporta oneri ANAC di €880,00 (probabilmente a carico della stazione appaltante, da confermare). Il pagamento è condizione di ammissibilità dell'offerta.",
+    "domanda": "Si conferma che l'importo del contributo ANAC a carico dei concorrenti è € 220,00?",
+    "citazioni": [
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 13",
+      "testo": "per un importo pari ad € 220,00"
+     }
+    ]
+   },
+   {
+    "titolo": "Revisione prezzi: soglie e quota diverse per lavori e servizi",
+    "dettaglio": "Per i lavori la revisione scatta oltre il 3% con compenso del 90% della variazione; per il pronto intervento oltre il 5% con l'80% della variazione eccedente. Conviene confermare l'impostazione per la pianificazione dei costi.",
+    "domanda": "Si conferma che per i servizi di pronto intervento la revisione si applica all'80% della sola variazione eccedente il 5%?",
+    "citazioni": [
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 4.2",
+      "testo": "La revisione si applica nella misura"
      }
     ]
    }
