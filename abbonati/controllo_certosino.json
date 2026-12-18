@@ -27,10 +27,8 @@
   "ente": "Roma Capitale",
   "giorno": "2026/08/06",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (errore URLError)"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BC9F6F3141": {
@@ -93,17 +91,6 @@
    "documenti non scaricati (nessun file trovato)"
   ],
   "senza_documenti": "dopo 43 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
-  "computi": []
- },
- "BDC7C94BBA": {
-  "ente": "Aci Informatica Spa",
-  "giorno": "2026/11/16",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (nessun file trovato)"
-  ],
-  "senza_documenti": "dopo 32 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://trasparenza.aci.it/aci/informatica/page/10/details/54929/lav0194l26.html). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BDD1E45A50": {
@@ -186,7 +173,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
+   "mancano 1 documenti dei 10 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -440,7 +427,10 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
+   "la documentazione è indicata su un link non ancora letto: https://comunedicori.traspare.com/"
+  ],
+  "non_pubblicati": [
+   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
   ],
   "computi": []
  },
