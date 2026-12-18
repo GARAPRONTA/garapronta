@@ -1,348 +1,353 @@
+```json
 {
   "importo_totale": {
-    "valore": "Base di gara quadriennale €8.416.312,00 IVA esclusa (disciplinare rettificato il 07/12/2026); valore globale stimato €10.099.574,40 con quinto d'obbligo di €1.683.262,40. Il portale riporta €10.099.574,40 come importo appalto: conflitto da verificare.",
+    "valore": "Base di gara quadriennale €8.416.312,00 IVA esclusa (Disciplinare). Valore globale stimato €10.099.574,40 IVA esclusa, con quinto d'obbligo €1.683.262,40. Somme a disposizione: totale €10.437.106,88. La pagina portale indica €10.099.574,40 come importo appalto: contrasto da verificare.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "A) Importo quadriennale a base di gara €8.416.312,00"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "A) + B) Importo quadriennale complessivo di gara €8.416.312,00"},
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo Appalto 10.099.574,40 (Iva Esclusa)"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "Ribasso percentuale unico offerto sul Prezziario Regione Abruzzo; D.E.I. solo se mancano voci similari. Base soggetta a ribasso al netto di manodopera e oneri di sicurezza non ribassabili.",
+    "valore": "Ribasso percentuale unico offerto sul Prezziario Regione Abruzzo, applicato ai prezzi unitari dell'Accordo Quadro. Spese generali e utili d'impresa pari al 25% sono soggetti al ribasso. Importo soggetto a ribasso non quantificato esplicitamente nel Disciplinare.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "il ribasso percentuale offerto (unico) sul Prezziario Regione Abruzzo e, solo ed esclusivamente nel caso in cui in esso non si rinvenissero delle voci similari o assimilabili"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "I Costi della manodopera, ai sensi dell’art. 41, omma 14, del D.lgs, n. 36/2023, non sono soggetti a ribasso."}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "il ribasso percentuale offerto (unico) sul Prezziario Regione Abruzzo"},
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "una maggiorazione per spese generali ed utili d’impresa pari al totale percentuale del 25% che sarà assoggettato al ribasso contrattuale offerto dall’Appaltatore in sede di gara"}
     ]
   },
   "manodopera": {
-    "valore": "Stimata dalla stazione appaltante €3.200.000,00, compresa nella base di gara e non soggetta a ribasso. Se il costo offerto è inferiore alla stima, serve dichiarazione giustificativa nella busta economica.",
+    "valore": "€3.200.000,00 stimati dalla stazione appaltante, compresi nell'importo a base di gara e non soggetti a ribasso. Offerta con costi inferiori richiede dichiarazione giustificativa in busta economica. Costo liquidato aggiornato bimestralmente da ANCE.",
     "citazioni": [
-      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "L'importo a base di gara comprende i costi della manodopera che la stazione appaltante, tenendo conto del D.M. 11.12.1978, ha stimato pari ad € 3.200.000,00."},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’operatore economico, che abbia indicato costi della manodopera inferiori rispetto a quelli stimati dalla Stazione appaltante, allega nella busta economica una specifica dichiarazione"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’importo a base di gara comprende i costi della manodopera che la stazione appaltante, tenendo conto del D.M. 11.12.1978, ha stimato pari ad € 3.200.000,00."},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "i costi della manodopera indicati nel precedente art. 3 non sono ribassabili."}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "Oneri da interferenze non soggetti a ribasso, determinati per ciascun contratto attuativo (importo complessivo non indicato). Il concorrente indica in offerta economica i propri costi aziendali di sicurezza quadriennali.",
+    "valore": "Oneri quadriennali per sicurezza da interferenze non soggetti a ribasso, non quantificati (“-”) nel quadro di gara, determinati per ciascun contratto attuativo. L'offerta deve indicare i costi aziendali per la sicurezza, con importo quadriennale stimato dall'operatore.",
     "citazioni": [
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’importo degli oneri per la sicurezza da interferenze verrà determinato con riferimento a ciascun contratto attuativo."},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "l’importo complessivo quadriennale delle misure di adempimento delle disposizioni in materia di salute e sicurezza da sostenere per l’esecuzione dell’appalto"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "dovrà puntualmente indicare i c.d. costi aziendali per l’adempimento delle disposizioni in materia di salute e sicurezza sui luoghi di lavoro"}
     ]
   },
   "corpo_misura": {
-    "valore": "Lavori di manutenzione edile (CPV 45452000-0, categoria prevalente, €7.800.000,00) e servizi gestionali di pronto intervento tecnico (CPV 71312000-8, €616.312,00). Lavori a misura; opere in economia max 20% dell'ordine.",
+    "valore": "Lotto unico, indivisibile. 01 Lavori di manutenzione edile €7.800.000,00 (categoria prevalente, CPV 45452000-0, vedi contraddizioni); 02 Servizi gestionali di pronto intervento tecnico €616.312,00 (CPV 71312000-8). Lavori a misura o in economia, con economia max 20% dell'ordine.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "02 Servizi Gestionali di Pronto Intervento Tecnico (cd. accessori di gestione)"},
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "l’importo delle opere in economia non può essere superiore al 20% del valore totale dell’ordine stesso"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’appalto è, pertanto, costituito da un lotto unico."},
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "Il computo delle forniture ed opere viene eseguito, in dipendenza delle esigenze di condotta dei lavori, a misura o ad economia"}
     ]
   },
   "durata": {
-    "valore": "Accordo quadro di 4 anni decorrenti dalla stipula della Convenzione, prorogabile di 6 mesi se non sono impegnati tutti i fondi. Proroga tecnica per la nuova procedura. Il procedimento di gara dura 9 mesi dalla pubblicazione del bando.",
+    "valore": "4 anni dalla stipula dell'Accordo Quadro (Disciplinare, Capitolato, Schema). Proroga di 6 mesi se fondi non impegnati; proroga tecnica eccezionale per concludere la nuova procedura. Tempo di ogni contratto attuativo indicato nell'Ordine di Lavoro. Lo Schema cita affidamento triennale (vedi contraddizioni).",
     "citazioni": [
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "La durata dell’appalto (accordo quadro) è di 4 (quattro) anni decorrenti dalla data di stipula della Convenzione di Accordo Quadro."},
-      {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "Tale durata potrà essere prorogata per ulteriori 6 (sei) mesi,"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Tale durata potrà essere prorogata per ulteriori 6 (sei) mesi, nel caso in cui alla scadenza temporale non siano stati impegnati tutti i fondi di pertinenza del presente accordo."}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
-    "valore": "Accordo quadro con unico operatore economico. Gli affidamenti avvengono con Contratti Attuativi/Ordini di Lavoro (ODL), quantificati applicando il ribasso ai prezzi unitari. Il DUVRI è redatto per ciascun contratto attuativo.",
+    "valore": "Accordo quadro con unico operatore economico, procedura aperta, stipula elettronica. Esecuzione tramite Ordini di Lavoro (contratti attuativi), che non obbligano all'emissione. Preventivo entro 10 giorni, ODL firmato entro 3 giorni, urgenze entro 24 ore; aumento fino a un quinto; accordo bonario tra 5% e 15%.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Trattandosi di Accordo Quadro, il DUVRI (Documento di valutazione dei rischi) verrà redatto in riferimento a ciascun contratto attuativo"},
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "L’Accordo Quadro pertanto regolamenta gli a?idamenti speciﬁci (Contratti Attuativi)"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "per la conclusione di un accordo quadro con un unico operatore economico per lavori di manutenzione edile"},
+      {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "la stipula del presente accordo quadro non obbliga la Stazione Appaltante a concludere i “contratti attuativi”"}
     ]
   },
   "soa_categorie_classifiche": {
-    "valore": "Categoria prevalente OG1, classifica VI (Edifici civili e industriali). Attestazione SOA adeguata ai lavori e all'importo globale; avvalimento SOA consentito. Eventuali categorie scorporate non riportate nei passaggi disponibili.",
+    "valore": "OG1 classifica VI, categoria prevalente. Richiesta attestazione SOA in corso di validità per categoria e classifica adeguata ai lavori. Avvalimento SOA ammesso con contratto firmato digitalmente; mancata indicazione delle risorse non sanabile.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Edifici Civili ed Industriali OG1-VI"},
-      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "Attestazione di qualificazione in corso di validità rilasciata da Società di Attestazione (SOA), per categoria e classifica adeguata ai lavori compresi nell'accordo quadro e"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Lavorazioni Categoria e Classifica Edifici Civili ed Industriali OG1-VI"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Attestazione di qualificazione in corso di validità rilasciata da Società di Attestazione (SOA), per categoria e classifica adeguata ai lavori compresi nell’accordo quadro"}
     ]
   },
   "subappalto": {
-    "valore": "Consentito ai sensi dell'art. 119 D.Lgs 36/2023 solo con indicazione delle prestazioni in offerta, altrimenti vietato. La prevalente OG1 non è subappaltabile. Impegno a subappaltare alle PMI una quota minima del 20%. Contratto da depositare 20 giorni prima dell'inizio.",
+    "valore": "Consentito nei limiti dell'art. 119 D.lgs. 36/2023 e va indicato in offerta, altrimenti vietato. Vietato affidare la prevalente esecuzione OG1 (nullo). Responsabilità solidale. Quota minima 20% a PMI. Contratto depositato 20 giorni prima dell'inizio; autorizzazione entro 30 giorni.",
     "citazioni": [
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."},
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Non può essere affidata in subappalto la prevalente esecuzione delle lavorazioni relative alla categoria prevalente e cioè in questo caso alla categoria OG1."}
     ]
   },
   "criterio": {
-    "valore": "Procedura aperta con criterio dell'offerta economicamente più vantaggiosa sul miglior rapporto qualità/prezzo (art. 108 c.2 D.Lgs 36/2023). Lotto unico. Inversione procedimentale; aggiudicazione anche con una sola offerta valida.",
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 c. 2 D.lgs. 36/2023), procedura aperta ex art. 71. Gara telematica su portale GIADA.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "applicazione del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità prezzo"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "con applicazione del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità prezzo"},
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Criterio Aggiudicazione Offerta economicamente più vantaggiosa"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Offerta tecnica max 75 punti; offerta economica max 25 punti con formula Pe = 25 x Ra/Rmax. Ra è calcolato dalla piattaforma sommando lavori al netto del ribasso e valore offerto per il Pronto Intervento. Certificazioni tabellate: ISO 14001, ISO 45001, ISO 37001, UNI/PdR 125:2022.",
+    "valore": "Tecnica 75 punti, economica 25 punti. Pe = 25 x Ra/Rmax, dove Ra somma valore lavori al netto del ribasso e valore offerto per il Pronto Intervento. Criteri tecnici: professionalità 16, gestione AQ 12, ambiente 8, sicurezza 10, CAM 6, ruoli direttivi 8, pronto intervento 10, certificazioni 8. Coefficienti discrezionali da Ottimo 1,00 a Insufficiente 0,00.",
     "citazioni": [
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Pe = 25 x Ra/Rmax"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Offerta tecnica 75"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Offerta tecnica 75 Offerta economica 25 TOTALE 100"}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Offerte anormalmente basse se i punti prezzo e la somma dei punti altri elementi sono entrambi almeno 4/5 del massimo. Calcolo dell'anomalia solo con almeno 3 offerte ammesse. Esclusione automatica per art. 94; art. 95 previo contraddittorio. Elenco delle cause troncato nel testo.",
+    "valore": "Anomalia se punteggio prezzo e somma degli altri elementi sono entrambi ≥ 4/5 dei punti massimi; calcolo se offerte ammesse ≥ 3. Escluse le offerte oltre la base d'asta (PI €616.312,00; quadriennale €8.416.312,00). Vietate offerte alternative e condizionate. Offerta tecnica priva di dati economici, pena esclusione.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Sono considerate anormalmente basse le offerte che presentano sia i punti relativi al prezzo, sia la somma dei punti relativi agli altri elementi di valutazione"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il calcolo è effettuato ove il numero delle offerte ammesse sia pari o superiore a 3 (tre)."}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "entrambi pari o superiori ai quattro quinti dei corrispondenti punti massimi previsti in gara."},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’offerta tecnica deve essere priva di qualsivoglia indicazione di carattere economico, pena l’esclusione dalla gara."}
     ]
   },
   "sopralluogo": {
-    "valore": "Non obbligatorio. La rettifica del 07/12/2026 (delibera 1944/2026, pubblicata il 07/12/2026 11:39) ha eliminato il sopralluogo obbligatorio e il Modulo Sopralluogo; la SA si riserva la condizione discrezionale dell'art. 92 D.Lgs 36/2023.",
+    "valore": "RETTIFICATO: il sopralluogo obbligatorio (art. 12 Disciplinare) è stato eliminato con delibera 1944 del 04/12/2026, pubblicata il 07/12/2026 11:39; resta solo una condizione discrezionale della stazione appaltante. Il Capitolato prevede comunque una dichiarazione di presa visione dei luoghi.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il sopralluogo non è previsto."},
-      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "si ritiene non necessario il sopralluogo obbligatorio riservando alla Stazione Appaltante la suddetta condizione discrezionale prevista dall'art. 92 del D.Lgs 36/2023;"}
+      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "si ritiene non necessario il sopralluogo obbligatorio riservando alla Stazione Appaltante la suddetta condizione discrezionale"},
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "di aver approfonditamente preso visione dei luoghi interessati dai lavori, di tutte le interferenze comunque connesse con essi"}
     ]
   },
   "scadenza_offerte": {
-    "valore": "Presentazione offerte entro il 12/01/2027 ore 16:00 (ora italiana), secondo la pagina portale; offerta irricevibile oltre l'ora e il giorno indicati sulla PAD. Prima seduta pubblica 13/01/2027 ore 10:00.",
+    "valore": "Offerte entro 12/01/2027 ore 16:00 (ora italiana) sulla PAD GIADA, pena irricevibilità (dato da pagina portale). Prima seduta pubblica 13/01/2027 ore 10:00. Eventuale proroga limitata a 48 ore con rettifica del bando.",
     "citazioni": [
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Presentare le offerte entro il 12/01/2027 ore 16:00:00 [Ora Italiana]"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’offerta deve pervenire entro e non oltre l’ora e il giorno indicati sulla PAD a pena di irricevibilità."}
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data I Seduta 13/01/2027 ore 10:00:00 [Ora Italiana]"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "Termine richiesta quesiti 29/12/2026 ore 16:00 (portale). Quesiti scritti da inoltrare almeno 14 giorni prima della scadenza offerte, tramite sezione Chiarimenti della PAD; risposte almeno 6 giorni prima.",
+    "valore": "Termine richiesta quesiti 29/12/2026 ore 16:00 (portale). Risposte pubblicate almeno 6 giorni prima della scadenza offerte.",
     "citazioni": [
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Termine Richiesta Quesiti 29/12/2026 ore 16:00:00 [Ora Italiana]"},
-      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "E possibile ottenere chiarimenti sulla presente procedura mediante la proposizione di quesiti scritti da inoltrare almeno 14 giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "fornite in formato elettronico almeno 6 giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Garanzia provvisoria 2% dell'importo appalto, validità 240 giorni; importo indicato €154.133,60 incongruente con il calcolo (vedi contraddizioni). Riduzioni: 30% ISO 9000, 50% MPMI, 10% fideiussione digitale, cumulo max 20%. Definitiva ex art. 117.",
+    "valore": "Garanzia provvisoria 2% (quinto incluso), indicata €154.133,60, che non coincide con il 2% calcolato (vedi da_chiarire). Validità 240 giorni. Riduzioni 30% (ISO 9000), 50% MPMI, 10% fideiussione digitale. Definitiva ex art. 117. Polizza tutti i rischi per contratto attuativo; RCT min €5.000.000.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."},
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "avere validità per 240 (duecentoquaranta) giorni dalla data di presentazione dell’offerta"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Rate di acconto trimestrali a prescindere dall'importo eseguito, fino al 95% dell'importo contrattuale; ritenuta 0,50% liquidata nel conto finale; DURC prima di ogni pagamento; pagamento dopo i collaudi; canone del servizio gestionale trimestrale posticipato.",
+    "valore": "Acconti/SAL trimestrali al netto di ribasso e ritenuta 0,50% (liquidata nel conto finale); 95% dell'importo prima del collaudo, 5% nel conto finale. Pagamento subordinato a DURC valido. Fatture elettroniche con CIG e ordine; pagamento dopo collaudo e ordine elettronico ASL. Rata di saldo con fideiussione.",
     "citazioni": [
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "Le rate di acconto sono dovute, con le limitazioni di cui al comma 7, ogni trimestre a prescindere dall’importo dei lavori eseguiti"},
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "Il pagamento degli stati di avanzamento lavori è subordinato all’acquisizione, da parte della Stazione Appaltante, del DURC in corso di validità"}
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "Il pagamento degli stati di avanzamento lavori è subordinato all’acquisizione, da parte della Stazione Appaltante, del DURC in corso di validità dell’Appaltatore e degli eventuali subappaltatori"},
+      {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "I pagamenti vengono disposti nei termini di legge a seguito di ordine elettronico che verrà emesso dalla ASL dopo il rilascio dei collaudi da parte del D.L."}
     ]
   },
   "penali": {
-    "valore": "Ritardo nell'ultimazione: 1,5 per mille al giorno sul contratto attuativo; accessoria 0,5 per mille; pronto intervento €50/ora oltre il limite; €500 al giorno per sospensioni ingiustificate; maggiorazione 10% sugli interventi sostitutivi. Tetto 10% (base da verificare).",
+    "valore": "Ritardo ultimazione 1,5 per mille giornaliero del contratto attuativo; accessorie 0,5 per mille; pronto intervento €50/ora oltre le due ore; €500 per giorno di sospensione ingiustificata; maggiorazione 10% sulle spese sostitutive. Tetto 10% (base: contratto attuativo o contratto complessivo, vedi contraddizioni). Risoluzione per ritardo oltre il 30%.",
     "citazioni": [
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "per ogni giorno naturale consecutivo di ritardo viene applicata la penale di valore pari all'1,5 per mille"},
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "verrà applicata una penale di € 50,00/ora conteggiata a partire dall’ora successiva al limite ﬁssato nel par. 58;"}
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "per ogni giorno naturale consecutivo di ritardo viene applicata la penale di valore pari all'1,5 per mille dell’importo del contratto attuativo"},
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "non può superare il 10 per cento dell’importo del contratto attuativo; qualora i ritardi o le inadempienze siano tali da comportare una penale di importo superiore"}
     ]
   },
   "anac_bollo": {
-    "valore": "Contributo ANAC €220,00 a pena di inammissibilità, secondo disciplinare rettificato (07/12/2026); la delibera 1788 riporta €880,00 (vedi contraddizioni). Imposta di bollo €16,00 via F24, @e.bollo o marca; copia del contrassegno in PDF; modulo Allegato E.",
+    "valore": "Contributo ANAC €220,00 (delibera ANAC 524/2025), pagamento condizione di ammissibilità; RUP verifica con soccorso istruttorio. Imposta di bollo €16,00 tramite F24/@e.bollo o marca da bollo, con modulo Allegato E. Dichiarazione di pagamento ANAC nella Domanda, a pena di inammissibilità.",
     "citazioni": [
       {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "per un importo pari ad € 220,00, secondo le modalità di cui alla delibera ANAC n. 524 del 22 dicembre 2025"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato tramite F24, bollo virtuale"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il pagamento del contributo è condizione di ammissibilità dell’offerta."}
     ]
   },
   "condizioni_partecipazione": {
-    "valore": "Requisiti di ordine generale (art. 94-95), iscrizione al Registro Imprese o Albo artigiani, SOA OG1-VI. Avvalimento ammesso per la SOA, non per ordine generale né iscrizione. Iscrizione White List per attività a rischio. Operatori con 15-50 dipendenti: relazione di genere.",
+    "valore": "Iscrizione Registro Imprese o Albo artigiani per attività pertinenti. CCNL F012 (equivalenti F015, F018). Obbligo, a pena di esclusione, di assunzioni under 36 per almeno il 30%. White list e patente a crediti per SOA pari o superiore alla III. Concordato: relazione di professionista. Patto di integrità: assenza di rapporti continuativi con la stazione nei 5 anni.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla Camera di commercio."},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta dipendenti"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane per attività pertinenti con quelle oggetto della presente procedura di gara."},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "assicurare una quota pari ad almeno il 30% delle assunzioni necessarie per l’esecuzione del contratto"}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Presentazione solo tramite PAD GIADA, con firma digitale del legale rappresentante. Buste: A documentazione amministrativa, B offerta tecnica (max 30 facciate A4, Times New Roman 12, senza dati economici), C offerta economica. Offerte alternative vietate. Ammesse forme singole e associate.",
+    "valore": "Procedura interamente telematica sulla PAD GIADA (registrazione al Portale, pulsante Partecipa). Busta A amministrativa (domanda, DGUE, garanzia, bollo, patto di integrità, avvalimento); Busta B tecnica (max 30 facciate A4); Busta C economica. Firma digitale, file max 100 MB, offerta vincolante 240 giorni.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "A – Documentazione amministrativa; B – Offerta tecnica C – Offerta economica"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Non è consentita la presentazione di offerte alternative, a pena di esclusione dalla gara."}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "La presente procedura è interamente svolta tramite la PAD accessibile all’indirizzo https://giada.areacom.eu/portale/."},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’operatore economico utilizza la sezione della PAD denominata “Busta documentazione” per allegare la seguente documentazione:"}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Accordo quadro con unico operatore per lavori di manutenzione edile e accessori di gestione su immobili in uso alla ASL Lanciano-Vasto-Chieti: manutenzione ordinaria e straordinaria, pronto intervento anche h24, servizio tecnico gestionale e call center. Lavori specificati con ODL.",
+    "valore": "Accordo quadro per manutenzione edile e accessori di gestione (pronto intervento tecnico, Centrale Operativa, sistema informativo) su immobili in uso alla ASL Lanciano-Vasto-Chieti. Luogo di esecuzione Chieti (NUTS ITF14). Manutenzione straordinaria civile su edifici dello Stato Patrimoniale.",
     "citazioni": [
-      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "Gara, procedura aperta, per la conclusione di un accordo quadro con un unico operatore economico per lavori di manutenzione edile e accessori di gestione da eseguirsi su immobili in uso a qualsiasi titolo alla ASL Lanciano-Vasto-Chieti."},
-      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "lavori manutentivi non propriamente già definiti al momento dell’aggiudicazione ma che saranno specificati nel corso del contratto da opportuni Ordini di Lavoro (ODL)”"}
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "lavori di manutenzione edile e accessori di gestione da eseguirsi su immobili in uso a qualsiasi titolo alla ASL Lanciano-Vasto-Chieti"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il luogo di svolgimento del servizio/consegna della fornitura è Chieti (codice NUTS: ITF14)."}
     ]
   },
   "quantita_principali": {
-    "valore": "Non indicate nei documenti esaminati. Tabella siti (Allegato D) con elenco immobili, comune, ubicazione, dati catastali e superficie (ultima riga 103). Elenco indicativo e non esaustivo.",
+    "valore": "Nessuna quantità contrattuale: elenco indicativo e non esaustivo di 103 ubicazioni (Allegato D), su più comuni. Importi e quantità dipendono dagli Ordini di Lavoro. La maggior parte dei lavori si svolgerà nei presidi ospedalieri.",
     "citazioni": [
       {"doc": "Allegato D - Tabella Siti.pdf", "testo": "103 M022 VILLA SANTA MARIA VIA ROMA, 2 10 4273 C/1"},
-      {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "L’elenco degli immobili pubblicato in fase di indizione è indicativo e non esaustivo;"}
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "Gli interventi, riguardanti gli immobili descritti nello Stato Patrimoniale e rispettive pertinenze, possono riassumersi, a titolo meramente indicativo e non esaustivo"}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Permessi necessari (VV.F., ASL, Comune, Arpa, INAIL) ottenuti e ritirati a carico dell'appaltatore. DL e Coordinatore per la Sicurezza da nominare con successivo provvedimento.",
+    "valore": "Permessi necessari da ottenere e ritirare a carico dell'appaltatore presso enti terzi (VV.F., ASL, Comune, INAIL, Arpa). Conformità alle NTC 2018 e ai CAM (DM 24/11/2025). Pratiche e denunce per variazioni di impianti a carico dell'appaltatore.",
     "citazioni": [
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "dovrà provvedere ad ottenere e ritirare materialmente tutti i permessi necessari"},
-      {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "le figure di Direttore dei Lavori e del Coordinatore per la Sicurezza, inerente l’Appalto in disamina saranno nominate con successivo provvedimento"}
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "l'Appaltatore dovrà provvedere ad ottenere e ritirare materialmente tutti i permessi necessari"},
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "sarà ad esclusivo carico dell'appaltatore l'esecuzione di tutte le pratiche necessarie"}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Lavori in strutture sanitarie: orari anche prefestivi, festivi o fuori attività sanitaria, con garanzia di conservazione dei livelli di esercizio; accessi per mezzi di soccorso e VV.F.; DUVRI per ogni contratto attuativo; sede operativa in provincia di Chieti.",
+    "valore": "Lavori in struttura sanitaria: continuità di esercizio, minori disagi possibili, orari concordati con Direzione Reparto, DL e CSE. Lavori anche prefestivi/festivi senza maggiori compensi. Attività a rischio infiltrazione solo per imprese in White List. DUVRI redatto per ciascun contratto attuativo.",
     "citazioni": [
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "con garanzia assoluta della conservazione dei livelli di esercizio della struttura sanitaria"},
-      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "con particolare riferimento alla garanzia degli accessi e dei passaggi dei mezzi di soccorso, ambulanze, VV.F. ecc."}
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "procurando i minori disagi possibili al funzionamento delle strutture sanitarie."},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "possono essere svolte esclusivamente da imprese (appaltatrici, subappaltatrici e/o subaffidatarie) iscritte nell’elenco dei fornitori, prestatori di servizi ed esecutori di lavori non soggetti a tentativo di infiltrazione mafiosa (White List)."}
     ]
   },
   "committente": {
-    "valore": "ASL Lanciano-Vasto-Chieti (Azienda Sanitaria Locale n. 2), codice fiscale e partita IVA 02307130696. RUP: Ing. Filippo Manci, Direttore UOC Investimenti, Patrimonio e Manutenzione (la figura resta in capo al Direttore Responsabile UOC).",
+    "valore": "ASL 2 Lanciano-Vasto-Chieti, Via dei Vestini snc Chieti, P.IVA 02307130696. Indizione con delibera 1788 del 13/11/2026, rettificata con delibera 1944 del 04/12/2026. RUP: Ing. Filippo Manci (vedi contraddizioni). Firmatario contratto: Mauro Palmieri.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il Responsabile unico del progetto (RUP) è l’Ing. Filippo MANCI, Direttore UOC Investimenti, Patrimonio e Manutenzione."},
-      {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "la figura di R.U.P. resta in capo al Direttore Responsabile U.O.C. Investimenti, Patrimonio e Manutenzione"}
+      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "Con atto deliberativo n. 1788 del 13 novembre 2026, l’ASL Lanciano-Vasto-Chieti ha deciso di concludere un accordo quadro"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il Responsabile unico del progetto (RUP) è l’Ing. Filippo MANCI, Direttore UOC Investimenti, Patrimonio e Manutenzione."}
     ]
   },
   "foro_controversie": {
-    "valore": "Controversie di gara: TAR Abruzzo (sezione staccata di Pescara). Controversie contrattuali: Foro esclusivo di Pescara, dopo eventuale accordo bonario negativo.",
+    "valore": "Per la procedura di gara è competente il TAR Abruzzo, sezione staccata di Pescara; per il contratto è competente in via esclusiva il Foro di Pescara.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il TAR Abruzzo"},
+      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il TAR Abruzzo - Sez. staccata di Pescara;"},
       {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "è competente, in via esclusiva, il Foro di Pescara."}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Revisione prezzi: 90% della variazione oltre il 3% (lavori) e oltre il 5% (pronto intervento). Quota almeno 30% delle assunzioni riservata a giovani under 36, a pena di esclusione. CCNL edile F012 o equivalente. Rispetto CAM e protocollo di legalità, a pena di esclusione.",
+    "valore": "CIG BDE9F6AF20 (portale). Rettifica delibera 1944 del 04/12/2026, pubblicata 07/12/2026 11:39: sopralluogo non obbligatorio, Allegati A e B rettificati. Tra l'altro: POS entro 30 giorni dall'aggiudicazione; tracciabilità L. 136/2010 (pena nullità); dichiarazione sull'uso dell'IA; inversione procedimentale; divieto di sospendere le prestazioni.",
     "citazioni": [
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "superiore al tre per cento, dell’importo complessivo, i prezzi sono aggiornati, nella misura del novanta per cento della variazione stessa"},
-      {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "ad assicurare una quota pari ad almeno il 30% delle assunzioni necessarie per l’esecuzione del contratto"}
+      {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "Il presente atto viene pubblicato all’Albo Pretorio informatico della Asl 2 Abruzzo — Lanciano Vasto Chieti per 15 gg. consecutivi a partire dal 04/12/2026"},
+      {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "La stazione appaltante stabilisce di ricorrere all’inversione procedimentale."}
     ]
   },
   "contraddizioni": [
     {
-      "titolo": "Importo di gara: base d'asta, importo appalto portale e importo con somme a disposizione",
-      "dettaglio": "Il disciplinare rettificato indica base di gara €8.416.312,00 IVA esclusa; il portale indica importo appalto €10.099.574,40 (valore globale stimato con quinto); la delibera 1788 indica €10.437.106,88 comprensivi di somme a disposizione. Da verificare sugli originali.",
+      "titolo": "Importo a base di gara",
+      "dettaglio": "Il Disciplinare rettificato indica €8.416.312,00 come importo quadriennale a base di gara; la pagina del portale indica €10.099.574,40 (che coincide con il valore globale stimato con quinto). Non è indicata una rettifica esplicita che spieghi il cambio.",
       "citazioni": [
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "A) Importo quadriennale a base di gara €8.416.312,00"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo Appalto 10.099.574,40 (Iva Esclusa)"},
-        {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "per la somma complessiva di € 10.437.106,88, comprensiva di somme a base d’asta e somme a disposizione dell’Amministrazione"}
+        {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "A) + B) Importo quadriennale complessivo di gara €8.416.312,00"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo Appalto 10.099.574,40 (Iva Esclusa)"}
       ]
     },
     {
-      "titolo": "CPV della prestazione principale",
-      "dettaglio": "Il disciplinare (rettificato) indica CPV 45452000-0 per i lavori di manutenzione; il portale indica 45453000-7 'Lavori di riparazione e ripristino'.",
+      "titolo": "Importo della garanzia provvisoria",
+      "dettaglio": "Il 2% dell'importo complessivo indicato come base di calcolo non corrisponde all'importo di €154.133,60 riportato. Il 2% di €10.099.574,40 è €201.991,49; il 2% di €8.416.312,00 è €168.326,24.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "pari al 2% dell’importo complessivo dell’appalto"},
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."}
+      ]
+    },
+    {
+      "titolo": "Durata dell'accordo quadro",
+      "dettaglio": "La delibera di rettifica indica 4 anni; la premessa dello schema di accordo quadro parla di affidamento triennale.",
+      "citazioni": [
+        {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "per una tempistica pari a anni 4;"},
+        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "disponendo l’affidamento triennale dei lavori di manutenzione edile e degli accessori di gestione"}
+      ]
+    },
+    {
+      "titolo": "Codice CPV principale dei lavori",
+      "dettaglio": "Il Disciplinare rettificato indica CPV 45452000-0 per i lavori di manutenzione edile; la tabella di indizione sul portale indica 45453000-7.",
       "citazioni": [
         {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "45452000-0 P €7.800.000,00"},
         {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "45453000-7 - Lavori di riparazione e ripristino"}
       ]
     },
     {
-      "titolo": "Durata dell'accordo quadro: triennale o quadriennale",
-      "dettaglio": "Lo schema di accordo parla di affidamento triennale; disciplinare e delibera indicano 4 anni decorrenti dalla stipula.",
-      "citazioni": [
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "disponendo l’affidamento triennale dei lavori di manutenzione edile e degli accessori di gestione"},
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "La durata dell’appalto (accordo quadro) è di 4 (quattro) anni decorrenti dalla data di stipula della Convenzione di Accordo Quadro."}
-      ]
-    },
-    {
-      "titolo": "Garanzia provvisoria: importo non coerente con il 2%",
-      "dettaglio": "Il testo indica il 2% dell'importo complessivo (incluso quinto d'obbligo), ma l'importo indicato di €154.133,60 non corrisponde né al 2% di €10.099.574,40 (€201.991,49) né al 2% di €8.416.312,00 (€168.326,24).",
-      "citazioni": [
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo)"},
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "e, quindi, pari ad € 154.133,60."}
-      ]
-    },
-    {
-      "titolo": "Contributo ANAC",
-      "dettaglio": "Il disciplinare rettificato indica €220,00; il quadro economico della delibera 1788 indica €880,00. Da verificare.",
+      "titolo": "Oneri ANAC",
+      "dettaglio": "Il Disciplinare fissa il contributo ANAC a €220,00; la delibera di indizione, nel quadro somme a disposizione, indica Oneri ANAC €880,00 (la riga citata riporta l'IVA su A nella stessa tabella).",
       "citazioni": [
         {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "per un importo pari ad € 220,00, secondo le modalità di cui alla delibera ANAC n. 524 del 22 dicembre 2025"},
-        {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "Oneri ANAC € 880,00"}
-      ]
-    },
-    {
-      "titolo": "Cumulabilità delle riduzioni della garanzia provvisoria",
-      "dettaglio": "La domanda afferma che la riduzione del 50% non è cumulabile con quella del 30%; la sintesi degli appunti indicava riduzioni cumulabili (RTI). Il limite complessivo è max 20%. Da chiarire.",
-      "citazioni": [
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Riduzione del 30% in caso di possesso della certificazione di qualità conforme alle norme europee della serie UNI CEI ISO 9000."},
-        {"doc": "Allegato B - Domanda di partecipazione rettificata.pdf", "testo": "Si ricorda che questa riduzione non è cumulabile con quella di cui al punto precedente."},
-        {"doc": "Allegato B - Domanda di partecipazione rettificata.pdf", "testo": "con il vincolo che la somma non può superare il 20%"}
-      ]
-    },
-    {
-      "titolo": "Soglia del 10% per le penali: base di calcolo",
-      "dettaglio": "Nell'art. 10 dello schema il tetto è riferito al singolo contratto attuativo; nell'art. 21 al valore contrattualizzato; il capitolato lo riferisce all'importo contrattuale. Possibile incoerenza.",
-      "citazioni": [
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "Le penali non potranno comunque superare il 10% (dieci per cento) dell’importo del singolo contratto attuativo"},
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "Avvenuta applicazione di penali per un ammontare superiore al 10% del valore contrattualizzato;"},
-        {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "L’importo complessivo delle penali irrogate ai sensi dei commi precedenti non può superare il 10 per cento dell’importo contrattuale;"}
-      ]
-    },
-    {
-      "titolo": "Sopralluogo: dichiarazione in offerta o in fase di contratto attuativo",
-      "dettaglio": "Il capitolato richiede la dichiarazione di presa visione dei luoghi in offerta; lo schema di accordo la richiede in fase di contratto attuativo. Il disciplinare rettificato prevede che il sopralluogo non sia previsto.",
-      "citazioni": [
-        {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "di aver approfonditamente preso visione dei luoghi interessati dai lavori"},
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "di aver approfonditamente preso visione dei luoghi interessati dai lavori, di tutte le interferenze comunque connesse con essi"},
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il sopralluogo non è previsto."}
+        {"doc": "Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "IVA 22% su A € 1.851.588,64"}
       ]
     },
     {
       "titolo": "Data della delibera di programmazione n. 1548",
-      "dettaglio": "La stessa delibera è datata 30/09/2026 nel quadro di riga e 30/11/2026 nella scheda contabile.",
+      "dettaglio": "La stessa delibera riporta date diverse per la programmazione n. 1548: 30/09/2026 e 30/11/2026.",
       "citazioni": [
-        {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "approvato con Delibera DG n. 1548 del 30/09/2026"},
-        {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "La programmazione approvata con Deliberazione n. 1548/2026 del 30/11/2026"}
+        {"doc": "Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "approvato con Delibera DG n. 1548 del 30/09/2026"},
+        {"doc": "Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "La programmazione approvata con Deliberazione n. 1548/2026 del 30/11/2026"}
       ]
     },
     {
-      "titolo": "Numerazione degli allegati",
-      "dettaglio": "Il disciplinare cita Allegato 3 per il Capitolato; il portale cita Allegato C (e D, E, F per gli altri allegati). Da verificare quali nomi sono in vigore.",
+      "titolo": "Firmatario della proposta di delibera",
+      "dettaglio": "La proposta di indizione è firmata da Filippo Manci (13/11/2026); la proposta della delibera di rettifica è firmata da Angelo De Marco (dirigente ff, 03/12/2026).",
       "citazioni": [
-        {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "Allegato 3 — Capitolato Tecnico;"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Allegato C - Capitolato Tecnico Allegato C - Capitolato Tecnico.pdf"}
+        {"doc": "Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "datata 13/11/2026, firmata da FILIPPO MANCI"},
+        {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "datata 03/12/2026, firmata da ANGELO DE MARCO"}
+      ]
+    },
+    {
+      "titolo": "Nomina di Direttore dei Lavori e Coordinatore per la Sicurezza",
+      "dettaglio": "La delibera rinvia la nomina a successivo provvedimento; lo schema di contratto prevede che la nomina avvenga con la stipula.",
+      "citazioni": [
+        {"doc": "Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "le figure di Direttore dei Lavori e di Coordinatore per la Sicurezza, inerente l’Appalto in disamina saranno nominate con successivo provvedimento;"},
+        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "Con la stipula del presente contratto l’ASL nomina"}
+      ]
+    },
+    {
+      "titolo": "Base del tetto delle penali",
+      "dettaglio": "Il Capitolato indica il tetto del 10% sull'importo del contratto attuativo in un punto e sull'importo contrattuale in un altro. Lo schema applica il 10% del singolo contratto attuativo.",
+      "citazioni": [
+        {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "non può superare il 10 per cento dell’importo del contratto attuativo; qualora i ritardi o le inadempienze siano tali da comportare una penale di importo superiore"},
+        {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "non può superare il 10 per cento dell'importo contrattuale"}
+      ]
+    },
+    {
+      "titolo": "Riduzione del 10% della garanzia provvisoria",
+      "dettaglio": "Il Disciplinare riconosce il 10% per certificazioni elencate; la Domanda di partecipazione lo riconosce per fideiussione digitale. Non è chiaro quale sia la condizione valida.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Riduzione del 30% in caso di possesso della certificazione di qualità conforme alle norme europee della serie UNI CEI ISO 9000."},
+        {"doc": "Allegato B - Domanda di partecipazione rettificata.pdf", "testo": "10% per aver presentato una fideiussione, emessa e firmata digitalmente, gestita mediante ricorso a piattaforma ovvero verificabile per via telematica"}
+      ]
+    },
+    {
+      "titolo": "Sopralluogo",
+      "dettaglio": "Il Disciplinare rettificato non prevede il sopralluogo, mentre il Capitolato richiede una dichiarazione di aver preso visione dei luoghi per ogni lavoro.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Il sopralluogo non è previsto."},
+        {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "di aver approfonditamente preso visione dei luoghi interessati dai lavori, di tutte le interferenze comunque connesse con essi"}
+      ]
+    },
+    {
+      "titolo": "Criteri tecnici non sommabili fino a 75 punti",
+      "dettaglio": "Le voci di punteggio tecnico (con 8.4 senza valore esplicito) non risultano chiaramente sommabili fino a 75.",
+      "citazioni": [
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "TOTALE PUNTEGGIO 75"},
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "8.4 Certificazione per la parità di genere UNI/PdR 125:2022."}
       ]
     }
   ],
   "da_chiarire": [
     {
-      "titolo": "Importo da utilizzare per l'offerta",
-      "dettaglio": "Non è chiaro se l'importo di riferimento sia la base d'asta quadriennale (€8.416.312,00), il valore globale con quinto (€10.099.574,40) o l'importo con somme a disposizione. Chiedere conferma prima di calcolare le garanzie.",
+      "titolo": "Garanzia provvisoria non coerente con il 2%",
+      "dettaglio": "L'importo indicato di €154.133,60 non corrisponde al 2% di nessuna delle due basi di calcolo. Chiedere conferma dell'importo corretto prima di costituire la garanzia.",
       "citazioni": [
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "A) Importo quadriennale a base di gara €8.416.312,00"},
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Valore Globale Stimato €10.099.574,40"}
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "garanzia provvisoria pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo) e, quindi, pari ad € 154.133,60."}
       ]
     },
     {
-      "titolo": "CIG non compilato",
-      "dettaglio": "Il CIG risulta ancora come segnaposto in più documenti; va verificato il codice definitivo (CIG BDE9F6AF20 indicato dall'incarico).",
+      "titolo": "CIG non valorizzato nei documenti",
+      "dettaglio": "Nel Disciplinare il CIG è vuoto; nel Patto di integrità i campi CIG e CUP sono segnaposto. Il CIG BDE9F6AF20 compare solo nella pagina del portale.",
       "citazioni": [
         {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "CIG …"},
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "il CIG di gara: …………………"}
+        {"doc": "Accordo Quadro Manutenzione Edile Asl 2_Patto di integrit_.doc", "testo": "Via dei Vestini – S.N.C., Chieti – CIG: … - CUP: …"}
       ]
     },
     {
-      "titolo": "Garanzia definitiva: importo e modalità non compilati",
-      "dettaglio": "Nello schema di accordo importo e modalità della cauzione definitiva e l'importo massimo per l'incremento non sono compilati.",
+      "titolo": "Riferimento incrociato rotto sul malfunzionamento della PAD",
+      "dettaglio": "Il riferimento al paragrafo per il malfunzionamento della PAD e per la clausola di soccorso è rotto nel testo. Verificare il paragrafo corretto sull'originale.",
       "citazioni": [
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "ai sensi e per gli effetti dell’art. 117 del D.lgs. n. 36/2023, l’Appaltatore ha presentato la cauzione definitiva di € ……. mediante …………"},
-        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "L’ammontare della cauzione definitiva dovrà essere incrementato qualora si superi, entro l’importo massimo di € __________________"}
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Qualora si verifichi un mancato funzionamento o un malfunzionamento della PAD si applica quanto previsto al paragrafo"},
+        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Non sono sanabili: il mancato possesso dei prescritti requisiti di partecipazione"}
       ]
     },
     {
-      "titolo": "Elenco delle cause di esclusione per offerta anomala troncato",
-      "dettaglio": "Il testo si interrompe prima dell'elenco delle cause di esclusione dell'offerta anomala; verificare sul PDF originale.",
+      "titolo": "Riferimento al paragrafo 58 nelle penali di pronto intervento",
+      "dettaglio": "La penale di pronto intervento rinvia al 'par. 58' per il limite temporale, che non è identificabile nei documenti forniti. Chiedere il riferimento corretto.",
       "citazioni": [
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "L’offerta è esclusa in caso di:"}
+        {"doc": "Allegato C - Capitolato Tecnico.pdf", "testo": "verrà applicata una penale di € 50,00/ora conteggiata a partire dall'ora successiva al limite fissato nel par. 58"}
       ]
     },
     {
-      "titolo": "Criteri tabellati e punteggi poco leggibili",
-      "dettaglio": "La tabella dei punteggi dei criteri tabellati non è leggibile nel testo estratto; le certificazioni valgono solo se possedute e dichiarate, e per RTI/consorzi solo se tutte le imprese sono certificate.",
+      "titolo": "Quadro somme a disposizione e cauzione definitiva da compilare",
+      "dettaglio": "La cauzione definitiva nello schema ha importo e tipo da compilare. Chiedere la base di calcolo definitiva per la cauzione, che la stazione indica con riferimento all'art. 117.",
       "citazioni": [
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Criteri Tabellati (T) – Possesso di certificazioni in materia ambientale, sicurezza sui luoghi di lavoro, prevenzione corruzione e parità di genere"},
-        {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "Nel caso di partecipazione di RTI o Consorzi verrà attribuito il punteggio solo qualora tutti i componenti il RTI e tutte le Imprese"}
+        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "la cauzione definitiva di € ……. mediante …………..\""},
+        {"doc": "Allegato F - Schema di Accordo quadro.pdf", "testo": "ai sensi e per gli effetti dell’art. 117 del D.lgs. n. 36/2023"}
       ]
     },
     {
-      "titolo": "Riferimento al patto di integrità/protocollo di legalità non compilato",
-      "dettaglio": "Nella domanda il riferimento normativo o amministrativo del patto/protocollo è lasciato in bianco.",
+      "titolo": "Immobile indicato come dismesso nell'elenco",
+      "dettaglio": "Nella tabella siti è presente un edificio indicato come dismesso. Chiedere se rientra nel perimetro dei lavori.",
       "citazioni": [
-        {"doc": "Allegato B - Domanda di partecipazione rettificata.pdf", "testo": "di accettare il patto d’integrità/protocollo di legalità di cui ……… [indicare il riferimento normativo o amministrativo"}
+        {"doc": "Allegato D - Tabella Siti.pdf", "testo": "38 C632 CHIETI VIA DE LITIO 28 4379 1 A/2 4 540,00 25,5 vani FABBRICATI DISMESSO"}
       ]
     },
     {
       "titolo": "Dichiarazione sull'uso dell'intelligenza artificiale",
-      "dettaglio": "Va dichiarato in domanda se l'offerta tecnica è stata elaborata con sistemi di intelligenza artificiale; la scelta va fatta in modo consapevole.",
+      "dettaglio": "La dichiarazione è richiesta per l'offerta tecnica e per l'esecuzione. Chiedere la modalità di compilazione in caso di uso di sistemi di IA.",
       "citazioni": [
         {"doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf", "testo": "se nell’elaborazione dell’offerta tecnica si è avvalso dei sistemi di intelligenza artificiale"},
-        {"doc": "Allegato B - Domanda di partecipazione rettificata.pdf", "testo": "non si è avvalso di sistemi di intelligenza artificiale; o, in alternativa - si è avvalso di sistemi di intelligenza artificiale per la redazione dell’offerta tecnica"}
-      ]
-    },
-    {
-      "titolo": "Modulo sopralluogo ancora citato",
-      "dettaglio": "La delibera originaria cita un Modulo Sopralluogo (Allegato G), che la rettifica ha eliminato; verificare che non sia ancora presente nel portale.",
-      "citazioni": [
-        {"doc": "SU_DEL_4253217_Delibera DG Indizione Gara Accordo Quadro Edile Asl 2.pdf", "testo": "All. G - Modulo sopralluogo.pdf.p7m"},
-        {"doc": "DELIBERA N. 1944.2026 DEL 04 DICEMBRE 2026.pdf", "testo": "si reputa di rettificare la documentazione di Gara, nei contenuti dove si prevede il sopralluogo obbligatorio e in particolare nel “Disciplinare di Gara” e nella “Domanda di Partecipazione” e di eliminare il Modulo Sopralluogo;"}
+        {"doc": "Allegato B - Domanda di partecipazione rettificata.pdf", "testo": "DICHIARA, altresì, che nel caso di aggiudicazione, ai fini dell’espletamento delle prestazioni oggetto del contratto:"}
       ]
     }
   ]
 }
+```
