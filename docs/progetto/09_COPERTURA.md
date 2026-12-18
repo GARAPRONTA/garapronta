@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 17/12/2026 22:45 · 30 giorni · 807 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 18/12/2026 05:21 · 29 giorni · 778 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 483 su 807 (60%)**
-- Sulle gare con documenti pubblici (escluse 54 a inviti): **64%**
+- **Lette con i documenti: 468 su 778 (60%)**
+- Sulle gare con documenti pubblici (escluse 52 a inviti): **64%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 483 |
-| nessun file trovato | 154 |
+| ok | 468 |
+| nessun file trovato | 143 |
 | bloccata | 74 |
-| documenti riservati agli invitati | 54 |
-| sito non raggiungibile ora | 30 |
+| documenti riservati agli invitati | 52 |
+| sito non raggiungibile ora | 29 |
 | troppo lenta | 7 |
 | link senza file | 2 |
 | progetto su cloud da scaricare dall'Italia | 2 |
@@ -23,31 +23,30 @@ Ultimo aggiornamento: 17/12/2026 22:45 · 30 giorni · 807 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 94 |
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 67 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 65 |
-| gara a inviti (documenti solo agli invitati) | 54 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 31 |
+| da sistemare (lettore o sito) | 86 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 66 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 63 |
+| gara a inviti (documenti solo agli invitati) | 52 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 30 |
 | gara già chiusa: l'ente ha tolto i documenti | 13 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 38 | 71 | nessun file trovato 31, bloccata 27, sito non raggiungibile ora 8, documenti riservati agli invitati 4, link senza file 1 |
-| TuttoGare | 50 | 33 | documenti riservati agli invitati 31, nessun file trovato 2 |
-| Maggioli PortaleAppalti | 141 | 29 | sito non raggiungibile ora 14, nessun file trovato 12, progetto su cloud da scaricare dall'Italia 2, sito con certificato non valido 1 |
-| www.acquistinretepa.it | 1 | 21 | nessun file trovato 16, troppo lenta 4, bloccata 1 |
+| Traspare | 36 | 63 | bloccata 27, nessun file trovato 24, sito non raggiungibile ora 7, documenti riservati agli invitati 4, link senza file 1 |
+| TuttoGare | 50 | 31 | documenti riservati agli invitati 29, nessun file trovato 2 |
+| Maggioli PortaleAppalti | 131 | 29 | sito non raggiungibile ora 14, nessun file trovato 12, progetto su cloud da scaricare dall'Italia 2, sito con certificato non valido 1 |
+| www.acquistinretepa.it | 1 | 20 | nessun file trovato 15, troppo lenta 4, bloccata 1 |
 | acquisti.stradeanas.it | 0 | 17 | bloccata 15, nessun file trovato 2 |
 | piattaforma.asmecomm.it | 23 | 12 | documenti riservati agli invitati 12 |
-| app.albofornitori.it | 0 | 11 | nessun file trovato 11 |
-| intercenter.regione.emilia-romagna.it | 28 | 7 | nessun file trovato 6, troppo lenta 1 |
+| app.albofornitori.it | 0 | 10 | nessun file trovato 10 |
+| intercenter.regione.emilia-romagna.it | 27 | 7 | nessun file trovato 6, troppo lenta 1 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 2 | 7 | documenti riservati agli invitati 7 |
 | procurement-gruppoacea.app.jaggaer.com | 0 | 7 | bloccata 6, nessun file trovato 1 |
 | www.sintel.regione.lombardia.it | 11 | 6 | nessun file trovato 6 |
 | plures.acquistitelematici.it | 0 | 6 | nessun file trovato 6 |
 | www.cittametropolitana.torino.it | 5 | 5 | bloccata 5 |
-| www.fvgstrade.it | 0 | 4 | nessun file trovato 4 |
 | sardegnacat.regione.sardegna.it | 43 | 4 | nessun file trovato 4 |
 | www.ariaspa.it | 4 | 4 | nessun file trovato 4 |
 | eprocurement.gruppofs.it | 0 | 4 | bloccata 4 |
@@ -55,6 +54,7 @@ Ultimo aggiornamento: 17/12/2026 22:45 · 30 giorni · 807 gare di lavori (bandi
 | www.empulia.it | 0 | 4 | nessun file trovato 4 |
 | cloudanac.cittametropolitana.na.it:9191 | 1 | 3 | sito non raggiungibile ora 3 |
 | eappalti.regione.fvg.it | 0 | 3 | nessun file trovato 2, bloccata 1 |
+| www.fvgstrade.it | 0 | 3 | nessun file trovato 3 |
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | publicasaspa.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | provincia-enna.acquistitelematici.it | 2 | 2 | nessun file trovato 2 |
