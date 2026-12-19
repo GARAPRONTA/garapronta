@@ -3,77 +3,82 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: richiesta o no, e di quale importo",
-    "dettaglio": "Il disciplinare la richiede a pena di esclusione con importo in bianco, ma subito dopo dice che non è richiesta. Il rinvio è al 2%. Rischio di esclusione o di costo inutile.",
-    "domanda": "La garanzia provvisoria è richiesta per questa gara? In caso affermativo, quale importo?",
+    "titolo": "Garanzia provvisoria: richiesta o no, e per quale importo",
+    "dettaglio": "Il disciplinare dice che l'offerta è corredata, a pena di esclusione, da una garanzia provvisoria, ma l'importo è vuoto. Compare anche l'opzione 'NON è richiesta', non barrata, e la busta A elenca la garanzia. Senza chiarimento si rischia l'esclusione o un costo inutile.",
+    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, per quale importo esatto?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
       "dove": "Disciplinare, §8 Cauzione",
-      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________13 ai sensi dell’articolo 106, comma 1 del Codice."
+      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a €"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
       "dove": "Disciplinare, §8 Cauzione",
-      "testo": "NON è richiesta la cauzione provvisoria: Il Supporto Giuridico del MIT"
+      "testo": "NON è richiesta la cauzione provvisoria:"
      }
     ]
    },
    {
-    "titolo": "Prima seduta pubblica: 11/01/2027 o 18/01/2027?",
-    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte. Il portale e il timing indicano il 18/01/2027 alle 09:00.",
-    "domanda": "Conferma che la prima seduta pubblica è il 18/01/2027 alle ore 09:00 e che l'11/01/2027 è un refuso?",
+    "titolo": "Offerta economica: ribasso su elenco prezzi o prezzo complessivo",
+    "dettaglio": "Il disciplinare prevede sia il ribasso percentuale sull'elenco prezzi (lavori a misura, € 952.194,91) sia il prezzo globale con ribasso sul prezzo complessivo. Sono due metodi incompatibili. Il Modello 6 (offerta economica) non è nel materiale. Sbagliare la forma dell'offerta economica può portare all'esclusione.",
+    "domanda": "L'offerta economica va formulata come ribasso percentuale sull'elenco prezzi o come prezzo globale? Si può pubblicare il Modello 6?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §22",
-      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
+      "dove": "Disciplinare, busta C, offerta economica",
+      "testo": "offerta di ribasso sull’elenco prezzi"
      },
      {
-      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Portale, Scadenze",
-      "testo": "Apertura offerte 18/01/2027 09:00"
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, busta C, offerta economica",
+      "testo": "(offerta di ribasso sul prezzo complessivo)"
      }
     ]
    },
    {
-    "titolo": "Soglia di sbarramento tecnico non compilata",
-    "dettaglio": "Criteri e valore della soglia sono in bianco, ma il testo prevede l'esclusione sotto soglia.",
-    "domanda": "Esiste una soglia di sbarramento per il punteggio tecnico? Se sì, su quali criteri e con quale valore?",
+    "titolo": "Metodo dei coefficienti e soglia di sbarramento tecnica",
+    "dettaglio": "L'offerta tecnica vale 80 punti su 100, ma il metodo per assegnare i coefficienti non è scelto tra le alternative. La soglia di sbarramento, che esclude prima dell'apertura dell'offerta economica, è senza criteri e senza punteggio. L'impresa non sa come sarà valutata né sotto quale punteggio sarebbe esclusa.",
+    "domanda": "Quale metodo di attribuzione dei coefficienti sarà applicato? È prevista una soglia di sbarramento tecnica e, se sì, su quali criteri e con quale punteggio minimo?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §13",
+      "dove": "Disciplinare, criteri di valutazione",
+      "testo": "C) mediante il metodo ……………… .[descrivere un eventuale metodo alternativo]"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, criteri di valutazione",
       "testo": "saranno esclusi dalla gara e, pertanto, non si procederà all’apertura della loro offerta"
      }
     ]
    },
    {
-    "titolo": "Lavorazioni da eseguire direttamente non compilate",
-    "dettaglio": "L'elenco delle lavorazioni riservate all'affidatario è in bianco: non si sa se vi siano limiti al subappalto oltre al divieto generale.",
-    "domanda": "Ci sono lavorazioni che l'affidatario deve eseguire direttamente o non ulteriormente subappaltabili? Se sì, quali?",
+    "titolo": "Iscrizione white list richiesta o no",
+    "dettaglio": "Il testo richiede l'iscrizione alla white list, pena l'esclusione, ma è una clausola del modello tra parentesi quadre, da inserire solo per attività a rischio di infiltrazione mafiosa. Non è confermato che valga per questa gara. Chi non è iscritto rischia l'esclusione.",
+    "domanda": "L'iscrizione alla white list (o la domanda di iscrizione) è richiesta per questa gara a pena di esclusione?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §20 Subappalto",
-      "testo": "L’affidatario deve eseguire direttamente le seguenti lavorazioni: ……………………………………"
+      "dove": "Disciplinare, requisiti di partecipazione",
+      "testo": "Gli operatori economici devono possedere, pena l’esclusione dalla gara, l’iscrizione nell’elenco dei fornitori, prestatori di servizi ed esecutori di lavori non soggetti a tentativo di infiltrazione mafiosa"
      }
     ]
    },
    {
-    "titolo": "Offerte anomale: criterio non indicato",
-    "dettaglio": "Il §16 lascia in bianco il criterio e riporta in alternativa una regola dei quattro quinti; il §24 rinvia alla soglia dell'art. 110. Non è chiaro quale metodo valga.",
-    "domanda": "Quale criterio si usa per individuare le offerte anormalmente basse?",
+    "titolo": "Data della prima seduta pubblica: 11/01/2027 o 18/01/2027",
+    "dettaglio": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Il portale indica l'apertura delle offerte il 18/01/2027 ore 09:00. Vale il portale, ma la discordanza va confermata.",
+    "domanda": "Si conferma che la prima seduta pubblica di apertura della documentazione amministrativa è il 18/01/2027 ore 09:00 e non l'11/01/2027?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §16",
-      "testo": "Sono considerate anormalmente basse le offerte che …………………………………………… 27."
+      "dove": "Disciplinare, §22 Svolgimento delle operazioni di gara",
+      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
      },
      {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §24",
-      "testo": "Qualora individui offerte che superano la soglia di anomalia di cui all’art. 110 del Codice"
+      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
+      "dove": "Pagina del portale, Scadenze",
+      "testo": "Apertura offerte 18/01/2027 09:00"
      }
     ]
    }
