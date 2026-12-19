@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 19/12/2026 19:12 · 30 giorni · 807 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 19/12/2026 22:15 · 30 giorni · 807 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 493 su 807 (61%)**
 - Sulle gare con documenti pubblici (escluse 49 a inviti): **65%**
@@ -10,8 +10,8 @@ Ultimo aggiornamento: 19/12/2026 19:12 · 30 giorni · 807 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 493 |
-| nessun file trovato | 151 |
-| bloccata | 68 |
+| nessun file trovato | 152 |
+| bloccata | 67 |
 | documenti riservati agli invitati | 49 |
 | sito non raggiungibile ora | 36 |
 | troppo lenta | 7 |
@@ -118,7 +118,7 @@ Ultimo aggiornamento: 19/12/2026 19:12 · 30 giorni · 807 gare di lavori (bandi
 | 2026/12/16 | BE4F4B4D39 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml |
 | 2026/12/16 | BE4EAC1761 | www.trenord.it | nessun file trovato | https://www.trenord.it/ |
 | 2026/12/16 | BE4E87A646 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://umpotenzaesino-appalti.regione.marche.it/PortaleAppalti/it/procedure/codice/G11750 |
-| 2026/12/16 | BE4E4B7B93 | www.comune.mazzano.bs.it | bloccata (HTTP 403) | https://www.comune.mazzano.bs.it |
+| 2026/12/16 | BE4E4B7B93 | www.comune.mazzano.bs.it | nessun file trovato | https://www.comune.mazzano.bs.it |
 | 2026/12/16 | BE4D03E692 | eappalti.regione.fvg.it | nessun file trovato | https://eappalti.regione.fvg.it/web/index.html |
 | 2026/12/16 | BE4CF3E351 | Traspare | nessun file trovato | https://desio.trasparenza-valutazione-merito.it/web/albo/dettaglio-trasparenza?p_p_id=jcit |
 | 2026/12/16 | BE4C67FBA0 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
