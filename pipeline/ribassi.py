@@ -4,7 +4,15 @@ Per una gara nuova cerca, tra le gare di lavori aggiudicate (ANAC, indici/esiti_
 stessa procedura (aperta / negoziata) e stesso criterio (prezzo più basso / offerta più vantaggiosa) obbligatori; poi pesa
 stesso ente, provincia, regione, categoria prevalente, tipo di lavoro (dall'oggetto), CPV, importo vicino e gare recenti.
 Fuori dalla stessa macro-area (Nord, Centro, Sud) le gare pesano molto meno.
-Il ribasso atteso è la mediana pesata delle 60 gare più simili; l'intervallo è il 25°-75° percentile pesato.
+Il ribasso atteso è la mediana pesata delle gare più simili; l'intervallo è il 25°-75° percentile pesato.
+
+DAL 19/12/2026 (richiesta di Pierfranco: "più vicine e più uguali"): stessa categoria SOA prevalente OBBLIGATORIA e,
+al posto di provincia/regione/macro-area, la DISTANZA IN KM tra il comune dei lavori e quello di ogni gara passata
+(indici/comuni_coord.json; se manca il comune, baricentro della provincia o della regione). Pescara non vale come
+Scurcola Marsicana solo perché sono in Abruzzo. Verifica sullo storico (tools/test_ribassi/vicine.py, secondo semestre 2025,
+2.000 gare mai viste): errore medio 6,32 -> 6,26 punti, errore mediano 4,58 -> 4,43, entro ±3 punti 35,6% -> 38,4%;
+aperte al prezzo più basso 2,08 -> 2,04. Se le gare della stessa categoria sono meno di 8 si allarga alle altre categorie
+con forte penalità e la scheda lo dice.
 
 Pesi scelti con un test sullo storico (tools/test_ribassi.py): per ogni gara del 2025 il ribasso è stato "previsto" usando solo
 le gare aggiudicate PRIMA della sua pubblicazione. Risultato sul secondo semestre 2025 (gare mai viste in fase di taratura):
@@ -12,9 +20,11 @@ le gare aggiudicate PRIMA della sua pubblicazione. Risultato sul secondo semestr
   negoziate al prezzo più basso: errore medio 6,8 punti: dipende da quante imprese offrono -> si mostrano scenari
   offerta più vantaggiosa: errore medio 6,8-7,8 punti, e il prezzo pesa poco sul punteggio
 """
-import csv, gzip, math, os, re
+import csv, gzip, json, math, os, re, unicodedata
 from datetime import date, datetime
 
+PESI2 = {"min": 8, "km": 1.5, "km0": 20.0, "km_ignoto": 300.0, "ente": 1.0, "cat_altra": 3.0, "tipo": 1.41, "cpv": 0.16,
+         "imp": 2.91, "eta": 0.40, "k": 30}     # tarati in tools/test_ribassi/vicine.py (best_vicine.json)
 PESI = {"prov": 0.70, "reg": 2.02, "ita": 3.36, "macro": 3.0, "cat": 0.46, "tipo": 1.41, "cpv": 0.16, "imp": 2.91, "eta": 0.40, "k": 60}
 NORD = {"PIEMONTE", "VALLE D'AOSTA", "LOMBARDIA", "LIGURIA", "VENETO", "FRIULI VENEZIA GIULIA", "EMILIA ROMAGNA",
         "PROVINCIA AUTONOMA DI TRENTO", "PROVINCIA AUTONOMA DI BOLZANO"}
@@ -64,6 +74,48 @@ def _data(s):
         return None
 
 
+def _geo():
+    if "g" not in _D:
+        try:
+            _D["g"] = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "indici", "comuni_coord.json")))
+        except Exception:
+            _D["g"] = {"comuni": {}, "province": {}, "regioni": {}, "nomi": {}}
+    return _D["g"]
+
+
+def _k(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().upper()
+    return re.sub(r"[^A-Z]", "", s)
+
+
+def posizione(istat="", comune="", prov="", reg=""):
+    """(lat, lon) dei lavori: comune ISTAT, poi nome del comune (+ provincia), poi baricentro della provincia, poi della regione."""
+    G = _geo()
+    c = str(istat or "").split(".")[0].strip()
+    if c and c.zfill(6) in G["comuni"]:
+        return tuple(G["comuni"][c.zfill(6)])
+    if comune:
+        p = G["nomi"].get(_k(comune) + "|" + _k(prov)) or G["nomi"].get(_k(comune))
+        if p:
+            return tuple(p)
+    p = G["province"].get((prov or "").upper())
+    if p:
+        return tuple(p)
+    r = (reg or "").upper().replace("-", " ")
+    for k, v in G["regioni"].items():
+        if r and k.startswith(r[:8]):
+            return tuple(v)
+    return None
+
+
+def distanza(a, b):
+    if not a or not b:
+        return None
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 6371 * 2 * math.asin(math.sqrt(min(1, h)))
+
+
 def carica(path="indici/esiti_lavori.csv.gz"):
     if "r" in _D:
         return _D["r"]
@@ -92,7 +144,8 @@ def carica(path="indici/esiti_lavori.csv.gz"):
         righe.append({"cf": x["cf"], "prov": x["provincia"], "reg": x["regione"], "mac": macro(x["regione"]), "cat": x["cat"], "crit": _crit(x["criterio"]),
                       "proc": _proc(x["procedura"]), "tipo": tipo_lavoro(x["oggetto"]), "cpv5": cpv[:5], "cpv3": cpv[:3],
                       "limp": math.log10(imp), "imp": imp, "da": da, "rib": rib, "n": n, "ente": x["ente"],
-                      "ogg": (x["oggetto"] or "")[:110], "vinc": (x.get("vincitori") or "")[:80]})
+                      "ogg": (x["oggetto"] or "")[:110], "vinc": (x.get("vincitori") or "")[:80],
+                      "pos": posizione(x.get("luogo_istat"), "", x.get("provincia"), x.get("regione"))})
     _D["r"], _D["cpv"] = righe, cpv_nomi
     return righe
 
@@ -108,8 +161,10 @@ def _wq(coppie, q):
     return round(coppie[-1][0], 2)
 
 
-def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None):
+def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, comune=""):
     """Ribasso atteso per una gara. crit: 'prezzo' / 'oepv' / None; proc: 'aperta' / 'negoziata' / ...
+    comune: comune dei lavori (dato ANAC "istat", es. "ISOLA DEL GRAN SASSO D'ITALIA"); prov: provincia.
+    Gemelle: stessa procedura, stesso criterio, STESSA CATEGORIA SOA, pesate per distanza in km, tipo di lavoro, importo, età.
     Restituisce None se le gare gemelle sono meno di 6."""
     R = carica()
     if not R or not importo or not cat:
@@ -118,43 +173,50 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None):
     cat, tipo = cat.replace(" ", ""), tipo_lavoro(testo)
     if cpv and not re.match(r"\d{5}", cpv):
         cpv = (_D.get("cpv") or {}).get(cpv.strip().lower(), "")
-    cpv5, cpv3, li, mac = cpv[:5], cpv[:3], math.log10(importo), macro(reg)
-    P = PESI
+    cpv5, cpv3, li = cpv[:5], cpv[:3], math.log10(importo)
+    qui = posizione("", comune, prov, reg)
+    P = PESI2
+    base = [x for x in R if x["proc"] == proc and (not crit or x["crit"] == crit) and x["da"] < oggi]
+    pool = [x for x in base if x["cat"] == cat]
+    stessa_cat = len(pool) >= P["min"]
+    if not stessa_cat:
+        pool = base
     cand = []
-    for x in R:
-        if x["proc"] != proc or (crit and x["crit"] != crit) or x["da"] >= oggi:
-            continue
-        pen = (0.0 if (cf and x["cf"] == cf) else P["prov"] if (prov and x["prov"] == prov) else P["reg"] if (reg and x["reg"] == reg)
-               else P["ita"] if x["mac"] == mac else P["ita"] + P["macro"])
-        pen += 0 if x["cat"] == cat else P["cat"]
+    for x in pool:
+        d = distanza(qui, x["pos"])
+        pen = P["km"] * math.log1p((P["km_ignoto"] if d is None else d) / P["km0"])
+        if cf and x["cf"] == cf:
+            pen -= P["ente"]
+        if not stessa_cat and x["cat"] != cat:
+            pen += P["cat_altra"]
         pen += 0 if x["tipo"] == tipo else P["tipo"]
         pen += 0 if (cpv5 and x["cpv5"] == cpv5) else P["cpv"] / 2 if (cpv3 and x["cpv3"] == cpv3) else P["cpv"]
         pen += P["imp"] * abs(x["limp"] - li)
         pen += P["eta"] * max(0, (oggi - x["da"]).days / 365)
-        cand.append((pen, x))
+        cand.append((pen, d, x))
     if len(cand) < 6:
         return None
     cand.sort(key=lambda t: t[0])
     top = cand[:P["k"]]
-    cw = [(x["rib"], math.exp(-p)) for p, x in top]
+    cw = [(x["rib"], math.exp(-p)) for p, _, x in top]
     med, p25, p75 = _wq(cw, .5), _wq(cw, .25), _wq(cw, .75)
-    # scenari per numero di offerte (decisivi nelle negoziate): stesse gemelle, allargate a 200
     larghe = cand[:200]
     scen = []
     for lo, hi, txt in [(1, 2, "1-2 offerte"), (3, 5, "3-5 offerte"), (6, 10, "6-10 offerte"), (11, 10**6, "più di 10 offerte")]:
-        z = [(x["rib"], math.exp(-p)) for p, x in larghe if lo <= x["n"] <= hi]
+        z = [(x["rib"], math.exp(-p)) for p, _, x in larghe if lo <= x["n"] <= hi]
         if len(z) >= 8 and proc == "negoziata":
             scen.append({"quando": txt, "med": _wq(z, .5), "n": len(z)})
-    nn = sorted(x["n"] for _, x in top if x["n"])
+    nn = sorted(x["n"] for _, _, x in top if x["n"])
     simili = [{"d": x["da"].strftime("%Y-%m"), "ente": x["ente"], "prov": x["prov"], "g": x["ogg"], "i": round(x["imp"]),
-               "r": round(x["rib"], 2), "o": x["n"] or None, "v": x["vinc"], "stesso_ente": bool(cf) and x["cf"] == cf}
-              for _, x in top[:10]]
-    zona = ("stesso ente" if any(s["stesso_ente"] for s in simili[:5]) else
-            "stessa provincia" if prov and sum(x["prov"] == prov for _, x in top[:10]) >= 5 else
-            "stessa regione" if reg and sum(x["reg"] == reg for _, x in top[:10]) >= 5 else
-            "stessa area d'Italia" if sum(x["mac"] == mac for _, x in top[:10]) >= 5 else "gare simili in Italia")
+               "r": round(x["rib"], 2), "o": x["n"] or None, "v": x["vinc"], "stesso_ente": bool(cf) and x["cf"] == cf,
+               "cat": x["cat"], "km": None if d is None else round(d)}
+              for _, d, x in top[:10]]
+    dist = sorted(d for _, d, _ in top[:10] if d is not None)
+    raggio = round(dist[len(dist) // 2]) if dist else None
+    zona = (f"stessa categoria {cat}" if stessa_cat else f"poche gare {cat}: incluse altre categorie") + \
+           (f", per metà entro {raggio} km" if raggio is not None else "")
     err = ERRORE.get((crit or "", proc))
     affid = ("alta" if err is not None and err <= 2.5 else "media" if err is not None and err <= 5 else "bassa")
     return {"med": med, "p25": p25, "p75": p75, "n": len(top), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
             "simili": simili, "scenari": scen, "affidabilita": affid, "errore_storico": err, "zona": zona,
-            "crit": crit, "proc": proc, "tipo": tipo}
+            "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio}

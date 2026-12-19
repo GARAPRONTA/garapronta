@@ -565,11 +565,12 @@ def storico(a, it):
         cr = criterio(it)
         pr = procedura_tipo(a, it)
         stm = _RB.stima(cf, prov, regs[0] if regs else (regione(it) or "").upper(), pv, it.get("valore"), cr, pr,
-                        " ".join(str(x or "") for x in (a.get("titolo"), it.get("descr"))), it.get("cpv") or "")
+                        " ".join(str(x or "") for x in (a.get("titolo"), it.get("descr"))), it.get("cpv") or "",
+                        comune=it.get("istat") or "")
         if stm and pv:
             crtxt = {"prezzo": "al prezzo più basso", "oepv": "con offerta economicamente più vantaggiosa"}.get(cr, "")
             prtxt = {"aperta": "procedure aperte", "negoziata": "procedure negoziate", "ristretta": "procedure ristrette"}.get(pr, "gare")
-            descr = f"{stm['n']} {prtxt} {crtxt} più simili a questa ({stm['zona']}, stesso tipo di lavoro e importo vicino)".replace("  ", " ")
+            descr = f"{stm['n']} {prtxt} {crtxt} più vicine e più simili a questa ({stm['zona']}, stesso tipo di lavoro e importo vicino)".replace("  ", " ")
             return {"med": stm["med"], "p25": stm["p25"], "p75": stm["p75"], "n": stm["n"], "off": stm["offerte_tipiche"],
                     "descr": descr, "cat": pv, "livello": "gemelle", "dove": stm["zona"], "ultime": stm["simili"], "gemelle": stm}
     except Exception as ex:

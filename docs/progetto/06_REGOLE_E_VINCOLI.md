@@ -57,3 +57,9 @@
   3. lo stato "Annullato/Revocato/..." si legge anche sulle pagine TuttoGare/ASMECOMM: la scheda prende la fascia rossa;
   4. quello che resta incompleto finisce in abbonati/da_guardare.json: l'elenco breve da guardare a mano.
 - Il programma si presenta sempre come GaraPronta (nessun travestimento): se un portale lo rifiuta, non si forza.
+
+## Ribassi: gare di confronto "più vicine e più uguali" (decisione di Pierfranco, 19/12/2026)
+- Le gare di confronto devono avere la STESSA categoria SOA prevalente ed essere il più vicine possibile in km, non solo nella
+  stessa regione (una gara di Pescara non si confronta con Scurcola Marsicana solo perché sono entrambe in Abruzzo).
+- Fatto in pipeline/ribassi.py (distanza tra comuni da indici/comuni_coord.json). Verificato sullo storico prima di adottarlo
+  (tools/test_ribassi/vicine.py): leggermente più preciso del metodo precedente.
