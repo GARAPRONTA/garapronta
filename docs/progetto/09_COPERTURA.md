@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 492 su 807 (61%)**
-- Sulle gare con documenti pubblici (escluse 50 a inviti): **65%**
+- **Lette con i documenti: 493 su 807 (61%)**
+- Sulle gare con documenti pubblici (escluse 49 a inviti): **65%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 492 |
-| nessun file trovato | 152 |
-| bloccata | 67 |
-| documenti riservati agli invitati | 50 |
-| sito non raggiungibile ora | 36 |
+| ok | 493 |
+| nessun file trovato | 154 |
+| bloccata | 68 |
+| documenti riservati agli invitati | 49 |
+| sito non raggiungibile ora | 33 |
 | troppo lenta | 7 |
 | progetto su cloud da scaricare dall'Italia | 2 |
 | link senza file | 1 |
@@ -22,22 +22,22 @@ Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 79 |
+| da sistemare (lettore o sito) | 82 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 75 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
-| gara a inviti (documenti solo agli invitati) | 50 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 36 |
+| gara a inviti (documenti solo agli invitati) | 49 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 33 |
 | gara già chiusa: l'ente ha tolto i documenti | 13 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 44 | 53 | bloccata 20, nessun file trovato 18, sito non raggiungibile ora 10, documenti riservati agli invitati 4, link senza file 1 |
-| TuttoGare | 52 | 30 | documenti riservati agli invitati 28, nessun file trovato 2 |
+| Traspare | 44 | 53 | nessun file trovato 21, bloccata 20, sito non raggiungibile ora 7, documenti riservati agli invitati 4, link senza file 1 |
 | acquisti.stradeanas.it | 0 | 30 | bloccata 15, nessun file trovato 15 |
+| TuttoGare | 53 | 29 | documenti riservati agli invitati 27, nessun file trovato 2 |
 | Maggioli PortaleAppalti | 135 | 26 | sito non raggiungibile ora 14, nessun file trovato 10, progetto su cloud da scaricare dall'Italia 2 |
-| www.acquistinretepa.it | 2 | 21 | nessun file trovato 16, troppo lenta 4, bloccata 1 |
+| www.acquistinretepa.it | 2 | 21 | nessun file trovato 15, troppo lenta 4, bloccata 2 |
 | piattaforma.asmecomm.it | 30 | 11 | documenti riservati agli invitati 11 |
 | app.albofornitori.it | 0 | 11 | nessun file trovato 11 |
 | intercenter.regione.emilia-romagna.it | 28 | 7 | nessun file trovato 6, troppo lenta 1 |
@@ -76,7 +76,7 @@ Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/18 | BE5A290665 | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=464407c9-be60-451e-b |
 | 2026/12/18 | BE59600877 | ingate.invitalia.it | bloccata (HTTP 500) | https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20591 |
 | 2026/12/18 | BE58A5FFC2 | consorziobaraggia.acquistitelematici.it | nessun file trovato | https://consorziobaraggia.acquistitelematici.it/tender/4781 |
-| 2026/12/18 | BE5605E61D | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
+| 2026/12/18 | BE5605E61D | www.acquistinretepa.it | bloccata (HTTP 500) | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
 | 2026/12/18 | BE51D084DE | sismaischia.acquistitelematici.it | nessun file trovato | https://sismaischia.acquistitelematici.it/ |
 | 2026/12/18 | BE4FD75690 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it |
 | 2026/12/18 | BE4FD745BD | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it |
@@ -96,9 +96,9 @@ Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/17 | BE558F9BF4 | www.comune.verona.it | nessun file trovato | https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e- |
 | 2026/12/17 | BE555A08BD | Maggioli PortaleAppalti | nessun file trovato | https://appalti.comune.cagliari.it/PortaleAppalti/it/procedure/codice/G02616 |
 | 2026/12/17 | BE553D1AA8 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
-| 2026/12/17 | BE53E1F35C | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
-| 2026/12/17 | BE53E1E289 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
-| 2026/12/17 | BE53E1D1B6 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1F35C | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1E289 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1D1B6 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
 | 2026/12/17 | BE53401A04 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_lendlease |
 | 2026/12/17 | BE530AA873 | Traspare | nessun file trovato | https://torrevecchiapia.trasparenza-valutazione-merito.it/ |
 | 2026/12/17 | BE52F2DE08 | sua-mbcmm.acquistitelematici.it | nessun file trovato | https://sua-mbcmm.acquistitelematici.it/tender/760 |
@@ -134,7 +134,6 @@ Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/16 | BE442220DA | plures.acquistitelematici.it | nessun file trovato | https://plures.acquistitelematici.it/tender/7997 |
 | 2026/12/16 | BE40CC35C8 | autobrennero.acquistitelematici.it | nessun file trovato | https://autobrennero.acquistitelematici.it/tender/8784 |
 | 2026/12/16 | BE3CD41D3F | ingate.invitalia.it | bloccata (HTTP 500) | https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20646 |
-| 2026/12/15 | BE48C59F4E | TuttoGare | documenti riservati agli invitati | https://risorseperroma.tuttogare.it/gare/dettaglio.php?codice=1147 |
 | 2026/12/15 | BE48A5FDBE | Maggioli PortaleAppalti | nessun file trovato | https://aterpcalabria-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00597 |
 | 2026/12/15 | BE4843EEF6 | Traspare | bloccata (HTTP 403) | https://cmvs.etrasparenza.it/archivio105_procedure-dal-01012024_0_90651_566_1.html |
 | 2026/12/15 | BE482199EB | Traspare | nessun file trovato | https://servizionline.hspromilaprod.hypersicapp.net/cmscasorateprimo/portale/trasparenza/t |
@@ -148,3 +147,4 @@ Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/15 | BE46EB37D9 | www.acquistinretepa.it | troppo lenta | https://www.acquistinretepa.it/bandi/negoziata/adi/1ca93f65e5a737b5 |
 | 2026/12/15 | BE46C24B52 | provincia-isernia.acquistitelematici.it | nessun file trovato | https://provincia-isernia.acquistitelematici.it/tender/669 |
 | 2026/12/15 | BE46BAD91F | intercenter.regione.emilia-romagna.it | troppo lenta | https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@19462967 |
+| 2026/12/15 | BE4648C716 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G12111 |
