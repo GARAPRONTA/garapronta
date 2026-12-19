@@ -4,6 +4,9 @@ on:
     inputs:
       data: { description: "giorno di pubblicazione GG/MM/AAAA", required: true }
       cig: { description: "uno o più CIG separati da virgola", required: true }
+  push:      # anche pubblicando righe "GG/MM/AAAA CIG" in richieste/riprova.txt (solo quel formato, max 20: tools/richieste_riprova.py)
+    branches: [main]
+    paths: ['richieste/riprova.txt']
 permissions:
   contents: write
 concurrency: una-gara-${{ github.run_id }}
@@ -25,13 +28,13 @@ jobs:
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           SSHPASS: ${{ secrets.VPS_PASSWORD }}
-          DATA: ${{ inputs.data }}
-          SOLO_CIG: ${{ inputs.cig }}
-        run: timeout 2400 python pipeline/documenti.py || true
+          IN_DATA: ${{ inputs.data }}
+          IN_CIG: ${{ inputs.cig }}
+        run: timeout 3000 python tools/richieste_riprova.py || true
       - name: Schede
         run: python tools/abbonati.py gare | tail -2; python tools/abbonati.py schede | tail -1 || true
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          git add -A testi/ g/ abbonati/ && git commit -q -m "Documenti di ${{ inputs.cig }}" || exit 0
+          git add -A testi/ g/ abbonati/ richieste/ && git commit -q -m "Riprova documenti su richiesta $(date -u +%F)" || exit 0
           for i in 1 2 3 4 5; do git fetch -q origin main && python tools/unisci_rapporti.py && git add -A testi/ && (git diff --cached --quiet || git commit -q -m "Registri dei download uniti"); git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 7; done; exit 1
