@@ -272,6 +272,32 @@
   "non_letti": []
  },
  {
+  "cig": "BE4FD6AD7A",
+  "url": "https://acquisti.stradeanas.it",
+  "piattaforma": "acquisti.stradeanas.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [
+   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
+   "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
+   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
+   "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
+  ],
+  "traccia_server": [
+   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
+   "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
+   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
+   "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
+  ]
+ },
+ {
   "cig": "BE4F255851",
   "url": "https://portaleappalti.mit.gov.it/PortaleAppalti/it/procedure/codice/G07808",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -610,22 +636,7 @@
   "lotto_di": "BE55428276"
  },
  {
-  "cig": "BE58E97B02",
-  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128946",
-  "piattaforma": "piattaforma.asmecomm.it",
-  "scadenza_portale": "2027-01-20T12:00:00+01:00",
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "diretto",
-  "file": 4,
-  "elencati": 4,
-  "scaricati": 3,
-  "mancanti": 1,
-  "non_letti": [],
-  "lotto_di": "BE58E96A2F"
- },
- {
-  "cig": "BE4FD6AD7A",
+  "cig": "BE4FD6BE4D",
   "url": "https://acquisti.stradeanas.it",
   "piattaforma": "acquisti.stradeanas.it",
   "scadenza_portale": null,
@@ -637,6 +648,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -651,33 +663,6 @@
   ]
  },
  {
-  "cig": "BE4FD6BE4D",
-  "url": "https://acquisti.stradeanas.it",
-  "piattaforma": "acquisti.stradeanas.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_letti": [],
-  "traccia": [
-   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
-   "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "traccia_server": [
-   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
-   "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
- },
- {
   "cig": "BE4FD6CF20",
   "url": "https://acquisti.stradeanas.it",
   "piattaforma": "acquisti.stradeanas.it",
@@ -690,6 +675,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -701,8 +687,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD6DFF3",
@@ -717,6 +702,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -728,8 +714,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD6E0CB",
@@ -744,6 +729,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -755,8 +741,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD6F19E",
@@ -771,6 +756,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -782,8 +768,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD70271",
@@ -798,6 +783,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -809,8 +795,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD71344",
@@ -825,6 +810,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -836,8 +822,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD72417",
@@ -852,6 +837,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -863,8 +849,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD734EA",
@@ -879,6 +864,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -890,8 +876,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD745BD",
@@ -906,6 +891,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -917,8 +903,7 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
  },
  {
   "cig": "BE4FD75690",
@@ -933,6 +918,7 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_letti": [],
+  "lotto_di": "BE4FD6AD7A",
   "traccia": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
@@ -944,7 +930,21 @@
    "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
    "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ],
-  "lotto_di": "BE4FD6AD7A"
+  ]
+ },
+ {
+  "cig": "BE58E97B02",
+  "url": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128946",
+  "piattaforma": "piattaforma.asmecomm.it",
+  "scadenza_portale": "2027-01-20T12:00:00+01:00",
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "diretto",
+  "file": 4,
+  "elencati": 4,
+  "scaricati": 3,
+  "mancanti": 1,
+  "non_letti": [],
+  "lotto_di": "BE58E96A2F"
  }
 ]
