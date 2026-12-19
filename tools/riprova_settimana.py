@@ -1,5 +1,6 @@
 """Riprova le gare non lette dei 6 giorni precedenti: molti enti caricano i documenti qualche giorno dopo l'avviso.
-Le gare a inviti non si riprovano (i documenti non saranno mai pubblici)."""
+Si riprovano anche le gare "riservate agli invitati": una pagina chiusa può diventare pubblica dopo qualche giorno
+(caso Cappelle sul Tavo, 19/12/2026: segnata riservata, poi documenti pubblici e gara annullata sul portale)."""
 import json, os, subprocess, sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -11,7 +12,7 @@ for n in range(1, 8):
     if not os.path.exists(f):
         continue
     falliti = [r["cig"] for r in json.load(open(f))
-               if r["esito"] != "ok" and not r["esito"].startswith("documenti riservati")]
+               if r["esito"] != "ok"]
     if not falliti:
         continue
     print(f"== Riprovo {len(falliti)} gare del {d:%d/%m/%Y}", flush=True)

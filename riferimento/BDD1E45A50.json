@@ -1,0 +1,214 @@
+{
+ "cig": "BDD1E45A50",
+ "giorno": "2026/11/17",
+ "titolo": "Rifacimento della pavimentazione di 25 strade del rione Campitelli · Comune di Celano",
+ "documenti_con_testo": 32,
+ "caratteri_originali": 3478522,
+ "fatti": [
+  {
+   "campo": "Importo",
+   "valore": "1.070.176 € (1.053.750 € soggetti a ribasso + 16.426 € sicurezza) · manodopera 142.079 € · a misura · durata 120 giorni",
+   "fonte": "Disciplinare §2.2",
+   "numeri": [
+    {
+     "n": "1.070.176",
+     "trovato": true
+    },
+    {
+     "n": "1.053.750",
+     "trovato": true
+    },
+    {
+     "n": "16.426",
+     "trovato": true
+    },
+    {
+     "n": "142.079",
+     "trovato": true
+    }
+   ],
+   "stato": "verificato"
+  },
+  {
+   "campo": "Requisiti",
+   "valore": "SOA OG 3 classifica III-bis (categoria unica, prevalente) · iscrizione CCIAA · RTI, consorzi e avvalimento ammessi",
+   "fonte": "Disciplinare §2.2, §3.2, §3.3",
+   "numeri": [],
+   "stato": "verificato"
+  },
+  {
+   "campo": "Subappalto",
+   "valore": "OG 3 fino al 50%, solo se indicato nella domanda (Allegato A) · vietato il subappalto a cascata",
+   "fonte": "Disciplinare §2.2, §4.6",
+   "numeri": [
+    {
+     "n": "50%",
+     "trovato": true
+    }
+   ],
+   "stato": "verificato"
+  },
+  {
+   "campo": "Sopralluogo",
+   "valore": "Obbligatorio a pena di esclusione, in autonomia: nessuna attestazione del Comune, si firma l'Allegato C",
+   "fonte": "Disciplinare §4.2",
+   "numeri": [],
+   "stato": "verificato"
+  },
+  {
+   "campo": "Garanzia",
+   "valore": "Nessuna garanzia provvisoria · definitiva del 5% a chi vince · contributo ANAC 165 €",
+   "fonte": "Disciplinare §5, §6",
+   "numeri": [
+    {
+     "n": "5%",
+     "trovato": true
+    }
+   ],
+   "stato": "verificato"
+  },
+  {
+   "campo": "Criterio",
+   "valore": "Prezzo più basso con inversione procedimentale · esclusione automatica delle offerte anomale (metodo A) con almeno 5 offerte",
+   "fonte": "Disciplinare §2.1, §7",
+   "numeri": [],
+   "stato": "verificato"
+  },
+  {
+   "campo": "Chiarimenti",
+   "valore": "Entro il 10/12/2026 ore 09:00 dalla funzione “Richiesta chiarimenti” della piattaforma DigitalPA",
+   "fonte": "Portale DigitalPA · Disciplinare §4.3",
+   "numeri": [
+    {
+     "n": "10/12/2026",
+     "trovato": false
+    }
+   ],
+   "stato": "da_controllare"
+  },
+  {
+   "campo": "Offerta",
+   "valore": "Entro il 20/12/2026 ore 23:59 su celano.acquistitelematici.it · prima seduta 12/01/2027 ore 11:00",
+   "fonte": "Disciplinare §8.1 · Portale DigitalPA",
+   "numeri": [
+    {
+     "n": "20/12/2026",
+     "trovato": true
+    },
+    {
+     "n": "12/01/2027",
+     "trovato": true
+    },
+    {
+     "n": "11:00",
+     "trovato": true
+    }
+   ],
+   "stato": "verificato"
+  }
+ ],
+ "scoperte": [
+  {
+   "tipo": "chiarire",
+   "titolo": "Durata: 120 giorni o 220 giorni?",
+   "citazioni_trovate": 3,
+   "citazioni": 3,
+   "stato": "verificato"
+  },
+  {
+   "tipo": "chiarire",
+   "titolo": "Via Fuori Mercato: spessori di binder e drenante",
+   "citazioni_trovate": 3,
+   "citazioni": 3,
+   "stato": "verificato"
+  },
+  {
+   "tipo": "ok",
+   "titolo": "Importo dei lavori: 1.053.750,00 € a ribasso nel disciplinare e nel computo, che torna al centesimo con le sue 35 voci.",
+   "citazioni_trovate": 2,
+   "citazioni": 2,
+   "stato": "verificato"
+  },
+  {
+   "tipo": "ok",
+   "titolo": "Pacchetto delle 7 strade con binder: fresatura di 9 cm, binder da 5 cm e usura da 4 cm nella relazione, voci corrispondenti nel computo.",
+   "citazioni_trovate": 2,
+   "citazioni": 2,
+   "stato": "verificato"
+  }
+ ],
+ "citazioni": [
+  {
+   "doc_scheda": "01-DISCIPLINARE DI GARA",
+   "testo": "La durata dei lavori è di n.120 (centoventi) giorni naturali e consecutivi",
+   "trovata": "esatta",
+   "nel_documento": "01-DISCIPLINARE DI GARA-signed.pdf"
+  },
+  {
+   "doc_scheda": "TAV 1 RELAZIONE TECNICA VARIANTE",
+   "testo": "L’appalto avrà una durata di 220 giorni (duecentoventi giorni) naturali e",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 1 RELAZIONE TECNICA VARIANTE.pdf.p7m"
+  },
+  {
+   "doc_scheda": "TAV 5 CRONOPROGRAMMA",
+   "testo": "Tempo Contrattuale giorni 120 (centoventi)",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 5 CRONOPROGRAMMA.pdf.p7m"
+  },
+  {
+   "doc_scheda": "TAV 1 RELAZIONE TECNICA VARIANTE",
+   "testo": "tappeto d’usura di asfalto drenate di cm 5",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 1 RELAZIONE TECNICA VARIANTE.pdf.p7m"
+  },
+  {
+   "doc_scheda": "TAV 7 COMPUTO METRICO",
+   "testo": "spessore minimo di 4,0 cm costituito da una miscela di",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 6 ELENCO PREZZI.pdf.p7m"
+  },
+  {
+   "doc_scheda": "TAV 7 COMPUTO METRICO",
+   "testo": "(binder) in conglomerato bituminoso modificato",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 6 ELENCO PREZZI.pdf.p7m"
+  },
+  {
+   "doc_scheda": "01-DISCIPLINARE DI GARA",
+   "testo": "Importo lavori soggetti a ribasso d’asta: € 1.053.750,00",
+   "trovata": "esatta",
+   "nel_documento": "01-DISCIPLINARE DI GARA-signed.pdf"
+  },
+  {
+   "doc_scheda": "TAV 7 COMPUTO METRICO",
+   "testo": "arrotondamento",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 6 ELENCO PREZZI.pdf.p7m"
+  },
+  {
+   "doc_scheda": "TAV 1 RELAZIONE TECNICA VARIANTE",
+   "testo": "mediante scarifica a freddo per uno spessore di cm 9 e la posa in opera di",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 1 RELAZIONE TECNICA VARIANTE.pdf.p7m"
+  },
+  {
+   "doc_scheda": "TAV 7 COMPUTO METRICO",
+   "testo": "Conglomerato bituminoso per strato di collegamento",
+   "trovata": "esatta",
+   "nel_documento": "progetto esecutivo.zip/progetto esecutivo/TAV 6 ELENCO PREZZI.pdf.p7m"
+  }
+ ],
+ "numeri_descrizione_lavori": [
+  {
+   "n": "31.350",
+   "trovato": false
+  },
+  {
+   "n": "2.240",
+   "trovato": true
+  }
+ ],
+ "stato": "da_controllare_a_mano",
+ "da_controllare": 1
+}

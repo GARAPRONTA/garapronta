@@ -33,8 +33,17 @@ def frasi(testo):
                 yield f, re.sub(r"\s+", " ", f.lower())
 
 
+DATO = re.compile(r"\b\d{1,2}\s?:\s?\d{2}\b|\b\d{1,2}\s*:\s*$|\b\d{1,2}[/.-]\d{1,2}[/.-](19|20)?\d{2}\b|€|%")
+ANNO = re.compile(r"\b20[2-3]\d\b")
+
+
 def solo_numeri(riga):
-    return len(re.findall(r"[A-Za-zÀ-ú]{3,}", riga)) == 0
+    """Riga senza parole. Resta comunque se contiene un'ora, una data, € o %, o se è una riga breve con un anno:
+    nelle tabelle (es. "Timing di gara") date e orari stanno su righe senza parole (corretto il 19/12/2026:
+    prima si perdeva "2026 12:" e il lettore vedeva "23 dic. 00")."""
+    if re.findall(r"[A-Za-zÀ-ú]{3,}", riga):
+        return False
+    return not (DATO.search(riga) or (len(riga.split()) <= 3 and ANNO.search(riga)))
 
 
 def corpus():

@@ -13,7 +13,7 @@ import garapronta as g
 
 ORA = datetime.now(timezone.utc)
 TIPI = ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA", "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA", "AVVISI_DI_PRE-INFORMAZIONE_INDITTIVI")
-NON_RIPROVARE = ("documenti riservati agli invitati",)
+NON_RIPROVARE = ()   # dal 19/12/2026 si riprovano anche le gare "riservate": la pagina può diventare pubblica
 PRINCIPALI = ("disciplinare", "bando", "lettera_invito", "avviso", "capitolato", "computo", "relazione", "progetto", "elenco_prezzi")
 
 
@@ -201,6 +201,58 @@ def avvisa_chiuse():
         open(f, "w", encoding="utf-8").write(h)
         k += 1
     print("Schede di gare chiuse sul portale con avviso:", k)
+    note_manuali()
+
+
+def note_manuali():
+    """REGOLA (19/12/2026): quando i dati di una gara sono incompleti si fa un controllo a mano sul sito dell'ente.
+    Il risultato (abbonati/controllo_manuale.json) va in testa alla scheda, con data e link della pagina controllata."""
+    try:
+        man = json.load(open("abbonati/controllo_manuale.json"))
+    except Exception:
+        return
+    k = 0
+    for cig, m in man.items():
+        f = f"g/{cig}.html"
+        if not os.path.exists(f):
+            continue
+        h = open(f, encoding="utf-8").read()
+        h = re.sub(r'<div id="controllo-manuale".*?</div>', "", h, flags=re.S)
+        d = datetime.fromisoformat(m["data"]).strftime("%d/%m/%Y")
+        box = ('<div id="controllo-manuale" style="background:#fef3c7;color:#78350f;padding:14px 18px;'
+               'font:15px/1.5 system-ui,sans-serif;border-bottom:1px solid #f59e0b">'
+               f'<b>Controllo a mano sul portale ({d})</b><br>{html.escape(m["esito"])}<br>'
+               f'<a href="{html.escape(m["url"])}" style="color:#78350f">Apri la pagina della gara</a></div>')
+        h = re.sub(r'(<body[^>]*>(?:<div id="gara-chiusa".*?</div>)?)', lambda x: x.group(1) + box, h, count=1, flags=re.S)
+        open(f, "w", encoding="utf-8").write(h)
+        k += 1
+    print("Schede con controllo a mano:", k)
+    da_guardare()
+
+
+def da_guardare():
+    """Elenco breve: gare degli abbonati ancora incomplete DOPO tutti i giri automatici (server italiano con Chrome
+    compreso) e senza controllo a mano registrato. Sono le uniche da guardare a mano sul portale."""
+    try:
+        gare_ab = json.load(open("abbonati/gare.json"))["gare"]
+    except Exception:
+        return
+    try:
+        man = json.load(open("abbonati/controllo_manuale.json"))
+    except Exception:
+        man = {}
+    out = {}
+    for cig, x in gare_ab.items():
+        if x.get("documenti") == "ok" and not x.get("parziale"):
+            continue
+        m = man.get(cig)
+        if m and m.get("data", "") >= (ORA - timedelta(days=3)).strftime("%Y-%m-%d"):
+            continue
+        out[cig] = {"giorno": x.get("giorno"), "ente": x.get("ente"), "link": x.get("link"),
+                    "motivo": x.get("documenti") + (" (documenti parziali)" if x.get("parziale") else "")}
+    json.dump({"aggiornato": ORA.strftime("%Y-%m-%d %H:%M"), "gare": out}, open("abbonati/da_guardare.json", "w"),
+              ensure_ascii=False, indent=1)
+    print("Gare da guardare a mano:", len(out))
 
 
 if __name__ == "__main__":

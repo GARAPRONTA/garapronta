@@ -44,3 +44,16 @@
 - Quando dice "vai", "fai tutto" o "perfetto", si esegue senza fare altre domande.
 - Avvisare quando una cosa importante è pronta, senza raccontare ogni passaggio.
 - Le cose che costano tempo a Pierfranco vanno ridotte al minimo: lui fa solo account e video.
+
+## Controllo a mano quando i dati mancano (decisione di Pierfranco, 19/12/2026)
+- Quando i dati di una gara sono incompleti (documenti non trovati, "riservata agli invitati", portale bloccato, link alla home, scadenza o stato non letti) si fa SUBITO un controllo a mano sul sito dell'ente, senza chiedere il permesso.
+- Il risultato va in abbonati/controllo_manuale.json (data, link della pagina, cosa si è visto) e compare in testa alla scheda (tools/abbonati.py → note_manuali).
+- Caso che ha fatto nascere la regola: Cappelle sul Tavo (BE48E4DBEC) segnata "riservata agli invitati" ma con documenti pubblici e gara ANNULLATA sul portale; Anas DG 57/26 (BE4FD6AD7A) "nessun file" ma 45 allegati pubblici.
+- Corretti nel programma: stato "Annullato/Revocato/..." letto anche sulle pagine TuttoGare/ASMECOMM; le gare "riservate" si riprovano ogni giorno per 7 giorni.
+- Automatico dal 19/12/2026 (gira da solo ogni notte, zero crediti Claude):
+  1. le gare "riservate agli invitati" ripassano dal server italiano con Chrome e dalla riprova dei 7 giorni;
+  2. home di un portale JAGGAER (Anas, Acea, FS...): Chrome apre l'elenco pubblico "Gare in corso" e cerca la gara per codice
+     dell'ente nel titolo (es. "DG 57/26") o per parole del titolo, poi scarica gli allegati pubblici;
+  3. lo stato "Annullato/Revocato/..." si legge anche sulle pagine TuttoGare/ASMECOMM: la scheda prende la fascia rossa;
+  4. quello che resta incompleto finisce in abbonati/da_guardare.json: l'elenco breve da guardare a mano.
+- Il programma si presenta sempre come GaraPronta (nessun travestimento): se un portale lo rifiuta, non si forza.

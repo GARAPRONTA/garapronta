@@ -509,7 +509,19 @@ SEZIONI_BANDI = ("Amministrazione trasparente", "Amministrazione Trasparente", "
 def _trova_gara(pg, cig, titolo):
     """Il link dell'ente porta alla home: entra nella sezione bandi, cerca il CIG (o il titolo) e apre la gara."""
     parole = [w for w in re.findall(r"[a-zà-ù]{6,}", (titolo or "").lower())][:8]
+    # codice interno dell'ente nel titolo ANAC (es. Anas "DG 57/26", "CTACQ005-26"): sulla lista del portale c'è uguale
+    codice = re.search(r"\b([A-Z]{1,8}\s?\d{1,5}[/-]\d{2,4})\b", titolo or "")
+    codice = re.sub(r"\s+", " ", codice.group(1)) if codice else None
     for giro in range(3):
+        if codice:
+            try:
+                a = pg.locator(f"a:has-text('{codice}')").first
+                if a.count():
+                    a.click(timeout=4000)
+                    pg.wait_for_timeout(5000)
+                    return True
+            except Exception:
+                pass
         testo = (pg.inner_text("body") or "") if pg else ""
         if cig and cig in testo:
             # il link più vicino al CIG
@@ -540,7 +552,7 @@ def _trova_gara(pg, cig, titolo):
         if parole:
             migliore, punti = None, 2
             anchors = pg.locator("a")
-            for k in range(min(anchors.count(), 300)):
+            for k in range(min(anchors.count(), 800)):
                 try:
                     t = anchors.nth(k).inner_text(timeout=300).lower()
                 except Exception:
@@ -612,6 +624,16 @@ def browser_scarica(url, cig="", titolo=""):
         try:
             lento = "/esop/" in url     # JAGGAER (Anas, Acea, FS, eAppalti FVG): la pagina pubblica si carica in più passaggi
             pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+            if cig and "/esop/" not in url and urlparse(url).path in ("", "/", "/web/login.html", "/web/index.html"):
+                pg.wait_for_timeout(3000)
+                try:      # home di un portale JAGGAER: la gara sta nell'elenco pubblico "Gare in corso"
+                    if pg.locator("a[href*='/esop/'], a[href*='bandi_avvisi']").count():
+                        base_j = f"{urlparse(pg.url).scheme}://{urlparse(pg.url).netloc}"
+                        pg.goto(base_j + "/esop/guest/go/public/opportunity/current", wait_until="domcontentloaded", timeout=60000)
+                        lento = True
+                        print(f"[jaggaer] home -> elenco pubblico delle gare in corso ({urlparse(pg.url).netloc})", file=sys.stderr)
+                except Exception as e:
+                    print(f"[jaggaer] elenco non aperto: {e!r}"[:160], file=sys.stderr)
             for _ in range(12):
                 pg.wait_for_timeout(5000 if lento else 2500)
                 try:
@@ -844,6 +866,11 @@ def scadenza_portale(url):
     PAGINA_TESTO[0] = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ",
                                                                                    body.decode("utf-8", "ignore")))))
     st_m = re.search(r"\bStato\s*:\s*([^:]{3,90}?)(?=\s+(?:Riferimento|Centro di costo|Data|Lotti|Termine|Importo|CIG|Tipologia)\b|$)", t)
+    if not st_m:      # TuttoGare/ASMECOMM: lo stato è un'etichetta senza "Stato:" subito dopo "Dettaglio" (es. "Dettaglio Annullato Gara #128500")
+        st_m = re.search(r"\bDettaglio\s+(Annullat[oa]|Revocat[oa]|Aggiudicat[oa]|Sospes[oa]|Desert[oa]|Conclus[oa]|Scadut[oa]|"
+                         r"Chius[oa]|In corso|Aperta|Attiva)\b", t)
+    if not st_m:      # ultima rete: una gara annullata/revocata scritta in chiaro sulla pagina non deve mai passare come aperta
+        st_m = re.search(r"\b(?:procedura|gara)\s+(?:è\s+stata\s+)?(annullata|revocata)\b", t, re.I)
     STATO_PORTALE[0] = st_m.group(1).strip() if st_m else None
     m = re.search(r"(?:(?:Data (?:di )?scadenza|Termine (?:ultimo )?(?:di |per la )?presentazione (?:delle )?offert[ae])\s*:\s*|Scadenza presentazione\s+)"
                   r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})(?:\s*(?:entro le|ore|alle ore|-)?\s*(\d{1,2})[:.](\d{2}))?", t, re.I)
@@ -1711,7 +1738,7 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as ex:
         risultati = dict(ex.map(lancia, unici.items()))
     DA_RIFARE = ("bloccata", "link senza file", "nessun file trovato", "troppo lenta", "errore", "file senza testo",
-                 "progetto su cloud da scaricare dall'Italia")
+                 "progetto su cloud da scaricare dall'Italia", "documenti riservati agli invitati")   # riservata: la pagina può aprirsi dopo
     # --- secondo giro: server italiano (Aruba) con Chrome, gratis
     falliti = [u for u, r in risultati.items() if r["esito"].split(" (")[0] in DA_RIFARE]
     if falliti and os.environ.get("VPS_HOST") and os.environ.get("SSHPASS"):
