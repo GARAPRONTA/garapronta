@@ -682,8 +682,11 @@ def browser_scarica(url, cig="", titolo=""):
                 try:      # home di un portale JAGGAER: la gara sta nell'elenco pubblico "Gare in corso"
                     if pg.locator("a[href*='/esop/'], a[href*='bandi_avvisi']").count():
                         base_j = f"{urlparse(pg.url).scheme}://{urlparse(pg.url).netloc}"
-                        pg.goto(base_j + "/esop/guest/go/public/opportunity/current", wait_until="domcontentloaded", timeout=60000)
+                        rj = pg.goto(base_j + "/esop/guest/go/public/opportunity/current", wait_until="domcontentloaded", timeout=60000)
                         lento = True
+                        pg.wait_for_timeout(6000)
+                        _tr(f"[jaggaer] risposta {rj.status if rj else '-'} · ora su {pg.url[:110]} · titolo {pg.title()[:60]!r} · "
+                            f"testo {(pg.inner_text('body') or '')[:160]!r}")
                         _tr(f"[jaggaer] home -> elenco gare in corso: {pg.url[:120]} · link nella pagina: {pg.locator('a').count()}")
                     else:
                         _tr(f"[jaggaer] home senza link esop/bandi_avvisi: {pg.url[:120]} · link: {pg.locator('a').count()} · "
