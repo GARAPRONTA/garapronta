@@ -71,3 +71,6 @@
   sbagliava in 74 gare su 386 (19%), es. Pescara Lungomare: prevalente OS24, non OG10.
 - Esclusione automatica e metodo della soglia di anomalia (A/B/C, sconto di riferimento del metodo C) si leggono dai documenti
   (indici/soglia_anomalia.json) e vanno in scheda; si conservano per unirli agli esiti ANAC e insegnarli al modello.
+- JAGGAER (Anas e simili), studiato a mano il 19/12/2026: il link diretto alla gara risponde 401, si entra dall'elenco "Gare in
+  corso" nella stessa visita; gli allegati sono 10 per pagina (detail.si?inReloadForPaging=true&currentPageNumber=N, oltre
+  l'ultima pagina si ripete l'ultima); si scaricano con i link DownloadProxy nella stessa visita. Codice: documenti._jaggaer_allegati.

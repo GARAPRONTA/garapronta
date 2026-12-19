@@ -585,6 +585,48 @@ def _trova_gara(pg, cig, titolo):
     return False
 
 
+def _jaggaer_allegati(pg, ctx):
+    """JAGGAER (Anas, Acea, FS...): nella pagina della gara gli allegati sono 10 per pagina ("Allegati successivi" ->
+    detail.si?inReloadForPaging=true&currentPageNumber=N; oltre l'ultima la piattaforma ripete l'ultima pagina).
+    Si scaricano con i link DownloadProxy nella STESSA visita (il link diretto alla gara risponde 401).
+    Studiato a mano sul portale Anas il 19/12/2026 (DG 57/26: 45 allegati su 5 pagine)."""
+    m = re.search(r"(https?://[^/]+)(/esop/toolkit/opportunity/(?:current|past)/(\d+)/detail\.si)", pg.url)
+    if not m:
+        return []
+    base, det = m.group(1), m.group(1) + m.group(2)
+    visti, voci = set(), []
+    for n in range(1, 60):
+        try:
+            r = ctx.request.get(f"{det}?inReloadForPaging=true&currentPageNumber={n}", timeout=60000, headers={"referer": pg.url})
+            h = r.text() if r.ok else ""
+        except Exception:
+            break
+        nuovi = [(unescape(u), re.sub(r"<[^>]+>|\s+", " ", t).strip())
+                 for u, t in re.findall(r'href="(/esop/toolkit/DownloadProxy/[^"]+)"[^>]*>(.*?)</a>', h, re.S)]
+        nuovi = [(u, t) for u, t in nuovi if u not in visti]
+        if not nuovi:
+            break
+        for u, t in nuovi:
+            visti.add(u)
+            voci.append((base + u, t))
+    files = []
+    for u, t in voci[:MAX_FILES]:
+        try:
+            r = ctx.request.get(u, timeout=120000, headers={"referer": det})
+            b = r.body() if r.ok else b""
+            if not b or len(b) > MAX_ARCH:
+                continue
+            cd = r.headers.get("content-disposition", "")
+            nm = re.search(r"filename\*=UTF-8''([^;]+)|filename=\"?([^\";]+)", cd)
+            nome = unquote((nm.group(1) or nm.group(2)) if nm else t) or "allegato"
+            files.append((nome, b))
+        except Exception as e:
+            print(f"[jaggaer] allegato non scaricato: {e!r}"[:160], file=sys.stderr)
+    print(f"[jaggaer] {len(voci)} allegati elencati su {len(visti) and n - 1} pagine, {len(files)} scaricati", file=sys.stderr)
+    lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + [u for u, _ in voci]))
+    return files
+
+
 def browser_scarica(url, cig="", titolo=""):
     """Browser automatico, come una persona: apre la pagina (segue i reindirizzamenti), chiude l'avviso cookie
     con la scelta più riservata, apre la sezione documenti e scarica gli allegati pubblici.
@@ -642,13 +684,19 @@ def browser_scarica(url, cig="", titolo=""):
                     pass
                 if pg.locator("a").count() > 15:
                     break
-            links, files = _scarica_pagina(pg, ctx, t0)          # prima così com'è (JAGGAER: i link sono già lì)
+            links, files = ([], _jaggaer_allegati(pg, ctx)) if "/opportunity/" in pg.url and "detail.si" in pg.url else ([], [])
+            if not files:
+                links, files = _scarica_pagina(pg, ctx, t0)          # prima così com'è (JAGGAER: i link sono già lì)
             if not files:
                 _cookie_e_sezione(pg)
                 links, files = _scarica_pagina(pg, ctx, t0)
             if not files and cig and _trova_gara(pg, cig, titolo):
-                _cookie_e_sezione(pg)
-                links, files = _scarica_pagina(pg, ctx, time.time())
+                pg.wait_for_timeout(3000)
+                if "/opportunity/" in pg.url and "detail.si" in pg.url:      # JAGGAER: tutte le pagine di allegati
+                    files = _jaggaer_allegati(pg, ctx)
+                if not files:
+                    _cookie_e_sezione(pg)
+                    links, files = _scarica_pagina(pg, ctx, time.time())
             if not files and rete:      # documenti che la pagina stessa ha caricato (portali con elenco via JavaScript)
                 for u in dict.fromkeys(rete):
                     if len(files) >= MAX_FILES:
