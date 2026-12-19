@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 19/12/2026 05:24 · 29 giorni · 807 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 19/12/2026 14:40 · 29 giorni · 807 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 490 su 807 (61%)**
-- Sulle gare con documenti pubblici (escluse 52 a inviti): **65%**
+- **Lette con i documenti: 492 su 807 (61%)**
+- Sulle gare con documenti pubblici (escluse 50 a inviti): **65%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 490 |
-| nessun file trovato | 153 |
-| bloccata | 65 |
-| documenti riservati agli invitati | 52 |
-| sito non raggiungibile ora | 37 |
+| ok | 492 |
+| nessun file trovato | 152 |
+| bloccata | 67 |
+| documenti riservati agli invitati | 50 |
+| sito non raggiungibile ora | 36 |
 | troppo lenta | 7 |
 | progetto su cloud da scaricare dall'Italia | 2 |
 | link senza file | 1 |
@@ -23,22 +23,22 @@ Ultimo aggiornamento: 19/12/2026 05:24 · 29 giorni · 807 gare di lavori (bandi
 | Motivo | Gare |
 |---|---|
 | da sistemare (lettore o sito) | 79 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 74 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 75 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
-| gara a inviti (documenti solo agli invitati) | 52 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 37 |
+| gara a inviti (documenti solo agli invitati) | 50 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 36 |
 | gara già chiusa: l'ente ha tolto i documenti | 13 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 44 | 53 | nessun file trovato 20, bloccata 18, sito non raggiungibile ora 10, documenti riservati agli invitati 4, link senza file 1 |
-| TuttoGare | 51 | 31 | documenti riservati agli invitati 29, nessun file trovato 2 |
+| Traspare | 44 | 53 | bloccata 20, nessun file trovato 18, sito non raggiungibile ora 10, documenti riservati agli invitati 4, link senza file 1 |
+| TuttoGare | 52 | 30 | documenti riservati agli invitati 28, nessun file trovato 2 |
 | acquisti.stradeanas.it | 0 | 30 | bloccata 15, nessun file trovato 15 |
 | Maggioli PortaleAppalti | 135 | 26 | sito non raggiungibile ora 14, nessun file trovato 10, progetto su cloud da scaricare dall'Italia 2 |
 | www.acquistinretepa.it | 2 | 21 | nessun file trovato 16, troppo lenta 4, bloccata 1 |
-| piattaforma.asmecomm.it | 29 | 12 | documenti riservati agli invitati 12 |
+| piattaforma.asmecomm.it | 30 | 11 | documenti riservati agli invitati 11 |
 | app.albofornitori.it | 0 | 11 | nessun file trovato 11 |
 | intercenter.regione.emilia-romagna.it | 28 | 7 | nessun file trovato 6, troppo lenta 1 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 2 | 7 | documenti riservati agli invitati 7 |
@@ -95,7 +95,7 @@ Ultimo aggiornamento: 19/12/2026 05:24 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/17 | BE5681B8E2 | enacservizi.acquistitelematici.it | nessun file trovato | https://enacservizi.acquistitelematici.it/tender-esiti/dettaglio/25 |
 | 2026/12/17 | BE558F9BF4 | www.comune.verona.it | nessun file trovato | https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e- |
 | 2026/12/17 | BE555A08BD | Maggioli PortaleAppalti | nessun file trovato | https://appalti.comune.cagliari.it/PortaleAppalti/it/procedure/codice/G02616 |
-| 2026/12/17 | BE553D1AA8 | Traspare | nessun file trovato | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
+| 2026/12/17 | BE553D1AA8 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
 | 2026/12/17 | BE53E1F35C | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
 | 2026/12/17 | BE53E1E289 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
 | 2026/12/17 | BE53E1D1B6 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
@@ -114,19 +114,17 @@ Ultimo aggiornamento: 19/12/2026 05:24 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/17 | BE49C9FD33 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_regioneumbria?customEntryView=elencoBandiAlboB |
 | 2026/12/17 | BE469BBE27 | www.comune.varazze.sv.it | nessun file trovato | http://www.comune.varazze.sv.it/  |
 | 2026/12/17 | BE40DC7C55 | www.aulss6.veneto.it | sito non raggiungibile ora (riprovo) | https://www.aulss6.veneto.it/bandi-di-gara?id=15647 |
-| 2026/12/16 | BE4FFC9267 | TuttoGare | documenti riservati agli invitati | https://barano.tuttogare.it/gare/dettaglio.php?codice=198 |
-| 2026/12/16 | BE4F987862 | portalegare.cittametropolitanaroma.it | sito non raggiungibile ora (riprovo) | http://portalegare.cittametropolitanaroma.it/portale/ |
+| 2026/12/16 | BE4F987862 | portalegare.cittametropolitanaroma.it | bloccata (RemoteDisconnected) | http://portalegare.cittametropolitanaroma.it/portale/ |
 | 2026/12/16 | BE4F4B4D39 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml |
 | 2026/12/16 | BE4EAC1761 | www.trenord.it | nessun file trovato | https://www.trenord.it/ |
 | 2026/12/16 | BE4E87A646 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://umpotenzaesino-appalti.regione.marche.it/PortaleAppalti/it/procedure/codice/G11750 |
-| 2026/12/16 | BE4E4B7B93 | www.comune.mazzano.bs.it | bloccata (HTTP 403) | https://www.comune.mazzano.bs.it |
+| 2026/12/16 | BE4E4B7B93 | www.comune.mazzano.bs.it | nessun file trovato | https://www.comune.mazzano.bs.it |
 | 2026/12/16 | BE4D03E692 | eappalti.regione.fvg.it | nessun file trovato | https://eappalti.regione.fvg.it/web/index.html |
 | 2026/12/16 | BE4CF3E351 | Traspare | nessun file trovato | https://desio.trasparenza-valutazione-merito.it/web/albo/dettaglio-trasparenza?p_p_id=jcit |
 | 2026/12/16 | BE4C67FBA0 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
 | 2026/12/16 | BE4BFA0011 | www.comune.sellero.bs.it | nessun file trovato | https://www.comune.sellero.bs.it/ |
-| 2026/12/16 | BE4A1377AC | Traspare | nessun file trovato | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
+| 2026/12/16 | BE4A1377AC | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
 | 2026/12/16 | BE48F76107 | TuttoGare | documenti riservati agli invitati | https://bagnolopiemonte.tuttogare.it/gare/dettaglio.php?codice=807 |
-| 2026/12/16 | BE48E4DBEC | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128594 |
 | 2026/12/16 | BE486B0391 | Traspare | sito non raggiungibile ora (riprovo) | https://pubblicazioni.comune.mantova.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcity |
 | 2026/12/16 | BE442274F9 | plures.acquistitelematici.it | nessun file trovato | https://plures.acquistitelematici.it/tender/7997 |
 | 2026/12/16 | BE44226426 | plures.acquistitelematici.it | nessun file trovato | https://plures.acquistitelematici.it/tender/7997 |
@@ -148,3 +146,5 @@ Ultimo aggiornamento: 19/12/2026 05:24 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/15 | BE4713BE96 | TuttoGare | documenti riservati agli invitati | https://comuneveglie.tuttogare.it/gare/dettaglio.php?codice=500 |
 | 2026/12/15 | BE470FA8F4 | Maggioli PortaleAppalti | nessun file trovato | https://bellizzi-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00648 |
 | 2026/12/15 | BE46EB37D9 | www.acquistinretepa.it | troppo lenta | https://www.acquistinretepa.it/bandi/negoziata/adi/1ca93f65e5a737b5 |
+| 2026/12/15 | BE46C24B52 | provincia-isernia.acquistitelematici.it | nessun file trovato | https://provincia-isernia.acquistitelematici.it/tender/669 |
+| 2026/12/15 | BE46BAD91F | intercenter.regione.emilia-romagna.it | troppo lenta | https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@19462967 |
