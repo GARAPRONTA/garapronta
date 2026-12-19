@@ -1424,6 +1424,7 @@ def nome_voce(d):
         if ogg:
             t = ogg.group(1)
             dove = re.match(r"(?:su|in|a)\s+\w+", luogo.group(0), re.I)
+    t = re.sub(r"\s[a-h]\s?-(?=\S).*$", "", t[:300])   # "Per opere in elevazione b -padiglione C/5" -> "Per opere in elevazione"
     t = re.split(r"\s[-–]\s|\.\s|;|:|\s\(|,|\s(?:da eseguir\w*|eseguit\w*|realizzat\w*|costituit\w*|parzialmente|in possesso|compres\w*|di qualsiasi|mediante|con\s)", t)[0].strip(" ,.-")
     if len(t.split()) < 2 and dove:
         t += " " + dove.group(0)

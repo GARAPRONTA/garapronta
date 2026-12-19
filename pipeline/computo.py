@@ -135,7 +135,7 @@ def voci(testo):
             qta, prezzo, imp = (numeri[-3], numeri[-2], numeri[-1]) if len(numeri) >= 3 else (numeri[0], None, numeri[-1])
         # codice: frammenti all'inizio delle righe dopo il numero d'ordine
         cod, descr, dentro, ultimo_cod = "", [], False, False
-        for b in blocco[-400:]:
+        for b in blocco[-4000:]:   # voci lunghe (Montesilvano: acciaio e casseforme su più di 10 pagine)
             t = b.split()
             m0 = INIZIO.match(b)
             # una riga che inizia con poche cifre subito dopo un pezzo di codice è la coda del codice, non una nuova voce
@@ -247,6 +247,26 @@ def norm_cod(c):
     return ".".join(str(int(x)) if x.isdigit() else x for x in re.split(r"[._\-/]", (c or "").upper()) if x)
 
 
+def chiave_voce(v, P):
+    """Codice della voce nel prezzario. Se il computo spezza il codice e la lettera finale finisce nella descrizione
+    ("ABR25_E.03.10.20." + "Classe resistenza 25/30 a -FONDAZIONI", Montesilvano BE22974F05), provo le varianti
+    con la lettera e tengo quella la cui descrizione nel prezzario è l'inizio della descrizione del computo."""
+    k = next((k for k in chiavi(v["cod"]) if k in P), None)
+    if k or not v.get("cod"):
+        return k
+    d = re.sub(r"\s+", " ", (v.get("descr") or "")).lower()
+    m = re.search(r"\s([a-z])\s*-", d[:160])
+    lettere = ([m.group(1).upper()] if m else []) + list("ABCDEFGH")
+    for base in dict.fromkeys(x.rstrip(".-_") for x in chiavi(v["cod"])):
+        for L in lettere:
+            for kk in (f"{base}.{L}", norm_cod(f"{base}.{L}")):
+                if kk in P:
+                    pd = re.sub(r"\s+", " ", str(P[kk][2] if len(P[kk]) > 2 else "")).lower()[:40]
+                    if pd and d.startswith(pd[:max(12, min(len(pd), 30))]):
+                        return kk
+    return None
+
+
 _NORM = {}
 
 
@@ -263,7 +283,7 @@ def confronto(vs, regione):
     for v in vs:
         if not v.get("prezzo") or not v.get("qta"):
             continue
-        k = next((k for k in chiavi(v["cod"]) if k in P), None)
+        k = chiave_voce(v, P)
         if not k:
             continue
         pc = P[k][0]
@@ -382,7 +402,7 @@ def aggiorna(vs, regione):
         # la quantità è stata letta male (es. separatore delle migliaia) e la ricavo da importo / prezzo
         if r["prezzo"] and (not r["qta"] or abs(r["qta"] * r["prezzo"] - r["imp"]) > max(1.0, 0.01 * r["imp"])):
             r["qta"] = round(r["imp"] / r["prezzo"], 3)
-        k = next((k for k in chiavi(v["cod"]) if k in P), None) if P else None
+        k = chiave_voce(v, P) if P else None
         if k and P[k][0] and r["prezzo"]:
             # stesso codice ma prezzo molto diverso: controllo che sia davvero la stessa voce (descrizioni simili)
             if not (0.6 < r["prezzo"] / P[k][0] < 1.6):
