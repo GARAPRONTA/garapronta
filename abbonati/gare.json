@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T20:18:03.745101+00:00",
+ "aggiornato": "2026-12-19T23:09:54.204537+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -1141,14 +1141,20 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "capitolato",
+    "disciplinare",
+    "progetto",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 1,
+   "elencati": 21
   },
   "BE1B36B72C": {
    "giorno": "2026/12/04",
@@ -1308,7 +1314,7 @@
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": true,
-   "mancanti": 3,
+   "mancanti": 2,
    "elencati": 7
   },
   "BE51C27B2F": {
