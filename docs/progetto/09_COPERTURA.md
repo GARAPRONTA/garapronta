@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 19/12/2026 19:12 · 30 giorni · 807 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 493 su 807 (61%)**
 - Sulle gare con documenti pubblici (escluse 49 a inviti): **65%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 493 |
-| nessun file trovato | 154 |
+| nessun file trovato | 151 |
 | bloccata | 68 |
 | documenti riservati agli invitati | 49 |
-| sito non raggiungibile ora | 33 |
+| sito non raggiungibile ora | 36 |
 | troppo lenta | 7 |
 | progetto su cloud da scaricare dall'Italia | 2 |
 | link senza file | 1 |
@@ -22,22 +22,22 @@ Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 82 |
+| da sistemare (lettore o sito) | 79 |
 | l'ente ha dato un link generico (home o sezione), non la gara | 75 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 62 |
 | gara a inviti (documenti solo agli invitati) | 49 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 33 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 36 |
 | gara già chiusa: l'ente ha tolto i documenti | 13 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 44 | 53 | nessun file trovato 21, bloccata 20, sito non raggiungibile ora 7, documenti riservati agli invitati 4, link senza file 1 |
+| Traspare | 44 | 53 | bloccata 20, nessun file trovato 18, sito non raggiungibile ora 10, documenti riservati agli invitati 4, link senza file 1 |
 | acquisti.stradeanas.it | 0 | 30 | bloccata 15, nessun file trovato 15 |
 | TuttoGare | 53 | 29 | documenti riservati agli invitati 27, nessun file trovato 2 |
 | Maggioli PortaleAppalti | 135 | 26 | sito non raggiungibile ora 14, nessun file trovato 10, progetto su cloud da scaricare dall'Italia 2 |
-| www.acquistinretepa.it | 2 | 21 | nessun file trovato 15, troppo lenta 4, bloccata 2 |
+| www.acquistinretepa.it | 2 | 21 | nessun file trovato 16, troppo lenta 4, bloccata 1 |
 | piattaforma.asmecomm.it | 30 | 11 | documenti riservati agli invitati 11 |
 | app.albofornitori.it | 0 | 11 | nessun file trovato 11 |
 | intercenter.regione.emilia-romagna.it | 28 | 7 | nessun file trovato 6, troppo lenta 1 |
@@ -76,7 +76,7 @@ Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/18 | BE5A290665 | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=464407c9-be60-451e-b |
 | 2026/12/18 | BE59600877 | ingate.invitalia.it | bloccata (HTTP 500) | https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20591 |
 | 2026/12/18 | BE58A5FFC2 | consorziobaraggia.acquistitelematici.it | nessun file trovato | https://consorziobaraggia.acquistitelematici.it/tender/4781 |
-| 2026/12/18 | BE5605E61D | www.acquistinretepa.it | bloccata (HTTP 500) | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
+| 2026/12/18 | BE5605E61D | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
 | 2026/12/18 | BE51D084DE | sismaischia.acquistitelematici.it | nessun file trovato | https://sismaischia.acquistitelematici.it/ |
 | 2026/12/18 | BE4FD75690 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it |
 | 2026/12/18 | BE4FD745BD | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it |
@@ -96,9 +96,9 @@ Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/17 | BE558F9BF4 | www.comune.verona.it | nessun file trovato | https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e- |
 | 2026/12/17 | BE555A08BD | Maggioli PortaleAppalti | nessun file trovato | https://appalti.comune.cagliari.it/PortaleAppalti/it/procedure/codice/G02616 |
 | 2026/12/17 | BE553D1AA8 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
-| 2026/12/17 | BE53E1F35C | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
-| 2026/12/17 | BE53E1E289 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
-| 2026/12/17 | BE53E1D1B6 | Traspare | nessun file trovato | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1F35C | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1E289 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1D1B6 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
 | 2026/12/17 | BE53401A04 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_lendlease |
 | 2026/12/17 | BE530AA873 | Traspare | nessun file trovato | https://torrevecchiapia.trasparenza-valutazione-merito.it/ |
 | 2026/12/17 | BE52F2DE08 | sua-mbcmm.acquistitelematici.it | nessun file trovato | https://sua-mbcmm.acquistitelematici.it/tender/760 |
@@ -118,7 +118,7 @@ Ultimo aggiornamento: 19/12/2026 16:02 · 29 giorni · 807 gare di lavori (bandi
 | 2026/12/16 | BE4F4B4D39 | www.sintel.regione.lombardia.it | nessun file trovato | https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml |
 | 2026/12/16 | BE4EAC1761 | www.trenord.it | nessun file trovato | https://www.trenord.it/ |
 | 2026/12/16 | BE4E87A646 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://umpotenzaesino-appalti.regione.marche.it/PortaleAppalti/it/procedure/codice/G11750 |
-| 2026/12/16 | BE4E4B7B93 | www.comune.mazzano.bs.it | nessun file trovato | https://www.comune.mazzano.bs.it |
+| 2026/12/16 | BE4E4B7B93 | www.comune.mazzano.bs.it | bloccata (HTTP 403) | https://www.comune.mazzano.bs.it |
 | 2026/12/16 | BE4D03E692 | eappalti.regione.fvg.it | nessun file trovato | https://eappalti.regione.fvg.it/web/index.html |
 | 2026/12/16 | BE4CF3E351 | Traspare | nessun file trovato | https://desio.trasparenza-valutazione-merito.it/web/albo/dettaglio-trasparenza?p_p_id=jcit |
 | 2026/12/16 | BE4C67FBA0 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
