@@ -97,7 +97,7 @@ def vicine(i, H, P):
 BASE = {"min": 15, "km": 1.0, "km0": 20.0, "km_ignoto": 300.0, "ente": 0.5, "cat_altra": 3.0, "tipo": 1.41, "cpv": 0.16,
         "imp": 2.91, "eta": 0.40, "k": 60}
 
-if __name__ == "__main__":
+if __name__ == "__main__" and False:
     rng = np.random.default_rng(1)
     t25 = df.index[(df.dp >= "2025-01-01") & df.crit.isin(["prezzo", "oepv"])].values
     tune = rng.choice(t25[df.dp.values[t25] < np.datetime64("2025-07-01")], 800, replace=False)
