@@ -26,6 +26,7 @@ jobs:
           ls -la indici
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - run: pip install -q pandas scikit-learn==1.9.1 || true   # modello dei ribassi (senza: si usano le gemelle)
       - name: Profili imprese per il sito (anteprima con la partita IVA)
         run: python tools/imprese_web.py || true
       - name: Rigenera le schede delle ultime 3 settimane con gli indici nuovi

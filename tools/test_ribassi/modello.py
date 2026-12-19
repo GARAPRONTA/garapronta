@@ -33,6 +33,7 @@ def gemelle(i):
     d = V.km(i, idx); d = np.where(np.isnan(d), P["km_ignoto"], d)
     pen = P["km"] * np.log1p(d / P["km0"]) - np.where(A["cf"][idx] == A["cf"][i], P["ente"], 0)
     pen += np.where(A["tipo"][idx] == A["tipo"][i], 0, P["tipo"])
+    pen += np.where(A["cpv5"][idx] == A["cpv5"][i], 0, np.where(A["cpv3"][idx] == A["cpv3"][i], P["cpv"] / 2, P["cpv"]))
     pen += P["imp"] * np.abs(V.limp[idx] - V.limp[i]) + P["eta"] * np.clip((da[i] - da[idx]).astype(float) / 365, 0, None)
     k = min(P["k"], len(idx)); sel = np.argpartition(pen, k - 1)[:k]
     w = np.exp(-pen[sel]); r = rib[idx][sel]; n = noff[idx][sel]
@@ -56,7 +57,7 @@ def matrice(idx, con_n=False):
     for c in ["proc", "crit", "cat", "tipo"]:
         X[c] = pd.Categorical(df[c].values[idx], categories=sorted(df[c].dropna().unique()))
     X["reg"] = pd.Categorical(df["regione"].fillna("").values[idx], categories=sorted(df["regione"].fillna("").unique()))
-    X["pnrr"] = df["flag_pnrr_pnc"].fillna(0).values[idx]
+    # PNRR escluso: per le gare nuove non si conosce in modo affidabile
     X["mese"] = (dp[idx].astype("datetime64[M]").astype(int) % 12)
     if con_n:
         X["n_vero"] = noff[idx]

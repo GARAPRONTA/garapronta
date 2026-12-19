@@ -63,3 +63,11 @@
   stessa regione (una gara di Pescara non si confronta con Scurcola Marsicana solo perché sono entrambe in Abruzzo).
 - Fatto in pipeline/ribassi.py (distanza tra comuni da indici/comuni_coord.json). Verificato sullo storico prima di adottarlo
   (tools/test_ribassi/vicine.py): leggermente più preciso del metodo precedente.
+- (19/12/2026, seconda parte) Il numero centrale del ribasso viene dal MODELLO (indici/modello_ribassi.pkl, tools/test_ribassi/addestra.py)
+  dove nella verifica è più vicino alla realtà; per le aperte al prezzo più basso restano le gemelle (1,98 contro 2,22 punti).
+  Verifica su 1.207 gare del secondo semestre 2025 mai viste: errore medio 6,44 (gemelle) -> 5,84 (modello).
+  Intervallo "8 volte su 10" tarato con calibrazione conforme: copertura misurata 80,0%.
+- La categoria PREVALENTE si prende dai documenti di gara quando c'è (tools/soglia_anomalia.py): la vecchia regola "la prima OG"
+  sbagliava in 74 gare su 386 (19%), es. Pescara Lungomare: prevalente OS24, non OG10.
+- Esclusione automatica e metodo della soglia di anomalia (A/B/C, sconto di riferimento del metodo C) si leggono dai documenti
+  (indici/soglia_anomalia.json) e vanno in scheda; si conservano per unirli agli esiti ANAC e insegnarli al modello.

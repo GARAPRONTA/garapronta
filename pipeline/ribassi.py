@@ -161,6 +161,53 @@ def _wq(coppie, q):
     return round(coppie[-1][0], 2)
 
 
+def _modello():
+    """Modello addestrato (tools/test_ribassi/addestra.py): None se manca il file o scikit-learn/pandas."""
+    if "m" not in _D:
+        _D["m"] = None
+        try:
+            import pickle
+            p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "indici", "modello_ribassi.pkl")
+            if os.path.exists(p):
+                _D["m"] = pickle.load(open(p, "rb"))
+        except Exception as ex:
+            print(f"[ribassi] modello non caricato, uso le gemelle: {ex!r}"[:200])
+    return _D["m"]
+
+
+def _mediana(v):
+    v = sorted(v)
+    return (v[len(v) // 2] if len(v) % 2 else (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2) if v else float("nan")
+
+
+def previsione_modello(cf, reg, cat, crit, proc, tipo, li, med, p25, p75, top, oggi):
+    """Ribasso previsto dal modello e intervallo 80% tarato sulle gare del 2025 mai viste. None se non applicabile."""
+    M = _modello()
+    if not M or crit not in ("prezzo", "oepv"):
+        return None
+    import pandas as pd
+    R = carica()
+    ente = [x for x in R if cf and x["cf"] == cf and x["da"] < oggi]
+    en = [x["n"] for x in ente if x["n"]]
+    ep = [x["rib"] for x in ente if x["proc"] == proc]
+    gn = [x["n"] for _, _, x in top if x["n"]]
+    riga = {"g_med": med, "g_p25": p25, "g_p75": p75, "g_n": _mediana(gn) if gn else float("nan"),
+            "ente_med": _mediana([x["rib"] for x in ente]) if len(ente) >= 2 else float("nan"),
+            "ente_n": _mediana(en) if len(ente) >= 2 and en else float("nan"),
+            "ente_proc_med": _mediana(ep) if len(ep) >= 2 else float("nan"),
+            "limp": li, "proc": proc, "crit": crit, "cat": cat, "tipo": tipo, "reg": (reg or "").upper(), "mese": oggi.month - 1}
+    X = pd.DataFrame([riga])[M["colonne"]]
+    for c, cats in M["categorie"].items():
+        X[c] = pd.Categorical(X[c], categories=cats)
+    mod = M["modelli"]
+    off = M["offset_80"].get(proc, M["offset_80"]["_"])
+    m = float(mod["med"].predict(X)[0])
+    lo = max(0.0, float(mod["q10"].predict(X)[0]) - off)
+    hi = float(mod["q90"].predict(X)[0]) + off
+    return {"med": round(m, 2), "lo80": round(min(lo, m), 1), "hi80": round(max(hi, m), 1),
+            "verifica": (M.get("verifica") or {}), "addestrato": M.get("addestrato")}
+
+
 def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, comune=""):
     """Ribasso atteso per una gara. crit: 'prezzo' / 'oepv' / None; proc: 'aperta' / 'negoziata' / ...
     comune: comune dei lavori (dato ANAC "istat", es. "ISOLA DEL GRAN SASSO D'ITALIA"); prov: provincia.
@@ -214,9 +261,28 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
     dist = sorted(d for _, d, _ in top[:10] if d is not None)
     raggio = round(dist[len(dist) // 2]) if dist else None
     zona = (f"stessa categoria {cat}" if stessa_cat else f"poche gare {cat}: incluse altre categorie") + \
-           (f", per metà entro {raggio} km" if raggio is not None else "")
+           ("" if raggio is None else ", per metà nello stesso comune o in quelli accanto" if raggio < 8 else f", per metà entro {raggio} km")
     err = ERRORE.get((crit or "", proc))
     affid = ("alta" if err is not None and err <= 2.5 else "media" if err is not None and err <= 5 else "bassa")
-    return {"med": med, "p25": p25, "p75": p75, "n": len(top), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
-            "simili": simili, "scenari": scen, "affidabilita": affid, "errore_storico": err, "zona": zona,
-            "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio}
+    out = {"med": med, "p25": p25, "p75": p75, "n": len(top), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
+           "simili": simili, "scenari": scen, "affidabilita": affid, "errore_storico": err, "zona": zona,
+           "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio, "med_gemelle": med}
+    try:
+        pm = previsione_modello(cf, reg, cat, crit, proc, tipo, li, med, p25, p75, top, oggi)
+    except Exception as ex:
+        print(f"[ribassi] modello non usato: {ex!r}"[:200])
+        pm = None
+    if pm:
+        # numero centrale: per ogni tipo di gara quello che nella verifica (gare 2025 mai viste) è andato più vicino alla
+        # realtà; es. aperte al prezzo più basso: gemelle 1,98 punti contro modello 2,22 -> restano le gemelle
+        v = (pm["verifica"].get("per_procedura") or {}).get(f"{crit}/{proc}") or {}
+        usa_modello = not (v.get("gemelle") is not None and v.get("modello") is not None and v["gemelle"] <= v["modello"])
+        centro = pm["med"] if usa_modello else med
+        out.update(med=centro, lo80=min(pm["lo80"], centro), hi80=max(pm["hi80"], centro), modello=usa_modello)
+        e_ = v.get("modello" if usa_modello else "gemelle")
+        if e_ is not None:
+            out["errore_storico"] = e_
+            out["affidabilita"] = "alta" if e_ <= 2.5 else "media" if e_ <= 5 else "bassa"
+        if v.get("copertura_80") is not None:
+            out["copertura_80"] = v["copertura_80"]
+    return out

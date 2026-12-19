@@ -30,6 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         if: steps.fatto.outputs.salta != '1'
         with: { python-version: '3.12' }
+      - run: pip install -q pandas scikit-learn==1.9.1 || true   # modello dei ribassi (senza: si usano le gemelle)
+        if: steps.fatto.outputs.salta != '1'
       - name: Pubblica le schede complete delle gare (link "Leggi la descrizione completa")
         if: steps.fatto.outputs.salta != '1'
         env:

@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - run: pip install -q pandas scikit-learn==1.9.1 || true   # modello dei ribassi (senza: si usano le gemelle)
       - name: CUP con gara (server italiano, dati ANAC)
         env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
         run: |

@@ -572,6 +572,7 @@ def storico(a, it):
             prtxt = {"aperta": "procedure aperte", "negoziata": "procedure negoziate", "ristretta": "procedure ristrette"}.get(pr, "gare")
             descr = f"{stm['n']} {prtxt} {crtxt} più vicine e più simili a questa ({stm['zona']}, stesso tipo di lavoro e importo vicino)".replace("  ", " ")
             return {"med": stm["med"], "p25": stm["p25"], "p75": stm["p75"], "n": stm["n"], "off": stm["offerte_tipiche"],
+                    "lo80": stm.get("lo80"), "hi80": stm.get("hi80"), "soglia": soglia_anomalia(it.get("cig")),
                     "descr": descr, "cat": pv, "livello": "gemelle", "dove": stm["zona"], "ultime": stm["simili"], "gemelle": stm}
     except Exception as ex:
         print("  gare gemelle non calcolate:", ex)
@@ -780,8 +781,12 @@ def _partner_idx():
 
 
 def prevalente(it):
-    """Categoria prevalente: nei dati PVL l'ordine non è garantito; le OG sono quasi sempre la prevalente."""
+    """Categoria prevalente: prima quella scritta nei documenti di gara (tools/soglia_anomalia.py), purché sia tra le
+    categorie ANAC della gara; altrimenti, nei dati PVL l'ordine non è garantito e le OG sono quasi sempre la prevalente."""
     cats = it.get("cat") or []
+    doc = (soglia_anomalia(it.get("cig")) or {}).get("prevalente")
+    if doc and any(c.replace(" ", "") == doc for c in cats):
+        return next(c for c in cats if c.replace(" ", "") == doc)
     return next((c for c in cats if c.replace(" ", "").startswith("OG")), cats[0] if cats else None)
 
 
@@ -1003,20 +1008,48 @@ def virgola(x):
     return str(x).replace(".", ",")
 
 
+_SOGLIA = {}
+
+
+def soglia_anomalia(cig):
+    """Esclusione automatica e metodo della soglia letti dai documenti della gara (tools/soglia_anomalia.py)."""
+    if "_" not in _SOGLIA:
+        try:
+            _SOGLIA.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "indici", "soglia_anomalia.json"))))
+        except Exception:
+            pass
+        _SOGLIA["_"] = True
+    return _SOGLIA.get(cig or "")
+
+
+def testo_soglia(s):
+    if not s:
+        return ""
+    if s.get("esclusione_automatica") == "no":
+        return "I documenti dicono che NON si applica l'esclusione automatica delle offerte anomale: le offerte basse si verificano una per una."
+    if s.get("esclusione_automatica") == "si":
+        met = {"A": "con il metodo A", "B": "con il metodo B", "C": "con il metodo C", "sorteggio": "con un metodo sorteggiato in gara"}.get(s.get("metodo") or "", "")
+        sr = f" (sconto di riferimento {virgola(s['sconto_riferimento'])}%)" if s.get("sconto_riferimento") else ""
+        return (f"Esclusione automatica delle offerte anomale {met}{sr} (allegato II.2 del Codice), se arrivano almeno 5 offerte: "
+                "vince l'offerta più alta che resta sotto la soglia, quindi offrire troppo fa escludere.").replace("  ", " ")
+    return ""
+
+
 def blocco_storico(st):
     """Riquadro nell'email: quanto ribassa chi vince da questo ente."""
     if not st:
         return ""
     dove = {"ente": "questo ente", "italia": "in Italia"}.get(st["livello"], st["dove"])
-    w1, w2 = max(2, min(98, round(st["p25"] / 40 * 100))), max(4, min(100, round(st["p75"] / 40 * 100)))
+    a_, b_ = (st["lo80"], st["hi80"]) if st.get("lo80") is not None else (st["p25"], st["p75"])
+    w1, w2 = max(2, min(98, round(a_ / 40 * 100))), max(4, min(100, round(b_ / 40 * 100)))
     off = f" · in media {round(st['off'])} offerte" if st.get("off") else ""
     return f"""<div style="margin-top:14px;background:#f5f5f7;border-radius:14px;padding:12px 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:12px;color:{INK2}">{"Ribasso che vince in gare gemelle" if st.get("gemelle") else "Ribasso che vince in gare simili"}</td>
+<td style="font-size:12px;color:{INK2}">{"Ribasso previsto per vincere" if st.get("lo80") is not None else "Ribasso che vince in gare gemelle" if st.get("gemelle") else "Ribasso che vince in gare simili"}</td>
 <td align="right" style="font-size:15px;font-weight:700;color:{INK}">{virgola(st['med'])}%</td></tr></table>
 <div style="position:relative;height:8px;background:#e3e3e8;border-radius:99px;margin:8px 0 6px">
 <div style="margin-left:{w1}%;width:{max(3, w2 - w1)}%;height:8px;background:{BLU};border-radius:99px"></div></div>
-<div style="font-size:11px;color:{INK3}">{riga_gemelle(st) if st.get("gemelle") else html.escape(st.get('descr', '')) + ', ' + anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div></div>"""
+<div style="font-size:11px;color:{INK3}">{("8 volte su 10 tra " + virgola(st['lo80']) + "% e " + virgola(st['hi80']) + "% · ") if st.get("lo80") is not None else ""}{riga_gemelle(st) if st.get("gemelle") else html.escape(st.get('descr', '')) + ', ' + anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div>{('<div style="font-size:11px;color:' + INK3 + ';margin-top:4px">' + html.escape(testo_soglia(st.get("soglia"))) + '</div>') if testo_soglia(st.get("soglia")) else ""}</div>"""
 
 
 def riga_gemelle(st):
@@ -2060,7 +2093,7 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
         oepv = ('<p class="uff" style="margin-top:8px"><b>Attenzione:</b> qui vince l’offerta più vantaggiosa: il prezzo vale pochi punti e conta soprattutto l’offerta tecnica. '
                 'Il ribasso delle gare gemelle è un riferimento, non il modo per vincere.</p>') if gm.get("crit") == "oepv" else ""
         blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
-<div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso che ha vinto, a metà, nelle {e(st.get('descr', ''))}. Metà di queste gare è stata vinta tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>
+<div class="imp">{virgola(st['med'])}%</div>{('<p class="uff"><b>Ribasso previsto per vincere.</b> 8 volte su 10 il ribasso vincente sta tra <b>' + virgola(st['lo80']) + '%</b> e <b>' + virgola(st['hi80']) + '%</b> (intervallo verificato sulle gare del 2025 mai usate per costruire il calcolo).</p>') if st.get('lo80') is not None else ''}<p class="uff">Nelle {e(st.get('descr', ''))}: metà vinte tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
 <p class="uff" style="margin-top:6px">{aff}</p>{scen}{oepv}
 {blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}
