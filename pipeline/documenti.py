@@ -519,9 +519,11 @@ def _trova_gara(pg, cig, titolo):
                 if a.count():
                     a.click(timeout=4000)
                     pg.wait_for_timeout(5000)
+                    _tr(f"[trova] codice {codice} trovato e aperto: {pg.url[:120]}")
                     return True
-            except Exception:
-                pass
+                _tr(f"[trova] codice {codice} non presente nella pagina {pg.url[:100]} (link: {pg.locator('a').count()})")
+            except Exception as e:
+                _tr(f"[trova] codice {codice}: {e!r}")
         testo = (pg.inner_text("body") or "") if pg else ""
         if cig and cig in testo:
             # il link più vicino al CIG
@@ -585,6 +587,14 @@ def _trova_gara(pg, cig, titolo):
     return False
 
 
+TRACCIA = []     # passi del browser su JAGGAER e simili: finiscono nel rapporto della gara (diagnosi senza registri)
+
+
+def _tr(msg):
+    TRACCIA.append(str(msg)[:200])
+    print(msg, file=sys.stderr)
+
+
 def _jaggaer_allegati(pg, ctx):
     """JAGGAER (Anas, Acea, FS...): nella pagina della gara gli allegati sono 10 per pagina ("Allegati successivi" ->
     detail.si?inReloadForPaging=true&currentPageNumber=N; oltre l'ultima la piattaforma ripete l'ultima pagina).
@@ -622,7 +632,7 @@ def _jaggaer_allegati(pg, ctx):
             files.append((nome, b))
         except Exception as e:
             print(f"[jaggaer] allegato non scaricato: {e!r}"[:160], file=sys.stderr)
-    print(f"[jaggaer] {len(voci)} allegati elencati su {len(visti) and n - 1} pagine, {len(files)} scaricati", file=sys.stderr)
+    _tr(f"[jaggaer] {len(voci)} allegati elencati, {len(files)} scaricati ({pg.url[:120]})")
     lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + [u for u, _ in voci]))
     return files
 
@@ -668,14 +678,18 @@ def browser_scarica(url, cig="", titolo=""):
             pg.goto(url, wait_until="domcontentloaded", timeout=60000)
             if cig and "/esop/" not in url and urlparse(url).path in ("", "/", "/web/login.html", "/web/index.html"):
                 pg.wait_for_timeout(3000)
+                _tr(f"[browser] aperta {pg.url[:120]} · titolo {pg.title()[:60]!r}")
                 try:      # home di un portale JAGGAER: la gara sta nell'elenco pubblico "Gare in corso"
                     if pg.locator("a[href*='/esop/'], a[href*='bandi_avvisi']").count():
                         base_j = f"{urlparse(pg.url).scheme}://{urlparse(pg.url).netloc}"
                         pg.goto(base_j + "/esop/guest/go/public/opportunity/current", wait_until="domcontentloaded", timeout=60000)
                         lento = True
-                        print(f"[jaggaer] home -> elenco pubblico delle gare in corso ({urlparse(pg.url).netloc})", file=sys.stderr)
+                        _tr(f"[jaggaer] home -> elenco gare in corso: {pg.url[:120]} · link nella pagina: {pg.locator('a').count()}")
+                    else:
+                        _tr(f"[jaggaer] home senza link esop/bandi_avvisi: {pg.url[:120]} · link: {pg.locator('a').count()} · "
+                            f"testo: {(pg.inner_text('body') or '')[:120]!r}")
                 except Exception as e:
-                    print(f"[jaggaer] elenco non aperto: {e!r}"[:160], file=sys.stderr)
+                    _tr(f"[jaggaer] elenco non aperto: {e!r}")
             for _ in range(12):
                 pg.wait_for_timeout(5000 if lento else 2500)
                 try:
@@ -1597,7 +1611,7 @@ def una(url, cart, cig="", titolo=""):
     scaricati_pagina += sum(1 for c in cloud_pagina if cloud_diretto(c) in presi_url)   # cartelle cloud della pagina
     mancanti = max(0, elencati - scaricati_pagina)
     print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
-                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:300]}))
+                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:300], "traccia": TRACCIA[:40]}))
 
 
 ACTOR = "nIBsoLkrJU9zeelw0"   # garapronta-fetcher su Apify
@@ -1655,6 +1669,9 @@ def lista(tsv, outdir):
         list(ex.map(uno, righe))
 
 
+TRACCE_SERVER = {}     # passi del browser sul server italiano per le gare rimaste senza file
+
+
 def vps_giro(falliti, unici, titoli, base):
     """Manda le gare fallite al server italiano, le fa leggere lì e riporta indietro i testi."""
     host, d = os.environ["VPS_HOST"], os.path.dirname(os.path.abspath(__file__))
@@ -1687,6 +1704,9 @@ def vps_giro(falliti, unici, titoli, base):
             print(f"  VPS {urlparse(u).netloc}: {x.get('esito')} ({x.get('metodo')})", file=sys.stderr)
     if not out or not any(x.get("file") for x in out.values()):
         print("  VPS nessun risultato; ultime righe: " + " | ".join((r.stderr or "").strip().splitlines()[-6:])[:600], file=sys.stderr)
+    for u, x in out.items():
+        if not x.get("file") and x.get("traccia"):
+            TRACCE_SERVER[u] = x["traccia"]
     ok = {u: x for u, x in out.items() if x.get("file", 0) > 0}
     if ok:
         os.makedirs(base, exist_ok=True)
@@ -1797,6 +1817,9 @@ def main():
                 print(f"  server  {ris['esito']:24} {ris['file']:2} file  {urlparse(url).netloc}", flush=True)
         except Exception as e:
             print(f"  Server italiano non disponibile: {e}", flush=True)
+        for u, tr in TRACCE_SERVER.items():
+            if u in risultati and not risultati[u].get("file"):
+                risultati[u]["traccia_server"] = tr[:40]
     # --- terzo giro: le pagine ancora fallite passano dal programma su Apify (proxy residenziale)
     tok = os.environ.get("APIFY_TOKEN")
     falliti = [u for u, r in risultati.items() if r["esito"].split(" (")[0] in DA_RIFARE]

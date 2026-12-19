@@ -62,6 +62,9 @@ def main():
             pass
         righe.append(f"{d} {c}: {r.get('esito', 'nessun risultato')} · metodo {r.get('metodo', '-')} · file {r.get('file', 0)} · "
                      f"elencati {r.get('elencati', '-')} · stato portale {r.get('stato_portale') or '-'} · scadenza {r.get('scadenza_portale') or '-'}")
+        for k, t in (("traccia", "GitHub"), ("traccia_server", "server italiano")):
+            for x in r.get(k) or []:
+                righe.append(f"    [{t}] {x}")
     os.makedirs("richieste", exist_ok=True)
     open("richieste/esito.txt", "w", encoding="utf-8").write("\n".join(righe) + "\n")
     open("richieste/riprova.txt", "w", encoding="utf-8").write("# una riga per gara: GG/MM/AAAA CIG (es. 18/12/2026 BE4FD6AD7A)\n")
