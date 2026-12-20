@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T23:09:54.204537+00:00",
+ "aggiornato": "2026-12-20T05:57:35.871039+00:00",
  "gare": {
   "BDD1D9E083": {
    "giorno": "2026/11/18",
@@ -55,14 +55,18 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
-   "tipi": [],
+   "documenti": "ok",
+   "tipi": [
+    "bando",
+    "disciplinare",
+    "modulistica"
+   ],
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 10
   },
   "BE4E6C6E77": {
    "giorno": "2026/12/17",
@@ -184,7 +188,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -201,7 +205,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -218,7 +222,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -235,7 +239,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,
@@ -252,14 +256,21 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "nessun file trovato",
-   "tipi": [],
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "disciplinare",
+    "modulistica"
+   ],
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 5,
+   "elencati": 45
   },
   "BE4FD6DFF3": {
    "giorno": "2026/12/18",
@@ -269,14 +280,21 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "nessun file trovato",
-   "tipi": [],
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "dgue",
+    "disciplinare",
+    "modulistica"
+   ],
    "computo": false,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": false,
-   "mancanti": 0,
-   "elencati": 0
+   "parziale": true,
+   "mancanti": 5,
+   "elencati": 45
   },
   "BDE9F6AF20": {
    "giorno": "2026/11/25",
@@ -527,14 +545,23 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "bloccata (HTTP 500)",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 9
   },
   "BDD1E45A50": {
    "giorno": "2026/11/17",
