@@ -629,12 +629,13 @@ def _jaggaer_allegati(pg, ctx):
         _tr(f"[jaggaer] allegati già scaricati per un altro lotto della stessa gara ({len(files)})")
         lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + [u for u, _ in voci]))
         return list(files)
-    # Con calma, come una persona: scaricando di fila il portale Anas risponde "429 troppe richieste" dopo ~40 file
-    # e poi 401 (verificato il 20/12/2026: mancavano proprio elenco prezzi, CSA norme tecniche e tipologici).
+    # Con calma, come una persona: il portale Anas regge circa 20 file al minuto. Più veloce risponde "429 troppe richieste"
+    # e poi chiude la sessione (401) e rientrare subito non basta (403). Verificato il 20/12/2026: con 1,5 s di pausa
+    # mancavano gli ultimi 5 (elenco prezzi, CSA norme tecniche, tipologici); con 3 s arrivano tutti i 45.
     files, persi = [], []
     for i, (u, t) in enumerate(voci[:MAX_FILES]):
         if i:
-            time.sleep(1.5)
+            time.sleep(3.0)
         b, cd, stato = b"", "", 0
         for prova in range(4):
             try:
@@ -649,7 +650,7 @@ def _jaggaer_allegati(pg, ctx):
                         attesa = int(r.headers.get("retry-after", "0"))
                     except ValueError:
                         attesa = 0
-                    time.sleep(min(90, max(attesa, 20 * (prova + 1))))
+                    time.sleep(min(120, max(attesa, 45 * (prova + 1))))
                     continue
                 break
             except Exception as e:
