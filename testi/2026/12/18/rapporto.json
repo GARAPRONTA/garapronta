@@ -630,33 +630,6 @@
   "traccia": []
  },
  {
-  "cig": "BE4FD6AD7A",
-  "url": "https://acquisti.stradeanas.it",
-  "piattaforma": "acquisti.stradeanas.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "browser",
-  "file": 40,
-  "elencati": 45,
-  "scaricati": 40,
-  "mancanti": 5,
-  "non_letti": [],
-  "traccia": [
-   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17977 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1797745532980.5 · link nella pagina: 33",
-   "[trova] codice DG 57/26 trovato e aperto: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/26372/detail.si",
-   "[jaggaer] 45 allegati elencati, 40 scaricati (https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/26372/detail.si)"
-  ],
-  "traccia_server": [
-   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 500 · ora su https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · titolo '' · testo ''",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current · link nella pagina: 0",
-   "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
-  ]
- },
- {
   "cig": "BE59600877",
   "url": "https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20591",
   "piattaforma": "ingate.invitalia.it",
@@ -993,5 +966,27 @@
    "[trova] codice DG 57/26 non presente nella pagina https://acquisti.stradeanas.it/esop/guest/go/public/opportunity/current (link: 0)"
   ],
   "lotto_di": "BE4FD6AD7A"
+ },
+ {
+  "cig": "BE4FD6AD7A",
+  "url": "https://acquisti.stradeanas.it",
+  "piattaforma": "acquisti.stradeanas.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "browser",
+  "file": 40,
+  "elencati": 45,
+  "scaricati": 40,
+  "mancanti": 5,
+  "non_letti": [],
+  "traccia": [
+   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
+   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17977 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
+   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1797774196009.1 · link nella pagina: 33",
+   "[trova] codice DG 57/26 trovato e aperto: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/26372/detail.si",
+   "[jaggaer] non scaricati: all_B_AQ AGR 2026 12L EP LAV.pdf (401); all_C_AQ AGR 2026 12L EP SIC.pdf (401); all_D1_AQ AGR 2026 12L CSA NT PAV.pdf (401); all_D2_AQ AGR 2026 12L CSA NT SEG.pdf (401); all_E",
+   "[jaggaer] 45 allegati elencati, 40 scaricati (https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/26372/detail.si)"
+  ]
  }
 ]
