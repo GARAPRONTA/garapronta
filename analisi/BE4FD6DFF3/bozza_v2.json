@@ -1,87 +1,86 @@
-```json
 {
   "importo_totale": {
-    "valore": "Base d'appalto complessiva 12 lotti € 125.000.000,00 IVA esclusa; Lotto 4 € 8.500.000,00. Valore globale stimato procedura € 150.000.000,00 comprensivo di opzione incremento di € 25.000.000,00.",
+    "valore": "€ 125.000.000,00 IVA esclusa per 12 lotti (Disciplinare); valore massimo AQ 150 M€ con opzione di incremento 25 M€. La somma degli importi di lotto non coincide con i totali: vedi contraddizioni. Nessuna rettifica dalla pagina del portale.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "il cui importo complessivo a base d’appalto è pari ad € 125.000.000,00, IVA esclusa"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Importo complessivo a base d’appalto dei presenti lotti pari ad € 8.500.000,00 IVA esclusa"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "il cui importo complessivo a base d’appalto è pari ad € 125.000.000,00, IVA esclusa, così composto"},
+      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Valore massimo dell'accordo quadro: 150 000 000,00 EUR"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "Lotto 4: € 6.863.750,00 per lavori soggetti a ribasso (12 lotti: € 100.937.500,00). Ribasso unico percentuale sull'elenco prezzi, al netto di IVA, altre imposte e costi della sicurezza.",
+    "valore": "€ 100.937.500,00 per lavori da eseguire, soggetti a ribasso unico percentuale sull'Elenco prezzi, al netto di IVA e oneri di sicurezza. Per il Lotto 4 non è riportato un importo specifico.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 6.863.750,00 per lavori da eseguire, € 425.000,00 per i costi per la sicurezza"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 100.937.500,00 per lavori da eseguire"},
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "ribasso unico percentuale offerto rispetto all’elenco prezzi posto a base di gara, al netto di IVA e/o di altre imposte e contributi di legge, nonché dei costi della sicurezza"}
     ]
   },
   "manodopera": {
-    "valore": "Lotto 4: € 1.211.250,00 scorporati dall'importo lavori (12 lotti: € 17.812.500,00). Non assoggettata al ribasso d'asta, ma il disciplinare indica anche il ribasso comprensivo della manodopera (vedi contraddizioni).",
+    "valore": "€ 17.812.500,00 complessivo, scorporato dall'importo lavori. In offerta (Allegato 4) il concorrente conferma o indica diversamente il costo; il valore dichiarato è immodificabile. Regime di ribasso contraddittorio: vedi contraddizioni.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 1.211.250,00 per i costi relativi alla manodopera scorporati dall’importo lavori"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 17.812.500,00 per costi della manodopera scorporati dall’importo lavori"},
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "la manodopera non è assoggettata al ribasso d’asta e, di conseguenza, non sarà accettata alcuna"}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "Lotto 4: € 425.000,00 non assoggettabili a ribasso (12 lotti: € 6.250.000,00). Dichiarati totalmente compensati dall'importo indicato dalla stazione appaltante (vedi contraddizioni su modalità di compensazione).",
+    "valore": "€ 6.250.000,00 complessivo, scorporati dall'importo lavori e non ribassabili. Totalmente compensati dall'importo indicato nei documenti di gara. Verifica di anomalia con coefficiente OTSA 0,0045.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 425.000,00 per i costi per la sicurezza scorporati dall’importo lavori (non assoggettabili a ribasso)"},
-      {"doc": "0004bis_Allegato 4 bis - Dichiarazione ex art. 102.docx", "testo": "i costi relativi agli oneri per la Sicurezza sono da ritenersi totalmente compensati con l'importo indicato dalla Amministrazione aggiudicatrice nella documentazione di gara;"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 6.250.000,00 per costi relativi alla sicurezza scorporati dall’importo lavori (non assoggettabili a ribasso)"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "gli oneri relativi ai costi per la Sicurezza sono da ritenersi totalmente compensati con l'importo indicato dalla Amministrazione aggiudicatrice nella documentazione di gara;"}
     ]
   },
   "corpo_misura": {
-    "valore": "Lavori a misura: offerta con ribasso unico percentuale sull'Elenco prezzi di gara, comprensivo della manodopera. Contratti applicativi stipulati a misura ai prezzi di elenco al netto del ribasso.",
+    "valore": "Lavori a misura con ribasso unico percentuale sull'Elenco prezzi a base di gara (Disciplinare); i contratti applicativi sono a misura. Lo Schema CSA NG richiama anche prestazioni a corpo: contraddizione da chiarire.",
     "citazioni": [
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Nell’offerta economica (Allegato 4) deve essere indicato un ribasso unico percentuale offerto rispetto all’Elenco prezzi posto a base di gara"},
-      {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "I prezzi unitari in base ai quali saranno pagate dette lavorazioni prestazioni, forniture e provviste risultano dall'applicazione dell'offerto ribasso percentuale"}
+      {"doc": "0000_DG 57-26_Schema Contr. Appl.pdf", "testo": "I contratti applicativi sono stipulati a misura."}
     ]
   },
   "durata": {
-    "valore": "1095 giorni naturali e consecutivi, decorrenti dalla stipula dell'Accordo Quadro o, se antecedente, dalla consegna d'urgenza del primo contratto attuativo. Termine lavori per ciascun contratto da verbale di consegna. Lotto 1 indicato 36 mesi.",
+    "valore": "1095 giorni naturali e consecutivi, decorrenti dalla stipula dell'AQ o dalla consegna d'urgenza del primo contratto applicativo se antecedente (Disciplinare). Il Bando indica 36 mesi. Lo Schema AQ decorre dalla sottoscrizione.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "La durata è di 1095 giorni (millenovantacinque) naturali e consecutivi che saranno indicati nei singoli contratti attuativi"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "decorrenti dalla data della stipula del contratto di Accordo quadro ovvero, qualora antecedente, dalla consegna in via d’urgenza del primo contratto attuativo"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "La durata è di 1095 giorni (millenovantacinque) naturali e consecutivi"},
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "L'Accordo Quadro ha una durata di 1095 giorni decorrenti dalla data di sottoscrizione del presente Accordo Quadro"}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
-    "valore": "Accordo quadro triennale a 12 lotti, senza riapertura della gara, senza importo minimo garantito. Lavorazioni individuate nei contratti applicativi; documenti tecnici offerti vincolanti per ogni contratto applicativo.",
+    "valore": "Accordo quadro triennale senza riapertura della gara; nessun importo minimo garantito da ANAS. Contratti applicativi a misura, ai prezzi di elenco al netto del ribasso; migliorie offerte vincolanti per tutta la durata; premio di accelerazione per ultimazione anticipata.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Accordo Quadro triennale per l'esecuzione di lavori di manutenzione programmata della pavimentazione, suddiviso in dodici lotti"},
-      {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "ANAS S.p.A. non garantisce un importo minimo dell’Accordo Quadro."}
+      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Accordo quadro, senza riapertura della gara"},
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "ANAS S.p.A. non garantisce un importo minimo dell’Accordo Quadro."}
     ]
   },
   "soa_categorie_classifiche": {
-    "valore": "Lotto 4 (gruppo Lotti 1, 4, 7): OG3 prevalente € 8.117.500,00; OS10 scorporabile € 382.500,00. Imprese con SOA inferiore alla III devono possedere la patente a crediti.",
+    "valore": "Categoria prevalente OG3 e scorporabile OS10; per i lotti 1/4/7 (Lazio incluso) OG3 € 8.117.500,00 e OS10 € 382.500,00 secondo il Disciplinare (importi OS10 diversi nello Schema AQ). Attestazione SOA adeguata; patente a crediti se classifica inferiore alla III.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "OG3 importo: € 8.117.500,00"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Le imprese in possesso dell’attestazione di qualificazione SOA in classifica inferiore alla III, oltre all'Attestazione SOA, sono tenute al possesso della patente a crediti"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "OG3 importo: € 8.117.500,00 OS10 importo: € 382.500,00"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Attestazione di qualificazione in corso di validità, adeguata per categorie e classifiche ai valori dell’appalto da aggiudicare di cui al paragrafo 3 del presente Disciplinare"}
     ]
   },
   "subappalto": {
-    "valore": "Subappaltabili tutte le categorie nei limiti del cap. 3.3, solo se indicato in offerta; quota minima 20% a PMI. Vietati subappalto a cascata e integrale o prevalente esecuzione della categoria prevalente. Limite OG3 non uniforme (vedi contraddizioni).",
+    "valore": "Ammesso solo per le categorie indicate all'atto dell'offerta, altrimenti vietato. Quota minima 20% a piccole e medie imprese; divieto di subappalto integrale e della prevalente esecuzione della categoria prevalente; divieto di subappalto a cascata; responsabilità solidale.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "tutte le categorie di lavorazioni oggetto del presente appalto possono essere subappaltate"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "in mancanza di tale indicazione il subappalto è vietato."},
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "non possono, a loro volta, essere oggetto di ulteriore subappalto (c.d. “subappalto a cascata”)"}
     ]
   },
   "criterio": {
-    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 c.1 Codice). Offerta tecnica 70 punti, offerta economica 30 punti, totale 100. Inversione procedimentale ex art. 107 c.3.",
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 c.1 Codice). Qualità max 70 punti, prezzo max 30 punti. La proposta di aggiudicazione è formulata per ogni singolo lotto. Inversione procedimentale ex art. 107 c.3.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "applicazione del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Offerta economica 30 [trenta] Offerta tecnica 70 [settanta] TOTALE 100 [cento]"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo, ai sensi dell’art. 108 comma 1 del Codice."},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "La proposta di aggiudicazione è formulata in favore del concorrente che ha presentato la migliore offerta, per ogni singolo lotto."}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Tecnica 70: B.1 8; B.2 14 (B.2.1 8, B.2.2 6); B.3 0-11; B.4 2; B.5 4; B.6 10; B.7 11; B.8 10 (42 discrezionali, 28 tabellari). Economica 30: Ci=(RTi/RTmax)^α, 30 punti al maggior sconto; formula esplicitata nella parte 4.",
+    "valore": "Totale 100: offerta economica 30 (Vi = 30, coefficiente Ci = (RTi/RTmax)^α); offerta tecnica 70 di cui 42 discrezionali e 28 tabellari. Sub-criteri: B.1 8 punti; B.2 14; B.3 0-11; B.4 2; B.5 fino a 4; B.6 0-10; B.7 0-11; B.8 0-10.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "B.2 GESTIONE DEL CONGLOMERATO BITUMINOSO 14 Punti"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "per il concorrente che offre il maggiore sconto totale (𝑅T𝑚ax) Ci assume il valore “1” (uno)"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Totale 70 42 28"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "B.1 GESTIONE CONTEMPORANEA DI PIÙ CANTIERI ATTIVI 8 punti"}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Esclusione per offerte parziali, plurime, condizionate o irregolari (art. 70 c.4); ribassi che superano la base d'asta inammissibili; anomalia se punteggi tecnico ed economico superano 5/6; congruità con soglia 76,00; spese generali minime 5%.",
+    "valore": "Esclusione per offerte irregolari, parziali, plurime, condizionate o oltre la base d'asta. Verifica di anomalia se i punteggi tecnico ed economico superano insieme i 5/6 dei massimi; soglia di congruità 76,00; esclusione con segnalazione ANAC e incameramento della garanzia provvisoria.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "sono considerate inammissibili le offerte con ribassi negativi che determinino il superamento dell’importo posto dall’amministrazione aggiudicatrice a base di gara"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "qualora i punteggi dell’offerta tecnica e di quella economica abbiano superato contemporaneamente i cinque sesti dei rispettivi punteggi massimi previsti dal bando."}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "pari o superiore alla soglia di 76,00 risultante dalla"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "contemporaneamente i cinque sesti dei rispettivi punteggi massimi previsti dal bando."}
     ]
   },
   "sopralluogo": {
@@ -91,392 +90,360 @@
     ]
   },
   "scadenza_offerte": {
-    "valore": "04/02/2027 ore 12:00, termine perentorio (ora dell'Europa centrale). Proroga o riapertura termini limitata a 48 ore, pubblicata su piattaforma e sito.",
+    "valore": "04/02/2027 ore 12:00 (ora italiana), termine perentorio. Il portale non segnala il superamento del termine durante la compilazione.",
     "citazioni": [
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "entro il termine perentorio delle ore 12:00 del giorno 04/02/2027."},
-      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Termine per il ricevimento delle offerte: 04/02/2027 12:00:00 (UTC+01:00) ora dell'Europa centrale, ora legale dell'Europa occidentale"}
+      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Termine per il ricevimento delle offerte: 04/02/2027 12:00:00 (UTC+01:00) ora dell'Europa centrale"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "21/01/2027 ore 12:00. Chiarimenti solo tramite messaggi RDO; risposte almeno 6 giorni prima della scadenza offerte; nessuna risposta a canali diversi.",
+    "valore": "21/01/2027 ore 12:00. Risposte pubblicate almeno 6 giorni prima della scadenza offerte; comunicazioni solo tramite Portale/Messaggi RDO.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "entro il giorno 21/01/2027, alle ore 12:00."},
-      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Termine per la richiesta di informazioni supplementari: 21/01/2027 12:00:00 (UTC+01:00) ora dell'Europa centrale, ora legale dell'Europa occidentale"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "entro il giorno 21/01/2027, alle ore 12:00"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "almeno 6 giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Provvisoria: 2% del valore globale stimato del lotto, validità 270 giorni, riduzioni 30% ISO 9000, 50% MPMI, 10% fideiussione digitale, somma max 20%. Definitiva: 2% (Disciplinare AQ) o 10% (CSA, vedi contraddizioni). Definitiva aggiuntiva 10% per contratto attuativo; CAR 20%; RC terzi 5%.",
+    "valore": "Provvisoria 2% del valore globale stimato del lotto, validità 270 giorni, rinnovabile su richiesta per 270 giorni. Riduzioni: 30% ISO 9000, 50% MPMI, 10% fideiussione digitale, 20% certificazioni; cumulo con tetto del 20%. Definitiva AQ 2% del valore globale (Disciplinare) o 10% (CSA NG); contratti applicativi 10%.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "garanzia provvisoria pari al 2% del valore globale stimato (importo dei lavori + sicurezza + opzioni) del lotto di partecipazione"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "All’atto della stipulazione dei singoli contratti attuativi, l’operatore economico deve prestare ulteriore garanzia definitiva pari al 10% del valore del singolo contratto."}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari al 2% del valore globale stimato (importo dei lavori + sicurezza + opzioni) del lotto di partecipazione"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "L’importo della garanzia per l’operatore economico aggiudicatario è pari al 2% del valore globale stimato del contratto di Accordo Quadro"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Anticipazione 20% sul valore del contratto, subordinata a DURC e garanzia fideiussoria. Pagamenti entro 30 giorni dalla fattura elettronica. Ritenuta 0,50% svincolata a conto finale. Ritenute sui SAL non sostituiscono la garanzia.",
+    "valore": "Anticipazione del prezzo pari al 20% (art. 125 c.1), erogata entro 15 giorni dall'inizio attività su richiesta, con garanzia fideiussoria. Pagamenti per SAL entro 30 giorni dalla fattura elettronica; pagamenti separati per contratto applicativo; ritenuta dello 0,50 da verificare.",
     "citazioni": [
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "l’anticipazione del prezzo sarà calcolata in misura pari al 20% sul valore del contratto di appalto."},
-      {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "I pagamenti verranno effettuati entro 30 (trenta) giorni dalla data di ricezione da parte di ANAS S.p.A. della fattura elettronica"}
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "I pagamenti verranno effettuati entro 30 (trenta) giorni dalla data di ricezione da parte di ANAS S.p.A. della fattura elettronica"}
     ]
   },
   "penali": {
-    "valore": "Penale giornaliera 0,5 per mille dell'importo del contratto applicativo, incrementata per cantieri contemporanei (da 0% con 2 cantieri a 100% con 7). Tetto 10% dell'importo del contratto applicativo.",
+    "valore": "Penale giornaliera per ritardo sul contratto applicativo (0,5 per mille, da CSA/Schema); maggiorata per cantieri contemporanei dichiarati (0% con 2 cantieri, fino al 100% con 7). Penali su migliorie 5%-8% al giorno; tetto complessivo 10% del contratto applicativo.",
     "citazioni": [
-      {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "verrà applicata una penale pari allo 0,5 ‰ (zero virgola cinque per mille) dell'importo dello specifico contratto applicativo"},
-      {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "L’importo complessivo delle penali irrogate non potrà comunque superare il 10% (dieci per cento) dell’importo del singolo Contratto applicativo, salvo il danno ulteriore."}
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "L’importo complessivo delle penali irrogate non potrà comunque superare il 10% (dieci per cento) dell’importo del singolo Contratto applicativo, salvo il danno ulteriore."},
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "7 100 %"}
     ]
   },
   "anac_bollo": {
-    "valore": "Contributo ANAS Lotto 4 (CIG BE4FD6DFF3): € 220,00. Pagamento PagoPA/bonifico verificato prima della valutazione offerta. Spese di contratto e tributi a carico dell'aggiudicatario.",
+    "valore": "Contributo ANAC di 220 € per il Lotto 4 (CIG BE4FD6DFF3), calcolato sul valore stimato con opzioni; ricevuta da inserire nel FVOE 2.0 e allegare nella busta di qualifica. Imposta di bollo assolta una tantum alla stipula.",
     "citazioni": [
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Lotto 4 - Area Gestione Rete BE4FD6DFF3 € 220,00"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Il pagamento è verificato prima della valutazione dell’offerta, anche in caso di inversione procedimentale."}
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "imposta di bollo che è assolta una tantum al momento della stipula del contratto ed in proporzione al valore dello stesso"}
     ]
   },
   "condizioni_partecipazione": {
-    "valore": "Partecipazione per un solo lotto (max 1 lotto per offerente). Requisiti di ordine generale, iscrizione CCIAA, white list o domanda, L. 68/1999, impegno 30% occupazione giovanile e femminile. Capacità economico-finanziaria non prevista. Concordato con continuità ammesso se non mandataria.",
+    "valore": "Partecipazione per un solo lotto (massimo 1). Iscrizione CCIAA o artigianato; capacità economico-finanziaria non prevista; iscrizione white list o domanda; requisiti generali e dichiarazioni ex artt. 94-98; esclusione operatori extra-UE senza reciprocità; patto di integrità; rapporto periodico personale se oltre 50 dipendenti.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Numero massimo di lotti per i quali un offerente può presentare offerte: 1"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "gli operatori economici potranno partecipare presentando offerta per un solo lotto, qualificandosi unicamente per il lotto prescelto"},
       {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "6.2 REQUISITI DI CAPACITÀ ECONOMICA E FINANZIARIA Non previsto."}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Presentazione telematica sul Portale Acquisti ANAS: lettera di invio indicante il lotto (Allegato 1), Risposta di Qualifica, Risposta Tecnica (relazione max 10 pagine), Busta economica (Allegato 4, ribasso a 3 decimali). Firma digitale su ogni singolo file.",
+    "valore": "Offerta solo via RDO sul Portale Acquisti ANAS, per il lotto indicato nella lettera (Allegato 1): Risposta di Qualifica, Busta Tecnica, Busta Economica con Allegato 4 e 4 bis. Offerta su lotto diverso inammissibile. Registrazione al portale entro 7 giorni prima. Validità offerta 270 giorni.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Il concorrente indica nella lettera ufficiale di invio dell’offerta per quale lotto concorre."},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Non è consentito firmare digitalmente una cartella compressa (es. zip, rar, etc…) contenente un documento privo di firma digitale"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Ciascun concorrente dovrà presentare la propria offerta esclusivamente tramite Richiesta d’Offerta online (RDO) sul Portale Acquisti"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "in una RDO riferita ad un lotto diverso comporta l'inammissibilità dell'offerta tecnica e/o economica"}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Accordo quadro triennale per la manutenzione programmata della pavimentazione 2026, 12 lotti territoriali. Lotto 4 Lazio (CIG BE4FD6DFF3): manutenzione pavimentazione stradale, conglomerati bituminosi, segnaletica, nuove opere.",
+    "valore": "Accordo quadro triennale per la manutenzione programmata della pavimentazione 2026, suddiviso in 12 lotti territoriali (Lotto 4: Area Gestione Rete Lazio). Lavori su conglomerati, fresature, riciclaggi, segnaletica, opere d'arte, con CAM infrastrutture stradali.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "GARA EUROPEA A PROCEDURA APERTA PER ACCORDO QUADRO PER L'ESECUZIONE DI LAVORI DI MANUTENZIONE PROGRAMMATA DELLA PAVIMENTAZIONE – 2026, SUDDIVISO IN 12 LOTTI."},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Lotto 4 – Area Gestione Rete Lazio – Codice CIG: BE4FD6DFF3"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Accordo Quadro triennale per l'esecuzione di lavori di manutenzione programmata della pavimentazione, suddiviso in dodici lotti"},
+      {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "DG 57/26 - Lotto 1 - AGR Abruzzo"}
     ]
   },
   "quantita_principali": {
-    "valore": "Elenco strade e corografie per lotto nell'allegato All_A. Lotto 4 Lazio: estesa totale 1.248,236 km. Carotaggi 2÷3 per km per riciclaggio; saggio minimo 150 kg. Quantità per voce non riportate nel disciplinare.",
+    "valore": "Estesa di rete per lotto (Lotto 4 Lazio 1.248,236 km; Lotto 1 Abruzzo 1.452,191 km). Spessori consigliati: base 8÷15 cm, binder 4÷8 cm, usura tipo A 4÷6 cm, tipo B 3 cm; riciclato a freddo 14÷20 cm; carotaggi 2÷3 per km.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "All_ A - Elenco strade e corografia LOTTO 1 – 12"},
-      {"doc": "all_A_12AQ_PIV_AGR_2026_L04_Lazio.pdf", "testo": "Totale 1.248,236"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Totale 1.248,236"},
+      {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "Spessori di stesa finiti consigliati: compresi tra 4÷6 cm per l'usura Tipo A, e pari a 3 cm per l'usura Tipo B."}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Materiali da cava: documentazione firmata digitalmente con autorizzazione, durata concessione e quantità. Depositi e discariche: autorizzazione, volumetrie disponibili. Attraversamenti di corsi d'acqua: elaborati e approvazioni a carico appaltatore. Piano di gestione rifiuti.",
+    "valore": "Ordinanza di chiusura traffico richiesta al RUP almeno 15 giorni prima; autorizzazioni per gestione terre e riutilizzo a carico Appaltatore; ponteggi con libretto ministeriale; prescrizioni Genio Civile per attraversamenti; autorizzazioni allo scarico e deroghe rumore; iscrizioni rifiuti (Albo, art. 208).",
     "citazioni": [
-      {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "Per i materiali provenienti da cava, dovrà essere fornita la documentazione, firmata digitalmente, attestante l’autorizzazione amministrativa"},
-      {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "dovrà apprestare, a proprio onere, i relativi elaborati occorrenti ai fini dell'approvazione da parte dell'Ufficio competente"}
+      {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "La relativa richiesta dell’ordinanza di chiusura dovrà essere inoltrata al RUP almeno 15 giorni prima della prevista data di applicazione."},
+      {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "Resta fermo l’onere per l’Appaltatore di acquisire, a proprio carico, le necessarie autorizzazioni."}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Stesa vietata con pioggia e temperature basse; miscelazione tra 5 e 35 °C. Chiusure stradali: ordinanza richiesta al RUP almeno 15 giorni prima. Transito garantito su strade intersecate. Macchinari non allontanabili senza benestare ANAS. Cantieri custoditi a spese appaltatore.",
+    "valore": "Tecnologia tiepida obbligatoria per cantieri su strade a 1000-3000 m dai centri abitati. Miscelazione vietata fuori 5÷35 °C; impianti di confezionamento entro 70 km; interferenze e oneri non riconosciuti a carico Appaltatore senza rivalsa; custodia e recinzioni a carico impresa.",
     "citazioni": [
-      {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "La relativa richiesta dell’ordinanza di chiusura dovrà essere inoltrata al RUP almeno 15 giorni prima della prevista data di applicazione"},
-      {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "ad assicurare il transito lungo le strade ed i passaggi pubblici e privati che fossero intersecati o comunque disturbati nella esecuzione dei lavori"}
+      {"doc": "Allegato GT_b.2.1.a - Utilizzo di tecnologia tiepida.docx", "testo": "L’utilizzo di “tecnologia tiepida” dovrà essere garantito per ogni singolo cantiere di manutenzione della pavimentazione su strade poste a distanza compresa tra 1000m e 3000m dai centri abitati."},
+      {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "Restano a carico dell’Appaltatore, senza diritto di rivalsa, gli oneri e gli eventuali maggiori tempi"}
     ]
   },
   "committente": {
-    "valore": "ANAS S.p.A., sede legale Via Monzambano 10, 00185 Roma (Direzione Appalti e Acquisti). RUP: Ing. Marco Iorio Gnisci.",
+    "valore": "ANAS S.p.A. (Gruppo FS), Via Monzambano 10, Roma; RUP Ing. Marco Iorio Gnisci (da Disciplinare). Gara gestita sul Portale Acquisti ANAS; ANAS può annullare, modificare o rinviare la gara.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Sede Legale: Via Monzambano, 10 - 00185 Roma"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "15 del Codice, è l’Ing. Marco Iorio Gnisci."}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Anas S.p.A."},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "ANAS S.p.A. si riserva espressamente la possibilità di annullare la gara"}
     ]
   },
   "foro_controversie": {
-    "valore": "Disciplinare: TAR Lazio per impugnativa atti di gara. CSA Norme Generali: Giudice ordinario per controversie contrattuali. Schema AQ: Tribunale delle imprese. Riferimenti non coerenti (vedi contraddizioni).",
+    "valore": "Per impugnativa di gara: TAR Lazio. Per il contratto il testo non è univoco: CSA Norme Generali indica il Giudice ordinario, Schema AQ indica il Tribunale delle imprese (vedi contraddizioni).",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Il Foro territorialmente competente per l’eventuale impugnativa degli atti della procedura concorsuale è il Tribunale Amministrativo Regionale del Lazio."},
-      {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "Tutte le controversie con l’Appaltatore che potranno insorgere in conseguenza dell’appalto dei lavori, qualora non si siano potute definire in via amministrativa, saranno devolute al Giudice ordinario."}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "il Tribunale Amministrativo Regionale del Lazio."},
+      {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "Tutte le controversie, di qualsiasi natura e specie, derivanti dall’esecuzione dell’Accordo Quadro e dei singoli contratti applicativi saranno devolute alla competenza del Tribunale delle imprese"}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Lotto 4: CIG BE4FD6DFF3 da verificare (codice spezzato da a capo). Controllo totalitario 100% del capitale: presunzione di medesima offerta. Opzione di incremento unilaterale fino a € 25.000.000,00. CCNL Edili e Affini F012. Revisione prezzi oltre 3% al 90%. CAM DM 05/08/2024. Sedute riservate su Teams.",
+    "valore": "Revisione prezzi oltre alea del 3%, applicata al 90% dell'eccedenza (Decreto MIT 743/2026). Opzione di incremento fino a 25 M€ con atti unilaterali. CCNL Edili F012, 30% assunzioni giovanili e femminili. Divieto cessione, risoluzione per violazione Framework anticorruzione, obbligo CAM, sanzioni UE, avvalimento con limiti.",
     "citazioni": [
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Lotto 4 – Area Gestione Rete Lazio – Codice CIG: BE4FD6DFF3"},
-      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "controllo totalitario, inteso come detenzione del 100% del capitale sociale"}
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Qualora in applicazione degli Indici di riferimento si superi, in aumento o in diminuzione, l’Alea, la revisione verrà applicata nella misura del 90% del valore eccedente la variazione del 3%"},
+      {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "la Stazione Appaltante si riserva la facoltà di estendere l’importo a base d’appalto, con uno o più atti unilaterali, agli stessi patti e condizioni, per l’ulteriore importo massimo di € 25.000.000,00"}
     ]
-  }
-}
-```
-
-```json
-{
+  },
   "contraddizioni": [
     {
-      "titolo": "Manodopera: ribasso comprensivo della manodopera vs manodopera scorporata e non ribassabile",
-      "dettaglio": "Il disciplinare afferma che il ribasso va applicato all'intero importo ribassabile comprensivo della manodopera, ma altrove indica la manodopera come scorporata e non ribassabile (Lotto 4: € 1.211.250,00). Da verificare sugli originali come si calcola l'offerta.",
+      "titolo": "Importo complessivo non coincidente con la somma dei lotti",
+      "dettaglio": "Il Disciplinare indica 125 M€ IVA esclusa per i 12 lotti e un valore globale di 150 M€ con opzione 25 M€; la somma degli importi dei singoli lotti nei documenti non coincide con questi totali.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "la percentuale di ribasso indicata dal concorrente dovrà essere applicata all’intero importo ribassabile a base d’asta, comprensivo dei costi della manodopera e al netto dei costi di sicurezza"},
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "€ 1.211.250,00 per i costi relativi alla manodopera scorporati dall’importo lavori"}
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "il cui importo complessivo a base d’appalto è pari ad € 125.000.000,00, IVA esclusa, così composto"},
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Il valore globale stimato della procedura di gara ex art. 14, comma 4, del Codice, con opzione di incremento fino a € 25.000.000,00, è pari ad € 150.000.000,00"}
       ]
     },
     {
-      "titolo": "Garanzia definitiva: 2% vs 10%",
-      "dettaglio": "Il disciplinare fissa la garanzia definitiva dell'Accordo Quadro al 2% del valore globale stimato; il CSA Norme Generali la fissa al 10% dell'importo contrattuale.",
+      "titolo": "Manodopera: ribassabile o non ribassabile",
+      "dettaglio": "Il Disciplinare afferma che il ribasso si applica anche all'intero importo comprensivo della manodopera, ma in altro punto la manodopera è dichiarata non assoggettata al ribasso d'asta.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "la percentuale di ribasso indicata dal concorrente dovrà essere applicata all’intero importo ribassabile a base d’asta, comprensivo dei costi della manodopera e al netto dei costi di sicurezza"},
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "la manodopera non è assoggettata al ribasso d’asta e, di conseguenza, non sarà accettata alcuna"}
+      ]
+    },
+    {
+      "titolo": "Lavori a misura o a corpo",
+      "dettaglio": "Il Disciplinare e lo Schema AQ parlano di lavori a misura; il CSA Norme Generali prevede lavori a corpo con prezzo fisso e invariabile.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "I contratti applicativi sono stipulati a misura."},
+        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "Per le prestazioni a corpo il prezzo convenuto è fisso ed invariabile"}
+      ]
+    },
+    {
+      "titolo": "Validità dell'offerta",
+      "dettaglio": "Il Disciplinare richiede validità di 270 giorni; il Bando indica 9 mesi per il Lotto 1.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "per 270 giorni dalla scadenza del termine indicato per la presentazione dell’offerta."},
+        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Durata durante la quale l'offerta deve rimanere valida: 9 Mesi"}
+      ]
+    },
+    {
+      "titolo": "Durata dell'accordo quadro: decorrenza e 36 mesi",
+      "dettaglio": "Il Disciplinare fissa 1095 giorni dalla stipula (o consegna urgente); lo Schema AQ li fa decorrere dalla sottoscrizione; il Bando indica 36 mesi.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "La durata è di 1095 giorni (millenovantacinque) naturali e consecutivi"},
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "L'Accordo Quadro ha una durata di 1095 giorni decorrenti dalla data di sottoscrizione del presente Accordo Quadro"}
+      ]
+    },
+    {
+      "titolo": "Valore del Lotto 10 con opzione",
+      "dettaglio": "Il Bando indica valore globale stimato 18 M€ (base 15 M€ + opzione 3 M€); lo Schema AQ indica per il Lotto 10 un valore comprensivo di opzione pari a 17,19 M€.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Il valore globale stimato del presente lotto, con opzione di incremento fino a € 3.000.000,00, è pari a € 18.000.000,00."},
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "COMPRENSIVE DELL’OPZIONE DI INCREMENTO LOTTO 10 OG3 Strade, autostrade, ponti, viadotti, ferrovie, metropolitane € 17.190.000,00"}
+      ]
+    },
+    {
+      "titolo": "Valore dei lotti 1, 4 e 7",
+      "dettaglio": "Il Bando indica per il solo Lotto 1 un valore massimo di 10,2 M€; lo Schema AQ indica per i lotti 1, 4 e 7 insieme un valore con opzione di 9,741 M€.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Valore massimo dell'accordo quadro: 10 200 000,00 EUR"},
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "COMPRENSIVE DELL’OPZIONE DI INCREMENTO LOTTI 1, 4 E 7 OG3 Strade, autostrade, ponti, viadotti, ferrovie, metropolitane € 9.741.000,00"}
+      ]
+    },
+    {
+      "titolo": "Importo OS10 per lotti 1, 4 e 7",
+      "dettaglio": "Il Disciplinare indica OS10 scorporabile di 382.500 €; lo Schema AQ indica OS10 di 459.000 € per gli stessi lotti.",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "OG3 importo: € 8.117.500,00 OS10 importo: € 382.500,00"},
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "OS10 Segnaletica stradale non luminosa € 459.000,00"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva",
+      "dettaglio": "Il Disciplinare fissa la garanzia definitiva dell'AQ al 2% del valore globale stimato; il CSA Norme Generali fissa il 10% dell'importo contrattuale.",
       "citazioni": [
         {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "L’importo della garanzia per l’operatore economico aggiudicatario è pari al 2% del valore globale stimato del contratto di Accordo Quadro"},
         {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "L’importo della garanzia definitiva è pari al 10% dell'importo contrattuale."}
       ]
     },
     {
-      "titolo": "Lotto 1 vs Lotto 4 vs gruppo Lotti 1, 4, 7: stesso valore 10.200.000 e base 8.500.000",
-      "dettaglio": "Il bando attribuisce a Lotto 1 base € 8.500.000 e valore globale € 10.200.000; il disciplinare attribuisce a Lotto 4 base € 8.500.000; lo schema attribuisce al gruppo Lotti 1, 4, 7 un valore con opzione coerente con € 10.200.000 (OG3 + OS10). Possibile confusione di lotto.",
+      "titolo": "Polizza decennale postuma",
+      "dettaglio": "Il Disciplinare fissa un limite di indennizzo tra 20% e 40% del valore dell'opera; il CSA Norme Generali prevede un indennizzo del 5% con minimo 500.000 € e massimo 5.000.000 €.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Il valore globale stimato del presente lotto, con opzione di incremento fino a € 1.700.000,00, è pari a € 10.200.000,00."},
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Importo complessivo a base d’appalto dei presenti lotti pari ad € 8.500.000,00 IVA esclusa"},
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "COMPRENSIVE DELL'OPZIONE DI INCREMENTO LOTTI 1, 4 E 7 OG3 Strade, autostrade, ponti, viadotti, ferrovie, metropolitane € 9.741.000,00"}
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "con un limite di indennizzo che non deve essere inferiore al 20% del valore dell’opera realizzata e non superiore al 40%"},
+        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "con un indennizzo pari al 5 per cento del valore dell'opera realizzata con un minimo di 500.000 euro ed un massimo di 5.000.000 di euro"}
       ]
     },
     {
-      "titolo": "Valore globale complessivo: 150 milioni vs somma dei valori dello schema (circa 75,3 milioni)",
-      "dettaglio": "Il disciplinare indica € 150.000.000,00 suddivisi per lotto. Lo schema riporta valori con opzione per gruppi di lotti che coincidono con i valori dei singoli lotti del bando (es. lotti 3, 9, 12 = € 19.200.000 come il solo Lotto 3); la somma dei gruppi è circa € 75,3 milioni. Lotti 9 e 12 risultano senza valore autonomo.",
+      "titolo": "Foro competente per le controversie contrattuali",
+      "dettaglio": "Il CSA Norme Generali devolve le controversie al Giudice ordinario; lo Schema AQ al Tribunale delle imprese. Il Disciplinare indica il TAR Lazio per gli atti di gara.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "è pari ad € 150.000.000,00, così suddiviso proporzionalmente per ciascun Lotto"},
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "COMPRENSIVE DELL'OPZIONE DI INCREMENTO LOTTI 3, 9 E 12 OG3 Strade, autostrade, ponti, viadotti, ferrovie, metropolitane € 18.336.000,00"},
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Il valore globale stimato del presente lotto, con opzione di incremento fino a € 3.200.000,00 è pari a € 19.200.000,00."}
+        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "saranno devolute al Giudice ordinario."},
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "Tutte le controversie, di qualsiasi natura e specie, derivanti dall’esecuzione dell’Accordo Quadro e dei singoli contratti applicativi saranno devolute alla competenza del Tribunale delle imprese"}
       ]
     },
     {
-      "titolo": "Tipo di manutenzione: straordinaria vs programmata",
-      "dettaglio": "Alcune mappe e allegati di lotto parlano di manutenzione straordinaria; il disciplinare, il bando e la lettera di invio parlano di manutenzione programmata.",
+      "titolo": "Natura dell'accordo quadro",
+      "dettaglio": "Una mappa di lotto e un allegato parlano di manutenzione straordinaria, altri documenti di manutenzione programmata.",
       "citazioni": [
-        {"doc": "all_A_12AQ_PIV_AGR_2026_L09_Sardegna.pdf", "testo": "Accordo quadro triennale per l'esecuzione di lavori di manutenzione straordinaria della pavimentazione - 2026"},
-        {"doc": "0001_Allegato 1 - Lettera uff di invio dell’off e dichiarazioni.docx", "testo": "Accordo Quadro triennale per l’esecuzione di lavori di manutenzione programmata della pavimentazione – 2026, suddiviso in 12 lotti."}
+        {"doc": "all_A_12AQ_PIV_AGR_2026_L09_Sardegna.pdf", "testo": "di lavori di manutenzione straordinaria"},
+        {"doc": "all_E_AQ AGR 2026 12L Tipologici con descrizione.pdf", "testo": "di lavori di Manutenzione Programmata"}
       ]
     },
     {
-      "titolo": "Numero di lotti: 12 vs 9",
-      "dettaglio": "La documentazione di gara indica 12 lotti; la descrizione estratta dagli allegati dei lotti per area AGR riporta 9 lotti. Da verificare quale elenco è definitivo.",
+      "titolo": "Riferimento al D.lgs. 36/2023 modificato",
+      "dettaglio": "Il numero del decreto correttivo del 31 dicembre 2024 è indicato come 209 in un punto e come 145/2000 in un altro; probabile errore di impaginazione.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "DG 57/26 - Accordo Quadro triennale per l'esecuzione di lavori di manutenzione programmata della pavimentazione - 2026, suddiviso in n. 12 lotti"},
-        {"doc": "all_A_12AQ_PIV_AGR_2026_L01_Abruzzo.pdf", "testo": "Accordo quadro triennale per l'esecuzione di lavori di manutenzione straordinaria della pavimentazione - 2026"}
+        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "come modificato dal Decreto Legislativo 31 dicembre 2024, n. 209"},
+        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "Decreto Legislativo 31 dicembre 2024, n. 145/2000"}
       ]
     },
     {
-      "titolo": "Estesa Lotto 9 Sardegna: 1.739,371 km vs 1.211,429 km",
-      "dettaglio": "Per il Lotto 9 compaiono due totali di estesa diversi nello stesso file; possibile differenza tra sezioni (Cagliari/Sassari) non chiarita nella parte.",
+      "titolo": "Spessore massimo con bitume schiumato in sito",
+      "dettaglio": "La descrizione indica 25÷27 cm trattabili; le modalità esecutive ammettono strati fino a 28 cm.",
       "citazioni": [
-        {"doc": "all_A_12AQ_PIV_AGR_2026_L09_Sardegna.pdf", "testo": "Totale 1.739,371"},
-        {"doc": "all_A_12AQ_PIV_AGR_2026_L09_Sardegna.pdf", "testo": "Totale 1.211,429"}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "Le attuali tecnologie permettono di “trattare” spessori massimi di 25÷27 cm compattati."},
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "Il materiale verrà steso in strati di spessore (compattato) non superiore a 28 cm e non inferiore a 18 cm"}
       ]
     },
     {
-      "titolo": "Foro competente: TAR Lazio vs Giudice ordinario vs Tribunale delle imprese",
-      "dettaglio": "Il disciplinare attribuisce al TAR Lazio le impugnative degli atti di gara; il CSA Norme Generali devolve le controversie contrattuali al Giudice ordinario; lo schema di AQ al Tribunale delle imprese.",
+      "titolo": "Temperatura minima per lavorazioni con cemento",
+      "dettaglio": "La miscelazione è ammessa tra 5 e 35 °C, mentre la stabilizzazione è sospesa sotto i 10 °C.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Il Foro territorialmente competente per l’eventuale impugnativa degli atti della procedura concorsuale è il Tribunale Amministrativo Regionale del Lazio."},
-        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "Tutte le controversie con l’Appaltatore che potranno insorgere in conseguenza dell’appalto dei lavori, qualora non si siano potute definire in via amministrativa, saranno devolute al Giudice ordinario."},
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "saranno devolute alla competenza del Tribunale delle imprese secondo le disposizioni vigenti in materia"}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "temperatura ambiente non comprese tra 5 e 35 °C."},
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "sospeso con temperatura dell’aria inferiore ai 10 °C"}
       ]
     },
     {
-      "titolo": "Accesso agli atti: senza istanza vs con istanza dopo il quinto classificato",
-      "dettaglio": "Una parte prevede che offerta aggiudicataria e verbali siano resi disponibili senza istanza formale; altra parte richiede istanza via Portale dopo il quinto classificato.",
+      "titolo": "Dosaggio dell'emulsione sovrastabilizzata",
+      "dettaglio": "Un capitolo indica 1,5÷2,0 kg/m², l'altro circa 1,5 kg/m².",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "saranno resi disponibili, indipendentemente da una istanza formale avanzata, attraverso la piattaforma di approvvigionamento digitale a tutti i candidati e offerenti non definitivamente esclusi"},
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Successivamente al quinto classificato, il Concorrente interessato a visionare ed estrarre copia della documentazione di gara e dell’offerta degli altri concorrenti dovrà trasmettere la relativa istanza"}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "in ragione di 1,5÷2,0 kg/m², in relazione alla capacità di assorbimento dello strato"},
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "con un dosaggio di circa 1,5 kg/m 2, e successivo spargimento di graniglia o sabbia."}
       ]
     },
     {
-      "titolo": "Subappalto della categoria prevalente OG3: percentuale non definita vs limite 50%",
-      "dettaglio": "Nello schema la percentuale di subappalto OG3 è lasciata in bianco, mentre una clausola generale indica il limite del 50% o la minore percentuale offerta.",
+      "titolo": "Peso minimo dei rulli per bitume schiumato",
+      "dettaglio": "In sito è richiesto un gommato di almeno 24 t; in impianto di almeno 18 t.",
       "citazioni": [
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "relativamente alla categoria prevalente OG3, la stessa potrà essere subappaltata entro il __% dell’importo della medesima categoria;"},
-        {"doc": "0007_All. 7_DG 57-26_Schema Contr. Appl.pdf", "testo": "la categoria prevalente potrà essere subappaltata entro il limite massimo del 50% dell’importo o nella diversa, minore, percentuale indicata dall’appaltatore in sede di offerta."}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "rullo gommato di almeno 24 t."},
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "un rullo gommato di almeno 18 t."}
       ]
     },
     {
-      "titolo": "Compensazione degli oneri di sicurezza: totalmente compensati vs somme a disposizione",
-      "dettaglio": "Il disciplinare dichiara i costi della sicurezza totalmente compensati dall'importo indicato dalla stazione appaltante; lo schema di AQ prevede compensazione a valere su somme a disposizione nella misura definita nel Protocollo di Legalità.",
+      "titolo": "Perdita Los Angeles dell'aggregato per binder",
+      "dettaglio": "Il testo indica ≤25% (LA20) per il binder, ma la categoria LA20 corrisponde a 20%.",
       "citazioni": [
-        {"doc": "0004bis_Allegato 4 bis - Dichiarazione ex art. 102.docx", "testo": "i costi relativi agli oneri per la Sicurezza sono da ritenersi totalmente compensati con l'importo indicato dalla Amministrazione aggiudicatrice nella documentazione di gara;"},
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "i cui oneri saranno compensati dalla Stazione Appaltante a valere sulle somme a disposizione nella misura che sarà definita in occasione della stipula del Protocollo di Legalità."}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "che dovrà risultare inferiore o uguale al 25% (Categoria LA20)."},
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "che dovrà risultare ≤20% (Categoria LA20)."}
       ]
     },
     {
-      "titolo": "Validità del CTI: unità di misura incoerenti",
-      "dettaglio": "Il coefficiente di trazione indiretta è espresso in kPa in una tabella e in GPa·10^-3 in un'altra.",
-      "citazioni": [
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "Coefficiente Trazione Indiretta CTI (kPa)"},
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "CTI (GPa•10-3) ≥70"}
-      ]
-    },
-    {
-      "titolo": "Norma di misura del CAT: UNI CEN/TS 15901-6 vs CNR B.U. 147",
-      "dettaglio": "Lo stesso capitolato richiama, per la misura del coefficiente di aderenza trasversale, due norme diverse in stretta conformità.",
+      "titolo": "Norma di riferimento per la misura del CAT",
+      "dettaglio": "Il testo prescrive due norme diverse con la stessa formula di stretta conformità.",
       "citazioni": [
         {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "operando in stretta conformità a quanto previsto dalla specifica tecnica europea armonizzata UNI CEN/TS 15901-6"},
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "operando in stretta conformità alla norma CNR B.U. n° 147 del 14.12.92"}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "operando in stretta conformità alla norma CNR B.U. n° 147 del 14.12.92 1."}
       ]
     },
     {
-      "titolo": "Esempio aritmetico della formula dei vuoti",
-      "dettaglio": "Con v=2 la formula riportata dà C=0,92 (decurtazione 8%), mentre il calcolo corretto indicato nell'esempio dà 0,74 (decurtazione 26%).",
+      "titolo": "Esempio di calcolo del fattore C sui vuoti",
+      "dettaglio": "La formula riportata non restituisce il valore 0,92 indicato nell'esempio (con 2% di scostamento il risultato è circa 0,74).",
       "citazioni": [
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "C=1-0,01•(2•2+22)=0,92"},
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "determinando una decurtazione netta dell'8,0% sull'importo."}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "C=1-0,01•(2•2+22)=0,92, determinando una decurtazione netta dell'8,0% sull'importo."},
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "il fattore di rettifica C da applicare sarà calcolato come segue:"}
       ]
     },
     {
-      "titolo": "Nastro bituminoso: rapporto massimo 2,5 incompatibile con nastro 40 mm per lesioni inferiori a 15 mm",
-      "dettaglio": "Il vincolo sul rapporto nastro/lesione non è compatibile con la prescrizione di nastro 40 mm per lesioni sotto 15 mm (es. 40/14 = 2,86).",
+      "titolo": "Quantità di mano d'attacco nella voce D.01.007.b",
+      "dettaglio": "La stessa voce indica 0,650 kg/mq nella descrizione e più di 0,6 kg/mq nel testo successivo.",
       "citazioni": [
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "rispettando il vincolo che il rapporto tra larghezza nastro e larghezza lesione non risulti essere >2,5"},
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "nastro di 40 mm per lesioni aventi ampiezza <15mm;"}
+        {"doc": "all_B_AQ AGR 2026 12L EP LAV.pdf", "testo": "nella misura di 0,650 kg/mq compresa la pulizia"},
+        {"doc": "all_B_AQ AGR 2026 12L EP LAV.pdf", "testo": "la mano d'attacco in percentuale >0,6 kg/mq,"}
       ]
     },
     {
-      "titolo": "Calcestruzzo di ancoraggio dei portali: C25/30 vs Rck 250",
-      "dettaglio": "Due tipologie di portali (acciaio e alluminio) richiedono classi di calcestruzzo diverse per lo stesso ancoraggio di 60 cm; da verificare.",
+      "titolo": "Temperatura massima di posa entro/oltre 1000 m dai centri abitati",
+      "dettaglio": "Il Disciplinare impone tecnologia tiepida (120 °C) per strade tra 1000 e 3000 m; il CSA tecnico applica 120 °C entro 1000 m e 165/150 °C oltre i 1000 m.",
       "citazioni": [
-        {"doc": "all_D2_AQ AGR 2026 12L CSA NT SEG.pdf", "testo": "nel calcestruzzo avente almeno di classe C25/30 per una profondità minima di 60 cm"},
-        {"doc": "all_D2_AQ AGR 2026 12L CSA NT SEG.pdf", "testo": "nel calcestruzzo avente almeno Rck = 250 kg/cmq per una profondità minima di 60 cm"}
+        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "pari a 165 °C per conglomerati con bitume modificato o additivati con polimeri e pari a 150 °C per conglomerati con bitume tal quale."},
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "nel caso di strade poste a distanza non inferiore a 1000m e non superiore a 3000m dai centri abitati."}
       ]
     },
     {
-      "titolo": "Soggetto che esegue i controlli ad alto rendimento segnaletica",
-      "dettaglio": "Un passaggio attribuisce i controlli al CSS di Cesano o a imprese specializzate; un altro alla DL con CSS ANAS o altro laboratorio ufficiale.",
+      "titolo": "Cumulo delle riduzioni della garanzia provvisoria",
+      "dettaglio": "Il Disciplinare consente la riduzione del 50% per MPMI, ma stabilisce anche un vincolo di somma delle riduzioni non superiore al 20%.",
       "citazioni": [
-        {"doc": "all_D2_AQ AGR 2026 12L CSA NT SEG.pdf", "testo": "I controlli verranno eseguiti dal CSS di Cesano, o con l’ausilio di Imprese specializzate ritenute idonee dal Comittente"},
-        {"doc": "all_D2_AQ AGR 2026 12L CSA NT SEG.pdf", "testo": "saranno eseguiti direttamente dalla DL che potrà avvalersi del CSS ANAS SpA oppure di altro Laboratorio ufficiale autorizzato"}
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Riduzione del 50% in caso di partecipazione di micro, piccole e medie imprese e di raggruppamenti"},
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "con il vincolo che la somma non può superare il 20%"}
       ]
     },
     {
-      "titolo": "Controlli di garanzia segnaletica: chi li effettua",
-      "dettaglio": "Nella manutenzione i controlli sono effettuati da ANAS; nella garanzia l'Appaltatore verifica in contraddittorio con la DL le non conformità. Ruolo non chiarito.",
+      "titolo": "Descrizione della riduzione del 10% per fideiussione digitale",
+      "dettaglio": "Una parte la descrive come fideiussione digitale su piattaforma, l'altra come fideiussione su piattaforme a registri distribuiti (blockchain).",
       "citazioni": [
-        {"doc": "all_D2_AQ AGR 2026 12L CSA NT SEG.pdf", "testo": "le attività di controllo saranno tutte effettuate da parte di ANAS"},
-        {"doc": "all_D2_AQ AGR 2026 12L CSA NT SEG.pdf", "testo": "L’Impresa appaltatrice dovrà verificare, in contraddittorio con il Direttore dei Lavori, le condizioni di non conformità dell’impianto segnaletico"}
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Riduzione del 10% qualora l’operatore economico presenti una fideiussione, emessa e firmata digitalmente"},
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "10% per aver presentato una fideiussione, emessa e firmata digitalmente"}
+      ]
+    },
+    {
+      "titolo": "Denominazione del CCNL",
+      "dettaglio": "Il codice F012 è riportato con due denominazioni leggermente diverse (\"Edili ed affini\" e \"Edili e Affini\").",
+      "citazioni": [
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "CCNL Edili ed affini e delle Cooperative (codice alfanumerico F012)"},
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "CCNL Edili e Affini e delle Cooperative; (CCNL Codice alfanumerico F012)."}
       ]
     }
   ],
   "da_chiarire": [
     {
-      "titolo": "Attribuzione del CIG BE4FD6DFF3 al Lotto 4",
-      "dettaglio": "Il codice compare subito dopo la riga del Lotto 4 ma è spezzato da un a capo. Verificare sugli originali che il CIG appartenga al Lotto 4 Lazio e non ad altro lotto.",
+      "punto": "Importi dei lotti 1, 4 e 7: l'importo di 8.500.000 € vale per i tre lotti insieme o per il singolo lotto; per il Lotto 4 non risulta un importo specifico nel Disciplinare.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Lotto 4 – Area Gestione Rete Lazio – Codice CIG: BE4FD6DFF3"}
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Importo complessivo a base d’appalto dei presenti lotti pari ad € 8.500.000,00 IVA esclusa"}
       ]
     },
     {
-      "titolo": "Lotto 4 e Lotto 9 assenti dall'elenco di 3.3 con opzione e valore globale",
-      "dettaglio": "L'elenco del paragrafo 3.3 riporta solo il gruppo Lotti 1 e 7 con € 10.200.000,00; il Lotto 4 e il Lotto 9 non compaiono. Il valore del Lotto 4 va verificato.",
+      "punto": "Codice Ateco del CCNL indicato come 42.11.00 in un appunto ma non risulta nel testo estratto: verificare sul documento originale.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Lotto 1 - Area Gestione Rete Abruzzo; Lotto 7 - Area Gestione Rete Piemonte e Valle d’Aosta"}
+        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Tale CCNL è correlato al seguente Codice Ateco rappresentativo dell’attività economica oggetto dell’appalto:"}
       ]
     },
     {
-      "titolo": "Importi base mancanti per alcuni lotti",
-      "dettaglio": "Per il Lotto 6 e il Lotto 11 la base d'appalto non è indicata nella parte esaminata; per il Lotto 8 risulta solo il valore con opzione.",
-      "citazioni": [
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Il valore globale stimato del presente lotto, con opzione di incremento fino a € 1.250.000,00, è pari a € 7.500.000,00."},
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "per l’ulteriore importo massimo di € 1.400.000,00 [un milione quattrocentomila/00], al netto di IVA."}
-      ]
-    },
-    {
-      "titolo": "Verifica dei requisiti di ordine speciale sugli importi con opzione",
-      "dettaglio": "I requisiti SOA sono verificati sugli importi comprensivi dell'opzione di incremento: occorre valutare la classifica necessaria sull'importo massimo.",
-      "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "la verifica relativa ai requisiti di ordine speciale verrà svolta sugli importi delle categorie di lavori comprensive dell’opzione di incremento"}
-      ]
-    },
-    {
-      "titolo": "Formula del punteggio economico non esplicitata nella parte tecnica",
-      "dettaglio": "Nella parte dedicata all'offerta economica il punteggio è indicato solo come massimo di 30 punti; la formula con esponente α va verificata nell'originale.",
-      "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Offerta economica 30 [trenta]"}
-      ]
-    },
-    {
-      "titolo": "Criteri di aggiudicazione del Lotto 10 non leggibili",
-      "dettaglio": "I punteggi del Lotto 10 non sono leggibili per intero nella parte esaminata.",
-      "citazioni": [
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Criteri di aggiudicazione"}
-      ]
-    },
-    {
-      "titolo": "Schede di analisi prezzo illeggibili",
-      "dettaglio": "L'Allegato GT_AP presenta testo con codifica corrotta: voci di costo, quantità e importi non sono leggibili. Verificare la versione del file prima di formulare l'offerta.",
+      "punto": "Schede di analisi prezzo (Allegato GT_AP) illeggibili nel file ricevuto: impossibile verificare le analisi.",
       "citazioni": [
         {"doc": "Allegato GT_AP - Schede di analisi prezzo.pdf", "testo": "ALLEGATO GT_AP – SCHEDE DI ANALISI PREZZO"}
       ]
     },
     {
-      "titolo": "Voce D.01.001: sottovoce per area geografica",
-      "dettaglio": "Per la voce D.01.001 va considerata la sottovoce dell'area geografica di esecuzione (nord, centro o sud): il lotto 4 Lazio va riferito alla sottovoce corretta.",
+      "punto": "Lo Schema AQ contiene campi non compilati (importo a base d'appalto, valore globale, manodopera, oneri sicurezza): gli importi definitivi vanno letti negli atti di gara compilati.",
       "citazioni": [
-        {"doc": "0000_DG 57-26_Disciplinare Gara signed e prot.pdf", "testo": "Per la voce D.01.001, dovrà essere considerata la sottovoce di riferimento dell’area geografica nella quale si svolgono i lavori."}
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "Importo complessivo a base d’appalto al netto dell’I.V.A., pari ad € ______ così composto"}
       ]
     },
     {
-      "titolo": "Costo della manodopera da confermare o modificare nell'Allegato 4",
-      "dettaglio": "Il modello di offerta riporta la conferma dei costi della manodopera a base di gara, ma consente diversa indicazione con verifica secondo il paragrafo 22; l'importo non è indicato nella parte.",
+      "punto": "Opzione di estensione per il Lotto 8: l'importo indicato nel Bando (2 M€) va confrontato con i valori degli altri lotti per cui sono elencate opzioni diverse.",
       "citazioni": [
-        {"doc": "0004_Allegato 4 - Dichiarazione offerta economica.docx", "testo": "I COSTI DELLA MANODOPERA sono confermati per come indicati a base di gara."}
+        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "per l’ulteriore importo massimo di € 2.000.000,00 [due milioni/00], al netto di IVA."}
       ]
     },
     {
-      "titolo": "Importi vuoti nello schema di Accordo Quadro",
-      "dettaglio": "Lo schema di accordo quadro non riporta importi compilati (base d'appalto, valore globale, manodopera, sicurezza): vanno ricavati dal disciplinare o dal bando.",
+      "punto": "Ritenuta sugli stati di avanzamento riportata come \"0,50\" senza simbolo di percentuale: da verificare nel CSA originale.",
       "citazioni": [
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "Importo complessivo a base d’appalto al netto dell’I.V.A., pari ad € ______ così composto"}
+        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "è operata una ritenuta dello 0,50 da svincolarsi in sede di conto finale"}
       ]
     },
     {
-      "titolo": "Tabella B: totale spese generali non compilato",
-      "dettaglio": "La Tabella B non riporta il totale delle spese generali; la percentuale da indicare nelle analisi prezzi va determinata dall'offerente (soglia 15%).",
+      "punto": "Facoltà dell'Appaltatore di non eseguire la miglioria B.2.1 (previa approvazione ANAS): criterio di applicazione da chiarire rispetto al punteggio assegnato.",
       "citazioni": [
-        {"doc": "Allegato GT_TB -Tabella B.pdf", "testo": "TOTALE SPESE GENERALI RIFERITE AL CONTRATTO TIPO €"}
+        {"doc": "0000_DG 57-26_Schema A.Q_.pdf", "testo": "L’Appaltatore – previa approvazione di ANAS - potrà non procedere all’esecuzione della miglioria qualora la stessa non risulti tecnicamente vantaggiosa per il tratto stradale oggetto dell’intervento."}
       ]
     },
     {
-      "titolo": "Garanzia di buon adempimento 5% per lavori sopra 100 milioni",
-      "dettaglio": "Il CSA prevede la garanzia di buon adempimento al 5% per lavori sopra 100 milioni; non è chiaro se e quando si applichi agli importi del lotto.",
+      "punto": "Premio di accelerazione: nello Schema contratto applicativo i parametri (K, Y, importi per scaglione) sono lasciati in bianco; il calcolo effettivo non è determinabile dai documenti.",
       "citazioni": [
-        {"doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf", "testo": "pari al 5% fisso dell'importo contrattuale come risultante dall'aggiudicazione senza applicazione degli incrementi per ribassi"}
-      ]
-    },
-    {
-      "titolo": "Numero di cantieri contemporanei da dichiarare",
-      "dettaglio": "Il numero di cantieri attivi contemporanei offerto (criterio B.1) è lasciato in bianco nello schema di contratto e nell'allegato: va compilato in offerta e riportato nel contratto.",
-      "citazioni": [
-        {"doc": "0006_All. 6_DG 57-26 Schema A.Q_.pdf", "testo": "Dovrà essere garantita l'esecuzione contemporanea di numero ...... (.....) cantieri attivi, in osservanza a quanto dichiarato in sede di offerta."}
-      ]
-    },
-    {
-      "titolo": "Unità di misura anomala per gli attenuatori d'urto",
-      "dettaglio": "Nella tabella B.6 gli attenuatori d'urto montati su camion sono espressi con unità di misura in percentuale, probabilmente errata.",
-      "citazioni": [
-        {"doc": "Allegato GT_B.6 - Gestione del cantiere.docx", "testo": "Attenuatori d’urto montati su camion"}
-      ]
-    },
-    {
-      "titolo": "Unità di misura del calcestruzzo poroso e del C16/20",
-      "dettaglio": "I valori di resistenza sono indicati in MPa con equivalenza in kg/cm² che non corrisponde (200 kg/cm² non equivalgono a 200 MPa).",
-      "citazioni": [
-        {"doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf", "testo": "corrispondente a R'bK≥200 Mpa (kg/cm²)"}
-      ]
-    },
-    {
-      "titolo": "Modello PGA con riferimenti al Gruppo FS",
-      "dettaglio": "Gli indicatori ambientali del modello PGA fanno riferimento al Gruppo FS, incoerente con la stazione appaltante ANAS: da confermare con il committente.",
-      "citazioni": [
-        {"doc": "Allegato GT_AMB - Linee Guida ai comportamenti ambientali – Appalti di lavori di MP e NO.pdf", "testo": "quantità acquistata e utilizzata da soggetti terzi esterni al Gruppo FS per svolgere attività o servizi per conto del Gruppo"}
-      ]
-    },
-    {
-      "titolo": "Modalità e tempi di comunicazione delle emergenze ambientali non definiti",
-      "dettaglio": "Le linee guida rimandano alla procedura dell'appaltatore la definizione di modalità e tempi di comunicazione delle emergenze ambientali alla stazione appaltante, senza termini fissati.",
-      "citazioni": [
-        {"doc": "Allegato GT_AMB - Linee Guida ai comportamenti ambientali – Appalti di lavori di MP e NO.pdf", "testo": "La procedura deve indicare, altresì, le modalità e i tempi per la comunicazione alla Stazione Appaltante delle emergenze ambientali"}
-      ]
-    },
-    {
-      "titolo": "Lotto 10: criteri di aggiudicazione non leggibili",
-      "dettaglio": "Per il Lotto 10 i punteggi di aggiudicazione non sono leggibili per intero: va verificato il criterio applicabile prima di preparare l'offerta.",
-      "citazioni": [
-        {"doc": "0000_DG 57-26_Bando Notice ANAC_signed e prot..pdf", "testo": "Criteri di aggiudicazione"}
+        {"doc": "0007_All. 7_DG 57-26_Schema Contr. Appl.pdf", "testo": "Importo max premio di accelerazione (pari al 2% dell’importo del contratto applicativo):"}
       ]
     }
   ]
 }
-```

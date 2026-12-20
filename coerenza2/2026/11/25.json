@@ -384,70 +384,82 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: percentuale e importo non coincidono",
-    "dettaglio": "Il disciplinare prevede il 2% dell'importo comprensivo del quinto d'obbligo (€10.099.574,40), cioè €201.991,49, ma indica €154.133,60. Anche il 2% della base (€168.326,24) è diverso. La garanzia è richiesta a pena di esclusione, ma lo stesso disciplinare elenca il non corretto ammontare tra i casi di soccorso istruttorio.",
-    "domanda": "Si chiede di confermare l'importo esatto della garanzia provvisoria e la base di calcolo, dato che il 2% di €10.099.574,40 è €201.991,49 e il 2% di €8.416.312,00 è €168.326,24, mentre il disciplinare indica €154.133,60. Si chiede inoltre di confermare che un importo diverso è sanabile con soccorso istruttorio.",
+    "titolo": "Importo errato della garanzia provvisoria",
+    "dettaglio": "Il disciplinare indica un 2% dell'importo comprensivo del quinto, pari a €154.133,60. Ma il 2% di €10.099.574,40 è €201.991,49 e il 2% di €8.416.312,00 è €168.326,24. Nessuna base spiega la cifra. La garanzia è a pena di esclusione, anche se l'ammontare non corretto è sanabile.",
+    "domanda": "Qual è l'importo corretto della garanzia provvisoria (2% su quale base) da prestare a pena di esclusione?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
       "dove": "Disciplinare, art. 11",
-      "testo": "pari ad € 154.133,60"
+      "testo": "pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo)"
      },
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 15",
-      "testo": "il non corretto ammontare della garanzia provvisoria;"
+      "dove": "Disciplinare, art. 11",
+      "testo": "pari ad € 154.133,60."
      }
     ]
    },
    {
-    "titolo": "Pagamenti: acconti trimestrali o dopo i collaudi?",
-    "dettaglio": "Il capitolato prevede acconti ogni trimestre sui lavori eseguiti. Lo schema di accordo prevede pagamenti dopo l'ordine elettronico emesso a collaudo avvenuto. I tempi di incasso sono diversi e pesano sulla cassa e sui costi finanziari dell'impresa.",
-    "domanda": "Si chiede di chiarire se i pagamenti avvengono con acconti trimestrali come da capitolato o dopo il collaudo come da schema di accordo, e quale documento prevale.",
+    "titolo": "Ribasso e costi della manodopera: regole in conflitto",
+    "dettaglio": "Il disciplinare dice che la manodopera (stima €3.200.000,00) non si ribassa. Il Capitolato, per i lavori in economia, applica il ribasso alla maggiorazione del 25% per spese generali e utili sul costo della manodopera. Non è chiaro come si trattino i lavori in economia. Incide sul prezzo offerto e sulla verifica dei costi.",
+    "domanda": "Il ribasso si applica sulla sola maggiorazione del 25% per spese generali e utili, restando esclusi i costi della manodopera? Come si trattano i lavori in economia?",
+    "citazioni": [
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 3",
+      "testo": "I Costi della manodopera, ai sensi dell’art. 41, omma 14, del D.lgs, n. 36/2023, non sono soggetti a ribasso."
+     },
+     {
+      "doc": "Allegato C - Capitolato Tecnico.pdf",
+      "dove": "Capitolato, art. 28",
+      "testo": "pari al totale percentuale del 25% che sarà assoggettato al ribasso contrattuale o?erto dall’Appaltatore in sede di gara."
+     }
+    ]
+   },
+   {
+    "titolo": "Pagamenti: acconti trimestrali o pagamento dopo collaudo",
+    "dettaglio": "Il Capitolato prevede acconti ogni trimestre a prescindere dai lavori eseguiti. Lo Schema di accordo prevede pagamenti dopo i collaudi del direttore lavori, senza acconti. Cambia molto il flusso di cassa su un accordo da oltre 8 milioni.",
+    "domanda": "Quale regime di pagamento prevale: acconti trimestrali del Capitolato o pagamento dopo collaudo dello Schema? Quali sono i termini di pagamento?",
     "citazioni": [
      {
       "doc": "Allegato C - Capitolato Tecnico.pdf",
       "dove": "Capitolato, art. 23",
-      "testo": "ogni trimestre a prescindere dall’importo dei lavori eseguiti, contabilizzati ai sensi dell’articolo 27, al netto del ribasso d’asta"
+      "testo": "Le rate di acconto sono dovute, con le limitazioni di cui al comma 7, ogni trimestre a prescindere dall’importo dei lavori eseguiti"
      },
      {
       "doc": "Allegato F - Schema di Accordo quadro.pdf",
-      "dove": "Schema di accordo, art. 14",
+      "dove": "Schema, art. 14",
       "testo": "I pagamenti vengono disposti nei termini di legge a seguito di ordine elettronico che verrà emesso dalla ASL dopo il rilascio dei collaudi da parte del D.L."
      }
     ]
    },
    {
-    "titolo": "Tetto delle penali: contratto attuativo o importo contrattuale",
-    "dettaglio": "Il limite del 10% è riferito all'importo del contratto attuativo nell'art. 19 e all'importo contrattuale nell'art. 34. In un accordo quadro la seconda formula potrebbe essere letta come riferita all'intero importo. Il tetto delle penali e il rischio economico cambiano molto.",
-    "domanda": "Si chiede di confermare se il tetto del 10% delle penali va calcolato su ciascun contratto attuativo o sull'importo complessivo dell'accordo quadro.",
+    "titolo": "Oneri di sicurezza da interferenze: importo non indicato",
+    "dettaglio": "Gli oneri non sono quantificati e vengono rinviati a ogni contratto attuativo. Nella tabella dell'importo A)+B) coincide con la base di €8.416.312,00, senza quota B. Non si sa quanto sia non ribassabile al momento dell'offerta.",
+    "domanda": "Qual è l'importo degli oneri per la sicurezza da interferenze a base di gara? La quota B è pari a zero o va determinata per ciascun contratto attuativo?",
     "citazioni": [
      {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 19 c. 7",
-      "testo": "non può superare il 10 per cento dell’importo del contratto attuativo; qualora i ritardi o le inadempienze siano tali da comportare una penale"
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 3",
+      "testo": "L’importo degli oneri per la sicurezza da interferenze verrà determinato con riferimento a ciascun contratto attuativo."
      },
      {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 34 c. 7",
-      "testo": "non può superare il 10 per cento dell’importo contrattuale; qualora i ritardi e le inadempienze siano tali da comportare una penale di importo superiore"
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Disciplinare, art. 3",
+      "testo": "A) + B) Importo quadriennale complessivo di gara €8.416.312,00"
      }
     ]
    },
    {
-    "titolo": "Durata: 4 anni nel disciplinare, \"triennale\" nello schema",
-    "dettaglio": "Disciplinare e capitolato indicano 4 anni, più 6 mesi di proroga. Lo schema di accordo cita un affidamento triennale in una premessa. La durata incide su prezzi, organizzazione e impegno dell'impresa.",
-    "domanda": "Si chiede di confermare che la durata dell'accordo quadro è di 4 anni, come da disciplinare, e che il riferimento all'affidamento triennale nello schema è un refuso da correggere.",
+    "titolo": "Formula del prezzo: come si calcola Ra",
+    "dettaglio": "Ra è definito come ribasso percentuale, ma la parentesi dice che la piattaforma lo calcola sommando il valore dei lavori al netto del ribasso e il valore offerto per i servizi. Non è chiaro se Ra sia una percentuale complessiva su €8.416.312,00 o altro. Incide sul punteggio economico (25 punti).",
+    "domanda": "Come viene calcolato esattamente Ra (ribasso complessivo su lavori e servizi) ai fini della formula Pe = 25 x Ra/Rmax?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 4.1",
-      "testo": "La durata dell’appalto (accordo quadro) è di 4 (quattro) anni decorrenti dalla data di stipula della Convenzione di Accordo Quadro."
-     },
-     {
-      "doc": "Allegato F - Schema di Accordo quadro.pdf",
-      "dove": "Schema di accordo, premesse lett. e)",
-      "testo": "disponendo l’affidamento triennale dei lavori di manutenzione edile"
+      "dove": "Disciplinare, art. 19.2",
+      "testo": "Ra = ribasso percentuale dell’offerta del concorrente i-esimo (il ribasso sarà calcolato dalla piattaforma sommando il valore dei lavori al netto del relativo ribasso offerto e il valore offerto per i Servizi Gestionali di Pronto Intervento Tecnico);"
      }
     ]
    }
