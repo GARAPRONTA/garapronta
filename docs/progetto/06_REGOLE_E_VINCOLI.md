@@ -74,3 +74,8 @@
 - JAGGAER (Anas e simili), studiato a mano il 19/12/2026: il link diretto alla gara risponde 401, si entra dall'elenco "Gare in
   corso" nella stessa visita; gli allegati sono 10 per pagina (detail.si?inReloadForPaging=true&currentPageNumber=N, oltre
   l'ultima pagina si ripete l'ultima); si scaricano con i link DownloadProxy nella stessa visita. Codice: documenti._jaggaer_allegati.
+
+## 20/12/2026 · JAGGAER e criterio di aggiudicazione
+- JAGGAER Anas: scaricando 45 allegati di fila il portale risponde 429 (troppe richieste) e poi 401. Si scarica con 1,5 s di pausa e, su 429/401/503, si aspetta (Retry-After o 20-60 s) e si riprova fino a 3 volte. I lotti della stessa gara scaricano gli allegati una volta sola. I file non scaricati finiscono per nome nella traccia.
+- JAGGAER gruppo Acea (procurement-gruppoacea.app.jaggaer.com, gare "ns"): gli allegati si scaricano solo da registrati. Si scaricano i riepiloghi pubblici di ogni lotto (PDF: stato, chiusura, strategia di aggiudicazione, elenco allegati) e si annotano i nomi degli allegati riservati. Le gare Areti "AFF" non sono negli elenchi pubblici (riservate agli invitati).
+- Criterio di aggiudicazione dai documenti: le frasi che lo dichiarano pesano 3, gli indizi 1-2 (art. 108 c.3, esclusione automatica, commissione giudicatrice, punteggio tecnico...); apostrofi tipografici normalizzati; se i documenti che regolano la gara non lo dicono, si guardano gli altri con soglia più alta. Banco di prova: 112 gare con criterio letto per intero (tools/test_criterio): 109 giuste.
