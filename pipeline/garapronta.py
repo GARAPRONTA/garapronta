@@ -493,8 +493,46 @@ def criterio(it):
 _CRIT = {}
 
 
+# Criterio letto dai documenti: le frasi che lo dichiarano ("criterio del minor prezzo", "miglior rapporto qualità/prezzo")
+# pesano 3, gli indizi (art. 108 c.3, esclusione automatica, commissione giudicatrice, punteggio tecnico...) 1-2.
+# Verificato il 20/12/2026 su 112 gare lette per intero: 109 giuste, 1 diversa (dove ha ragione questa lettura), 2 senza criterio
+# (la regola precedente: 98 giuste, 4 sbagliate, 10 senza criterio). Studio in tools/test_criterio/.
+# (peso, regola): le frasi che dichiarano il criterio pesano 3, gli indizi 1
+_P_CRIT = [(3, r"criterio (?:del|di) (?:minor|miglior) prezzo|criterio del prezzo pi[uù] basso"),
+         (3, r"criteri[oa] (?:di aggiudicazione|del)\s*[:.]?\s*(?:prescelto\s*)?\(?(?:il |del |quello del )?(?:minor prezzo|miglior prezzo|prezzo pi[uù] basso|massimo ribasso)"),
+         (3, r"(?:aggiudica\w*|affidat\w*)[^.]{0,60}(?:al|con il|secondo il|mediante il) (?:criterio del )?(?:minor prezzo|prezzo pi[uù] basso)"),
+         (1, r"art(?:icolo|\.)?\s*108,?\s*(?:comma|c\.)\s*3\b"),
+         (2, r"(?<!non )(?<!non si applica l')(?<!non si procede all')esclusione automatica delle offerte (?:anomale|che presentano)"),
+         (1, r"massimo ribasso (?:percentuale|unico|sull)"),
+         (2, r"(?:nessuna|senza|non (?:è )?(?:richiesta|prevista) (?:alcuna |l')?)offerta tecnica")]
+_O_CRIT = [(3, r"miglior rapporto qualit[aà] ?/ ?prezzo"),
+         (3, r"criterio dell'offerta economicamente pi[uù] vantaggiosa"),
+         (3, r"criteri[oa] di aggiudicazione\s*[:.]?\s*(?:prescelto\s*)?\(?(?:l'|dell'|quello dell')?offerta economicamente pi[uù] vantaggiosa(?! .{0,40}minor prezzo)"),
+         (1, r"offerta economicamente pi[uù] vantaggiosa(?! .{0,40}minor prezzo)"),
+         (1, r"art(?:icolo|\.)?\s*108,?\s*(?:comma|c\.)\s*[12]\b"),
+         (2, r"busta (?:tecnica|b[ -]+offerta tecnica)"), (2, r"commissione giudicatrice"),
+         (2, r"punteggio (?:tecnico|relativo all'offerta tecnica|dell'offerta tecnica)"),
+         (2, r"criteri (?:e sub-?criteri )?di valutazione dell'offerta tecnica"),
+         (2, r"\b(?:70|80|75|85|90) ?punti\b[^.]{0,80}offerta tecnica|offerta tecnica[^.]{0,80}\b(?:70|80|75|85|90) ?punti\b")]
+
+def _punteggi_criterio(t):
+    t = t.replace("’", "'").replace("`", "'").replace("della offerta", "dell'offerta").replace("dell' offerta", "dell'offerta")
+    p = sum(w * len(re.findall(x, t)) for w, x in _P_CRIT)
+    o = sum(w * len(re.findall(x, t)) for w, x in _O_CRIT)
+    return p, o
+
+def _decidi_criterio(t, forte=False):
+    p, o = _punteggi_criterio(t)
+    k = 3 if forte else 2
+    m = 4 if forte else 2
+    if p >= m and p >= k * o: return "prezzo", p, o
+    if o >= m and o >= k * p: return "oepv", p, o
+    return None, p, o
+
+
 def criterio_documenti(cig):
-    """Criterio letto dai documenti che regolano la gara (bando, disciplinare, lettera d'invito, avviso), letti per intero."""
+    """Criterio letto dai documenti che regolano la gara (bando, disciplinare, lettera d'invito, avviso), letti per intero;
+    se non lo dichiarano, dagli altri documenti con una soglia più alta."""
     import glob
     if not cig:
         return None
@@ -502,17 +540,15 @@ def criterio_documenti(cig):
         out = None
         for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
             try:
-                t = " ".join(d.get("testo") or "" for d in json.load(gzip.open(f, "rt"))
-                             if d.get("tipo") in ("bando", "disciplinare", "lettera_invito", "avviso")).lower()
+                d = json.load(gzip.open(f, "rt"))
             except Exception:
-                t = ""
-            t = re.sub(r"\s+", " ", t)
-            p = len(re.findall(r"criterio del (minor|prezzo pi[uù] basso)|minor prezzo|prezzo pi[uù] basso|massimo ribasso", t))
-            o = len(re.findall(r"miglior rapporto qualit[aà] ?/ ?prezzo|offerta economicamente pi[uù] vantaggiosa(?! .{0,40}minor prezzo)|punteggio tecnico|offerta tecnica", t))
-            if p and p >= 2 * o:
-                out = "prezzo"
-            elif o and o >= 2 * p:
-                out = "oepv"
+                d = []
+            reg = [x for x in d if x.get("tipo") in ("bando", "disciplinare", "lettera_invito", "avviso")]
+            altri = [x for x in d if x.get("tipo") not in ("bando", "disciplinare", "lettera_invito", "avviso", "computo", "elenco_prezzi", "relazione", "dgue")]
+            for gruppo, forte in ((reg, False), (altri, True)):
+                if gruppo and not out:
+                    t = re.sub(r"\s+", " ", " ".join(x.get("testo") or "" for x in gruppo).lower())
+                    out = _decidi_criterio(t, forte)[0]
         _CRIT[cig] = out
     return _CRIT[cig]
 
