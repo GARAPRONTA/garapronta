@@ -595,12 +595,15 @@ def _tr(msg):
     print(msg, file=sys.stderr)
 
 
+_JAG_CACHE = {}
+
+
 def _jaggaer_allegati(pg, ctx):
     """JAGGAER (Anas, Acea, FS...): nella pagina della gara gli allegati sono 10 per pagina ("Allegati successivi" ->
     detail.si?inReloadForPaging=true&currentPageNumber=N; oltre l'ultima la piattaforma ripete l'ultima pagina).
     Si scaricano con i link DownloadProxy nella STESSA visita (il link diretto alla gara risponde 401).
     Studiato a mano sul portale Anas il 19/12/2026 (DG 57/26: 45 allegati su 5 pagine)."""
-    m = re.search(r"(https?://[^/]+)(/esop/toolkit/opportunity/(?:current|past)/(\d+)/detail\.si)", pg.url)
+    m = re.search(r"(https?://[^/]+)(/esop/toolkit/opportunity/(?:current|past|ns)/(\d+)/detail\.si)", pg.url)
     if not m:
         return []
     base, det = m.group(1), m.group(1) + m.group(2)
@@ -619,21 +622,86 @@ def _jaggaer_allegati(pg, ctx):
         for u, t in nuovi:
             visti.add(u)
             voci.append((base + u, t))
-    files = []
-    for u, t in voci[:MAX_FILES]:
-        try:
-            r = ctx.request.get(u, timeout=120000, headers={"referer": det})
-            b = r.body() if r.ok else b""
-            if not b or len(b) > MAX_ARCH:
-                continue
-            cd = r.headers.get("content-disposition", "")
-            nm = re.search(r"filename\*=UTF-8''([^;]+)|filename=\"?([^\";]+)", cd)
-            nome = unquote((nm.group(1) or nm.group(2)) if nm else t) or "allegato"
-            files.append((nome, b))
-        except Exception as e:
-            print(f"[jaggaer] allegato non scaricato: {e!r}"[:160], file=sys.stderr)
+    if not voci:
+        return _jaggaer_riepiloghi(pg, ctx, base, det)
+    if det in _JAG_CACHE:          # lotti della stessa gara (Anas DG 57/26: 12 lotti, stessi 45 allegati): una visita sola
+        files = _JAG_CACHE[det]
+        _tr(f"[jaggaer] allegati già scaricati per un altro lotto della stessa gara ({len(files)})")
+        lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + [u for u, _ in voci]))
+        return list(files)
+    # Con calma, come una persona: scaricando di fila il portale Anas risponde "429 troppe richieste" dopo ~40 file
+    # e poi 401 (verificato il 20/12/2026: mancavano proprio elenco prezzi, CSA norme tecniche e tipologici).
+    files, persi = [], []
+    for i, (u, t) in enumerate(voci[:MAX_FILES]):
+        if i:
+            time.sleep(1.5)
+        b, cd, stato = b"", "", 0
+        for prova in range(4):
+            try:
+                r = ctx.request.get(u, timeout=120000, headers={"referer": det})
+                stato = r.status
+                if r.ok:
+                    b = r.body()
+                    cd = r.headers.get("content-disposition", "")
+                    break
+                if stato in (429, 503, 401):
+                    try:
+                        attesa = int(r.headers.get("retry-after", "0"))
+                    except ValueError:
+                        attesa = 0
+                    time.sleep(min(90, max(attesa, 20 * (prova + 1))))
+                    continue
+                break
+            except Exception as e:
+                stato = repr(e)[:60]
+                time.sleep(10)
+        if not b or len(b) > MAX_ARCH:
+            persi.append(f"{t[:60]} ({stato if not b else 'troppo grande'})")
+            continue
+        nm = re.search(r"filename\*=UTF-8''([^;]+)|filename=\"?([^\";]+)", cd)
+        nome = unquote((nm.group(1) or nm.group(2)) if nm else t) or "allegato"
+        files.append((nome, b))
+    if persi:
+        _tr("[jaggaer] non scaricati: " + "; ".join(persi)[:900])
+    _JAG_CACHE[det] = list(files)
     _tr(f"[jaggaer] {len(voci)} allegati elencati, {len(files)} scaricati ({pg.url[:120]})")
     lettori.ELENCATI[:] = list(dict.fromkeys(lettori.ELENCATI + [u for u, _ in voci]))
+    return files
+
+
+def _jaggaer_riepiloghi(pg, ctx, base, det):
+    """JAGGAER del gruppo Acea (procurement-gruppoacea.app.jaggaer.com, gare "ns"): la pagina della gara non ha allegati
+    pubblici. Ogni lotto (RdO) ha un riepilogo pubblico con dati generali, chiusura, strategia di aggiudicazione e l'elenco
+    degli allegati, che però si scaricano solo da registrati. Si scaricano i riepiloghi in PDF (pubblici) e si annotano i
+    nomi degli allegati riservati. Studiato a mano il 20/12/2026 (Acea Ato 2, gara 20650 relining: 5 RdO)."""
+    if det in _JAG_CACHE:
+        return list(_JAG_CACHE[det])
+    try:
+        h = pg.content()
+    except Exception:
+        h = ""
+    ids = list(dict.fromkeys(re.findall(r"publicRfqSummaryReport\.do\?rfqId=(rfq_\d+)", h)))[:20]
+    files, riservati = [], []
+    for i, rid in enumerate(ids):
+        if i:
+            time.sleep(1.5)
+        u = f"{base}/esop/toolkit/negotiation/rfq/publicRfqSummaryReport.do?rfqId={rid}"
+        try:
+            r = ctx.request.get(u, timeout=60000, headers={"referer": det})
+            if r.ok:
+                riservati += [unescape(re.sub(r"\s+", " ", x)).strip() for x in
+                              re.findall(r"<td>([^<>]{3,160}\.(?:pdf|p7m|zip|docx?|xlsx?|rar|7z))</td>", r.text(), re.I)]
+            time.sleep(1.0)
+            r = ctx.request.get(u + "&downloadFormat=pdf&userAct=&zoomFactor=0", timeout=60000, headers={"referer": det})
+            b = r.body() if r.ok else b""
+            if b[:4] == b"%PDF":
+                files.append((f"Riepilogo pubblico {rid}.pdf", b))
+        except Exception as e:
+            print(f"[jaggaer] riepilogo {rid} non scaricato: {e!r}"[:160], file=sys.stderr)
+    riservati = list(dict.fromkeys(riservati))
+    _tr(f"[jaggaer] nessun allegato pubblico: scaricati {len(files)} riepiloghi pubblici dei lotti su {len(ids)}"
+        + (f"; {len(riservati)} allegati riservati ai registrati: " + "; ".join(riservati)[:700] if riservati else ""))
+    _JAG_CACHE[det] = list(files)
     return files
 
 
