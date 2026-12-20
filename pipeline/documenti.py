@@ -2010,8 +2010,9 @@ def main():
         if not primo:
             continue
         for c in lotti:
-            if c == primo or (c in fatti and fatti[c].get("esito") == "ok"):
-                continue
+            if c == primo or (c in fatti and fatti[c].get("esito") == "ok"
+                              and (fatti[c].get("file") or 0) >= (fatti[primo].get("file") or 0)):
+                continue        # i lotti restano com'erano solo se hanno già almeno i documenti del primo lotto
             if fatti[primo].get("esito") == "ok" and os.path.isdir(f"{base}/{primo}"):
                 os.makedirs(f"{base}/{c}", exist_ok=True)
                 for f in os.listdir(f"{base}/{primo}"):
