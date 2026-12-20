@@ -1,0 +1,304 @@
+{
+ "cig": "BE4FD6AD7A",
+ "pubblicata": "2026-12-18",
+ "anac": {
+  "importo": 10200000,
+  "scadenza": "2027-02-04"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 10.200.000,00 € = 459.000,00 € + 9.741.000,00 € (bando/disciplinare); coincide con il valore ANAC (10.200.000,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 04/02/2027 (giovedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (4 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "10.200.000,00 € = 459.000,00 € + 9.741.000,00 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Contesti confermano base AQ € 125.000.000 e base Lotto 1 € 8.500.000 (cluster lotti 1, 4, 7). Il valore globale € 10.200.000 e l'opzione € 1.700.000 sono confermati dal Bando (contesto parziale), coerenti con 8,5 M + 20%."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 100.937.500 (AQ) e € 6.863.750 (Lotto 1) confermati. Attenzione: il ribasso si applica all'importo ribassabile comprensivo della manodopera e al netto della sicurezza, quindi la nota 'manodopera esclusa dalla cifra' va letta con cautela."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "Gli importi (€ 17.812.500 AQ; € 1.211.250 Lotto 1) sono confermati. Le affermazioni su 'costo dichiarato immodificabile' e 'provincia con costo più alto' non sono supportate dai contesti forniti; l'ambiguità sul ribasso è una questione di lettura, non una contraddizione."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 6.250.000 (AQ) e € 425.000 (Lotto 1) confermati, non ribassabili. Il riferimento a 'costi da rischio specifico' non è verificabile dai contesti."
+   },
+   "corpo_misura": {
+    "esito": "dubbio",
+    "nota": "Il ribasso unico sull'Elenco prezzi è confermato. Il passaggio sul computo a corpo del CSA-NG è una clausola generale; l'affermazione che gli oneri di sicurezza siano 'a corpo' e che l'AQ sia a misura non emerge dai contesti."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "1095 giorni (= 36 mesi) confermati nel Disciplinare e nel Bando. L'affermazione sul collaudo entro sei mesi non è verificabile dai contesti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Il contesto del Disciplinare riguarda il Lotto 6 (OG3 € 7.162.500 cl. VI, OS10 € 337.500 cl. II). Per i lotti 1, 4, 7 la base è OG3 € 8.117.500 e OS10 € 382.500; i valori con opzione (9.741.000 / 459.000) sono confermati dallo Schema AQ. La classifica per i lotti 1/4/7 e l'obbligo di patente a crediti sotto la III non sono confermati dai contesti. Nota: 9.741.000 + 459.000 = 10.200.000, coerente."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV miglior rapporto qualità/prezzo, 30 punti economica e 70 tecnica."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Disciplinare: sopralluogo non previsto. Il richiamo del CSA-NG alla 'visita ai luoghi' è una formula di dichiarazione standard."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "04/02/2027 ore 12:00, coerente tra Disciplinare e Bando; la data è futura rispetto a oggi (03/12/2026). Le indicazioni su stipula (32/60 giorni) non verificabili dai contesti."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "21/01/2027 ore 12:00; risposte almeno 6 giorni prima della scadenza offerte."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria 2% del valore globale stimato (lavori+sicurezza+opzioni) confermata; per il Lotto 1 € 204.000 coerente con 10,2 M. Definitiva AQ 2% e applicativi 10% confermati dal Bando. Durata 270 giorni, riduzioni, RC terzi 5% non verificabili. CAR 20% è discordante tra documenti (vedi contraddizioni)."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "ANAS S.p.A., C.F. 80208450587, Via Monzambano 10 Roma, referente Ing. Marco Iorio Gnisci. La qualifica di RUP e 'comunicazioni solo tramite portale' non sono verificabili dai contesti."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio per impugnativa atti di gara; per l'esecuzione CSA-NG indica Giudice ordinario e lo Schema AQ Tribunale delle imprese (discordanza)."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Divieto di subappalto a cascata e OG3 al 50% (contesto del Lotto 6) confermati. Il 50% per OG3 nei lotti 1/4/7 non è verificato; lo Schema AQ lascia percentuali in bianco. Le affermazioni su 'solo se indicato in offerta' e sul divieto di affidare la prevalente esecuzione non sono nei contesti. Quota 20% PMI confermata dallo Schema AQ."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Ribasso sulla manodopera",
+    "esito": "falsa",
+    "motivo": "Il Disciplinare spiega che la manodopera è evidenziata a parte ma resta componente dell'importo a base di gara (Cons. Stato 5665/2023, ANAC 528/2023), quindi il ribasso si applica all'importo ribassabile comprensivo della manodopera. Non è una contraddizione ma una precisazione coerente.",
+    "perche_conta": "Da tenere presente nel calcolo dell'offerta, ma non è una discordanza tra documenti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Validità dell'offerta",
+    "esito": "falsa",
+    "motivo": "270 giorni e 9 mesi sono sostanzialmente equivalenti; la citazione del Bando non è stata ritrovata negli originali, anche se un contesto del Bando riporta 'Durata durante la quale l'offerta deve rimanere valida: 9 Mesi'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sopralluogo",
+    "esito": "falsa",
+    "motivo": "Il Disciplinare esclude il sopralluogo; il CSA-NG riporta una formula generica di dichiarazione standard che non impone alcun sopralluogo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "vera_rilevante",
+    "motivo": "Il Bando indica per l'AQ il 2% del valore globale stimato (più 10% sui singoli contratti applicativi); il CSA-NG indica 10% dell'importo contrattuale con aumenti per ribassi oltre il 10% e 20%. Le percentuali differiscono sensibilmente. Si può leggere il CSA-NG come norma generale e il Bando come norma speciale per l'AQ, ma la lettura non è esplicita.",
+    "perche_conta": "Incide sul costo della fideiussione e sulla liquidità; con ribasso elevato la garanzia sui contratti applicativi aumenta.",
+    "domanda_alla_stazione_appaltante": "Si conferma che per l'AQ vale il 2% del valore globale stimato e per i contratti applicativi il 10% con le maggiorazioni per ribasso del CSA-NG?"
+   },
+   {
+    "titolo": "Foro competente per le controversie",
+    "esito": "vera_rilevante",
+    "motivo": "TAR Lazio riguarda gli atti di gara (giurisdizione amministrativa), mentre per l'esecuzione CSA-NG indica il Giudice ordinario e lo Schema AQ il Tribunale delle imprese: le due ultime indicazioni sono in tensione.",
+    "perche_conta": "Incide sul foro per le riserve e le controversie contrattuali.",
+    "domanda_alla_stazione_appaltante": "Per le controversie di esecuzione dell'AQ e dei contratti applicativi, prevale il Tribunale delle imprese dello Schema AQ o il Giudice ordinario del CSA-NG?"
+   },
+   {
+    "titolo": "Verifica dei requisiti per l'opzione di incremento",
+    "esito": "falsa",
+    "motivo": "I due contesti riportano praticamente lo stesso testo: la verifica avviene durante le attività del Seggio di gara. Non c'è rinvio ai contratti applicativi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione dell'accordo quadro",
+    "esito": "vera_minore",
+    "motivo": "Gli allegati cartografici riportano 'manutenzione straordinaria' invece di 'programmata'. Il refuso non incide su prezzo o requisiti.",
+    "perche_conta": "Solo formale.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di lotti",
+    "esito": "falsa",
+    "motivo": "I contesti non mostrano alcun riferimento a 9 lotti; tutti i documenti indicano 12 lotti. L'allegato citato conferma solo la dicitura 'straordinaria'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Estesa della rete del Lotto 9 (Sardegna)",
+    "esito": "falsa",
+    "motivo": "I due totali sono riferiti ad aree diverse (Cagliari e Sassari), e il Lotto 9 non è il lotto oggetto della scheda.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Polizza CAR per contratto applicativo",
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare indica importo pari al contratto e almeno 20% per opere preesistenti (salvo diversa previsione del CSA-NG); lo Schema AQ indica importo del contratto più il 20% per opere preesistenti. Lettura probabilmente coincidente, ma il Disciplinare parla di 'non inferiore' e l'altro di somma, con possibili differenze.",
+    "perche_conta": "Incide sul costo del premio assicurativo.",
+    "domanda_alla_stazione_appaltante": "La copertura per opere preesistenti è pari al 20% del valore del contratto applicativo, in aggiunta all'importo del contratto?"
+   },
+   {
+    "titolo": "Modalità degli oneri per la sicurezza",
+    "esito": "falsa",
+    "motivo": "Il Disciplinare dichiara compensati gli oneri con l'importo della stazione appaltante; lo Schema AQ stabilisce che il massimale sia determinato dalla sommatoria dei contratti applicativi. Sono aspetti compatibili.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tetto delle penali",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA-NG rinvia all'art. 126 c.1 del Codice (limite di legge, generalmente 10%), lo Schema AQ fissa il 10% del singolo contratto applicativo. Probabilmente coincidenti, ma lo Schema AQ aggiunge 'salvo il danno ulteriore' e la risoluzione per art. 1456 c.c.",
+    "perche_conta": "Incide sul rischio economico per ritardi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il tetto penali è il 10% dell'importo del singolo contratto applicativo, in coerenza con l'art. 126 c.1?"
+   },
+   {
+    "titolo": "Decorrenza della durata",
+    "esito": "falsa",
+    "motivo": "Stipula e sottoscrizione sono sinonimi; entrambi i documenti prevedono l'alternativa della consegna d'urgenza del primo contratto applicativo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Microtappeto: spessore",
+    "esito": "vera_minore",
+    "motivo": "Titolo 0,6-0,7 cm contro testo 4-6 mm: incongruenza di spessore nella voce D.01.048, ma sul prezzo unitario pesa poco. In ogni caso la voce descrittiva (misurato in opera) prevale.",
+    "perche_conta": "Può incidere sulla quantità di materiale e sul prezzo della voce.",
+    "domanda_alla_stazione_appaltante": "Qual è lo spessore corretto del microtappeto a freddo D.01.048?"
+   },
+   {
+    "titolo": "Limite di perdita Los Angeles dello strato di binder",
+    "esito": "vera_minore",
+    "motivo": "Il limite del 25% è associato alla categoria LA20 (≤20%): incoerenza interna. Il contesto riguarda lo strato di base/binder; in altro passaggio il limite è ≤20%.",
+    "perche_conta": "Incide sulla scelta degli aggregati.",
+    "domanda_alla_stazione_appaltante": "Per lo strato di binder il limite Los Angeles è 25% o 20% (LA20)?"
+   },
+   {
+    "titolo": "Temperatura massima di posa dei conglomerati modificati",
+    "esito": "vera_rilevante",
+    "motivo": "165 °C contro 140 °C per lo stesso tipo di conglomerato: valori incompatibili nel medesimo capitolato tecnico.",
+    "perche_conta": "Incide sulle modalità di stesa e sul controllo qualità; rischio di contestazioni e penali.",
+    "domanda_alla_stazione_appaltante": "Qual è la temperatura massima di posa per i conglomerati con bitume modificato: 165 °C o 140 °C?"
+   },
+   {
+    "titolo": "Norma di riferimento per la misura del CAT",
+    "esito": "vera_minore",
+    "motivo": "La CNR B.U. 147 è prima 'mero riferimento integrativo' e poi norma da seguire 'in stretta conformità': formulazione ambigua, ma lo strumento di misura resta lo stesso.",
+    "perche_conta": "Solo metodologia di rilievo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensioni dei cordoli E.02.013",
+    "esito": "vera_minore",
+    "motivo": "Le due voci (8x10 e 10x15) hanno identica descrizione dimensionale ma prezzi diversi (13,21 e 15,01 €/m): probabile refuso nella descrizione della voce a.",
+    "perche_conta": "Può generare dubbi sulla voce da applicare.",
+    "domanda_alla_stazione_appaltante": "Qual è la dimensione corretta del cordolo E.02.013.a (8x10 cm)?"
+   },
+   {
+    "titolo": "Recinzione in rete elettrosaldata: unità di misura",
+    "esito": "falsa",
+    "motivo": "La citazione 'm² 4,09' non è stata ritrovata come tale, ma il contesto della seconda citazione riporta 'm² 4,09' per SIC.01.03.005.a. Il prezzo in m² con misura dello sviluppo in metri è una discordanza di unità di misura, ma la citazione non confermata non consente di classificarla come contraddizione verificata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Calcestruzzo di ancoraggio dei portali",
+    "esito": "falsa",
+    "motivo": "Riguarda due tipologie di portali diverse (acciaio e alluminio), con classi di calcestruzzo equivalenti (C25/30 ≈ Rck 30; Rck 250 kg/cmq ≈ 25 MPa). Non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Contributo ANAC e CIG Lotto 1",
+    "esito": "scartare",
+    "motivo": "Il CIG BE4FD6AD7A e il contributo di € 220 sono coerenti; nessuna anomalia."
+   },
+   {
+    "titolo": "Categorie SOA con opzione nello Schema AQ (importi in bianco)",
+    "esito": "scartare",
+    "motivo": "Gli importi nello Schema AQ sono segnaposto da compilare; i valori compilati sono coerenti con i dati del Lotto 1."
+   },
+   {
+    "titolo": "Importi dei cluster di lotti (6,25 M e 8,5 M)",
+    "esito": "scartare",
+    "motivo": "Sono cluster di lotti diversi con importi diversi, non una discordanza."
+   },
+   {
+    "titolo": "Subappalto: percentuali in bianco nello Schema AQ vs 50% OG3 del Disciplinare",
+    "esito": "tenere",
+    "motivo": "Lo Schema AQ lascia in bianco la percentuale e prevede subappalto obbligatorio per OS10, mentre il Disciplinare la dichiara interamente subappaltabile: conviene chiarire se OS10 sia obbligatoriamente da subappaltare e in che misura."
+   },
+   {
+    "titolo": "Numero massimo di lotti aggiudicabili",
+    "esito": "tenere",
+    "motivo": "Il Bando indica 1 lotto per offerente e 1 aggiudicabile: informazione rilevante per la strategia di partecipazione, da riportare nella scheda."
+   },
+   {
+    "titolo": "Revisione prezzi nei subappalti",
+    "esito": "scartare",
+    "motivo": "Applicazione normativa dell'art. 119 c. 2-bis, nessuna discordanza."
+   },
+   {
+    "titolo": "Schede di analisi prezzo",
+    "esito": "scartare",
+    "motivo": "Nessuna discordanza; citazione di un allegato non rilevante e una citazione non ritrovata."
+   },
+   {
+    "titolo": "Campi in bianco dello Schema AQ e CUU fatture",
+    "esito": "scartare",
+    "motivo": "Sono campi di modello da compilare."
+   },
+   {
+    "titolo": "Premio di accelerazione e penali nello Schema Contratto Applicativo",
+    "esito": "scartare",
+    "motivo": "Valori da definire in fase di contratto applicativo; nessuna discordanza."
+   },
+   {
+    "titolo": "Polizza decennale: limite di indennizzo 20-40%",
+    "esito": "scartare",
+    "motivo": "Lo Schema lascia la percentuale in bianco entro il range del Disciplinare; compatibile."
+   },
+   {
+    "titolo": "Dichiarazioni b.1 e b.3 su cantieri e migliorie",
+    "esito": "scartare",
+    "motivo": "Moduli di offerta tecnica; nessuna discordanza."
+   },
+   {
+    "titolo": "Lotto 9 Sardegna: Cagliari e Sassari",
+    "esito": "scartare",
+    "motivo": "Non riguarda il Lotto 1; nessuna discordanza reale."
+   }
+  ],
+  "segnalazioni": [
+   "Il Bando risulta pubblicato (OJ S 245/2026) il 17/12/2026 e il protocollo interno è datato 18-12-2026: entrambe le date sono successive a oggi (03/12/2026). Verificare le date di pubblicazione.",
+   "Il Disciplinare cita la Sentenza Cons. Stato n. 3278/2026 e la delibera ANAC n. 524 del 22/12/2025: verificare l'esistenza e la correttezza dei riferimenti.",
+   "Il termine offerte (04/02/2027) cade a 49 giorni dalla pubblicazione del Bando del 17/12/2026: verificare il rispetto dei termini minimi.",
+   "Nel dato 'importo_totale' il valore globale AQ € 150.000.000 non è confermato dai contesti, che confermano solo il valore del Lotto 1 (€ 10.200.000) e la base complessiva di € 125.000.000.",
+   "La citazione 'Validità dell'offerta: 9 mesi' non è stata ritrovata testualmente negli originali, e le citazioni 'm² 4,09' e il testo dell'allegato GT_AP risultano non ritrovate o illeggibili."
+  ]
+ }
+}

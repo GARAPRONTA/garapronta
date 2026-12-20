@@ -777,35 +777,31 @@
  },
  "BE5EDD1062": {
   "giorno": "2026/12/18",
-  "scritta": "2026-12-20 06:14",
-  "costo_$": 0.142,
+  "scritta": "2026-12-20 16:02",
+  "costo_$": 0.136,
   "citazioni_scartate": [],
-  "numeri_da_verificare": [
-   "05/01/2027"
-  ],
+  "numeri_da_verificare": [],
   "rivista": true,
   "rivista_il": "2026-12-20",
   "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
   "documenti_riletti": 2,
   "documenti_non_entrati": [],
   "correzioni": [
-   "Lavori: tolto «interventi su pavimentazione, arredo e illuminazione» come opere previste: nei documenti sono solo ambiti delle migliorie premiate; arredo non è citato.",
-   "Lavori: «parere favorevole» della Soprintendenza corretto in «parere ottenuto»: il testo non dice «favorevole».",
-   "Sopralluogo: la richiesta sulla piattaforma entro 48 ore vale solo se il sopralluogo non è autonomo; l'autonomo si fa in qualsiasi data prima della scadenza offerta. Data 05/01/2027 ore 12:00 scritta con la regola di calcolo.",
-   "Sopralluogo (chiarire): tolto «come si ottiene l'attestazione», perché la stazione appaltante non rilascia attestazione e il concorrente autodichiara.",
-   "Garanzia: riferimento corretto da §12 a §8 (Cauzione); §12 è la validità dell'offerta.",
-   "Criterio: riferimento corretto a §13.",
-   "Requisiti: aggiunta la colonna «qualificazione obbligatoria» della tabella 3.5 e corretti i riferimenti (§11.1, §11.2).",
-   "Penali/premio: il premio di accelerazione è presentato in due versioni alternative non sciolte, non come dato certo da 0,06 per mille.",
-   "Aggiunti: link esterno del progetto esecutivo, date di apertura offerta tecnica ed economica, cause di esclusione sui computi metrici e sui costi di manodopera e sicurezza in offerta, limite di 4 facciate per relazione."
+   "Rimosso il rinvio sbagliato ai punti 12/19/26 per la garanzia: è il §8 (il §12 è validità offerta); aggiunta la formula contraddittoria 'NON è richiesta la cauzione provvisoria'.",
+   "Sopralluogo: tolto 'Modello 3 basta' come certezza e aggiunti termine di richiesta (48 ore prima dei chiarimenti) e possibilità di sopralluogo autonomo; tolta la frase 'presa visione se necessaria' come ambiguità non centrale.",
+   "Subappalto: eliminato 'solo per le lavorazioni indicate' impreciso; il 20% PMI è nota a piè di pagina; fonte §20.",
+   "Patente: precisato 'a crediti' e l'esonero con SOA classifica III o superiore.",
+   "Sub-criteri: corretto elenco punteggi (A2-A12, A14 sono 4), aggiunti computo metrico e allegati richiesti.",
+   "Scadenza: rimossa frase sulla scheda precedente; aggiunta la discordanza sulla prima seduta (11/01/2027 nel disciplinare vs 18/01/2027 nel portale) in 'attenzione' e 'chiarire'.",
+   "Descrizione lavori: eliminato 'Le aree vicine ... costo a carico dell'offerta' (non è così: è sub-criterio migliorativo A12) e 'vetture' non testuale; aggiunto link esterno del progetto.",
+   "Rimosso il quesito sul sopralluogo (le citazioni non danno vera discordanza: obbligo chiaro) per fare posto ai quesiti su garanzia e seduta."
   ],
   "dubbi": [
-   "Il disciplinare §22 fissa la prima seduta pubblica all'11/01/2027 ore 09:00, prima della scadenza delle offerte (17/01/2027); si è seguito il portale (apertura 18/01/2027 ore 09:00), che prevale.",
-   "Computo metrico, relazioni, PSC e capitolato non sono stati forniti per intero: durata, penali e quantità non sono verificabili oltre quanto indicato.",
-   "Il disciplinare è un modello con molte parti alternative non sciolte (clausole sociali, revisione prezzi, anomalia, varianti, metodo di valutazione): la versione applicabile va confermata."
+   "Il progetto esecutivo (computo, capitolato, relazioni) non è stato fornito: le lavorazioni e le quantità non sono verificabili.",
+   "Non è chiaro se 'Foro di Frosinone' o arbitrato valga in pratica; il contratto non è stato fornito."
   ],
   "citazioni_scartate_revisione": [],
-  "costo_revisione_$": 0.114
+  "costo_revisione_$": 0.093
  },
  "BE59600877": {
   "giorno": "2026/12/18",
@@ -868,5 +864,181 @@
   ],
   "citazioni_scartate_revisione": [],
   "costo_revisione_$": 0.194
+ },
+ "BE4FD6AD7A": {
+  "giorno": "2026/12/18",
+  "scritta": "2026-12-20 16:02",
+  "costo_$": 0.416,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [
+   "204.000,00",
+   "29/01/2027"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-20",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 6,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Requisiti: tolta l'incerta formula 'come per i lotti 1, 4, 7 da verificare': il Disciplinare dà per il Lotto 1 OG3 classifica VI e OS10 classifica II con gli importi con opzione.",
+   "Subappalto: eliminato il rimando al Lotto 6; il Disciplinare dà OG3 max 50% e OS10 interamente subappaltabile; aggiunti limiti su prevalente e quota PMI 20%.",
+   "Garanzia: precisata la base di calcolo (valore globale con opzioni) e la validità di 270 giorni; i riferimenti al capitolo 24.1.",
+   "Offerta: aggiunta validità 270 giorni; chiarimenti: indicato il riferimento art. 88 c. 3.",
+   "Attenzione: ribasso negativo escluso solo se supera la base di gara; aggiunto il divieto di Nuovi Prezzi.",
+   "Chiarire: tolte le citazioni non verificabili o attribuite al Bando; rifatte con testo del Disciplinare e CSA-NG; riscritto il quesito sulle temperature di posa (il CSA NT ha più soglie in contesti diversi)."
+  ],
+  "dubbi": [
+   "Citazioni del Bando sulla garanzia definitiva non presenti nel testo fornito: la garanzia definitiva è nel Disciplinare cap. 24.1.",
+   "Percentuali di subappalto, importi CAR e penali nello Schema AQ non verificabili per intero sul testo ricevuto (solo appunti).",
+   "Il 29/01/2027 come data delle risposte è un calcolo dalla regola 'almeno 6 giorni prima' del Disciplinare."
+  ],
+  "citazioni_scartate_revisione": [
+   "dovrà risultare pari a 165 °C per conglomerati con bitume modificato o additivat"
+  ],
+  "costo_revisione_$": 0.739
+ },
+ "BC9F6F3141": {
+  "giorno": "2026/08/06",
+  "scritta": "2026-12-20 16:02",
+  "costo_$": 0.265,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [
+   "18/12/2026",
+   "31/12/2026",
+   "18/01/2027",
+   "06/11/2026"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-20",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 5,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Lavori: precisato che la VMC è obbligatoria solo per nidi e infanzia e che le pompe di calore sono a bassa o alta temperatura secondo l'ordine scolastico (avviso §1.3 e Allegato 1).",
+   "Requisiti: UNI 11352 non è un requisito di partecipazione ma riguarda il ruolo di soggetto responsabile del Conto Termico; aggiunti pantouflage e ammissione ex art. 193. 'Nessuna SOA richiesta' riformulato come 'l'avviso non richiede SOA'.",
+   "Subappalto: tolto il riferimento all'art. 47, perché l'indice della bozza indica l'art. 46 (cessione e subappalto).",
+   "Sopralluogo: aggiunti il termine di esecuzione (06/11/2026) e l'attestato Allegato 7, che mancavano.",
+   "Criterio: la norma dell'apprezzamento è l'art. 193 c. 6, non c. 16; aggiunta l'assenza di prelazione.",
+   "Chiarimenti: 'scaduti' riformulato come termine; chiarito che la proroga riguarda solo le proposte.",
+   "Offerta: aggiunta la struttura in tre buste con PEF asseverato.",
+   "Punto da chiarire sul canone sostituito con quello sul sopralluogo: l'affermazione sull'art. 29 e la messa in esercizio non era sostenuta da alcuna fonte, e il capitolato è solo un modello guida.",
+   "Attenzione: aggiunta la discordanza IVA inclusa/netta tra avviso e bozza."
+  ],
+  "dubbi": [
+   "Le istruzioni sui sopralluoghi nella data room (cartella '8 - Sopralluoghi') non sono tra i documenti forniti: non si può dire se i sopralluoghi siano stati riaperti.",
+   "La data odierna non è nota: lo stato 'scaduto' dei termini si ricava dalla data della proroga (04/12/2026).",
+   "L'Allegato 1 e l'Allegato 2 sono disponibili solo tramite gli appunti: i loro importi e requisiti non sono stati riletti per intero."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.248
+ },
+ "BC9F6F4214": {
+  "giorno": "2026/08/06",
+  "scritta": "2026-12-20 16:02",
+  "costo_$": 0.18,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [
+   "11/10/2026",
+   "06/10/2026",
+   "18/12/2026",
+   "31/12/2026",
+   "09/10/2026",
+   "18/01/2027",
+   "06/11/2026"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-20",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 5,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Sopralluogo: la scheda diceva «non indicato». L'Avviso lo rende obbligatorio, con termini precisi (par. 3.2) e un avviso del 07/10/2026; aggiunto.",
+   "Offerta: tolto il riferimento inventato «determina SU/484/2026». Aggiunto il nuovo termine certo, 18/01/2027 ore 18:00, dall'avviso di proroga prot. SU/2026/0015782 del 04/12/2026; termine originario 31/12/2026 ore 12:00.",
+   "Chiarimenti: aggiunte le scadenze dei quesiti (04/12/2026 ore 12:00) e delle risposte (18/12/2026).",
+   "Criterio: la scheda diceva «non indicato». Aggiunti i criteri A-F di apprezzamento della pubblica utilità (par. 5.1 dell'Avviso) e il criterio di aggiudicazione della futura gara dalla bozza.",
+   "Requisiti: aggiunti i requisiti generali del par. 3.3 (CCIAA, artt. 94, 95, 98, pantouflage) e la certificazione UNI 11352. Tolto «par. 4.3» dalla fonte del capitale sociale, non verificabile.",
+   "Subappalto: aggiunta la disciplina della bozza di convenzione (autorizzazione, deposito 20 giorni prima, responsabilità solidale).",
+   "Garanzia: tolti i numeri d'articolo (35 e 36) non verificabili. Aggiunta la penale del 2% / incameramento cauzione provvisoria del Patto di integrità.",
+   "Lavori: aggiunti gli interventi minimi per cluster dall'Avviso; precisato che si tratta della fase di proposta, non della gara.",
+   "Attenzione: la voce sulle scadenze mancanti era sbagliata e il rinvio alla pagina della gara è stato eliminato, perché le date certe sono ora nelle schede.",
+   "Punto da chiarire sulle penali: tolta l'affermazione non sostenuta sulla trattenuta dal saldo del contributo. Sostituito «importi non nel materiale» con «importi da definire», perché l'allegato esiste ma ha valori [X].",
+   "Sostituito il punto «termini lavori in bianco» con la discordanza sui termini dei sopralluoghi, che incide sulla partecipazione."
+  ],
+  "dubbi": [
+   "Il testo integrale di bozza di convenzione, allegato 2 e allegato tecnico non è stato fornito: le clausole citate (subappalto, garanzie, art. 5, 18, 29, capitale sociale, criterio di aggiudicazione della gara) si basano sugli appunti di lettura.",
+   "Non risulta se, dopo il 07/10/2026, i termini per i sopralluoghi siano stati riaperti o prorogati insieme alla proroga delle proposte del 04/12/2026.",
+   "Il percorso di qualificazione SOA richiesto dalla futura gara non è indicato nei documenti della fase di proposta."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.244
+ },
+ "BC9F6F52E7": {
+  "giorno": "2026/08/06",
+  "scritta": "2026-12-20 16:02",
+  "costo_$": 0.279,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [],
+  "rivista": true,
+  "rivista_il": "2026-12-20",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 5,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Importo: la scheda diceva che l'importo del Lotto 4 non era indicato, ma la tabella dell'Avviso §1.6 dà 25 milioni IVA inclusa per il Lotto 4 e le cinque quote sommano 150. Corretti importo, attenzione e primo quesito.",
+   "Rimosso il quesito sul Cluster B: avviso e Allegato 1 concordano che la sostituzione della caldaia è obbligatoria per il Cluster B, e non c'è contraddizione con la delibera (che esclude gli edifici recentemente efficientati, cioè il Cluster C).",
+   "Aggiunta la durata massima della concessione (30 anni, Avviso §1.7), mancante.",
+   "Requisiti: aggiunti pantouflage, certificazione UNI 11352 per il Conto Termico e capitale sociale minimo di 3.000.000 € della società di scopo.",
+   "Criterio: aggiunti i sei criteri di apprezzamento A-F dell'Avviso §5.1; precisato che la formula OEPV riguarda la successiva gara e che non c'è prelazione.",
+   "Garanzia: aggiunte la garanzia provvisoria (importo non indicato) e la cauzione del 10% del costo annuo operativo.",
+   "Foro: aggiunto il TAR di Roma dell'Avviso §6.7, mentre la scheda riportava solo il foro in bianco della bozza.",
+   "Sopralluogo e offerta: aggiunto l'attestato (Allegato 7) in busta amministrativa; contenuto delle buste precisato (istanza, DGUE, PFTE con almeno 4 edifici tipo). Rimosso \"Mancano 29 giorni\" perché la data di riferimento non è verificabile.",
+   "Lavori: precisato che gli interventi minimi su pompe di calore, fotovoltaico, serramenti e BACS riguardano il Cluster A (VMC per nidi e infanzia, nessun obbligo per il Cluster C) e che l'avviso non è una gara di affidamento.",
+   "Quesito sul sopralluogo: accorciate le citazioni per farle coincidere con il testo su riga singola."
+  ],
+  "dubbi": [
+   "Non è verificabile dai documenti quanti giorni mancano alla scadenza del 18 gennaio 2027: dipende dalla data odierna, non fornita.",
+   "Le risposte ai chiarimenti (previste entro il 18 dicembre 2026) e il contenuto della data-room (istruzioni sopralluoghi, cartella \"8 - Sopralluoghi\") non sono tra i documenti forniti.",
+   "Garanzia provvisoria, SOA/classifiche e punteggi numerici non risultano nei documenti: potrebbero stare in atti non forniti.",
+   "Il contenuto della delibera 119/2026 è noto solo dagli appunti, non per intero."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.243
+ },
+ "BC9F6F63BA": {
+  "giorno": "2026/08/06",
+  "scritta": "2026-12-20 16:02",
+  "costo_$": 0.27,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [
+   "06/10/2026",
+   "18/12/2026",
+   "31/12/2026",
+   "05/10/2026",
+   "06/11/2026"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-20",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 5,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Rimossa la domanda sul periodo di verifica IGP: già risolta dal chiarimento 91 (penale PC trimestrale), aggiunto tra i punti Chiarimenti.",
+   "Citazioni dei chiarimenti corrette con testo copiato dai documenti forniti; tolta la citazione dell'art. 5 della bozza non presente nel testo.",
+   "Importo: aggiunto il totale di 150 milioni e il riferimento al § 1.5.",
+   "Requisiti: aggiunti pantouflage, ex art. 193 e UNI 11352; ISO 9001/OG 11/OS 28 solo sopra 350 kW.",
+   "Sopralluogo: aggiunte finestra 06/10-06/11/2026 e obbligo di attestato; termini della rettifica indicati come scaduti.",
+   "Criterio: aggiunti i 6 criteri della fase di valutazione; fonte ampliata.",
+   "Offerta: tolto 'Mancano 29 giorni' (dato non verificabile); aggiunto termine originario.",
+   "Lavori: distinti gli interventi minimi per tipologia di scuola (VMC solo nidi/infanzia, pompe di calore alta temperatura per primarie).",
+   "Garanzia: aggiunto svincolo del residuo dopo 12 mesi.",
+   "Attenzione: aggiunta regola dei lotti oltre il secondo; penale del Patto precisata come alternativa con cauzione provvisoria se prevista."
+  ],
+  "dubbi": [
+   "Le date 05/10/2026 e 18/12/2026 sono nei documenti ma la scadenza accreditamento non risulta riconfermata dopo la proroga.",
+   "Testo integrale di bozza di convenzione, Allegato 1 e penali non fornito: verificato solo tramite gli appunti.",
+   "La data di scadenza dei quesiti nella proroga non è esplicita (si presume invariata)."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.22
  }
 }

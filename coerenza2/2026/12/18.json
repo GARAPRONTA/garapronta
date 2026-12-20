@@ -3,77 +3,87 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: è richiesta o no?",
-    "dettaglio": "Il disciplinare chiede la garanzia provvisoria a pena di esclusione, ma lascia l'importo in bianco. Poco dopo dice «NON è richiesta la cauzione provvisoria». Se è dovuta e manca, si è esclusi. Incide anche su costi e fideiussione.",
-    "domanda": "La garanzia provvisoria è richiesta per questa gara? In caso positivo, in quale importo o percentuale?",
+    "titolo": "Corrispettivo a misura, a corpo o misto: non è chiaro",
+    "dettaglio": "Il punto 3.4 mette 952.194,91 € a misura e lascia vuoto il campo a corpo. Il punto 3.6 elenca le alternative A/B/C senza sceglierne una. Cambia il rischio e il modo di fare l'offerta.",
+    "domanda": "Si chiede di confermare se il corrispettivo è a misura (ribasso percentuale sull'elenco prezzi), a corpo o misto.",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §8 Cauzione",
+      "dove": "Disciplinare, punto 3.4",
+      "testo": "euro .................................... per lavori a corpo"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, busta C",
+      "testo": "appalto con corrispettivo a misura"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, busta A",
+      "testo": "caso B: corrispettivo a corpo (alternativa B.2 offerta a prezzi unitari)"
+     }
+    ]
+   },
+   {
+    "titolo": "Garanzia provvisoria: è richiesta e di quanto?",
+    "dettaglio": "Il punto 8 la chiede a pena di esclusione con importo in bianco, ma subito dopo dice che NON è richiesta. La busta A chiede il documento di garanzia.",
+    "domanda": "Si chiede di confermare se la garanzia provvisoria è richiesta e, in caso, di indicarne l'importo.",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 8",
       "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §8 Cauzione",
-      "testo": "NON è richiesta la cauzione provvisoria:"
+      "dove": "Disciplinare, punto 8",
+      "testo": "NON è richiesta la cauzione provvisoria"
      }
     ]
    },
    {
-    "titolo": "Sopralluogo: obbligatorio o solo «se necessario»?",
-    "dettaglio": "Il sopralluogo è obbligatorio e la sua mancanza esclude. Un altro passaggio parla di presa visione «se necessaria» con appuntamento. Il testo ammette anche il sopralluogo a distanza, senza descriverlo. La stazione appaltante dice di non rilasciare attestazione.",
-    "domanda": "Il sopralluogo è obbligatorio a pena di esclusione per tutti i concorrenti? Come si svolge quello a distanza e quando serve l'appuntamento con l'addetto comunale?",
+    "titolo": "Data della prima seduta pubblica",
+    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte (17/01/2027); portale e timing indicano il 18/01/2027.",
+    "domanda": "Si chiede di confermare che la prima seduta è il 18/01/2027 ore 09:00.",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §19 Sopralluogo",
-      "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."
+      "dove": "Disciplinare, punto 22",
+      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
+     },
+     {
+      "doc": "modello5.timinggara.g225.signed.pdf",
+      "dove": "Timing",
+      "testo": "Apertura della documentazione amministrativa 18/01/2027 09:00"
+     }
+    ]
+   },
+   {
+    "titolo": "Controversie: Foro di Frosinone o arbitrato ANAC?",
+    "dettaglio": "Il punto 26 propone due clausole alternative senza sceglierne una.",
+    "domanda": "Si chiede di confermare quale clausola vale per le controversie.",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 26",
+      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, busta A, punto 6",
-      "testo": "La presa visione dei luoghi se necessaria alla presenza di un addetto comunale avverrà previo appuntamento con le modalità di sopra indicare."
-     }
-    ]
-   },
-   {
-    "titolo": "Soglia di sbarramento tecnico non compilata",
-    "dettaglio": "Il disciplinare prevede l'esclusione, prima dell'apertura dell'offerta economica, di chi sta sotto una soglia di punteggio tecnico. Né i criteri né la soglia sono indicati. Senza saperlo non si può dimensionare l'offerta tecnica (80 punti).",
-    "domanda": "È prevista una soglia di sbarramento sul punteggio tecnico? Se sì, su quali criteri e con quale valore?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §13 criteri di valutazione",
-      "testo": "siano inferiori a ……… [indicare la/e soglie di punteggio]"
-     }
-    ]
-   },
-   {
-    "titolo": "Penali e premio di accelerazione: riferimenti in bianco",
-    "dettaglio": "Il premio di accelerazione compare in due versioni alternative non sciolte: 0,06 per mille con importo massimo e articolo del capitolato vuoti, oppure importo in bianco. Non è chiaro se il premio si applichi né come siano calcolate le penali. Non si può stimare il rischio economico dei ritardi su 330 giorni.",
-    "domanda": "Il premio di accelerazione è previsto? Qual è l'articolo del capitolato che disciplina le penali, in quale misura, e qual è l'importo massimo del premio?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §4.1",
-      "testo": "determinato sulla base degli stessi criteri stabiliti per il calcolo della penale così come previsto dall’art. …"
-     }
-    ]
-   },
-   {
-    "titolo": "Foro di Frosinone o arbitrato ANAC?",
-    "dettaglio": "Il disciplinare riporta due clausole alternative non sciolte. Con l'arbitrato l'aggiudicatario può rifiutare la clausola compromissoria entro 20 giorni dalla conoscenza dell'aggiudicazione. Cambiano sede e costi di un'eventuale controversia.",
-    "domanda": "Quale clausola si applica: Foro di Frosinone o arbitrato presso la Camera arbitrale ANAC?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §26",
-      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §26",
+      "dove": "Disciplinare, punto 26",
       "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
+     }
+    ]
+   },
+   {
+    "titolo": "Modalità di pagamento non definite",
+    "dettaglio": "La sezione sulle modalità di pagamento ha solo il titolo nel disciplinare; anticipazione e SAL non risultano.",
+    "domanda": "Si chiede di indicare anticipazione, cadenza dei SAL e termini di pagamento.",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 3",
+      "testo": "MODALITÀ DI PAGAMENTO DELLE PRESTAZIONI:"
      }
     ]
    }
@@ -165,6 +175,77 @@
       "doc": "ALL.01_BNC ROMA_DOC PROGETTUALE - I 01 02 - CSA. Parte II – Prescrizioni Tecniche - Rev 06.pdf.p7m",
       "dove": "CSA Parte II, §1.3.2.2.7.1",
       "testo": "La Stazione Appaltante preciserà se negli edifici, ove debbano installarsi gli impianti elettrici oggetto dell'appalto, dovrà essere prevista anche la sistemazione di parafulmini"
+     }
+    ]
+   }
+  ],
+  "fonte": "catena"
+ },
+ "BE4FD6AD7A": {
+  "ok": [],
+  "chiarire": [
+   {
+    "titolo": "Garanzia definitiva: 2% del Disciplinare o 10% del CSA-NG",
+    "dettaglio": "Il Disciplinare prevede il 2% del valore globale per l'AQ e il 10% sul singolo contratto applicativo. Il CSA-NG prevede il 10% dell'importo contrattuale, con aumenti per ribassi oltre il 10% e oltre il 20%. Con ribassi alti il costo della fideiussione cresce molto.",
+    "domanda": "Si conferma che per l'AQ vale il 2% del valore globale stimato e per i contratti applicativi il 10%, con le maggiorazioni per ribasso previste dal CSA-NG?",
+    "citazioni": [
+     {
+      "doc": "0000_DG 57-26_Disciplinare Gara signed e prot..pdf",
+      "dove": "Disciplinare, cap. 24.1",
+      "testo": "L’importo della garanzia per l’operatore economico aggiudicatario è pari al 2% del valore globale stimato del contratto di Accordo Quadro"
+     },
+     {
+      "doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf",
+      "dove": "CSA-NG, garanzia definitiva",
+      "testo": "L’importo della garanzia definitiva è pari al 10% dell'importo contrattuale."
+     }
+    ]
+   },
+   {
+    "titolo": "Temperatura di posa dei conglomerati modificati",
+    "dettaglio": "Il CSA NT Pavimentazioni indica 165 °C o 140 °C per i conglomerati con bitume modificato, a seconda della distanza dai centri abitati, e altrove 155 °C minimi di stesa. Il criterio B.2.1 offre punti per 120 °C. Rischio di contestazioni.",
+    "domanda": "Qual è la temperatura massima di posa per i conglomerati con bitume modificato oltre 1000 m dai centri abitati e entro 1000 m: 165 °C o 140 °C?",
+    "citazioni": [
+     {
+      "doc": "all_D1_AQ AGR 2026 12L CSA NT PAV.pdf",
+      "dove": "CSA NT Pavimentazioni, posa",
+      "testo": "la temperatura massima di posa dovrà essere pari a 140 °C."
+     }
+    ]
+   },
+   {
+    "titolo": "Subappalto: percentuali in bianco e OS10",
+    "dettaglio": "Il Disciplinare dichiara subappaltabili tutte le categorie nei limiti del cap. 3.3 (OS10 interamente). Lo Schema AQ lascia in bianco le percentuali e prevede un subappalto obbligatorio di una quota di OS10.",
+    "domanda": "Per il Lotto 1 quali sono le percentuali di subappalto per OG3 e OS10, e quale quota di OS10 va obbligatoriamente subappaltata?",
+    "citazioni": [
+     {
+      "doc": "0000_DG 57-26_Disciplinare Gara signed e prot..pdf",
+      "dove": "Disciplinare, cap. 3",
+      "testo": "possono essere subappaltate – nei limiti di quanto riportato nel successivo capitolo 3.3. del presente Disciplinare"
+     }
+    ]
+   },
+   {
+    "titolo": "Polizza CAR: 20% incluso o in aggiunta",
+    "dettaglio": "Il Disciplinare parla di copertura non inferiore al 20% del contratto applicativo per le opere preesistenti. Lo Schema AQ dice che il 20% si aggiunge all'importo del contratto.",
+    "domanda": "La copertura per opere preesistenti è pari al 20% del valore del contratto applicativo, in aggiunta all'importo del contratto?",
+    "citazioni": [
+     {
+      "doc": "0000_DG 57-26_Disciplinare Gara signed e prot..pdf",
+      "dove": "Disciplinare, cap. 24.1",
+      "testo": "per un importo non inferiore al 20% (venti per cento) del valore del Contratto Applicativo, salvo sia diversamente disposto dal CSA Norme Generali."
+     }
+    ]
+   },
+   {
+    "titolo": "Tetto delle penali: 10% o limite di legge",
+    "dettaglio": "Lo Schema AQ fissa il tetto al 10% del singolo contratto applicativo, salvo il danno ulteriore. Il CSA-NG rinvia all'art. 126 c. 1 del Codice.",
+    "domanda": "Si conferma che il tetto delle penali è il 10% dell'importo del singolo contratto applicativo e che il danno ulteriore non si somma oltre tale limite?",
+    "citazioni": [
+     {
+      "doc": "Allegato GT_CSA-NG - Capitolato Speciale di Appalto - Norme Generali.pdf",
+      "dove": "CSA-NG, penali",
+      "testo": "l’importo complessivo non può superare il limite previsto dall’art.126, comma 1 Codice"
      }
     ]
    }
