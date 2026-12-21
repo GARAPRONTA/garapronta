@@ -18,12 +18,15 @@ jobs:
         with: { python-version: '3.12' }
       - name: Elenchi pubblici delle piattaforme
         run: python -u tools/inviti_live.py
+      - name: Pagine
+        if: always()
+        run: python -c "import sys;sys.path.insert(0,'pipeline');import inviti;print('pagine', inviti.scrivi_pagine())"
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          mkdir -p /tmp/s && cp indici/inviti_corso.json indici/inviti_visti.json.gz /tmp/s/
+          mkdir -p /tmp/s && cp indici/inviti_corso.json indici/inviti_visti.json.gz /tmp/s/ && cp -r g/inviti g/programmi /tmp/s/ 2>/dev/null; true
           for i in 1 2 3 4 5; do
-            git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/s/* indici/
-            git add indici/inviti_corso.json indici/inviti_visti.json.gz; git diff --cached --quiet && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/s/*.json* indici/ && mkdir -p g && cp -r /tmp/s/inviti /tmp/s/programmi g/ 2>/dev/null; true
+            git add indici/inviti_corso.json indici/inviti_visti.json.gz g/inviti g/programmi 2>/dev/null; git diff --cached --quiet && exit 0
             git commit -q -m "Gare a inviti in corso $(date +%F)" && git push -q origin HEAD:main && exit 0; sleep 7
           done; exit 1

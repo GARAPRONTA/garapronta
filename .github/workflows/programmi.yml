@@ -23,13 +23,16 @@ jobs:
           restore-keys: progcache-
       - name: Programmi (prima Abruzzo e Lazio, poi il resto d'Italia)
         run: python -u tools/programmi_build.py 013 012 001 002 003 004 005 006 007 008 009 010 011 014 015 016 017 018 019 020
+      - name: Pagine
+        if: always()
+        run: python -c "import sys;sys.path.insert(0,'pipeline');import inviti;print('pagine', inviti.scrivi_pagine())"
       - name: Salva
         if: always()
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          mkdir -p /tmp/s && cp -r indici/programmi /tmp/s/
+          mkdir -p /tmp/s && cp -r indici/programmi /tmp/s/ && mkdir -p /tmp/s/g && cp -r g/programmi g/inviti /tmp/s/g/ 2>/dev/null; true
           for i in 1 2 3 4 5; do
-            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p indici && cp -r /tmp/s/programmi indici/
-            git add indici/programmi; git diff --cached --quiet && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p indici && cp -r /tmp/s/programmi indici/ && cp -r /tmp/s/g/* g/ 2>/dev/null; true
+            git add indici/programmi g/programmi g/inviti 2>/dev/null; git diff --cached --quiet && exit 0
             git commit -q -m "Programmi triennali dei lavori $(date +%F)" && git push -q origin HEAD:main && exit 0; sleep 7
           done; exit 1

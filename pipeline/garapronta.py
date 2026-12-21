@@ -2657,6 +2657,14 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
             blocchi.append(_arrivo().blocco_email(u, INK, INK2, INK3, BLU))
         except Exception as ex:
             print("  lavori in arrivo non inseriti:", ex)
+    try:   # gare a inviti partite (piattaforme degli enti) ogni giorno; lavori nei programmi triennali il lunedì
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import inviti as _INV
+        blocchi.append(_INV.blocco_email_inviti(u, INK, INK2, INK3, BLU))
+        if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("ARRIVO") == "1":
+            blocchi.append(_INV.blocco_email_programmi(u, INK, INK2, INK3, BLU))
+    except Exception as ex:
+        print("  gare a inviti / programmi non inseriti:", ex)
     blocchi.append(riepilogo_diretti(diretti, u))
     top = PER_ISCRITTO_EXTRA.get("diretti_top") or []
     if top:
