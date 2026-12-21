@@ -164,6 +164,7 @@ con.execute("""
 CREATE OR REPLACE TABLE target AS
 WITH t AS (
   SELECT l.cf, l.ente, l.provincia, l.regione, c.cat, l.importo, l.procedura, a.data_agg, l.data_pub, v.cf_imp,
+         a.invitate, coalesce(a.offerenti, a.offerte) n_off,
          CASE WHEN l.procedura ILIKE '%AFFIDAMENTO DIRETTO%' THEN 'diretto'
               WHEN l.procedura ILIKE '%NEGOZIATA%' THEN 'negoziata' ELSE 'altro' END tipo
   FROM lavori l JOIN cat c USING (cig) LEFT JOIN agg a USING (cig) LEFT JOIN vinc v ON v.id = a.id
@@ -172,21 +173,23 @@ SELECT regione, cat, cf, any_value(ente) ente, any_value(provincia) prov,
        count(*) FILTER (WHERE tipo = 'diretto') diretti, count(*) FILTER (WHERE tipo = 'negoziata') negoziate,
        count(*) totale, round(sum(importo) FILTER (WHERE tipo IN ('diretto', 'negoziata'))) valore,
        count(DISTINCT cf_imp) imprese, count(cf_imp) con_vincitore,
-       mode(month(coalesce(data_pub, data_agg))) FILTER (WHERE tipo IN ('diretto', 'negoziata')) mese_picco
+       mode(month(coalesce(data_pub, data_agg))) FILTER (WHERE tipo IN ('diretto', 'negoziata')) mese_picco,
+       round(median(invitate) FILTER (WHERE tipo = 'negoziata' AND invitate > 0)) inv_med,
+       round(median(n_off) FILTER (WHERE tipo = 'negoziata' AND n_off > 0)) off_med
 FROM t GROUP BY regione, cat, cf""")
 con.execute("""CREATE OR REPLACE TABLE conc AS
 SELECT cf, cat, max(n) top_n FROM (
   SELECT l.cf, c.cat, v.cf_imp, count(*) n FROM lavori l JOIN cat c USING (cig) JOIN agg a USING (cig) JOIN vinc v ON v.id = a.id
   WHERE v.cf_imp IS NOT NULL GROUP BY 1, 2, 3) GROUP BY 1, 2""")
 mappa = {}
-for rg, c, cf, ente, prov, dir_, neg, tot, val, imp, conv, mese, top in con.execute("""
+for rg, c, cf, ente, prov, dir_, neg, tot, val, imp, conv, mese, top, inv, offm in con.execute("""
   SELECT t.regione, t.cat, t.cf, t.ente, t.prov, t.diretti, t.negoziate, t.totale, t.valore, t.imprese, t.con_vincitore,
-         t.mese_picco, k.top_n FROM target t LEFT JOIN conc k USING (cf, cat)
+         t.mese_picco, k.top_n, t.inv_med, t.off_med FROM target t LEFT JOIN conc k USING (cf, cat)
   WHERE t.diretti + t.negoziate >= 2 ORDER BY t.diretti + t.negoziate DESC""").fetchall():
     lst = mappa.setdefault(rg or "?", {}).setdefault(c, [])
     if len(lst) < 40:
         lst.append({"cf": cf, "ente": ente, "prov": prov, "dir": dir_, "neg": neg, "val": val, "imp": imp,
-                    "conv": conv, "top": top, "mese": mese})
+                    "conv": conv, "top": top, "mese": mese, "inv": inv, "off": offm})
 with gzip.open(f"{OUT}/mappa_enti.json.gz", "wt", encoding="utf-8") as f:
     json.dump({"generato": str(date.today()), "anni": ANNI, "regioni": mappa}, f, ensure_ascii=False, separators=(",", ":"), default=str)
 print("  mappa enti: regioni", len(mappa), "· righe", sum(len(v) for r in mappa.values() for v in r.values()), flush=True)

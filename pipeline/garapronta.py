@@ -721,11 +721,23 @@ def enti_bersaglio(reg, cats, n=40):
                 for f in ("dir", "neg", "val", "imp", "conv"):
                     t[f] += e.get(f) or 0
                 t["top"] = max(t["top"], e.get("top") or 0)
+                if e.get("inv") and (e.get("neg") or 0) > t.get("_nm", 0):   # inviti e offerte tipici: dalla categoria con più gare su invito
+                    t["_nm"], t["inv"], t["off"] = e["neg"], e["inv"], e.get("off")
     out = sorted(tot.values(), key=lambda e: -(e["dir"] + e["neg"]))[:n]
     for e in out:
         w = W.get(_nome(e["ente"])) or {}
         e["piatt"], e["elenchi"] = w.get("piatt"), w.get("elenchi") or []
     return out
+
+
+def frase_inviti(e):
+    """Quante imprese invita di solito e quante offrono davvero (gare su invito, dati ANAC)."""
+    if not e.get("inv") or not e.get("neg"):
+        return ""
+    t = f"su invito di solito {int(e['inv'])} imprese invitate"
+    if e.get("off"):
+        t += f", {int(e['off'])} {'offre' if int(e['off']) == 1 else 'offrono'}"
+    return t
 
 
 def frase_rotazione(e):
@@ -765,7 +777,7 @@ def sezione_enti(u):
         mese = f" · più attivo a {MESI_IT[int(e['mese']) - 1]}" if e.get("mese") else ""
         righe += f"""<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3">
 <div style="font-size:14px;font-weight:650;color:{INK}">{html.escape(titolo_ente(e['ente']))} <span style="font-weight:400;color:{INK3};font-size:12px">{html.escape(titolo_ente(e.get('prov') or ''))}</span></div>
-<div style="font-size:13px;color:{INK2};margin-top:3px">{e['dir'] + e['neg']} lavori senza bando in 3 anni ({e['dir']} diretti, {e['neg']} su invito) · {html.escape(frase_rotazione(e))}{mese}</div>
+<div style="font-size:13px;color:{INK2};margin-top:3px">{e['dir'] + e['neg']} lavori senza bando in 3 anni ({e['dir']} diretti, {e['neg']} su invito){(' · ' + html.escape(frase_inviti(e))) if frase_inviti(e) else ''} · {html.escape(frase_rotazione(e))}{mese}</div>
 <div style="font-size:13px;margin-top:5px">{' &nbsp;·&nbsp; '.join(extra)}</div></td></tr>"""
     return titolo_sezione("Enti da conoscere", "Chi affida i tuoi lavori senza bando",
                           f"{', '.join(c.replace(' ', '') for c in cats)} in {reg}, ultimi 3 anni. Farsi conoscere da questi enti è la strada per essere invitati.") + f"""
@@ -781,7 +793,7 @@ def pagina_mappa(reg, cats):
     e = html.escape
     cs = ", ".join(c.replace(" ", "") for c in cats)
     righe = "".join(f"""<tr><td><b>{e(titolo_ente(x['ente']))}</b><small>{e(titolo_ente(x.get('prov') or ''))}</small></td>
-<td style="text-align:right"><b>{x['dir'] + x['neg']}</b><small>{x['dir']} diretti · {x['neg']} su invito</small></td>
+<td style="text-align:right"><b>{x['dir'] + x['neg']}</b><small>{x['dir']} diretti · {x['neg']} su invito</small>{('<small>' + e(frase_inviti(x)) + '</small>') if frase_inviti(x) else ''}</td>
 <td style="text-align:right">{euro(x['val']) if x.get('val') else '—'}</td>
 <td>{e(frase_rotazione(x))}{('<small>più attivo a ' + MESI_IT[int(x['mese']) - 1] + '</small>') if x.get('mese') else ''}</td>
 <td>{('<a href="' + e(x['elenchi'][0]['link'] or SITE) + '">Elenco imprese</a><br>') if x['elenchi'] else ''}{('<a href="' + e(x['piatt']) + '">Piattaforma gare</a>') if x['piatt'] else ''}</td></tr>""" for x in enti)

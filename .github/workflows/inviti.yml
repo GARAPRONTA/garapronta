@@ -1,0 +1,29 @@
+name: Gare a inviti in corso (piattaforme degli enti)
+on:
+  schedule:
+    - cron: '17 5 * * *'      # ogni mattina prima delle schede e delle email
+  push:
+    paths: ['tools/inviti_live.py', '.github/workflows/inviti.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: inviti, cancel-in-progress: false }
+jobs:
+  i:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Elenchi pubblici delle piattaforme
+        run: python -u tools/inviti_live.py
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s && cp indici/inviti_corso.json indici/inviti_visti.json.gz /tmp/s/
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/s/* indici/
+            git add indici/inviti_corso.json indici/inviti_visti.json.gz; git diff --cached --quiet && exit 0
+            git commit -q -m "Gare a inviti in corso $(date +%F)" && git push -q origin HEAD:main && exit 0; sleep 7
+          done; exit 1
