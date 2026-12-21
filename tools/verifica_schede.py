@@ -10,8 +10,8 @@ SEZIONI = {   # nome breve -> titolo della sezione nella scheda
     "date": "Date e tempi",
     "cantiere": "Il cantiere",
     "ribassi": "Ribasso nelle gare simili",
-    "concorrenti": "Contro chi giochi",
-    "ribasso_limite": "Prima di decidere il ribasso",
+    "concorrenti": "Chi vince",
+    "ribasso_limite": "Da sapere prima di offrire",
     "conti": "Computo e progetto: i conti tornano?",
     "computo": "Analisi del computo metrico",
     "voci_peso": "Le voci che pesano di più",
@@ -29,7 +29,7 @@ for cig, g in sorted(gare.items(), key=lambda x: x[1]["giorno"]):
     tot += 1
     f = f"g/{cig}.html"
     html = open(f, encoding="utf-8").read() if os.path.exists(f) else ""
-    titoli = " | ".join(re.findall(r"<h2[^>]*>([^<]*)", html))
+    titoli = " | ".join(re.findall(r"<h[23][^>]*>([^<]*)", html))
     manca = [k for k, t in SEZIONI.items() if t not in titoli]
     if not html:
         manca = ["SCHEDA VUOTA"]

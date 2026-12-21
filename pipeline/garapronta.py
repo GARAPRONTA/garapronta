@@ -2255,58 +2255,25 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
 <div style="overflow-x:auto"><table class="u"><tr><th>N.</th><th>Lavorazione</th><th>Quantità</th><th>Prezzo progetto</th><th>Prezzo {anno_pz and 2026 or "oggi"}</th><th>Differenza</th><th>Importo</th><th>Peso</th></tr>{righe}</table></div>
 </details>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale.</p></div>"""
+    # sezione ribasso: pipeline/pag_ribasso.py (disegno approvato il 21/12/2026)
+    coe = coerenza_gara(it, ac, rq) if ac else None
+    contesa = any(re.search(r"manodopera", x.get("titolo") or "", re.I) and re.search(r"ribass|scorpor", (x.get("titolo") or "") + (x.get("dettaglio") or ""), re.I)
+                  for x in (coe or {}).get("chiarire") or [])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import pag_ribasso as _PR
+    aiuti = {"pulito": pulito, "pubblico": pubblico, "euro": euro, "ente": titolo_ente}
     blocco_st = ""
     if st and st.get("gemelle"):
-        gm = st["gemelle"]
-        righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(titolo_ente(x.get("ente") or ""))}{" <b>(stesso ente)</b>" if x.get("stesso_ente") else ""}<br><small>{e(frase(x.get("g") or ""))}</small></td>'
-                        f'<td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td><td style="text-align:right"><b>{virgola(x["r"])}%</b></td>'
-                        f'<td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>' for x in gm["simili"])
-        tab = (f'<h2>Le {len(gm["simili"])} gare più simili</h2><p class="uff">Gare già aggiudicate, dalla più somigliante: stessa procedura, stesso criterio e '
-               f'{"stessa categoria SOA" if gm.get("stessa_categoria") else "categorie vicine (della stessa ce ne sono poche)"}, importo vicino, stesso tipo di lavoro, le più vicine in km. Per ognuna il ribasso con cui è stata aggiudicata e chi ha vinto.</p><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Ente e lavoro</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
-        _em = f" (metà delle volte meno di {virgola(gm['errore_mediano'])})" if gm.get("errore_mediano") else ""
-        aff = {"alta": f"Quanto è affidabile: provato sulle gare del 2025 usando solo quelle aggiudicate prima di ciascuna, in questo tipo di gara il ribasso vero si è scostato da questo valore in media di {virgola(gm['errore_storico'])} punti{_em}.",
-               "media": f"Quanto è affidabile: provato sulle gare del 2025, scostamento medio dal ribasso vero {virgola(gm['errore_storico'] or 0)} punti{_em}.",
-               "bassa": (f"Affidabilità <b>bassa</b>: nelle gare a offerta più vantaggiosa il ribasso segue l'offerta tecnica e varia molto "
-                         f"(scostamento medio dal ribasso vero sulle gare del 2025: {virgola(gm['errore_storico'])} punti{_em})." if gm.get("crit") == "oepv" and gm.get("errore_storico") else
-                         f"Affidabilità <b>bassa</b>: in questo tipo di gara il ribasso dipende soprattutto da quante imprese offrono "
-                         f"(scostamento medio dal ribasso vero sulle gare del 2025: {virgola(gm['errore_storico'])} punti{_em})." if gm.get("errore_storico") else
-                         "Affidabilità <b>bassa</b>: il criterio di aggiudicazione non risulta dai documenti, il confronto mescola gare al prezzo più basso e a offerta più vantaggiosa.")}[gm["affidabilita"]]
-        scen = ""
-        if gm.get("scenari"):
-            scen = ('<table class="u" style="margin-top:10px"><tr><th>Se offrono</th><th style="text-align:right">Ribasso di chi ha vinto, di solito</th></tr>'
-                    + "".join(f'<tr><td>{e(x["quando"])}</td><td style="text-align:right"><b>{virgola(x["med"])}%</b></td></tr>' for x in gm["scenari"]) + '</table>'
-                    '<p class="uff" style="margin-top:6px">Nelle procedure negoziate il ribasso cresce con il numero di imprese che offrono: chi è invitato insieme a pochi altri vince di solito con ribassi molto più bassi.</p>')
-        oepv = ('<p class="uff" style="margin-top:8px"><b>Attenzione:</b> qui vince l’offerta più vantaggiosa: il prezzo vale pochi punti e conta soprattutto l’offerta tecnica. '
-                'Il ribasso delle gare gemelle è un riferimento, non il modo per vincere.</p>') if gm.get("crit") == "oepv" else ""
-        curva_html = pag_curva(st, it, ac)
-        tipico = (f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso medio delle {gm.get("n", 7)} gare più simili</b>, elencate qui sotto.</p>'
-                  if gm.get("stat") == "media" else
-                  f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso centrale delle {gm.get("n", 10)} gare più simili</b>, elencate qui sotto: '
-                  f'metà sono state aggiudicate con un ribasso più alto, metà più basso.</p>')
-        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>
-{curva_html}{tipico}<p class="uff">Nelle {e(st.get('descr', ''))}: metà aggiudicate tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · dalla più bassa alla più alta: ' + virgola(gm['min']) + '% - ' + virgola(gm['max']) + '%') if gm.get('min') is not None else ''}{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
-<p class="uff" style="margin-top:6px">{aff}</p>{scen}{oepv}
-{blocco_concorrenza(co, rq)}
-{pag_resta(st, ac)}
-{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), gare di lavori aggiudicate 2023-2025. Indicazione basata sullo storico, non garanzia di vittoria: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
+        blocco_st = _PR.sezione(st, co, rq, resta(st, ac), contesa, aiuti)
     elif st:
-        dove = {"ente": e(a.get("ente") or "questo ente"), "italia": "in Italia"}.get(st["livello"], e(st["dove"] or ""))
-        righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(frase(x.get("g") or ""))}</td><td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td>'
-                        f'<td style="text-align:right"><b>{virgola(x["r"])}%</b></td><td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>'
-                        for x in (st.get("ultime") or (st.get("ente_poche") or {}).get("ultime") or []))
-        tab = (f'<h2>Le ultime gare {st["cat"]} di {e(a.get("ente") or "questo ente")}</h2><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Oggetto</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
-        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>
-<div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso mediano di {e(st.get('descr', ''))} ({anni_txt()}). Metà delle gare tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b> · {st['n']} gare{(' · in media ' + str(round(st['off'])) + ' offerte') if st.get('off') else ''}.</p>
-{blocco_concorrenza(co, rq)}
-{pag_resta(st, ac)}
-{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). Indicazione basata sullo storico, non garanzia di vittoria: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
+        blocco_st = _PR.sezione_fasce(st, co, rq, resta(st, ac), contesa, aiuti, a.get("ente") or "questo ente", anni_txt())
     if not st and (co or ac or (rq or {}).get("esclusione")):
-        blocco_st = (f'<div class="card"><h2 style="margin-top:0;color:#007aff">Concorrenza e ribasso</h2>{blocco_concorrenza(co, rq)}'
-                     + (pag_resta(None, ac) if ac else "") + '</div>')
+        blocco_st = ('<div class="card" id="ribasso"><h2 style="margin-top:0;color:#007aff">Concorrenza e ribasso</h2>'
+                     '<p class="uff">Non ci sono abbastanza gare simili già aggiudicate per dare un ribasso di riferimento.</p>'
+                     + _PR.da_sapere(resta(None, ac), _PR.soglia(None, rq)[0], criterio(it), contesa, aiuti) + _PR.chi_vince(co, aiuti) + '</div>')
     blocco_req = blocco_partecipa(a, it, rq) if tipo == "bando" or rq or it.get("cat") else ""
     blocco_dt = blocco_date(a, it, rq)
     blocco_coe = ""
-    coe = coerenza_gara(it, ac, rq) if ac else None
     if ac and ac.get("affidabile") is False:
         blocco_coe = (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">Computo e progetto: i conti tornano?</h2>'
                       f'<p class="uff">I controlli automatici su totali, elenco prezzi e categorie non si fanno: la lettura del computo è da verificare '
@@ -2365,8 +2332,7 @@ ul.okl li::before{{content:"✓";position:absolute;left:0;top:0;width:18px;heigh
 .q{{background:#fff;border:1px solid #e5e5ea;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px;line-height:1.5}}
 .cit{{font-size:13px;color:#3a3a3c;margin-top:8px;padding-left:10px;border-left:3px solid #fdba8c}} .cit span{{display:block;font-size:11px;color:#86868b;text-transform:uppercase;letter-spacing:.03em}}
 .cp{{margin-top:10px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 13px Inter,sans-serif;padding:9px 16px;cursor:pointer}}
-table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-size:12px;padding:7px 8px 7px 0;vertical-align:top}}
-</style></head><body><div class="w">
+table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-size:12px;padding:7px 8px 7px 0;vertical-align:top}}{_PR.CSS}</style></head><body><div class="w">
 <header><a href="{SITE}">● GaraPronta</a></header>
 <div class="card">
 <div class="ente">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>

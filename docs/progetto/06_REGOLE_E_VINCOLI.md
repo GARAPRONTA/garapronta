@@ -102,3 +102,11 @@
   così l'impresa lo verifica riga per riga. Niente modello nel numero mostrato (USA_MODELLO = False).
 - Backtest senza guardare il futuro (tools/test_ribassi/backtest_v2.py + ml_v2.py, RISULTATI_V2.md): per ogni gara solo le gare
   aggiudicate prima della sua pubblicazione; scelta sul 1o semestre 2025, verdetto sul 2o semestre 2025 (3.806 gare).
+
+## 22/12/2026 · Disegno della sezione ribasso (pipeline/pag_ribasso.py)
+- Ordine fisso: numero grande, distribuzione, riquadri, gare una per una (5 in vista, le altre con un tocco), "Da sapere prima di offrire",
+  "Chi vince", affidabilità e metodo in piccolo. Solo dati, nessuna parola che consiglia.
+- Puntini: scala uguale per tutte le schede (0-40%, 0-60% se serve), altrimenti gare sparse e gare ammucchiate sembrano uguali.
+- Barre per numero di offerte solo nelle negoziate e solo se il ribasso sale davvero (funzione sale()); se no i puntini.
+- Se metà delle gare è più larga di 8 punti: avviso "Ribassi molto diversi tra loro".
+- Titoli delle gare: dal testo ANAC intero, tolta la formula burocratica; "Impresa inesistente" (dato ANAC mancante) non si mostra.

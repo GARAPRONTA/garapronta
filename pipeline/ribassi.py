@@ -155,7 +155,7 @@ def carica(path="indici/esiti_lavori.csv.gz"):
         righe.append({"cf": x["cf"], "prov": x["provincia"], "reg": x["regione"], "mac": macro(x["regione"]), "cat": x["cat"], "crit": _crit(x["criterio"]),
                       "proc": _proc(x["procedura"]), "tipo": tipo_lavoro(x["oggetto"]), "cpv5": cpv[:5], "cpv3": cpv[:3],
                       "limp": math.log10(imp), "imp": imp, "da": da, "rib": rib, "n": n, "ente": x["ente"],
-                      "ogg": (x["oggetto"] or "")[:110], "vinc": (x.get("vincitori") or "")[:80],
+                      "ogg": (x["oggetto"] or "")[:3500], "vinc": x.get("vincitori") or "",
                       "pos": posizione(x.get("luogo_istat"), "", x.get("provincia"), x.get("regione"))})
     _D["r"], _D["cpv"] = righe, cpv_nomi
     return righe
