@@ -149,6 +149,17 @@ def programmi():
     return _D["prog"]
 
 
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+
+
+def quando(x):
+    m = x.get("mese")
+    try:
+        return f"{MESI[int(m) - 1]} {x['anno']}"
+    except (TypeError, ValueError, IndexError):
+        return str(x["anno"])
+
+
 def interventi(reg, anno_min=None, imp_min=150000):
     anno_min = anno_min or date.today().year
     d = programmi().get(reg)
@@ -180,7 +191,7 @@ def blocco_email_programmi(u, INK="#1d1d1f", INK2="#6e6e73", INK3="#86868b", BLU
     righe = "".join(f"""<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3">
 <div style="font-size:12px;color:{INK3}">{e(x['ente'][:90])}{(' · ' + e(x['prov'])) if x.get('prov') else ''}</div>
 <div style="font-size:14px;color:{INK};margin:3px 0">{e(x['d'][:160])}</div>
-<div style="font-size:12px;color:{INK2}">{euro(x.get('imp'))} · in programma per il <b>{x['anno']}</b> · {e(x.get('liv') or '')}</div></td></tr>""" for _, x in sel[:max_n])
+<div style="font-size:12px;color:{INK2}">{euro(x.get('imp'))} · avvio della gara previsto: <b>{e(quando(x))}</b> · {e(x.get('liv') or '')}</div></td></tr>""" for _, x in sel[:max_n])
     return f"""<div style="margin:34px 0 14px"><div style="font-size:13px;font-weight:600;color:{BLU};margin-bottom:4px">Programmi triennali</div>
 <div style="font-size:24px;font-weight:700;letter-spacing:-.03em;color:{INK}">I lavori che gli enti faranno nel {anno}</div>
 <div style="font-size:14px;color:{INK2};margin-top:4px">Dall'elenco annuale dei programmi triennali (art. 37 del codice), solo quelli con progetto già pronto o quasi: {len(sel)} nella tua zona. Sono i lavori che andranno a gara, spesso con inviti: iscriviti adesso agli elenchi di questi enti.</div></div>
@@ -252,7 +263,7 @@ def scrivi_pagine():
         anni = sorted({x["anno"] for x in L})
         top = L[:1500]
         righe = "".join(f'<tr data-p="{e(x.get("prov") or "")}" data-a="{x["anno"]}"><td><b>{e(x["d"][:240])}</b><small>{e(x["ente"][:120])}{(" (" + e(x["prov"]) + ")") if x.get("prov") else ""}</small></td>'
-                        f'<td style="text-align:right;white-space:nowrap"><b>{euro(x.get("imp"))}</b></td><td style="text-align:center"><b>{x["anno"]}</b></td>'
+                        f'<td style="text-align:right;white-space:nowrap"><b>{euro(x.get("imp"))}</b></td><td style="text-align:center"><b>{e(quando(x))}</b><small>avvio gara previsto</small></td>'
                         f'<td>{e(x.get("liv") or "—")}</td><td>{("CUP " + e(x["cup"])) if x.get("cup") else ""}<small>CUI {e(x.get("cui") or "")}</small>'
                         f'{("<a href=" + chr(34) + e(x["atto"]) + chr(34) + ">atto</a>") if x.get("atto") else ""}</td></tr>' for x in top)
         corpo = (f'<div class="card"><h1>Lavori in programma in {e(reg)}</h1><p>{num(len(L))} lavori da 150.000 € in su che gli enti hanno messo nei '

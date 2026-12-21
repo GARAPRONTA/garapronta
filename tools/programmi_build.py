@@ -56,7 +56,10 @@ def lista(reg):
 
 
 def euro_int(x):
-    return sum((x.get(k) or 0) for k in x if k.startswith("risorse") and isinstance(x.get(k), (int, float)))
+    """Costo totale dell'intervento come nella scheda D del programma: risorse di tutte le annualità + spese già sostenute
+    (verificato sul PDF ufficiale: Teramo, CUI L00174750679202300002 = 9.360.000)."""
+    return (sum((x.get(k) or 0) for k in x if k.startswith("risorse") and isinstance(x.get(k), (int, float)))
+            + (x.get("speseSostenute") or 0))
 
 
 def main():
