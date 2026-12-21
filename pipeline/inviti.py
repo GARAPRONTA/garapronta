@@ -51,6 +51,8 @@ def num(n):
 def euro(v):
     if not v:
         return "—"
+    if v >= 1e9:
+        return f"{v / 1e9:.2f} miliardi €".replace(".", ",")
     if v >= 1e6:
         return f"{v / 1e6:.2f} mln €".replace(".", ",")
     return f"{round(v):,} €".replace(",", ".")
