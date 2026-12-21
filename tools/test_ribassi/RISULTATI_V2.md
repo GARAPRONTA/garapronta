@@ -63,3 +63,12 @@ Uso: `python3 tools/test_ribassi/backtest_v2.py` poi `python3 tools/test_ribassi
 - La mediana delle 10 gare più simili è precisa quanto il metodo di prima e si può verificare sulle 10 righe mostrate.
 - Nelle negoziate nessun metodo scende sotto ~6 punti: il ribasso dipende da quante imprese offrono, che prima non si sa.
 - Il modello statistico è più preciso nelle negoziate (6,2 contro 6,9) ma non è un dato verificabile: non mostrato.
+
+## Ricerca del metodo migliore (ricerca_v3.py, 21/12/2026 sera)
+Pesi di somiglianza, numero di gare (5-30) e media/mediana/media senza gli estremi ritarati sul 1o semestre 2025 per
+ogni tipo di gara, verdetto sul 2o semestre con intervallo di confidenza al 95% (bootstrap, 2.000 ricampionamenti).
+- Prezzo più basso, aperte: 2,07 -> 2,07 punti (differenza -0,14 .. +0,14: nessun miglioramento). Resta mediana delle 10.
+- Prezzo più basso, negoziate: 6,85 -> 6,84 (-0,10 .. +0,09: nessun miglioramento). Resta mediana delle 10.
+- Offerta più vantaggiosa, negoziate: 7,38 -> 6,58 (-1,33 .. -0,30: miglioramento certo). Aperte 6,94 -> 6,82 (incerto).
+  Adottato: MEDIA delle 7 gare più simili, peso forte allo stesso ente, nessuna penalità per l'età.
+- Incertezza dell'errore in scheda (95%): aperte prezzo 1,77-2,38 · negoziate prezzo 6,63-7,08.
