@@ -3,7 +3,7 @@ con l'anno in cui conta di avviarli. Fonte: consultazione pubblica del MIT, Serv
 (serviziocontrattipubblici.it, servizio WSConsultProg usato dalla pagina di consultazione). Il programma si presenta come
 GaraPronta, una richiesta ogni 0,4 s, solo dati pubblici. Si scarica ogni programma una volta sola (cache per id).
 
-Scrive indici/programmi/<regione>.json.gz: per ogni ente l'ultimo programma 2026/2028 o successivo e i suoi interventi."""
+Scrive indici/programmi_v2/<regione>.json.gz: per ogni ente l'ultimo programma 2026/2028 o successivo e i suoi interventi."""
 import gzip, json, os, re, ssl, sys, time, urllib.request
 from datetime import date
 
@@ -25,7 +25,7 @@ LIVELLO = {"1": "documento di fattibilità delle alternative progettuali", "5": 
 ANNO_MIN = date.today().year          # programmi il cui triennio parte da quest'anno in poi
 CACHE = "/tmp/progcache"
 os.makedirs(CACHE, exist_ok=True)
-os.makedirs("indici/programmi", exist_ok=True)
+os.makedirs("indici/programmi_v2", exist_ok=True)
 t0 = time.time()
 BUDGET = float(os.environ.get("BUDGET_MIN", "240")) * 60   # oltre, si salva quello che c'è e si riprende alla volta dopo (cache)
 
@@ -106,7 +106,7 @@ def main():
                              "atto": p.get("urlAttoApprovazione") or p.get("urlAttoAdozione"), "interventi": inter})
         json.dump({"regione": REG[reg], "aggiornato": str(date.today()), "programmi_in_elenco": len(L), "enti": enti,
                    "fonte": "MIT - Servizio Contratti Pubblici, consultazione programmi triennali (art. 37 D.Lgs. 36/2023)"},
-                  gzip.open(f"indici/programmi/{REG[reg].lower().replace(' ', '-').replace(chr(39), '')}.json.gz", "wt"),
+                  gzip.open(f"indici/programmi_v2/{REG[reg].lower().replace(' ', '-').replace(chr(39), '')}.json.gz", "wt"),
                   ensure_ascii=False, separators=(",", ":"))
         print(f"[{time.time() - t0:5.0f}s] {REG[reg]}: {len(L)} programmi di lavori, {len(enti)} enti con programma dal {ANNO_MIN}, "
               f"{sum(len(e['interventi']) for e in enti)} interventi", flush=True)

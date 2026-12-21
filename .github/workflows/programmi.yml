@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: { group: programmi, cancel-in-progress: false }
+concurrency: { group: programmi-v2, cancel-in-progress: true }
 jobs:
   p:
     runs-on: ubuntu-latest
@@ -19,26 +19,39 @@ jobs:
       - uses: actions/cache/restore@v4
         with:
           path: /tmp/progcache
-          key: progcache-${{ github.run_id }}
-          restore-keys: progcache-
-      - name: Programmi (prima Abruzzo e Lazio, poi il resto d'Italia)
-        env: { BUDGET_MIN: '230' }
-        run: pip install -q certifi && python -u tools/programmi_build.py 013 012 001 002 003 004 005 006 007 008 009 010 011 014 015 016 017 018 019 020
+          key: progcache2-${{ github.run_id }}
+          restore-keys: progcache2-
+      - name: Programmi di Abruzzo e Lazio
+        env: { BUDGET_MIN: '60' }
+        run: pip install -q certifi && python -u tools/programmi_build.py 013 012
+      - name: Pagine e salvataggio (Abruzzo e Lazio)
+        if: always()
+        run: |
+          python -c "import sys;sys.path.insert(0,'pipeline');import inviti;print('pagine', inviti.scrivi_pagine())" || true
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          rm -rf /tmp/s && mkdir -p /tmp/s/g && cp -r indici/programmi_v2 /tmp/s/ && cp -r g/programmi /tmp/s/g/ 2>/dev/null; true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p indici g && cp -r /tmp/s/programmi_v2 indici/ && cp -r /tmp/s/g/* g/ 2>/dev/null; true
+            git add indici/programmi_v2 g/programmi 2>/dev/null; git diff --cached --quiet && break
+            git commit -q -m "Programmi triennali dei lavori (Abruzzo e Lazio) $(date +%F)" && git push -q origin HEAD:main && break; sleep 7
+          done
+      - name: Programmi del resto d'Italia
+        if: always()
+        env: { BUDGET_MIN: '200' }
+        run: python -u tools/programmi_build.py 001 002 003 004 005 006 007 008 009 010 011 014 015 016 017 018 019 020
+      - name: Pagine e salvataggio (resto d'Italia)
+        if: always()
+        run: |
+          python -c "import sys;sys.path.insert(0,'pipeline');import inviti;print('pagine', inviti.scrivi_pagine())" || true
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          rm -rf /tmp/s && mkdir -p /tmp/s/g && cp -r indici/programmi_v2 /tmp/s/ && cp -r g/programmi /tmp/s/g/ 2>/dev/null; true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p indici g && cp -r /tmp/s/programmi_v2 indici/ && cp -r /tmp/s/g/* g/ 2>/dev/null; true
+            git add indici/programmi_v2 g/programmi 2>/dev/null; git diff --cached --quiet && break
+            git commit -q -m "Programmi triennali dei lavori (resto d'Italia) $(date +%F)" && git push -q origin HEAD:main && break; sleep 7
+          done
       - uses: actions/cache/save@v4
         if: always()
         with:
           path: /tmp/progcache
-          key: progcache-${{ github.run_id }}
-      - name: Pagine
-        if: always()
-        run: python -c "import sys;sys.path.insert(0,'pipeline');import inviti;print('pagine', inviti.scrivi_pagine())"
-      - name: Salva
-        if: always()
-        run: |
-          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          mkdir -p /tmp/s && cp -r indici/programmi /tmp/s/ && mkdir -p /tmp/s/g && cp -r g/programmi g/inviti /tmp/s/g/ 2>/dev/null; true
-          for i in 1 2 3 4 5; do
-            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p indici && cp -r /tmp/s/programmi indici/ && cp -r /tmp/s/g/* g/ 2>/dev/null; true
-            git add indici/programmi g/programmi g/inviti 2>/dev/null; git diff --cached --quiet && exit 0
-            git commit -q -m "Programmi triennali dei lavori $(date +%F)" && git push -q origin HEAD:main && exit 0; sleep 7
-          done; exit 1
+          key: progcache2-${{ github.run_id }}

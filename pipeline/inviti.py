@@ -142,7 +142,7 @@ def blocco_email_inviti(u, INK="#1d1d1f", INK2="#6e6e73", INK3="#86868b", BLU="#
 def programmi():
     if "prog" not in _D:
         R = {}
-        for f in glob.glob(os.path.join(RADICE, "indici", "programmi", "*.json.gz")):
+        for f in glob.glob(os.path.join(RADICE, "indici", "programmi_v2", "*.json.gz")):
             d = json.load(gzip.open(f, "rt"))
             R[d["regione"]] = d
         _D["prog"] = R
