@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Elenchi pubblici delle piattaforme
-        run: python -u tools/inviti_live.py
+        run: pip install -q certifi && python -u tools/inviti_live.py
       - name: Pagine
         if: always()
         run: python -c "import sys;sys.path.insert(0,'pipeline');import inviti;print('pagine', inviti.scrivi_pagine())"

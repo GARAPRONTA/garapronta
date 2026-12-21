@@ -10,6 +10,15 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from datetime import date, datetime, timedelta
 
 UA = {"User-Agent": "GaraPronta/1.0 (garapronta@gmail.com) elenco pubblico procedure"}
+import ssl
+try:   # piattaforme con catena Sectigo incompleta: certificati di certifi + intermedio/radice Sectigo pubblici (tools/ca)
+    import certifi
+    CTX = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    CTX = ssl.create_default_context()
+_CA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ca", "sectigo_r36_r46.pem")
+if os.path.exists(_CA):
+    CTX.load_verify_locations(_CA)
 OGGI = date.today()
 
 
@@ -25,9 +34,13 @@ def host_da_avvisi(giorni=120):
         for a in json.load(gzip.open(f, "rt")):
             l = a.get("link") or ""
             mh = re.match(r"https?://([^/:?#\s]+)", l)
-            if not mh or not ("/gare/dettaglio.php" in l or "tuttogare" in mh.group(1) or "asmecomm" in mh.group(1)):
+            if not mh:
                 continue
             h = mh.group(1).lower()
+            if "acquistitelematici.it" in h:
+                h = "dpa:" + h          # famiglia Digital PA "Acquisti telematici": elenco pubblico delle negoziate in svolgimento
+            elif not ("/gare/dettaglio.php" in l or "tuttogare" in h or "asmecomm" in h):
+                continue
             d = H.setdefault(h, {"n": 0, "enti": {}, "reg": {}})
             d["n"] += 1
             if a.get("cf_ente"):
@@ -39,7 +52,39 @@ def host_da_avvisi(giorni=120):
     return H
 
 
+def leggi_dpa(host):
+    """Digital PA: /ws/tender/fe con tipo 'negoziate-in-svolgimento' (e 'manifestazioni-interesse' = indagini)."""
+    out = []
+    for tipo, fase in (("negoziate-in-svolgimento", "Gara"), ("manifestazioni-interesse", "Indagine")):
+        q = urllib.parse.quote(json.dumps({"type": [{"$or": tipo}]}, separators=(",", ":")))
+        u = f"https://{host}/ws/tender/fe?$limit=50&$offset=0&$sort[]=publish_date+DESC&query={q}"
+        d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25, context=CTX).read())
+        for x in d.get("data") or []:
+            if "lavori" not in (x.get("tipo_fornitura") or {}):
+                continue
+            try:
+                pub = datetime.strptime((x.get("publish_date") or "")[:10], "%Y-%m-%d").date()
+            except ValueError:
+                continue
+            if (OGGI - pub).days > 60:
+                continue
+            sc = (x.get("expiring_date") or "")[:16]
+            stato = x.get("stato") or ""
+            cat = re.findall(r"llpp:([A-Z]{2}\s?\d+[A-Z-]*)", (x.get("cat_prevalente") or ""))
+            out.append({"host": host, "codice": x.get("id"), "cig": x.get("cig") or x.get("cig_number") or None, "fase": fase,
+                        "stato": "Pubblicato" if len(sc) == 16 and datetime.strptime(sc, "%Y-%m-%d %H:%M") > datetime.now() else (stato.replace("_", " ").capitalize() or "Scaduto"),
+                        "titolo": (x.get("title") or x.get("oggetto") or "")[:300], "importo": x.get("importo_complessivo_gara"),
+                        "pubblicata": pub.strftime("%d/%m/%Y"),
+                        "scadenza": datetime.strptime(sc, "%Y-%m-%d %H:%M").strftime("%d/%m/%Y %H:%M") if len(sc) == 16 else None,
+                        "ente": x.get("nome_ente") or "", "cf_ente": x.get("cf_ente"), "cat": cat[0].replace(" ", "") if cat else None,
+                        "tipologia": x.get("tipologia"), "link": f"https://{host}/list/tender/{tipo}"})
+        time.sleep(0.7)
+    return out
+
+
 def leggi(host):
+    if host.startswith("dpa:"):
+        return leggi_dpa(host[4:])
     out = []
     for pag in range(10):          # le piattaforme condivise (ASMECOMM) hanno molte gare: si sfoglia finché si resta nei 60 giorni
         righe, vecchie = _pagina(host, pag * 40)
@@ -53,7 +98,7 @@ def leggi(host):
 def _pagina(host, start):
     q = urllib.parse.urlencode({"draw": 1, "start": start, "length": 40, "stato": "", "tipologia": "L", "criterio": "",
                                 "procedura": "negoziata", "ente": "", "somma_urgenza": 0, "finanza_progetto": 0, "pari_opportunita": 0})
-    r = urllib.request.urlopen(urllib.request.Request(f"https://{host}/gare/table.php?{q}", headers=UA), timeout=25)
+    r = urllib.request.urlopen(urllib.request.Request(f"https://{host}/gare/table.php?{q}", headers=UA), timeout=25, context=CTX)
     d = json.loads(r.read())
     out, vecchie = [], False
     for row in d.get("data") or []:
