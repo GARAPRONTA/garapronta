@@ -609,9 +609,12 @@ def storico(a, it):
             descr = f"{stm['n']} {prtxt} {crtxt} più vicine e più simili a questa ({stm['zona']}, stesso tipo di lavoro e importo vicino)".replace("  ", " ")
             sg = soglia_anomalia(it.get("cig"))
             ea = (sg or {}).get("esclusione_automatica")
+            curva = None
             try:
-                curva = {"si": _RB.curva_vittoria(stm, True) if ea != "no" else None,
-                         "no": _RB.curva_vittoria(stm, False) if ea != "si" else None}
+                if cr == "prezzo" and stm.get("_distrib"):
+                    curva = {"d": [[r, round(w, 6), n] for r, w, n in stm["_distrib"]], "ea": ea,
+                             "si": _RB.riassunto_curva(stm["_distrib"], True) if ea != "no" else None,
+                             "no": _RB.riassunto_curva(stm["_distrib"], False) if ea != "si" else None}
             except Exception as ex:
                 print("  curva di vittoria non calcolata:", ex)
                 curva = None
@@ -1012,38 +1015,100 @@ def _righe_resta(r):
     return out
 
 
-def pag_curva(st):
-    """Tabella 'a questo ribasso vinci X volte su 100' (tools/test_curva). Niente costi: solo probabilità dallo storico."""
+def _frase_curva(r):
+    """Una frase sui fatti della curva, prima che l'impresa metta il suo limite (anche per l'email)."""
+    if not r:
+        return ""
+    if r["tipo"] == "senza":
+        if r.get("r50") is None:
+            return ""
+        t = f"Nelle gare simili, offrendo {virgola(r['r50'])}% avresti vinto 1 volta su 2"
+        return t + (f", offrendo {virgola(r['r75'])}% 3 volte su 4." if r.get("r75") is not None else ".")
+    if not r.get("pmax"):
+        return "Con l'esclusione automatica, nelle gare simili nessun ribasso ha vinto in modo ricorrente: è quasi un sorteggio."
+    if r["a"] - r["da"] > 2:
+        return (f"Con l'esclusione automatica, da {virgola(r['da'])}% in su avresti vinto circa {r['pmax']} volte su 100: "
+                f"ribassare di più non le aumenta.")
+    dove = (f"intorno al {virgola(r['da'])}%" if r["a"] - r["da"] < 0.2 else f"tra {virgola(r['da'])}% e {virgola(r['a'])}%")
+    t = (f"Con l'esclusione automatica, si vince più spesso {dove}: circa {r['pmax']} volte su 100. Più su rischi l'esclusione.")
+    if r["pmax"] <= 12:
+        t += " Qui la gara è quasi un sorteggio: non serve limare i decimali, conta partecipare a più gare così."
+    return t
+
+
+def pag_curva(st, it=None, ac=None):
+    """Ribasso consigliato: curva 'a questo ribasso vinci X volte su 100' (tools/test_curva) con cursore, valore del contratto
+    e limite dell'impresa. Il limite lo mette l'impresa: noi non ipotizziamo costi né spese generali."""
     cv = (st or {}).get("curva") or {}
-    si, no = cv.get("si"), cv.get("no")
-    if not (si or no):
+    if not cv.get("d"):
         return ""
-    base = si or no
-    righe = base["righe"]
-    if not righe:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ribassi as _RB
+    C = _RB.dati_curva_js()
+    if not C:
         return ""
-    due = bool(si and no)
-    col = ('<th style="text-align:right">Con esclusione automatica</th><th style="text-align:right">Senza esclusione</th>' if due
-           else '<th style="text-align:right">Vinci, su 100 gare</th>')
-    trs = ""
-    for i, x in enumerate(righe):
-        v = (f'<td style="text-align:right"><b>{si["righe"][i]["su100"] or "&lt;1"}</b></td><td style="text-align:right"><b>{no["righe"][i]["su100"] or "&lt;1"}</b></td>' if due
-             else f'<td style="text-align:right"><b>{"meno di 1 volta" if x["su100"] == 0 else str(x["su100"]) + (" volta" if x["su100"] == 1 else " volte")}</b></td>')
-        trs += f'<tr><td>{virgola(x["r"])}%</td>{v}</tr>'
-    nota = []
-    if si:
-        mx = max(x["su100"] for x in si["righe"])
-        nota.append(f"Con l'esclusione automatica vince l'offerta più alta sotto la soglia: oltre un certo punto ribassare di più non aiuta, fa escludere. "
-                    f"Quando arrivano 5 offerte o più, nelle 264 gare vere che abbiamo controllato la soglia stava di solito a pochi centesimi o pochi decimi di punto "
-                    f"dal vincitore, quindi la gara diventa quasi un sorteggio" + (f": qui al massimo vinci circa {mx} volte su 100." if mx <= 15 else "."))
-    if base.get("meno5") is not None:
-        nota.append(f"Nelle gare gemelle {base['meno5']} volte su 100 sono arrivate meno di 5 offerte (sotto 5 offerte l'esclusione automatica non si applica).")
-    if due:
-        nota.append("I documenti letti non dicono se si applica l'esclusione automatica: guarda la colonna giusta quando lo verifichi nel disciplinare.")
-    return f"""<h2>A questo ribasso vinci X volte su 100</h2>
-<table class="u"><tr><th>Se offri</th>{col}</tr>{trs}</table>
-<p class="uff" style="margin-top:6px">{" ".join(nota)}</p>
-<p class="f" style="text-align:left;margin-top:6px">Su 100 gare come questa (gare gemelle aggiudicate prima), quante volte quel ribasso avrebbe vinto. Calcolo verificato sullo storico: sulle gare mai usate per costruirlo le probabilità sbagliano di 1-3 punti. Non tiene conto dei tuoi costi: quanto puoi ribassare lo decidi tu.</p>"""
+    valore = (it or {}).get("valore") or 0
+    mo = ((ac or {}).get("manodopera") or {}).get("importo") or 0
+    si = ((ac or {}).get("sicurezza") or {}).get("importo") or 0
+    fuori = [x for x, v in (("manodopera", mo), ("sicurezza", si)) if v]
+    nota_val = ("" if not valore else
+                f"Valore del contratto: importo a base di gara {euro(valore)}"
+                + (f", con {' e '.join(fuori)} fuori dal ribasso" if fuori else "; manodopera e sicurezza non trovate nei documenti, il calcolo le considera ribassate")
+                + ".")
+    ea = cv.get("ea")
+    fr_si, fr_no = _frase_curva(cv.get("si")), _frase_curva(cv.get("no"))
+    fatti = fr_si if ea == "si" else fr_no if ea == "no" else ""
+    dati = json.dumps({"d": cv["d"], "C": C, "ea": ea, "val": valore, "mo": mo, "si": si, "fsi": fr_si, "fno": fr_no,
+                       "rsi": (cv.get("si") or {}).get("migliore"), "rno": (cv.get("no") or {}).get("r50")}, separators=(",", ":"))
+    scelta = ("" if ea in ("si", "no") else
+              '<p class="uff" style="margin-top:8px">I documenti letti non dicono se si applica l\'esclusione automatica delle offerte anomale. '
+              'Controlla nel disciplinare e scegli: <button type="button" class="gpb" data-e="si">Sì, c\'è</button> '
+              '<button type="button" class="gpb" data-e="no">No</button></p>')
+    return f"""<div id="gpcurva" style="margin-top:10px;padding:14px;border:1px solid #e5e5ea;border-radius:14px">
+<p class="uff" id="gpfatti" style="margin-top:0">{html.escape(fatti)}</p>{scelta}
+<p class="uff" style="margin-top:10px"><b>Fino a che ribasso puoi arrivare?</b> Lo decidi tu, in base ai tuoi costi e al margine che vuoi.<br>
+<input id="gplim" type="number" inputmode="decimal" step="0.01" min="0" max="60" placeholder="es. 25" style="font-size:17px;padding:8px 10px;width:120px;border:1px solid #c7c7cc;border-radius:10px;margin-top:6px"> %</p>
+<div id="gpcons" style="display:none;margin-top:10px;background:#eef5ff;border-radius:12px;padding:12px">
+<div style="font-size:13px;color:#555">Ribasso consigliato</div><div class="imp" id="gpcr" style="margin:2px 0"></div><div class="uff" id="gpct"></div></div>
+<p class="uff" style="margin-top:14px"><b>Prova un ribasso:</b> <span id="gprv" style="font-weight:700"></span></p>
+<input id="gpsl" type="range" step="0.01" style="width:100%">
+<svg id="gpsvg" viewBox="0 0 320 120" style="width:100%;height:auto;display:block;margin-top:4px"></svg>
+<p class="uff" id="gpout" style="margin-top:6px"></p>
+<p class="f" style="text-align:left;margin-top:8px">“Vinci X volte su 100”: su 100 gare come questa (gare gemelle già aggiudicate), quante volte quel ribasso avrebbe vinto. Calcolo verificato sullo storico: sulle gare mai usate per costruirlo sbaglia di 1-3 punti. {html.escape(nota_val)} Indicazione basata sullo storico, non garanzia di vittoria.</p>
+<noscript><p class="uff">Per usare il calcolo serve JavaScript attivo.</p></noscript>
+<script>(function(){{var D={dati};var C=D.C,E=D.ea;
+function ip(x,xs,ys){{if(x<=xs[0])return ys[0];if(x>=xs[xs.length-1])return(xs[xs.length-1]==1&&ys[ys.length-1]>0.9)?1:ys[ys.length-1];for(var i=1;i<xs.length;i++)if(x<=xs[i]){{var t=(x-xs[i-1])/(xs[i]-xs[i-1]);return ys[i-1]+t*(ys[i]-ys[i-1]);}}return ys[ys.length-1];}}
+function cdf(d,r){{var t=0,s=0;d.forEach(function(x){{t+=x[1];if(x[0]<r)s+=x[1];else if(x[0]==r)s+=x[1]/2;}});return t?s/t:0;}}
+function P(r,ex){{var d=D.d;if(!ex)return ip(cdf(d,r),C.nodi,C.pit_tutte);var no=d.filter(function(x){{return x[2];}}),d4=no.filter(function(x){{return x[2]<5;}}),d5=no.filter(function(x){{return x[2]>=5;}});
+var tn=0;no.forEach(function(x){{tn+=x[1];}});tn=tn||1;var t4=0;d4.forEach(function(x){{t4+=x[1];}});var p4=t4/tn;
+var a=d4.length?ip(cdf(d4.length>=5?d4:d,r),C.nodi,C.pit_meno5):0,b=0;
+if(d5.length){{var t5=0;d5.forEach(function(x){{t5+=x[1];}});d5.forEach(function(x){{if(r>x[0]){{var g=C.gap[x[2]<15?"1":x[2]<50?"2":"3"],c=0;g.forEach(function(v){{if(v>r-x[0])c++;}});b+=x[1]/t5*c/g.length;}}}});b=ip(b,C.iso_x,C.iso_y);}}
+return p4*a+(1-p4)*b;}}
+var xs=D.d.map(function(x){{return x[0];}}),lo=Math.max(0,Math.floor(Math.min.apply(null,xs)-3)),hi=Math.min(60,Math.ceil(Math.max.apply(null,xs)+3));
+function v(n){{return String(n).replace(".",",");}}function eur(x){{return x.toLocaleString("it-IT",{{style:"currency",currency:"EUR",maximumFractionDigits:0}});}}
+function val(r){{if(!D.val)return"";var f=D.mo+D.si,s=Math.max(0,D.val-f);return eur(s*(1-r/100)+f);}}
+function su(p){{var n=Math.round(100*p);return n<1?"meno di 1 volta su 100":n==1?"1 volta su 100":n+" volte su 100";}}
+var sl=document.getElementById("gpsl"),lim=document.getElementById("gplim");sl.min=lo;sl.max=hi;function parti(){{var r=E=="si"?D.rsi:E=="no"?D.rno:null;sl.value=(r!=null?r:(lo+hi)/2).toFixed(2);}}parti();
+function ex(){{return E=="si";}}
+function grid(top){{var g=[];for(var r=lo;r<=top+1e-9;r+=0.05)g.push(Math.round(r*100)/100);return g;}}
+function disegna(r){{var s=document.getElementById("gpsvg"),g=grid(hi),pts=[],m=0;var ps=g.map(function(x){{var p=P(x,ex());if(p>m)m=p;return p;}});m=Math.max(m,0.05);
+g.forEach(function(x,i){{pts.push((10+300*(x-lo)/(hi-lo)).toFixed(1)+","+(105-95*ps[i]/m).toFixed(1));}});
+var X=10+300*(r-lo)/(hi-lo),L=parseFloat(String(lim.value).replace(",","."));
+s.innerHTML='<line x1="10" y1="105" x2="310" y2="105" stroke="#c7c7cc"/>'+(L>=lo&&L<=hi?'<line x1="'+(10+300*(L-lo)/(hi-lo))+'" y1="5" x2="'+(10+300*(L-lo)/(hi-lo))+'" y2="105" stroke="#c2410c" stroke-dasharray="3 3"/>':'')+'<polyline fill="none" stroke="#007aff" stroke-width="2" points="'+pts.join(" ")+'"/><line x1="'+X+'" y1="5" x2="'+X+'" y2="105" stroke="#1d1d1f"/>'+
+'<text x="10" y="118" font-size="9" fill="#86868b">'+v(lo)+'%</text><text x="310" y="118" font-size="9" fill="#86868b" text-anchor="end">'+v(hi)+'%</text><text x="12" y="12" font-size="9" fill="#86868b">massimo '+Math.round(100*m)+' su 100</text>';}}
+var cambio=false;function agg(){{var r=parseFloat(sl.value);document.getElementById("gprv").textContent=v(r.toFixed(2))+"%";
+document.getElementById("gpout").innerHTML=E?("Offrendo <b>"+v(r.toFixed(2))+"%</b> avresti vinto <b>"+su(P(r,ex()))+"</b>"+(D.val?" · il contratto varrebbe <b>"+val(r)+"</b>":"")+"."):"Scegli prima se c'è l'esclusione automatica.";
+disegna(r);var L=parseFloat(String(lim.value).replace(",",".")),box=document.getElementById("gpcons");
+if(!E||isNaN(L)||L<=0){{box.style.display="none";cambio=false;return;}}var g=grid(Math.min(L,hi)),best=0;var ps=g.map(function(x){{var p=P(x,ex());if(p>best)best=p;return p;}});
+var k=0;if(!ex())k=g.length-1;else for(var i=0;i<g.length;i++)if(ps[i]>=0.95*best){{k=i;break;}}box.style.display="block";if(cambio){{sl.value=g[k];cambio=false;agg();return;}}
+document.getElementById("gpcr").textContent=v(g[k].toFixed(2))+"%";
+document.getElementById("gpct").innerHTML=!ex()?("Senza esclusione automatica più ribassi e più vinci, quindi conviene arrivare fin dove puoi: avresti vinto <b>"+su(ps[k])+"</b>"+(D.val?" · contratto <b>"+val(g[k])+"</b>":"")+". Ogni punto in meno ti fa vincere meno spesso ma ti lascia più margine: guarda la curva qui sotto."):"Entro il tuo limite del "+v(L)+"%, è il ribasso più basso con cui avresti vinto più spesso: <b>"+su(ps[k])+"</b>"+(D.val?" · contratto <b>"+val(g[k])+"</b>":"")+"."+(g[k]<L-0.5&&ex()?" Fino al tuo limite, ribassare di più non aumenta le vittorie.":"")+extra(best);}}
+function extra(best){{if(!ex())return"";var g=grid(hi),gb=0;var ps=g.map(function(x){{var p=P(x,true);if(p>gb)gb=p;return p;}});
+if(gb<0.12)return" Anche col ribasso migliore la gara resta quasi un sorteggio.";
+if(best<0.85*gb){{for(var i=0;i<g.length;i++)if(ps[i]>=0.95*gb)return" Il tuo limite ti tiene sotto la fascia buona: arrivando a "+v(g[i].toFixed(2))+"% avresti vinto "+su(ps[i])+(D.val?" (contratto "+val(g[i])+")":"")+". Se i tuoi costi lo permettono, valuta tu.";}}
+return"";}}
+document.querySelectorAll("#gpcurva .gpb").forEach(function(b){{b.onclick=function(){{E=b.getAttribute("data-e");document.getElementById("gpfatti").textContent=E=="si"?D.fsi:D.fno;document.querySelectorAll("#gpcurva .gpb").forEach(function(c){{c.style.fontWeight=c==b?"700":"400";}});parti();cambio=true;agg();}};}});
+sl.oninput=agg;lim.oninput=function(){{cambio=true;agg();}};agg();}})();</script></div>"""
 
 
 def pag_resta(st, ac):
@@ -1108,11 +1173,25 @@ def blocco_storico(st):
     off = f" · in media {round(st['off'])} offerte" if st.get("off") else ""
     return f"""<div style="margin-top:14px;background:#f5f5f7;border-radius:14px;padding:12px 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:12px;color:{INK2}">{"Ribasso previsto per vincere" if st.get("lo80") is not None else "Ribasso che vince in gare gemelle" if st.get("gemelle") else "Ribasso che vince in gare simili"}</td>
+<td style="font-size:12px;color:{INK2}">{"Ribasso tipico dei vincitori" if st.get("lo80") is not None else "Ribasso tipico dei vincitori in gare gemelle" if st.get("gemelle") else "Ribasso tipico dei vincitori in gare simili"}</td>
 <td align="right" style="font-size:15px;font-weight:700;color:{INK}">{virgola(st['med'])}%</td></tr></table>
 <div style="position:relative;height:8px;background:#e3e3e8;border-radius:99px;margin:8px 0 6px">
 <div style="margin-left:{w1}%;width:{max(3, w2 - w1)}%;height:8px;background:{BLU};border-radius:99px"></div></div>
-<div style="font-size:11px;color:{INK3}">{("8 volte su 10 tra " + virgola(st['lo80']) + "% e " + virgola(st['hi80']) + "% · ") if st.get("lo80") is not None else ""}{riga_gemelle(st) if st.get("gemelle") else html.escape(st.get('descr', '')) + ', ' + anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div>{('<div style="font-size:11px;color:' + INK3 + ';margin-top:4px">' + html.escape(testo_soglia(st.get("soglia"))) + '</div>') if testo_soglia(st.get("soglia")) else ""}</div>"""
+<div style="font-size:11px;color:{INK3}">{("8 volte su 10 tra " + virgola(st['lo80']) + "% e " + virgola(st['hi80']) + "% · ") if st.get("lo80") is not None else ""}{riga_gemelle(st) if st.get("gemelle") else html.escape(st.get('descr', '')) + ', ' + anni_txt()} · metà vinte tra {virgola(st['p25'])}% e {virgola(st['p75'])}%{off}</div>{('<div style="font-size:11px;color:' + INK3 + ';margin-top:4px">' + html.escape(testo_soglia(st.get("soglia"))) + '</div>') if testo_soglia(st.get("soglia")) else ""}{riga_curva_email(st)}</div>"""
+
+
+def riga_curva_email(st):
+    cv = (st or {}).get("curva") or {}
+    if not cv.get("d"):
+        return ""
+    ea = cv.get("ea")
+    t = _frase_curva(cv.get("si") if ea != "no" else cv.get("no"))
+    if ea not in ("si", "no") and t:
+        t = t.replace("Con l'esclusione automatica,", "Se c'è l'esclusione automatica,", 1)
+    if not t:
+        return ""
+    return (f'<div style="font-size:12px;color:{INK};margin-top:8px">{html.escape(t)} '
+            f'<b>Nella scheda calcoli il tuo ribasso consigliato in base al tuo limite.</b></div>')
 
 
 def riga_gemelle(st):
@@ -1127,7 +1206,7 @@ def riga_gemelle(st):
 def barra_ribasso(r):
     w = max(8, min(100, round(r / 30 * 100)))
     return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px"><tr>
-<td style="font-size:12px;color:{INK2};padding-bottom:6px">Ribasso che vince di solito</td>
+<td style="font-size:12px;color:{INK2};padding-bottom:6px">Ribasso di chi ha vinto, di solito</td>
 <td align="right" style="font-size:13px;font-weight:700;color:{INK};padding-bottom:6px">{str(r).replace('.', ',')}%</td></tr>
 <tr><td colspan="2"><div style="height:8px;background:#ececf0;border-radius:99px"><div style="height:8px;width:{w}%;background:{BLU};border-radius:99px"></div></div></td></tr></table>"""
 
@@ -2151,29 +2230,31 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
                          "Affidabilità <b>bassa</b>: il criterio di aggiudicazione non risulta dai documenti, il confronto mescola gare al prezzo più basso e a offerta più vantaggiosa.")}[gm["affidabilita"]]
         scen = ""
         if gm.get("scenari"):
-            scen = ('<table class="u" style="margin-top:10px"><tr><th>Se offrono</th><th style="text-align:right">Ribasso che vince di solito</th></tr>'
+            scen = ('<table class="u" style="margin-top:10px"><tr><th>Se offrono</th><th style="text-align:right">Ribasso di chi ha vinto, di solito</th></tr>'
                     + "".join(f'<tr><td>{e(x["quando"])}</td><td style="text-align:right"><b>{virgola(x["med"])}%</b></td></tr>' for x in gm["scenari"]) + '</table>'
                     '<p class="uff" style="margin-top:6px">Nelle procedure negoziate il ribasso cresce con il numero di imprese che offrono: chi è invitato insieme a pochi altri vince di solito con ribassi molto più bassi.</p>')
         oepv = ('<p class="uff" style="margin-top:8px"><b>Attenzione:</b> qui vince l’offerta più vantaggiosa: il prezzo vale pochi punti e conta soprattutto l’offerta tecnica. '
                 'Il ribasso delle gare gemelle è un riferimento, non il modo per vincere.</p>') if gm.get("crit") == "oepv" else ""
-        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
-<div class="imp">{virgola(st['med'])}%</div>{('<p class="uff"><b>Ribasso previsto per vincere.</b> 8 volte su 10 il ribasso vincente sta tra <b>' + virgola(st['lo80']) + '%</b> e <b>' + virgola(st['hi80']) + '%</b> (intervallo verificato sulle gare del 2025 mai usate per costruire il calcolo).</p>') if st.get('lo80') is not None else ''}<p class="uff">Nelle {e(st.get('descr', ''))}: metà vinte tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
+        curva_html = pag_curva(st, it, ac)
+        tipico = (f'<h2>Ribasso tipico dei vincitori: {virgola(st["med"])}%</h2>' if curva_html else
+                  f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso tipico dei vincitori.</b></p>')
+        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">{"Ribasso consigliato" if curva_html else "Ribasso tipico dei vincitori"}</h2>
+{curva_html}{tipico}{('<p class="uff">8 volte su 10 chi ha vinto gare simili ha offerto tra <b>' + virgola(st['lo80']) + '%</b> e <b>' + virgola(st['hi80']) + '%</b> (intervallo verificato sulle gare del 2025 mai usate per costruire il calcolo).</p>') if st.get('lo80') is not None else ''}<p class="uff">Nelle {e(st.get('descr', ''))}: metà vinte tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
 <p class="uff" style="margin-top:6px">{aff}</p>{scen}{oepv}
-{pag_curva(st)}
 {blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}
-{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), gare di lavori aggiudicate 2023-2025. Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
+{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), gare di lavori aggiudicate 2023-2025. Indicazione basata sullo storico, non garanzia di vittoria: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
     elif st:
         dove = {"ente": e(a.get("ente") or "questo ente"), "italia": "in Italia"}.get(st["livello"], e(st["dove"] or ""))
         righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(frase(x.get("g") or ""))}</td><td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td>'
                         f'<td style="text-align:right"><b>{virgola(x["r"])}%</b></td><td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>'
                         for x in (st.get("ultime") or (st.get("ente_poche") or {}).get("ultime") or []))
         tab = (f'<h2>Le ultime gare {st["cat"]} di {e(a.get("ente") or "questo ente")}</h2><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Oggetto</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
-        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
+        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso tipico dei vincitori</h2>
 <div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso mediano di {e(st.get('descr', ''))} ({anni_txt()}). Metà delle gare tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b> · {st['n']} gare{(' · in media ' + str(round(st['off'])) + ' offerte') if st.get('off') else ''}.</p>
 {blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}
-{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
+{tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). Indicazione basata sullo storico, non garanzia di vittoria: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""
     if not st and (co or ac or (rq or {}).get("esclusione")):
         blocco_st = (f'<div class="card"><h2 style="margin-top:0;color:#007aff">Concorrenza e ribasso</h2>{blocco_concorrenza(co, rq)}'
                      + (pag_resta(None, ac) if ac else "") + '</div>')

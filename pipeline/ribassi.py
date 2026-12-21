@@ -365,3 +365,39 @@ def curva_vittoria(st, esclusione):
     tn = sum(w for _, w, _ in noti)
     pochi = round(100 * sum(w for _, w, n in noti if n < 5) / tn) if tn else None
     return {"righe": out, "meno5": pochi, "esclusione": esclusione}
+
+
+def riassunto_curva(distrib, esclusione):
+    """Fatti per la scheda prima che l'impresa metta il suo limite.
+    Senza esclusione: ribasso con cui si vince 1 volta su 2 e 3 su 4. Con esclusione: fascia dove si vince più spesso."""
+    if not distrib or not _curva_dati():
+        return None
+    xs = [x for x, _, _ in distrib]
+    lo, hi = max(0.0, math.floor(min(xs) - 3)), min(60.0, math.ceil(max(xs) + 3))     # stessa griglia della pagina
+    griglia = [round(lo + i * 0.05, 2) for i in range(int((hi - lo) / 0.05) + 1)]
+    P = [prob_vittoria(distrib, r, esclusione) for r in griglia]
+    if not esclusione:
+        def primo(q):
+            for r, p in zip(griglia, P):
+                if p >= q:
+                    return r
+            return None
+        return {"tipo": "senza", "r50": primo(0.5), "r75": primo(0.75), "r25": primo(0.25)}
+    pm = max(P)
+    if pm < 0.005:
+        return {"tipo": "con", "pmax": 0}
+    # il ribasso più basso che arriva al 95% del massimo (stessa regola del calcolo nella pagina): ribassare di più non
+    # aumenta le vittorie in modo apprezzabile; la fascia continua finché si resta sopra quel livello
+    a = next(k for k, p in enumerate(P) if p >= 0.95 * pm)
+    b = a
+    while b < len(P) - 1 and P[b + 1] >= 0.95 * pm:
+        b += 1
+    return {"tipo": "con", "pmax": round(100 * P[a]), "da": griglia[a], "a": griglia[b], "migliore": griglia[a]}
+
+
+def dati_curva_js():
+    """Tabelle per il calcolo nella pagina (stesso calcolo di prob_vittoria)."""
+    C = _curva_dati()
+    if not C:
+        return None
+    return {k: C[k] for k in ("nodi", "pit_tutte", "pit_meno5", "gap", "iso_x", "iso_y")}

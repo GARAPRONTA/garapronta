@@ -31,10 +31,16 @@ la gara è quasi un sorteggio.
   troppo ottimista (previsto 25-40, vero ~10); dopo la taratura isotonica, in validazione incrociata a metà:
   previsto 1/4/6,5/9 → vero 2/4/7/8 (prima metà) e 0,6/3,3/6,8/10,5 → 0,4/2,4/7,7/7 (seconda). Massimo realistico ~9 su 100.
 
-## 4. Nella scheda
-`pipeline/ribassi.prob_vittoria` / `curva_vittoria`, dati in `indici/curva_vittoria.json` (`costruisci.py`).
-Tabella "A questo ribasso vinci X volte su 100" nella sezione "Quanto si ribassa per vincere", per i ribassi 10°/25°/50°/
-75°/90° percentile delle gemelle e il ribasso previsto. Se i documenti non dicono se c'è l'esclusione automatica si
-mostrano due colonne (con / senza).
+## 4. Nella scheda: "Ribasso consigliato" (21/12/2026)
+- Il ribasso consigliato lo calcola la pagina solo quando l'impresa scrive **fino a che ribasso può arrivare** (dato suo:
+  noi non ipotizziamo costi né spese generali). Con esclusione automatica: il ribasso più basso, entro quel limite, che
+  arriva al 95% della probabilità massima; se il limite la tiene lontana dalla fascia buona lo dice. Senza esclusione più
+  ribassi più vinci: consigliato = il suo limite, con la curva per vedere quanto perde scendendo.
+- Cursore "Prova un ribasso": vinci X volte su 100 e valore del contratto (parte soggetta a ribasso scontata + manodopera
+  e sicurezza se trovate nei documenti). Il calcolo nella pagina è lo stesso di `ribassi.prob_vittoria` (provato: stessi numeri).
+- Prima del limite, una frase di fatti (`riassunto_curva`): senza esclusione "1 volta su 2 con A%, 3 su 4 con B%"; con
+  esclusione "si vince più spesso intorno a / tra ... circa N volte su 100" e, sotto 12 su 100, "quasi un sorteggio".
+  La stessa frase va nell'email. Se i documenti non dicono se c'è l'esclusione: pulsanti Sì / No nella pagina.
+- Diciture: mai "il ribasso che vince"; il ribasso previsto dal modello si chiama "Ribasso tipico dei vincitori".
 
 Ordine per rifare: `pit.py 1500` → `backtest.py` → `costruisci.py`.

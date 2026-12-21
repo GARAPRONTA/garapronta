@@ -9,7 +9,7 @@ SEZIONI = {   # nome breve -> titolo della sezione nella scheda
     "partecipa": "Puoi partecipare?",
     "date": "Date e tempi",
     "cantiere": "Il cantiere",
-    "ribassi": "Quanto si ribassa per vincere",
+    "ribassi": "Ribasso tipico dei vincitori",
     "concorrenti": "Contro chi giochi",
     "ribasso_limite": "Prima di decidere il ribasso",
     "conti": "Computo e progetto: i conti tornano?",
