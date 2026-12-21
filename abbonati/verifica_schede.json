@@ -1,134 +1,101 @@
 {
- "gare": 37,
- "complete": 36,
+ "gare": 44,
+ "complete": 12,
  "dettaglio": {
   "BA32C117F7": {
    "ente": "Roma Capitale",
    "manca": [
     "partecipa",
-    "ribassi"
+    "ribassi",
+    "ribasso_limite"
    ],
    "computo": true
   },
   "BC9F6F206E": {
    "ente": "Roma Capitale",
-   "manca": [],
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
   "BC9F6F3141": {
    "ente": "Roma Capitale",
-   "manca": [],
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
   "BC9F6F4214": {
    "ente": "Roma Capitale",
-   "manca": [],
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
   "BC9F6F52E7": {
    "ente": "Roma Capitale",
-   "manca": [],
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
   "BC9F6F63BA": {
    "ente": "Roma Capitale",
-   "manca": [],
-   "computo": false
-  },
-  "BD80210944": {
-   "ente": "Azienda Sanitaria Locale Viterbo",
-   "manca": [],
-   "computo": true
-  },
-  "BD98FF7547": {
-   "ente": "Societa' Abruzzese per Servizio Idrico Integrato Spa - In Breve S.a.s.i. - S.p.a.",
-   "manca": [],
-   "computo": false
-  },
-  "BD99015E06": {
-   "ente": "Societa' Abruzzese per Servizio Idrico Integrato Spa - In Breve S.a.s.i. - S.p.a.",
-   "manca": [],
-   "computo": true
-  },
-  "BD9C91BCAD": {
-   "ente": "Comune di Itri",
-   "manca": [],
-   "computo": true
-  },
-  "BDA4233AB0": {
-   "ente": "Comune di Tornareccio",
-   "manca": [],
-   "computo": true
-  },
-  "BDAF757614": {
-   "ente": "Societa' Abruzzese per Servizio Idrico Integrato Spa - In Breve S.a.s.i. - S.p.a.",
-   "manca": [],
-   "computo": false
-  },
-  "BDBD9DE5C4": {
-   "ente": "Comune Dell'aquila",
-   "manca": [],
-   "computo": true
-  },
-  "BDD1E45A50": {
-   "ente": "Comune di Celano",
-   "manca": [],
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
   "BDD1D9E083": {
    "ente": "Consip S.p.a.",
-   "manca": [],
+   "manca": [
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
    "computo": false
   },
   "BDD1D9F156": {
    "ente": "Consip S.p.a.",
-   "manca": [],
+   "manca": [
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
    "computo": false
-  },
-  "BDD8E030BE": {
-   "ente": "Roma Capitale",
-   "manca": [],
-   "computo": true
   },
   "BDD1D99C5F": {
    "ente": "Consip S.p.a.",
-   "manca": [],
+   "manca": [
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
    "computo": false
   },
   "BDD1D9AD32": {
    "ente": "Consip S.p.a.",
-   "manca": [],
+   "manca": [
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
    "computo": false
-  },
-  "BDD6647689": {
-   "ente": "Comune di Pontecorvo",
-   "manca": [],
-   "computo": true
   },
   "BDDD562671": {
    "ente": "Amministrazione Provinciale di Viterbo",
-   "manca": [],
-   "computo": false
-  },
-  "BDDB5B0E8C": {
-   "ente": "Consorzio di Bonifica Etruria Meridionale e Sabina",
-   "manca": [],
-   "computo": false
-  },
-  "BDDE076AC7": {
-   "ente": "Comune di Pastena",
-   "manca": [],
-   "computo": true
-  },
-  "BDE4A6239E": {
-   "ente": "Comune di Settefrati",
    "manca": [],
    "computo": true
   },
   "BDDC99489B": {
    "ente": "Ministero Infrastrutture e Trasporti-alle Oopp Lazio Abruzzo Sardegna Sede di Roma",
-   "manca": [],
-   "computo": false
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
+   "computo": true
   },
   "BDEB9D9F6E": {
    "ente": "Provincia di Teramo",
@@ -137,7 +104,9 @@
   },
   "BDE9F6AF20": {
    "ente": "Azienda Sanitaria Locale N. 2 Lanciano - Vasto - Chieti",
-   "manca": [],
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
   "BDF5AB80BC": {
@@ -150,45 +119,208 @@
    "manca": [],
    "computo": true
   },
-  "BDF93DFA9B": {
+  "BE0A810639": {
+   "ente": "Comune di Pescara",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": true
+  },
+  "BE1073389A": {
+   "ente": "Comune di Trasacco",
+   "manca": [],
+   "computo": true
+  },
+  "BE0EE99B53": {
+   "ente": "Comune di Trasacco",
+   "manca": [],
+   "computo": true
+  },
+  "BE176A939C": {
+   "ente": "Consorzio di Bonifica Lazio Sud Ovest",
+   "manca": [],
+   "computo": true
+  },
+  "BE22974F05": {
+   "ente": "Comune di Pescara",
+   "manca": [],
+   "computo": true
+  },
+  "BE1B36B72C": {
+   "ente": "Istituto Nazionale di Astrofisica",
+   "manca": [],
+   "computo": true
+  },
+  "BE2A3050E6": {
+   "ente": "Comune di Tarquinia",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
+   "computo": true
+  },
+  "BE3AA993DA": {
+   "ente": "Azienda Territoriale per L'edilizia Residenziale Pubblica (ater) della Provincia di Frosinone",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": true
+  },
+  "BE3AA9A4AD": {
+   "ente": "Azienda Territoriale per L'edilizia Residenziale Pubblica (ater) della Provincia di Frosinone",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": true
+  },
+  "BE3AA9B580": {
+   "ente": "Azienda Territoriale per L'edilizia Residenziale Pubblica (ater) della Provincia di Frosinone",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": true
+  },
+  "BE411BBF75": {
+   "ente": "Cuc-ix Comunita' Montana del Lazio",
+   "manca": [
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
+   "computo": false
+  },
+  "BE3B78D44D": {
    "ente": "Provincia di Teramo",
    "manca": [],
    "computo": true
   },
-  "BDFA9C5CD2": {
-   "ente": "Provincia di Latina",
-   "manca": [],
+  "BE3BBC1C3C": {
+   "ente": "Acea Ato 2 S.p.a.",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
+   "computo": false
+  },
+  "BE3BBC2D0F": {
+   "ente": "Acea Ato 2 S.p.a.",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
+   "computo": false
+  },
+  "BE3BBC3DE2": {
+   "ente": "Acea Ato 2 S.p.a.",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
+   "computo": false
+  },
+  "BE3BBC4EB5": {
+   "ente": "Acea Ato 2 S.p.a.",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
+   "computo": false
+  },
+  "BE48C59F4E": {
+   "ente": "Risorse per Roma S.p.a.",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "ribasso_limite",
+    "in_breve"
+   ],
    "computo": true
   },
-  "BDF7772571": {
-   "ente": "Provincia di Latina",
-   "manca": [],
+  "BE4E6C6E77": {
+   "ente": "Rai Radiotelevisione Italiana S.p.a.",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
    "computo": true
   },
-  "BDFAAA7754": {
-   "ente": "Comune di Mentana",
-   "manca": [],
+  "BE4E6C5DA4": {
+   "ente": "Rai Radiotelevisione Italiana S.p.a.",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
+   "computo": true
+  },
+  "BE4E6C3BFE": {
+   "ente": "Rai Radiotelevisione Italiana S.p.a.",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
+   "computo": true
+  },
+  "BE4E6C4CD1": {
+   "ente": "Rai Radiotelevisione Italiana S.p.a.",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
+   "computo": true
+  },
+  "BE4E6C7F4A": {
+   "ente": "Rai Radiotelevisione Italiana S.p.a.",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
+   "computo": true
+  },
+  "BE4A853596": {
+   "ente": "Anas - Societa' per Azioni",
+   "manca": [
+    "ribasso_limite"
+   ],
    "computo": false
   },
-  "BDFCAFB4E7": {
-   "ente": "Cuc-ix Comunita' Montana del Lazio",
-   "manca": [],
-   "computo": false
-  },
-  "BE03460E51": {
-   "ente": "Amministrazione Provinciale di Viterbo",
-   "manca": [],
-   "computo": false
-  },
-  "BE0A810639": {
+  "BE51C27B2F": {
    "ente": "Comune di Pescara",
    "manca": [],
-   "computo": false
+   "computo": true
   },
-  "BE098C791C": {
-   "ente": "Comune di Frosinone",
+  "BE4FD6AD7A": {
+   "ente": "Anas - Societa' per Azioni",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": true
+  },
+  "BE4FD6DFF3": {
+   "ente": "Anas - Societa' per Azioni",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": true
+  },
+  "BE59600877": {
+   "ente": "Agenzia Nazionale per L'attrazione Degli Investimenti e lo Sviluppo D'impresa S.p.a.",
    "manca": [],
    "computo": true
+  },
+  "BE5EDD1062": {
+   "ente": "Comune di Ferentino",
+   "manca": [
+    "ribasso_limite"
+   ],
+   "computo": false
   }
  }
 }
