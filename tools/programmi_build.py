@@ -4,10 +4,16 @@ con l'anno in cui conta di avviarli. Fonte: consultazione pubblica del MIT, Serv
 GaraPronta, una richiesta ogni 0,4 s, solo dati pubblici. Si scarica ogni programma una volta sola (cache per id).
 
 Scrive indici/programmi/<regione>.json.gz: per ogni ente l'ultimo programma 2026/2028 o successivo e i suoi interventi."""
-import gzip, json, os, re, sys, time, urllib.request
+import gzip, json, os, re, ssl, sys, time, urllib.request
 from datetime import date
 
-UA = {"User-Agent": "GaraPronta/1.0 (garapronta@gmail.com) consultazione programmi triennali", "Content-Type": "application/json"}
+try:   # il sito del MIT manda una catena Sectigo che alcuni sistemi non hanno: si usano i certificati di certifi
+    import certifi
+    CTX = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    CTX = ssl.create_default_context()
+
+UA = {"User-Agent": "GaraPronta/1.0 (garapronta@gmail.com) consultazione programmi triennali"}
 B = "https://www.serviziocontrattipubblici.it/WSConsultProg/rest/Programmi"
 REG = {"001": "Piemonte", "002": "Valle d'Aosta", "003": "Lombardia", "004": "Trentino-Alto Adige", "005": "Veneto",
        "006": "Friuli-Venezia Giulia", "007": "Liguria", "008": "Emilia-Romagna", "009": "Toscana", "010": "Umbria",
@@ -28,7 +34,8 @@ def req(url, body=None):
     for prova in range(4):
         try:
             r = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(body).encode() if body is not None else None,
-                                                              headers=UA, method="POST" if body is not None else "GET"), timeout=60)
+                                                              headers={**UA, "Content-Type": "application/json"} if body is not None else UA,
+                                                              method="POST" if body is not None else "GET"), timeout=60, context=CTX)
             return json.loads(r.read())
         except Exception as e:
             if prova == 3:
