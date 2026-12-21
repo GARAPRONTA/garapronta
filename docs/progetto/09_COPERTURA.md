@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 21/12/2026 11:17 · 29 giorni · 726 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 21/12/2026 17:24 · 29 giorni · 726 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 452 su 726 (62%)**
 - Sulle gare con documenti pubblici (escluse 48 a inviti): **67%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 21/12/2026 11:17 · 29 giorni · 726 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 452 |
-| nessun file trovato | 137 |
+| nessun file trovato | 136 |
 | documenti riservati agli invitati | 48 |
 | bloccata | 46 |
-| sito non raggiungibile ora | 32 |
+| sito non raggiungibile ora | 33 |
 | troppo lenta | 7 |
 | progetto su cloud da scaricare dall'Italia | 2 |
 | link senza file | 1 |
@@ -24,10 +24,10 @@ Ultimo aggiornamento: 21/12/2026 11:17 · 29 giorni · 726 gare di lavori (bandi
 | Motivo | Gare |
 |---|---|
 | da sistemare (lettore o sito) | 78 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 62 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 61 |
 | gara a inviti (documenti solo agli invitati) | 48 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 43 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 32 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 33 |
 | gara già chiusa: l'ente ha tolto i documenti | 11 |
 
 ## Piattaforme con più gare perse
@@ -40,7 +40,7 @@ Ultimo aggiornamento: 21/12/2026 11:17 · 29 giorni · 726 gare di lavori (bandi
 | www.acquistinretepa.it | 1 | 19 | nessun file trovato 14, troppo lenta 4, bloccata 1 |
 | acquisti.stradeanas.it | 15 | 15 | bloccata 12, nessun file trovato 3 |
 | piattaforma.asmecomm.it | 27 | 11 | documenti riservati agli invitati 11 |
-| app.albofornitori.it | 0 | 11 | nessun file trovato 11 |
+| app.albofornitori.it | 0 | 11 | nessun file trovato 10, sito non raggiungibile ora 1 |
 | intercenter.regione.emilia-romagna.it | 27 | 7 | nessun file trovato 6, troppo lenta 1 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 2 | 7 | documenti riservati agli invitati 7 |
 | www.sintel.regione.lombardia.it | 12 | 6 | nessun file trovato 6 |
