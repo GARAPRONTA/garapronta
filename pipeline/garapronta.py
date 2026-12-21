@@ -1213,7 +1213,7 @@ def blocco_storico(st):
     off = f" · in media {round(st['off'])} offerte" if st.get("off") else ""
     return f"""<div style="margin-top:14px;background:#f5f5f7;border-radius:14px;padding:12px 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:12px;color:{INK2}">{"Ribasso nelle 10 gare più simili" if st.get("gemelle") else "Ribasso nelle gare simili"}</td>
+<td style="font-size:12px;color:{INK2}">{("Ribasso nelle " + str(st["gemelle"].get("n", 10)) + " gare più simili") if st.get("gemelle") else "Ribasso nelle gare simili"}</td>
 <td align="right" style="font-size:15px;font-weight:700;color:{INK}">{virgola(st['med'])}%</td></tr></table>
 <div style="position:relative;height:8px;background:#e3e3e8;border-radius:99px;margin:8px 0 6px">
 <div style="margin-left:{w1}%;width:{max(3, w2 - w1)}%;height:8px;background:{BLU};border-radius:99px"></div></div>
@@ -2279,7 +2279,9 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
         oepv = ('<p class="uff" style="margin-top:8px"><b>Attenzione:</b> qui vince l’offerta più vantaggiosa: il prezzo vale pochi punti e conta soprattutto l’offerta tecnica. '
                 'Il ribasso delle gare gemelle è un riferimento, non il modo per vincere.</p>') if gm.get("crit") == "oepv" else ""
         curva_html = pag_curva(st, it, ac)
-        tipico = (f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso centrale delle {gm.get("n", 10)} gare più simili</b>, elencate qui sotto: '
+        tipico = (f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso medio delle {gm.get("n", 7)} gare più simili</b>, elencate qui sotto.</p>'
+                  if gm.get("stat") == "media" else
+                  f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso centrale delle {gm.get("n", 10)} gare più simili</b>, elencate qui sotto: '
                   f'metà sono state aggiudicate con un ribasso più alto, metà più basso.</p>')
         blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>
 {curva_html}{tipico}<p class="uff">Nelle {e(st.get('descr', ''))}: metà aggiudicate tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · dalla più bassa alla più alta: ' + virgola(gm['min']) + '% - ' + virgola(gm['max']) + '%') if gm.get('min') is not None else ''}{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}

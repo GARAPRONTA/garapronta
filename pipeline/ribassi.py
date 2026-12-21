@@ -25,6 +25,11 @@ from datetime import date, datetime
 
 PESI2 = {"min": 8, "km": 1.5, "km0": 20.0, "km_ignoto": 300.0, "ente": 1.0, "cat_altra": 3.0, "tipo": 1.41, "cpv": 0.16,
          "imp": 2.91, "eta": 0.40, "k": 30}     # tarati in tools/test_ribassi/vicine.py (best_vicine.json)
+# Offerta più vantaggiosa: pesi ritarati il 21/12/2026 (tools/test_ribassi/ricerca_v3.py): conta molto lo STESSO ENTE e si usa
+# la MEDIA delle 7 gare più simili. 2o semestre 2025: negoziate 7,38 -> 6,58 punti (differenza certa al 95%), aperte 6,94 -> 6,82.
+# Al prezzo più basso nessuna ritaratura migliora (differenze dentro il caso): restano i pesi e la mediana delle 10.
+PESI_OEPV = {"min": 8, "km": 0.75, "km0": 20.0, "km_ignoto": 300.0, "ente": 4.0, "cat_altra": 3.99, "tipo": 1.06, "cpv": 0.06,
+             "imp": 2.91, "eta": 0.0, "k": 30, "mostra": 7, "stat": "media"}
 PESI = {"prov": 0.70, "reg": 2.02, "ita": 3.36, "macro": 3.0, "cat": 0.46, "tipo": 1.41, "cpv": 0.16, "imp": 2.91, "eta": 0.40, "k": 60}
 NORD = {"PIEMONTE", "VALLE D'AOSTA", "LOMBARDIA", "LIGURIA", "VENETO", "FRIULI VENEZIA GIULIA", "EMILIA ROMAGNA",
         "PROVINCIA AUTONOMA DI TRENTO", "PROVINCIA AUTONOMA DI BOLZANO"}
@@ -40,8 +45,8 @@ def macro(reg):
 # Errore misurato senza guardare il futuro (tools/test_ribassi/backtest_v2.py, 2o semestre 2025, 3.806 gare):
 # scostamento medio e mediano (punti) tra questo valore e il ribasso vero di aggiudicazione.
 ERRORE = {("prezzo", "aperta"): 2.1, ("prezzo", "negoziata"): 6.9, ("prezzo", "altro"): 5.9,
-          ("oepv", "aperta"): 6.9, ("oepv", "negoziata"): 7.4}
-ERRORE_MED = {("prezzo", "aperta"): 0.9, ("prezzo", "negoziata"): 5.0, ("oepv", "aperta"): 4.7, ("oepv", "negoziata"): 4.7}
+          ("oepv", "aperta"): 6.8, ("oepv", "negoziata"): 6.6}
+ERRORE_MED = {("prezzo", "aperta"): 0.9, ("prezzo", "negoziata"): 5.0, ("oepv", "aperta"): 4.6, ("oepv", "negoziata"): 5.2}
 USA_MODELLO = False     # il modello resta nel codice ma non decide più il numero mostrato
 TIPI = [("cimitero", r"cimiter"), ("illuminaz", r"illuminaz|pubblica illuminazione"), ("verde", r"verde|parco|giardin|alberat"),
         ("sport", r"stadio|campo sport|impianto sport|piscina"), ("ponte", r"ponte|viadott|cavalcavia"),
@@ -228,7 +233,7 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
         cpv = (_D.get("cpv") or {}).get(cpv.strip().lower(), "")
     cpv5, cpv3, li = cpv[:5], cpv[:3], math.log10(importo)
     qui = posizione("", comune, prov, reg)
-    P = PESI2
+    P = PESI_OEPV if crit == "oepv" else dict(PESI2, mostra=10, stat="mediana")
     base = [x for x in R if x["proc"] == proc and (not crit or x["crit"] == crit) and x["da"] < oggi]
     pool = [x for x in base if x["cat"] == cat]
     stessa_cat = len(pool) >= P["min"]
@@ -260,24 +265,24 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
         z = [(x["rib"], math.exp(-p)) for p, _, x in larghe if lo <= x["n"] <= hi]
         if len(z) >= 8 and proc == "negoziata":
             scen.append({"quando": txt, "med": _wq(z, .5), "n": len(z)})
-    dieci = sorted(x["rib"] for _, _, x in top[:10])
+    dieci = sorted(x["rib"] for _, _, x in top[:P["mostra"]])
 
     def _pc(v, q):
         k = (len(v) - 1) * q; f = int(k); c = min(f + 1, len(v) - 1)
         return v[f] + (v[c] - v[f]) * (k - f)
-    med, p25, p75 = _pc(dieci, .5), _pc(dieci, .25), _pc(dieci, .75)
-    nn = sorted(x["n"] for _, _, x in top[:10] if x["n"])
+    med, p25, p75 = (sum(dieci) / len(dieci) if P["stat"] == "media" else _pc(dieci, .5)), _pc(dieci, .25), _pc(dieci, .75)
+    nn = sorted(x["n"] for _, _, x in top[:P["mostra"]] if x["n"])
     simili = [{"d": x["da"].strftime("%Y-%m"), "ente": x["ente"], "prov": x["prov"], "g": x["ogg"], "i": round(x["imp"]),
                "r": round(x["rib"], 2), "o": x["n"] or None, "v": x["vinc"], "stesso_ente": bool(cf) and x["cf"] == cf,
                "cat": x["cat"], "km": None if d is None else round(d)}
-              for _, d, x in top[:10]]
-    dist = sorted(d for _, d, _ in top[:10] if d is not None)
+              for _, d, x in top[:P["mostra"]]]
+    dist = sorted(d for _, d, _ in top[:P["mostra"]] if d is not None)
     raggio = round(dist[len(dist) // 2]) if dist else None
     zona = (f"stessa categoria {cat}" if stessa_cat else f"poche gare {cat}: incluse altre categorie") + \
            ("" if raggio is None else ", per metà nello stesso comune o in quelli accanto" if raggio < 8 else f", per metà entro {raggio} km")
     err = ERRORE.get((crit or "", proc))
     affid = ("alta" if err is not None and err <= 2.5 else "media" if err is not None and err <= 5 else "bassa")
-    out = {"med": round(med, 2), "p25": round(p25, 2), "p75": round(p75, 2), "min": round(dieci[0], 2), "max": round(dieci[-1], 2), "n": len(dieci),
+    out = {"med": round(med, 2), "p25": round(p25, 2), "p75": round(p75, 2), "min": round(dieci[0], 2), "max": round(dieci[-1], 2), "n": len(dieci), "stat": P["stat"],
            "errore_mediano": ERRORE_MED.get((crit or "", proc)), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
            "simili": simili, "scenari": scen, "affidabilita": affid, "errore_storico": err, "zona": zona,
            "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio, "med_gemelle": med,
