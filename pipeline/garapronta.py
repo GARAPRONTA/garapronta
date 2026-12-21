@@ -607,8 +607,17 @@ def storico(a, it):
             crtxt = {"prezzo": "al prezzo più basso", "oepv": "con offerta economicamente più vantaggiosa"}.get(cr, "")
             prtxt = {"aperta": "procedure aperte", "negoziata": "procedure negoziate", "ristretta": "procedure ristrette"}.get(pr, "gare")
             descr = f"{stm['n']} {prtxt} {crtxt} più vicine e più simili a questa ({stm['zona']}, stesso tipo di lavoro e importo vicino)".replace("  ", " ")
+            sg = soglia_anomalia(it.get("cig"))
+            ea = (sg or {}).get("esclusione_automatica")
+            try:
+                curva = {"si": _RB.curva_vittoria(stm, True) if ea != "no" else None,
+                         "no": _RB.curva_vittoria(stm, False) if ea != "si" else None}
+            except Exception as ex:
+                print("  curva di vittoria non calcolata:", ex)
+                curva = None
+            stm.pop("_distrib", None)
             return {"med": stm["med"], "p25": stm["p25"], "p75": stm["p75"], "n": stm["n"], "off": stm["offerte_tipiche"],
-                    "lo80": stm.get("lo80"), "hi80": stm.get("hi80"), "soglia": soglia_anomalia(it.get("cig")),
+                    "lo80": stm.get("lo80"), "hi80": stm.get("hi80"), "soglia": sg, "curva": curva,
                     "descr": descr, "cat": pv, "livello": "gemelle", "dove": stm["zona"], "ultime": stm["simili"], "gemelle": stm}
     except Exception as ex:
         print("  gare gemelle non calcolate:", ex)
@@ -1001,6 +1010,40 @@ def _righe_resta(r):
         cop = f", confronto fatto su{'ll' if str(round(r['coperto'])).startswith(('8','11')) else 'l'}{"'" if str(round(r['coperto'])).startswith(('8','11')) else ' '}{virgola(round(r['coperto']))}% dell'importo" if r.get("coperto") else ""
         out.append(f"Prezzi del progetto: {verso} il prezzario in vigore{cop}. Con prezzi sotto prezzario lo stesso ribasso ti lascia meno margine.")
     return out
+
+
+def pag_curva(st):
+    """Tabella 'a questo ribasso vinci X volte su 100' (tools/test_curva). Niente costi: solo probabilità dallo storico."""
+    cv = (st or {}).get("curva") or {}
+    si, no = cv.get("si"), cv.get("no")
+    if not (si or no):
+        return ""
+    base = si or no
+    righe = base["righe"]
+    if not righe:
+        return ""
+    due = bool(si and no)
+    col = ('<th style="text-align:right">Con esclusione automatica</th><th style="text-align:right">Senza esclusione</th>' if due
+           else '<th style="text-align:right">Vinci, su 100 gare</th>')
+    trs = ""
+    for i, x in enumerate(righe):
+        v = (f'<td style="text-align:right"><b>{si["righe"][i]["su100"] or "&lt;1"}</b></td><td style="text-align:right"><b>{no["righe"][i]["su100"] or "&lt;1"}</b></td>' if due
+             else f'<td style="text-align:right"><b>{"meno di 1 volta" if x["su100"] == 0 else str(x["su100"]) + (" volta" if x["su100"] == 1 else " volte")}</b></td>')
+        trs += f'<tr><td>{virgola(x["r"])}%</td>{v}</tr>'
+    nota = []
+    if si:
+        mx = max(x["su100"] for x in si["righe"])
+        nota.append(f"Con l'esclusione automatica vince l'offerta più alta sotto la soglia: oltre un certo punto ribassare di più non aiuta, fa escludere. "
+                    f"Quando arrivano 5 offerte o più, nelle 264 gare vere che abbiamo controllato la soglia stava di solito a pochi centesimi o pochi decimi di punto "
+                    f"dal vincitore, quindi la gara diventa quasi un sorteggio" + (f": qui al massimo vinci circa {mx} volte su 100." if mx <= 15 else "."))
+    if base.get("meno5") is not None:
+        nota.append(f"Nelle gare gemelle {base['meno5']} volte su 100 sono arrivate meno di 5 offerte (sotto 5 offerte l'esclusione automatica non si applica).")
+    if due:
+        nota.append("I documenti letti non dicono se si applica l'esclusione automatica: guarda la colonna giusta quando lo verifichi nel disciplinare.")
+    return f"""<h2>A questo ribasso vinci X volte su 100</h2>
+<table class="u"><tr><th>Se offri</th>{col}</tr>{trs}</table>
+<p class="uff" style="margin-top:6px">{" ".join(nota)}</p>
+<p class="f" style="text-align:left;margin-top:6px">Su 100 gare come questa (gare gemelle aggiudicate prima), quante volte quel ribasso avrebbe vinto. Calcolo verificato sullo storico: sulle gare mai usate per costruirlo le probabilità sbagliano di 1-3 punti. Non tiene conto dei tuoi costi: quanto puoi ribassare lo decidi tu.</p>"""
 
 
 def pag_resta(st, ac):
@@ -2116,6 +2159,7 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
         blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Quanto si ribassa per vincere</h2>
 <div class="imp">{virgola(st['med'])}%</div>{('<p class="uff"><b>Ribasso previsto per vincere.</b> 8 volte su 10 il ribasso vincente sta tra <b>' + virgola(st['lo80']) + '%</b> e <b>' + virgola(st['hi80']) + '%</b> (intervallo verificato sulle gare del 2025 mai usate per costruire il calcolo).</p>') if st.get('lo80') is not None else ''}<p class="uff">Nelle {e(st.get('descr', ''))}: metà vinte tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
 <p class="uff" style="margin-top:6px">{aff}</p>{scen}{oepv}
+{pag_curva(st)}
 {blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}
 {tab}<p class="f" style="text-align:left;margin-top:12px">Dati di mercato dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0), gare di lavori aggiudicate 2023-2025. Non è un consiglio d'offerta: ogni gara ha il suo progetto e i suoi prezzi.</p></div>"""

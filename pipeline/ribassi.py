@@ -246,6 +246,7 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
     cand.sort(key=lambda t: t[0])
     top = cand[:P["k"]]
     cw = [(x["rib"], math.exp(-p)) for p, _, x in top]
+    distrib = [(round(x["rib"], 3), math.exp(-p), x["n"]) for p, _, x in top]
     med, p25, p75 = _wq(cw, .5), _wq(cw, .25), _wq(cw, .75)
     larghe = cand[:200]
     scen = []
@@ -266,7 +267,8 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
     affid = ("alta" if err is not None and err <= 2.5 else "media" if err is not None and err <= 5 else "bassa")
     out = {"med": med, "p25": p25, "p75": p75, "n": len(top), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
            "simili": simili, "scenari": scen, "affidabilita": affid, "errore_storico": err, "zona": zona,
-           "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio, "med_gemelle": med}
+           "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio, "med_gemelle": med,
+           "_distrib": distrib}
     try:
         pm = previsione_modello(cf, reg, cat, crit, proc, tipo, li, med, p25, p75, top, oggi)
     except Exception as ex:
@@ -286,3 +288,80 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
         if v.get("copertura_80") is not None:
             out["copertura_80"] = v["copertura_80"]
     return out
+
+
+# ---------------------------------------------------------------- curva "a questo ribasso vinci X volte su 100"
+# Studio e verifica: tools/test_curva/ (LEGGIMI.md). Per ogni ribasso r: tra le gare gemelle (aggiudicate prima, pesate),
+# quante volte r avrebbe battuto il vincente. Con esclusione automatica e almeno 5 offerte r vince solo se resta anche
+# sotto la soglia: la distanza soglia-vincitore viene da 264 gare vere con soglia pubblicata e verificata. Le probabilità
+# sono poi tarate sullo storico (gare mai viste): fuori campione scarto di 1-3 punti.
+_CV = {}
+
+
+def _curva_dati():
+    if "d" not in _CV:
+        try:
+            _CV["d"] = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "indici", "curva_vittoria.json")))
+        except Exception:
+            _CV["d"] = None
+    return _CV["d"]
+
+
+def _interp(x, xs, ys):
+    if x <= xs[0]:
+        return ys[0]
+    if x >= xs[-1]:
+        return 1.0 if ys is not None and xs[-1] == 1 and ys[-1] > 0.9 else ys[-1]
+    for i in range(1, len(xs)):
+        if x <= xs[i]:
+            t = (x - xs[i - 1]) / (xs[i] - xs[i - 1])
+            return ys[i - 1] + t * (ys[i] - ys[i - 1])
+    return ys[-1]
+
+
+def _cdf(d, r):
+    tot = sum(w for _, w, _ in d)
+    return (sum(w for x, w, _ in d if x < r) + 0.5 * sum(w for x, w, _ in d if x == r)) / tot if tot else 0.0
+
+
+def prob_vittoria(distrib, r, esclusione):
+    """Probabilità (0-1) di vincere offrendo il ribasso r. esclusione: True se si applica l'esclusione automatica."""
+    C = _curva_dati()
+    if not C or not distrib:
+        return None
+    k = C["nodi"]
+    if not esclusione:
+        return _interp(_cdf(distrib, r), k, C["pit_tutte"])
+    noti = [x for x in distrib if x[2]]
+    d4 = [x for x in noti if x[2] < 5]
+    d5 = [x for x in noti if x[2] >= 5]
+    tn = sum(w for _, w, _ in noti) or 1.0
+    p4 = sum(w for _, w, _ in d4) / tn
+    a = _interp(_cdf(d4 if len(d4) >= 5 else distrib, r), k, C["pit_meno5"]) if d4 else 0.0
+    b = 0.0
+    if d5:
+        t5 = sum(w for _, w, _ in d5)
+        for wi, w, ni in d5:
+            if r > wi:
+                g = C["gap"]["1" if ni < 15 else "2" if ni < 50 else "3"]
+                b += w / t5 * sum(1 for x in g if x > r - wi) / len(g)
+        b = _interp(b, C["iso_x"], C["iso_y"])
+    return p4 * a + (1 - p4) * b
+
+
+def curva_vittoria(st, esclusione):
+    """Righe per la scheda: [{"r": ribasso, "su100": volte su 100}], solo gare al prezzo più basso."""
+    d = (st or {}).get("_distrib")
+    if not d or st.get("crit") != "prezzo" or not _curva_dati():
+        return None
+    cw = [(x, w) for x, w, _ in d]
+    livelli = sorted({_wq(cw, q) for q in (.1, .25, .5, .75, .9)} | ({round(st["med"], 2)} if st.get("med") is not None else set()))
+    out = []
+    for r in livelli:
+        p = prob_vittoria(d, r, esclusione)
+        if p is not None:
+            out.append({"r": round(r, 2), "su100": max(0, min(100, round(100 * p)))})
+    noti = [x for x in d if x[2]]
+    tn = sum(w for _, w, _ in noti)
+    pochi = round(100 * sum(w for _, w, n in noti if n < 5) / tn) if tn else None
+    return {"righe": out, "meno5": pochi, "esclusione": esclusione}

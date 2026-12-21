@@ -82,3 +82,10 @@
 
 ## 21/12/2026 · Niente spese generali nostre
 - Spese generali e utile sono dati dell'impresa: GaraPronta non li ipotizza da nessuna parte (scheda, email, pagina prezzari). Il riquadro "Fino a che ribasso conviene" è sostituito da "Prima di decidere il ribasso": solo fatti dai documenti (quota manodopera scorporata dal ribasso ex art. 41 c.14, prezzi del progetto rispetto al prezzario in vigore). Dove fermarsi lo decide l'impresa.
+
+## 21/12/2026 · Curva "a questo ribasso vinci X volte su 100"
+- Nella scheda solo probabilità dallo storico (gare gemelle), mai costi o margini dell'impresa.
+- Con esclusione automatica e almeno 5 offerte la probabilità passa dalla distanza soglia-vincitore misurata su 264 gare
+  vere verificate (soglia pubblicata + esito ANAC coerente) e dalla taratura sullo storico (tools/test_curva/LEGGIMI.md).
+- Se i documenti non dicono se c'è l'esclusione automatica: due colonne, mai una scelta inventata.
+- Raccolta soglie: solo pagine pubbliche, 1 s di pausa, il programma si presenta come GaraPronta.
