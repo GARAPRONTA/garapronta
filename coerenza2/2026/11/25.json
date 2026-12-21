@@ -384,82 +384,65 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Importo errato della garanzia provvisoria",
-    "dettaglio": "Il disciplinare indica un 2% dell'importo comprensivo del quinto, pari a €154.133,60. Ma il 2% di €10.099.574,40 è €201.991,49 e il 2% di €8.416.312,00 è €168.326,24. Nessuna base spiega la cifra. La garanzia è a pena di esclusione, anche se l'ammontare non corretto è sanabile.",
-    "domanda": "Qual è l'importo corretto della garanzia provvisoria (2% su quale base) da prestare a pena di esclusione?",
+    "titolo": "Garanzia provvisoria: €154.133,60 o 2% di €10.099.574,40?",
+    "dettaglio": "Il disciplinare fissa la garanzia al 2% dell'importo comprensivo del quinto, a pena di esclusione, ma indica €154.133,60. Il 2% di €10.099.574,40 è €201.991,49: differenza di circa €47.858.",
+    "domanda": "La garanzia provvisoria è pari a €154.133,60 o al 2% di €10.099.574,40 (€201.991,49)? Quale importo va garantito?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 11",
-      "testo": "pari al 2% dell’importo complessivo dell’appalto (importo comprensivo dell’importo massimo del quinto d’obbligo)"
+      "dove": "Art. 11 Garanzia provvisoria",
+      "testo": "e, quindi, pari ad € 154.133,60."
      },
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 11",
-      "testo": "pari ad € 154.133,60."
+      "dove": "Art. 4.3",
+      "testo": "Valore Globale Stimato €10.099.574,40"
      }
     ]
    },
    {
-    "titolo": "Ribasso e costi della manodopera: regole in conflitto",
-    "dettaglio": "Il disciplinare dice che la manodopera (stima €3.200.000,00) non si ribassa. Il Capitolato, per i lavori in economia, applica il ribasso alla maggiorazione del 25% per spese generali e utili sul costo della manodopera. Non è chiaro come si trattino i lavori in economia. Incide sul prezzo offerto e sulla verifica dei costi.",
-    "domanda": "Il ribasso si applica sulla sola maggiorazione del 25% per spese generali e utili, restando esclusi i costi della manodopera? Come si trattano i lavori in economia?",
+    "titolo": "Relazione di genere: esclusione per imprese da 15 a 50 dipendenti?",
+    "dettaglio": "L'art. 10 chiede la relazione di genere entro sei mesi dalla stipula; l'art. 6 prevede invece l'esclusione di chi nei 12 mesi precedenti ha omesso la relazione di un precedente contratto. Il modello di domanda prevede una dichiarazione in tal senso.",
+    "domanda": "Per le imprese con 15-50 dipendenti, l'esclusione dell'art. 6 riguarda solo chi ha omesso la relazione in un precedente appalto, o anche chi deve consegnarla dopo la stipula di questo?",
     "citazioni": [
      {
       "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 3",
-      "testo": "I Costi della manodopera, ai sensi dell’art. 41, omma 14, del D.lgs, n. 36/2023, non sono soggetti a ribasso."
+      "dove": "Art. 10",
+      "testo": "sono tenuti, entro sei mesi dalla stipulazione della convenzione di Accordo Quadro, a consegnare alla stazione appaltante una relazione di genere sulla situazione del personale"
+     },
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Art. 6",
+      "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano un numero di dipendenti pari o superiore a quindici e non superiore a cinquanta"
+     }
+    ]
+   },
+   {
+    "titolo": "Durata e proroga dell'accordo; richiami a paragrafi inesistenti",
+    "dettaglio": "Il disciplinare cita rinvii errati (\"Errore. L'origine riferimento non è stata trovata\", paragrafi 9, 10, 13, 15 non corrispondenti) e numera gli allegati diversamente dal portale (Allegato 1-5 contro A-F). Il modello di domanda rinvia al paragrafo 10 per la garanzia.",
+    "domanda": "Confermate che per i rinvii errati valgono gli articoli corrispondenti (garanzia art. 11, impegni occupazionali art. 10, soccorso istruttorio art. 15) e che gli allegati A-F del portale sono quelli di gara?",
+    "citazioni": [
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Art. 14",
+      "testo": "Errore. L'origine riferimento non è stata trovata.."
+     }
+    ]
+   },
+   {
+    "titolo": "Oneri di sicurezza da interferenze non determinati",
+    "dettaglio": "L'importo degli oneri da interferenze non è fissato ma determinato per ogni contratto attuativo; in offerta l'impresa indica i costi aziendali di sicurezza stimati da sé.",
+    "domanda": "È previsto un importo quadriennale indicativo degli oneri di sicurezza da interferenze? Come va stimato il costo aziendale per la sicurezza in offerta economica?",
+    "citazioni": [
+     {
+      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
+      "dove": "Art. 18",
+      "testo": "per un importo congruo stimato dallo stesso operatore"
      },
      {
       "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 28",
-      "testo": "pari al totale percentuale del 25% che sarà assoggettato al ribasso contrattuale o?erto dall’Appaltatore in sede di gara."
-     }
-    ]
-   },
-   {
-    "titolo": "Pagamenti: acconti trimestrali o pagamento dopo collaudo",
-    "dettaglio": "Il Capitolato prevede acconti ogni trimestre a prescindere dai lavori eseguiti. Lo Schema di accordo prevede pagamenti dopo i collaudi del direttore lavori, senza acconti. Cambia molto il flusso di cassa su un accordo da oltre 8 milioni.",
-    "domanda": "Quale regime di pagamento prevale: acconti trimestrali del Capitolato o pagamento dopo collaudo dello Schema? Quali sono i termini di pagamento?",
-    "citazioni": [
-     {
-      "doc": "Allegato C - Capitolato Tecnico.pdf",
-      "dove": "Capitolato, art. 23",
-      "testo": "Le rate di acconto sono dovute, con le limitazioni di cui al comma 7, ogni trimestre a prescindere dall’importo dei lavori eseguiti"
-     },
-     {
-      "doc": "Allegato F - Schema di Accordo quadro.pdf",
-      "dove": "Schema, art. 14",
-      "testo": "I pagamenti vengono disposti nei termini di legge a seguito di ordine elettronico che verrà emesso dalla ASL dopo il rilascio dei collaudi da parte del D.L."
-     }
-    ]
-   },
-   {
-    "titolo": "Oneri di sicurezza da interferenze: importo non indicato",
-    "dettaglio": "Gli oneri non sono quantificati e vengono rinviati a ogni contratto attuativo. Nella tabella dell'importo A)+B) coincide con la base di €8.416.312,00, senza quota B. Non si sa quanto sia non ribassabile al momento dell'offerta.",
-    "domanda": "Qual è l'importo degli oneri per la sicurezza da interferenze a base di gara? La quota B è pari a zero o va determinata per ciascun contratto attuativo?",
-    "citazioni": [
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 3",
-      "testo": "L’importo degli oneri per la sicurezza da interferenze verrà determinato con riferimento a ciascun contratto attuativo."
-     },
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 3",
-      "testo": "A) + B) Importo quadriennale complessivo di gara €8.416.312,00"
-     }
-    ]
-   },
-   {
-    "titolo": "Formula del prezzo: come si calcola Ra",
-    "dettaglio": "Ra è definito come ribasso percentuale, ma la parentesi dice che la piattaforma lo calcola sommando il valore dei lavori al netto del ribasso e il valore offerto per i servizi. Non è chiaro se Ra sia una percentuale complessiva su €8.416.312,00 o altro. Incide sul punteggio economico (25 punti).",
-    "domanda": "Come viene calcolato esattamente Ra (ribasso complessivo su lavori e servizi) ai fini della formula Pe = 25 x Ra/Rmax?",
-    "citazioni": [
-     {
-      "doc": "Allegato A - Disciplinare di Gara_Rettifica.pdf",
-      "dove": "Disciplinare, art. 19.2",
-      "testo": "Ra = ribasso percentuale dell’offerta del concorrente i-esimo (il ribasso sarà calcolato dalla piattaforma sommando il valore dei lavori al netto del relativo ribasso offerto e il valore offerto per i Servizi Gestionali di Pronto Intervento Tecnico);"
+      "dove": "Art. 28",
+      "testo": "La quota contrattuale relativa agli oneri della sicurezza verrà liquidata tenendo conto degli importi della sicurezza di ogni singolo Contratto Attuativo."
      }
     ]
    }

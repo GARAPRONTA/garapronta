@@ -3,77 +3,60 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Base di gara e importo soggetto a ribasso",
-    "dettaglio": "Il disciplinare indica € 952.194,91 soggetti a ribasso, con manodopera e sicurezza fuori ribasso. Il portale indica come base € 1.453.252,54, cioè € 952.194,91 più la manodopera. Conta per l'offerta economica e per l'anomalia.",
-    "domanda": "Si chiede conferma che l'importo soggetto a ribasso sia € 952.194,91, con manodopera (€ 501.057,63) e sicurezza (€ 47.300,39) non ribassabili, e che l'importo base di € 1.453.252,54 del portale includa la manodopera.",
+    "titolo": "Garanzia provvisoria: richiesta o no? Importo in bianco",
+    "dettaglio": "Il disciplinare la richiede a pena di esclusione, con importo '€ __________', e la inserisce nella busta A. Il testo dice anche 'NON è richiesta la cauzione provvisoria'. Senza importo non si può dimensionare la fideiussione e si rischia l'esclusione.",
+    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, di quale importo?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 3.4",
-      "testo": "a) importo lavori a base d’asta da assoggettare a ribasso [al netto delle spese di cui ai successivi punti b) e c): euro 952.194,91"
-     },
-     {
-      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Pagina portale, dati della gara",
-      "testo": "Importo base € 1.453.252,54"
-     }
-    ]
-   },
-   {
-    "titolo": "Garanzia provvisoria: richiesta o no, e per quale importo",
-    "dettaglio": "Il disciplinare la richiede a pena di esclusione, ma l'importo è vuoto, e subito dopo dice che non è richiesta. Presentarla o no può portare all'esclusione, e ha un costo.",
-    "domanda": "Si chiede conferma se la garanzia provvisoria è richiesta e, in caso affermativo, per quale importo.",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8 (Cauzione)",
-      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
+      "dove": "Disciplinare, busta A punto 4",
+      "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8 (Cauzione)",
+      "dove": "Disciplinare, punto 8",
       "testo": "NON è richiesta la cauzione provvisoria"
      }
     ]
    },
    {
-    "titolo": "Foro di Frosinone o arbitrato ANAC",
-    "dettaglio": "Il disciplinare riporta due clausole alternative non risolte: Foro di Frosinone con esclusione degli arbitri, oppure arbitrato presso l'ANAC con clausola compromissoria rifiutabile entro venti giorni.",
-    "domanda": "Si chiede quale clausola di definizione delle controversie si applica.",
+    "titolo": "Sopralluogo: obbligatorio o solo 'se necessario'",
+    "dettaglio": "L'art. 19 lo dichiara obbligatorio, con esclusione se manca. La busta A parla di presa visione 'se necessaria' con appuntamento. Un errore costa l'esclusione.",
+    "domanda": "Si conferma che il sopralluogo è obbligatorio a pena di esclusione e che la dichiarazione Modello 3 è sufficiente come prova?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 26",
-      "testo": "è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri"
+      "dove": "Disciplinare, busta A",
+      "testo": "La presa visione dei luoghi se necessaria alla presenza di un addetto comunale avverrà previo appuntamento con le modalità di sopra indicare."
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 26",
-      "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
+      "dove": "Disciplinare, art. 19",
+      "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."
      }
     ]
    },
    {
-    "titolo": "Formula del punteggio di prezzo: definizione di Rmax",
-    "dettaglio": "La formula è Ci = Rmax / Ra, con Rmax \"offerta più conveniente\" definita con rinvio a un punto precedente che non la precisa. Il punteggio dipende da come si intende Rmax.",
-    "domanda": "Si chiede di precisare come si calcola Rmax e se è il valore dell'offerta con il prezzo più basso.",
+    "titolo": "Corrispettivo a misura o a corpo",
+    "dettaglio": "Il testo prevede ribasso sull'elenco prezzi (a misura), ma resta anche il caso B a corpo non eliminato; il p. 3.6 non sceglie tra le tre modalità. Cambia il rischio sulle quantità e il modo di fare l'offerta.",
+    "domanda": "Si conferma che il corrispettivo è esclusivamente a misura, con ribasso percentuale sull'elenco prezzi?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13, offerta economica",
-      "testo": "Ci = Rmax / Ra"
+      "dove": "Disciplinare, offerta economica",
+      "testo": "appalto con corrispettivo a misura"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13, offerta economica",
-      "testo": "Rmax = valore dell’offerta più conveniente, come definito al punto precedente."
+      "dove": "Disciplinare, dichiarazioni",
+      "testo": "caso B: corrispettivo a corpo (alternativa B.2 offerta a prezzi unitari)"
      }
     ]
    },
    {
-    "titolo": "Data della prima seduta pubblica: 11/01 o 18/01/2027",
-    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Portale e timing indicano il 18/01/2027 ore 09:00.",
-    "domanda": "Si chiede conferma che la prima seduta pubblica si terrà il 18/01/2027 alle ore 09:00 e non l'11/01/2027.",
+    "titolo": "Prima seduta pubblica l'11/01/2027, prima della scadenza",
+    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, ma le offerte scadono il 17/01/2027. Portale e Modello 5 indicano l'apertura il 18/01/2027. Probabile refuso, da confermare.",
+    "domanda": "La prima seduta pubblica è l'11/01/2027 o il 18/01/2027? Quale data vale?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
@@ -82,7 +65,7 @@
      },
      {
       "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Pagina portale, scadenze",
+      "dove": "Pagina portale",
       "testo": "Apertura offerte 18/01/2027 09:00"
      }
     ]
