@@ -3,65 +3,87 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: importo in bianco e formula 'non richiesta'",
-    "dettaglio": "Il disciplinare richiede la garanzia provvisoria a pena di esclusione, ma l'importo è in bianco; subito dopo compare 'NON è richiesta la cauzione provvisoria'.",
-    "domanda": "Si chiede di confermare se la garanzia provvisoria è richiesta e, in caso affermativo, di indicarne l'importo in euro.",
+    "titolo": "Base di gara e importo soggetto a ribasso",
+    "dettaglio": "Il disciplinare indica € 952.194,91 soggetti a ribasso, con manodopera e sicurezza fuori ribasso. Il portale indica come base € 1.453.252,54, cioè € 952.194,91 più la manodopera. Conta per l'offerta economica e per l'anomalia.",
+    "domanda": "Si chiede conferma che l'importo soggetto a ribasso sia € 952.194,91, con manodopera (€ 501.057,63) e sicurezza (€ 47.300,39) non ribassabili, e che l'importo base di € 1.453.252,54 del portale includa la manodopera.",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, § 8 Cauzione",
-      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, § 8 Cauzione",
-      "testo": "NON è richiesta la cauzione provvisoria"
-     }
-    ]
-   },
-   {
-    "titolo": "Ribasso: a quale importo si applica",
-    "dettaglio": "Il disciplinare indica 952.194,91 € a ribasso, con manodopera scorporata; il portale indica un importo base di 1.453.252,54 €.",
-    "domanda": "Si chiede di confermare su quale importo si applica il ribasso nel Modello 6 e se i 501.057,63 € di manodopera sono esclusi dal ribasso.",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, § 3.4",
-      "testo": "euro 952.194,91 per lavori a misura"
+      "dove": "Disciplinare, punto 3.4",
+      "testo": "a) importo lavori a base d’asta da assoggettare a ribasso [al netto delle spese di cui ai successivi punti b) e c): euro 952.194,91"
      },
      {
       "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Pagina della gara",
+      "dove": "Pagina portale, dati della gara",
       "testo": "Importo base € 1.453.252,54"
      }
     ]
    },
    {
-    "titolo": "Data della prima seduta pubblica",
-    "dettaglio": "Il disciplinare indica l'11/01/2027, prima della scadenza delle offerte (17/01/2027); il timing di gara indica il 18/01/2027.",
-    "domanda": "Si chiede di confermare che l'apertura della documentazione amministrativa è il 18/01/2027 ore 09:00.",
+    "titolo": "Garanzia provvisoria: richiesta o no, e per quale importo",
+    "dettaglio": "Il disciplinare la richiede a pena di esclusione, ma l'importo è vuoto, e subito dopo dice che non è richiesta. Presentarla o no può portare all'esclusione, e ha un costo.",
+    "domanda": "Si chiede conferma se la garanzia provvisoria è richiesta e, in caso affermativo, per quale importo.",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, § 22",
-      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
+      "dove": "Disciplinare, punto 8 (Cauzione)",
+      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 8 (Cauzione)",
+      "testo": "NON è richiesta la cauzione provvisoria"
      }
     ]
    },
    {
     "titolo": "Foro di Frosinone o arbitrato ANAC",
-    "dettaglio": "Due clausole alternative unite da 'oppure'.",
-    "domanda": "Si chiede di precisare quale clausola si applica.",
+    "dettaglio": "Il disciplinare riporta due clausole alternative non risolte: Foro di Frosinone con esclusione degli arbitri, oppure arbitrato presso l'ANAC con clausola compromissoria rifiutabile entro venti giorni.",
+    "domanda": "Si chiede quale clausola di definizione delle controversie si applica.",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, § 26",
-      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."
+      "dove": "Disciplinare, punto 26",
+      "testo": "è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, § 26",
+      "dove": "Disciplinare, punto 26",
       "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
+     }
+    ]
+   },
+   {
+    "titolo": "Formula del punteggio di prezzo: definizione di Rmax",
+    "dettaglio": "La formula è Ci = Rmax / Ra, con Rmax \"offerta più conveniente\" definita con rinvio a un punto precedente che non la precisa. Il punteggio dipende da come si intende Rmax.",
+    "domanda": "Si chiede di precisare come si calcola Rmax e se è il valore dell'offerta con il prezzo più basso.",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 13, offerta economica",
+      "testo": "Ci = Rmax / Ra"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 13, offerta economica",
+      "testo": "Rmax = valore dell’offerta più conveniente, come definito al punto precedente."
+     }
+    ]
+   },
+   {
+    "titolo": "Data della prima seduta pubblica: 11/01 o 18/01/2027",
+    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Portale e timing indicano il 18/01/2027 ore 09:00.",
+    "domanda": "Si chiede conferma che la prima seduta pubblica si terrà il 18/01/2027 alle ore 09:00 e non l'11/01/2027.",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 22",
+      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
+     },
+     {
+      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
+      "dove": "Pagina portale, scadenze",
+      "testo": "Apertura offerte 18/01/2027 09:00"
      }
     ]
    }
