@@ -1066,14 +1066,19 @@ def pag_curva(st, it=None, ac=None):
               '<button type="button" class="gpb" data-e="no">No</button></p>')
     return f"""<div id="gpcurva" style="margin-top:10px;padding:14px;border:1px solid #e5e5ea;border-radius:14px">
 <p class="uff" id="gpfatti" style="margin-top:0">{html.escape(fatti)}</p>{scelta}
-<p class="uff" style="margin-top:10px"><b>Fino a che ribasso puoi arrivare?</b> Lo decidi tu, in base ai tuoi costi e al margine che vuoi.<br>
+<div style="display:flex;gap:8px;margin-top:12px">
+<div class="gpt"><div class="gpl">Se offri</div><div class="gpv" id="gprv"></div></div>
+<div class="gpt" style="flex:.9"><div class="gpl">Vinci</div><div class="gpv" id="gpvv"></div><div class="gps">su 100</div></div>
+<div class="gpt" id="gptc" style="flex:1.35"><div class="gpl">Contratto</div><div class="gpv" id="gpcv" style="font-size:17px;margin-top:3px"></div></div></div>
+<svg id="gpsvg" viewBox="0 0 340 210" style="width:100%;height:auto;display:block;margin-top:10px;touch-action:none;cursor:ew-resize"></svg>
+<div id="gpleg" style="display:flex;gap:14px;justify-content:center;font-size:12px;color:#6e6e73;margin-top:2px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#34c759;opacity:.35;margin-right:5px"></i>si vince più spesso</span><span id="gplr"><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#ff3b30;opacity:.2;margin-right:5px"></i>rischi l’esclusione</span></div>
+<input id="gpsl" type="range" step="0.01" style="width:calc(100% - 15%);margin:0 2.5% 0 12.5%;display:block" aria-label="Ribasso da provare">
+<div id="gpout" style="margin-top:4px;font-size:12px;color:#86868b;text-align:center">Trascina sul grafico o sul cursore per provare un ribasso</div>
+<p class="uff" style="margin-top:14px"><b>Fino a che ribasso puoi arrivare?</b> Lo decidi tu, in base ai tuoi costi e al margine che vuoi.<br>
 <input id="gplim" type="number" inputmode="decimal" step="0.01" min="0" max="60" placeholder="es. 25" style="font-size:17px;padding:8px 10px;width:120px;border:1px solid #c7c7cc;border-radius:10px;margin-top:6px"> %</p>
 <div id="gpcons" style="display:none;margin-top:10px;background:#eef5ff;border-radius:12px;padding:12px">
 <div style="font-size:13px;color:#555">Ribasso consigliato</div><div class="imp" id="gpcr" style="margin:2px 0"></div><div class="uff" id="gpct"></div></div>
-<p class="uff" style="margin-top:14px"><b>Prova un ribasso:</b> <span id="gprv" style="font-weight:700"></span></p>
-<input id="gpsl" type="range" step="0.01" style="width:100%">
-<svg id="gpsvg" viewBox="0 0 320 120" style="width:100%;height:auto;display:block;margin-top:4px"></svg>
-<p class="uff" id="gpout" style="margin-top:6px"></p>
+<style>#gpcurva .gpt{{flex:1;background:#f5f5f7;border-radius:12px;padding:8px 9px;min-width:0}}#gpcurva .gpl{{font-size:11px;color:#86868b;text-transform:uppercase;letter-spacing:.04em}}#gpcurva .gpv{{font-size:20px;font-weight:700;color:#1d1d1f;white-space:nowrap;letter-spacing:-.02em}}#gpcurva .gps{{font-size:11px;color:#86868b}}#gpcurva .gpb{{font-size:15px;padding:6px 12px;border:1px solid #007aff;border-radius:99px;background:#fff;color:#007aff;margin:4px 4px 0 0}}</style>
 <p class="f" style="text-align:left;margin-top:8px">“Vinci X volte su 100”: su 100 gare come questa (gare gemelle già aggiudicate), quante volte quel ribasso avrebbe vinto. Calcolo verificato sullo storico: sulle gare mai usate per costruirlo sbaglia di 1-3 punti. {html.escape(nota_val)} Indicazione basata sullo storico, non garanzia di vittoria.</p>
 <noscript><p class="uff">Per usare il calcolo serve JavaScript attivo.</p></noscript>
 <script>(function(){{var D={dati};var C=D.C,E=D.ea;
@@ -1091,14 +1096,32 @@ function su(p){{var n=Math.round(100*p);return n<1?"meno di 1 volta su 100":n==1
 var sl=document.getElementById("gpsl"),lim=document.getElementById("gplim");sl.min=lo;sl.max=hi;function parti(){{var r=E=="si"?D.rsi:E=="no"?D.rno:null;sl.value=(r!=null?r:(lo+hi)/2).toFixed(2);}}parti();
 function ex(){{return E=="si";}}
 function grid(top){{var g=[];for(var r=lo;r<=top+1e-9;r+=0.05)g.push(Math.round(r*100)/100);return g;}}
-function disegna(r){{var s=document.getElementById("gpsvg"),g=grid(hi),pts=[],m=0;var ps=g.map(function(x){{var p=P(x,ex());if(p>m)m=p;return p;}});m=Math.max(m,0.05);
-g.forEach(function(x,i){{pts.push((10+300*(x-lo)/(hi-lo)).toFixed(1)+","+(105-95*ps[i]/m).toFixed(1));}});
-var X=10+300*(r-lo)/(hi-lo),L=parseFloat(String(lim.value).replace(",","."));
-s.innerHTML='<line x1="10" y1="105" x2="310" y2="105" stroke="#c7c7cc"/>'+(L>=lo&&L<=hi?'<line x1="'+(10+300*(L-lo)/(hi-lo))+'" y1="5" x2="'+(10+300*(L-lo)/(hi-lo))+'" y2="105" stroke="#c2410c" stroke-dasharray="3 3"/>':'')+'<polyline fill="none" stroke="#007aff" stroke-width="2" points="'+pts.join(" ")+'"/><line x1="'+X+'" y1="5" x2="'+X+'" y2="105" stroke="#1d1d1f"/>'+
-'<text x="10" y="118" font-size="9" fill="#86868b">'+v(lo)+'%</text><text x="310" y="118" font-size="9" fill="#86868b" text-anchor="end">'+v(hi)+'%</text><text x="12" y="12" font-size="9" fill="#86868b">massimo '+Math.round(100*m)+' su 100</text>';}}
+var cache={{}};function curva(){{var k=String(E);if(!cache[k]){{var g=grid(hi),ps=g.map(function(x){{return P(x,ex());}}),sm=ps.map(function(p,i){{var t=0,n=0;for(var j=Math.max(0,i-1);j<=Math.min(ps.length-1,i+1);j++){{t+=ps[j];n++;}}return t/n;}});cache[k]={{g:g,ps:ps,sm:sm,m:Math.max.apply(null,ps)}};}}return cache[k];}}
+var X0=42,X1=330,Y0=172,Y1=14;function xp(r){{return X0+(X1-X0)*(r-lo)/(hi-lo);}}
+function disegna(r){{var s=document.getElementById("gpsvg"),c=curva(),g=c.g,m=c.m,top=m<=0.1?0.1:m<=0.2?0.2:m<=0.4?0.4:m<=0.6?0.6:1,st=top<=0.1?0.02:top<=0.2?0.05:top<=0.4?0.1:0.2;
+function yp(p){{return Y0-(Y0-Y1)*Math.min(p,top)/top;}}var h="",L=parseFloat(String(lim.value).replace(",","."));
+for(var t=0;t<=top+1e-9;t+=st){{h+='<line x1="'+X0+'" x2="'+X1+'" y1="'+yp(t)+'" y2="'+yp(t)+'" stroke="#ececf0"/><text x="'+(X0-6)+'" y="'+(yp(t)+3)+'" font-size="9" fill="#86868b" text-anchor="end">'+Math.round(t*100)+'</text>';}}
+var span=hi-lo,xs=span<=12?2:span<=25?5:10;for(var x=Math.ceil(lo/xs)*xs;x<=hi;x+=xs)h+='<text x="'+xp(x)+'" y="'+(Y0+14)+'" font-size="9" fill="#86868b" text-anchor="middle">'+x+'%</text>';
+if(ex()&&m>0){{var a=-1,b=-1;for(var i=0;i<g.length;i++)if(c.ps[i]>=0.95*m){{if(a<0)a=i;b=i;}}else if(a>=0&&b>=0&&i>b+1)break;
+h+='<rect x="'+(xp(g[a])-(xp(g[b])-xp(g[a])<6?3:0))+'" y="'+Y1+'" width="'+Math.max(6,xp(g[b])-xp(g[a]))+'" height="'+(Y0-Y1)+'" fill="#34c759" opacity=".13"/>';
+var z=-1;for(var i=b;i<g.length;i++)if(c.ps[i]<0.5*m){{z=i;break;}}document.getElementById("gplr").style.display=(z>0&&xp(g[z])<X1-20)?"inline":"none";if(z>0&&xp(g[z])<X1-20)h+='<rect x="'+xp(g[z])+'" y="'+Y1+'" width="'+(X1-xp(g[z]))+'" height="'+(Y0-Y1)+'" fill="#ff3b30" opacity=".07"/>';}}
+var pts=g.map(function(x,i){{return xp(x).toFixed(1)+","+yp(c.sm[i]).toFixed(1);}});
+h+='<defs><linearGradient id="gpg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#007aff" stop-opacity=".28"/><stop offset="1" stop-color="#007aff" stop-opacity="0"/></linearGradient></defs>';
+h+='<polygon fill="url(#gpg)" points="'+X0+','+Y0+' '+pts.join(" ")+' '+X1+','+Y0+'"/><polyline fill="none" stroke="#007aff" stroke-width="2.2" stroke-linejoin="round" points="'+pts.join(" ")+'"/>';
+h+='<line x1="'+X0+'" x2="'+X1+'" y1="'+Y0+'" y2="'+Y0+'" stroke="#c7c7cc"/>';
+if(L>=lo&&L<=hi)h+='<line x1="'+xp(L)+'" x2="'+xp(L)+'" y1="'+Y1+'" y2="'+Y0+'" stroke="#ff9500" stroke-width="1.5" stroke-dasharray="4 3"/><text x="'+xp(L)+'" y="'+(Y0-4)+'" font-size="8.5" fill="#c76a00" text-anchor="'+(xp(L)>X1-40?"end":"start")+'" dx="'+(xp(L)>X1-40?-3:3)+'">il tuo limite</text>';
+var i0=Math.max(0,Math.min(g.length-1,Math.round((r-lo)/0.05))),pr=P(r,ex()),cx=xp(r),cy=yp(pr),lab=(Math.round(100*pr)<1?"<1":Math.round(100*pr))+" su 100",bw=lab.length*5.6+14,bx=Math.max(X0,Math.min(X1-bw,cx-bw/2)),by=Math.max(2,cy-30);
+h+='<line x1="'+cx+'" x2="'+cx+'" y1="'+Y1+'" y2="'+Y0+'" stroke="#1d1d1f" stroke-width="1" opacity=".5"/><circle cx="'+cx+'" cy="'+cy+'" r="5" fill="#fff" stroke="#007aff" stroke-width="2.5"/>';
+h+='<rect x="'+bx+'" y="'+by+'" width="'+bw+'" height="18" rx="9" fill="#1d1d1f"/><text x="'+(bx+bw/2)+'" y="'+(by+12.5)+'" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">'+lab+'</text>';
+h+='<text x="'+((X0+X1)/2)+'" y="'+(Y0+30)+'" font-size="9.5" fill="#86868b" text-anchor="middle">ribasso offerto</text><text x="10" y="'+((Y0+Y1)/2)+'" font-size="9.5" fill="#86868b" text-anchor="middle" transform="rotate(-90 10 '+((Y0+Y1)/2)+')">vinci, su 100 gare</text>';
+s.innerHTML=h;}}
+(function(){{var s=document.getElementById("gpsvg"),giu=false;function mv(e){{var b=s.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*340,r=lo+(hi-lo)*(x-X0)/(X1-X0);r=Math.max(lo,Math.min(hi,r));sl.value=r.toFixed(2);agg();}}
+s.addEventListener("pointerdown",function(e){{giu=true;s.setPointerCapture(e.pointerId);mv(e);}});s.addEventListener("pointermove",function(e){{if(giu)mv(e);}});s.addEventListener("pointerup",function(){{giu=false;}});}})();
 var cambio=false;function agg(){{var r=parseFloat(sl.value);document.getElementById("gprv").textContent=v(r.toFixed(2))+"%";
-document.getElementById("gpout").innerHTML=E?("Offrendo <b>"+v(r.toFixed(2))+"%</b> avresti vinto <b>"+su(P(r,ex()))+"</b>"+(D.val?" · il contratto varrebbe <b>"+val(r)+"</b>":"")+"."):"Scegli prima se c'è l'esclusione automatica.";
-disegna(r);var L=parseFloat(String(lim.value).replace(",",".")),box=document.getElementById("gpcons");
+if(!E){{document.getElementById("gpvv").textContent="—";document.getElementById("gpcv").textContent="—";document.getElementById("gpout").textContent="Scegli prima se c'è l'esclusione automatica.";document.getElementById("gpsvg").innerHTML="";return;}}
+var n=Math.round(100*P(r,ex()));document.getElementById("gpvv").textContent=n<1?"<1":n;
+if(D.val)document.getElementById("gpcv").textContent=val(r);else document.getElementById("gptc").style.display="none";
+disegna(r);document.getElementById("gpleg").style.display=ex()?"flex":"none";var L=parseFloat(String(lim.value).replace(",",".")),box=document.getElementById("gpcons");
 if(!E||isNaN(L)||L<=0){{box.style.display="none";cambio=false;return;}}var g=grid(Math.min(L,hi)),best=0;var ps=g.map(function(x){{var p=P(x,ex());if(p>best)best=p;return p;}});
 var k=0;if(!ex())k=g.length-1;else for(var i=0;i<g.length;i++)if(ps[i]>=0.95*best){{k=i;break;}}box.style.display="block";if(cambio){{sl.value=g[k];cambio=false;agg();return;}}
 document.getElementById("gpcr").textContent=v(g[k].toFixed(2))+"%";
