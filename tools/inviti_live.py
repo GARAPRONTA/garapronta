@@ -38,7 +38,10 @@ def host_da_avvisi(giorni=120):
                 continue
             h = mh.group(1).lower()
             if "acquistitelematici.it" in h:
-                h = "dpa:" + h          # famiglia Digital PA "Acquisti telematici": elenco pubblico delle negoziate in svolgimento
+                # Digital PA "Acquisti telematici": l'elenco pubblico delle negoziate in svolgimento esiste (/ws/tender/fe), ma ai
+                # programmi risponde con una pagina di verifica anti-bot (21/12/2026). Non si aggira: famiglia esclusa finché
+                # il gestore non ci autorizza. leggi_dpa() resta pronto.
+                continue
             elif not ("/gare/dettaglio.php" in l or "tuttogare" in h or "asmecomm" in h):
                 continue
             d = H.setdefault(h, {"n": 0, "enti": {}, "reg": {}})
