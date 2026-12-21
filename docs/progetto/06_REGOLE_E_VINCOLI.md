@@ -94,3 +94,11 @@
 - Gare a inviti: si leggono solo elenchi pubblici senza verifiche anti-bot (famiglia TuttoGare/ASMECOMM, table.php). Acquisti Telematici (Digital PA) risponde con una pagina di verifica: esclusa, non si aggira. Maggioli PortaleAppalti non mostra le negoziate e ha un captcha nella ricerca: escluso.
 - Programmi triennali: consultazione pubblica MIT (WSConsultProg), una richiesta ogni 0,4 s. Costo dell'intervento = come nella scheda D (risorse + spese già sostenute). Livelli di progettazione solo dalla tabella E.2 (codici 1, 2, 4, 5); il codice 3 non ha etichetta e non si mostra.
 - Certificati: per i siti con catena Sectigo incompleta si aggiungono intermedio e radice pubblici (tools/ca), mai disattivare la verifica.
+
+## 21/12/2026 sera · Ribassi: solo dati, niente consigli
+- Pierfranco: "non posso dire ribasso consigliato o ribasso per vincere". Nella scheda e nell'email niente "Ribasso consigliato",
+  niente "vinci X volte su 100" (MOSTRA_CURVA = False, codice conservato). Si danno i dati: "Ribasso nelle gare simili" =
+  ribasso CENTRALE (mediana) delle 10 gare già aggiudicate più simili, elencate sotto con ribasso, offerte e vincitore,
+  così l'impresa lo verifica riga per riga. Niente modello nel numero mostrato (USA_MODELLO = False).
+- Backtest senza guardare il futuro (tools/test_ribassi/backtest_v2.py + ml_v2.py, RISULTATI_V2.md): per ogni gara solo le gare
+  aggiudicate prima della sua pubblicazione; scelta sul 1o semestre 2025, verdetto sul 2o semestre 2025 (3.806 gare).

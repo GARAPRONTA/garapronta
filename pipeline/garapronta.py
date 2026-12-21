@@ -588,7 +588,7 @@ def procedura_tipo(a, it):
 
 
 def storico(a, it):
-    """Quanto si ribassa per vincere: GARE GEMELLE (pipeline/ribassi.py), con il vecchio calcolo per fasce come riserva."""
+    """Ribasso nelle gare simili: GARE GEMELLE (pipeline/ribassi.py), con il vecchio calcolo per fasce come riserva."""
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import ribassi as _RB
@@ -611,7 +611,7 @@ def storico(a, it):
             ea = (sg or {}).get("esclusione_automatica")
             curva = None
             try:
-                if cr == "prezzo" and stm.get("_distrib"):
+                if MOSTRA_CURVA and cr == "prezzo" and stm.get("_distrib"):
                     curva = {"d": [[r, round(w, 6), n] for r, w, n in stm["_distrib"]], "ea": ea,
                              "si": _RB.riassunto_curva(stm["_distrib"], True) if ea != "no" else None,
                              "no": _RB.riassunto_curva(stm["_distrib"], False) if ea != "si" else None}
@@ -1027,6 +1027,9 @@ def _righe_resta(r):
     return out
 
 
+MOSTRA_CURVA = False   # 21/12/2026: niente "ribasso consigliato" né "vinci X volte su 100": solo i dati delle gare simili
+
+
 def _frase_curva(r):
     """Una frase sui fatti della curva, prima che l'impresa metta il suo limite (anche per l'email)."""
     if not r:
@@ -1051,6 +1054,8 @@ def _frase_curva(r):
 def pag_curva(st, it=None, ac=None):
     """Ribasso consigliato: curva 'a questo ribasso vinci X volte su 100' (tools/test_curva) con cursore, valore del contratto
     e limite dell'impresa. Il limite lo mette l'impresa: noi non ipotizziamo costi né spese generali."""
+    if not MOSTRA_CURVA:
+        return ""
     cv = (st or {}).get("curva") or {}
     if not cv.get("d"):
         return ""
@@ -1208,7 +1213,7 @@ def blocco_storico(st):
     off = f" · in media {round(st['off'])} offerte" if st.get("off") else ""
     return f"""<div style="margin-top:14px;background:#f5f5f7;border-radius:14px;padding:12px 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:12px;color:{INK2}">{"Ribasso tipico dei vincitori" if st.get("lo80") is not None else "Ribasso tipico dei vincitori in gare gemelle" if st.get("gemelle") else "Ribasso tipico dei vincitori in gare simili"}</td>
+<td style="font-size:12px;color:{INK2}">{"Ribasso nelle 10 gare più simili" if st.get("gemelle") else "Ribasso nelle gare simili"}</td>
 <td align="right" style="font-size:15px;font-weight:700;color:{INK}">{virgola(st['med'])}%</td></tr></table>
 <div style="position:relative;height:8px;background:#e3e3e8;border-radius:99px;margin:8px 0 6px">
 <div style="margin-left:{w1}%;width:{max(3, w2 - w1)}%;height:8px;background:{BLU};border-radius:99px"></div></div>
@@ -1216,6 +1221,8 @@ def blocco_storico(st):
 
 
 def riga_curva_email(st):
+    if not MOSTRA_CURVA:
+        return ""
     cv = (st or {}).get("curva") or {}
     if not cv.get("d"):
         return ""
@@ -1823,7 +1830,7 @@ def blocco_concorrenza(co, rq):
                 if co.get("diversi", 0) >= co["n"] * 0.7 else "")
         dove = ("di " + e(co["dove"])) if co["livello"] == "E" else e(co["dove"])
         pezzi.append(f'<h2>Contro chi giochi</h2><p class="uff">Ultimi 3 anni, gare {e(co["cat"])} {dove}: <b>{co["n"]} gare</b> di ogni procedura'
-                     + (f', di solito arrivano <b>{int(co["off"])} offerte</b> (comprese le negoziate, dove offrono solo i pochi invitati: per le gare uguali a questa vale il numero indicato sopra nelle gare gemelle)' if co.get("off") else "") + '.</p>'
+                     + (f', di solito arrivano <b>{int(co["off"])} offerte</b> (comprese le negoziate, dove offrono solo i pochi invitati: per le gare uguali a questa vale il numero indicato sopra nelle gare simili)' if co.get("off") else "") + '.</p>'
                      + (f'<p style="margin-top:6px">{e(giud)}</p>' if giud else "")
                      + (f'<p class="uff" style="margin-top:8px">Chi ha vinto più spesso:</p>'
                         f'<ul style="margin:4px 0 0;padding-left:20px;font-size:14px">{li}</ul>' if li else ""))
@@ -2254,14 +2261,15 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
         righe = "".join(f'<tr><td>{e(x.get("d") or "—")}</td><td>{e(titolo_ente(x.get("ente") or ""))}{" <b>(stesso ente)</b>" if x.get("stesso_ente") else ""}<br><small>{e(frase(x.get("g") or ""))}</small></td>'
                         f'<td style="text-align:right">{euro(x["i"]) if x["i"] else "—"}</td><td style="text-align:right"><b>{virgola(x["r"])}%</b></td>'
                         f'<td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>' for x in gm["simili"])
-        tab = (f'<h2>Le gare gemelle</h2><p class="uff">Le gare già aggiudicate più simili a questa, dalla più somigliante: stessa procedura e stesso criterio, '
-               f'poi stesso ente o zona, tipo di lavoro, categoria e importo.</p><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Ente e lavoro</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
-        aff = {"alta": f"Affidabilità <b>alta</b>: provato sulle gare del 2025, per questo tipo di gara la previsione ha sbagliato in media di {virgola(gm['errore_storico'])} punti.",
-               "media": f"Affidabilità <b>media</b>: provato sulle gare del 2025, errore medio {virgola(gm['errore_storico'] or 0)} punti.",
+        tab = (f'<h2>Le {len(gm["simili"])} gare più simili</h2><p class="uff">Gare già aggiudicate, dalla più somigliante: stessa procedura, stesso criterio e '
+               f'{"stessa categoria SOA" if gm.get("stessa_categoria") else "categorie vicine (della stessa ce ne sono poche)"}, importo vicino, stesso tipo di lavoro, le più vicine in km. Per ognuna il ribasso con cui è stata aggiudicata e chi ha vinto.</p><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Ente e lavoro</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
+        _em = f" (metà delle volte meno di {virgola(gm['errore_mediano'])})" if gm.get("errore_mediano") else ""
+        aff = {"alta": f"Quanto è affidabile: provato sulle gare del 2025 usando solo quelle aggiudicate prima di ciascuna, in questo tipo di gara il ribasso vero si è scostato da questo valore in media di {virgola(gm['errore_storico'])} punti{_em}.",
+               "media": f"Quanto è affidabile: provato sulle gare del 2025, scostamento medio dal ribasso vero {virgola(gm['errore_storico'] or 0)} punti{_em}.",
                "bassa": (f"Affidabilità <b>bassa</b>: nelle gare a offerta più vantaggiosa il ribasso segue l'offerta tecnica e varia molto "
-                         f"(errore medio sulle gare del 2025: {virgola(gm['errore_storico'])} punti)." if gm.get("crit") == "oepv" and gm.get("errore_storico") else
+                         f"(scostamento medio dal ribasso vero sulle gare del 2025: {virgola(gm['errore_storico'])} punti{_em})." if gm.get("crit") == "oepv" and gm.get("errore_storico") else
                          f"Affidabilità <b>bassa</b>: in questo tipo di gara il ribasso dipende soprattutto da quante imprese offrono "
-                         f"(errore medio sulle gare del 2025: {virgola(gm['errore_storico'])} punti)." if gm.get("errore_storico") else
+                         f"(scostamento medio dal ribasso vero sulle gare del 2025: {virgola(gm['errore_storico'])} punti{_em})." if gm.get("errore_storico") else
                          "Affidabilità <b>bassa</b>: il criterio di aggiudicazione non risulta dai documenti, il confronto mescola gare al prezzo più basso e a offerta più vantaggiosa.")}[gm["affidabilita"]]
         scen = ""
         if gm.get("scenari"):
@@ -2271,10 +2279,10 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
         oepv = ('<p class="uff" style="margin-top:8px"><b>Attenzione:</b> qui vince l’offerta più vantaggiosa: il prezzo vale pochi punti e conta soprattutto l’offerta tecnica. '
                 'Il ribasso delle gare gemelle è un riferimento, non il modo per vincere.</p>') if gm.get("crit") == "oepv" else ""
         curva_html = pag_curva(st, it, ac)
-        tipico = (f'<h2>Ribasso tipico dei vincitori: {virgola(st["med"])}%</h2>' if curva_html else
-                  f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso tipico dei vincitori.</b></p>')
-        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">{"Ribasso consigliato" if curva_html else "Ribasso tipico dei vincitori"}</h2>
-{curva_html}{tipico}{('<p class="uff">8 volte su 10 chi ha vinto gare simili ha offerto tra <b>' + virgola(st['lo80']) + '%</b> e <b>' + virgola(st['hi80']) + '%</b> (intervallo verificato sulle gare del 2025 mai usate per costruire il calcolo).</p>') if st.get('lo80') is not None else ''}<p class="uff">Nelle {e(st.get('descr', ''))}: metà vinte tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
+        tipico = (f'<div class="imp">{virgola(st["med"])}%</div><p class="uff"><b>Ribasso centrale delle {gm.get("n", 10)} gare più simili</b>, elencate qui sotto: '
+                  f'metà sono state aggiudicate con un ribasso più alto, metà più basso.</p>')
+        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>
+{curva_html}{tipico}<p class="uff">Nelle {e(st.get('descr', ''))}: metà aggiudicate tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b>{(' · dalla più bassa alla più alta: ' + virgola(gm['min']) + '% - ' + virgola(gm['max']) + '%') if gm.get('min') is not None else ''}{(' · di solito ' + str(st['off']) + ' offerte') if st.get('off') else ''}.</p>{('<p class="uff"><b>Soglia di anomalia:</b> ' + e(testo_soglia(st.get('soglia'))) + '</p>') if testo_soglia(st.get('soglia')) else ''}
 <p class="uff" style="margin-top:6px">{aff}</p>{scen}{oepv}
 {blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}
@@ -2285,7 +2293,7 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
                         f'<td style="text-align:right"><b>{virgola(x["r"])}%</b></td><td style="text-align:right">{x["o"] or "—"}</td><td>{e(pubblico(x["v"]))}</td></tr>'
                         for x in (st.get("ultime") or (st.get("ente_poche") or {}).get("ultime") or []))
         tab = (f'<h2>Le ultime gare {st["cat"]} di {e(a.get("ente") or "questo ente")}</h2><div style="overflow-x:auto"><table class="u"><tr><th>Mese</th><th>Oggetto</th><th>Base</th><th>Ribasso</th><th>Offerte</th><th>Vincitore</th></tr>{righe}</table></div>') if righe else ""
-        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso tipico dei vincitori</h2>
+        blocco_st = f"""<div class="card"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>
 <div class="imp">{virgola(st['med'])}%</div><p class="uff">Ribasso mediano di {e(st.get('descr', ''))} ({anni_txt()}). Metà delle gare tra <b>{virgola(st['p25'])}%</b> e <b>{virgola(st['p75'])}%</b> · {st['n']} gare{(' · in media ' + str(round(st['off'])) + ' offerte') if st.get('off') else ''}.</p>
 {blocco_concorrenza(co, rq)}
 {pag_resta(st, ac)}

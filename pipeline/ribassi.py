@@ -35,8 +35,14 @@ def macro(reg):
     r = (reg or "").upper()
     return "N" if r in NORD else "C" if r in CENTRO else "S"
 # errore medio misurato nel test (secondo semestre 2025), per dire al cliente quanto fidarsi
-ERRORE = {("prezzo", "aperta"): 1.9, ("prezzo", "negoziata"): 6.8, ("prezzo", "altro"): 5.9,
-          ("oepv", "aperta"): 6.8, ("oepv", "negoziata"): 7.8}
+# Dal 21/12/2026 (Pierfranco: "dare i dati all'impresa, niente ribasso consigliato"): il numero mostrato è la MEDIANA DELLE
+# 10 GARE PIÙ SIMILI, le stesse elencate nella scheda, così l'impresa può verificarlo riga per riga. Niente modello.
+# Errore misurato senza guardare il futuro (tools/test_ribassi/backtest_v2.py, 2o semestre 2025, 3.806 gare):
+# scostamento medio e mediano (punti) tra questo valore e il ribasso vero di aggiudicazione.
+ERRORE = {("prezzo", "aperta"): 2.1, ("prezzo", "negoziata"): 6.9, ("prezzo", "altro"): 5.9,
+          ("oepv", "aperta"): 6.9, ("oepv", "negoziata"): 7.4}
+ERRORE_MED = {("prezzo", "aperta"): 0.9, ("prezzo", "negoziata"): 5.0, ("oepv", "aperta"): 4.7, ("oepv", "negoziata"): 4.7}
+USA_MODELLO = False     # il modello resta nel codice ma non decide più il numero mostrato
 TIPI = [("cimitero", r"cimiter"), ("illuminaz", r"illuminaz|pubblica illuminazione"), ("verde", r"verde|parco|giardin|alberat"),
         ("sport", r"stadio|campo sport|impianto sport|piscina"), ("ponte", r"ponte|viadott|cavalcavia"),
         ("idraulica", r"fogn|idric|acquedott|depurat|condott|rete idrica|fossi|canal|alveo|fiume|torrent"),
@@ -254,7 +260,13 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
         z = [(x["rib"], math.exp(-p)) for p, _, x in larghe if lo <= x["n"] <= hi]
         if len(z) >= 8 and proc == "negoziata":
             scen.append({"quando": txt, "med": _wq(z, .5), "n": len(z)})
-    nn = sorted(x["n"] for _, _, x in top if x["n"])
+    dieci = sorted(x["rib"] for _, _, x in top[:10])
+
+    def _pc(v, q):
+        k = (len(v) - 1) * q; f = int(k); c = min(f + 1, len(v) - 1)
+        return v[f] + (v[c] - v[f]) * (k - f)
+    med, p25, p75 = _pc(dieci, .5), _pc(dieci, .25), _pc(dieci, .75)
+    nn = sorted(x["n"] for _, _, x in top[:10] if x["n"])
     simili = [{"d": x["da"].strftime("%Y-%m"), "ente": x["ente"], "prov": x["prov"], "g": x["ogg"], "i": round(x["imp"]),
                "r": round(x["rib"], 2), "o": x["n"] or None, "v": x["vinc"], "stesso_ente": bool(cf) and x["cf"] == cf,
                "cat": x["cat"], "km": None if d is None else round(d)}
@@ -265,10 +277,13 @@ def stima(cf, prov, reg, cat, importo, crit, proc, testo, cpv="", oggi=None, com
            ("" if raggio is None else ", per metà nello stesso comune o in quelli accanto" if raggio < 8 else f", per metà entro {raggio} km")
     err = ERRORE.get((crit or "", proc))
     affid = ("alta" if err is not None and err <= 2.5 else "media" if err is not None and err <= 5 else "bassa")
-    out = {"med": med, "p25": p25, "p75": p75, "n": len(top), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
+    out = {"med": round(med, 2), "p25": round(p25, 2), "p75": round(p75, 2), "min": round(dieci[0], 2), "max": round(dieci[-1], 2), "n": len(dieci),
+           "errore_mediano": ERRORE_MED.get((crit or "", proc)), "offerte_tipiche": nn[len(nn) // 2] if nn else None,
            "simili": simili, "scenari": scen, "affidabilita": affid, "errore_storico": err, "zona": zona,
            "crit": crit, "proc": proc, "tipo": tipo, "stessa_categoria": stessa_cat, "raggio_km": raggio, "med_gemelle": med,
            "_distrib": distrib}
+    if not USA_MODELLO:
+        return out
     try:
         pm = previsione_modello(cf, reg, cat, crit, proc, tipo, li, med, p25, p75, top, oggi)
     except Exception as ex:
