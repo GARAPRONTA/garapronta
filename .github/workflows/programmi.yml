@@ -1,0 +1,35 @@
+name: Programmi triennali dei lavori (MIT)
+on:
+  schedule:
+    - cron: '41 1 * * 1'      # ogni lunedì notte
+  push:
+    paths: ['tools/programmi_build.py', '.github/workflows/programmi.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: programmi, cancel-in-progress: false }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/progcache
+          key: progcache-${{ github.run_id }}
+          restore-keys: progcache-
+      - name: Programmi (prima Abruzzo e Lazio, poi il resto d'Italia)
+        run: python -u tools/programmi_build.py 013 012 001 002 003 004 005 006 007 008 009 010 011 014 015 016 017 018 019 020
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s && cp -r indici/programmi /tmp/s/
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && mkdir -p indici && cp -r /tmp/s/programmi indici/
+            git add indici/programmi; git diff --cached --quiet && exit 0
+            git commit -q -m "Programmi triennali dei lavori $(date +%F)" && git push -q origin HEAD:main && exit 0; sleep 7
+          done; exit 1
