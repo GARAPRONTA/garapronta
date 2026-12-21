@@ -972,70 +972,54 @@ def aggiorna_seguiti(key):
     return len(cambi)
 
 
-# ---------------------------------------------------------------- fino a che ribasso conviene
-# I prezzi del prezzario sono costo di cantiere + spese generali + utile (allegato I.7: spese generali 13-17%, utile 10%).
-# Non conosciamo le spese generali della singola impresa: mostriamo il ribasso limite per ogni livello, e decide lei.
-SG, UTILE = 0.15, 0.10
-RICARICO = (1 + SG) * (1 + UTILE)  # 1,265: prezzo di prezzario = costo di cantiere x 1,265
-LIVELLI_SG = (10, 13, 15, 17)
-
-
-def ribasso_limite(sg=15, diff_prezzi=0.0, q_fissa=0.0):
-    """Ribasso oltre il quale l'impresa non copre costi di cantiere + le SUE spese generali (utile zero).
-    diff_prezzi = prezzi del progetto rispetto al prezzario in vigore (%); q_fissa = manodopera non ribassabile (% dei lavori)."""
-    q = q_fissa / 100
-    x = (1 + sg / 100) / (RICARICO * (1 + diff_prezzi / 100))   # ricavo minimo, in frazione dell'importo
-    return max(0.0, (1 - (x - q) / (1 - q)) * 100) if q < 1 else 0.0
-
-
+# ---------------------------------------------------------------- prima di decidere il ribasso
+# Le spese generali e l'utile sono dati dell'impresa: non li ipotizziamo (decisione del 21/12/2026). La scheda dà solo i fatti
+# letti dai documenti che servono all'impresa per fare i suoi conti: quota soggetta a ribasso, manodopera, prezzi del progetto.
 def resta(st, ac):
-    """Dati per il riquadro 'Fino a che ribasso conviene'."""
+    """Fatti per il riquadro 'Prima di decidere il ribasso' (nessuna ipotesi sui costi dell'impresa)."""
     ag = (ac or {}).get("aggiornato") or {}
     if ag.get("diff") is not None and ag.get("coperto", 0) >= 50:
-        d, verificato = ag["diff"], True
+        d, cop, verificato = ag["diff"], ag.get("coperto"), True
     else:
         cf_ = (ac or {}).get("confronto") or {}
-        d, verificato = (cf_.get("diff", 0.0) if cf_ else 0.0), bool(cf_)
-    q = ((ac or {}).get("manodopera") or {}).get("quota", 0.0)
-    return {"limiti": [(sg, ribasso_limite(sg, d, q)) for sg in LIVELLI_SG], "diff": d, "verificato": verificato, "q_fissa": q,
-            "med": (st or {}).get("med"), "p25": (st or {}).get("p25"), "p75": (st or {}).get("p75")}
+        d, cop, verificato = (cf_.get("diff") if cf_ else None), (cf_.get("coperto") if cf_ else None), bool(cf_)
+    md = (ac or {}).get("manodopera") or {}
+    return {"diff": d, "coperto": cop, "verificato": verificato, "q_fissa": md.get("quota", 0.0), "euro_mano": md.get("importo")}
+
+
+def _righe_resta(r):
+    out = []
+    if r["q_fissa"]:
+        em = f" ({euro(r['euro_mano'])})" if r.get("euro_mano") else ""
+        out.append(f"Costi della manodopera{em}: {virgola(r['q_fissa'])}% dei lavori. Per l'art. 41, comma 14, del codice sono scorporati "
+                   f"dall'importo soggetto a ribasso, quindi il tuo ribasso pesa sul {virgola(round(100 - r['q_fissa'], 1))}% dei lavori; "
+                   f"puoi comunque dimostrare un costo più basso grazie a un'organizzazione aziendale più efficiente. "
+                   f"Controlla nei punti da chiarire se i documenti di questa gara dicono cose diverse.")
+    if r["diff"] is not None and r["verificato"]:
+        d = r["diff"]
+        verso = "in linea con" if abs(d) < 1 else (f"il {virgola(round(abs(d), 1))}% {'sotto' if d < 0 else 'sopra'}")
+        cop = f", confronto fatto su{'ll' if str(round(r['coperto'])).startswith(('8','11')) else 'l'}{"'" if str(round(r['coperto'])).startswith(('8','11')) else ' '}{virgola(round(r['coperto']))}% dell'importo" if r.get("coperto") else ""
+        out.append(f"Prezzi del progetto: {verso} il prezzario in vigore{cop}. Con prezzi sotto prezzario lo stesso ribasso ti lascia meno margine.")
+    return out
 
 
 def pag_resta(st, ac):
-    r = resta(st, ac)
-    med = r["med"]
-    righe = ""
-    for sg, lim in r["limiti"]:
-        if med is None:
-            giud = ""
-        elif med <= lim - 3:
-            giud = '<span style="color:#1f9d55">il ribasso che vince di solito sta sotto</span>'
-        elif med <= lim:
-            giud = '<span style="color:#b45309">il ribasso che vince di solito è vicino</span>'
-        else:
-            giud = '<span style="color:#c2410c">il ribasso che vince di solito è oltre</span>'
-        righe += (f'<tr><td>Spese generali {sg}%</td><td style="text-align:right"><b>{virgola(round(lim, 1))}%</b></td>'
-                  f'<td>{giud}</td></tr>')
-    nota = (f"Prezzi del progetto verificati voce per voce sul prezzario in vigore ({'in linea' if abs(r['diff']) < 1 else virgola(round(r['diff'], 1)) + '%'})."
-            if r["verificato"] else "Calcolo fatto supponendo che i prezzi del progetto siano quelli del prezzario regionale.")
-    if r["q_fissa"]:
-        nota += (f" Il ribasso si applica solo al {virgola(round(100 - r['q_fissa'], 1))}% dei lavori: i costi della manodopera "
-                 f"({virgola(r['q_fissa'])}%) per legge non si ribassano.")
-    return f"""<h2>Fino a che ribasso conviene</h2><p class="uff">Il ribasso oltre il quale non copri i costi di cantiere e le tue spese generali (utile zero). Leggi la riga delle tue spese generali.</p>
-<table class="u"><tr><th>Le tue spese generali</th><th style="text-align:right">Ribasso limite</th><th></th></tr>{righe}</table>
-<p class="f" style="text-align:left;margin-top:8px">I prezzi dei prezzari comprendono le spese generali (13-17%) e l'utile d'impresa (10%) previsti dall'allegato I.7 del codice: il ribasso limite è il punto in cui l'utile si azzera. {nota} Non è un consiglio d'offerta: se compri i materiali sotto prezzario o hai squadre più produttive, il tuo limite è più alto.</p>"""
+    righe = _righe_resta(resta(st, ac))
+    if not righe:
+        return ""
+    li = "".join(f"<li>{x}</li>" for x in righe)
+    return f"""<h2>Prima di decidere il ribasso</h2><ul class="uff" style="padding-left:18px;margin:6px 0">{li}</ul>
+<p class="f" style="text-align:left;margin-top:8px">Fino a che ribasso ti conviene arrivare dipende dai tuoi costi e dal margine che vuoi: lo decidi tu.</p>"""
 
 
 def blocco_resta(r):
-    """Email: una riga sola, senza giudizi sul margine."""
-    if not r:
+    """Email: i fatti, senza ipotesi sui costi dell'impresa."""
+    righe = _righe_resta(r) if r else []
+    if not righe:
         return ""
-    lim = dict(r["limiti"])
-    med = f"Il ribasso che vince di solito è {virgola(r['med'])}%. " if r.get("med") is not None else ""
     return f"""<div style="margin-top:10px;background:#fbfbfd;border:1px solid #ececf0;border-radius:14px;padding:12px 14px">
-<div style="font-size:12px;color:{INK2}">Fino a che ribasso conviene</div>
-<div style="font-size:12px;color:{INK};margin-top:4px">{med}Oltre il <b>{virgola(round(lim[10], 1))}%</b> lavori senza utile se le tue spese generali sono il 10%, oltre il <b>{virgola(round(lim[15], 1))}%</b> se sono il 15%.</div>
-<div style="font-size:11px;color:{INK3};margin-top:4px">{"Prezzi del progetto verificati sul prezzario in vigore" if r["verificato"] else "Supponendo prezzi da prezzario regionale"}{", manodopera non ribassabile già considerata" if r["q_fissa"] else ""}. Non è un consiglio d'offerta.</div></div>"""
+<div style="font-size:12px;color:{INK2}">Prima di decidere il ribasso</div>
+{"".join(f'<div style="font-size:12px;color:{INK};margin-top:4px">{x}</div>' for x in righe)}</div>"""
 
 
 def virgola(x):
@@ -2047,12 +2031,12 @@ def pagina_gara(a, it, tipo):
         if mo or si:
             pezzi = []
             if mo:
-                pezzi.append(f'<b>costi della manodopera {euro(mo["importo"])}</b> ({virgola(mo["quota"])}% dei lavori): per legge non si ribassano, '
-                             f'quindi il ribasso si applica solo al resto')
+                pezzi.append(f'<b>costi della manodopera {euro(mo["importo"])}</b> ({virgola(mo["quota"])}% dei lavori): scorporati dall’importo soggetto a ribasso (art. 41, comma 14, del codice), '
+                             f'salvo dimostrare un costo più basso grazie a un\'organizzazione aziendale più efficiente')
             if si:
                 pezzi.append(f'<b>costi della sicurezza {euro(si["importo"])}</b>, pagati per intero e fuori dal ribasso')
             nota_lav = (f'<h2>Costo del lavoro e sicurezza</h2><p>{"; ".join(pezzi)}.</p>'
-                        f'<p class="uff" style="font-size:12px;margin-top:4px">Fonte: {e((mo or si)["fonte"])}. Il ribasso limite qui sopra tiene già conto della manodopera non ribassabile.</p>')
+                        f'<p class="uff" style="font-size:12px;margin-top:4px">Fonte: {e((mo or si)["fonte"])}.</p>')
 
         # voci da guardare: prezzi del progetto contro il prezzario in vigore (fatti, non stime di margine)
         pes = [r for r in el if r.get("diff") is not None and not r.get("verifica") and ac["totale"] and r["imp"] / ac["totale"] >= 0.02]

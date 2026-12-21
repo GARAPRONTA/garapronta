@@ -11,7 +11,7 @@ SEZIONI = {   # nome breve -> titolo della sezione nella scheda
     "cantiere": "Il cantiere",
     "ribassi": "Quanto si ribassa per vincere",
     "concorrenti": "Contro chi giochi",
-    "ribasso_limite": "Fino a che ribasso conviene",
+    "ribasso_limite": "Prima di decidere il ribasso",
     "conti": "Computo e progetto: i conti tornano?",
     "computo": "Analisi del computo metrico",
     "voci_peso": "Le voci che pesano di più",
