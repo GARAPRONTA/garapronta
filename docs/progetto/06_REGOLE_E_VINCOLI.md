@@ -89,3 +89,8 @@
   vere verificate (soglia pubblicata + esito ANAC coerente) e dalla taratura sullo storico (tools/test_curva/LEGGIMI.md).
 - Se i documenti non dicono se c'è l'esclusione automatica: due colonne, mai una scelta inventata.
 - Raccolta soglie: solo pagine pubbliche, 1 s di pausa, il programma si presenta come GaraPronta.
+
+## 21/12/2026 · Gare a inviti e programmi triennali
+- Gare a inviti: si leggono solo elenchi pubblici senza verifiche anti-bot (famiglia TuttoGare/ASMECOMM, table.php). Acquisti Telematici (Digital PA) risponde con una pagina di verifica: esclusa, non si aggira. Maggioli PortaleAppalti non mostra le negoziate e ha un captcha nella ricerca: escluso.
+- Programmi triennali: consultazione pubblica MIT (WSConsultProg), una richiesta ogni 0,4 s. Costo dell'intervento = come nella scheda D (risorse + spese già sostenute). Livelli di progettazione solo dalla tabella E.2 (codici 1, 2, 4, 5); il codice 3 non ha etichetta e non si mostra.
+- Certificati: per i siti con catena Sectigo incompleta si aggiungono intermedio e radice pubblici (tools/ca), mai disattivare la verifica.
