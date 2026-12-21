@@ -21,6 +21,7 @@ CACHE = "/tmp/progcache"
 os.makedirs(CACHE, exist_ok=True)
 os.makedirs("indici/programmi", exist_ok=True)
 t0 = time.time()
+BUDGET = float(os.environ.get("BUDGET_MIN", "240")) * 60   # oltre, si salva quello che c'è e si riprende alla volta dopo (cache)
 
 
 def req(url, body=None):
@@ -54,6 +55,9 @@ def euro_int(x):
 def main():
     regioni = sys.argv[1:] or list(REG)
     for reg in regioni:
+        if time.time() - t0 > BUDGET:
+            print("tempo finito: le altre regioni alla prossima volta", flush=True)
+            break
         L = lista(reg)
         scelti = {}
         for x in L:
@@ -68,6 +72,8 @@ def main():
             cp = f"{CACHE}/{x['id']}.json"
             if os.path.exists(cp):
                 p = json.load(open(cp))
+            elif time.time() - t0 > BUDGET:
+                continue
             else:
                 try:
                     p = req(f"{B}/Xml?id={x['id']}")
