@@ -27,10 +27,8 @@
   "ente": "Roma Capitale",
   "giorno": "2026/08/06",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (errore URLError)"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BC9F6F3141": {
@@ -110,7 +108,7 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
+   "mancano 1 documenti dei 13 elencati sulla pagina"
   ],
   "computi": []
  },
@@ -1743,8 +1741,9 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (bloccata (HTTP 500))"
+   "documenti non scaricati (nessun file trovato)"
   ],
+  "senza_documenti": "dopo 4 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BE59600877": {
