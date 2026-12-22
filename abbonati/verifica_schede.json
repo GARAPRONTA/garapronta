@@ -1,19 +1,15 @@
 {
- "gare": 44,
- "complete": 26,
+ "gare": 39,
+ "complete": 22,
  "dettaglio": {
   "BA32C117F7": {
    "ente": "Roma Capitale",
    "manca": [
     "partecipa",
-    "ribassi"
+    "ribassi",
+    "concorrenti"
    ],
    "computo": true
-  },
-  "BC9F6F206E": {
-   "ente": "Roma Capitale",
-   "manca": [],
-   "computo": false
   },
   "BC9F6F3141": {
    "ente": "Roma Capitale",
@@ -35,50 +31,9 @@
    "manca": [],
    "computo": false
   },
-  "BDD1D9E083": {
-   "ente": "Consip S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
-   "computo": false
-  },
-  "BDD1D9F156": {
-   "ente": "Consip S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
-   "computo": false
-  },
-  "BDD1D99C5F": {
-   "ente": "Consip S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
-   "computo": false
-  },
-  "BDD1D9AD32": {
-   "ente": "Consip S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
-   "computo": false
-  },
   "BDDD562671": {
    "ente": "Amministrazione Provinciale di Viterbo",
    "manca": [],
-   "computo": true
-  },
-  "BDDC99489B": {
-   "ente": "Ministero Infrastrutture e Trasporti-alle Oopp Lazio Abruzzo Sardegna Sede di Roma",
-   "manca": [
-    "DOCUMENTI INCOMPLETI",
-    "cosa_si_fa",
-    "in_breve"
-   ],
    "computo": true
   },
   "BDEB9D9F6E": {
@@ -103,7 +58,9 @@
   },
   "BE0A810639": {
    "ente": "Comune di Pescara",
-   "manca": [],
+   "manca": [
+    "concorrenti"
+   ],
    "computo": true
   },
   "BE1073389A": {
@@ -208,6 +165,7 @@
    "manca": [
     "DOCUMENTI INCOMPLETI",
     "cosa_si_fa",
+    "concorrenti",
     "in_breve"
    ],
    "computo": true
@@ -254,12 +212,16 @@
   },
   "BE4A853596": {
    "ente": "Anas - Societa' per Azioni",
-   "manca": [],
+   "manca": [
+    "concorrenti"
+   ],
    "computo": false
   },
   "BE51C27B2F": {
    "ente": "Comune di Pescara",
-   "manca": [],
+   "manca": [
+    "concorrenti"
+   ],
    "computo": true
   },
   "BE4FD6AD7A": {
@@ -280,6 +242,15 @@
   "BE5EDD1062": {
    "ente": "Comune di Ferentino",
    "manca": [],
+   "computo": false
+  },
+  "BE65386EC7": {
+   "ente": "Comune di Casoli",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "cosa_si_fa",
+    "in_breve"
+   ],
    "computo": false
   }
  }
