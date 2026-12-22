@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 446 su 723 (62%)**
 - Sulle gare con documenti pubblici (escluse 47 a inviti): **66%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 446 |
-| nessun file trovato | 132 |
-| bloccata | 49 |
+| nessun file trovato | 135 |
+| bloccata | 48 |
 | documenti riservati agli invitati | 47 |
-| sito non raggiungibile ora | 39 |
+| sito non raggiungibile ora | 37 |
 | troppo lenta | 7 |
 | progetto su cloud da scaricare dall'Italia | 2 |
 | link senza file | 1 |
@@ -23,10 +23,10 @@ Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi
 | Motivo | Gare |
 |---|---|
 | da sistemare (lettore o sito) | 77 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 59 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 60 |
 | gara a inviti (documenti solo agli invitati) | 47 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 44 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 38 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 37 |
 | gara già chiusa: l'ente ha tolto i documenti | 12 |
 
 ## Piattaforme con più gare perse
@@ -36,10 +36,10 @@ Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi
 | Traspare | 41 | 48 | nessun file trovato 17, bloccata 15, sito non raggiungibile ora 11, documenti riservati agli invitati 4, link senza file 1 |
 | Maggioli PortaleAppalti | 125 | 25 | sito non raggiungibile ora 14, nessun file trovato 9, progetto su cloud da scaricare dall'Italia 2 |
 | TuttoGare | 40 | 25 | documenti riservati agli invitati 24, nessun file trovato 1 |
-| www.acquistinretepa.it | 1 | 17 | nessun file trovato 11, troppo lenta 4, bloccata 1, sito non raggiungibile ora 1 |
+| www.acquistinretepa.it | 1 | 17 | nessun file trovato 12, troppo lenta 4, bloccata 1 |
 | acquisti.stradeanas.it | 15 | 16 | bloccata 12, nessun file trovato 4 |
 | piattaforma.asmecomm.it | 29 | 12 | documenti riservati agli invitati 12 |
-| app.albofornitori.it | 0 | 12 | nessun file trovato 11, bloccata 1 |
+| app.albofornitori.it | 0 | 12 | nessun file trovato 12 |
 | intercenter.regione.emilia-romagna.it | 27 | 7 | nessun file trovato 6, troppo lenta 1 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 2 | 7 | documenti riservati agli invitati 7 |
 | www.sintel.regione.lombardia.it | 13 | 6 | nessun file trovato 6 |
@@ -55,7 +55,7 @@ Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi
 | servizi.comune.seregno.mb.it | 0 | 3 | bloccata 3 |
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | publicasaspa.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
-| www.halleyweb.com | 0 | 2 | nessun file trovato 1, sito non raggiungibile ora 1 |
+| www.halleyweb.com | 0 | 2 | nessun file trovato 2 |
 | sac3.halleysac.it | 0 | 2 | sito non raggiungibile ora 2 |
 | eappalti.regione.fvg.it | 0 | 2 | nessun file trovato 2 |
 | www.comune.monte-marenzo.lc.it | 0 | 2 | nessun file trovato 2 |
@@ -70,7 +70,7 @@ Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi
 |---|---|---|---|---|
 | 2026/12/21 | BE65518A86 | Traspare | sito non raggiungibile ora (riprovo) | https://www.coselag.it/it/amministrazione-trasparente-72533 |
 | 2026/12/21 | BE654E5073 | Traspare | bloccata (HTTP 403) | https://cuclungro.traspare.com/announcements/622 |
-| 2026/12/21 | BE645056B9 | app.albofornitori.it | bloccata (HTTP 504) | https://app.albofornitori.it/alboeproc/albo_provinciafermo |
+| 2026/12/21 | BE645056B9 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_provinciafermo |
 | 2026/12/21 | BE640D0DF2 | amibus.acquistitelematici.it | nessun file trovato | https://amibus.acquistitelematici.it/tender/2514 |
 | 2026/12/21 | BE63FE6CD8 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/esop/guest/go/opportunity/detail?opportunityId=25740 |
 | 2026/12/21 | BE635EE2E1 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129539 |
@@ -86,10 +86,10 @@ Ultimo aggiornamento: 22/12/2026 01:12 · 29 giorni · 723 gare di lavori (bandi
 | 2026/12/18 | BE5D90FF1D | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=ebdb8707-9d49-424f-b |
 | 2026/12/18 | BE5A69036E | consorziobaraggia.acquistitelematici.it | nessun file trovato | https://consorziobaraggia.acquistitelematici.it/tender/4782 |
 | 2026/12/18 | BE5A49B5FD | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=5af9fb27-1d66-4d9f-a |
-| 2026/12/18 | BE5A48C99B | www.halleyweb.com | sito non raggiungibile ora (riprovo) | https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/bandi |
+| 2026/12/18 | BE5A48C99B | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/bandi |
 | 2026/12/18 | BE5A290665 | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=464407c9-be60-451e-b |
 | 2026/12/18 | BE58A5FFC2 | consorziobaraggia.acquistitelematici.it | nessun file trovato | https://consorziobaraggia.acquistitelematici.it/tender/4781 |
-| 2026/12/18 | BE5605E61D | www.acquistinretepa.it | sito non raggiungibile ora (riprovo) | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
+| 2026/12/18 | BE5605E61D | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
 | 2026/12/18 | BE51D084DE | sismaischia.acquistitelematici.it | nessun file trovato | https://sismaischia.acquistitelematici.it/ |
 | 2026/12/18 | BE488F9652 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_cev?customEntryView=elencoBandiAlboByLinkEntry |
 | 2026/12/17 | BE570F02BA | TuttoGare | documenti riservati agli invitati | https://cucsimericrichi.tuttogare.it/gare/dettaglio.php?codice=394 |
