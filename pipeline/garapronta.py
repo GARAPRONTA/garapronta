@@ -2270,7 +2270,7 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
     if not st and (co or ac or (rq or {}).get("esclusione")):
         blocco_st = ('<div class="card" id="ribasso"><h2 style="margin-top:0;color:#007aff">Concorrenza e ribasso</h2>'
                      '<p class="uff">Non ci sono abbastanza gare simili già aggiudicate per dare un ribasso di riferimento.</p>'
-                     + _PR.da_sapere(resta(None, ac), _PR.soglia(None, rq)[0], criterio(it), contesa, aiuti) + _PR.chi_vince(co, aiuti) + '</div>')
+                     + _PR.fatti(_PR.da_sapere(resta(None, ac), _PR.soglia(None, rq)[0], criterio(it), contesa, aiuti, _PR.soglia(None, rq)[1]), _PR.chi_vince(co, aiuti)) + '</div>')
     blocco_req = blocco_partecipa(a, it, rq) if tipo == "bando" or rq or it.get("cat") else ""
     blocco_dt = blocco_date(a, it, rq)
     blocco_coe = ""

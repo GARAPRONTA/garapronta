@@ -110,3 +110,9 @@
 - Barre per numero di offerte solo nelle negoziate e solo se il ribasso sale davvero (funzione sale()); se no i puntini.
 - Se metà delle gare è più larga di 8 punti: avviso "Ribassi molto diversi tra loro".
 - Titoli delle gare: dal testo ANAC intero, tolta la formula burocratica; "Impresa inesistente" (dato ANAC mancante) non si mostra.
+
+### 22/12/2026 mattina · Secondo disegno (approvato, sostituisce puntini, riquadri e riquadro giallo)
+- Etichetta: distanza fra il 25° e il 75° percentile delle gare elencate: fino a 2 punti "molto vicini", fino a 8 "abbastanza vicini", oltre "molto diversi".
+- Se "molto diversi" il numero grande è la forchetta minimo-massimo; la media (o il valore centrale) sta nella frase sotto.
+- Barra unica 0-40% (0-60% se serve) al posto dei puntini impilati. 4 gare in vista, le altre con un tocco. Fatti e "Chi vince" in righe da toccare.
+- Sempre visibile: "Dati ANAC del passato, non una previsione" e, dove l'errore medio supera 5 punti, "In questo tipo di gara il dato è poco preciso".

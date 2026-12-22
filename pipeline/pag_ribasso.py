@@ -1,7 +1,7 @@
-"""Sezione "Ribasso nelle gare simili" della scheda (disegno del 21-22/12/2026, approvato da Pierfranco).
+"""Sezione "Ribasso nelle gare simili" della scheda (secondo disegno, 22/12/2026, approvato da Pierfranco).
 
-Ordine: numero grande -> distribuzione (puntini, oppure barre per numero di offerte nelle negoziate) -> tre riquadri ->
-le gare una per una -> da sapere prima di offrire -> chi vince -> affidabilità e metodo in piccolo.
+Ordine: numero grande (o la forchetta, se i ribassi sono sparsi) -> etichetta -> barra sottile -> una frase -> barre per numero
+di offerte (solo negoziate, solo se il ribasso sale) -> le gare in elenco, 4 in vista -> fatti da toccare -> metodo in piccolo.
 Solo dati: nessuna parola che consiglia un ribasso."""
 import html
 import json
@@ -12,28 +12,37 @@ MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "n
 e = html.escape
 
 CSS = """
-.rb-big{font-size:52px;font-weight:700;letter-spacing:-.045em;line-height:1;margin:10px 0 8px;font-variant-numeric:tabular-nums}
-.rb-plot{display:block;width:100%;max-width:440px;height:auto;margin:18px auto 0}
-.rb-cap{font-size:12px;color:#86868b;text-align:center;margin-top:2px}
-.rb-t{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 0}
-.rb-t div{background:#f5f5f7;border-radius:14px;padding:11px 13px;font-size:12px;color:#6e6e73;line-height:1.35}
-.rb-t b{display:block;font-size:16px;color:#1d1d1f;letter-spacing:-.02em;line-height:1.25;margin-bottom:1px}
-@media(max-width:560px){.rb-t{grid-template-columns:1fr 1fr} .rb-t div:last-child:nth-child(odd){grid-column:1/-1}}
-.rb-h{font-size:17px;margin:26px 0 8px}
-.rb-r{display:flex;gap:14px;align-items:center;padding:13px 0;border-top:1px solid #f0f0f3}
-.rb-l{flex:1;min-width:0;font-size:12px;color:#86868b;line-height:1.4;overflow-wrap:anywhere}
-.rb-l strong{display:block;font-size:14px;font-weight:600;color:#1d1d1f;line-height:1.35;margin:2px 0}
-.rb-l span{color:#3a3a3c;font-weight:500}
-.rb-p{font-size:19px;font-weight:700;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums}
-.rb-m>summary{cursor:pointer;list-style:none;text-align:center;padding:12px;border-radius:14px;background:#f5f5f7;color:#007aff;font-weight:600;font-size:14px;margin-top:4px}
+#ribasso{padding:26px 24px}
+.rb-k{font-size:15px;font-weight:600;color:#6e6e73;margin:0;letter-spacing:-.01em}
+.rb-big{font-size:68px;font-weight:700;letter-spacing:-.055em;line-height:1;margin:6px 0 13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rb-big small{display:inline;margin:0;font-size:.55em;letter-spacing:-.02em;font-weight:600;color:#86868b}
+.rb-big.due{font-size:min(56px,14.2vw)} .rb-big.lungo{font-size:min(50px,12.4vw)}
+.rb-et{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:6px 12px}
+.rb-et.v{background:#e8f7ee;color:#1a7f45} .rb-et.g{background:#fff6e0;color:#8a6100} .rb-et.d{background:#fff0e6;color:#b4490b}
+.rb-tr{position:relative;height:14px;border-radius:9px;background:#f0f0f3;margin:26px 6px 8px}
+.rb-tr u{position:absolute;top:0;bottom:0;border-radius:9px;background:#cfe4ff}
+.rb-tr i{position:absolute;top:1px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#007aff;opacity:.45}
+.rb-sc{display:flex;justify-content:space-between;font-size:11px;color:#86868b}
+.rb-s{font-size:15px!important;line-height:1.5;color:#3a3a3c;margin:14px 0 0!important}
+.rb-h{font-size:18px;letter-spacing:-.02em;margin:30px 0 4px}
+.rb-r{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #f0f0f3}
+.rb-p{width:80px;flex:none;font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums}
+.rb-x{flex:1;min-width:0;font-size:12.5px;line-height:1.45;color:#6e6e73;overflow-wrap:anywhere}
+.rb-x strong{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;font-weight:600;color:#1d1d1f;line-height:1.35;margin-bottom:1px}
+.rb-x span{display:block} .rb-x .v{color:#3a3a3c;font-weight:500}
+.rb-m>summary,.rb-c>summary{cursor:pointer;list-style:none;color:#007aff;font-weight:600;font-size:15px;padding:14px 0 0}
+.rb-m>summary::-webkit-details-marker,.rb-q>summary::-webkit-details-marker,.rb-c>summary::-webkit-details-marker{display:none}
 .rb-m[open]>summary{display:none}
-.rb-n{background:#fff8ec;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5}
-.rb-n p{font-size:14px} .rb-n p+p{margin-top:9px} .rb-n a{color:#007aff;text-decoration:none;font-weight:600}
-.rb-b{display:grid;grid-template-columns:104px 1fr 58px;gap:10px;align-items:center;font-size:13px;margin-top:11px}
+.rb-q{border-bottom:1px solid #f0f0f3}
+.rb-q>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;font-weight:500;line-height:1.4;padding:13px 0}
+.rb-q>summary::after{content:"";flex:none;width:7px;height:7px;margin-right:4px;border:solid #b0b0b5;border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .2s}
+.rb-q[open]>summary::after{transform:rotate(45deg)}
+.rb-q p{font-size:14px;line-height:1.5;color:#6e6e73;padding:0 0 14px} .rb-q a{color:#007aff;text-decoration:none;font-weight:600}
+.rb-b{display:grid;grid-template-columns:104px 1fr 62px;gap:10px;align-items:center;font-size:13px;margin-top:11px}
 .rb-b i{display:block;height:12px;border-radius:0 6px 6px 0;background:#007aff}
 .rb-b b{text-align:right;font-size:15px;font-variant-numeric:tabular-nums}
-.rb-f{font-size:12px;color:#86868b;line-height:1.5;margin-top:22px}
-.rb-f summary{cursor:pointer;list-style:none;color:#007aff;font-weight:600;font-size:13px;margin-top:6px} .rb-f p{font-size:12px;margin-top:6px}
+.rb-f{font-size:12px;color:#86868b;line-height:1.5;margin-top:20px} .rb-f p{font-size:12px;margin-top:6px}
+.rb-c>summary{font-size:13px;padding:6px 0 0}
 """
 
 
@@ -107,7 +116,7 @@ def _maiuscole(t):
     return re.sub(r":(?=[a-zà-ü])", ": ", t)
 
 
-def titolo_breve(oggetto, pulito, massimo=80):
+def titolo_breve(oggetto, pulito, massimo=58):
     """Cosa si fa, senza la formula burocratica davanti (procedura, articoli, PNRR) e senza codici in coda."""
     t = re.sub(r"\s+", " ", accenti(oggetto or "")).strip()
     t0 = t
@@ -144,7 +153,7 @@ def titolo_breve(oggetto, pulito, massimo=80):
             if len(via) > 30 or re.search(rf"\b(?:{_ATT})\b", via, re.I) or len(via.split()) < 2:
                 via = ""
             else:
-                massimo = 60
+                massimo = max(24, massimo - len(via) - 3)
         t = t[:massimo].rsplit(" ", 1)[0]
         t = re.sub(r"(?:[\s,;:\-–(]+(?:di|d|a|da|in|con|su|per|tra|e|ed|o|il|lo|la|i|gli|le|l|un|una|del|dello|della|dei|degli|delle|dell|al|allo|alla|ai|"
                    r"agli|alle|all|dal|dallo|dalla|dai|dagli|dalle|dall|nel|nella|nei|nelle|nell|sul|sulla|sui|sulle|presso|sito|sita|ex|n\.?|via)['’]?)+$", "", t, flags=re.I).strip(" ,.;:-–(") + "…" + (f" ({via})" if via else "")
@@ -200,30 +209,26 @@ def vincitore(v, pubblico):
 
 
 # ------------------------------------------------------------------ disegni
-def puntini(valori, centro):
-    """Ogni punto è una gara. Scala uguale per tutte le schede (0-40%), così 'ammucchiati' e 'sparsi' si vedono davvero."""
-    fine = 40 if max(valori) <= 40 else 60
-    X0, X1, D = 14, 326, 11.5
-    def x(v):
-        return X0 + (X1 - X0) * v / fine
-    messi = []                                 # posizione vera; se due punti si toccano, il secondo sale
-    for v in sorted(valori, key=lambda v: (abs(v - centro), v)):
-        cx, y = x(v), .5
-        while any((cx - a) ** 2 + ((y - b) * D) ** 2 < (D - .3) ** 2 for a, b in messi):
-            y += .25
-        messi.append((cx, y))
-    base = 26 + max(4.5, max(b for _, b in messi) + .5) * D
-    s = [f'<svg class="rb-plot" viewBox="0 0 340 {base + 24:.0f}" role="img" aria-label="Ribassi delle gare simili: da {pc(min(valori))} a {pc(max(valori))}, valore {pc(centro)}">']
-    s.append(f'<line x1="{X0}" x2="{X1}" y1="{base:.1f}" y2="{base:.1f}" stroke="#d2d2d7" stroke-width="1.5"/>')
-    for t in range(0, fine + 1, 10):
-        s.append(f'<line x1="{x(t):.1f}" x2="{x(t):.1f}" y1="{base:.1f}" y2="{base + 4:.1f}" stroke="#d2d2d7"/>'
-                 f'<text x="{x(t):.1f}" y="{base + 17:.1f}" font-size="10.5" fill="#86868b" text-anchor="middle">{t}%</text>')
-    cx = x(centro)
-    anc, tx = ("start", max(cx, X0)) if cx < 40 else ("end", min(cx, X1)) if cx > 300 else ("middle", cx)
-    s.append(f'<line x1="{cx:.1f}" x2="{cx:.1f}" y1="18" y2="{base:.1f}" stroke="#007aff" stroke-width="2"/>'
-             f'<text x="{tx:.1f}" y="12" font-size="12" font-weight="700" fill="#007aff" text-anchor="{anc}">{pc(centro)}</text>')
-    s += [f'<circle cx="{a:.1f}" cy="{base - D * b - 1:.1f}" r="{D / 2 - .6:.1f}" fill="#1d1d1f"/>' for a, b in messi] + ["</svg>"]
-    return "".join(s) + '<div class="rb-cap">Ogni punto è una gara</div>'
+def vicinanza(p25, p75):
+    """Quanto sono vicini i ribassi: distanza fra il primo e il terzo quarto delle gare. Descrive i dati, non consiglia."""
+    d = p75 - p25
+    return ("v", "Ribassi molto vicini tra loro") if d <= 2 else ("g", "Ribassi abbastanza vicini") if d <= 8 else ("d", "Ribassi molto diversi tra loro")
+
+
+def barra(valori):
+    """Ogni punto è una gara. Scala uguale per tutte le schede (0-40%, 0-60% se serve): vicine e sparse si vedono davvero."""
+    fine = 40 if max(valori) <= 40 else 60 if max(valori) <= 60 else 100
+    x = lambda v: v / fine * 100
+    lo, hi = min(valori), max(valori)
+    return (f'<div class="rb-tr" role="img" aria-label="Ribassi delle gare simili, da {pc(lo)} a {pc(hi)}">'
+            f'<u style="left:calc({x(lo):.2f}% - 7px);width:calc({x(hi - lo):.2f}% + 14px)"></u>'
+            + "".join(f'<i style="left:{x(v):.2f}%"></i>' for v in sorted(valori))
+            + f'</div><div class="rb-sc"><span>0%</span><span>{fine // 2}%</span><span>{fine}%</span></div>')
+
+
+def uno(x):
+    """Un decimale: 21.89 -> '21,9'. Sotto l'1% due decimali, per non scrivere 0,1 quando è 0,08."""
+    return pc(x)[:-1] if x < 1 else num(x + 1e-6)
 
 
 def sale(scenari):
@@ -236,32 +241,28 @@ def barre(scenari):
     mx = max(x["med"] for x in scenari) or 1
     r = "".join(f'<div class="rb-b"><span>{e(x["quando"])}</span><i style="width:{max(3, x["med"] / mx * 100):.0f}%"></i><b>{pc(x["med"])}</b></div>' for x in scenari)
     return (f'<h3 class="rb-h">Se offrono in tanti, il ribasso sale</h3>{r}'
-            '<p class="rb-cap" style="margin-top:10px">Ribasso di chi ha vinto, per numero di offerte. Quante saranno, prima della gara non si sa.</p>')
+            '<p style="font-size:12.5px;color:#86868b;margin-top:12px">Ribasso di chi ha vinto, per numero di offerte. Quante saranno, prima della gara non si sa.</p>')
 
 
 def righe_gare(gare, aiuti, mostra_ente=True):
-    """5 righe in vista, le altre con un tocco."""
-    def riga(x):
+    """Elenco: ribasso in colonna a sinistra. 4 gare in vista, le altre con un tocco."""
+    enti = [aiuti["ente"](x.get("ente") or "") for x in gare]
+    molte = sum(1 for x in gare if x.get("stesso_ente")) * 2 >= len(gare)     # se sono quasi tutte di questo ente, si scrive solo negli altri
+    def riga(x, ente):
         d = x.get("d") or ""
         mese = f"{MESI[int(d[5:7]) - 1]} {d[:4]}" if re.match(r"\d{4}-\d\d", d) else d
-        sopra = " · ".join(e(y) for y in ((aiuti["ente"](x.get("ente") or "") if mostra_ente else ""), mese) if y)
-        v = vincitore(x.get("v"), aiuti["pubblico"])
-        o = x.get("o")
-        sotto = " · ".join(y for y in (e(aiuti["euro"](x["i"])) if x.get("i") else "", (f"{o} offert{'a' if o == 1 else 'e'}" if o else ""),
-                                       f"vinta da <span>{e(v)}</span>" if v else "") if y)
-        return (f'<div class="rb-r"><div class="rb-l">{sopra}<strong>{e(titolo_breve(x.get("g"), aiuti["pulito"]))}</strong>{sotto}</div>'
-                f'<div class="rb-p">{pc(x["r"])}</div></div>')
-    R = [riga(x) for x in gare]
-    if len(R) <= 6:
+        v, o = vincitore(x.get("v"), aiuti["pubblico"]), x.get("o")
+        dati = " · ".join(y for y in (e(mese), e(aiuti["euro"](x["i"])) if x.get("i") else "", f"{o} offert{'a' if o == 1 else 'e'}" if o else "") if y).replace(" ", "\u00a0").replace("\u00a0·\u00a0", "\u00a0· ")
+        chi = "" if not mostra_ente or not ente or (molte and x.get("stesso_ente")) else f"<span>{e(ente)}</span>"
+        return (f'<div class="rb-r"><div class="rb-p">{pc(x["r"])}</div><div class="rb-x"><strong>{e(titolo_breve(x.get("g"), aiuti["pulito"]))}</strong>'
+                f'{chi}<span>{dati}</span>' + (f'<span class="v">Vinta da {e(v)}</span>' if v else "") + "</div></div>")
+    R = [riga(x, t) for x, t in zip(gare, enti)]
+    if len(R) <= 5:
         return "".join(R)
-    return "".join(R[:5]) + f'<details class="rb-m"><summary>Mostra le altre {len(R) - 5}</summary>{"".join(R[5:])}</details>'
+    return "".join(R[:4]) + f'<details class="rb-m"><summary>Vedi le altre {len(R) - 4} ›</summary>{"".join(R[4:])}</details>'
 
 
 # ------------------------------------------------------------------ pezzi di testo
-def riquadri(voci):
-    return '<div class="rb-t">' + "".join(f"<div><b>{e(a)}</b>{e(b)}</div>" for a, b in voci) + "</div>" if voci else ""
-
-
 def soglia(st, rq):
     """('si'|'no'|None, metodo) dai documenti: prima la lettura dedicata, poi quella dei requisiti."""
     s = (st or {}).get("soglia") or {}
@@ -271,12 +272,12 @@ def soglia(st, rq):
     return ("si", x.get("metodo")) if x.get("si") else (None, None)
 
 
-def da_sapere(resta, ea, crit, contesa, aiuti):
+def da_sapere(resta, ea, crit, contesa, aiuti, met=None):
     p = []
     if crit == "oepv":
         p.append("<b>Offerta più vantaggiosa</b>: il prezzo è solo una parte del punteggio, conta anche l'offerta tecnica.")
     if ea == "si":
-        p.append("<b>Esclusione automatica</b>: se arrivano almeno 5 offerte, chi ribassa oltre la soglia di anomalia è escluso. La soglia dipende dai ribassi di tutti.")
+        p.append("<b>Esclusione automatica</b>: se arrivano almeno 5 offerte, chi ribassa oltre la soglia di anomalia è escluso. La soglia dipende dai ribassi di tutti." + (f" Qui si calcola con il metodo {met}." if met in ("A", "B", "C") else " Qui il metodo di calcolo si sorteggia." if met == "sorteggio" else ""))
     elif ea == "no" and crit != "oepv":
         p.append("<b>Niente esclusione automatica</b>: le offerte troppo basse vengono verificate una per una.")
     if resta.get("q_fissa"):
@@ -286,20 +287,30 @@ def da_sapere(resta, ea, crit, contesa, aiuti):
                       ", salvo dimostrare un'organizzazione più efficiente."))
     if resta.get("diff") is not None and resta.get("verificato"):
         d = resta["diff"]
-        cop = f" (confronto sul {num(round(resta['coperto']))}% dell'importo)" if resta.get("coperto") else ""
+        cop = f" (sul {num(round(resta['coperto']))}% dell'importo)" if resta.get("coperto") else ""
         if abs(d) < 1:
-            p.append(f"<b>Prezzi del progetto in linea con il prezzario</b> in vigore{cop}.")
+            p.append(f"<b>Prezzi del progetto in linea con il prezzario</b>: confronto con il prezzario in vigore{cop}.")
         elif d < 0:
-            p.append(f"<b>Prezzi del progetto {num(abs(d))}% sotto il prezzario</b> in vigore{cop}: a parità di ribasso ti resta meno margine.")
+            p.append(f"<b>Prezzi del progetto {num(abs(d))}% sotto il prezzario</b>: confronto con il prezzario in vigore{cop}. A parità di ribasso ti resta meno margine.")
         else:
-            p.append(f"<b>Prezzi del progetto {num(d)}% sopra il prezzario</b> in vigore{cop}: a parità di ribasso ti resta più margine.")
-    return ('<h3 class="rb-h">Da sapere prima di offrire</h3><div class="rb-n">' + "".join(f"<p>{x}</p>" for x in p) + "</div>") if p else ""
+            p.append(f"<b>Prezzi del progetto {num(d)}% sopra il prezzario</b>: confronto con il prezzario in vigore{cop}. A parità di ribasso ti resta più margine.")
+    return p
+
+
+def fatti(p, chi):
+    """Righe da toccare: si legge il fatto, la spiegazione si apre."""
+    r = ""
+    for t in p + ([chi] if chi else []):
+        m = re.match(r"<b>(.*?)</b>\s*:?\s*(.*)$", t, re.S)
+        testo = m.group(2)
+        testo = testo[:1].upper() + testo[1:]
+        r += f'<details class="rb-q"><summary>{m.group(1)}</summary><p>{testo}</p></details>'
+    return f'<h3 class="rb-h">Da sapere prima di offrire</h3>{r}' if r else ""
 
 
 def chi_vince(co, aiuti):
     if not co:
-        return ('<h3 class="rb-h">Chi vince da queste parti</h3><p class="uff">Negli ultimi 3 anni non risultano almeno 4 gare aggiudicate della stessa '
-                'categoria da questo ente o nella sua provincia: non c\'è uno storico dei vincitori.</p>')
+        return ""
     top, n = co.get("top") or [], co["n"]
     tit = "Chi vince da questo ente" if co["livello"] == "E" else f"Chi vince {co['dove']}"
     dv = co.get("diversi") or 0
@@ -312,7 +323,7 @@ def chi_vince(co, aiuti):
             t += f" Chi ha vinto di più: {nomi[0] if len(nomi) == 1 else ', '.join(nomi[:-1]) + ' e ' + nomi[-1]} ({m} gare{' a testa' if len(nomi) > 1 else ''})."
         else:
             t += " Nessuna ha vinto più di una volta."
-    return f'<h3 class="rb-h">{e(tit)}</h3><p class="uff">{t}</p>'
+    return f"<b>{e(tit)}</b>: {t}"
 
 
 # ------------------------------------------------------------------ la sezione
@@ -331,47 +342,55 @@ def sezione(st, co, rq, resta, contesa, aiuti):
     sub = (f"{'Ribasso medio' if media else 'Valore centrale'} delle <b>{n} gare già aggiudicate più simili</b> a questa: {prtxt}{crtxt}, {e(cat)}, "
            f"scelte per importo, tipo di lavoro e distanza" + (f" ({dove})" if dove else "") + ".")
     ea, met = soglia(st, rq)
-    voci = [(f"{pc(gm['min'])[:-1]} – {pc(gm['max'])}", "minimo e massimo")]
-    if st.get("off"):
-        voci.append((f"{st['off']} offert{'a' if st['off'] == 1 else 'e'}", "di solito"))
-    if ea == "si":
-        voci.append(("Esclusione automatica", {"A": "metodo A", "B": "metodo B", "C": "metodo C", "sorteggio": "metodo a sorteggio"}.get(met or "", "offerte anomale")))
-    elif ea == "no" and crit != "oepv":
-        voci.append(("Nessuna esclusione", "automatica delle anomale"))
     con_barre = proc == "negoziata" and sale(gm.get("scenari"))
-    disegno = barre(gm["scenari"]) if con_barre else puntini([x["r"] for x in G], gm["med"])
-    if gm["p75"] - gm["p25"] > 8:
-        disegno += '<p class="uff" style="margin-top:12px"><b>Ribassi molto diversi tra loro</b>: il numero in alto da solo dice poco, guarda le singole gare.</p>'
+    cl, et = vicinanza(gm["p25"], gm["p75"])
+    off = f" Di solito <b>{st['off']} offert{'a' if st['off'] == 1 else 'e'}</b>." if st.get("off") else ""
+    if cl == "d":                              # sparsi: il numero singolo ingannerebbe, si mostra la forchetta
+        forch = f"{uno(gm['min'])} – {uno(gm['max'])}"
+        big = f'<div class="rb-big due{" lungo" if len(forch) > 10 else ""}">{forch}<small>%</small></div>'
+        frase = f"{'In media' if media else 'Valore centrale'} <b>{pc(gm['med'])}</b>, ma da solo dice poco: guarda le singole gare.{off}"
+    else:
+        big = f'<div class="rb-big">{pc(gm["med"])[:-1]}<small>%</small></div>'
+        frase = f"Dal <b>{uno(gm['min'])}%</b> al <b>{uno(gm['max'])}%</b>.{off}"
+    if stesso * 2 >= n:
+        frase += " Sono tutte di questo ente." if stesso == n else f" {stesso} su {n} sono di questo ente."
     err, em = gm.get("errore_storico"), gm.get("errore_mediano")
     if err and crit:
         aff = (f"Prova sulle gare del 2025, usando per ognuna solo quelle aggiudicate prima: il ribasso vero si è scostato da questo valore di {num(err)} punti in media"
                + (f", metà delle volte meno di {num(em)}" if em else "") + ".")
-        if err > 5:
-            aff = "Dato poco preciso per questo tipo di gara. " + aff
     else:
-        aff = "Dato poco preciso: il criterio di aggiudicazione non risulta dai documenti, quindi il confronto mescola gare al prezzo più basso e a offerta più vantaggiosa."
+        aff = "Il criterio di aggiudicazione non risulta dai documenti, quindi il confronto mescola gare al prezzo più basso e a offerta più vantaggiosa."
     come = (f"Prendiamo le gare di lavori già aggiudicate dal 2023, con la stessa procedura{' e lo stesso criterio' if crit else ''}, e le ordiniamo per somiglianza: "
-            f"categoria SOA, distanza, stesso ente, importo, tipo di lavoro. Il numero in alto è "
-            + ("la media" if media else "il valore centrale: metà delle gare sta sopra, metà sotto") + f" delle prime {n}, quelle elencate qui."
+            f"categoria SOA, distanza, stesso ente, importo, tipo di lavoro. "
+            + (f"In alto c'è la forchetta delle prime {n}, dal ribasso più basso al più alto: quando sono così diversi un numero solo ingannerebbe." if cl == "d" else
+               f"Il numero in alto è la media delle prime {n}, quelle elencate qui." if media else
+               f"Il numero in alto è il valore centrale delle prime {n}, quelle elencate qui: metà sta sopra, metà sotto.")
             + (" Le barre per numero di offerte usano fino a 200 gare simili." if con_barre else ""))
-    return (f'<div class="card" id="ribasso"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>'
-            f'<div class="rb-big">{pc(gm["med"])}</div><p class="uff">{sub}</p>{disegno}{riquadri(voci)}'
-            f'<h3 class="rb-h">Le {n} gare</h3>{righe_gare(G, aiuti)}'
-            f'{da_sapere(resta, ea, crit, contesa, aiuti)}{chi_vince(co, aiuti)}'
-            f'<div class="rb-f">{aff} Sono dati del passato, non una previsione.'
-            f'<details><summary>Come lo calcoliamo ›</summary><p>{come}</p></details>'
+    poco = " In questo tipo di gara il dato è poco preciso." if not (err and crit) or err > 5 else ""
+    return (f'<div class="card" id="ribasso"><h2 class="rb-k">Ribasso nelle {n} gare più simili</h2>{big}<span class="rb-et {cl}">{et}</span>'
+            f'{barra([x["r"] for x in G])}<p class="rb-s">{frase}</p>{barre(gm["scenari"]) if con_barre else ""}'
+            f'<h3 class="rb-h">Le gare</h3>{righe_gare(G, aiuti)}'
+            f'{fatti(da_sapere(resta, ea, crit, contesa, aiuti, met), chi_vince(co, aiuti))}'
+            f'<div class="rb-f">Dati ANAC del passato, non una previsione.{poco}'
+            f'<details class="rb-c"><summary>Come lo calcoliamo ›</summary><p>{sub}</p><p>{come}</p><p>{aff}</p></details>'
             f'<p>Fonte: Banca dati nazionale dei contratti pubblici, ANAC (CC BY-SA 4.0).</p></div></div>')
 
 
 def sezione_fasce(st, co, rq, resta, contesa, aiuti, ente, anni):
     """Riserva quando le gare gemelle non bastano: numeri per ente/provincia/regione e fascia d'importo."""
     ea, met = soglia(st, rq)
-    voci = [(f"{pc(st['p25'])[:-1]} – {pc(st['p75'])}", "metà delle gare"), (f"{st['n']} gare", "nel confronto")]
-    if st.get("off"):
-        voci.append((f"{round(st['off'])} offerte", "in media"))
     ult = st.get("ultime") or (st.get("ente_poche") or {}).get("ultime") or []
-    return (f'<div class="card" id="ribasso"><h2 style="margin-top:0;color:#007aff">Ribasso nelle gare simili</h2>'
-            f'<div class="rb-big">{pc(st["med"])}</div><p class="uff">Valore centrale di {e(st.get("descr", ""))} ({e(anni)}): metà delle gare sta sopra, metà sotto.</p>'
-            f'{riquadri(voci)}' + (f'<h3 class="rb-h">Le ultime gare {e(st["cat"])} di {e(ente)}</h3>{righe_gare(ult, aiuti, False)}' if ult else "")
-            + f'{da_sapere(resta, ea, None, contesa, aiuti)}{chi_vince(co, aiuti)}'
-            f'<div class="rb-f">Sono dati del passato, non una previsione.<p>Fonte: Banca dati nazionale dei contratti pubblici, ANAC (CC BY-SA 4.0).</p></div></div>')
+    cl, et = vicinanza(st["p25"], st["p75"])
+    off = f" In media <b>{round(st['off'])} offerte</b>." if st.get("off") else ""
+    if cl == "d":
+        forch = f"{uno(st['p25'])} – {uno(st['p75'])}"
+        big = f'<div class="rb-big due{" lungo" if len(forch) > 10 else ""}">{forch}<small>%</small></div>'
+        frase = f"Metà delle {st['n']} gare è in questa forchetta. Al centro <b>{pc(st['med'])}</b>.{off}"
+    else:
+        big = f'<div class="rb-big">{pc(st["med"])[:-1]}<small>%</small></div>'
+        frase = f"Metà delle {st['n']} gare è tra <b>{uno(st['p25'])}%</b> e <b>{uno(st['p75'])}%</b>.{off}"
+    return (f'<div class="card" id="ribasso"><h2 class="rb-k">Ribasso nelle gare simili</h2>{big}<span class="rb-et {cl}">{et}</span>'
+            f'<p class="rb-s">{frase}</p><p class="rb-s">Confronto: {e(st.get("descr", ""))} ({e(anni)}).</p>'
+            + (f'<h3 class="rb-h">Le ultime gare {e(st["cat"])} di {e(ente)}</h3>{righe_gare(ult, aiuti, False)}' if ult else "")
+            + f'{fatti(da_sapere(resta, ea, None, contesa, aiuti, met), chi_vince(co, aiuti))}'
+            f'<div class="rb-f">Dati ANAC del passato, non una previsione.<p>Fonte: Banca dati nazionale dei contratti pubblici, ANAC (CC BY-SA 4.0).</p></div></div>')
