@@ -3,82 +3,92 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: è richiesta e a quale importo?",
-    "dettaglio": "L'offerta 'è corredata, a pena di esclusione' di una garanzia con importo vuoto. La busta A prevede il documento di garanzia, ma 'NON è richiesta' non è barrato. Omettere una garanzia dovuta comporta esclusione. Produrla senza obbligo è solo un costo.",
-    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, a quale importo?",
+    "titolo": "Garanzia provvisoria: richiesta? Di che importo?",
+    "dettaglio": "Il disciplinare la richiede a pena di esclusione, ma l'importo è in bianco; nello stesso paragrafo compare anche la formula 'NON è richiesta la cauzione provvisoria'. Incide sul costo della fideiussione e sui documenti da presentare per non essere esclusi.",
+    "domanda": "La garanzia provvisoria è richiesta? Se sì, di quale importo o percentuale, con quali riduzioni?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8 Cauzione",
+      "dove": "Disciplinare, §8 Cauzione",
       "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8 Cauzione",
-      "testo": "NON è richiesta la cauzione provvisoria:"
+      "dove": "Disciplinare, §8 Cauzione",
+      "testo": "NON è richiesta la cauzione provvisoria"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, documenti busta A",
+      "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"
      }
     ]
    },
    {
-    "titolo": "Appalto a corpo o a misura? Ribasso o prezzo globale?",
-    "dettaglio": "I lavori sono indicati a misura per 952.194,91 €, ma la modalità A/B/C del punto 3.6 non è barrata. L'offerta economica contiene due alternative: prezzo globale con ribasso sul prezzo complessivo oppure ribasso sull'elenco prezzi. Cambiano il modo di formulare l'offerta e il rischio sulle quantità. Un errore di forma può causare esclusione.",
-    "domanda": "Il corrispettivo è a misura, a corpo o a corpo e a misura? L'offerta è un ribasso percentuale sull'elenco prezzi o un prezzo globale?",
+    "titolo": "Corrispettivo: a misura o a corpo?",
+    "dettaglio": "L'importo a ribasso (952.194,91 €) è indicato tutto a misura, ma il punto 3.6 elenca anche le opzioni a corpo e il testo sull'offerta cita sia l'appalto a misura sia il caso B a corpo. Cambia il modo di formulare l'offerta e chi porta il rischio sulle quantità.",
+    "domanda": "Il corrispettivo è a misura? Si conferma che l'offerta consiste in un ribasso percentuale sull'elenco prezzi?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, offerta economica",
+      "testo": "appalto con corrispettivo a misura"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, domanda di partecipazione",
+      "testo": "caso B: corrispettivo a corpo (alternativa B.2 offerta a prezzi unitari)"
+     }
+    ]
+   },
+   {
+    "titolo": "Data di apertura delle buste: 11/01 o 18/01/2027?",
+    "dettaglio": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Il timing di gara e il portale indicano l'apertura della documentazione amministrativa il 18/01/2027.",
+    "domanda": "La prima seduta pubblica è il 18/01/2027 e non l'11/01/2027?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, §22",
+      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
+     },
+     {
+      "doc": "modello5.timinggara.g225.signed.pdf",
+      "dove": "Timing di gara, fasi",
+      "testo": "Apertura della documentazione amministrativa 18/01/2027 09:00"
+     }
+    ]
+   },
+   {
+    "titolo": "Avvalimento: sostituzione ausiliario in 30 o 10 giorni?",
+    "dettaglio": "Lo stesso articolo dà 30 giorni per sostituire l'ausiliario e poco dopo 10 giorni a pena di esclusione. Se si usa l'avvalimento, il termine sbagliato può portare all'esclusione.",
+    "domanda": "Qual è il termine per sostituire l'ausiliario: 30 o 10 giorni?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, avvalimento",
+      "testo": "il concorrente sostituisce l’ausiliario entro 30 (trenta) giorni decorrenti dal ricevimento della richiesta da parte della stazione appaltante."
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, avvalimento",
+      "testo": "L’operatore economico può indicare un altro ausiliario nel termine di dieci giorni, pena l’esclusione dalla gara."
+     }
+    ]
+   },
+   {
+    "titolo": "Importo base: 1.453.252,54 € o 1.500.552,93 €?",
+    "dettaglio": "Il portale indica 'Importo base' 1.453.252,54 €, il disciplinare 1.500.552,93 € totali, di cui 952.194,91 € soggetti a ribasso. Il prezzo del punteggio economico è calcolato sul valore offerto comprensivo di ribasso, sicurezza e manodopera.",
+    "domanda": "Si conferma che l'importo a base di gara è 1.500.552,93 € e che il ribasso si applica solo ai 952.194,91 €?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
       "dove": "Disciplinare, §3.4",
-      "testo": "euro 952.194,91 per lavori a misura"
+      "testo": "importo complessivo dei lavori: euro 1.500.552,93"
      },
      {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, busta C offerta economica",
-      "testo": "(offerta di ribasso sul prezzo complessivo)"
-     }
-    ]
-   },
-   {
-    "titolo": "Prima seduta pubblica: 11/01/2027 o 18/01/2027?",
-    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Il timing di gara e il portale indicano l'apertura della documentazione amministrativa il 18/01/2027 alle 09:00. Prevale il timing, ma va confermato.",
-    "domanda": "Si conferma che la prima seduta pubblica è il 18/01/2027 alle 09:00 e non l'11/01/2027?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 22",
-      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
-     }
-    ]
-   },
-   {
-    "titolo": "Foro di Frosinone o arbitrato presso la Camera arbitrale ANAC?",
-    "dettaglio": "Il testo riporta due clausole alternative con effetti opposti. Una esclude l'arbitrato e indica il Foro di Frosinone. L'altra prevede l'arbitrato ANAC, con clausola compromissoria rifiutabile entro venti giorni dall'aggiudicazione.",
-    "domanda": "Quale clausola vale: Foro di Frosinone o arbitrato presso la Camera arbitrale ANAC?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, art. 26",
-      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, art. 26",
-      "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
-     }
-    ]
-   },
-   {
-    "titolo": "Formula del punteggio economico non univoca",
-    "dettaglio": "Il prezzo vale 20 punti con la formula lineare Ci = Rmax / Ra, calcolata sul valore offerto comprensivo di sicurezza e manodopera. Compare anche un'alternativa bilineare con X non scelto (0,80, 0,85 o 0,90). Serve sapere quale formula vale per costruire il ribasso.",
-    "domanda": "Quale formula si applica al punteggio economico: lineare o bilineare? In caso di bilineare, quale valore di X?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13, offerta economica",
-      "testo": "Ci = Rmax / Ra"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13, formula bilineare",
-      "testo": "X= 0,80 0,85 0,9022"
+      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
+      "dove": "Pagina portale",
+      "testo": "Importo base € 1.453.252,54"
      }
     ]
    }
