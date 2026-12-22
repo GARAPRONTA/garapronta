@@ -3,43 +3,9 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Su quale importo si calcola il ribasso",
-    "dettaglio": "Il disciplinare indica € 952.194,91 da assoggettare a ribasso. Il portale indica un 'Importo base' di € 1.453.252,54, cioè € 952.194,91 più la manodopera di € 501.057,63. Inoltre la formula del prezzo usa come valore offerto l'imponibile comprensivo di sicurezza e manodopera. Cambia la base del ribasso e il punteggio economico.",
-    "domanda": "Su quale importo va calcolato il ribasso: € 952.194,91 (disciplinare) o € 1.453.252,54 ('Importo base' del portale)? La manodopera di € 501.057,63 è soggetta o no a ribasso?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 3.4",
-      "testo": "importo lavori a base d’asta da assoggettare a ribasso [al netto delle spese di cui ai successivi punti b) e c): euro 952.194,91"
-     },
-     {
-      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Pagina del portale, Informazioni appalto",
-      "testo": "Importo base € 1.453.252,54"
-     }
-    ]
-   },
-   {
-    "titolo": "Garanzia provvisoria: richiesta o no?",
-    "dettaglio": "Il punto 8 la prevede a pena di esclusione, ma l'importo è in bianco e compare anche la dicitura 'NON è richiesta la cauzione provvisoria'. La Busta A chiede però il documento che la attesta. Se è dovuta, serve una fideiussione: dimenticarla può comportare l'esclusione.",
-    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, per quale importo e con quali riduzioni?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8",
-      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, Busta A, punto 4",
-      "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"
-     }
-    ]
-   },
-   {
-    "titolo": "Offerta economica: a corpo o a misura?",
-    "dettaglio": "I lavori a ribasso sono € 952.194,91 a misura e il campo a corpo è vuoto. Il punto 3.6 elenca tre modalità di corrispettivo senza sceglierne una. Il disciplinare prevede sia l'offerta di ribasso sul prezzo complessivo sia quella sull'elenco prezzi. Conta per come si formula l'offerta e per il rischio sulle quantità.",
-    "domanda": "Il corrispettivo è esclusivamente a misura, con ribasso percentuale sull'elenco prezzi? Si conferma che nessuna parte è a corpo?",
+    "titolo": "Lavori a misura o a corpo: come si formula l'offerta",
+    "dettaglio": "Il disciplinare indica 952.194,91 euro a misura e lascia vuoto l'importo a corpo. L'offerta economica però chiede un prezzo globale con ribasso percentuale, e le alternative A, B e C non sono depennate. Un'offerta formulata in modo errato può portare all'esclusione, e cambia anche il rischio sulle quantità. Va chiarito anche su quale importo si calcola il ribasso, visto che la pagina portale indica 1.453.252,54 euro come importo base.",
+    "domanda": "Il corrispettivo è a misura (ribasso sull'elenco prezzi) o a corpo (prezzo globale)? Quale modalità di offerta si applica nel Modello 6 e su quale importo va calcolato il ribasso?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
@@ -48,15 +14,66 @@
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, Busta C",
-      "testo": "Dichiarazione d’offerta (predisposta secondo l’allegato Modello 6) sottoscritta dal legale rappresentante o da un suo procuratore, contenente l’indicazione del ribasso percentuale"
+      "dove": "Disciplinare, busta C – offerta economica",
+      "testo": "al netto del costo degli oneri della manodopera e della sicurezza, non soggetti a ribasso"
+     }
+    ]
+   },
+   {
+    "titolo": "Garanzia provvisoria: richiesta o no",
+    "dettaglio": "Il punto 8 contiene sia la richiesta di garanzia provvisoria a pena di esclusione (importo in bianco) sia la frase che dice che non è richiesta. La busta A, punto 4, richiede però il documento di garanzia. Senza chiarimento si rischia l'esclusione o un costo inutile.",
+    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, di quale importo?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 8",
+      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 8",
+      "testo": "NON è richiesta la cauzione provvisoria"
+     }
+    ]
+   },
+   {
+    "titolo": "Quale criterio di anomalia delle offerte si applica",
+    "dettaglio": "Il disciplinare riporta la soglia dei quattro quinti dei punti massimi per prezzo e altri elementi, con un 'oppure' non sciolto. Più avanti richiama la soglia di anomalia dell'art. 110 del Codice. Non è chiaro quando scatta la verifica, e questo incide sul rischio di un ribasso alto.",
+    "domanda": "Quale criterio di individuazione delle offerte anormalmente basse si applica: i quattro quinti dei punti massimi o la soglia dell'art. 110 del Codice?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 16 (offerte anormalmente basse)",
+      "testo": "entrambi pari o superiori ai quattro quinti dei corrispondenti punti massimi previsti dal bando di gara."
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 24 (operazioni di gara)",
+      "testo": "Qualora individui offerte che superano la soglia di anomalia di cui all’art. 110 del Codice"
+     }
+    ]
+   },
+   {
+    "titolo": "Avvalimento: sostituzione dell'ausiliario in 30 o in 10 giorni",
+    "dettaglio": "Il disciplinare dà prima 30 giorni dalla richiesta per sostituire l'ausiliario. Subito dopo indica 10 giorni, a pena di esclusione. Chi usa l'avvalimento rischia l'esclusione se sbaglia il termine.",
+    "domanda": "Il termine per sostituire l'ausiliario è di 30 giorni o di 10 giorni?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, avvalimento",
+      "testo": "il concorrente sostituisce l’ausiliario entro 30 (trenta) giorni decorrenti dal ricevimento della richiesta"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, avvalimento",
+      "testo": "L’operatore economico può indicare un altro ausiliario nel termine di dieci giorni, pena l’esclusione dalla gara."
      }
     ]
    },
    {
     "titolo": "Prima seduta pubblica: 11/01/2027 o 18/01/2027",
-    "dettaglio": "Il disciplinare fissa la prima seduta l'11/01/2027, prima della scadenza delle offerte (17/01/2027). Portale e Modello 5 indicano il 18/01/2027 ore 09:00. Probabile refuso, ma serve conferma per partecipare alla seduta.",
-    "domanda": "Si conferma che la prima seduta pubblica è il 18/01/2027 alle 09:00 e che l'11/01/2027 è un refuso?",
+    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027 ore 09:00, prima della scadenza delle offerte (17/01/2027). La pagina del portale e il timing indicano l'apertura il 18/01/2027 ore 09:00, e prevalgono. Conviene avere conferma per sapere quando seguire la seduta.",
+    "domanda": "Si conferma che la prima seduta pubblica si tiene il 18/01/2027 alle ore 09:00 e che la data dell'11/01/2027 del disciplinare va corretta?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
@@ -64,26 +81,9 @@
       "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
      },
      {
-      "doc": "modello5.timinggara.g225.signed.pdf",
-      "dove": "Modello 5 timing, fasi della gara",
-      "testo": "Apertura della documentazione amministrativa 18/01/2027 09:00"
-     }
-    ]
-   },
-   {
-    "titolo": "Formula del prezzo e soglia tecnica non definite",
-    "dettaglio": "Il disciplinare riporta sia la formula lineare sia quella bilineare, senza scegliere; per la bilineare X non è scelto (0,80, 0,85 o 0,90). La soglia di sbarramento tecnico è in bianco. Sono dati essenziali, con 20 punti sul prezzo.",
-    "domanda": "Quale formula si applica per il punteggio economico e con quale valore di X? Esiste una soglia di sbarramento tecnico e a quali criteri si applica?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13, formula prezzo",
-      "testo": "X= 0,80 0,85 0,9022"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13, soglia di sbarramento",
-      "testo": "saranno esclusi dalla gara e, pertanto, non si procederà all’apertura della loro offerta"
+      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
+      "dove": "Pagina portale, scadenze",
+      "testo": "Apertura offerte 18/01/2027 09:00"
      }
     ]
    }
