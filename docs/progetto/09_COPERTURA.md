@@ -1,6 +1,6 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 22/12/2026 08:12 · 29 giorni · 723 gare di lavori (bandi e indagini).
 
 - **Lette con i documenti: 446 su 723 (62%)**
 - Sulle gare con documenti pubblici (escluse 47 a inviti): **66%**
@@ -10,10 +10,10 @@ Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi
 | Esito | Gare |
 |---|---|
 | ok | 446 |
-| nessun file trovato | 135 |
+| nessun file trovato | 133 |
 | bloccata | 48 |
 | documenti riservati agli invitati | 47 |
-| sito non raggiungibile ora | 37 |
+| sito non raggiungibile ora | 39 |
 | troppo lenta | 7 |
 | progetto su cloud da scaricare dall'Italia | 2 |
 | link senza file | 1 |
@@ -23,17 +23,17 @@ Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi
 | Motivo | Gare |
 |---|---|
 | da sistemare (lettore o sito) | 77 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 60 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 58 |
 | gara a inviti (documenti solo agli invitati) | 47 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 44 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 37 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 39 |
 | gara già chiusa: l'ente ha tolto i documenti | 12 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 41 | 48 | nessun file trovato 17, bloccata 15, sito non raggiungibile ora 11, documenti riservati agli invitati 4, link senza file 1 |
+| Traspare | 41 | 48 | nessun file trovato 16, bloccata 15, sito non raggiungibile ora 12, documenti riservati agli invitati 4, link senza file 1 |
 | Maggioli PortaleAppalti | 125 | 25 | sito non raggiungibile ora 14, nessun file trovato 9, progetto su cloud da scaricare dall'Italia 2 |
 | TuttoGare | 40 | 25 | documenti riservati agli invitati 24, nessun file trovato 1 |
 | www.acquistinretepa.it | 1 | 17 | nessun file trovato 12, troppo lenta 4, bloccata 1 |
@@ -55,7 +55,7 @@ Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi
 | servizi.comune.seregno.mb.it | 0 | 3 | bloccata 3 |
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | publicasaspa.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
-| www.halleyweb.com | 0 | 2 | nessun file trovato 2 |
+| www.halleyweb.com | 0 | 2 | nessun file trovato 1, sito non raggiungibile ora 1 |
 | sac3.halleysac.it | 0 | 2 | sito non raggiungibile ora 2 |
 | eappalti.regione.fvg.it | 0 | 2 | nessun file trovato 2 |
 | www.comune.monte-marenzo.lc.it | 0 | 2 | nessun file trovato 2 |
@@ -76,7 +76,7 @@ Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi
 | 2026/12/21 | BE635EE2E1 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129539 |
 | 2026/12/21 | BE62C416CA | servizi.comune.seregno.mb.it | bloccata (HTTP 403) | https://servizi.comune.seregno.mb.it/openweb/pratiche/registri.php?sezione=2024docgara |
 | 2026/12/21 | BE62A9124C | Traspare | bloccata (HTTP 403) | https://cucroggiano.traspare.com/announcements/2558 |
-| 2026/12/21 | BE6220330D | Traspare | nessun file trovato | https://comune.sorrento.na.it/it/sezione/page/amministrazione-trasparente |
+| 2026/12/21 | BE6220330D | Traspare | sito non raggiungibile ora (riprovo) | https://comune.sorrento.na.it/it/sezione/page/amministrazione-trasparente |
 | 2026/12/21 | BE6132E5AA | retegasbari.acquistitelematici.it | nessun file trovato | https://retegasbari.acquistitelematici.it/tender-esiti/dettaglio/2293 |
 | 2026/12/21 | BE6132D4D7 | retegasbari.acquistitelematici.it | nessun file trovato | https://retegasbari.acquistitelematici.it/tender-esiti/dettaglio/2293 |
 | 2026/12/21 | BE5FE65EA0 | aircampania.pdt.applicazioni.trecentosoftware.it | nessun file trovato | https://aircampania.pdt.applicazioni.trecentosoftware.it/web/Views/Templated/NewsDetail.as |
@@ -86,7 +86,7 @@ Ultimo aggiornamento: 22/12/2026 05:28 · 29 giorni · 723 gare di lavori (bandi
 | 2026/12/18 | BE5D90FF1D | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=ebdb8707-9d49-424f-b |
 | 2026/12/18 | BE5A69036E | consorziobaraggia.acquistitelematici.it | nessun file trovato | https://consorziobaraggia.acquistitelematici.it/tender/4782 |
 | 2026/12/18 | BE5A49B5FD | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=5af9fb27-1d66-4d9f-a |
-| 2026/12/18 | BE5A48C99B | www.halleyweb.com | nessun file trovato | https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/bandi |
+| 2026/12/18 | BE5A48C99B | www.halleyweb.com | sito non raggiungibile ora (riprovo) | https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/bandi |
 | 2026/12/18 | BE5A290665 | cloudanac.cittametropolitana.na.it:9191 | sito non raggiungibile ora (riprovo) | https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=464407c9-be60-451e-b |
 | 2026/12/18 | BE58A5FFC2 | consorziobaraggia.acquistitelematici.it | nessun file trovato | https://consorziobaraggia.acquistitelematici.it/tender/4781 |
 | 2026/12/18 | BE5605E61D | www.acquistinretepa.it | nessun file trovato | https://www.acquistinretepa.it/bandi/aperta/gara-asp/51d07279a6668065 |
