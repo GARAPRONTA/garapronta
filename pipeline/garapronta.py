@@ -1724,7 +1724,9 @@ def scad_di(it, a):
     if lotto and re.fullmatch(r"\d{4}-\d\d-\d\d(?:Z|[+-]\d\d:\d\d)?", lotto):
         d_avviso = giorni_a(avviso)[0] if avviso else None
         lotto = avviso if d_avviso and d_avviso.strftime("%Y-%m-%d") == lotto[:10] else lotto[:10]
-    return r.get("scadenza_portale") or lotto or avviso
+    s = r.get("scadenza_portale") or lotto or avviso
+    # mezzanotte UTC esatta = l'ente ha scritto solo il giorno: niente "ore 01:00" (o 02:00 d'estate)
+    return s[:10] if isinstance(s, str) and re.search(r"T00:00:00(?:\.0+)?(?:Z|\+00:00)$", s) else s
 
 
 def documenti_completi(it):
