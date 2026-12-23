@@ -1,0 +1,582 @@
+{
+ "cig": "BE2A3050E6",
+ "pubblicata": "2026-12-09",
+ "anac": {
+  "importo": 406488,
+  "scadenza": "2027-01-08"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 406.488,21 € = 406.488,21 € (bando/disciplinare); coincide con il valore ANAC (406.488,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: E3_Computo Metrico Estimativo.pdf 23.027,79 €; P3_PSC Costi della Sicurezza.pdf 23.027,79 €"
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Totale quadro A: 406.488,21 € = 23.027,79 € + 383.460,42 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo totale dei lavori (IVA e valore di riferimento): 406.488,21 € = 383.460,42 € + 23.027,79 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/01/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/01/2027 (venerdì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (6 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "406.488,21 € = 406.488,21 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 406.488,21 è l'importo a base di gara, sicurezza inclusa e IVA esclusa. Bando e portale lo confermano. L'IVA 10% porta il totale a circa € 447.137,03; la determina scrive 447.137,04, differenza di un centesimo. Il valore di € 505.000 è il costo complessivo dell'intervento (quadro economico) e non è l'importo dell'appalto."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 383.460,42 soggetti a ribasso, confermato da bando, disciplinare e portale. La sicurezza di € 23.027,79 è esclusa dal ribasso."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "L'importo di € 70.079,36 (18,28%) è confermato. L'espressione 'non soggetta a ribasso' non è sostenuta dai contesti: il bando ammette un ribasso dei costi della manodopera, purché l'impresa dimostri una più efficiente organizzazione aziendale (art. 41 c. 14). Va riformulata. Resta confermato l'obbligo di indicare in offerta il costo della manodopera a pena di esclusione."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 23.027,79 non soggetti a ribasso. Gli oneri di sicurezza aziendali vanno indicati in offerta a pena di esclusione, senza soccorso istruttorio."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Pagamento 'a corpo' e lotto unico sono confermati dal disciplinare. Il CSA Parte II riporta però anche un totale 'a misura' non coerente (390.272,32): vedi contraddizioni."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "150 giorni naturali consecutivi dalla consegna lavori sono confermati da bando e disciplinare. Inizio lavori entro 08/02/2027, definito improrogabile. Le altre durate (90 e 35 giorni) compaiono in documenti secondari."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 classe II, categoria prevalente a qualificazione obbligatoria. La categoria scorporabile è sotto il 10% e sotto € 150.000, senza qualificazione obbligatoria."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV ai sensi dell'art. 108 commi 1 e 7, con inversione procedimentale e soglia minima 60/100. I commi 4 e 5 citati nel valore non compaiono nei contesti, ma la sostanza è corretta."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio a pena di esclusione, autonomo, fino al 04/01/2027 compreso. L'attestazione si ritira presso l'ufficio LL.PP. (Piazza Matteotti n. 6, 2° piano) nei giorni lun e ven 10-12, mar 15-17."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Venerdì 08/01/2027 ore 18:00, con prima seduta lunedì 11/01/2027 ore 10:00. Giorni della settimana coerenti con le date."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "30/12/2026 ore 17:00, ancora futura rispetto a oggi (23/12/2026). Le risposte sono promesse almeno 5 giorni prima della scadenza offerte."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati la cauzione provvisoria del 2% (€ 8.129,76, pari al 2% di 406.488,21) e la definitiva al 10%. Non verificabili nei contesti: validità 180 giorni della cauzione, percentuali di riduzione, alternativa della ritenuta 10% e polizza CAR con massimali. Il 'valore' va quindi ridimensionato o verificato sul testo originale."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Committente Comune di Tarquinia, Settore 10 – Ufficio 1 LL.PP., confermato. Il RUP risulta Ing. Sandra Meloni nel bando e Arch. Valentina Troiani negli elaborati progettuali: nel bando il nome è leggibile, contrariamente a quanto indicato nella sintesi. L'indirizzo è Piazza Matteotti n. 6 nel bando e nel disciplinare (sopralluogo), n. 7 nell'intestazione del disciplinare."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Civitavecchia, con arbitrato escluso nel disciplinare. Il CSA prevede invece una clausola compromissoria eventuale (rifiutabile entro 20 giorni dall'aggiudicazione), non coerente con l'esclusione: da chiarire."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Subappalto ammesso nei limiti di legge, autorizzato dalla stazione appaltante, a cascata vietato. Il riferimento corretto è l'art. 119 D.Lgs. 36/2023 (nel contesto del CSA). La percentuale massima non risulta indicata nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Indirizzo del Comune / ufficio LL.PP.",
+    "esito": "vera_minore",
+    "motivo": "L'intestazione del disciplinare indica Piazza Matteotti n. 7. Il bando e il punto sul sopralluogo indicano n. 6 (ufficio LL.PP. al 2° piano).",
+    "perche_conta": "Serve solo a recarsi correttamente per l'attestazione di sopralluogo. L'indirizzo operativo è n. 6.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'ufficio LL.PP. per il rilascio dell'attestazione di sopralluogo è in Piazza Matteotti n. 6, 2° piano?"
+   },
+   {
+    "titolo": "Data di inizio lavori",
+    "esito": "vera_minore",
+    "motivo": "Il PSC (datato 14/07/2025) riporta inizio lavori 01/09/2025, fine 28/01/2026, date ormai superate. Per la gara valgono il bando e il disciplinare: inizio entro 08/02/2027, 150 giorni.",
+    "perche_conta": "Il PSC è un documento progettuale non aggiornato. Non cambia l'offerta, ma il piano di sicurezza va aggiornato in fase esecutiva.",
+    "domanda_alla_stazione_appaltante": "Il PSC sarà aggiornato con le date reali di cantiere prima della consegna?"
+   },
+   {
+    "titolo": "Nome del RUP",
+    "esito": "vera_minore",
+    "motivo": "Il bando indica come RUP l'Ing. Sandra Meloni. Gli elaborati progettuali di luglio 2025 (intestazioni di CSA, D3, cronoprogramma) indicano l'Arch. Valentina Troiani. Può trattarsi di un cambio di RUP non riportato negli elaborati. La citazione del PSC non è stata ritrovata, ma le intestazioni confermano il nome.",
+    "perche_conta": "Non cambia l'offerta. Le comunicazioni vanno indirizzate al RUP indicato nel bando.",
+    "domanda_alla_stazione_appaltante": "Chi è l'attuale RUP della procedura?"
+   },
+   {
+    "titolo": "Natura della strada",
+    "esito": "vera_minore",
+    "motivo": "Il PSC descrive la zona come strade extra-urbane in un punto e parla di strade urbane in un altro (probabile testo ripetuto).",
+    "perche_conta": "Riguarda dettagli di rischio nel PSC. L'intervento è su viabilità rurale.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'area è extra-urbana e che il riferimento a strade urbane nel PSC è un refuso?"
+   },
+   {
+    "titolo": "Durata contrattuale",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione illustrativa indica 150 giorni nella sezione tempi e 35 giorni nella sezione sulla fattibilità. Bando, disciplinare e CSA indicano 150 giorni.",
+    "perche_conta": "La durata incide su organizzazione, risorse e costi di cantiere. Il dato vincolante è quello di bando e disciplinare (150 giorni), ma il valore di 35 giorni non è coerente.",
+    "domanda_alla_stazione_appaltante": "Confermate che il termine contrattuale è di 150 giorni naturali consecutivi e che i 35 giorni della relazione sono un refuso?"
+   },
+   {
+    "titolo": "Durata di esecuzione nel CSA",
+    "esito": "vera_rilevante",
+    "motivo": "Lo stesso CSA Parte I indica 150 giorni all'art. 20 e 90 giorni nell'articolo sulla consegna. Bando e disciplinare riportano 150 giorni.",
+    "perche_conta": "Il termine di ultimazione determina le penali e la programmazione dei lavori. La discordanza interna al CSA è un rischio contrattuale.",
+    "domanda_alla_stazione_appaltante": "Confermate che il termine di ultimazione è di 150 giorni e che i 90 giorni dell'articolo sulla consegna sono un refuso?"
+   },
+   {
+    "titolo": "Totale quadro A",
+    "esito": "vera_minore",
+    "motivo": "Il totale del quadro A è etichettato (A1+A3), ma 406.488,21 = A1 (383.460,42) + A2 (23.027,79). A3 (manodopera) è una voce 'di cui' già compresa in A1.",
+    "perche_conta": "Errore di etichetta. Gli importi sono coerenti con il resto dei documenti.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "406.488,21 € = 23.027,79 € + 383.460,42 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Importo lavori a corpo/misura",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA Parte II riporta 'TOTALE A MISURA 406.488,21' in una tabella e 390.272,32 in un'altra con le stesse voci (383.460,42 + 23.027,79), che non sommano a quel totale. Il 406.488,21 è coerente con bando e disciplinare.",
+    "perche_conta": "L'importo contrattuale e la natura a corpo/misura incidono su prezzo, contabilità e pagamenti. Una cifra errata nel CSA può generare contestazioni.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'importo contrattuale è € 406.488,21, a corpo, e che il totale di 390.272,32 e la dizione 'a misura' del CSA Parte II sono errori?"
+   },
+   {
+    "titolo": "Importo totale dei lavori (IVA e valore di riferimento)",
+    "esito": "vera_minore",
+    "motivo": "L'art. 5 del CSA dice che 406.488,21 è 'incluso di costi della sicurezza ed IVA'. Per bando, disciplinare e quadro economico quella cifra è IVA esclusa (l'IVA 10% è 40.648,82 a parte).",
+    "perche_conta": "È un'imprecisione di dicitura nel CSA. La base d'asta resta quella del disciplinare e dell'Allegato 6: 383.460,42 a ribasso, al netto di sicurezza e IVA.",
+    "domanda_alla_stazione_appaltante": "Confermate che € 406.488,21 è IVA esclusa?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "406.488,21 € = 383.460,42 € + 23.027,79 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Importo lavori con e senza sicurezza",
+    "esito": "falsa",
+    "motivo": "383.460,42 è l'importo dei lavori soggetto a ribasso, sicurezza esclusa. 406.488,21 è lo stesso importo sommato a 23.027,79 di sicurezza. Sono basi di calcolo diverse e coerenti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo del progetto rispetto all'importo dell'appalto",
+    "esito": "falsa",
+    "motivo": "€ 505.000 è il costo complessivo dell'intervento, con somme a disposizione e IVA. € 406.488,21 è l'importo dei lavori a base di gara. Sono cose diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice elaborato costi della sicurezza",
+    "esito": "vera_minore",
+    "motivo": "Il file riporta PTQ15, mentre l'elenco elaborati riporta PTQ13 per gli elaborati del PSC (probabile refuso o retaggio di altro progetto).",
+    "perche_conta": "Riguarda solo l'identificazione dei documenti, senza effetti sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Revisione prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare prevede revisione per variazioni oltre il 3% in misura del 90% dell'eccedenza. Il CSA Parte II prevede compensazione oltre il 5% in misura dell'80%.",
+    "perche_conta": "Incide sul rischio di aumento dei costi (materiali, bitumi) e quindi sul prezzo da offrire.",
+    "domanda_alla_stazione_appaltante": "Quale clausola di revisione prezzi si applica: 3%/90% del disciplinare o 5%/80% del CSA?"
+   },
+   {
+    "titolo": "Formula di prezzo",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare definisce il metodo 'proporzionalità inversa sul ribasso', ma la formula P = Pmax × (R.off/R.max) è direttamente proporzionale al ribasso. La formula è comunque chiara: più ribasso, più punti.",
+    "perche_conta": "Il nome del metodo è improprio, ma il calcolo del punteggio è univoco. Non cambia la strategia di offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "€ 33 è il contributo dovuto dall'operatore economico per partecipare. € 250 nel quadro economico è il contributo ANAC a carico della stazione appaltante. Sono importi diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo (D.Lgs. 50/2016 o 36/2023)",
+    "esito": "vera_minore",
+    "motivo": "Il CSA Parte II (art. 6) cita ancora l'art. 95 c. 3 D.Lgs. 50/2016, abrogato. Il CSA Parte I, il disciplinare e la determina applicano il D.Lgs. 36/2023.",
+    "perche_conta": "Riferimento residuo di un vecchio modello. Per la gara vale il D.Lgs. 36/2023.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo della garanzia definitiva",
+    "esito": "vera_minore",
+    "motivo": "Lo schema di contratto cita l'art. 103 D.Lgs. 50/2016 e, subito dopo, gli artt. 106 e 117 D.Lgs. 36/2023 (CSA: art. 106). Il primo è un riferimento superato.",
+    "perche_conta": "Non cambia l'importo né le condizioni della garanzia definitiva (10%).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento 36/2023 scritto come 3/2023",
+    "esito": "vera_minore",
+    "motivo": "Nello schema di contratto 'D.Lgs. n. 3/2023' è un refuso evidente di 36/2023, come mostra il riferimento corretto poco prima.",
+    "perche_conta": "Refuso senza conseguenze sostanziali.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di modifica del contratto",
+    "esito": "falsa",
+    "motivo": "Il 30% riguarda il limite delle clausole di modifica previste dal contratto. Il 15% è una soglia per la risoluzione, in un elenco di cause diverse. Non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Svincolo delle ritenute",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA Parte II prevede due regole diverse per le ritenute: svincolo al collaudo o certificato di regolare esecuzione e comunque entro 12 mesi dall'ultimazione, oppure solo in liquidazione finale dopo l'approvazione del collaudo.",
+    "perche_conta": "Cambia i tempi di incasso delle somme trattenute. Con la seconda regola lo svincolo può slittare oltre i 12 mesi.",
+    "domanda_alla_stazione_appaltante": "Quando verranno svincolate le ritenute: al collaudo o entro 12 mesi dall'ultimazione, oppure solo dopo l'approvazione del collaudo in liquidazione finale?"
+   },
+   {
+    "titolo": "Denominazione dell'intervento",
+    "esito": "falsa",
+    "motivo": "Il titolo generale del progetto riguarda le strade Farnesiana, Montericcio e Bandita San Pantaleo. L'appalto è lo Stralcio-1 (Casal Nuovo Selciatella). La grafia 'Franesiana' è un refuso, e il nome più ampio indica il progetto complessivo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Materiale di rinforzo della pavimentazione",
+    "esito": "vera_rilevante",
+    "motivo": "La descrizione del CSA parla di strati di TNT bidirezionale nella fondazione stradale. La relazione e il computo prevedono geogriglia (polipropilene nei sottofondi, poliestere tra massicciata e conglomerato).",
+    "perche_conta": "Il materiale di rinforzo incide su lavorazioni e prezzo.",
+    "domanda_alla_stazione_appaltante": "Il rinforzo previsto è TNT bidirezionale o geogriglia? Il computo metrico è vincolante?"
+   },
+   {
+    "titolo": "Lunghezza della strada",
+    "esito": "falsa",
+    "motivo": "La relazione dice 'circa 2200 metri'. Il computo riporta tratti da 1610 e 500 m (2110 m), valore approssimato compatibile con 'circa'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fine lavori nel PSC",
+    "esito": "vera_minore",
+    "motivo": "Il PSC indica fine lavori 28/01/2026 (date del 2025, già superate). Per la gara l'inizio è entro 08/02/2027. La seconda citazione è solo il titolo dell'Allegato 1 sul portale e conferma la data del bando.",
+    "perche_conta": "Dato obsoleto nel PSC, già trattato sopra.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Committente nella documentazione tecnica",
+    "esito": "falsa",
+    "motivo": "La citazione 'COMMITTENTE: Pierluigi Campolungo' non è stata ritrovata. Le intestazioni mostrano l'etichetta 'COMMITTENTE' seguita da Comune di Tarquinia, mentre Campolungo compare come progettista.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Uso del legno nell'intervento",
+    "esito": "vera_minore",
+    "motivo": "La relazione CAM dichiara che non è stato usato legname, mentre la tavola D3 prevede palizzata in legno. La relazione CAM sembra però riferita a un altro intervento (asilo nido), quindi non è affidabile.",
+    "perche_conta": "Se la palizzata richiede legno certificato (CAM), va considerato nel prezzo. Il problema deriva dal documento CAM errato (vedi voce successiva).",
+    "domanda_alla_stazione_appaltante": "La palizzata in legno è soggetta a requisiti CAM (legno certificato FSC/PEFC)?"
+   },
+   {
+    "titolo": "Oggetto della relazione CAM",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione CAM parla di un edificio scolastico (asilo nido in via Togliatti) con sostituzione di caldaia a gas, ma l'appalto riguarda strade rurali. Il documento è evidentemente di un altro progetto.",
+    "perche_conta": "Il disciplinare richiama l'applicazione dei CAM. Con una relazione CAM errata non si sa quali criteri ambientali minimi valgano per questo intervento, e possono incidere su materiali e offerta tecnica.",
+    "domanda_alla_stazione_appaltante": "Potete pubblicare la relazione CAM corretta per l'intervento stradale e indicare i CAM applicabili?"
+   },
+   {
+    "titolo": "Destinazione d'uso nella relazione CAM",
+    "esito": "vera_minore",
+    "motivo": "Stesso problema della voce precedente: titolo sulla viabilità rurale, testo su una scuola/asilo nido.",
+    "perche_conta": "Già coperto dalla richiesta sulla relazione CAM.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza dei pali di fondazione del ponticello",
+    "esito": "vera_rilevante",
+    "motivo": "Il D4 indica pali L.12 e L.15 m. La citazione D5 (L.11 m) non è stata ritrovata, ma il computo conferma la discordanza: pali esterni L.11 m nelle voci 47 e 51, L.12 m nella voce 50.",
+    "perche_conta": "La lunghezza dei pali cambia quantità e costo della fondazione.",
+    "domanda_alla_stazione_appaltante": "Qual è la lunghezza dei pali esterni e interni del ponticello: 11 m, 12 m o 15 m?"
+   },
+   {
+    "titolo": "Pali esterni del ponticello",
+    "esito": "vera_rilevante",
+    "motivo": "Il computo usa L.11 m nelle voci 47 e 51 e L.12 m nella voce 50. Il D4 indica L.12 m e L.15 m.",
+    "perche_conta": "Pali di lunghezza diversa modificano le quantità di perforazione, calcestruzzo e acciaio.",
+    "domanda_alla_stazione_appaltante": "Quale lunghezza è corretta per i pali esterni (11 o 12 m)? Il computo sarà rettificato?"
+   },
+   {
+    "titolo": "Classe di calcestruzzo per fondazioni",
+    "esito": "vera_rilevante",
+    "motivo": "La tavola D5 indica C35/45 (Rck 45), il contesto è nella citazione precedente. La voce di elenco prezzi (E4) è C25/30 (Rck 30).",
+    "perche_conta": "Classe di resistenza e prezzo dei calcestruzzi sono difformi.",
+    "domanda_alla_stazione_appaltante": "Quale classe va applicata alle fondazioni e ai pali del ponticello: C35/45 o C25/30?"
+   },
+   {
+    "titolo": "Classe di esposizione ambientale delle fondazioni",
+    "esito": "vera_rilevante",
+    "motivo": "La D5 prevede XF1-XD3 per le fondazioni, la voce di elenco prezzi XC2. Il problema si somma a quello sulla classe di resistenza.",
+    "perche_conta": "La classe di esposizione determina composizione e costo del calcestruzzo, e quindi il prezzo offerto.",
+    "domanda_alla_stazione_appaltante": "Qual è la classe di esposizione da rispettare per le fondazioni del ponticello?"
+   },
+   {
+    "titolo": "Importo della manodopera",
+    "esito": "falsa",
+    "motivo": "Il QTE riporta 70.079,36 e l'incidenza manodopera riporta lo stesso valore (18,276%). La citazione del QTE è una riga corrotta di due voci distinte.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fresatura pavimentazione (quantità)",
+    "esito": "falsa",
+    "motivo": "Il computo (voce 18) riporta solo una parte della fresatura (Tratto-3). L'incidenza manodopera (voce 24) riporta il totale per tariffa. Non è provato che siano la stessa quantità.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Geogriglia (quantità)",
+    "esito": "falsa",
+    "motivo": "Il computo mostra 600 mq per il solo Tratto-3, l'incidenza manodopera riporta 1.475 mq totali. Sono porzioni e totale diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Conglomerato bituminoso base (quantità)",
+    "esito": "falsa",
+    "motivo": "60,75 mc è una voce parziale del computo, 176,93 mc il totale dell'incidenza manodopera. Il contesto non dimostra uno scostamento.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore pavimentazione demolita Tratto-3 L.50m",
+    "esito": "vera_minore",
+    "motivo": "La fresatura è a H.4 cm, mentre la mano d'attacco riporta una descrizione con H.5 cm (la quantità è un'area, quindi lo spessore è solo un'etichetta).",
+    "perche_conta": "Refuso nel computo con effetto economico quasi nullo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore pavimentazione demolita Tratto-3 L.150m",
+    "esito": "vera_minore",
+    "motivo": "La fresatura sulla parte rinforzata è H.10 cm, mentre lo scavo (voce 19) riporta H.15 cm sulla stessa fascia, con la stessa dicitura di rimozione pavimentazione. Può essere scavo successivo alla fresatura o un'etichetta errata; l'effetto è contenuto (67,5 mc, circa € 614).",
+    "perche_conta": "Piccola incertezza sulle quantità di demolizione.",
+    "domanda_alla_stazione_appaltante": "Lo scavo di 15 cm sul Tratto-3 è successivo alla fresatura di 10 cm o è una duplicazione?"
+   },
+   {
+    "titolo": "Pulizia banchine Tratto-2",
+    "esito": "vera_minore",
+    "motivo": "Decespugliamento con fascia 2+2 m, eliminazione vegetazione con fascia 2+4 m (30%). Sono voci diverse con larghezze non uguali, importi piccoli.",
+    "perche_conta": "Effetto economico trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pulizia banchine Tratto-1",
+    "esito": "vera_minore",
+    "motivo": "La descrizione indica L.150+200 m, ma la quantità (300 mq) corrisponde a 150 m. Nell'altra voce la lunghezza è 150 m.",
+    "perche_conta": "Refuso di descrizione con effetto economico trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pulizia banchine Tratto-3 L.20m lato monte",
+    "esito": "vera_minore",
+    "motivo": "Larghezza 5,076 m contro 5,000 m nell'altra voce (differenza di 1,5 mq).",
+    "perche_conta": "Effetto economico trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pulizia banchine Tratto-3 L.60m lato valle",
+    "esito": "vera_minore",
+    "motivo": "Larghezza 6,300 m contro 6,000 m nell'altra voce (differenza di 18 mq).",
+    "perche_conta": "Effetto economico trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Proprietà dei materiali di risulta",
+    "esito": "falsa",
+    "motivo": "Le due frasi riguardano materiali diversi: materiali di risulta di demolizioni ceduti all'impresa, e materiali di recupero da rimozioni di serramenti che restano alla 'Società'. Il secondo passaggio è testo autostradale non pertinente (vedi segnalazioni).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Limiti di scarico delle acque di idrodemolizione",
+    "esito": "vera_minore",
+    "motivo": "Un passaggio cita l'all. 5 D.Lgs. 152/99, l'altro la tabella A della L. 319/76: due norme superate, in articoli tecnici generici.",
+    "perche_conta": "Norma tecnica ripetuta e obsoleta, non incide sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pressione e portata dell'idrodemolizione",
+    "esito": "vera_minore",
+    "motivo": "Un passaggio indica >80 MPa e 50-200 l/min, l'altro 120-150 MPa e 100-300 l/min. Sono prescrizioni tecniche generiche e ripetute in sezioni diverse.",
+    "perche_conta": "Eventuale impatto limitato, riferito a lavorazioni di ripristino del calcestruzzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ruvidità della superficie di supporto",
+    "esito": "vera_minore",
+    "motivo": "Le tolleranze ±5 mm e ±4-5 mm sono quasi coincidenti, in sezioni tecniche generiche.",
+    "perche_conta": "Differenza trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore della finitura protettiva PP",
+    "esito": "falsa",
+    "motivo": "Il testo descrive due spessori (200 e 300 μm) con diverse prestazioni. La tabella elenca spessori per diversi tipi di sistema. Il contesto non mostra una discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore del tampone viscoelastico",
+    "esito": "vera_minore",
+    "motivo": "Un punto prescrive 11 cm, l'altro 0,10 m, per due tipi di giunto. Sono articoli generici su giunti da ponte, non rilevanti per questo appalto.",
+    "perche_conta": "Differenza di 1 cm in testo tecnico generico.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di scolature e penale impermeabilità",
+    "esito": "vera_minore",
+    "motivo": "Un passaggio fissa la penale per scolature fino al 15%, l'altro considera impermeabile il giunto fino al 10% e applica la penale tra 10% e 15%. Differenza limitata, in articoli generici sui giunti.",
+    "perche_conta": "Poco rilevante per questo cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tolleranza di spessore della pavimentazione in calcestruzzo",
+    "esito": "falsa",
+    "motivo": "Le due tolleranze riguardano strati diversi: lastra in calcestruzzo (5 mm) e manto bituminoso (1 cm in meno).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spessore medio minimo del manto di usura al collaudo",
+    "esito": "falsa",
+    "motivo": "12 mm e 7 mm riguardano trattamenti superficiali diversi (elementi miscelati e separati).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Peso del rullo per la cilindratura",
+    "esito": "falsa",
+    "motivo": "Le due prescrizioni (5 t e 4-6 t) riguardano categorie di lavorazione diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Prezzi dell'elenco e cronoprogramma",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione tra dati: le citazioni mostrano solo voci a quantità nulla (barriere dello 'stralcio successivo', supercategorie a 0,00), che si segnalano nel da_chiarire.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Metodo 'proporzionalità inversa' per il punteggio economico",
+    "esito": "scartare",
+    "motivo": "Già trattato come discordanza minore: la formula è chiara."
+   },
+   {
+    "titolo": "Cauzione provvisoria 2% = € 8.129,76",
+    "esito": "scartare",
+    "motivo": "Il calcolo è corretto (2% di 406.488,21). Nessuna anomalia."
+   },
+   {
+    "titolo": "Allegato 6: costo manodopera con riferimento 'art. 14'",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta art. 41 c. 14. Il riferimento 'art. 14' è solo un refuso della citazione."
+   },
+   {
+    "titolo": "Allegato 6: oneri di sicurezza aziendali e discordanza cifre/lettere",
+    "esito": "scartare",
+    "motivo": "Previsione ordinaria: il disciplinare chiarisce che prevale l'importo in lettere."
+   },
+   {
+    "titolo": "Allegato 6: CCNL applicato",
+    "esito": "scartare",
+    "motivo": "Campo da compilare in modo ordinario, nessuna anomalia."
+   },
+   {
+    "titolo": "Allegato 4: indicazione puntuale delle parti subappaltate",
+    "esito": "scartare",
+    "motivo": "Regola di legge ordinaria già coerente con il disciplinare, non è un punto da chiarire."
+   },
+   {
+    "titolo": "Riferimenti normativi errati negli allegati (D.Lgs. 163/2006, 'd.lgs. 36/2026')",
+    "esito": "scartare",
+    "motivo": "Sono refusi nei moduli, riportati nelle segnalazioni, senza effetto sulle condizioni."
+   },
+   {
+    "titolo": "Cronoprogramma PSC (settimane 19-27, giorni 127-189)",
+    "esito": "scartare",
+    "motivo": "Il frammento di diagramma non dimostra un'anomalia."
+   },
+   {
+    "titolo": "Limiti delle migliorie riferiti al 'fabbricato'",
+    "esito": "tenere",
+    "motivo": "Il CSA, per un appalto stradale, parla di 'configurazione strutturale del fabbricato' e 'aspetto architettonico'. Per un'offerta tecnica OEPV è utile chiarire quali limiti valgano per le migliorie su strade e ponticello."
+   },
+   {
+    "titolo": "Placeholder e testo autostradale nel CSA Parte II",
+    "esito": "tenere",
+    "motivo": "Il CSA Parte II contiene un segnaposto non compilato ($MANUAL$ mm) per la profondità del solco di scarifica e prescrizioni per autostrade in esercizio. Vanno chiariti i limiti realmente applicabili."
+   },
+   {
+    "titolo": "CIG e CUP non compilati nel CSA",
+    "esito": "scartare",
+    "motivo": "Campi lasciati in bianco nel modello. I codici sono corretti negli altri documenti."
+   },
+   {
+    "titolo": "CIG 'Non necessario' per le voci ANAC e incentivi nella determina",
+    "esito": "scartare",
+    "motivo": "Corretto per contributo ANAC e incentivi: nessuna anomalia."
+   },
+   {
+    "titolo": "Citazione EDGUE non ritrovata",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata negli originali, senza elementi da valutare."
+   },
+   {
+    "titolo": "Citazione PSC Fascicolo con codice fiscale non ritrovata",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata negli originali, senza elementi da valutare."
+   },
+   {
+    "titolo": "Barriere 'stralcio successivo' e supercategorie del ponte a 0,00 nel computo",
+    "esito": "tenere",
+    "motivo": "Il computo riporta barriere del Tratto-2 come 'stralcio successivo' senza quantità e supercategorie dei ponti a 0,00, pur essendo previsto il consolidamento del ponticello. Bisogna chiarire cosa è effettivamente compreso nell'appalto."
+   },
+   {
+    "titolo": "Garanzia definitiva: art. 103 D.Lgs. 50/2016 nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Già trattata come discordanza minore."
+   }
+  ],
+  "segnalazioni": [
+   "Il PSC e il Fascicolo dell'opera riportano date di cantiere del 2025 e fine lavori 28/01/2026, già passate: dato obsoleto.",
+   "Elaborati progettuali datati 14/07/2025 con gara pubblicata il 09/12/2026: verificare la coerenza di prezzi e RUP con la situazione attuale.",
+   "Con offerte entro l'08/01/2027, inversione procedimentale e inizio lavori improrogabilmente entro l'08/02/2027, i tempi per aggiudicazione e contratto sono molto stretti. Il disciplinare prevede anche l'esecuzione d'urgenza.",
+   "La determina indica un totale con IVA di € 447.137,04, mentre 406.488,21 + 40.648,82 = 447.137,03 (differenza di un centesimo).",
+   "Allegato 6: richiama il 'comma 8 art. 37 D.Lgs. 163/2006' (abrogato). Allegato 1 cita 'd.lgs. 36/2026' invece di 36/2023.",
+   "CSA Parte II: testo e riferimenti autostradali ('Società', 'Direzione di Tronco', 'autostrada in esercizio') e segnaposto $MANUAL$ non compilato.",
+   "Il disciplinare esclude l'arbitrato, mentre il CSA prevede una clausola compromissoria eventuale rifiutabile entro 20 giorni dall'aggiudicazione: va chiarito quale regola vale.",
+   "Il disciplinare parla di ribasso 'rispetto all'elenco prezzi', mentre l'appalto è a corpo e l'Allegato 6 applica il ribasso a € 383.460,42 al netto di sicurezza e IVA."
+  ]
+ }
+}

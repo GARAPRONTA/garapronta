@@ -1,0 +1,267 @@
+{
+ "cig": "BE411BBF75",
+ "pubblicata": "2026-12-14",
+ "anac": {
+  "importo": 2035610,
+  "scadenza": "2027-01-11"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 2.035.610,30 € = 2.035.610,30 € (bando/disciplinare); coincide con il valore ANAC (2.035.610,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Oneri di sicurezza: inclusi o esterni alla base d'asta: 3.242.020,08 € = 263.036,14 € + 1.117.181,35 € + 1.861.802,59 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 11/01/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 11/01/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (5 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "2.035.610,30 € = 2.035.610,30 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 3.242.020,08 con sicurezza € 263.036,14; ripartizione per lotto coerente con disciplinare e modello offerta (1.206.409,78 + 2.035.610,30 = 3.242.020,08). Il portale riporta lo stesso importo."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "Lotto 1 € 1.117.181,35 e Lotto 2 € 1.861.802,59 sono l'importo A (al netto della sicurezza), coerenti con A+B nelle tabelle. Quadra: 1.117.181,35+89.228,43=1.206.409,78."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "Importi per lotto e totale confermati; 252.527,75+601.178,51=853.706,26. Divieto di costo inferiore salvo più efficiente organizzazione (art. 41 c. 14)."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "Importi per lotto confermati; 89.228,43+173.807,71=263.036,14."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Corrispettivo a corpo; quantità indicative, scostamenti fino al 15% per voce senza riserve."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "151 e 190 giorni dal verbale di consegna, con vincolo al termine dell'Addendum alla convenzione del 22/12/2023, non allegato."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "Lotto 1 OG2 III bis, Lotto 2 OS21 IV confermati. Gli importi delle scorporabili sono nel contesto (OS21, OS6, OS28, OS30). Per il Lotto 2 i contesti riportano solo la prevalente OS21 e il testo cita OG2 e OS30 come scorporabili: da verificare in disciplinare."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Procedura aperta con inversione procedimentale (art. 107 c. 3) e OEPV (art. 108); confermato da disciplinare e bando."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non previsto."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "11/01/2027 ore 12:00 confermata da disciplinare e portale (che prevale). Il bando ha il giorno mancante, ma il portale conferma l'11/01. Termine ancora futuro rispetto al 23/12/2026."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Il portale indica richieste entro 31/12/2026 e risposte entro 07/01/2027; vale il portale. Il disciplinare (10 giorni prima) darebbe 01/01/2027: il portale prevale."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia Lotto 1 € 12.064,09 contro 1% di 1.206.409,78 = € 12.064,10 (scarto di 1 centesimo); Lotto 2 scritto «20.356.10». Il disciplinare dice «comprensivo dei costi della sicurezza e manodopera», coerente con i valori. Non risultano nei contesti la polizza RC professionale né le percentuali di riduzione: da verificare."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Stazione appaltante Comune di Guidonia Montecelio, RUP Arch. Fabbietti, gara gestita dalla CUC; il DUVRI è un modello dell'Aeronautica Militare (vedi contraddizioni)."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio–Roma per la gara; Foro di Tivoli per il contratto, arbitrato escluso. Il termine di 10 giorni per il ricorso non compare nei contesti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Art. 119; indicazione obbligatoria in offerta, altrimenti vietato; divieto di integrale subappalto. Autorizzazione per i cottimi e clausole anticorruzione non nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Codice CUP",
+    "esito": "vera_minore",
+    "motivo": "Due versioni nel disciplinare: F99D23002160005 (intestazione, portale e altri documenti) e F99D2300216005 (premesse, una cifra in meno). È un refuso evidente.",
+    "perche_conta": "Non cambia l'offerta; conviene usare il CUP corretto del portale nei moduli.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il CUP corretto è F99D23002160005?"
+   },
+   {
+    "titolo": "Denominazione Edificio B",
+    "esito": "falsa",
+    "motivo": "La seconda citazione non è stata ritrovata negli originali; il contesto non conferma la discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data termine ricezione offerte",
+    "esito": "vera_minore",
+    "motivo": "Il bando ha il giorno mancante («del /01/2027»), ma disciplinare e portale indicano l'11/01/2027 ore 12:00. La prima seduta del 13/01/2027 è una data distinta, non una contraddizione.",
+    "perche_conta": "Il termine vale 11/01/2027 ore 12:00 (portale); l'incompletezza del bando non incide.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il termine è l'11/01/2027 ore 12:00, nonostante il bando riporti il giorno mancante?"
+   },
+   {
+    "titolo": "Ambito della verifica amministrativa",
+    "esito": "vera_minore",
+    "motivo": "Un passo rinvia ai concorrenti del paragrafo 23, l'altro al solo primo in graduatoria; con l'inversione procedimentale i due passi sono probabilmente conciliabili (par. 23 verosimilmente indica il primo), ma i contesti non lo chiariscono.",
+    "perche_conta": "Incide sulla procedura più che sull'offerta; la documentazione va comunque predisposta completa.",
+    "domanda_alla_stazione_appaltante": "La verifica della documentazione amministrativa riguarda solo il primo in graduatoria o altri concorrenti (par. 23)?"
+   },
+   {
+    "titolo": "Tipo di contratto",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare usa «contratto di concessione/concessionario» in un passo, probabilmente un residuo di modello; bando, oggetto e portale indicano un appalto di lavori.",
+    "perche_conta": "Refuso di modello senza effetto sulle condizioni economiche.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il contratto è un appalto di lavori e non una concessione?"
+   },
+   {
+    "titolo": "Stazione appaltante / committente",
+    "esito": "vera_rilevante",
+    "motivo": "Il contesto del Codice di comportamento riporta un'intestazione del Comune; il DUVRI è dell'Aeronautica Militare – 60° Stormo come «azienda»/committente, con RUP e DL militari. Il DUVRI non coincide con il RUP civile Fabbietti.",
+    "perche_conta": "Il committente e le figure di riferimento in cantiere (accessi, orari, sicurezza in area militare) incidono su organizzazione e rischi; occorre sapere chi è controparte.",
+    "domanda_alla_stazione_appaltante": "Chi è il committente ai fini del DUVRI e del cantiere (Comune o Aeronautica Militare)? Chi sono RUP e DL di riferimento?"
+   },
+   {
+    "titolo": "Indirizzo della sede del Comune",
+    "esito": "falsa",
+    "motivo": "Piazza Matteotti 1 è la sede del Comune; Via della Longarina 1 è nell'informativa privacy (probabilmente altro ufficio). Non è lo stesso dato e non influisce sull'offerta.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto dell'appalto",
+    "esito": "vera_rilevante",
+    "motivo": "Il DUVRI descrive «ristrutturazione interna presso edificio 171 di P.G.» e altrove «restauro presso gli edifici di P.G.», mentre il disciplinare prevede restauro conservativo di cinque edifici (A–E) in due lotti. Il DUVRI non corrisponde alle lavorazioni di gara.",
+    "perche_conta": "Il DUVRI serve a valutare interferenze e costi di sicurezza; se riferito a un altro intervento, rischi e costi per l'offerta sono incerti.",
+    "domanda_alla_stazione_appaltante": "Il DUVRI precontrattuale si riferisce a questo appalto (edifici A–E)? Verrà aggiornato con gli edifici interessati e i costi di sicurezza?"
+   },
+   {
+    "titolo": "Oneri di sicurezza: inclusi o esterni alla base d'asta",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare include i costi della sicurezza nell'importo a base di gara ma li dichiara non soggetti a ribasso (A+B). Il DUVRI, testo generico, li dice «distinti dall'importo a base d'asta»: è una differenza di terminologia, in sostanza non ribassabili in entrambi.",
+    "perche_conta": "Per l'offerta vale lo schema del disciplinare: ribasso solo su A, sicurezza fissa.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il ribasso si applica solo all'importo A, con oneri di sicurezza fissi e inclusi nel totale?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "3.242.020,08 € = 263.036,14 € + 1.117.181,35 € + 1.861.802,59 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Base di calcolo della garanzia provvisoria",
+    "esito": "falsa",
+    "motivo": "Gli importi (1% di 1.206.409,78 e di 2.035.610,30) sono coerenti con «valore complessivo comprensivo di sicurezza e manodopera»; non è una discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Decorrenza della validità dell'offerta",
+    "esito": "vera_rilevante",
+    "motivo": "Garanzia: 180 giorni dalla presentazione dell'offerta; offerta: 180 giorni dalla scadenza del termine (disciplinare e MOD 2). Le decorrenze differiscono e la garanzia potrebbe risultare più corta della vincolatività dell'offerta.",
+    "perche_conta": "Una garanzia provvisoria con validità non allineata può causare esclusione dalla gara (a pena di esclusione); la durata va definita con certezza.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria deve avere validità di 180 giorni dalla presentazione o dalla scadenza del termine per le offerte?"
+   },
+   {
+    "titolo": "Delibera di approvazione del Patto di integrità",
+    "esito": "vera_minore",
+    "motivo": "La stessa Delibera di Giunta n. 23 è datata 23.03.2019 in MOD 4 e 31.03.2019 in MOD 7.",
+    "perche_conta": "Non cambia obblighi; una data errata nelle dichiarazioni è solo un refuso formale.",
+    "domanda_alla_stazione_appaltante": "Qual è la data corretta della Delibera di Giunta n. 23 sul Patto di integrità?"
+   },
+   {
+    "titolo": "Revisione prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "MOD 1b chiede di rinunciare a qualsiasi azione per lievitazione dei prezzi; MOD 3 e il disciplinare (3.2) prevedono la revisione dei prezzi con soglia del 5%. Le due dichiarazioni sono in tensione.",
+    "perche_conta": "Incide sul rischio di prezzo dei materiali: rinunciare ai rincari potrebbe escludere la revisione.",
+    "domanda_alla_stazione_appaltante": "La rinuncia di MOD 1b al punto 10 esclude la revisione prezzi del disciplinare 3.2 e del MOD 3? Quale prevale?"
+   },
+   {
+    "titolo": "Luogo di esecuzione dei lavori",
+    "esito": "falsa",
+    "motivo": "I lavori sono a Guidonia Montecelio nell'area della DSSE, che è nell'aeroporto militare; il riferimento all'aeroporto non contraddice l'oggetto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Garanzia provvisoria Lotto 1 non coincide con l'1%",
+    "esito": "tenere",
+    "motivo": "1% di 1.206.409,78 = 12.064,10 contro 12.064,09 indicato: scarto di un centesimo, utile da confermare perché a pena di esclusione."
+   },
+   {
+    "titolo": "Importo garanzia provvisoria Lotto 2 scritto in modo anomalo",
+    "esito": "tenere",
+    "motivo": "Scritto «20.356.10» con punto; è 20.356,10, ma conviene conferma."
+   },
+   {
+    "titolo": "Contributo ANAC per il Lotto 2 non esplicitato",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta la tabella: € 60,00 per entrambi i lotti."
+   },
+   {
+    "titolo": "Categorie scorporabili del Lotto 1 non dettagliate",
+    "esito": "scartare",
+    "motivo": "Il contesto elenca tutti gli importi: OS21 127.379,86; OS6 301.148,82; OS28 82.226,51; OS30 82.998,92."
+   },
+   {
+    "titolo": "Metodo di calcolo dell'offerta economica non presente",
+    "esito": "tenere",
+    "motivo": "Dai contesti risulta solo l'indice; la formula e i criteri vanno letti nelle sezioni 18.1–18.4."
+   },
+   {
+    "titolo": "Termine finale dei lavori legato a documento non allegato",
+    "esito": "tenere",
+    "motivo": "Il termine dipende dall'Addendum del 22/12/2023, non disponibile; può ridurre i tempi contrattuali."
+   },
+   {
+    "titolo": "Limite al subappalto non indicato",
+    "esito": "tenere",
+    "motivo": "Nei contesti non c'è un limite percentuale, solo la misura da dichiarare."
+   },
+   {
+    "titolo": "Soglia di anomalia non descritta",
+    "esito": "scartare",
+    "motivo": "Il criterio di calcolo della soglia non risulta dai contesti, ma la questione è una lacuna dell'estrazione e non un'anomalia della gara."
+   },
+   {
+    "titolo": "CIG non assegnato",
+    "esito": "scartare",
+    "motivo": "Normale: CIG da assegnare al termine della procedura, dichiarato in più atti."
+   },
+   {
+    "titolo": "Campi vuoti nel DUVRI",
+    "esito": "tenere",
+    "motivo": "Referente dell'impresa vuoto (normale) ma data 23/10/2025 anteriore alla gara e testo riferito a altro intervento: da chiarire con la questione DUVRI."
+   },
+   {
+    "titolo": "Pagamenti, SAL, penali, accordo quadro non indicati",
+    "esito": "tenere",
+    "motivo": "Nessuna citazione; verificare capitolato e schema di contratto prima dell'offerta."
+   }
+  ],
+  "segnalazioni": [
+   "Il documento ALL 3 (Codice di comportamento) viene citato come fonte dell'oggetto, ma il contesto riportato è quello del disciplinare: attribuzione dei documenti da verificare.",
+   "Il DUVRI è datato 23/10/2025, precedente di oltre un anno al disciplinare (dicembre 2026): probabile documento riciclato.",
+   "Refusi nel disciplinare: CUP con una cifra in meno nelle premesse e «€ 20.356.10» con punto al posto della virgola."
+  ]
+ }
+}
