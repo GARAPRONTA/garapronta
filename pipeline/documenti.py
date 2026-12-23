@@ -1252,9 +1252,12 @@ def _gara(cig, url, titolo=""):
     PAGINA_CLOUD[:] = [el[1] for el in elementi if el[0] != "file" and CONDIVISI.match(el[1] or "")]
     # REGOLA: si scaricano TUTTI i documenti. Quelli che non scendono si riprovano alla fine; se restano fuori si scrive quali sono e perché
     da_fare = sorted(elementi, key=_priorita)
+    vuoti = 0              # pagine di fila che non sono file: elenchi generici con centinaia di link (menu, altre gare) non si percorrono tutti
     for giro in (1, 2):
         rimasti = []
         for el in da_fare:
+            if vuoti >= 40:
+                break
             if len(files) >= MAX_FILES or time.time() - t0 > 3300:
                 rimasti.append((el, "tempo finito"))
                 continue
@@ -1264,10 +1267,15 @@ def _gara(cig, url, titolo=""):
             try:
                 st, hd, data, _ = _get(el[1])
                 if st != 200:
+                    vuoti += 1
+                    if st in (404, 410):
+                        continue                        # il documento non c'è più: riprovare non serve
                     rimasti.append((el, f"il sito risponde {st}"))
                     continue
                 if "text/html" in hd.get("content-type", "") and data[:4] != b"%PDF":
+                    vuoti += 1
                     continue
+                vuoti = 0
                 files.append((nome_file(el[1], hd), data))
             except Exception as e:
                 rimasti.append((el, str(e)[:90] or type(e).__name__))
