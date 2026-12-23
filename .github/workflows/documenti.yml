@@ -18,7 +18,7 @@ concurrency: documenti
 jobs:
   scarica:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,15 +35,22 @@ jobs:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           SSHPASS: ${{ secrets.VPS_PASSWORD }}
         run: python pipeline/documenti.py
+      - name: Salva subito quello che ha scaricato (prima della riprova, che può essere lunga)
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          git add testi/ docs/progetto/09_COPERTURA.md docs/progetto/copertura_giornaliera.csv && git commit -q -m "Documenti di gara $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git fetch -q origin main && python tools/unisci_rapporti.py && git add -A testi/ && (git diff --cached --quiet || git commit -q -m "Registri dei download uniti"); git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
       - name: Riprova le gare non lette della settimana (solo nel giro automatico)
         if: github.event_name == 'workflow_run'
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           SSHPASS: ${{ secrets.VPS_PASSWORD }}
-        run: timeout 3600 python tools/riprova_settimana.py || true
+        run: timeout 7200 python tools/riprova_settimana.py || true
       - name: Rapporto di copertura
         run: python tools/copertura_report.py || true
       - name: Salva i testi
+        if: always()
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           git add testi/ docs/progetto/09_COPERTURA.md docs/progetto/copertura_giornaliera.csv && git commit -q -m "Documenti di gara $(date -u +%F)" || exit 0
