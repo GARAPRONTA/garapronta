@@ -1843,7 +1843,7 @@ def documenti_completi(it):
             except Exception:
                 pass
         _TIPI_DOC[cig] = tipi | ({"_cita_progetto"} if cita_progetto else set())
-    mancano = r.get("mancanti") or 0
+    mancano = 0 if (_controllo_certosino().get(cig) or {}).get("certa") else r.get("mancanti") or 0      # il certosino sa quali mancano e perché
     if mancano:
         return False, (f"Documenti in verifica: la pagina della gara ne elenca {r.get('elencati')}, ne abbiamo letti "
                        f"{r.get('scaricati')}. Il riassunto compare solo quando li abbiamo letti tutti.")
@@ -1886,6 +1886,13 @@ def riga_non_pubblicati(it):
     m = non_pubblicati(it)
     if not m:
         return ""
+    chiusi = [x for x in m if "protetta" in x]
+    if chiusi:                       # il documento c'è, ma lo apre l'impresa con la password scritta dall'ente
+        m = [x for x in m if x not in chiusi]
+        t = "Il progetto è in una cartella online protetta: link e password sono sulla pagina della gara (pulsante «Apri i documenti di gara»). Il riassunto è fatto sugli altri documenti, letti tutti."
+        if not m:
+            return t
+        return t + " Non pubblicati dall'ente: " + "; ".join(m) + "."
     return ("Mancano tra i documenti pubblicati dall'ente: " + "; ".join(m) +
             ". Tutti gli altri documenti della gara sono stati letti per intero; chiedere il mancante alla stazione appaltante.")
 

@@ -178,8 +178,8 @@ def _giorni_validi(f):
 
 def durata(docs):
     # accordi e contratti quadro: conta la durata del contratto, non i termini dei singoli ordini
-    for _, f in _cerca(docs, r"durata\s+(?:massima\s+)?del(?:l[ao'’])?\s*(?:presente\s+)?(?:contratto|accordo)\s+quadro|(?:contratto|accordo)\s+quadro\s+(?:ha|avrà)\s+(?:una\s+)?durata", n=20):
-        m = re.search(r"(?:durata\s+[^.]{0,30}quadro[^.]{0,120}?|quadro\s+(?:ha|avrà)\s+(?:una\s+)?durata\s+(?:massima\s+|complessiva\s+)?(?:di|pari\s+a)\s+)\b(\d{1,2})\s*(?:\([^)]{2,20}\)\s*)?(mesi|anni)", f, re.I)
+    for _, f in _cerca(docs, r"durata\s+(?:massima\s+)?del(?:l[ao'’])?\s*(?:presente\s+)?(?:contratto|accordo)\s+quadro|(?:contratto|accordo)\s+quadro\s+(?:ha|avrà)\s+(?:(?:una|la)\s+)?durata", n=20):
+        m = re.search(r"(?:durata\s+[^.]{0,30}quadro[^.]{0,120}?|quadro\s+(?:ha|avrà)\s+(?:(?:una|la)\s+)?durata\s+(?:massima\s+|complessiva\s+)?(?:di|pari\s+a)\s+)\b(\d{1,2})\s*(?:\([^)]{2,20}\)\s*)?(mesi|anni)", f, re.I)
         if m:
             mesi = int(m.group(1)) * (12 if m.group(2).lower() == "anni" else 1)
             if 3 <= mesi <= 96:
@@ -197,7 +197,7 @@ def durata(docs):
             for n, _ in _giorni_validi(f):
                 return {"giorni": n, "frase": f}
     for _, f in _cerca(docs, r"durata", n=20):
-        m = re.search(r"durata\s+(?:dei\s+lavori|dell.appalto|del\s+contratto|contrattuale)[^.]{0,60}?(\d{1,2})\s*(?:\(\w+\)\s*)?mesi", f, re.I)
+        m = re.search(r"durata\s+(?:dei\s+lavori|dell.esecuzione(?:\s+dei\s+lavori)?|dell.appalto|del\s+contratto|contrattuale)[^.]{0,60}?(\d{1,2})\s*(?:\(\w+\)\s*)?mesi", f, re.I)
         if m:
             return {"giorni": int(m.group(1)) * 30, "mesi": int(m.group(1)), "frase": f}
     return None
