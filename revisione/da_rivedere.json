@@ -1497,8 +1497,8 @@
  },
  "BE48C59F4E": {
   "giorno": "2026/12/15",
-  "scritta": "2026-12-23 17:05",
-  "costo_$": 0.675,
+  "scritta": "2026-12-23 17:50",
+  "costo_$": 0.739,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
   "rivista": true,
@@ -1507,52 +1507,51 @@
   "documenti_riletti": 4,
   "documenti_non_entrati": [],
   "correzioni": [
-   "Rimossa 'fonte' imprecisa e riferimenti vaghi; fonti ora puntuali.",
-   "Lavori: tolto 'al massimo due chioschi' (il disciplinare lo pone come capacità minima, non limite); proroga 'opzione'; aggiunte strade di accesso.",
-   "Subappalto: aggiunti divieto integrale/prevalente, soglia PMI derogabile, divieto di cascata.",
-   "Garanzia: aggiunta base di calcolo e fonte §21.",
-   "Offerta economica: aggiunti oneri aziendali sicurezza tra gli elementi a pena di esclusione.",
-   "ANAC: precisato soccorso istruttorio (non inammissibilità immediata).",
-   "Requisiti: ISO 9001 per classifiche pari o superiori alla III.",
-   "Punti da chiarire: la voce C6/Cancello 8 e 120/168 giorni unificate in modo coerente con le citazioni verificabili; tolta citazione planimetria non verificabile e riferimento a 168 giorni con sequestro nel punto 5.",
-   "Importo: precisato che la manodopera è inclusa nei lavori."
+   "Quote lavorazioni: ricalcolate sugli importi del disciplinare (44/38/18, somma 100) invece di 46/40/18 (somma 104).",
+   "Rimosso 'numero esatto di chioschi' come dato certo e 'si costruiscono' come quantità fissa: nell'accordo quadro le quantità sono definite nei contratti attuativi.",
+   "Aggiunti ISO 9001 per classifiche dalla III, subappalto qualificante, divieto di subappalto a cascata.",
+   "Garanzia: aggiunta nota 8% del CSA per contratti sopra soglia; criterio: aggiunto riferimento §16.",
+   "Offerta: aggiunti contributo ANAC 220 €, validità 180 giorni.",
+   "Eliminato dai punti da chiarire l'interferenza ACEA (tema progettuale non decisivo per l'offerta) e il dettaglio C6 spostato nel punto sul numero di chioschi; aggiunta discordanza importi per categoria tra disciplinare e CSA.",
+   "Citazioni delle tavole EG-04/EG-05 rimosse perché non presenti nei testi forniti."
   ],
   "dubbi": [
-   "Le categorie SOA nel CSA art. 5 hanno importi diversi (2.350.000/2.035.000/970.000) da quelli del disciplinare (2.238.095,24+111.904,76 ecc.): da verificare se sono comprensivi della sicurezza.",
-   "Gli schemi di accordo quadro e di contratto attuativo non sono forniti: le citazioni su anticipazione e SAL provengono dagli appunti."
+   "Le citazioni di relazione generale, sottoservizi e contratto attuativo provengono dagli appunti e non dal testo integrale fornito.",
+   "Il disciplinare prevede 120 giorni per due chioschi; il PFTE stima 168 giorni complessivi per tutti i lavori: non verificabile la coerenza."
   ],
   "citazioni_scartate_revisione": [],
-  "costo_revisione_$": 0.409
+  "costo_revisione_$": 0.405
  },
  "BE65386EC7": {
   "giorno": "2026/12/21",
-  "scritta": "2026-12-23 17:29",
-  "costo_$": 0.206,
+  "scritta": "2026-12-23 17:50",
+  "costo_$": 0.717,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
   "rivista": true,
   "rivista_il": "2026-12-23",
   "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
   "documenti_riletti": 3,
-  "documenti_non_entrati": [],
+  "documenti_non_entrati": [
+   "progetto.esecutivo.zip/PROGETTO ESECUTIVO/22- CSA.pdf"
+  ],
   "correzioni": [
-   "Tolto il punto da chiarire su OG1 58,20% / 79,94%: non è una discordanza, 1.058.791,73 € di opere edili è una parte dei 1.454.221,83 € di OG1 (il disciplinare dà la disaggregazione).",
-   "Tolto il punto da chiarire sul gres 40x40 (1.160 vs 1.320,70 mq): 1.320,70 = 1.160 del piano terra + 160,70 del piano primo, la stima manodopera li somma, quindi non c'è contraddizione.",
-   "Aggiunto il punto da chiarire sui costi della manodopera (380.822,73 nel bando contro 380.838,33 nella stima del progetto).",
-   "Requisiti: aggiunte le alternative per OG3/OS30 mancanti (raggruppamento, avvalimento, subappalto necessario).",
-   "Subappalto: precisata la quota PMI (20% delle prestazioni subappaltabili, riducibile con motivazione), la non superabilità della riserva con avvalimento e il divieto di subappalto a cascata.",
-   "Garanzia: aggiunti validità 180 giorni e impegno del fideiussore alla definitiva.",
-   "Offerta: aggiunti gli oneri aziendali di sicurezza tra gli elementi a pena di esclusione.",
-   "Sopralluogo: indicato esplicitamente che è obbligatorio.",
-   "Attenzione: aggiunta l'omissione non sanabile della dichiarazione di subappalto necessario.",
-   "Durata: precisato \"naturali e consecutivi\" dal verbale di consegna."
+   "Tolta dai punti da chiarire la presunta discordanza sulle ringhiere: sono due voci diverse presenti in entrambi i computi (ringhiera marciapiede 2.426,75 kg, parapetti di copertura 4.455 kg), non un conflitto.",
+   "Tolta la discordanza sugli oneri di discarica: il computo ha una voce di conferimento rifiuti, la citazione della relazione materie non è nei testi e i 95,53 mc non sono verificati.",
+   "Durata: tolti il CSA (non fornito), il «1093 giorni» (il PSC non indica la durata in giorni) e la penale 1‰/10% (non verificata); sostituita la citazione del CSA con quella del disciplinare par. 4.1.",
+   "Aggiunta la discordanza sulla manodopera (380.822,73 € nel bando contro 380.838,33 € nella stima di incidenza) e quella sulle aree verdi (appalto o amministrazione diretta).",
+   "Serbatoio: tolto «scavo» dagli effetti (non sostenuto) e aggiunto che anche computo e relazione idrica indicano 16.000 litri; corretto il codice voce in I.NP_08.",
+   "Attenzione: il contributo ANAC non è a pena di esclusione diretta, ma condizione di ammissibilità regolarizzabile con soccorso istruttorio; aggiunte le vere cause di esclusione (relazione tecnica, computo non estimativo e quadro di raffronto obbligatori, prezzi nelle buste A/B).",
+   "Subappalto: aggiunte le alternative per OG3/OS30 (RTI, avvalimento, OG1 incrementata o IV), la non sanabilità, l'importo delle lavorazioni riservate e il divieto di subappalto a cascata su impianti e OG3.",
+   "Requisiti: aggiunte ISO 9001 per la III-bis e abilitazione D.M. 37/2008; garanzia: aggiunti validità 180 giorni e impegno del fideiussore; soglia tecnica: aggiunta l'esclusione sotto 45.",
+   "Lavori: tolto «con flussi separati» (è un obiettivo di valutazione D.1, non un obbligo)."
   ],
   "dubbi": [
-   "Il capitolato speciale d'appalto non è stato fornito: penali e altre condizioni contrattuali non verificabili.",
-   "Le norme tecniche allegate parlano di TuttoGare mentre bando e disciplinare indicano la PAD ASMECOMM; il disciplinare prevale sull'uso della PAD. Questo punto non è stato verificato sui documenti forniti."
+   "Il capitolato speciale d'appalto non è stato fornito: non si può verificare la durata, le penali e la loro misura.",
+   "Del cronoprogramma si è visto solo che copre 36 mesi: non è verificabile se sia un diagramma di lavoro effettivo o un'indicazione generica."
   ],
   "citazioni_scartate_revisione": [],
-  "costo_revisione_$": 0.163
+  "costo_revisione_$": 0.285
  },
  "BE5D701D0C": {
   "giorno": "2026/12/22",

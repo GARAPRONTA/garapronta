@@ -3,9 +3,9 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Sopralluogo: previsto o non previsto",
-    "dettaglio": "Il disciplinare dice che non è previsto. Il capitolato tecnico impone di ispezionare i luoghi prima dell'offerta e di dichiararlo per iscritto in offerta. Senza chiarimento l'impresa non sa se serve una dichiarazione da allegare.",
-    "domanda": "Il sopralluogo è obbligatorio per presentare l'offerta? Va allegata una dichiarazione di presa visione?",
+    "titolo": "Sopralluogo: escluso dal disciplinare, ma dichiarazione richiesta dal CSA",
+    "dettaglio": "Il disciplinare dice che il sopralluogo non è previsto. Il CSA tecnico impone all'impresa una dichiarazione scritta in offerta sugli accertamenti dei luoghi. Se richiesta e mancante, si rischia l'esclusione.",
+    "domanda": "Va allegata in offerta una dichiarazione di presa visione o di accertamento dei luoghi, nonostante il disciplinare escluda il sopralluogo?",
     "citazioni": [
      {
       "doc": "55395.26.disciplinare.di.gara.sign.pdf",
@@ -14,54 +14,44 @@
      },
      {
       "doc": "03_AQ_CPorziano-CSA-T_sign.pdf",
-      "dove": "CSA parte tecnica, art. 5",
-      "testo": "Prima di presentare l’offerta per l’esecuzione dei lavori oggetto del presente Capitolato, l’Impresa deve ispezionare il luogo per prendere visione delle condizioni di lavoro"
+      "dove": "CSA tecnico art. 5",
+      "testo": "Di questi accertamenti e ricognizioni, l’Impresa è tenuta a dare, in sede di offerta, esplicita dichiarazione scritta."
      }
     ]
    },
    {
-    "titolo": "Anticipazione e recupero: 20% o 30%",
-    "dettaglio": "Il CSA prevede anticipazione del 20% e recupero con trattenute del 20% su ogni SAL. Lo schema di contratto attuativo indica il 30%, e lo schema di accordo quadro recupera il 30% su ogni pagamento. Incide sulla liquidità e sulla fideiussione.",
-    "domanda": "L'anticipazione sul contratto attuativo è del 20% o del 30%? Il recupero avviene con trattenute del 20% o del 30%?",
+    "titolo": "Anticipazione e acconti: 20%/30% o 30%/50%",
+    "dettaglio": "Il CSA prevede anticipazione del 20% e acconti ogni 30% del contratto (minimo 100.000 €). Lo schema di contratto attuativo prevede anticipazione del 30% e acconti ogni 50%. Cambia il flusso di cassa e la fideiussione.",
+    "domanda": "Quale percentuale di anticipazione e di acconti vale: quella del CSA o quella dello schema di contratto attuativo?",
     "citazioni": [
      {
-      "doc": "02_AQ_CPorziano-CSA_AP_sign.pdf",
-      "dove": "CSA, art. 37",
-      "testo": "di ammontare pari al 20% dell’importo del singolo contratto attuativo"
+      "doc": "02_AQ_CPorziano-CSA-AP_sign.pdf",
+      "dove": "CSA amm., art. 37",
+      "testo": "di ammontare pari al 20% dell’importo del singolo contratto attuativo."
      },
      {
-      "doc": "07_AQ_CPorziano_S - CA_sign.pdf",
-      "dove": "Schema contratto attuativo",
-      "testo": "una anticipazione del prezzo di ammontare pari al 30% dell’importo del corrispettivo del presente contratto attuativo."
-     },
-     {
-      "doc": "06_AQ_CPorziano_SC-AQ_sign.pdf",
-      "dove": "Schema accordo quadro, recupero",
-      "testo": "mediante trattenute pari al 30% del valore di ciascun pagamento emesso, fino a concorrenza del valore complessivo della medesima anticipazione."
-     }
-    ]
-   },
-   {
-    "titolo": "Acconti: SAL al 30% o al 50%",
-    "dettaglio": "Il CSA prevede un acconto ogni 30% dell'importo del contratto applicativo, con minimo €100.000. Lo schema di contratto attuativo, in deroga, lo porta al 50%. Cambia la frequenza degli incassi.",
-    "domanda": "Per gli acconti vale la soglia del 30% o del 50%?",
-    "citazioni": [
-     {
-      "doc": "02_AQ_CPorziano-CSA_AP_sign.pdf",
-      "dove": "CSA, art. 38",
+      "doc": "02_AQ_CPorziano-CSA-AP_sign.pdf",
+      "dove": "CSA amm., art. 38",
       "testo": "raggiungono un importo non inferiore al 30 % (trenta per cento) dell’importo del contratto applicativo"
-     },
+     }
+    ]
+   },
+   {
+    "titolo": "Importi per categoria: disciplinare e CSA non coincidono",
+    "dettaglio": "Il disciplinare (tab. 2.1) indica OS32 2.238.095,24 + 111.904,76, OG1 1.938.095,24 + 96.904,76, OS24 923.809,52 + 46.190,48. Il CSA amm. art. 5 indica OS32 2.350.000, OG1 2.035.000, OS24 970.000 (importi comprensivi della sicurezza). I totali coincidono ma i valori sono diversi in parte; incide sulle quote delle categorie.",
+    "domanda": "Quali importi per categoria fanno fede: quelli del disciplinare o quelli del CSA?",
+    "citazioni": [
      {
-      "doc": "07_AQ_CPorziano_S - CA_sign.pdf",
-      "dove": "Schema contratto attuativo",
-      "testo": "mediante emissione di certificato di pagamento ogni volta che i lavori eseguiti e contabilizzati, raggiungono un importo non inferiore al 50 % (cinquanta per cento)"
+      "doc": "02_AQ_CPorziano-CSA-AP_sign.pdf",
+      "dove": "CSA amm., art. 5",
+      "testo": "PREVALENTE OS32 cl IV Strutture in legno € 2.350.000,00"
      }
     ]
    },
    {
     "titolo": "Numero di nuovi chioschi e chiosco C6",
-    "dettaglio": "I documenti indicano sette o otto nuovi chioschi. C6 è escluso dall'appalto (demolizione in separata procedura), ma il cronoprogramma e il piano di cantiere ne prevedono la ricostruzione, con accesso dal Cancello 8 la cui area è sotto sequestro. Cambiano quantità, prezzo e rischio ritardi.",
-    "domanda": "Quanti nuovi chioschi sono da costruire? La ricostruzione di C6 è compresa nell'appalto? L'area del Cancello 8 sarà libera dal sequestro alla consegna?",
+    "dettaglio": "La relazione generale prevede 7 nuovi chioschi (6 ricostruiti più NC1) con demolizione di C6 in procedura separata; la relazione sottoservizi ne prevede 8. L'area dell'ottavo cancello è sotto sequestro. Cambiano quantità e sequenza dei lavori.",
+    "domanda": "Quanti nuovi chioschi sono compresi e chi demolisce C6 e il manufatto incongruo?",
     "citazioni": [
      {
       "doc": "RCP-PFTE-RG-1 Relazione generale descrittiva.pdf",
@@ -69,31 +59,9 @@
       "testo": "È prevista la realizzazione di sette nuovi chioschi"
      },
      {
-      "doc": "RCP.PFTE_SS-01_Relazione Tecnica Sottoservizi Interferenti.pdf",
+      "doc": "RCP-PFTE-SS-01 Relazione Tecnica Sottoservizi Interferenti.pdf",
       "dove": "Relazione sottoservizi",
       "testo": "Sono previsti 8 nuovi chioschi, 6 da ricostruire dopo la demolizione e due di nuova realizzazione"
-     },
-     {
-      "doc": "RCP-PFTE-RG-1 Relazione generale descrittiva.pdf",
-      "dove": "Relazione generale",
-      "testo": "un blocco di servizi igienici (B9) e un chiosco (C6) sono ubicati in corrispondenza dell’ottavo cancello, la cui area risulta attualmente sottoposta a sequestro."
-     }
-    ]
-   },
-   {
-    "titolo": "Termine di 120 o 168 giorni",
-    "dettaglio": "Il disciplinare fissa 120 giorni per due chioschi, il cronoprogramma di progetto ne indica 168. La penale è 1 per mille al giorno dell'importo netto del contratto attuativo.",
-    "domanda": "Il termine di 120 giorni sostituisce il cronoprogramma di 168 giorni?",
-    "citazioni": [
-     {
-      "doc": "55395.26.disciplinare.di.gara.sign.pdf",
-      "dove": "Disciplinare, §9",
-      "testo": "dovranno essere ultimate entro il termine massimo complessivo di 120 giorni dalla sottoscrizione del contratto attuativo"
-     },
-     {
-      "doc": "RCP-PFTE-CG-1 Cronoprogramma generale.pdf",
-      "dove": "Cronoprogramma generale",
-      "testo": "Totale giorni naturali e consecutivi 168"
      }
     ]
    }
