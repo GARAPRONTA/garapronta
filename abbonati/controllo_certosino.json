@@ -27,8 +27,10 @@
   "ente": "Roma Capitale",
   "giorno": "2026/08/06",
   "regione": "",
-  "certa": true,
-  "problemi": [],
+  "certa": false,
+  "problemi": [
+   "documenti non scaricati (errore URLError)"
+  ],
   "computi": []
  },
  "BC9F6F3141": {
@@ -1237,11 +1239,28 @@
   "ente": "Azienda Territoriale per L'edilizia Resid.-prov.pescara",
   "giorno": "2026/12/21",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (bloccata (HTTP 403))"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "5 COMPUTO METRICO - QTE.pdf.p7m",
+    "voci": 170,
+    "somma": 1619746.0,
+    "totale_scritto": 2250000.0,
+    "torna": true
+   },
+   {
+    "file": "COMPUTO METRICO_.PDF",
+    "voci": 151,
+    "somma": 275479.0,
+    "totale_scritto": 330000.0,
+    "torna": true
+   }
   ],
-  "computi": []
+  "valore_gara": 275479.0,
+  "avvisi_computo": [
+   "il computo (1.619.746,00 €) è lontano dal valore di gara (275.479,00 €)"
+  ]
  },
  "BE5D701D0C": {
   "ente": "Anas - Societa' per Azioni",
@@ -1297,10 +1316,17 @@
   "ente": "Comune di Fondi",
   "giorno": "2026/12/23",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (mai provati)"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "CME.01.pdf.p7m",
+    "voci": 62,
+    "somma": 926113.14,
+    "totale_scritto": 926113.14,
+    "torna": true
+   }
   ],
-  "computi": []
+  "valore_gara": 926113.14
  }
 }
