@@ -1,0 +1,22 @@
+name: Controllo finale (a richiesta, senza email)
+on:
+  push:
+    paths: ['richieste/controllo.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: controllo-finale
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q pandas scikit-learn==1.9.1 || true
+      - run: timeout 600 python tools/controllo_finale.py
+      - run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          git add g abbonati && git commit -q -m "Controllo finale a richiesta $(TZ=Europe/Rome date +'%F %H:%M')" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
