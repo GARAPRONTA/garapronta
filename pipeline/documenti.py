@@ -1824,11 +1824,13 @@ def main():
     giorno = os.environ.get("DATA") or giorno_default()
     d = datetime.strptime(giorno, "%d/%m/%Y")
     avvisi = json.load(gzip.open(f"data/{d:%Y/%m/%d}.json.gz", "rt"))
+    solo = {x.strip() for x in (os.environ.get("SOLO_CIG") or "").split(",") if x.strip()}
     righe, titoli, ted, cf_di = [], {}, {}, {}
     for a in avvisi:
         if a["tipo"] != "avviso" or a["tipologia"] not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
             continue
-        for it in a["items"]:
+        # si apre la pagina una volta sola per avviso; se è chiesto un lotto preciso (es. il 4) si usa quello, non il primo
+        for it in sorted(a["items"], key=lambda i: 0 if i.get("cig") in solo else 1):
             if (it.get("natura") or "").lower() == "lavori" and a.get("link") and it.get("cig"):
                 righe.append((it["cig"], a["link"], a["tipologia"]))
                 if a.get("ted"):
@@ -1837,7 +1839,6 @@ def main():
                     cf_di[it["cig"]] = a["cf_ente"]
                 titoli[it["cig"]] = (a.get("titolo") or it.get("descr") or "")[:200]
                 break
-    solo = {x.strip() for x in (os.environ.get("SOLO_CIG") or "").split(",") if x.strip()}
     if solo:
         righe = [r for r in righe if r[0] in solo]
     base = f"testi/{d:%Y/%m/%d}"
