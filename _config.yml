@@ -1,0 +1,5 @@
+# Online vanno solo le pagine per i clienti (index, prezzi, privacy, segui, dati/, g/).
+# Il resto rimane nell'archivio del progetto ma fuori dal sito: GitHub Pages accetta al massimo 1 GB.
+# Per tornare indietro: cancellare questo file e rimettere .nojekyll (vuoto).
+title: GaraPronta
+exclude: [testi, data, analisi, indici, tools, pipeline, resoconti, coerenza2, revisione, richieste, prove_api, prove_max, diag, docs, riferimento, anteprime, apify, apify-browser, abbonati, inviati, README.md]
