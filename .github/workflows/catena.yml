@@ -3,6 +3,8 @@ name: Catena di analisi (API)
 # Gira da sola appena finisce "Gare degli abbonati complete" (documenti scaricati e controllo certosino fatto);
 # si lancia anche a mano, con o senza CIG.
 on:
+  push:
+    paths: ['richieste/analisi.txt']     # parte subito quando si aggiorna questo file
   workflow_run:
     workflows: ["Gare degli abbonati complete"]
     branches: [main]
