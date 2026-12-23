@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Azienda Sanitaria Locale Viterbo · Viterbo · Lazio</div>
 <h1>Realizzazione del nuovo blocco del Servizio Psichiatrico Diagnosi e Cura (SPDC) presso il P.O. di Belcolle, Viterbo · ASL Viterbo</h1>
 <div class="imp">5.596.809 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 1</span><span class="pill">Scadenza 04/12/2026 01:00</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 1</span><span class="pill">Scadenza 04/12/2026 12:00</span>
 
 
 <h2>Cosa si fa</h2><p>Si costruisce un nuovo blocco per il Servizio Psichiatrico di Diagnosi e Cura nell&#x27;area dell&#x27;ospedale di Belcolle, in strada Sammartinese 30, a Viterbo. L&#x27;edificio è a pianta circolare, su un solo piano fuori terra, con superficie lorda di 905 mq e 16 posti letto di degenza. Le fondazioni sono su pali Ø400 (1.120 m nel computo). Seguono strutture, murature, isolamenti, infissi e finiture. Gli impianti sono meccanico, idrico, elettrico e gas medicali, con fotovoltaico da 50 kWp, centrale termofrigorifera e UTA. Sono previsti un tunnel di collegamento di circa 80 mq, un locale tecnico in copertura, opere propedeutiche e accessorie. L&#x27;ospedale resta in funzione: le attività sanitarie non si possono interrompere e non sono previsti ristori per costi aggiuntivi. Manca l&#x27;accesso carrabile (c&#x27;è solo un percorso sterrato): si crea un nuovo accesso dal parcheggio. Durata: 395 giorni naturali e consecutivi.</p>
@@ -106,8 +106,8 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>04/12/2026 ore 01:00 <span style="color:#86868b">· passata</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
-function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261204T010000"}],T="Gara lavori SPDC \u00b7 CIG BD80210944",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>04/12/2026 ore 12:00 <span style="color:#86868b">· passata</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20261204T120000"}],T="Gara lavori SPDC \u00b7 CIG BD80210944",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BD80210944.ics";a.click();}
 </script>
