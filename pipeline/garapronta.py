@@ -863,6 +863,9 @@ def prevalente(it):
     cats = it.get("cat") or []
     # con due o più importi letti nei documenti non c'è da scegliere: la prevalente è quella di importo più alto
     if len(cats) > 1 and (it.get("cig") or "") in RESOCONTI:
+        ps = prevalente_scritta(it)
+        if ps and any(c.replace(" ", "") == ps for c in cats):
+            return next(c for c in cats if c.replace(" ", "") == ps)
         imp = {c: x[1] for c, x in classi_analisi(it).items() if x[1]}
         if len(imp) > 1:
             m = max(imp, key=imp.get)
@@ -1886,9 +1889,29 @@ def riga_non_pubblicati(it):
             ". Tutti gli altri documenti della gara sono stati letti per intero; chiedere il mancante alla stazione appaltante.")
 
 
+_NOTA_INTERNA = re.compile(r"controll[oi] del programma|programma segnala|controlli automatici del programma", re.I)
+
+
+def senza_note_interne(res):
+    """All'impresa arrivano solo i fatti: via le frasi in cui chi ha scritto l'analisi parla dei nostri controlli interni."""
+    if not res or not _NOTA_INTERNA.search(json.dumps(res, ensure_ascii=False)):
+        return res
+    def pulisci(t):
+        if not isinstance(t, str) or not _NOTA_INTERNA.search(t):
+            return t
+        t = re.sub(r"\s*[;,]\s*controllo del programma\s*$", "", t)
+        t = re.sub(r"\s+(?:secondo|come da) (?:il )?controllo del programma", "", t)
+        return " ".join(f for f in re.split(r"(?<=[a-zàèéìòù0-9)%€][.;])\s+(?=[A-ZÈ«])", t) if not _NOTA_INTERNA.search(f)).strip()
+    out = dict(res)
+    out["lavori"] = pulisci(res.get("lavori") or "")
+    out["punti"] = [q for q in ({**p, "v": pulisci(p.get("v")), "fonte": pulisci(p.get("fonte"))} for p in res.get("punti") or []) if q.get("v")]
+    out["attenzione"] = [x for x in (pulisci(y) for y in res.get("attenzione") or []) if x]
+    return out
+
+
 def resoconto_certo(it):
     """Il resoconto si mostra solo se è stato scritto su TUTTI i documenti della gara."""
-    res = RESOCONTI.get(it.get("cig") or "") or {}
+    res = senza_note_interne(RESOCONTI.get(it.get("cig") or "") or {})
     ok, avviso = documenti_completi(it)
     return (res if ok else {}), avviso
 
@@ -2044,18 +2067,40 @@ def classi_analisi(it):
     categoria ci sono due classifiche (alternative) non se ne prende nessuna."""
     v = next((p.get("v") or "" for p in resoconto_certo(it)[0].get("punti") or [] if p.get("t") == "Requisiti"), "")
     out, doppie = {}, set()
-    pezzi = re.split(r"(?=\bO[GS]\s?\d{1,2}(?:\s?-\s?[AB])?\b)", v)
-    for z in pezzi:
-        m = re.match(r"(O[GS])\s?(\d{1,2})(?:\s?-\s?([AB]))?\b([^.;·]{0,60}?)\b(?:classific\w+|classe|cl\.)\s+(VIII|VII|VI|IV[\s-]?bis|IV|V|III[\s-]?bis|III|II|I)\b(.{0,45})", z, re.I)
+    for z in re.split(_RX_CAT, v):
+        m = re.match(r"(O[GS])\s?(\d{1,2})(?:\s?-\s?([AB]))?\b(.*)", z, re.S)
         if not m:
             continue
-        c = f"{m[1].upper()}{m[2]}" + (f"-{m[3].upper()}" if m[3] else "")
-        cl = re.sub(r"[\s-]?BIS", "-BIS", m[5].upper())
-        i = re.search(r"(\d{1,3}(?:\.\d{3})+(?:,\d\d)?)\s*€|€\s*(\d{1,3}(?:\.\d{3})+(?:,\d\d)?)", m[4] + m[6])
+        c, coda = f"{m[1]}{m[2]}" + (f"-{m[3]}" if m[3] else ""), m[4]
+        k = (re.match(r"([^.;·]{0,60}?)\b(?:[Cc]lassific\w+|[Cc]lasse|cl\.|CLASSIFICA|CLASSE)\s+(VIII|VII|VI|IV[\s-]?(?:bis|BIS)|IV|V|III[\s-]?(?:bis|BIS)|III|II|I)\b(.{0,45})", coda)
+             or re.match(r"(\s*)(VIII|VII|VI|IV[\s-]?(?:bis|BIS)|IV|V|III[\s-]?(?:bis|BIS)|III|II|I)(?=\s*(?:[,;.(·]|$|e\s*$|prevalente))(.{0,45})", coda))
+        if not k:
+            continue
+        cl = re.sub(r"[\s-]?BIS", "-BIS", k[2].upper())
+        i = re.search(r"(\d{1,3}(?:\.\d{3})+(?:,\d\d)?)\s*€|€\s*(\d{1,3}(?:\.\d{3})+(?:,\d\d)?)", k[1] + k[3])
         if c in out and out[c][0] != cl:
             doppie.add(c)
         out[c] = (cl, float((i[1] or i[2]).replace(".", "").replace(",", ".")) if i else None)
     return {c: x for c, x in out.items() if c not in doppie}
+
+
+_RX_CAT = re.compile(r"(?=\bO[GS]\s?\d{1,2}(?:\s?-\s?[AB])?\b)")
+
+
+def prevalente_scritta(it):
+    """La categoria che i documenti chiamano prevalente ('OG1 classe VIII prevalente', 'prevalente OG3'); None se non è una sola."""
+    v = next((p.get("v") or "" for p in resoconto_certo(it)[0].get("punti") or [] if p.get("t") == "Requisiti"), "")
+    trovate, prima = set(), False
+    for z in re.split(_RX_CAT, v):
+        m = re.match(r"(O[GS])\s?(\d{1,2})(?:\s?-\s?([AB]))?\b(.*)", z, re.S)
+        dopo = re.search(r"(?<!alla )(?<!della )(?<!nella )(?<!sola )prevalente\s*[:(]?\s*(?:è\s+(?:la\s+)?)?$", z, re.I)
+        if m:
+            c, coda = f"{m[1]}{m[2]}" + (f"-{m[3]}" if m[3] else ""), m[4][:dopo.start() - len(z)] if dopo else m[4]
+            if prima or re.match(r"(?:(?!scorporabil|secondari|\. )[\s\S]){0,60}?(?<!categoria )(?<!alla )(?<!della )(?<!nella )(?<!sola )\bprevalente\b", coda, re.I) \
+                    or re.match(r"[^.;]{0,40}\(?(?:SOA |unica )?categoria prevalente", coda, re.I):
+                trovate.add(c)
+        prima = bool(dopo)
+    return trovate.pop() if len(trovate) == 1 else None
 
 
 def blocco_partecipa(a, it, rq):

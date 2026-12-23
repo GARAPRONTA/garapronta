@@ -117,6 +117,12 @@ def controlla(cig, a, it, res, chiarire):
     # 6. pagina: valori vuoti, testi vietati, sezioni mancanti
     if re.search(r"\bNone\b|\bnan\b|\bNaN\b|undefined|\{[a-z_]+\}|/1970\b", t):
         err.append(("pagina", "c'è un valore vuoto nella pagina"))
+    if G._NOTA_INTERNA.search(t):
+        err.append(("pagina", "c'è una nota interna del programma"))
+    ps = G.prevalente_scritta(it)
+    tp = re.search(r"(O[GS] ?\d{1,2}(?:-[AB])?) · prevalente", t[t.find("Classifica minima"):][:2500])
+    if ps and tp and tp[1].replace(" ", "") != ps and not ok("soa"):
+        err.append(("soa", f"la scheda dice prevalente {tp[1]}, i documenti letti dicono {ps}"))
     if re.search(r"ribasso consigliat|ribasso (?:che|per) vince", t, re.I):
         err.append(("pagina", "c'è una dicitura sui ribassi che non usiamo più"))
     if res.get("lavori") and G.resoconto_certo(it)[0] and ("Cosa si fa" not in t or "In breve" not in t):

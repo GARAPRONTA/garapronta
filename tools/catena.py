@@ -47,7 +47,8 @@ Rispondi SOLO con un JSON valido:
 Regole: "chiarire" = solo le discordanze giudicate "vera_rilevante" e i "da chiarire" da tenere, max 5, le più importanti
 per i soldi e per l'esclusione. Le citazioni vanno copiate ESATTAMENTE dalle citazioni del materiale (il programma le cerca
 negli originali e scarta quelle che non trova). Le rettifiche del portale prevalgono. Italiano semplice, frasi brevi,
-importi in euro come nei documenti. Oggi è il """ + f"{dt.date.today():%d/%m/%Y}."
+importi in euro come nei documenti. Legge un'impresa: non nominare mai il programma o i suoi controlli e non scrivere
+ragionamenti a metà, solo il fatto accertato. Oggi è il """ + f"{dt.date.today():%d/%m/%Y}."
 
 
 def firma(cig, giorno):

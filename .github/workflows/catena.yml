@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+      - run: git pull -q --rebase origin main || true      # se ha aspettato in coda, riparte dagli ultimi dati: niente analisi doppie
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q pandas scikit-learn==1.9.1 || true   # modello dei ribassi (senza: si usano le gemelle)

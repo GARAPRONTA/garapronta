@@ -168,6 +168,9 @@ def main(cig, suf=""):
     # 4. date — la scadenza che vale è quella che la pagina della gara scrive OGGI (rettifiche e proroghe comprese)
     sc = (B.get("scadenza_offerte") or {}).get("valore", "")
     d_sc = sorted(date_in(sc), reverse=True)[:1]     # la scadenza è la data più avanti citata (le altre sono rettifiche, aperture superate)
+    # se tra le date citate c'è quella di ANAC, la scadenza è quella: la più avanti è la seduta di apertura (lotti RFI del 22/12)
+    if A.get("s") and dt.date.fromisoformat(A["s"]) in date_in(sc):
+        d_sc = [dt.date.fromisoformat(A["s"])]
     rap = {}
     for f in glob.glob(f"testi/{anno}/{mese}/{giorno}/rapporto.json"):
         rap = next((r for r in json.load(open(f)) if r.get("cig") == cig), {})
