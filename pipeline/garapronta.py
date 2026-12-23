@@ -2002,7 +2002,17 @@ def blocco_senza_computo(it, a):
             n = len(json.load(gzip.open(f, "rt")))
         except Exception:
             pass
-    if glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"):
+    ha_computo = False
+    for f in glob.glob(f"testi/*/*/*/{cig}/computo.json.gz"):       # il file contiene anche gli elenchi prezzi: serve un computo vero
+        try:
+            ha_computo = ha_computo or any(d.get("tipo") == "computo" for d in json.load(gzip.open(f, "rt")))
+        except Exception:
+            pass
+    primus = [x for x in (_RAPPORTI.get(cig) or {}).get("non_letti") or [] if re.search(r"\.(dcf|dcfx|pwe|xpwe|six)$", x, re.I)]
+    if primus and not ha_computo:
+        msg = ("L'ente ha pubblicato il computo nel formato del programma di contabilità lavori (" + ", ".join(dict.fromkeys(os.path.basename(x) for x in primus[:3]))
+               + "): si apre con PriMus o un programma compatibile. Lo trovi tra i documenti della gara.")
+    elif ha_computo:
         msg = ("Il computo metrico è tra i documenti di gara ma non si lascia leggere voce per voce (probabilmente è una scansione "
                "o una tabella in un formato non standard). Aprilo dal link ai documenti: lo ricontrolliamo ogni notte.")
     elif "accordo quadro" in tit:

@@ -5,7 +5,9 @@ unione l'ultimo che arriva cancella le righe dell'altro e le gare tornano "mai p
 Regola: per ogni gara si tiene la riga migliore (documenti ok, meno documenti mancanti; a parità la più recente); nessuna riga si perde.
 Uso: python tools/unisci_rapporti.py  (dopo git fetch origin main, prima del commit)
 """
+import gzip
 import json
+import os
 import subprocess
 
 
@@ -28,7 +30,35 @@ def unisci(remoto, locale):
     return [per[c] for c in ordine]
 
 
+def unisci_testi():
+    """Stessa regola per i documenti letti: se su GitHub c'è una versione con documenti che qui mancano, si aggiungono.
+    Il 23/12/2026 un giro vecchio ha rimesso 13 documenti al posto degli 81 di Casoli. Un documento letto non si perde mai."""
+    nomi = set()
+    for cmd in (["git", "diff", "--name-only", "origin/main", "--", "testi"], ["git", "ls-files", "-m", "-o", "--exclude-standard", "testi"]):
+        nomi |= {x for x in subprocess.run(cmd, capture_output=True, text=True).stdout.split("\n") if x.endswith((".json.gz",))}
+    for p in sorted(nomi):
+        r = subprocess.run(["git", "show", f"origin/main:{p}"], capture_output=True)
+        if r.returncode != 0:
+            continue
+        try:
+            remoto = json.loads(gzip.decompress(r.stdout))
+            locale = json.load(gzip.open(p, "rt")) if os.path.exists(p) else []
+        except Exception as e:
+            print("  testi non confrontati", p, repr(e)[:80])
+            continue
+        if not isinstance(remoto, list) or not isinstance(locale, list):
+            continue
+        qui = {d.get("nome") for d in locale if isinstance(d, dict)}
+        mancano = [d for d in remoto if isinstance(d, dict) and d.get("nome") not in qui]
+        if mancano:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with gzip.open(p, "wt", encoding="utf-8") as f:
+                json.dump(locale + mancano, f, ensure_ascii=False)
+            print(f"  {p}: rimessi {len(mancano)} documenti già letti da un altro giro")
+
+
 def main():
+    unisci_testi()
     nomi = subprocess.run(["git", "ls-files", "-m", "-o", "--exclude-standard", "testi/*/*/*/rapporto.json"],
                           capture_output=True, text=True).stdout.split()
     nomi += subprocess.run(["git", "diff", "--name-only", "origin/main", "--", "testi/*/*/*/rapporto.json"],

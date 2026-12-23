@@ -86,7 +86,7 @@ def controlla(cig, a, it, res, chiarire):
         dette = durate(" ".join([res.get("lavori") or ""] + list(punti.values())))
         if dette and not any(abs(g - x) <= max(5, .05 * x) for x in dette):
             err.append(("durata", f"la scheda dice {m[0].split(None, 3)[-1].strip()}, i documenti letti dicono {' / '.join(str(x) for x in sorted(set(dette)))} giorni"))
-        elif not dette and (g < 10 or (valore > 500_000 and valore / g > 60_000)):
+        elif not dette and (g < 10 or (valore > 500_000 and valore / g > (60_000 if g < 365 else 250_000))):
             err.append(("durata", f"{g} giorni per {valore:,.0f} € di lavori non è credibile".replace(",", ".")))
 
     # 3. importo: l'importo in grande deve ritrovarsi nell'analisi (complessivo, base di gara o con il quinto d'obbligo)
