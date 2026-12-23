@@ -1,490 +1,619 @@
 ```json
 {
   "importo_totale": {
-    "valore": "Valore massimo stimato dei 5 Accordi Quadro: € 72.217.631,96 IVA esclusa, di cui € 70.155.871,01 a base di gara non soggetto a ribasso e € 2.061.760,95 costi sicurezza. Tetti: L1 15.024.390,45; L2 14.063.585,45; L3 18.020.669,41; L4 18.063.495,13; L5 7.045.491,52. Nessuna rettifica sul portale.",
+    "valore": "Valore massimo stimato 72.217.631,96 € IVA esclusa (5 lotti, non vincolante per Rai). Importo a base di gara non soggetto a ribasso 70.155.871,01 €. Tetti: L1 15.024.390,45; L2 14.063.585,45; L3 18.020.669,41; L4 18.063.495,13 (vedi contraddizione); L5 7.045.491,52. Portale 17/12/2026: 72.217.631,96 €, nessuna rettifica.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "L’importo massimo stimato dell’appalto è pari ad € 72.217.631,96 I.V.A. esclusa, al netto di Iva e/o di altre imposte e contributi di legge"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo a base di gara : 72.217.631,96 € Valore complessivo dell’Appalto : 72.217.631,96 €"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "L’importo massimo stimato dell’appalto è pari ad € 72.217.631,96 I.V.A. esclusa"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "di cui € 70.155.871,01 I.V.A. esclusa, quale importo totale a base di gara non soggetto a ribasso"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "L'importo di ciascun lotto non è soggetto a ribasso: lo sconto unico offerto si applica ai prezzi unitari e determina i prezzi dei contratti attuativi. Importi lavori massimi (schema AQ): L1 14.593.758,25; L2 13.664.802,11; L3 17.511.539,98; L4 17.538.110,57; L5 6.847.660,11.",
+    "valore": "Ribasso unico percentuale offerto in gara, applicato ai prezzi unitari di progetto; i prezzi contrattuali dei contratti attuativi derivano dallo sconto unico. La base soggetta a ribasso per il Lotto 2 non è chiaramente indicata nel QE (vedi da_chiarire).",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "l’importo complessivo di ciascun lotto dell’appalto non è oggetto di ribasso."},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "I prezzi contrattuali per la valorizzazione dei contratti attuativi saranno determinati sulla base dello sconto unico offerto in gara sui prezzi unitari di progetto."}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Ai prezzi unitari di tali elenchi e prezzari sarà applicato il ribasso percentuale offerto in gara dal concorrente."},
+      {"doc": "02. Quadro Economico Generale L02.pdf", "testo": "L1+2+3+4 TOTALE CATEGORIE LAVORI € 13 664 802,11"}
     ]
   },
   "manodopera": {
-    "valore": "Costo medio complessivo manodopera (5 lotti) € 20.057.856,77, di cui € 15.856.011,66 costi diretti e € 4.201.845,11 spese generali e utile, scorporato ai sensi art. 41 c.14. Lotto 1 non valorizzato nello schema AQ (campo XXXXXXXX).",
+    "valore": "Costo medio complessivo manodopera 5 lotti 20.057.856,77 € (costi diretti 15.856.011,66 €; SG/UI 4.201.845,11 €), scorporata ex art. 41 c.14. In offerta indicare la manodopera al netto di SG e UI. CCNL: CNEL F012 prevalente, CNEL C011 scorporabili (codici non compilati nello schema).",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "è stato stimato dalla Direzione Richiedente in € 20.057.856,77"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "di cui € 15.856.011,66 quali costi diretti della manodopera ed € 4.201.845,11 per costo delle spese generali ed utile d’impresa inerente alla manodopera"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "codice CNEL F012 per la categoria prevalente e codice CNEL C011 per le categorie scorporabili."}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "€ 2.061.760,95 costi sicurezza non soggetti a ribasso. Per lotto: L1 430.632,20; L2 398.783,34; L3 509.129,43; L4 525.384,56 (QE: 525.384,57); L5 197.831,41. Corrisposti senza ribasso anche nei contratti attuativi.",
+    "valore": "2.061.760,95 € totali non soggetti a ribasso (somma lotti: L1 430.632,20; L2 398.783,34; L3 509.129,43; L4 525.384,56 (QE: 525.384,57); L5 197.831,41). Costi aziendali sicurezza nell'offerta non pari a zero. Costi sicurezza riconosciuti in proporzione ai SAL.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "€ 2.061.760,95 per i costi della sicurezza non soggetti a ribasso"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "i costi della sicurezza indicati nei singoli “contratti attuativi” saranno corrisposti senza l’applicazione del ribasso d’offerta."}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "che non devono essere pari a € Zero;"}
     ]
   },
   "corpo_misura": {
-    "valore": "Ogni contratto attuativo indica se a corpo, a misura o misto (scelta non compilata nello schema). Per la misura si usano prima i prezzi unitari di progetto del lotto, poi il prezzario Regione Lazio 2023, con il ribasso offerto applicato a tutti.",
+    "valore": "Ogni contratto attuativo indica se a corpo, a misura o misto. Lavori non predeterminati in numero, tipologia e quantità; quantità e importi stimati non vincolanti. Tetto di spesa non vincolante per la Committente.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Ciascun “contratto attuativo” indicherà la natura a corpo e/o a misura del relativo corrispettivo"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "in via prioritaria, verranno utilizzati i prezzi unitari contenuti nei seguenti elenchi prezzi:"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Ciascun “contratto attuativo” indicherà la natura a corpo e/o a misura del relativo corrispettivo, come disciplinato nello Schema di Accordo Quadro"},
+      {"doc": "Schema Accordo quadro.pdf", "testo": "costituisce un tetto massimo di spesa non vincolante per la Committente"}
     ]
   },
   "durata": {
-    "valore": "Accordo Quadro di 48 mesi dalla stipula (schema: dalla perfezionamento, date da compilare). Estensione facoltativa fino a 12 mesi (art. 120 c.1 lett. a). I lavori dei contratti attuativi possono completarsi oltre la validità. Termine di ultimazione dei singoli contratti da compilare.",
+    "valore": "Accordo Quadro 48 mesi (dalla stipula per il disciplinare; dal perfezionamento per lo schema AQ). Proroga facoltativa fino a 12 mesi. Termini di ultimazione dei singoli contratti attuativi da definire nel contratto; ultimazione e collaudo previsti dalle CGC.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "L’Accordo Quadro di ciascun lotto avrà una durata di 48 (quarantotto) mesi decorrenti dalla data di stipula del medesimo."},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "la Committente avrà facoltà di modificare la durata dell’Accordo Quadro estendendola fino ad un massimo di 12 mesi"}
+      {"doc": "Schema Accordo quadro.pdf", "testo": "estendendola fino ad un massimo di 12 mesi"}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
-    "valore": "5 Accordi Quadro con unico operatore (art. 59 c.3), uno per lotto, senza riapertura gara. Rai non ha obbligo di stipulare contratti attuativi né di commissionare l'intero importo. Conferma d'ordine entro 7 giorni; se il rifiuto persiste Rai può risolvere l'AQ.",
+    "valore": "Cinque Accordi Quadro con unico operatore (art. 59), senza riapertura gara, non impegnativi per quantità e importo. Rai non ha obbligo di stipulare i contratti attuativi. Accettazione della proposta entro 7 giorni con conferma d'ordine; senza conferma il contratto non si perfeziona.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "per l’affidamento di n. 5 Accordi Quadro con unico operatore ai sensi dell’art. 59, comma 3 del Codice"},
-      {"doc": "Schema Accordo quadro.pdf", "testo": "non sussiste in capo alla Committente alcun obbligo di commissionare i Lavori per l’intero importo massimo stimato."}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "L’Accordo Quadro non avrà natura impegnativa per Rai in merito alle quantità e all’importo Complessivo dell’Appalto."},
+      {"doc": "Schema Accordo quadro.pdf", "testo": "stipulato con unico operatore economico ai sensi dell’art. 59 del Codice"}
     ]
   },
   "soa_categorie_classifiche": {
-    "valore": "L1: OG1 prevalente cl. V € 5.580.019,46; OS30 cl. V € 4.875.243,69; OS28 cl. V € 4.272.250,60; OS3 cl. I € 296.876,70. L2: OG1 cl. V € 5.119.633,15 (OS30, OS28, OS3 scorporabili). L3: OG1 cl. VI € 6.555.773,40. L4: OG1 cl. VI € 6.790.904,33. L5: OG1 cl. IV € 2.495.821,94. SOA in corso di validità richiesta. Attribuzione lotti da verificare.",
+    "valore": "OG1 prevalente a qualificazione obbligatoria in ogni lotto. L1: OG1 V (5.580.019,46), OS30 V, OS28 V, OS03 I. L2: OG1 V (5.119.633,15), OS30 V, OS28 IV-bis, OS03 I. L3: OG1 VI, OS30 V, OS28 V, OS03 II. L4: OG1 VI, OS30 VI, OS28 V, OS03 II. L5: OG1 IV, OS30 IV, OS28 IV, OS03 I (categorie L4/L5 discordanti tra documenti). OS03 L5 anche con qualificazione semplificata. OG11 può assorbire OS3/OS28/OS30 secondo classifica.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "Categoria OG1 a qualificazione obbligatoria - importo dei lavori € 5.580.019,46, Classifica V,"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Categoria OS30 a qualificazione obbligatoria - importo dei lavori pari a € 4.875.243,69,"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Categoria OG1 a qualificazione obbligatoria – importo dei lavori € 6.555.773,40, Classifica VI,"}
     ]
   },
   "subappalto": {
-    "valore": "OG1 prevalente: prevalente esecuzione non subappaltabile (a pena di nullità nello schema), non ulteriormente subappaltabile. OS30, OS28, OS3 interamente subappaltabili (art. 119 c.2). Subappalto da dichiarare in offerta, quota minima 20% a PMI, art. 119 c.12. Schema con clausole alternative.",
+    "valore": "OG1 prevalente non subappaltabile né cedibile (pena nullità). OS30 interamente subappaltabile, non ulteriormente. Subappalto da indicare in offerta: in mancanza è vietato. Quota PMI non inferiore al 20% (in schema AQ non compilata). Responsabilità in solido con il subappaltatore. Ammissibilità del subappalto nello schema contratto contraddittoria.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "non subappaltabile la prevalente esecuzione della medesima ai sensi art. 1 e 2 del Codice, non ulteriormente subappaltabile ai sensi art. 17 del Codice"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "interamente subappaltabile ai sensi dell’art. 119, comma 2, del Codice, non ulteriormente subappaltabile ai sensi dell’art. 119 comma 17 del Codice"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "non subappaltabile la prevalente esecuzione della medesima ai sensi art. 1 e 2 del Codice"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."}
     ]
   },
   "criterio": {
-    "valore": "Procedura aperta, offerta economicamente più vantaggiosa (miglior rapporto qualità/prezzo), metodo aggregativo compensatore; PTOT = PT + PE. Aggiudicazione per lotto con scorrimento: il concorrente migliore di più lotti ottiene il lotto di maggior importo. Ponderazione tecnica/economica incoerente (vedi contraddizioni).",
+    "valore": "Procedura aperta, offerta economicamente più vantaggiosa (miglior rapporto qualità/prezzo), metodo aggregativo compensatore. Tecnica 60 punti (58 discrezionali, 2 tabellari); economica 40 punti. Esame offerte prima della verifica dei requisiti (inversione procedimentale). Formula economica non coerente (vedi contraddizioni).",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo."},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "PTOT (punteggio totale) = PT (punteggio tecnico) + PE (punteggio economico)"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "L’affidamento avviene mediante procedura aperta con applicazione del criterio dell’offerta economicamente più vantaggiosa, individuata sulla base del miglior rapporto qualità prezzo."},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "il Punteggio Economico pari a 40/100 - da assegnare sulla base dello sconto unico percentuale offerto"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Punteggio economico PEi = C x 30 (interpolazione lineare sul ribasso); punteggio tecnico arrotondato alla terza decimale; nessuna riparametrazione; parità risolta con sorteggio. Guida offerta tecnica: 58 discrezionali + 2 tabellari = 60; CAM max 8; parità di genere 2 punti.",
+    "valore": "PTOT = PT + PE. Punteggio tecnico con coefficienti discrezionali (media aritmetica dei commissari) e tabellari. Formula economica con coefficiente Ci = Ai/Amax su sconto unico percentuale (tre decimali, importo calcolato dalla PAD). Nessuna riparametrazione. Parità: sorteggio. Commissione di 3 membri.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "PEi = C.ei x 30"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo la commissione procede mediante sorteggio"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Non si procederà alla riparametrazione dei punteggi."}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Offerta anomala se punteggi tecnico ed economico superano insieme i cinque sesti del massimo; giustificazioni entro max 15 giorni; esclusione per offerta inaffidabile. Cause automatiche art. 94; art. 95 con contraddittorio. Esclusi anche: omesso subappalto necessario, mancato pagamento ANAC, garanzia non corretta.",
+    "valore": "Offerte anormalmente basse se punteggio tecnico ed economico superano contemporaneamente i cinque sesti dei rispettivi massimi; verifica di congruità; spiegazioni entro un termine non superiore a 15 giorni dalla richiesta.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "sono considerate anormalmente basse le offerte qualora i punteggi dell’offerta tecnica e di quella economica abbiano superato contemporaneamente i cinque sesti dei rispettivi punteggi massimi"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "abbiano superato contemporaneamente i cinque sesti dei rispettivi punteggi massimi"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "assegna un termine non superiore a quindici giorni dal ricevimento della richiesta."}
     ]
   },
   "sopralluogo": {
-    "valore": "Obbligatorio per ogni lotto, a pena di inammissibilità, attestazione nella Busta Amministrativa. Lotti 1-4: 18/01–22/01/2027; Lotto 5: 25/01–29/01/2027, ore 10:00–16:00. Richiesta via PEC raispa@postacertificata.rai.it con 3 giorni lavorativi di anticipo. Riprese vietate.",
+    "valore": "Obbligatorio per ogni lotto, pena inammissibilità. Lotti 1-4: 18/01/2027-22/01/2027; Lotto 5: 25/01/2027-29/01/2027, ore 10:00-16:00. Richiesta via e-mail almeno 3 giorni lavorativi prima a raispa@postacertificata.rai.it. Un solo soggetto per operatore; vietate riprese. Attestazione in Busta Amministrativa.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "Lotto 1: dal 18/01/2027 al 22/01/2027 tra le ore 10:00 e le ore 16.00;"},
       {"doc": "02_Disciplinare di gara.pdf", "testo": "è obbligatorio effettuare il sopralluogo presso i luoghi ove si svolgeranno i lavori"}
     ]
   },
   "scadenza_offerte": {
-    "valore": "Termine perentorio presentazione offerte: 18/02/2027 ore 16:00 (confermato dalla pagina portale, nessuna rettifica). Apertura/prima seduta pubblica in videostreaming: 22/02/2027 ore 10:00. Abilitazione alla PAD da completare entro 16/02/2027.",
+    "valore": "Termine perentorio presentazione offerta: 18/02/2027 ore 16:00 (a pena di non ammissione; confermato dal portale). Abilitazione PAD entro 16/02/2027. Apertura prima seduta pubblica 22/02/2027 ore 10:00 in videostreaming. Offerta vincolante 180 giorni.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "termine perentorio per la presentazione dell’offerta, a pena di non ammissione alla gara: 18/02/2027 - ore 16:00;"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "prima seduta pubblica: 22/02/2027 - ore 10:00."}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "L’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "Richiesta chiarimenti entro 10/02/2027 ore 24:00 (confermato dalla pagina portale). Risposte fornite in formato elettronico almeno 6 giorni prima della scadenza delle offerte.",
+    "valore": "Richiesta chiarimenti entro 10/02/2027 ore 24:00 (portale: 10/02/2027), tramite area Comunicazioni riservate al Concorrente. Risposte pubblicate sulla PAD almeno 6 giorni prima della scadenza offerte, in forma anonima.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "termine per la richiesta di chiarimenti: 10/02/2027 - ore 24:00;"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno 6 giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "almeno 6 giorni prima della scadenza del termine fissato per la presentazione delle offerte"}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Provvisoria 2% del valore del lotto, a pena di esclusione (L1 300.487,81; L2 281.271,71; L3 360.413,39; L4 361.269,90; L5 140.909,83), validità 180 gg, riduzione 30% con ISO 9000. Definitiva 2% dell'AQ fino all'ultimo contratto attuativo; cauzione aggiuntiva per ogni contratto attuativo; CAR e RCO (RCO 3.000.000 per sinistro).",
+    "valore": "Garanzia provvisoria 2% del valore del lotto (L1 300.487,81; L2 281.271,71; L3 360.413,39; L4 361.269,90; L5 140.909,83), validità 180 giorni, operatività entro 15 giorni. Riduzioni: 30% ISO 9000; 50% MPMI; 20% con almeno due certificazioni. Definitiva 2% dell'AQ; cauzione aggiuntiva per ogni contratto attuativo (art. 117). Polizze CAR e RCT/RCO richieste.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari al 2% del valore complessivo del lotto per il quale si partecipa"},
-      {"doc": "Schema Accordo quadro.pdf", "testo": "il Contraente ai fini della sottoscrizione del presente Accordo Quadro ha presentato apposita cauzione definitiva di importo pari al 2% del valore dell’Accordo Quadro"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "il Contraente dovrà presentare per ciascun contratto attuativo un’ulteriore cauzione"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Pagamento a SAL per ogni contratto attuativo, importo definito dalla Committente; pagamento entro 30 giorni dalla verifica positiva; anticipazione 20% previa garanzia; ritenuta 0,50% su ogni SAL; pagamento subordinato alla regolarità contributiva. Premio di accelerazione dopo il collaudo. Finanziamento da bilancio aziendale.",
+    "valore": "Pagamenti a SAL per ogni contratto attuativo, con anticipazione del 20% previa garanzia fideiussoria. Ritenuta 0,50% su ogni SAL. Pagamento entro 30 giorni dalla verifica (schema AQ) o 60 giorni fine mese (CGC). Fatturazione elettronica, codice RGBDW7A, split payment. Pagamenti subordinati alla regolarità contributiva. Finanziamento da bilancio aziendale.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "Per ogni “contratto attuativo”, la RAI corrisponderà all’aggiudicatario l’importo contrattuale spettante, definito dalla Committente, con un pagamento a Stati di Avanzamento Lavori (SAL)"},
       {"doc": "02_Disciplinare di gara.pdf", "testo": "Sul valore di ciascun contratto attuativo è calcolata l’anticipazione del prezzo nella misura pari al 20%"}
     ]
   },
   "penali": {
-    "valore": "Schema AQ: 0,5 per mille al giorno per ritardo nelle fasi intermedie; 1 per mille al giorno per ritardo nell'ultimazione; tetto 10% dell'importo netto del contratto attuativo; penale 2% se non si destina il 30% delle assunzioni a under 36. CGC: penale 5% per inadempimento, 10% con risoluzione (contrasto).",
+    "valore": "Schema AQ: ritardo fasi 0,5‰ al giorno; ritardo ultimazione 1‰ al giorno dell'importo netto; tetto complessivo 10%; penale 2% per mancato rispetto occupazione giovanile; fino al 10% per uso di IA. CGC: 5% per inadempimento, max 10%, maggiorazione 20%. Premio accelerazione 1-2%.",
     "citazioni": [
-      {"doc": "Schema Accordo quadro.pdf", "testo": "all’uno per mille dell’importo netto (i.e. corrispettivo) del contratto attuativo di riferimento, per ogni giorno naturale consecutivo di ritardo nell’ultimazione dei lavori"},
-      {"doc": "Schema Accordo quadro.pdf", "testo": "il valore delle penali complessivamente non potrà essere superiore al 10 (dieci) per cento dell’importo netto del contratto attuativo stesso"}
+      {"doc": "Schema Accordo quadro.pdf", "testo": "il valore delle penali complessivamente non potrà essere superiore al 10 (dieci) per cento"},
+      {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "pari al 5% del corrispettivo del contratto, fino all’importo massimo pari al 10% del corrispettivo complessivo previsto"}
     ]
   },
   "anac_bollo": {
-    "valore": "Contributo ANAC € 220,00 per lotto (Lotto 1 CIG BE4E6C3BFE), calcolato sull'importo stimato di ogni lotto per cui si presenta offerta; mancata regolarizzazione tramite FVOE2 = offerta inammissibile. Imposta di bollo € 16,00 (F24, @e.bollo o marca) da allegare alla domanda; copia del bollo alla stipula.",
+    "valore": "Contributo ANAC 220,00 € per lotto (es. CIG BE4E6C3BFE per L1), calcolato sull'importo stimato del lotto, verificato su FVOE2; mancato pagamento sanabile con soccorso istruttorio, altrimenti offerta inammissibile. Imposta di bollo 16,00 € (F24/@e.bollo/marca); copia del versamento alla stipula.",
     "citazioni": [
       {"doc": "02_Disciplinare di gara.pdf", "testo": "Lotto 1 BE4E6C3BFE 220,00"},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "L'importo del contributo è calcolato sull'importo complessivo stimato di ogni lotto per il quale si presenta offerta"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "In caso di mancata regolarizzazione nel termine assegnato, l’offerta è dichiarata inammissibile."}
     ]
   },
   "condizioni_partecipazione": {
-    "valore": "Partecipazione singola o associata; possibile partecipare a tutti i lotti con aggiudicazione di uno solo; vietata l'associazione in partecipazione. Quota occupazione giovanile 30% a pena di esclusione; patente a crediti per i soggetti in cantiere; CCNL di settore; RTI con mandante max 20%. Patto di integrità obbligatorio.",
+    "valore": "Forma singola o associata (artt. 65, 67, 68); vietata associazione in partecipazione. Partecipazione a più lotti, aggiudicazione di uno solo (lotto di maggior importo, con scorrimento). Requisiti per lotto a pena di esclusione. Patto di integrità obbligatorio. Imprese >50 dipendenti: rapporto sulla situazione del personale. Self cleaning ammesso. Ausiliaria non può partecipare alla stessa gara.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Gli operatori economici possono partecipare alla presente gara in forma singola o associata."},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Il concorrente si impegna, a pena di esclusione, in caso di aggiudicazione del contratto, ad assicurare una quota pari almeno al 30 per cento"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "È vietata l'associazione in partecipazione sia durante la procedura di gara sia successivamente all'aggiudicazione."},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "La mancata accettazione delle clausole contenute nel protocollo di legalità/patto di integrità e il mancato rispetto dello stesso costituiscono causa di esclusione dalla gara"}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Procedura telematica sulla PAD Rai; offerta in buste amministrativa, tecnica ed economica per lotto; in RTI opera la mandataria; offerta vincolante 180 giorni; hardware, firma digitale e PEC a carico dell'operatore; una domanda per ogni forma di partecipazione; lingua italiana; max 50 MB per file.",
+    "valore": "Procedura telematica sulla PAD Rai (link G50835). Offerta in tre buste: A amministrativa, B tecnica per lotto, C economica per lotto; una domanda per lotto. Firma digitale, file max 50 MB. Soccorso istruttorio 5-10 giorni. Allegati 1 (domanda/DGUE), 1.2-1.6, 2, 3 (PFTE+PSC), 4 (AQ), 5 (CGC), 6 (patto integrità).",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "La presente procedura aperta è interamente svolta tramite la PAD telematica accessibile all’indirizzo https://piattaformaacquisti.rai.it/PortaleAppalti/it/procedure/codice/G50835."},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "data entro la quale si invita a completare la richiesta di abilitazione alla PAD: 16/02/2027."}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "La presente procedura aperta è interamente svolta tramite la PAD telematica accessibile all’indirizzo"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Allegato 1 - Schema di Domanda di partecipazione, corredata dei seguenti allegati"}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Manutenzione ordinaria e straordinaria, esclusi gli interventi con rinnovo o sostituzione di parti strutturali o impianti, negli insediamenti dei Centri di Produzione RAI di Roma (Saxa Rubra, via Teulada 66, via Salaria 1041-43), suddivisi in 5 lotti. Luogo Roma, NUTS ITI43. PFTE validati il 17/02/2026.",
+    "valore": "Manutenzione ordinaria e straordinaria presso Centri di Produzione TV Rai di Roma, esclusi interventi di MS con rinnovo/sostituzione di parti strutturali o impianti. L1 Saxa Rubra A-B-I (BE4E6C3BFE); L2 C-D-G2 (BE4E6C4CD1); L3 G1-E-F-H1-H2 e aree esterne (BE4E6C5DA4); L4 via Teulada 66 (BE4E6C6E77); L5 CSS1 via Salaria 1041-43 (BE4E6C7F4A). Roma, NUTS ITI43.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "il luogo di svolgimento dei lavori è Roma - Codice NUTS ITI43."},
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "lavori di manutenzione ordinaria e straordinaria, ad eccezione di interventi di manutenzione straordinaria che prevedono il rinnovo o la sostituzione di parti strutturali delle opere o di impianti"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "per l’esecuzione di lavori di manutenzione ordinaria e straordinaria, ad eccezione di interventi di manutenzione straordinaria"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Saxa Rubra – edifici A, B, I - CIG BE4E6C3BFE;"}
     ]
   },
   "quantita_principali": {
-    "valore": "Quantità non predeterminate (importi stimati non vincolanti). Lotto 2: 3 insediamenti (Saxa Rubra ed. C, D, G2); tipologici Regia, Teatro, Ufficio, Bagno, Corridoio, Pensilina FTV. Pensilina L2: 135 pannelli, 54 kWp nella relazione; 18 kWp nella tavola (da verificare).",
+    "valore": "Esempi Lotto 2: Ufficio circa 40 mq, servizi igienici circa 35 mq, pensilina FTV con 18 posti auto e 54 kWp (dati contrastanti, vedi contraddizioni). Voce CTA ~45.000 m3/h, importo 94.088,99 €. Teatro: 4 WC o 4+1 disabili (da verificare).",
     "citazioni": [
-      {"doc": "Schema Accordo quadro.pdf", "testo": "I Lavori di cui ai successivi contratti attuativi non sono predeterminati nel numero, nella tipologia e nelle quantità"},
-      {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "n.135 pannelli, n.9 stringhe e potenza pari a 54 kWp."}
+      {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "adibito ad Uffici di 40mq circa"},
+      {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "composto da n.3 pensiline auto, per un totale di 18 posti auto, 225 m2, n. 135 pannelli, n.9 stringhe e potenza pari a 54 kWp."}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Rispetto delle autorizzazioni e prescrizioni di Committente, Amministrazioni ed Enti; documentazione tecnica e autorizzativa al DL prima dell'inizio lavori; certificazioni antincendio su modulistica VVF; documentazione finale entro 20 giorni; autorizzazioni di cantiere e suolo pubblico a carico dell'appaltatore.",
+    "valore": "Prima dell'inizio lavori: documentazione tecnica e autorizzativa alla DL. Al collaudo: autorizzazioni INAIL, ASL, VV.FF., certificazioni e dichiarazione di conformità entro 20 giorni dall'ultimazione. Autorizzazioni cantiere, allacciamenti, suolo pubblico a carico impresa. Prevenzione incendi (DM 19/08/1996), autorizzazione ministeriale ponteggio, verifica DPR 380/2001 per pensilina.",
     "citazioni": [
-      {"doc": "Schema Accordo quadro.pdf", "testo": "nonché delle autorizzazioni e di ogni prescrizione derivante dalla Committente, dalle Amministrazioni ed Enti competenti."},
+      {"doc": "Schema Accordo quadro.pdf", "testo": "il Contraente deve fornire al Direttore dei lavori stesso tutta la documentazione tecnica e gli elaborati inerenti ai materiali da installare/posare ed alle opere da realizzare"},
       {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "l’acquisizione tempestiva di tutte le autorizzazioni o licenze necessarie per l’impianto, il servizio e la gestione del cantiere"}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Centro di produzione attivo 24h, 7 giorni su 7, senza interruzioni; possibili lavori notturni e festivi su richiesta (stimati circa 10% del valore); accesso con lista nominativa giornaliera; mensa e acqua/energia gestite da Rai; Rai può escludere insediamenti senza indennità.",
+    "valore": "Sito produttivo attivo 24h/7 giorni: lavori anche notturni e festivi su richiesta Rai (stimati ~10% del valore AQ) con prezzi invariati; attività Rai non interrotte; accesso con badge e lista giornaliera; patente a crediti; POS prima dell'avvio; acqua ed elettricità a carico Rai; divieto di lavori a meno di 5 m da linee aeree; libero accesso ad altre ditte Rai.",
     "citazioni": [
-      {"doc": "Schema Accordo quadro.pdf", "testo": "ove si svolgono attività produttive 24 ore/giorno, sette giorni su sette, senza soluzione di continuità nell’arco dell’intero anno."},
-      {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "La presenza in cantiere di personale non autorizzato sarà considerato grave inadempimento agli obblighi in materia di sicurezza."}
+      {"doc": "Schema Accordo quadro.pdf", "testo": "si svolgono attività produttive 24 ore/giorno, sette giorni su sette, senza soluzione di continuità nell’arco dell’intero anno."},
+      {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "l’Appaltatore dovrà permettere il libero accesso al cantiere a qualunque altra Ditta incaricata dalla Rai per l’esecuzione di opere escluse dal presente appalto;"}
     ]
   },
   "committente": {
-    "valore": "RAI Radiotelevisione Italiana S.p.A. (stazione appaltante). Sede legale indicata in modo diverso: Viale Mazzini 14 (disciplinare) e via Alessandro Severo 246 (schema AQ). RUP portale: Zen Fabio; progettazione: ing. Gian Luca Pulciani; R.E.C.: ing. Pulciani.",
+    "valore": "RAI – Radiotelevisione Italiana S.p.A. (C.F./P.IVA 06382641006). Sede legale: Viale Mazzini 14 – 00195 Roma nel disciplinare; via Alessandro Severo 246 – 00145 Roma nello schema AQ (contraddizione). Delibera CdA prot. SCA/LC/2026/4891/A/C del 19/11/2026. RUP/Responsabile Progetto affidamento: Geom. Fabio Zen.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Rai-Radiotelevisione Italiana S.p.A."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "RAI - Radio Televisione Italiana S.p.A. RUP : ZEN FABIO"}
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "avente sede legale in Viale Mazzini 14 – 00195, Roma, C.F. e P.IVA 06382641006"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Con decisione di contrarre di cui alla Delibera del Consiglio di amministrazione prot. SCA/LC/2026/4891/A/C del 19/11/2026, Rai-Radiotelevisione Italiana S.p.A."}
     ]
   },
   "foro_controversie": {
-    "valore": "Disciplinare: controversie di gara di competenza del TAR Roma. Schema AQ: foro competente (art. 33 CGC) e collegio arbitrale elencato. CGC RAI: Foro di Roma in via esclusiva; collegio arbitrale a Parigi (ICC) solo per imprese estere. Clausole non coordinate.",
+    "valore": "Controversie di gara: TAR di Roma (testo del bando troncato). Contratto: foro esclusivo di Roma (CGC). Schema AQ prevede Collegio arbitrale da approvare specificamente (art. 1341 c.c.), in contrasto con le CGC. Arbitrato a Parigi (CCI) per imprese con sede estera.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Roma."},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "è competente il Tribunale Amministrativo di Roma."},
       {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "sarà competente in via esclusiva il Foro di Roma."}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Inversione procedimentale (offerte esaminate prima della verifica); durata procedimento 9 mesi; importo non superabile; premio di accelerazione nel plafond; revisione prezzi oltre 3% (90%); modifica fino al quinto; recesso senza indennizzo; CCNL CNEL F012/C011; PFTE validati 17/02/2026; uso IA dichiarato; oscuramento offerta.",
+    "valore": "Gara europea telematica aperta sopra soglia, 5 lotti, art. 71 d.lgs. 36/2023; pubblicazione 17/12/2026; durata procedimento 9 mesi. Base d'asta non superabile, no offerte in aumento. Trasporto e montaggio a carico impresa. Revisione prezzi oltre 3% (90% dell'eccedenza). Quinto d'obbligo. Occupazione giovanile 30% a pena di esclusione. Portale: nessuna comunicazione né rettifica alla data di lettura.",
     "citazioni": [
-      {"doc": "02_Disciplinare di gara.pdf", "testo": "procederà all’esame delle offerte prima della verifica dell'idoneità degli offerenti (c.d. inversione procedimentale)"},
+      {"doc": "02_Disciplinare di gara.pdf", "testo": "Data di pubblicazione sul profilo committente: 17/12/2026"},
       {"doc": "02_Disciplinare di gara.pdf", "testo": "L'importo posto a base di gara indicato nel presente Disciplinare non è superabile; non sono ammesse offerte in aumento."}
     ]
   },
   "contraddizioni": [
     {
-      "titolo": "Indirizzo del Lotto 5 (via Salaria)",
-      "dettaglio": "Lo stesso lotto compare con indirizzi diversi: 'Via Salaria 11-1043' e 'Via Salaria 1041-43'.",
+      "titolo": "Importo lavori a base di gara (totale 5 lotti)",
+      "dettaglio": "Disciplinare: 70.155.871,01 € non soggetti a ribasso; QE generale: 70.155.871,02 €. La somma dei lotti sicurezza (2.061.760,94) differisce dal dato del disciplinare (2.061.760,95).",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "Centro Servizi Salario 1 di Via Salaria 11-1043 - CIG BE4E6C7F4A;"},
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "Roma - Centro Servizi Salario 1 – Via Salaria 1041-43;"}
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "di cui € 70.155.871,01 I.V.A. esclusa, quale importo totale a base di gara non soggetto a ribasso"},
+        {"doc": "03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE ACCORDO QUADRO 4.637.639,58 70.155.871,02 20.057.856,77 15.856.011,66 2.061.760,95 72.217.631,96"}
       ]
     },
     {
-      "titolo": "Denominazione del Lotto 5 (SS1 / CSS1)",
-      "dettaglio": "Nello stesso elenco prezzi il Lotto 5 è chiamato 'SS1' in copertina e 'CSS1' nei tipologici.",
+      "titolo": "Tetto Lotto 4",
+      "dettaglio": "Disciplinare e schema AQ: 18.063.495,13 €; QE e PSC del Lotto 4: 18.063.495,14 €.",
       "citazioni": [
-        {"doc": "05_Allegato_3B.zip/L 05 SS1 via Salaria 1041-1043/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "LOTTO 05 SS1 via Salaria 1041-1043"},
-        {"doc": "05_Allegato_3B.zip/L 05 SS1 via Salaria 1041-1043/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "LOTTO 5 CSS1 Via Salaria 1041-1043"}
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "Lotto 4: € 18.063.495,13, quale tetto massimo di spesa dell’Accordo Quadro, così composto:"},
+        {"doc": "09. PSC L04.pdf", "testo": "TOTALE LAVORI € 18.063.495,14"}
       ]
     },
     {
-      "titolo": "Sede legale di RAI",
-      "dettaglio": "Il disciplinare indica Viale Mazzini 14; lo schema AQ indica via Alessandro Severo 246.",
+      "titolo": "Sicurezza Lotto 4",
+      "dettaglio": "Disciplinare e schema: 525.384,56 €; QE L04: 525.384,57 €.",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "avente sede legale in Viale Mazzini 14 – 00195, Roma"},
-        {"doc": "Schema Accordo quadro.pdf", "testo": "con sede legale ed amministrativa in via Alessandro Severo 246"}
+        {"doc": "Schema Accordo quadro.pdf", "testo": "Euro 525.384,56 (cinquecentoventicinquemilatrecentoottantaquattro/56) quale importo stimato per i costi della sicurezza non soggetto a ribasso."},
+        {"doc": "02. Quadro Economico Generale L04.pdf", "testo": "S1+2+3+4 TOTALE COSTI DELLA SICUREZZA (non soggetti a ribasso) € 525 384,57"}
       ]
     },
     {
-      "titolo": "Subappalto nello schema AQ",
-      "dettaglio": "Il template contiene due clausole alternative: una ammette il subappalto, una lo vieta.",
+      "titolo": "Categorie SOA Lotto 4 (e Lotto 5 nello schema AQ)",
+      "dettaglio": "Il disciplinare attribuisce a L4 OG1 6.790.904,33 e OS30 6.241.115,79 e a L5 OG1 2.495.821,94. Lo schema AQ attribuisce a 'Lotto 4' OG1 6.555.773,40 e OS30 5.684.235,06 (valori del Lotto 3 nel disciplinare) e a 'Lotto 5' OG1 6.790.904,33.",
       "citazioni": [
-        {"doc": "Schema Accordo quadro.pdf", "testo": "Il subappalto è ammesso nei limiti, alle condizioni e nell'osservanza delle prescrizioni di cui all’art. 119 del Codice"},
-        {"doc": "Schema Accordo quadro.pdf", "testo": "È fatto espresso ed inderogabile divieto di ricorrere al subappalto, non essendo stata avanzata dal Contraente richiesta in tal senso"}
-      ]
-    },
-    {
-      "titolo": "Importo AQ Lotto 4 e Lotto 5 nello schema",
-      "dettaglio": "Nel blocco del Lotto 4 l'importo massimo AQ è 18.063.495,13, ma il testo successivo del Lotto 5 riporta 7.045.491,52 con etichette sfalsate.",
-      "citazioni": [
-        {"doc": "Schema Accordo quadro.pdf", "testo": "L’Importo complessivo massimo dell’Accordo Quadro, stimato per l’intera durata dello stesso, ammonta a Euro 18.063.495,13"},
-        {"doc": "Schema Accordo quadro.pdf", "testo": "ammonta a Euro 7.045.491,52 (settemilioniquarantacinquemilaquattrocentonovantuno/52) oltre IVA"}
-      ]
-    },
-    {
-      "titolo": "Importo totale e sicurezza del Lotto 4",
-      "dettaglio": "Bando e disciplinare: 18.063.495,13 e sicurezza 525.384,56. PSC/QE L04: 18.063.495,14 e sicurezza 525.384,57.",
-      "citazioni": [
-        {"doc": "01_Bando.pdf", "testo": "18 063 495,13 EUR"},
-        {"doc": "05_Allegato_3B.zip/L 04 TEULADA UFF-SER-MEN/01. Progetto/02. Quadro Economico Generale L04.pdf", "testo": "€ 18 063 495,14 di cui sicurezza € 525 384,57 costi relativi alla sicurezza non soggetti a ribasso"}
-      ]
-    },
-    {
-      "titolo": "Attribuzione OG1 di Lotto 3 e Lotto 4",
-      "dettaglio": "Lo schema AQ attribuisce OG1 6.555.773,40 (cl. VI) al Lotto 4; il disciplinare lo assegna al Lotto 3, e al Lotto 4 assegna 6.790.904,33 che lo schema attribuisce al Lotto 5.",
-      "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "Categoria OG1 a qualificazione obbligatoria – importo dei lavori € 6.555.773,40, Classifica VI,"},
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "Categoria OG1 a qualificazione obbligatoria – importo dei lavori € 6.790.904,33, Classifica VI,"},
         {"doc": "Schema Accordo quadro.pdf", "testo": "Categoria OG1 - importo dei lavori pari a Euro 6.555.773,40, di cui Euro 185.217,16 quale importo per i costi della sicurezza non soggetto a ribasso d’offerta, a qualificazione obbligatoria."}
       ]
     },
     {
-      "titolo": "Totale lavori e sicurezza Accordo Quadro",
-      "dettaglio": "Lavori e sicurezza complessivi: 70.155.871,01 e 2.061.760,95 nel disciplinare; 70.155.871,02 e 2.061.760,94 nel QE generale (differenze di un centesimo).",
+      "titolo": "Categoria OG1 Lotto 5",
+      "dettaglio": "Disciplinare: OG1 Lotto 5 = 2.495.821,94 € (Classifica IV); schema AQ: OG1 'Lotto 5' = 6.790.904,33 €.",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "di cui € 70.155.871,01 I.V.A. esclusa, quale importo totale a base di gara non soggetto a ribasso come di seguito specificato"},
-        {"doc": "05_Allegato_3A.zip/Documenti generali/03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE ACCORDO QUADRO 4.637.639,58 70.155.871,02 20.057.856,77 15.856.011,66 2.061.760,95 72.217.631,96"}
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "Categoria OG1 a qualificazione obbligatoria – importo dei lavori € 2.495.821,94, Classifica IV,"},
+        {"doc": "Schema Accordo quadro.pdf", "testo": "Categoria OG1 - importo dei lavori pari a Euro 6.790.904,33, di cui Euro 197.516,39 quale importo"}
       ]
     },
     {
-      "titolo": "Ponderazione tecnica ed economica",
-      "dettaglio": "La sintesi di gara indica tecnica 60 ed economica 40, ma il disciplinare assegna al prezzo un massimo di 30 punti.",
+      "titolo": "Formula economica",
+      "dettaglio": "Il disciplinare assegna 40/100 al punteggio economico, ma la formula indica PEi = C.ei x 30 (30 punti max).",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "PEi = C.ei x 30"},
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo."}
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "il Punteggio Economico pari a 40/100 - da assegnare sulla base dello sconto unico percentuale offerto"},
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "PEi = C.ei x 30"}
       ]
     },
     {
-      "titolo": "Premio di accelerazione",
-      "dettaglio": "Lo schema AQ prevede un premio tra 1% e 2% dell'importo netto; il capitolato prevede 0,5-1,5 per mille al giorno con tetti.",
+      "titolo": "Durata Accordo Quadro (decorrenza)",
+      "dettaglio": "Disciplinare: 48 mesi dalla stipula; schema AQ: 48 mesi dal perfezionamento; PSC Lotto 2: stima su due anni di durata.",
       "citazioni": [
-        {"doc": "Schema Accordo quadro.pdf", "testo": "compreso in un range variabile dall’1% al 2% dell’importo netto (i.e. corrispettivo) del singolo contratto attuativo"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "sarà riconosciuto un premio pari allo 0,5 per mille del Corrispettivo del singolo contratto attuativo per ogni giorno di anticipo superiore alla Soglia"}
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "L’Accordo Quadro di ciascun lotto avrà una durata di 48 (quarantotto) mesi decorrenti dalla data di stipula del medesimo."},
+        {"doc": "Schema Accordo quadro.pdf", "testo": "L'Accordo Quadro ha una durata di 48 (quarantotto) mesi a decorrere dalla data di perfezionamento del medesimo."}
       ]
     },
     {
-      "titolo": "Penali: AQ contro CGC",
-      "dettaglio": "L'AQ prevede penali per mille al giorno con tetto 10%; le CGC prevedono penale del 5% per ogni inadempimento con tetto 10%.",
-      "citazioni": [
-        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "al pagamento di una penale pari al 5% del corrispettivo del contratto, fino all'importo massimo pari al 10% del corrispettivo complessivo previsto"},
-        {"doc": "Schema Accordo quadro.pdf", "testo": "all’uno per mille dell’importo netto (i.e. corrispettivo) del contratto attuativo di riferimento, per ogni giorno naturale consecutivo di ritardo nell’ultimazione dei lavori"}
-      ]
-    },
-    {
-      "titolo": "Garanzia definitiva: norma richiamata",
-      "dettaglio": "Le CGC richiamano l'art. 113 D.Lgs. 163/2006; lo schema contratto attuativo richiama l'art. 117 del Codice (D.Lgs. 36/2023).",
-      "citazioni": [
-        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "una fideiussione conforme alle disposizioni di cui all'art. 113 del D.Lgs. 163/06 e s.m.i., secondo il fac-simile allegato al presente contratto"},
-        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Contratto attuativo.pdf", "testo": "ha presentato apposita cauzione definitiva, per un importo di Euro XXXXXXXX (XXXXXX,XX), prodotta ai sensi e nel rispetto di quanto previsto dall'articolo 117 del Codice"}
-      ]
-    },
-    {
-      "titolo": "Durata Accordo Quadro nel PSC Lotto 2",
-      "dettaglio": "Il PSC indica 48 mesi come durata, ma nel calcolo dei lavoratori fa riferimento a due anni.",
+      "titolo": "Durata dell'accordo quadro nel PSC Lotto 2",
+      "dettaglio": "Il PSC indica 48 mesi al punto 1.3.1 e stima su due anni (220 giornate) al punto 1.5.1.",
       "citazioni": [
         {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "Durata prevista dell’Accordo Quadro 48 mesi."},
         {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "per i due anni di durata dell’accordo quadro."}
       ]
     },
     {
-      "titolo": "Giornate lavorative nel PSC Lotto 2",
-      "dettaglio": "Il dato C indica 440 giornate, il testo esplicativo 220 giornate per la stessa durata.",
+      "titolo": "Premio di accelerazione - tetto",
+      "dettaglio": "Lo schema AQ fissa un range 1%-2%; il Capitolato per la fascia intermedia indica 1,5%, mentre altra parte del testo parla solo di 1% o 2%.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "C = giornate lavorative gg. 440"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "220 giornate lavorative per i due anni di durata dell’accordo quadro."}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "fino alla concorrenza massima del 1,5% del Corrispettivo del singolo contratto attuativo."},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "l’importo massimo del premio di accelerazione non potrà superare il tetto dell’1% o del 2%"}
       ]
     },
     {
-      "titolo": "Potenza della pensilina fotovoltaica Lotto 2",
-      "dettaglio": "La relazione indica 54 kWp (135 pannelli); il tipologico pensiline indica 18 kWp per 6 posti auto. Il computo prevede 100 moduli a corpo.",
+      "titolo": "Termini di pagamento",
+      "dettaglio": "Schema AQ: 30 giorni dalla verifica; CGC: 60 giorni fine mese data fattura, salvo diversa previsione contrattuale.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "n.135 pannelli, n.9 stringhe e potenza pari a 54 kWp."},
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Accordo quadro.pdf", "testo": "Il pagamento del corrispettivo avviene, ricevuta la fattura, entro trenta giorni dalla positiva verifica del corretto adempimento delle obbligazioni contrattuali"},
+        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "I termini di pagamento sono di norma stabiliti in sessanta giorni fine mese data fattura, salvo quanto diversamente previsto nel contratto"}
+      ]
+    },
+    {
+      "titolo": "Foro competente / arbitrato",
+      "dettaglio": "Lo schema AQ prevede un Collegio arbitrale; le CGC prevedono il foro esclusivo di Roma (arbitrato a Parigi solo per imprese estere).",
+      "citazioni": [
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Accordo quadro.pdf", "testo": "34) Collegio arbitrale."},
+        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "sarà competente in via esclusiva il Foro di Roma."}
+      ]
+    },
+    {
+      "titolo": "Sede legale della committente",
+      "dettaglio": "Disciplinare: Viale Mazzini 14 – 00195 Roma; schema AQ: via Alessandro Severo 246 – 00145 Roma.",
+      "citazioni": [
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "avente sede legale in Viale Mazzini 14 – 00195, Roma"},
+        {"doc": "Schema Accordo quadro.pdf", "testo": "con sede legale ed amministrativa in via Alessandro Severo 246 – 00145 Roma"}
+      ]
+    },
+    {
+      "titolo": "Indirizzo Lotto 5",
+      "dettaglio": "Via Salaria 11-1043 nelle premesse; Via Salaria 1041-43 nell'oggetto.",
+      "citazioni": [
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "Centro Servizi Salario 1 di Via Salaria 11-1043 - CIG BE4E6C7F4A;"},
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "Centro Servizi Salario 1 – Via Salaria 1041-43;"}
+      ]
+    },
+    {
+      "titolo": "Intestazione schema contratto Lotto 5",
+      "dettaglio": "Intestazione riferita al Lotto 5, ma il testo riporta importi e categorie di Lotti 1, 2 e 3.",
+      "citazioni": [
+        {"doc": "Schema Accordo quadro.pdf", "testo": "Lotto 5 XXXXXXXXXX"},
+        {"doc": "Schema Accordo quadro.pdf", "testo": "(Per il Lotto 1)"}
+      ]
+    },
+    {
+      "titolo": "Ammissibilità del subappalto nello schema AQ",
+      "dettaglio": "Compaiono sia la clausola di subappalto concesso sia il divieto di subappalto (alternative del template).",
+      "citazioni": [
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Accordo quadro.pdf", "testo": "(subappalto concesso: la richiesta di subappalto è stata avanzata dal Contraente in fase di presentazione dell’offerta)"},
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Accordo quadro.pdf", "testo": "È fatto espresso ed inderogabile divieto di ricorrere al subappalto, non essendo stata avanzata dal Contraente richiesta in tal senso in sede di presentazione dell’offerta."}
+      ]
+    },
+    {
+      "titolo": "Termine di sostituzione dell'ausiliario",
+      "dettaglio": "15 giorni naturali per sostituire l'ausiliario vs 10 giorni per indicarne un altro, pena esclusione.",
+      "citazioni": [
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "il concorrente sostituisce l’ausiliario entro 15 giorni naturali consecutivi decorrenti dal ricevimento della richiesta da parte della Stazione appaltante."},
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "L’operatore economico può indicare un altro ausiliario nel termine di dieci giorni, pena l’esclusione dalla gara."}
+      ]
+    },
+    {
+      "titolo": "Pensiline FTV Lotto 2 - quantità",
+      "dettaglio": "Relazione: 3 pensiline, 18 posti auto, 135 pannelli, 54 kWp; tipologico: 6 posti auto, 18 kWp; computo: 100 moduli da 400 W; elenco prezzi: struttura per 2 pensiline auto.",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "composto da n.3 pensiline auto, per un totale di 18 posti auto, 225 m2, n. 135 pannelli, n.9 stringhe e potenza pari a 54 kWp."},
         {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/03. Elaborati grafici/11.f - Tipologico Pensiline FTV.pdf", "testo": "TOTALE PENSILINA PER N° 6 POSTI AUTO = 18 kWp"}
       ]
     },
     {
-      "titolo": "Numero di WC del bagno (Lotto 2)",
-      "dettaglio": "La relazione indica 4 WC con antibagno; altra parte indica 4 WC singoli più 1 WC disabili.",
+      "titolo": "Numero di WC Lotto 2 bagni",
+      "dettaglio": "4 WC e antibagno oppure 4 WC singoli più 1 WC disabili.",
       "citazioni": [
         {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "L’ambiente in oggetto sarà composto da n. 4 wc e relativo antibagno."},
         {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "I servizi igienici saranno dotati di n°4 wc singoli e n.1 Wc disabili."}
       ]
     },
     {
-      "titolo": "Connessione dell'inverter",
-      "dettaglio": "La relazione indica connessione in bassa tensione su quadri esistenti; la stessa relazione richiama la rete MT di Enel.",
+      "titolo": "Numero serrande Teatro (voce 95)",
+      "dettaglio": "Descrizione n.2 serrande, quantità 1,00.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "adatti alla connessione in bassa tensione su quadri elettrici esistenti"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "conformi alla normativa per impianti collegati alla rete MT di Enel Distribuzione, quindi alla Norma CEI 0-16."}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "Fornitura e posa in opera di n.2 serrande"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "cadauno 1,00 418,18 418,18"}
       ]
     },
     {
-      "titolo": "Prezzo unitario rimozione pavimento sopraelevato (Lotto 2)",
-      "dettaglio": "Il tipologico Corridoio riporta 11,36 €/mq, il tipologico Regia 22,72 €/mq.",
+      "titolo": "Teatro voce 107 - dimensioni",
+      "dettaglio": "Dimensioni descritte 1000x800 mm; riga di misura 600x1400.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "euro (undici/36) mq 11,36"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "euro (ventidue/72) mq 22,72 100.000"}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "dimensioni di: altezza 1.000 mm: base 800 mm"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "600x1400 2,00"}
       ]
     },
     {
-      "titolo": "Portone tagliafuoco: importo unitario",
-      "dettaglio": "Nell'analisi l'importo unitario è 6.117,50 ma il totale riportato è 6.018,06 con quantità 1,00; la voce richiama NP.TV.OE.001 invece di NP.TV.OE.01.",
+      "titolo": "Direttiva ErP nella voce CTA (95)",
+      "dettaglio": "Conformità alla ErP 2016 come corpo unico, ma adeguamento alla ErP 2018 a carico impresa.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/08. Incidenza Mano Opera.pdf", "testo": "SOMMANO cadauno 1,00 6 117,50 6 018,06 1 090,47 18,120 40,61 862,03 3 895,33"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/08. Incidenza Mano Opera.pdf", "testo": "NP.TV.OE.02 Posa in opera di portone tagliafuoco per interni come da voce NP.TV.OE.001."}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "La centrale di trattamento aria dovrà essere conforme alla direttiva ErP 2016 sia come corpo unico"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "Sarà onere dell'impresa l'eventuale adeguamento della centrale alla direttiva ErP 2018."}
       ]
     },
     {
-      "titolo": "Pezzi speciali e staffaggio (voce 89)",
-      "dettaglio": "La voce esclude pezzi speciali e staffaggio, ma poi applica una maggiorazione del 20% per staffaggi e pezzi speciali.",
+      "titolo": "Numerazione lotti nel Capitolato",
+      "dettaglio": "Capitolato Lotto 2 riporta 'Lotto 1:' con edifici C, D, G1, E, F, H1-H2, Teulada e Salaria; le cartelle indicano Lotto 1 = A-B-I.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/08. Incidenza Mano Opera.pdf", "testo": "con esclusione dei pezzi speciali, dello staffaggio e del trasporto"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/08. Incidenza Mano Opera.pdf", "testo": "Maggiorazione del 20% per staffaggi, collegamenti e pezzi speciali"}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "Lotto 1:"},
+        {"doc": "05_Allegato_3A.zip/L 01 SAXA A-B-I/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "L 01 SAXA A-B-I"}
       ]
     },
     {
-      "titolo": "Numero di tipologie di intervento (PSC Lotto 2)",
-      "dettaglio": "Il testo dice 'cinque tipologie', ma l'elenco riporta sei voci incluse le Pensiline FTV.",
+      "titolo": "Tipologia dell'intervento nel PSC Lotto 2",
+      "dettaglio": "Scheda 1 indica ristrutturazioni; schede 4 e 5 indicano nuove costruzioni.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "delle cinque tipologie sottoindicate"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "RISTRUTTURAZIONI"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "TIPOLOGIA NUOVE COSTRUZIONI"}
+      ]
+    },
+    {
+      "titolo": "Numero tipologie accordo quadro nel PSC Lotto 2",
+      "dettaglio": "Il testo dice 'cinque tipologie' ma ne elenca sei (incluse Pensiline FTV).",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "1) progetti definitivi delle cinque tipologie sottoindicate"},
         {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "6) PENSILINE FTV"}
       ]
     },
     {
-      "titolo": "Obbligatorietà dei criteri CAM gruppi A e B",
-      "dettaglio": "La relazione CAM dichiara i criteri obbligatori ex art. 57 c.2, ma poi afferma che i gruppi A e B non sono obbligatori se l'intervento non investe l'intero edificio.",
+      "titolo": "Accesso cantiere PSC Lotto 2 e sede",
+      "dettaglio": "Il PSC riferito al Lotto 1 Saxa Rubra indica accesso da Palazzo Labia.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/12 - Relazione CAM L02.pdf", "testo": "I criteri contenuti in questo capitolo sono obbligatori, ai sensi dell’articolo 57 comma 2 del Codice."},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/12 - Relazione CAM L02.pdf", "testo": "i criteri del gruppo A e B non sono obbligatori, quando l’intervento non investe l’intero edificio"}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "I’ accesso degli addetti avverrà dal portone principale di Palazzo Labia previo rilascio di autorizzazione da parte dei responsabili di Sede."},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "“Roma Lotto 1 – Saxa Rubra” N° insediamenti"}
       ]
     },
     {
-      "titolo": "Normativa applicabile a revisione prezzi e varianti",
-      "dettaglio": "Il CGC richiama il D.Lgs. 163/2006 per revisione prezzi e varianti; il capitolato e la relazione CAM richiamano il D.Lgs. 36/2023.",
+      "titolo": "Servizi igienici di cantiere",
+      "dettaglio": "Ricavati in locali interni al centro Rai oppure messi a disposizione dalla Sede o strutture provvisorie.",
       "citazioni": [
-        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "dall’art. 133 del medesimo D. 163/2006 e s.m.i., per i lavori."},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/06. Capitolato Speciale Appalto.pdf", "testo": "l’Appaltatore non deve dare corso all’esecuzione modifiche contrattuali non ordinate per iscritto ai sensi dell’art."}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "saranno ricavati in locali interni al centro RAI"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "I servizi igienici saranno messi a disposizione dalla Sede, ovvero andranno allestite opportune strutture provvisorie."}
       ]
     },
     {
-      "titolo": "Foro competente",
-      "dettaglio": "Il disciplinare assegna le controversie di gara al TAR Roma; lo schema AQ prevede foro competente e collegio arbitrale; le CGC prevedono Foro di Roma esclusivo.",
+      "titolo": "Data di emissione del Lotto 3",
+      "dettaglio": "Relazione Lotto 3 datata 30 gennaio 2025; gli altri lotti riportano 2026.",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Roma."},
-        {"doc": "Schema Accordo quadro.pdf", "testo": "33) Foro competente; 34) Collegio arbitrale."}
+        {"doc": "05_Allegato_3A.zip/L 03 SAXA G1-E-F-H1-H2-Aree ext/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "Roma, 30 GENNAIO 2025"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "Roma, 30 GENNAIO 2026"}
       ]
     },
     {
-      "titolo": "Quantità e importi del bando per il Lotto 2",
-      "dettaglio": "Nel bando il campo 'Durata' del LOT-0002 riporta un importo invece di una durata; il campo 'Rinnovi massimi' riporta l'importo del Lotto 1.",
+      "titolo": "Riferimento normativo CAM",
+      "dettaglio": "Guida tecnica: D.M. 24 novembre 2025 in un punto e D.M. 25.11.2025 in un altro; schema AQ cita DM 15 novembre 2025; Capitolato cita DM 11/10/2017.",
       "citazioni": [
-        {"doc": "01_Bando.pdf", "testo": "Durata: 48 Mesi"},
-        {"doc": "01_Bando.pdf", "testo": "Durata: 14 063 585,45 EUR"}
+        {"doc": "Allegato 2.0 Guida Offerta Tecnica.pdf", "testo": "La Commissione, anche con riferimento ai Criteri Ambientali Minimi (CAM) di cui all’allegato del D.M. 24 novembre 2025"},
+        {"doc": "Allegato 2.0 Guida Offerta Tecnica.pdf", "testo": "La Commissione valuterà il rispetto del nuovo D.M. 25.11.2025 e s.m.i."}
+      ]
+    },
+    {
+      "titolo": "Obbligatorietà dei CAM (Parte A)",
+      "dettaglio": "La relazione CAM dichiara i criteri dei gruppi A e B non obbligatori per interventi parziali, ma la parte A è indicata come obbligatoria.",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/12 - Relazione CAM L02.pdf", "testo": "si sottolinea che i criteri del gruppo A e B non sono obbligatori, quando l’intervento non investe l’intero edificio, in particolare le specifiche del gruppo A non sono pertinenti"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/12 - Relazione CAM L02.pdf", "testo": "I criteri contenuti in questo capitolo sono obbligatori, ai sensi dell’articolo 57 comma 2 del Codice"}
+      ]
+    },
+    {
+      "titolo": "Revisione prezzi vs prezzo bloccato",
+      "dettaglio": "Disciplinare: revisione prezzi oltre il 3% (90% dell'eccedenza); CGC: 'prezzo bloccato' in deroga all'art. 1664 c.c., con adeguamento secondo art. 115 D.Lgs. 163/2006.",
+      "citazioni": [
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "superiore al tre per cento dell’importo complessivo del contratto attuativo stesso, i Prezzi Contrattuali saranno aggiornati nella misura del novanta per cento"},
+        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "In deroga espressa all’Art. 1664 c.c., i corrispettivi contrattualmente pattuiti devono intendersi “prezzo bloccato” ad ogni effetto"}
+      ]
+    },
+    {
+      "titolo": "Analisi nuovi prezzi - stadio di progettazione",
+      "dettaglio": "Intestazione 'EMESSO PER VERIFICA PFTE' contro voci denominate 'PROGETTO ESECUTIVO'.",
+      "citazioni": [
+        {"doc": "04. Analisi Nuovi Prezzi.pdf", "testo": "EMESSO PER VERIFICA PFTE TIPOLOGICO"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "PROGETTO ESECUTIVO - INTERVENTI DI MANUTENZIONE ORDINARIA - TIPOLOGICO REGIA"}
+      ]
+    },
+    {
+      "titolo": "NP.TV.IM.09 isolante",
+      "dettaglio": "Descrizione con doppio strato XG-32 + XG-25 (57 mm); analisi con una sola lastra XG-19 da 25 mm.",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Fornitura e posa in opera di doppia lastra in materiale isolante elastomerico espanso a base di gomma sintetica marca Armacell tipo Armaflex lastre XG- 32-99/E + XG-25-99/E"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Armaflex lastra XG-19-99/E spessore 25 mm mq € 40,58 1 € 40,58 € 40,58"}
+      ]
+    },
+    {
+      "titolo": "NP.RI.01 manodopera",
+      "dettaglio": "Voce manodopera di 3.843,20 € contro subtotale manodopera 5.900,00 €.",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Tabelle Ministeriali Installatore - C2 €/ora € 24,02 9600,00 € 3 843,20 € 3 843,20"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Sommano € 5 900,00"}
+      ]
+    },
+    {
+      "titolo": "NP.UF.04 trasporto",
+      "dettaglio": "Importo trasporto '€ -' ma percentuale 2% produce 2,19 €.",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Incidenza del trasporto sulla fornitura del materiale € - 2,0% € 2,19"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Sommano € 109,38"}
+      ]
+    },
+    {
+      "titolo": "Manodopera Lotto 4 (quadro vs tabella MDO)",
+      "dettaglio": "Quadro principale 3.738.910,14 €; tabella MDO 3.738.909,78 €.",
+      "citazioni": [
+        {"doc": "03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE 927.527,20 17.538.110,57 4.729.721,33 3.738.910,14 525.384,57 18.063.495,13"},
+        {"doc": "03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE 251.400,98 198.735,94 4.214.403,79 3.331.544,06 4.000.332,05 3.162.317,37 5.207.686,86 4.116.747,86 4.729.721,33 3.738.909,78 1.905.712,94 1.506.492,23"}
+      ]
+    },
+    {
+      "titolo": "Manodopera Lotto 5 (quadro vs tabella MDO)",
+      "dettaglio": "Quadro principale 1.905.712,73 €; tabella MDO 1.905.712,94 €.",
+      "citazioni": [
+        {"doc": "03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE 927.527,20 6.847.660,11 1.905.712,73 1.506.492,23 197.831,41 7.045.491,52"},
+        {"doc": "03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE 251.400,98 198.735,94 4.214.403,79 3.331.544,06 4.000.332,05 3.162.317,37 5.207.686,86 4.116.747,86 4.729.721,33 3.738.909,78 1.905.712,94 1.506.492,23"}
+      ]
+    },
+    {
+      "titolo": "Quadro economico Lotto 4 - totali per insediamento",
+      "dettaglio": "Il totale generale del QE (17.538.110,57 €) non coincide con la somma dei totali per insediamento (circa 927.528,99 €).",
+      "citazioni": [
+        {"doc": "02. Quadro Economico Generale L04.pdf", "testo": "TOTALE € 17 538 110,57"},
+        {"doc": "02. Quadro Economico Generale L04.pdf", "testo": "TOTALE € 428 825,16"}
+      ]
+    },
+    {
+      "titolo": "Categorie PSC Lotto 4 vs QE",
+      "dettaglio": "PSC: OG1 6.593.387,94 €; QE per insediamento OG1 circa 360.325,80 €.",
+      "citazioni": [
+        {"doc": "09. PSC L04.pdf", "testo": "Opere Edili \"SOA\" OG1 € 6.593.387,94"},
+        {"doc": "02. Quadro Economico Generale L04.pdf", "testo": "\"OG1\" Edilizia € 56.529,02"}
+      ]
+    },
+    {
+      "titolo": "Scadenza offerte per lotti 2-5 nel bando",
+      "dettaglio": "Il bando riporta 18/02/2027 16:00 per il Lotto 1; il campo è vuoto per i lotti 2-5 (il portale e il disciplinare confermano per tutti).",
+      "citazioni": [
+        {"doc": "01_Bando.pdf", "testo": "Termine per il ricevimento delle offerte: 18/02/2027 - 16:00:00 (UTC+01:00) ora dell'Europa centrale"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza : 18/02/2027 entro le 16:00"}
+      ]
+    },
+    {
+      "titolo": "Rinnovi massimi nel bando",
+      "dettaglio": "Il bando indica rinnovi massimi pari all'importo del Lotto 1 (da verificare).",
+      "citazioni": [
+        {"doc": "01_Bando.pdf", "testo": "Rinnovi massimi: 15 024 390,45 EUR"},
+        {"doc": "01_Bando.pdf", "testo": "Valore stimato al netto dell'IVA: 15 024 390,45 EUR"}
       ]
     }
   ],
   "da_chiarire": [
     {
-      "punto": "Base di calcolo del Lotto 2: importo lavori esclusa o inclusa la sicurezza",
-      "dettaglio": "Il PSC indica 13.664.802,11 come importo lavori e 14.063.585,45 come totale con sicurezza; la base di calcolo dell'offerta va verificata.",
+      "titolo": "Base soggetta a ribasso Lotto 2",
+      "dettaglio": "Il QE indica categorie lavori 13.664.802,11 € e sicurezza 398.783,34 € non soggetta a ribasso, senza dichiarare esplicitamente su quale importo si applica il ribasso.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "A = importo lavori Euro € 13.664.802,11"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "TOTALE LAVORI € 14.063.585,45"}
+        {"doc": "02. Quadro Economico Generale L02.pdf", "testo": "L1+2+3+4 TOTALE CATEGORIE LAVORI € 13 664 802,11"}
       ]
     },
     {
-      "punto": "Manodopera Lotto 1 non valorizzata nello schema",
-      "dettaglio": "Lo schema AQ del Lotto 1 non riporta l'importo della manodopera; il QE generale riporta 4.214.403,79 come costo di riga.",
+      "titolo": "Contributo ANAC per lotto",
+      "dettaglio": "Il contributo è indicato a 220,00 € per il Lotto 1; verificare l'importo per ciascun lotto in base al valore stimato sul sito ANAC.",
       "citazioni": [
-        {"doc": "Schema Accordo quadro.pdf", "testo": "Tale importo è comprensivo di Euro XXXXXXXX (xxxxxxxxx/xx) per i costi della manodopera, al netto di spese generali e utile d’impresa"},
-        {"doc": "05_Allegato_3A.zip/Documenti generali/03.Quadro Economico Generale_disc.pdf", "testo": "TOTALE 927.528,99 14.593.758,25 4.214.403,79 3.331.544,06 430.632,20 15.024.390,45"}
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "Lotto 1 BE4E6C3BFE 220,00"}
       ]
     },
     {
-      "titolo": "Quota minima subappalto a PMI",
-      "dettaglio": "La domanda consente una percentuale inferiore al 20% con motivazione; la percentuale va indicata dal concorrente.",
-      "citazioni": [
-        {"doc": "03_Allegato 1 - Dichiarazioni.zip/03_Allegato 1 - Dichiarazioni/All 1_0_ Domanda partecipazione.docx", "testo": "subappaltare alle piccole e medie imprese come definite dall’art. 1 comma 1, lettera o, dell’allegato I.1 del Codice ,una quota non inferiore al FORMTEXT % (indicare la percentuale inferiore al 20%)"},
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "si impegna a subappaltare alle piccole e medie imprese una quota non inferiore al 20 per cento delle prestazioni che intende subappaltare"}
-      ]
-    },
-    {
-      "titolo": "Attribuzione del direttore lavori e coordinatore per l'esecuzione",
-      "dettaglio": "Nello schema il Direttore dei lavori e il Coordinatore per l'esecuzione non sono nominati; nel PSC il coordinatore per l'esecuzione è 'Da Nominare'.",
-      "citazioni": [
-        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Contratto attuativo.pdf", "testo": "il Direttore dei lavori ex art. 114 del Codice è XXXXXXXX."},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/09. PSC L02.pdf", "testo": "Da Nominare"}
-      ]
-    },
-    {
-      "titolo": "Codici CNEL dei contratti collettivi",
-      "dettaglio": "Nello schema i codici CNEL per categoria prevalente e scorporabili sono da compilare.",
+      "titolo": "Codici CNEL e CCNL",
+      "dettaglio": "Nello schema AQ i codici CNEL/INPS non sono compilati; nel Modulo di equivalenza il CCNL è da indicare secondo gli atti di gara.",
       "citazioni": [
         {"doc": "Schema Accordo quadro.pdf", "testo": "codice CNEL/INPS XXXXXXXX per la categoria prevalente e XXXXXXXX per le categorie scorporabili."},
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "codice CNEL F012 per la categoria prevalente e codice CNEL C011 per le categorie scorporabili."}
+        {"doc": "All 1_5_Modulo Dichiarazione Equivalenza.docx", "testo": "il CCNL FORMTEXT (indicare il codice CNEL indicato dalla stazione appaltante negli atti di gara)"}
       ]
     },
     {
-      "titolo": "Indice sintetico revisionale e data di riferimento",
-      "dettaglio": "Lo schema riporta l'indice revisionale come XXXX da compilare; il PSC/QE richiamano il prezzario Regione Lazio 2023 valido a una data diversa.",
+      "titolo": "Percentuale subappalto a PMI",
+      "dettaglio": "Lo schema AQ lascia non compilata la quota minima di subappalto alle PMI; il disciplinare indica 20% (o motivazione).",
       "citazioni": [
-        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Contratto attuativo.pdf", "testo": "si utilizza l'indice sintetico revisionale XXXX."},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/02. Quadro Economico Generale L02.pdf", "testo": "Prezzario Regione Lazio 2023 approvato con Delibera di Giunta Regionale n.101 del 14/04/2023 con validità prorogata al 31/12/2024"}
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Accordo quadro.pdf", "testo": "il Contrante stipulerà contratti di subappalto in misura non inferiore al XXXXX per cento delle prestazioni subappaltabili"},
+        {"doc": "02_Disciplinare di gara.pdf", "testo": "una quota non inferiore al 20 per cento delle prestazioni che intende subappaltare"}
       ]
     },
     {
-      "titolo": "Qualificazione semplificata per OS03 del Lotto 5",
-      "dettaglio": "La categoria scorporabile OS03 del Lotto 5 può essere dimostrata con qualificazione semplificata o avvalimento; il concorrente privo di SOA deve indicare la modalità.",
+      "titolo": "Importi placeholder nel contratto attuativo",
+      "dettaglio": "Corrispettivo complessivo, costi sicurezza, manodopera Lotto 1, termini di ultimazione e date sono non compilati nei template.",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "Con particolare riferimento alla categoria scorporabile OS03 del lotto 5, il possesso dei requisiti richiesti può essere dimostrato con la qualificazione semplificata"},
-        {"doc": "03_Allegato 1 - Dichiarazioni.zip/03_Allegato 1 - Dichiarazioni/All 1_3_Dich. integrative.docx", "testo": "l’ Operatore Economico è in possesso dei requisiti di qualificazione semplificata di cui all’art."}
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Contratto attuativo.pdf", "testo": "Il corrispettivo complessivo dell’appalto ammonta a Euro XXXXXXXX (xxxxxxxxx/xx) oltre IVA di legge"},
+        {"doc": "Schema Accordo quadro.pdf", "testo": "comprensivo di Euro XXXXXXXX (xxxxxxxxx/xx) per i costi della manodopera"}
       ]
     },
     {
-      "titolo": "Elenco dei casi di esclusione incompleto",
-      "dettaglio": "Il testo estratto si interrompe dopo 'L'offerta è esclusa in caso di:'; l'elenco completo va verificato sul disciplinare originale.",
+      "titolo": "Garanzia definitiva: forma, garante e durata",
+      "dettaglio": "Nello schema compaiono le alternative fideiussione/polizza senza garante né data; la durata è stabilita dalle CGC fino al collaudo, mentre il disciplinare richiama la durata fino all'ultimo contratto attuativo (da confermare).",
       "citazioni": [
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "L’offerta è esclusa in caso di:"},
-        {"doc": "02_Disciplinare di gara.pdf", "testo": "il non corretto ammontare della garanzia provvisoria;"}
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Accordo quadro.pdf", "testo": "sotto forma di fideiussione bancaria (oppure) polizza assicurativa rilasciata da XXXXXXXX in data XX/XX/XXXX;"},
+        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "fino alla data di emissione del certificato di collaudo provvisorio o del certificato di regolare esecuzione."}
       ]
     },
     {
-      "titolo": "Pensilina: moduli a corpo e pannelli",
-      "dettaglio": "Il computo indica 100 moduli fotovoltaici a corpo a fronte di 135 pannelli nella relazione; la quantità va chiarita.",
+      "titolo": "Riferimenti normativi obsoleti nelle CGC",
+      "dettaglio": "Le CGC richiamano il D.Lgs. 163/2006 (abrogato) mentre il bando è sotto D.Lgs. 36/2023: verificare le norme applicabili nel contratto.",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "SOMMANO... a corpo 100,00 302,48 30´248,00"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/01. Relazione Tecnica Generale.pdf", "testo": "n.135 pannelli, n.9 stringhe e potenza pari a 54 kWp."}
+        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "Salvo quanto diversamente previsto nel D. 163/2006 e s.m.i., in caso di inadempimento il fornitore sarà tenuto"},
+        {"doc": "07_Allegato 5 - CGC Rai.pdf", "testo": "L’adeguamento dei prezzi è consentito e disciplinato secondo quanto previsto dall’art. 115 del D.Lgs. n. 163/2006 e s.m.i., per i servizi e le forniture"}
       ]
     },
     {
-      "titolo": "Date dei documenti di progetto",
-      "dettaglio": "Il computo è datato 30/12/2026, mentre il cronoprogramma del Lotto 2 è datato 30 gennaio 2026; la tavola Lotto 1 riporta dicembre 2024. Verificare la versione.",
+      "titolo": "Data del computo metrico",
+      "dettaglio": "Computo datato 30/12/2026, successivo alla pubblicazione del bando (17/12/2026).",
       "citazioni": [
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "Data, 30/12/2026"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/02. Sicurezza/07. Cronoprogramma L02.pdf", "testo": "Roma, 30 GENNAIO 2026"}
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/03. Computo Metrico Estimativo.pdf", "testo": "Data, 30/12/2026"}
       ]
     },
     {
-      "titolo": "Documenti non leggibili o incompleti",
-      "dettaglio": "Il Quadro Economico L04 è parziale (riga senza etichetta) e la relazione CAM è indicata con 0 caratteri: valori non verificabili.",
+      "titolo": "Manodopera Lotto 2 non identificabile",
+      "dettaglio": "La riga TOTALE LAVORI del QE L02 riporta 4.000.332,05 €, 838.014,22 € e 3.162.317,82 € senza intestazioni leggibili.",
       "citazioni": [
-        {"doc": "05_Allegato_3B.zip/L 04 TEULADA UFF-SER-MEN/01. Progetto/02. Quadro Economico Generale L04.pdf", "testo": "251 400,98 € 198 735,95 €"},
-        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/12 - Relazione CAM L02.pdf", "testo": "tipo progetto, 0 caratteri originali"}
+        {"doc": "02. Quadro Economico Generale L02.pdf", "testo": "TOTALE LAVORI € 14 063 585,45 € 4 000 332,05 € 838 014,22 € 3 162 317,82"}
+      ]
+    },
+    {
+      "titolo": "Riga finale del QE Lotto 4 illeggibile",
+      "dettaglio": "Valori senza etichetta, non verificabili.",
+      "citazioni": [
+        {"doc": "02. Quadro Economico Generale L04.pdf", "testo": "251 400,98 € 198 735,95 €"}
+      ]
+    },
+    {
+      "titolo": "Documenti non leggibili",
+      "dettaglio": "Elenco prezzi di alcuni lotti privo di testo leggibile; analisi dell'offerta Aernova 2017 non aggiornata; allegato 1.4 troncato.",
+      "citazioni": [
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/05. Elenco Prezzi Unitari.pdf", "testo": "(tipo elenco_prezzi, 0 caratteri originali)"},
+        {"doc": "05_Allegato_3A.zip/L 02 SAXA C-D-G2/01. Progetto/04. Analisi Nuovi Prezzi.pdf", "testo": "Offerta Aernova Srl n°O_654 Rev. 01 del 20/07/2017 cad € 44 265,60 1 € 44 265,60 35,0% € 28 772,64"}
+      ]
+    },
+    {
+      "titolo": "Dichiarazione integrativa ausiliaria",
+      "dettaglio": "Il modulo 1.4 è troncato nel testo, non leggibile oltre l'intestazione.",
+      "citazioni": [
+        {"doc": "All 1_4_Dich. integrative ausiliaria.docx", "testo": "DICHIARAZIONI INTEGRATIVE IMPRESA AUSILIARIA"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva: dati mancanti nel template",
+      "dettaglio": "Importo e garante non compilati nel contratto attuativo.",
+      "citazioni": [
+        {"doc": "06_Allegato 4 - Schemi contrattuali.zip/06_Allegato 4 - Schemi contrattuali/Schema Contratto attuativo.pdf", "testo": "il Contraente ai fini della sottoscrizione del presente Contratto, ha presentato apposita cauzione definitiva, per un importo di Euro XXXXXXXX (XXXXXX,XX)"}
       ]
     }
   ]

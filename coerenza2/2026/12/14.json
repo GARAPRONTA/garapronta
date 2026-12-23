@@ -50,72 +50,60 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Validità della garanzia provvisoria: 180 giorni da quando?",
-    "dettaglio": "La garanzia vale 180 giorni dalla presentazione dell'offerta, mentre l'offerta vincola per 180 giorni dalla scadenza del termine. La garanzia può quindi scadere prima della fine dell'impegno.",
-    "domanda": "La garanzia provvisoria deve avere validità di 180 giorni dalla data di presentazione dell'offerta o dalla scadenza del termine per le offerte?",
-    "citazioni": [
-     {
-      "doc": "Disciplinare di gara.pdf",
-      "dove": "Disciplinare, §10 garanzia provvisoria",
-      "testo": "d) avere validità per 180 giorni dalla data di presentazione dell’offerta;"
-     },
-     {
-      "doc": "Disciplinare di gara.pdf",
-      "dove": "Disciplinare, §13.1",
-      "testo": "L’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta."
-     }
-    ]
-   },
-   {
-    "titolo": "Revisione prezzi o rinuncia ai rincari: quale vale?",
-    "dettaglio": "Il MOD 1b chiede di rinunciare a ogni azione per l'aumento dei prezzi, mentre MOD 3 e disciplinare §3.2 prevedono la revisione prezzi oltre il 5%. Contrasto che pesa sul rischio di prezzo.",
-    "domanda": "La rinuncia di MOD 1b al punto 10 esclude la revisione prezzi del disciplinare 3.2 e del MOD 3? Quale prevale?",
-    "citazioni": [
-     {
-      "doc": "MOD 1b_MOD DICHIARAZIONI INTEGRATIVE.pdf",
-      "dove": "MOD 1b, punto 10",
-      "testo": "rinunciando fin d’ora a qualsiasi azione o eccezione in merito"
-     },
-     {
-      "doc": "MOD 3_Dichiarazione revisione prezzi.pdf",
-      "dove": "MOD 3",
-      "testo": "di accettare la revisione dei prezzi, ai sensi dell’art. 29 del decreto-legge n. 4/2022"
-     }
-    ]
-   },
-   {
-    "titolo": "DUVRI riferito a un altro intervento",
-    "dettaglio": "Il DUVRI parla di «ristrutturazione interna presso edificio 171» e di restauro presso gli edifici di P.G., mentre la gara riguarda cinque edifici (A-E). Rischi e costi di sicurezza incerti.",
-    "domanda": "Il DUVRI precontrattuale si riferisce a questo appalto (edifici A–E)? Verrà aggiornato con gli edifici interessati e i costi di sicurezza?",
+    "titolo": "Il DUVRI allegato sembra riferito a un altro intervento",
+    "dettaglio": "Il DUVRI, redatto il 23/10/2025, indica come oggetto la ristrutturazione interna dell'edificio 171, mentre l'autocertificazione parla di restauro presso gli edifici di P.G. I costi di sicurezza da interferenza (€ 173.807,71 per il Lotto 2) non sono ribassabili e non sono verificati in anomalia: se il DUVRI non è questo, rischi e costi potrebbero essere sottostimati.",
+    "domanda": "Il DUVRI allegato (ALL 4) si riferisce a questo appalto? Potete fornire il DUVRI corretto per gli Edifici C, D, E, con elenco degli edifici e planimetria?",
     "citazioni": [
      {
       "doc": "ALL 4_DUVRI Precontrattuale AM.pdf",
-      "dove": "DUVRI, oggetto dell'appalto",
+      "dove": "ALL 4 DUVRI, frontespizio",
       "testo": "Lavorazioni di ristrutturazione interna da eseguirsi presso edificio 171 di P.G"
+     },
+     {
+      "doc": "ALL 4_DUVRI Precontrattuale AM.pdf",
+      "dove": "ALL 4 DUVRI, autocertificazione",
+      "testo": "Lavorazioni di restauro da eseguirsi presso gli edifici di P.G"
      }
     ]
    },
    {
-    "titolo": "Chi è il committente: Comune o Aeronautica Militare?",
-    "dettaglio": "La gara è del Comune (RUP Arch. Fabbietti), il DUVRI indica come azienda l'Aeronautica Militare - 60° Stormo. Serve sapere chi dà gli ordini in cantiere.",
-    "domanda": "Chi è il committente ai fini del DUVRI e del cantiere (Comune o Aeronautica Militare)? Chi sono RUP e DL di riferimento?",
+    "titolo": "Chi è il committente e chi dà le istruzioni di cantiere",
+    "dettaglio": "Il codice di comportamento indica come stazione appaltante il Comune di Guidonia Montecelio, con RUP Arch. Fabbietti. Il DUVRI è intestato all'Aeronautica Militare - 60° Stormo, con RUP indicato diverso (T.Col De Paoli). I lavori sono in area militare, con accessi regolati e nessuna pretesa per i ritardi: sapere chi decide incide su tempi e costi.",
+    "domanda": "Chi è il committente e chi sono RUP e direttore dei lavori dell'appalto? Che ruolo ha l'Aeronautica Militare rispetto al DUVRI e alla gestione degli accessi in cantiere?",
     "citazioni": [
      {
+      "doc": "ALL 3_Codice di comportamento.pdf",
+      "dove": "ALL 3 Codice di comportamento, intestazione",
+      "testo": "ALLA STAZIONE APPALTANTE COMUNE DI GUIDONIA MONTECELIO"
+     },
+     {
       "doc": "ALL 4_DUVRI Precontrattuale AM.pdf",
-      "dove": "DUVRI, §1",
+      "dove": "ALL 4 DUVRI, §1",
       "testo": "ragione sociale: AERONAUTICA MILITARE – 60° STORMO"
      }
     ]
    },
    {
-    "titolo": "Termine lavori legato a un Addendum non allegato",
-    "dettaglio": "I tempi sono 151 e 190 giorni dalla consegna, ma in ogni caso vale il termine dell'Addendum del 22/12/2023, non fra i documenti. Il termine reale potrebbe essere più breve.",
-    "domanda": "Si può avere l'Addendum alla convenzione del 22 dicembre 2023 e conoscere la data finale entro cui concludere i lavori?",
+    "titolo": "CIG dei lotti ancora da assegnare",
+    "dettaglio": "Bando e disciplinare indicano i CIG dei lotti come 'da assegnare al termine della procedura'. Il contributo ANAC di € 60,00 per lotto è condizione di ammissibilità dell'offerta e va allegato.",
+    "domanda": "Quale CIG va indicato per il Lotto 2 per il pagamento del contributo ANAC e nei modelli di offerta?",
     "citazioni": [
      {
       "doc": "Disciplinare di gara.pdf",
-      "dove": "Disciplinare, §3.1 Durata",
-      "testo": "L’esecuzione dei lavori dovrà in qualunque caso rispettare il termine per la conclusione"
+      "dove": "Disciplinare di gara, premesse",
+      "testo": "CIG Lotto 2: da assegnare al termine della procedura"
+     }
+    ]
+   },
+   {
+    "titolo": "Importo della garanzia provvisoria scritto in modo anomalo",
+    "dettaglio": "Per il Lotto 2 l'importo è scritto con un punto al posto della virgola; 1% di € 2.035.610,30 è € 20.356,10.",
+    "domanda": "Confermate che la garanzia provvisoria per il Lotto 2 è di € 20.356,10?",
+    "citazioni": [
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare di gara, §10",
+      "testo": "€ 20.356.10 per il Lotto 2."
      }
     ]
    }

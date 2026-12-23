@@ -17,6 +17,21 @@
    "testo": "Totali dei computi: 03. Computo Metrico Estimativo.pdf 192.553,65 €; 10. Computo Metrico Estimativo Sicurezza L02.pdf 6.111,99 €; 03. Computo Metrico Estimativo.pdf 192.553,65 €; 10. Computo Metrico Estimativo Sicurezza L03.pdf 6.111,99 €; 03. Computo Metrico Estimativo.pdf 192.553,65 €; 10. Computo Metrico Estimativo Sicurezza L01.pdf 6.111,99 €; 03. Computo Metrico Estimativo.pdf 192.553,65 €; 10. Computo Metrico Estimativo Sicurezza L05.pdf 6.111,99 €; 03. Computo Metrico Estimativo.pdf 192.553,65 €; 10. Computo Metrico Estimativo Sicurezza L04.pdf 6.111,99 €"
   },
   {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo lavori complessivo: 70.155.871,01 o 70.155.871,02: 20.057.856,77 € = 15.856.011,66 € + 4.201.845,11 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Costo manodopera Lotto 5: 7.045.491,52 € = 197.831,41 € + 6.847.660,11 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Margine netto manodopera Lotto 4: 4.000.332,05 € = 3.162.317,37 € + 838.014,68 €: basi diverse, non è una discordanza."
+  },
+  {
    "tipo": "scadenza",
    "esito": "ok",
    "testo": "Scadenza 18/02/2027 uguale a quella scritta oggi sulla pagina della gara."
@@ -40,70 +55,353 @@
   "dati_chiave": {
    "importo_totale": {
     "esito": "confermato",
-    "nota": "Lotto 5: tetto massimo € 7.045.491,52 = € 6.847.660,11 + € 197.831,41 (somma corretta). Il contesto è confermato dal disciplinare. Il totale di gara € 72.217.631,96 è confermato dal portale. Attenzione: nel contesto compare anche € 525.384,56 come sicurezza, ma si riferisce ad altro (probabilmente il totale dei lotti precedenti nell'elenco), non al Lotto 5."
+    "nota": "Lotto 5 € 7.045.491,52 = 6.847.660,11 + 197.831,41 (somma corretta). Totale 5 lotti € 72.217.631,96 = 70.155.871,01 + 2.061.760,95 (coerente con il quadro economico, salvo 1 centesimo di arrotondamento)."
    },
    "lavori_a_ribasso": {
     "esito": "confermato",
-    "nota": "Confermato: l'importo complessivo del lotto non è oggetto di ribasso. Lo sconto unico si applica ai prezzi unitari di progetto."
+    "nota": "Il contesto conferma che l'importo non è superabile, che non sono ammesse offerte in aumento e che l'importo offerto è calcolato dalla PAD sullo sconto unico."
    },
    "manodopera": {
     "esito": "confermato",
-    "nota": "Lotto 5: € 1.905.712,73 = € 1.506.492,23 + € 399.220,50 (somma corretta). Confermato dal contesto. Lo scostamento va giustificato con una più efficiente organizzazione aziendale."
+    "nota": "1.506.492,23 + 399.220,50 = 1.905.712,73, coerente. Il quadro MDO regionale riporta 1.905.712,94 (differenza di 0,21 €, irrilevante)."
    },
    "oneri_sicurezza": {
     "esito": "confermato",
-    "nota": "Costi sicurezza Lotto 5 € 197.831,41 non soggetti a ribasso, e costi dei contratti attuativi senza ribasso: confermati dai contesti."
+    "nota": "€ 197.831,41 confermato dal disciplinare e dal quadro economico. Il divieto di costi aziendali pari a zero è confermato dal contesto."
    },
    "corpo_misura": {
     "esito": "confermato",
-    "nota": "Ogni contratto attuativo indica la natura a corpo e/o a misura; quantità e importi stimati non vincolanti per la Committente: confermato."
+    "nota": "Confermato: la natura a corpo/misura è definita nei singoli contratti attuativi. Prezzi di riferimento: PFTE e prezzario Lazio 2023."
    },
    "durata": {
     "esito": "confermato",
-    "nota": "48 mesi dalla stipula, estendibili fino a 12 mesi se l'importo non è esaurito: confermato dai contesti."
+    "nota": "48 mesi dalla stipula, con estensione fino a 12 mesi ex art. 120 c.1 lett. a). Confermato. I lavori dei contratti attuativi possono proseguire oltre la scadenza dell'AQ."
    },
    "soa_categorie_classifiche": {
     "esito": "confermato",
-    "nota": "OG1 € 2.495.821,94 Cl. IV, OS28 € 2.070.820,99 Cl. IV e OS03 € 78.078,58 Cl. I confermati dai contesti. OS30 € 2.400.770,01 non compare nei contesti forniti. Somma: 2.495.821,94 + 2.400.770,01 + 2.070.820,99 + 78.078,58 = 7.045.491,52, quindi coerente con il tetto di lotto (comprensivo di sicurezza)."
+    "nota": "OG1 cl. IV € 2.495.821,94 confermata dal disciplinare e dal quadro economico. La nota sugli altri importi si basa sul disciplinare e sul quadro economico, coerenti tra loro."
    },
    "criterio": {
     "esito": "confermato",
-    "nota": "OEPV con miglior rapporto qualità/prezzo, inversione procedimentale e ordine di aggiudicazione dei lotti confermati dai contesti. Nel testo l'ordine decrescente indicato è lotto 4, 3, 1, 2, 5."
+    "nota": "OEPV qualità/prezzo e inversione procedimentale confermati. Punteggio economico 40 vs 30: vedere contraddizioni."
    },
    "sopralluogo": {
     "esito": "confermato",
-    "nota": "Lotto 5: dal 25/01/2027 al 29/01/2027, ore 10:00-16:00, obbligatorio a pena di inammissibilità: confermato. Le modalità di richiesta (3 giorni lavorativi, PEC) non compaiono nei contesti ma rinviano al paragrafo 18."
+    "nota": "Lotto 5 dal 25/01/2027 al 29/01/2027, ore 10-16, obbligatorio a pena di inammissibilità. Le modalità di prenotazione (par. 18) non sono presenti nei contesti: verificare nel documento. Le altre affermazioni della nota (3 giorni lavorativi, riprese vietate, non regolarizzabile) non sono verificabili nei contesti forniti."
    },
    "scadenza_offerte": {
     "esito": "confermato",
-    "nota": "18/02/2027 ore 16:00 confermata sia dal disciplinare sia dal portale. Prima seduta pubblica 22/02/2027 ore 10:00. Date future rispetto a oggi (23/12/2026)."
+    "nota": "18/02/2027 ore 16:00 confermata da disciplinare, bando e portale. Apertura 22/02/2027 ore 10:00."
    },
    "scadenza_quesiti": {
     "esito": "confermato",
-    "nota": "Termine chiarimenti 10/02/2027 ore 24:00, risposte almeno 6 giorni prima della scadenza offerte: confermato. Nota: il portale indica solo la data 10/02/2027."
+    "nota": "10/02/2027 ore 24:00 confermata dal disciplinare e dal portale. Il dettaglio sulle risposte a 6 giorni dalla scadenza non è verificabile nei contesti."
    },
    "garanzie_polizze": {
     "esito": "confermato",
-    "nota": "Garanzia provvisoria Lotto 5 € 140.909,83 = 2% di € 7.045.491,52 (corretto). Garanzia definitiva 2% del valore dell'AQ confermata. Le percentuali di riduzione e la validità di 180 giorni non compaiono nei contesti."
+    "nota": "Garanzia provvisoria Lotto 5 € 140.909,83 = 2% di 7.045.491,52 (corretto). Garanzia definitiva 2% e cauzione per ciascun contratto attuativo confermate. Gli altri dettagli (180 giorni di validità, CAR/RCT) sono confermati solo in parte: i 180 giorni risultano dal bando."
    },
    "committente": {
-    "esito": "dubbio",
-    "nota": "Rai-Radiotelevisione Italiana S.p.A. confermata come stazione appaltante. Il RUP risulta Fabio Zen dal portale; le sedi legali e il RUP del disciplinare non sono verificabili nei contesti forniti."
+    "esito": "confermato",
+    "nota": "RAI S.p.A. confermata. Sede legale discordante tra i documenti (vedere contraddizioni)."
    },
    "foro_controversie": {
     "esito": "dubbio",
-    "nota": "Il TAR Roma per le controversie di gara è confermato. La citazione sul Foro di Roma delle CGC non è stata ritrovata negli originali, quindi non verificabile."
+    "nota": "Il disciplinare indica il TAR di Roma per le controversie sulla procedura di gara. La citazione dello Schema AQ non è stata ritrovata e la parte su CGC (foro esclusivo) non è supportata dai contesti. Il dato sul foro contrattuale non è verificato."
    },
    "subappalto": {
-    "esito": "confermato",
-    "nota": "OG1 prevalente non subappaltabile; categorie scorporabili interamente subappaltabili (art. 119 c. 2) e non ulteriormente subappaltabili (c. 17): confermato dai contesti. Quota PMI e responsabilità solidale non verificabili nei contesti."
+    "esito": "dubbio",
+    "nota": "OG1 non subappaltabile (prevalente esecuzione) confermato per il Lotto 1 e Lotto 5. Gli altri elementi (OS30 non ulteriormente subappaltabile, quota 20% PMI, responsabilità solidale) non sono verificabili nei contesti. Lo schema AQ contiene due alternative opposte."
    }
   },
-  "contraddizioni": [],
-  "da_chiarire": [],
+  "contraddizioni": [
+   {
+    "titolo": "Meccanismo di ribasso sul lotto",
+    "esito": "falsa",
+    "motivo": "Non è lo stesso dato: il tetto/plafond del lotto non è ribassabile, mentre lo sconto unico si applica ai prezzi unitari. Il disciplinare lo spiega espressamente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo del Lotto 5 scritto in modo diverso",
+    "esito": "vera_minore",
+    "motivo": "\"Via Salaria 11-1043\" contro \"Via Salaria 1041-43\": probabile refuso, stesso sito (Centro Servizi Salario 1).",
+    "perche_conta": "Non incide sull'offerta, ma conviene verificare l'indirizzo corretto per il sopralluogo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'indirizzo del Lotto 5 è Via Salaria 1041-43?"
+   },
+   {
+    "titolo": "Punteggio massimo dell'offerta economica",
+    "esito": "vera_rilevante",
+    "motivo": "Tabella e nota indicano 40/100, mentre la formula PEi = C.ei x 30 usa 30 come massimo. Valori incompatibili nello stesso disciplinare.",
+    "perche_conta": "Il peso del prezzo cambia la strategia di sconto e il punteggio complessivo (60+40 = 100 contro 60+30 = 90).",
+    "domanda_alla_stazione_appaltante": "Qual è il punteggio massimo dell'offerta economica: 40 o 30? La formula va corretta?"
+   },
+   {
+    "titolo": "Importo lavori complessivo: 70.155.871,01 o 70.155.871,02",
+    "esito": "vera_minore",
+    "motivo": "Differenza di un centesimo, dovuta ad arrotondamento (il totale 72.217.631,96 è coerente).",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "20.057.856,77 € = 15.856.011,66 € + 4.201.845,11 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Costo manodopera Lotto 5",
+    "esito": "vera_minore",
+    "motivo": "1.905.712,73 contro 1.905.712,94: differenza di 0,21 €. Il disciplinare e il quadro per lotto concordano su 1.905.712,73.",
+    "perche_conta": "Importo trascurabile; vale il dato del disciplinare.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "7.045.491,52 € = 197.831,41 € + 6.847.660,11 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Importi delle categorie SOA del Lotto 5",
+    "esito": "vera_rilevante",
+    "motivo": "Lo Schema AQ riporta OG1 € 6.790.904,33 contro € 2.495.821,94 del disciplinare e del quadro economico. Gli importi dello schema non sono coerenti con il Lotto 5 (sembrano riferiti ad altri lotti, p.es. il Lotto 4 ha OG1 diverso).",
+    "perche_conta": "Le classifiche SOA richieste dipendono dagli importi: errori possono far sbagliare la qualificazione.",
+    "domanda_alla_stazione_appaltante": "Confermate che per il Lotto 5 valgono gli importi del disciplinare (OG1 € 2.495.821,94, cl. IV) e che lo schema AQ è da correggere?"
+   },
+   {
+    "titolo": "Subappalto: concesso o vietato nello schema",
+    "esito": "falsa",
+    "motivo": "Sono due clausole alternative dello schema tipo (da mantenere una sola in base alla scelta del concorrente in offerta), non una contraddizione. Resta da applicare quella corretta.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sede legale della Committente",
+    "esito": "vera_minore",
+    "motivo": "Viale Mazzini 14 contro via Alessandro Severo 246 (sede legale ed amministrativa). Stessa P.IVA; non cambia nulla per l'offerta.",
+    "perche_conta": "Utile solo per le notifiche e i documenti formali.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine di pagamento",
+    "esito": "falsa",
+    "motivo": "Le CGC stabiliscono 60 gg fine mese \"salvo quanto diversamente previsto nel contratto\"; lo Schema AQ deroga con 30 gg. Non è contraddizione ma deroga espressa; prevale lo schema.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Penali per ritardo",
+    "esito": "falsa",
+    "motivo": "Lo Schema AQ dichiara di integrare e derogare parzialmente l'art. 15 lett. b) delle CGC. Sono regimi che si sovrappongono per deroga, non dati discordanti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente / arbitrato",
+    "esito": "falsa",
+    "motivo": "Il disciplinare riguarda le controversie sulla procedura di gara (TAR); l'altra citazione non è stata ritrovata e quindi non è verificabile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'Accordo Quadro (PSC Lotto 2)",
+    "esito": "vera_minore",
+    "motivo": "Il PSC indica 48 mesi ma usa due anni (440 gg) nel calcolo dei lavoratori contemporanei: stima interna al PSC.",
+    "perche_conta": "Non cambia la durata contrattuale (48 mesi) né l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del decreto CAM",
+    "esito": "vera_minore",
+    "motivo": "24 novembre 2025 contro 25.11.2025: probabile refuso nella guida all'offerta tecnica.",
+    "perche_conta": "Per l'offerta tecnica conviene riferirsi al decreto corretto.",
+    "domanda_alla_stazione_appaltante": "Qual è la data corretta del DM CAM da considerare per la scheda 7 (24 o 25 novembre 2025)?"
+   },
+   {
+    "titolo": "Riferimento normativo per l'adeguamento prezzi",
+    "esito": "vera_rilevante",
+    "motivo": "Le CGC citano gli artt. 115 e 133 del D.Lgs. 163/2006 (abrogato), mentre la gara è sotto il D.Lgs. 36/2023. La revisione prezzi è disciplinata dal Codice vigente (art. 60).",
+    "perche_conta": "Incide sul rischio di aumento dei costi dei materiali nei 48 mesi.",
+    "domanda_alla_stazione_appaltante": "Per la revisione prezzi si applica l'art. 60 del D.Lgs. 36/2023 anziché l'art. 115 del D.Lgs. 163/2006?"
+   },
+   {
+    "titolo": "Carattere obbligatorio dei criteri CAM",
+    "esito": "falsa",
+    "motivo": "Il capitolo riguarda i criteri A; la relazione precisa che A e B non sono obbligatori quando l'intervento non investe l'intero edificio. Si tratta di una precisazione, non di una contraddizione sul dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rinnovi massimi LOT-0001",
+    "esito": "falsa",
+    "motivo": "La citazione \"Rinnovi massimi\" non è stata ritrovata negli originali; il contesto non conferma.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di WC nel bagno (Lotto 2)",
+    "esito": "vera_minore",
+    "motivo": "4 WC e antibagno contro 4 WC singoli più 1 per disabili. Riguarda il Lotto 2, non il Lotto 5.",
+    "perche_conta": "Irrilevante per il Lotto 5.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data di emissione delle relazioni tecniche",
+    "esito": "vera_minore",
+    "motivo": "La relazione del Lotto 3 reca 30 gennaio 2025, quella del Lotto 1 2026. Probabile refuso, riguarda altri lotti.",
+    "perche_conta": "Nessun effetto sull'offerta del Lotto 5 (PFTE validato il 17/02/2026).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Composizione dei lotti (Lotto 1 vs Lotto 2)",
+    "esito": "falsa",
+    "motivo": "I contesti non mostrano una contraddizione: il CSA indica correttamente Lotto 1 e Lotto 2 come lotti distinti e l'elenco prezzi è del Lotto 2.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Margine netto manodopera Lotto 4",
+    "esito": "vera_minore",
+    "motivo": "Differenza di 0,36 €, arrotondamento. Riguarda il Lotto 4.",
+    "perche_conta": "Irrilevante.",
+    "domanda_alla_stazione_appaltante": "",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "4.000.332,05 € = 3.162.317,37 € + 838.014,68 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Marca dell'impianto EVAC (Lotto 2)",
+    "esito": "falsa",
+    "motivo": "Fornitura (Bosch) e assistenza al tecnico Siemens che verifica e programma sono voci diverse; non è lo stesso dato. Riguarda il Lotto 2.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Luogo di stoccaggio dei materiali (PSC Lotto 2 scheda G2 vs G6)",
+    "esito": "vera_minore",
+    "motivo": "Dettaglio di PSC del Lotto 2: stoccaggio nel locale cantiere e deposito nelle aree di lavoro, sostanzialmente compatibili.",
+    "perche_conta": "Nessun effetto sull'offerta del Lotto 5.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di addetti all'emergenza per l'impresa",
+    "esito": "vera_minore",
+    "motivo": "Testo del PSC Lotto 2 con casella \"n. 2 persone\" accanto a \"una persona\": forse un modulo non compilato.",
+    "perche_conta": "Dettaglio di PSC non rilevante per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di tipologie dell'accordo quadro (Lotto 2 PSC)",
+    "esito": "vera_minore",
+    "motivo": "\"Cinque tipologie\" contro elenco di sei: dettaglio di PSC del Lotto 2.",
+    "perche_conta": "Irrilevante per il Lotto 5.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione del Lotto 3",
+    "esito": "vera_minore",
+    "motivo": "Differenza solo di denominazione (G1-E-F-H-varie contro G1-E-F-H1-H2-aree esterne).",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data dell'elaborato Regia Lotto 1",
+    "esito": "falsa",
+    "motivo": "Sono documenti diversi (prima emissione di un elaborato grafico e data di un PSC): non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale del quadro economico Lotto 4",
+    "esito": "falsa",
+    "motivo": "I totali citati sono di tabelle diverse e il testo estratto è frammentario: non conferma che il totale del Lotto 4 sia sbagliato. Riguarda il Lotto 4.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di insediamenti Lotto 4",
+    "esito": "falsa",
+    "motivo": "Il numero di insediamenti (3 sedi) e gli ambienti tipologici (regia, teatro...) sono cose diverse. Il quadro dei \"PENSILINA FTV\" citato è un tipologico, non una sede.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale categorie PSC Lotto 2 non coerente con le voci",
+    "esito": "falsa",
+    "motivo": "Dal frammento estratto non è verificabile: il testo è parziale e le tipologie non sommano necessariamente al totale dell'accordo. Riguarda il Lotto 2.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Ribasso offerto non ancora compilato nello schema AQ",
+    "esito": "scartare",
+    "motivo": "Placeholder normale dello schema, da compilare dopo l'aggiudicazione; citazione non ritrovata."
+   },
+   {
+    "titolo": "Costo manodopera non compilato nello schema",
+    "esito": "scartare",
+    "motivo": "Placeholder normale, compilato dal concorrente in offerta."
+   },
+   {
+    "titolo": "CCNL e codici CNEL non compilati nello schema",
+    "esito": "scartare",
+    "motivo": "Placeholder normale; il disciplinare indica F012 e C011."
+   },
+   {
+    "titolo": "Percentuale quota PMI non compilata",
+    "esito": "scartare",
+    "motivo": "Placeholder dello schema, da compilare in contratto in base alla dichiarazione di gara."
+   },
+   {
+    "titolo": "Garanzia definitiva: importo non compilato",
+    "esito": "scartare",
+    "motivo": "Importo da compilare alla stipula; il 2% è indicato."
+   },
+   {
+    "titolo": "Lotto 5 nello schema: sigle non compilate e importi di altri lotti",
+    "esito": "tenere",
+    "motivo": "Lo schema non è adattato al Lotto 5 (importi di altri lotti): utile chiedere uno schema corretto, in collegamento con gli importi SOA discordanti."
+   },
+   {
+    "titolo": "Totale accordo quadro non chiarito nel quadro economico",
+    "esito": "scartare",
+    "motivo": "Il primo importo (4.637.639,58) sembra la somma dei costi/oneri di una colonna del quadro; irrilevante per l'offerta."
+   },
+   {
+    "titolo": "Elenco delle cause di esclusione mancante",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra che l'elenco c'è (\"L'offerta è esclusa in caso di:\" seguito da voci); è solo troncato nell'estratto."
+   },
+   {
+    "titolo": "Modalità di prenotazione del sopralluogo non presente",
+    "esito": "tenere",
+    "motivo": "Il sopralluogo è obbligatorio a pena di inammissibilità: le modalità di prenotazione vanno verificate nel par. 18 del disciplinare completo."
+   },
+   {
+    "titolo": "Qualificazione OS03 Lotto 5",
+    "esito": "scartare",
+    "motivo": "Non è una discordanza: il disciplinare ammette la qualificazione semplificata come alternativa alla SOA (art. 28 All. II.2)."
+   },
+   {
+    "titolo": "Premio di accelerazione: riferimento all'art. 2",
+    "esito": "scartare",
+    "motivo": "Il contesto originale cita l'art. 126 c.2 del Codice, non l'art. 2: il refuso è della citazione estratta."
+   },
+   {
+    "titolo": "Responsabile del procedimento: nomi diversi",
+    "esito": "scartare",
+    "motivo": "Ruoli diversi: Responsabile del Progetto per l'affidamento (Zen) e R.E.C. per l'esecuzione (Pulciani)."
+   },
+   {
+    "titolo": "Data di pubblicazione sul portale non coerente con la tempistica",
+    "esito": "scartare",
+    "motivo": "La pubblicazione (17/12/2026) è successiva alla validazione PFTE (17/02/2026) e coerente con l'inizio della procedura; non è un'incongruenza."
+   },
+   {
+    "titolo": "Documentazione del Lotto 5 non leggibile in questa parte",
+    "esito": "tenere",
+    "motivo": "Elenco prezzi, computo e quadro economico del Lotto 5 non sono disponibili per l'analisi: vanno controllati sui file originali prima di offrire."
+   }
+  ],
   "segnalazioni": [
-   "Il contesto dell'importo cita € 525.384,56 come sicurezza prima del Lotto 5: va letto come dato di un altro lotto e non confuso con quello del Lotto 5 (€ 197.831,41).",
-   "La citazione sul foro nelle CGC (Foro di Roma in via esclusiva, collegio arbitrale a Parigi per imprese estere) non è stata ritrovata negli originali: non riportarla nella scheda come confermata."
+   "Il disciplinare indica 9 mesi di durata del procedimento dalla pubblicazione del bando: coerente con le date, nessun problema.",
+   "Il sopralluogo del Lotto 5 (25-29/01/2027) è ancora futuro rispetto al 23/12/2026, ma la richiesta è con anticipo: attivarsi presto.",
+   "La nota sull'importo ribassabile nel campo \"lavori_a_ribasso\" è corretta ma va letta come: l'importo di lotto non è ribassabile e il ribasso si applica ai prezzi unitari.",
+   "Il disciplinare cita \"€ 1.905.712, 73\" con uno spazio nel contesto originale: refuso tipografico, l'importo è 1.905.712,73."
   ]
  }
 }

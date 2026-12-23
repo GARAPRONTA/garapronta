@@ -1,197 +1,416 @@
 ```json
 {
   "importo_totale": {
-    "valore": "€ 1.819.229,02 (importo complessivo a base di gara, IVA esclusa), di cui € 1.758.547,55 soggetti a ribasso e € 60.681,47 di costi della sicurezza non soggetti a ribasso.",
+    "valore": "1.819.229,02 € importo complessivo a base di gara (1.758.547,55 € soggetti a ribasso + 60.681,47 € sicurezza). Confermato dalla pagina gara sul portale.",
     "citazioni": [
       {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Importo complessivo a base di gara 1.819.229,02"},
-      {"doc": "22- CSA.pdf", "testo": "Totale dei Lavori 1.819.229,02"}
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Valore complessivo € 1.819.229,02"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "€ 1.758.547,55, comprensivo dei costi della manodopera; il ribasso percentuale unico si applica a questo importo, al netto dei costi della sicurezza.",
+    "valore": "1.758.547,55 € comprensivi dei costi della manodopera, su cui si applica il ribasso percentuale unico (massimo tre cifre decimali), al netto della sicurezza.",
     "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "il ribasso percentuale offerto è applicato all’importo di € 1.758.547,55, comprensivo dei costi della manodopera"},
-      {"doc": "22- CSA.pdf", "testo": "Importo complessivo dei lavori e della manodopera soggetti a ribasso: € 1.758.547,55."}
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "il ribasso percentuale unico sull’importo soggetto a ribasso di € 1.758.547,55, comprensivo dei costi della manodopera,"},
+      {"doc": "modulistica.zip/MODULISTICA/Allegato_I_Offerta_economica.docx", "testo": "OFFRE sull’importo dei lavori soggetto a ribasso di € 1.758.547,55, comprensivo dei costi della manodopera, al netto dei costi della sicurezza di € 60.681,47"}
     ]
   },
   "manodopera": {
-    "valore": "€ 380.822,73 stimati dalla stazione appaltante ai sensi dell’art. 41, comma 14, compresi nell’importo soggetto a ribasso. L’offerta deve indicare i propri costi della manodopera, a pena di esclusione.",
+    "valore": "380.822,73 € stimati dalla stazione appaltante, compresi nell’importo soggetto a ribasso. L’offerta deve indicare i propri costi della manodopera (art. 108, c. 9). Riduzione solo per efficienza o condizioni più favorevoli. Vedi contraddizione sull’importo 380.838,33.",
     "citazioni": [
       {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’importo a base di gara comprende i costi della manodopera, stimati dalla stazione appaltante ai sensi dell’art. 41, comma 14, del Codice in € 380.822,73."},
-      {"doc": "22- CSA.pdf", "testo": "indica nell’offerta, a pena di esclusione, i costi della manodopera e gli oneri aziendali"}
+      {"doc": "modulistica.zip/MODULISTICA/Allegato_I_Offerta_economica.docx", "testo": "I costi della manodopera stimati dalla stazione appaltante sono pari a € 380.822,73 e sono compresi nell’importo soggetto a ribasso."}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "€ 60.681,47 non soggetti a ribasso. Il concorrente deve dichiarare i propri oneri aziendali della sicurezza (OAP circa 0,474%); congruità valutata secondo documento ITACA 19.02.2015.",
+    "valore": "60.681,47 € non soggetti a ribasso d’asta e non compresi nei prezzi unitari (voce 235 costi speciali sicurezza). Non ribassabili né giustificabili rispetto agli oneri di sicurezza di legge.",
     "citazioni": [
       {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Costi della sicurezza non soggetti a ribasso 60.681,47"},
-      {"doc": "22- CSA.pdf", "testo": "Costi della sicurezza non soggetti: € 60.681,47"}
+      {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "NON sono compresi nei prezzi unitari delle lavorazioni e NON sono soggetti a Ribasso d’Asta."}
     ]
   },
   "corpo_misura": {
-    "valore": "Appalto a misura (non a corpo), secondo elenco prezzi. Alcune voci sono a corpo, ad esempio l’impianto di recupero acque meteoriche (€ 13.514,00).",
+    "valore": "A misura (contratto stipulato a misura ai sensi del Codice). Unica voce a corpo rilevante: impianto elettrico di cantiere (sicurezza).",
     "citazioni": [
       {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il contratto è stipulato “a misura” ai sensi del Codice."},
-      {"doc": "22- CSA.pdf", "testo": "Il presente appalto è dato a misura."}
+      {"doc": "bando.di.gara.signed.pdf", "testo": "Il contratto è stipulato a misura."}
     ]
   },
   "durata": {
-    "valore": "30 mesi naturali e consecutivi decorrenti dal verbale di consegna. Consegna entro 45 giorni dalla registrazione in Corte dei conti del decreto di approvazione del contratto.",
+    "valore": "30 mesi naturali e consecutivi decorrenti dalla data del verbale di consegna dei lavori.",
     "citazioni": [
       {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La durata dell’esecuzione dei lavori è fissata in 30 mesi naturali e consecutivi decorrenti dalla data del verbale di consegna"},
-      {"doc": "22- CSA.pdf", "testo": "Il termine di ultimazione dei lavori è stabilito MESI 30 (trenta) decorrenti dalla data del verbale di consegna."}
-    ]
-  },
-  "soa_categorie_classifiche": {
-    "valore": "OG1 prevalente € 1.454.221,83 classifica III-bis; OG3 scorporabile € 214.043,70 classifica I; OS30 scorporabile € 150.963,49 classifica I. Se mancano OG3 e/o OS30: OG1 III-bis con incremento di un quinto, oppure IV.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "OG1 classifica III-bis (categoria prevalente);"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "OG3 classifica I (scorporabile);"}
-    ]
-  },
-  "subappalto": {
-    "valore": "Ammesso solo se dichiarato in offerta, altrimenti vietato. Quota minima 20% a PMI. Divieto di subappalto a cascata per OS30/impianti (€ 546.393,59) e OG3 (€ 214.043,70). Lavorazioni OG1 riservate (€ 597.295,49) non subappaltabili.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il concorrente indica all’atto dell’offerta le lavorazioni che intende subappaltare; in mancanza di indicazione il subappalto è vietato."},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "per complessivi € 546.393,59, in ragione della natura delle lavorazioni"}
-    ]
-  },
-  "criterio": {
-    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108, comma 1), procedura aperta (art. 71). Punteggio tecnico 80, economico 20.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "con applicazione del criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo ai sensi dell’art. 108, comma 1."},
-      {"doc": "bando.di.gara.signed.pdf", "testo": "offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo ai sensi dell’art. 108, comma 1, del D.Lgs. n. 36/2023:"}
-    ]
-  },
-  "punteggi_formula_prezzo": {
-    "valore": "PT max 80, PE max 20. Coefficiente C(i)=[R(i)/Rmax]^α con α=0,5; PE(i)=20×C(i). Soglia di sbarramento: almeno 45 punti su 80 in tecnica per accedere all’apertura economica. Premio di accelerazione non previsto.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "C(i) = [R(i) / Rmax]α"},
-      {"doc": "bando.di.gara.signed.pdf", "testo": "la soglia minima di punteggio tecnico per l’ammissione alla fase di apertura dell’offerta economica, pari a 45 punti su 80"}
-    ]
-  },
-  "esclusione_anomale": {
-    "valore": "Verifica di anomalia se prezzo ≥16/20 e altri elementi ≥64/80. Esclusi ribassi pari a zero, offerte in aumento, condizionate, con riserve o plurime. In caso di discordanza prevale il ribasso in lettere.",
-    "citazioni": [
-      {"doc": "bando.di.gara.signed.pdf", "testo": "sono sottoposte a verifica di anomalia le offerte che conseguono sia almeno 16 punti su 20 per il prezzo sia almeno 64 punti su 80 per gli altri elementi."},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "In caso di discordanza tra il ribasso in cifre e in lettere prevale quello in lettere."}
-    ]
-  },
-  "sopralluogo": {
-    "valore": "Obbligatorio, eseguito autonomamente dall’operatore con dichiarazione Allegato D (può farlo un componente per il raggruppamento). La S.A. non rilascia attestazione di avvenuto sopralluogo.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il sopralluogo è obbligatorio in ragione della natura dell’intervento di recupero di un edificio esistente"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’area oggetto di intervento è accessibile e pertanto il sopralluogo sarà eseguito autonomamente dall’operatore economico."}
-    ]
-  },
-  "scadenza_offerte": {
-    "valore": "Presentazione entro 01.02.2027 ore 14:00 tramite piattaforma ASMECOMM; fa fede l’orario registrato dalla PAD. Prima seduta pubblica 10.02.2027 ore 15:00.",
-    "citazioni": [
-      {"doc": "bando.di.gara.signed.pdf", "testo": "Termine di ricezione delle offerte: ore 14:00 del giorno 01.02.2027;"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Prima seduta pubblica. 10.02.2027 15:00"}
-    ]
-  },
-  "scadenza_quesiti": {
-    "valore": "Richieste di chiarimento entro 18.01.2027 ore 14:00, solo tramite PAD. Risposte fornite almeno sei giorni prima della scadenza delle offerte.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Termine ultimo per la richiesta di chiarimenti 18.01.2027 14:00"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Le risposte alle richieste presentate in tempo utile sono fornite almeno sei giorni prima della scadenza del termine di presentazione delle offerte"}
-    ]
-  },
-  "garanzie_polizze": {
-    "valore": "Provvisoria 1% pari a € 18.192,29, senza riduzioni, valida 180 giorni, intestata a tutti gli operatori del RTI/consorzio costituendo. Definitiva 5% senza riduzioni. Polizza art. 117 c.10; CSA: CAR con somma assicurata contratto + € 500.000,00; RC verso terzi 5.000.000 euro.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "pari all’1% dell’importo a base di gara, ossia € 18.192,29, costituita in data certa anteriore al termine di presentazione delle offerte"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "la garanzia definitiva pari al 5% dell’importo contrattuale ai sensi dell’art. 53, comma 4, del Codice, senza applicazione delle riduzioni e degli aumenti"}
-    ]
-  },
-  "pagamenti_anticipazione_sal": {
-    "valore": "Anticipazione 20% (art. 125) previa garanzia e avvio prestazioni, erogata entro 15 giorni. Acconti ogni € 250.000,00 di lavori eseguiti (netto ritenute); ritenuta 0,50%; pagamenti a 30 giorni; saldo a 30 giorni dal collaudo. Revisione prezzi oltre il 3%, riconosciuta al 90%.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "è corrisposta all’appaltatore un’anticipazione pari al 20% dell’importo contrattuale previa costituzione della relativa garanzia e previo effettivo avvio delle prestazioni."},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Le rate di acconto sono dovute ogni volta che l'importo dei lavori eseguiti (al netto delle ritenute di legge) raggiunge un importo non inferiore a € 250.000,00;"}
-    ]
-  },
-  "anac_bollo": {
-    "valore": "Contributo ANAC € 165,00 (Delibera n. 524 del 22.12.2025) via pagoPA, ricevuta obbligatoria a pena di esclusione. Imposta di bollo € 16,00 (F24, @e.bollo o marca) sulla domanda. In sede di stipula imposta di € 250 a carico dell’appaltatore.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "pari a € 165,00 secondo le modalità indicate sul portale dei pagamenti di ANAC (sistema pagoPA)."},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Ricevuta di avvenuto pagamento contributo ANAC"}
-    ]
-  },
-  "penali": {
-    "valore": "Penale giornaliera 1‰ dell’importo netto contrattuale per ritardo nell’ultimazione, tetto complessivo 10%. Risoluzione se persiste l’inadempimento dopo 10 giorni. Penale doppia del valore per miglioria non eseguita o difforme.",
-    "citazioni": [
-      {"doc": "22- CSA.pdf", "testo": "In caso di mancato rispetto del termine stabilito per l'ultimazione dei lavori, viene applicata una penale giornaliera dell’1‰ dell'importo netto contrattuale."},
-      {"doc": "22- CSA.pdf", "testo": "non possono comunque superare, complessivamente, il 10% di detto ammontare netto contrattuale."}
-    ]
-  },
-  "condizioni_partecipazione": {
-    "valore": "Iscrizione CCIAA/Albo artigiani; SOA OG1 III-bis, OG3 I, OS30 I (oppure subappalto dichiarato); abilitazione DM 37/2008 per impianti; patente a crediti (min. 15); 30% occupazione giovanile e femminile a pena di esclusione; CCNL edilizia F012.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "È richiesta l’attestazione SOA in corso di validità per le seguenti categorie e classifiche:"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "per operare nel cantiere è obbligatorio il possesso della patente a crediti di cui all’art. 27 del D.lgs."}
-    ]
-  },
-  "come_candidarsi_e_imprese_invitate": {
-    "valore": "Solo tramite piattaforma ASMECOMM (PAD) con firma digitale. Busta A: domanda, DGUE, allegati B-F, garanzia provvisoria, avvalimento. Busta B: offerta tecnica. Busta C: offerta economica. Verifica requisiti tramite FVOE.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’offerta e la documentazione sono presentate esclusivamente tramite la PAD; non sono valide le offerte presentate con modalità diverse."},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’operatore economico compila e carica nella Busta A, secondo le istruzioni della PAD, la seguente documentazione:"}
-    ]
-  },
-  "descrizione_lavori": {
-    "valore": "Recupero dell’edificio ex Campo Boario (sola struttura in c.a. esistente): completamento involucro e copertura, impianti, finiture piano terra e primo piano, destinazione Senior/Social Housing, terminal bus, sistemazione aree esterne. 1° lotto funzionale.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’appalto ha per oggetto l’esecuzione dei lavori di recupero dell’edificio esistente nell’area ex Campo Boario, di cui è presente la sola struttura in cemento armato"},
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "gestione dell’edificio destinato prevalentemente a Senior Housing"}
-    ]
-  },
-  "quantita_principali": {
-    "valore": "OG1 € 1.454.221,83; OG3 € 214.043,70; OS30 € 150.963,49; CPV principale 45400000-1. 34 parcheggi (1 per disabili). Fotovoltaico: 152 moduli da 400 Wp (60,8 kWp), dato da verificare. Unità abitative: dato discordante.",
-    "citazioni": [
-      {"doc": "bando.di.gara.signed.pdf", "testo": "Il progetto prevede la realizzazione di N. 34 parcheggi di cui n. 1 per disabili"},
-      {"doc": "22- CSA.pdf", "testo": "Il generatore fotovoltaico progettato sarà composto da n. 19 sub-campi da 8 moduli ciascuno per un totale di n. 152 moduli da 60800 Wp monocristallino."}
-    ]
-  },
-  "committente": {
-    "valore": "Comune di Casoli (CH), III Settore – Gestione del Territorio, Via Frentana n. 30. RUP Ivan Colocrese. Garanzia provvisoria versabile presso la tesoreria comunale.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Stazione appaltante Comune di Casoli – III Settore – Gestione del Territorio"},
-      {"doc": "bando.di.gara.signed.pdf", "testo": "Comune di Casoli – III Settore – Gestione del Territorio, Via Frentana n. 30, 66043 Casoli (CH);"}
-    ]
-  },
-  "foro_controversie": {
-    "valore": "Gara: TAR Abruzzo, Sezione staccata di Pescara. Esecuzione: giudice ordinario del Foro di Lanciano, esclusa la competenza arbitrale.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "le controversie derivanti dall’esecuzione del contratto sono devolute al giudice ordinario del Foro di Lanciano con esclusione della competenza arbitrale."},
-      {"doc": "bando.di.gara.signed.pdf", "testo": "Tribunale Amministrativo Regionale per l’Abruzzo, Sezione staccata di Pescara."}
-    ]
-  },
-  "autorizzazioni_permessi": {
-    "valore": "Permesso di costruire richiesto il 28/01/2025. Non necessaria variante PRG (zona G1/F4 da verificare); area bianca PAI/PSDA. Collaudo strutturale depositato Prot. n. 4111 del 14/12/2007. Verifica preventiva interesse archeologico. VVF ove necessario. Impianti da dichiarare conformi (DM 37/2008).",
-    "citazioni": [
-      {"doc": "bando.di.gara.signed.pdf", "testo": "si deduce che l’intervento non necessita di variante al PRG in vigore"},
-      {"doc": "progetto.esecutivo.zip (4.6 Relazione energetica)", "testo": "Richiesta permesso di costruire del 28/01/2025"}
-    ]
-  },
-  "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Terminal bus, area camper e strada comunale di collegamento con la S.S. n. 84 da mantenere attivi per tutta la durata dei lavori. Interferenze: conduttura idrica (SASI) da spostare, linea elettrica interrata a 70-80 cm, armadio Enel, pubblica illuminazione, cabina gas, cavi aerei.",
-    "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "i quali dovranno restare attivi, senza limitazioni, per l’intera durata dei lavori"},
-      {"doc": "progetto.esecutivo.zip (3 Relazione tecnica)", "testo": "Presenza di una conduttura idrica lungo la strada di collegamento tra via Frentana e l’area del Campo Boario;"}
+      {"doc": "bando.di.gara.signed.pdf", "testo": "30 mesi naturali e consecutivi decorrenti dalla data del verbale di consegna dei lavori."}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
     "valore": "non indicato nei documenti",
     "citazioni": []
   },
-  "ALTRO_IMPORTANTE": {
-    "valore": "Finanziamento FSC 2021-2027 € 1.500.000,00 con cronoprogramma vincolante; progetto approvato con DGC n. 78 del 25.06.2026; esecuzione anticipata d’urgenza possibile; abilitazione impiantistica obbligatoria; RETTIFICATO 23/12/2026: nessun servizio di manutenzione post-opera previsto.",
+  "soa_categorie_classifiche": {
+    "valore": "OG1 prevalente classifica III-bis (1.454.221,83 €, 79,94%); OG3 scorporabile classifica I (214.043,70 €); OS30 scorporabile classifica I (150.963,49 €). Qualificazione SOA obbligatoria da 150.000 €. Per III-bis serve certificazione qualità (ISO 9000/9001, vedi contraddizioni). Incremento di un quinto per OG3/OS30 nei casi dell’Allegato II.12.",
     "citazioni": [
-      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’intervento è finanziato con fondi FSC 2021-2027 per € 1.500.000,00, giusto atto di concessione sottoscritto con la Regione Abruzzo"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Non è previsto l'affidamento di un servizio di manutenzione ordinaria o straordinaria dell'opera ultimata"}
+      {"doc": "bando.di.gara.signed.pdf", "testo": "attestazione SOA in corso di validità per la categoria prevalente OG1, classifica III-bis, e per le categorie scorporabili OG3, classifica I, e OS30, classifica I."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "• OG1 classifica III-bis (categoria prevalente);"}
     ]
-  }
+  },
+  "subappalto": {
+    "valore": "Ammesso nei limiti dell’art. 119; lavorazioni da indicare in offerta, altrimenti vietato. Vietato integrale e prevalente esecuzione delle categorie prevalenti. Quota minima 20% a PMI. Divieto di cascata per OS30, impianti OG1 e OG3. Riserva OG1 involucro e copertura: 597.295,49 € (628.017,77 con sicurezza).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni né la prevalente esecuzione delle lavorazioni relative al complesso delle categorie prevalenti."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "TOTALE LAVORAZIONI RISERVATE 597.295,49"}
+    ]
+  },
+  "criterio": {
+    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108, comma 1). Offerta tecnica 80 punti, offerta economica 20 punti.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’appalto è aggiudicato con il criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Offerta tecnica (PT) 80"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "PT max 80, PE max 20. Soglia di accesso all’offerta economica: 45/80 punti tecnici. Formula PE(i)=20×C(i), coefficiente concavo con α=0,5. Nessuna riparametrazione. Tecnica: A 32, B 12, C 14, D 5, E 5, F 8, G 4.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Il punteggio economico è pari a PE(i) = 20 × C(i)."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Sono ammessi alla valutazione dell’offerta economica i soli concorrenti che hanno conseguito un punteggio tecnico complessivo (PT) pari o superiore a 45 punti su 80;"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Esclusi: ribassi zero, offerte in aumento, condizionate, plurime o alternative; prezzo fuori busta. Anomalia se prezzo ≥16/20 e altri elementi ≥64/80. OTSA 4%. Giustificazioni richieste se scostamento oltre 2% dagli OAP. Nessuna giustificazione su minimi salariali o sicurezza di legge.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Non sono ammessi ribassi pari a zero, offerte in aumento rispetto alla base di gara, offerte condizionate, con riserve, plurime, alternative o espresse in modo indeterminato."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "entrambi pari o superiori ai quattro quinti dei corrispondenti punti massimi (16 punti su 20 e 64 punti su 80)."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Obbligatorio, eseguito in forma autonoma (area accessibile), da dichiarare con Allegato D (par. 12 disciplinare). La stazione appaltante non rilascia attestazione. In RTI la dichiarazione può essere resa da uno dei componenti.",
+    "citazioni": [
+      {"doc": "bando.di.gara.signed.pdf", "testo": "Il sopralluogo è da eseguirsi in forma autonoma, essendo l’area accessibile, con rilascio della dichiarazione di cui all’Allegato D, secondo il paragrafo 12 del disciplinare di gara."},
+      {"doc": "modulistica.zip/MODULISTICA/Allegato_D_Sopralluogo_autonomo.docx", "testo": "la stazione appaltante non rilascia attestazione di avvenuto sopralluogo"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "01.02.2027 ore 14:00 (presentazione documentazione amministrativa, tecnica ed economica; a pena di irricevibilità, fa fede l’orario della PAD). Prima seduta pubblica 10.02.2027 ore 15:00. Vedi contraddizione sugli orari delle integrazioni.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Termine di presentazione delle offerte (documentazione 01.02.2027] 14:00 amministrativa, tecnica ed economica),"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Scadenza presentazione 01/02/2027 14:00"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Richieste di chiarimento esclusivamente tramite piattaforma entro 18.01.2027 ore 14:00. Risposte fornite almeno sei giorni prima della scadenza offerte.",
+    "citazioni": [
+      {"doc": "bando.di.gara.signed.pdf", "testo": "richieste esclusivamente tramite la piattaforma entro le ore 14:00 del giorno 18.01.2027."},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Richiesta chiarimenti 18/01/2027 14:00"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Provvisoria 1% = 18.192,29 €, validità 180 giorni, senza riduzioni (art. 106 c. 8), intestata a tutti gli operatori del RTI, conforme al D.M. 16/09/2022. Definitiva 5% dell’importo contrattuale senza riduzioni. Polizza art. 117 c. 10. Svincolo automatico dell’aggiudicatario alla stipula.",
+    "citazioni": [
+      {"doc": "bando.di.gara.signed.pdf", "testo": "pari all’1% dell’importo a base di gara, ossia € 18.192,29, senza applicazione delle riduzioni di cui all’art. 106, comma 8, come previsto dall’art. 53, comma 4-bis."},
+      {"doc": "bando.di.gara.signed.pdf", "testo": "garanzia definitiva pari al 5% dell’importo contrattuale ai sensi dell’art. 53, comma 4, senza applicazione delle riduzioni e degli aumenti"}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione 20% dell’importo contrattuale (art. 125), previa garanzia e avvio prestazioni. Acconti ogni volta che i lavori eseguiti al netto delle ritenute raggiungono 250.000 €. Revisione prezzi oltre 3% (art. 60, Allegato II.2-bis).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "è corrisposta all’appaltatore un’anticipazione pari al 20% dell’importo contrattuale previa costituzione della relativa garanzia e previo effettivo avvio delle prestazioni."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Le rate di acconto sono dovute ogni volta che l'importo dei lavori eseguiti (al netto delle ritenute di legge) raggiunge un importo non inferiore a € 250.000,00;"}
+    ]
+  },
+  "penali": {
+    "valore": "Penali previste dal capitolato speciale d’appalto e dall’art. 126 del Codice per ritardo non giustificato da sospensioni o proroghe. Importo delle penali non indicato nei documenti letti (CSA non letto).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "In caso di ritardo non giustificato da sospensioni o proroghe si applicano le penali previste dal capitolato speciale d’appalto e dall’art. 126 del Codice."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC 165,00 € (Delibera n. 524 del 22.12.2025) via pagoPA, verificato prima della valutazione tecnica; mancato o parziale pagamento sanabile con soccorso istruttorio. Imposta di bollo 16,00 € assolta una sola volta (mandataria per RTI), F24, @e.bollo o marca.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "pari a € 165,00 secondo le modalità indicate sul portale dei pagamenti di ANAC (sistema pagoPA)"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "il mancato o parziale pagamento del contributo ANAC;"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Requisiti di ordine generale artt. 94-98 (verifica FVOE); iscrizione CCIAA o Albo artigiani; patente a crediti (esonero con SOA ≥ III); abilitazione D.M. 37/2008 o subappalto dichiarato; L. 68/1999 requisito necessario dell’offerta; un solo consorzio stabile; no unico centro decisionale.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "I concorrenti devono possedere, a pena di esclusione, i requisiti di ordine generale di cui agli artt. 94, 95, 96, 97 e 98 del Codice"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "È requisito necessario dell’offerta l’aver assolto agli obblighi di cui alla Legge n. 68/1999"}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Procedura aperta, svolta interamente sulla PAD ASMECOMM: offerta e documentazione solo telematiche con firma digitale. Tre buste (A amministrativa, B tecnica, C economica). Domanda secondo Allegato A, DGUE, cauzione. Il bando richiama anche la piattaforma TuttoGare (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’offerta e la documentazione sono presentate esclusivamente tramite la PAD; non sono valide le offerte presentate con modalità diverse."},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’offerta è composta da tre buste telematiche: A – Documentazione amministrativa; B – Offerta tecnica; – Offerta economica."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Recupero dell’edificio esistente nell’area ex Campo Boario (presente la sola struttura in c.a.) con completamento di involucro e copertura, impianti e finiture di piano terra e parte del primo piano, destinazione prevalente Senior Housing; sistemazione aree esterne, terminal bus e collegamento S.S. 84. Primo lotto funzionale, finanziato FSC 2021-2027.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "L’appalto ha per oggetto l’esecuzione dei lavori di recupero dell’edificio esistente nell’area ex Campo Boario, di cui è presente la sola struttura in cemento armato"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "sistemazione delle aree esterne di immediato contesto ( terminal bus e relativo collegamento con la S.S. n°84, area di pertinenza del fabbricato ed opere minori)"}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "OG1 opere edili 1.058.791,73 € (58,20%) secondo disciplinare, dato in contrasto con 1.454.221,83 € del bando (vedi contraddizioni). OG3 214.043,70 €; OS30 150.963,49 €; climatizzazione 148.625,52 €. Computo con voci Ytong, rasature, gres, infissi.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Opere edili 1.058.791,73 58,20% Qualificazione SOA OG1"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Impianto di climatizzazione 148.625,52 8,17%"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Progetto esecutivo approvato con deliberazione G.C. n. 78 del 25.06.2026 (numero non indicato nel bando). Dichiarazioni di conformità impiantistica al termine dei lavori. Migliorie e varianti non devono richiedere nuove autorizzazioni o titoli abilitativi.",
+    "citazioni": [
+      {"doc": "modulistica.zip/MODULISTICA/Allegato_A_Domanda_di_partecipazione (1).docx", "testo": "approvato con deliberazione di G.C. n. 78 del 25.06.2026"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Al termine dei lavori dovranno essere rilasciate le dichiarazioni di conformità."}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Terminal bus, area camper e strada comunale di collegamento con la S.S. 84 restano in esercizio senza limitazioni per tutta la durata dei lavori; la strada non può essere chiusa al traffico. Minima interferenza tra cantiere e area camper; interferenze con attività pubbliche limitrofe da valutare nell’offerta.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "i lavori si svolgono con il terminal bus, l’area camper e la strada comunale di collegamento con la S.S. n. 84 in esercizio per l’intera durata del cantiere"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "la minima interferenza tra il cantiere e l’area camper."}
+    ]
+  },
+  "committente": {
+    "valore": "Comune di Casoli (CH), III Settore – Gestione del Territorio (nei progetti: 3° Settore – Tecnico). RUP Ivan Colocrese. PEC comune.casoli.ch@halleycert.it.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Stazione appaltante Comune di Casoli – III Settore – Gestione del Territorio"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "PEC comune.casoli.ch@halleycert.it"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Controversie di gara: TAR Abruzzo, Sezione staccata di Pescara (ricorso entro 30 giorni). Controversie sull’esecuzione del contratto: giudice ordinario del Foro di Lanciano, esclusa la competenza arbitrale.",
+    "citazioni": [
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Per le controversie relative alla procedura di gara è competente il Tribunale Amministrativo Regionale per l’Abruzzo, Sezione staccata di Pescara"},
+      {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Le controversie derivanti dall’esecuzione del contratto sono devolute al giudice ordinario del Foro di Lanciano con esclusione della competenza arbitrale."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "RETTIFICA del 23/12/2026: non è previsto alcun servizio di manutenzione né relativo importo. Inoltre: verifica amministrativa solo sul proposto aggiudicatario; avvalimento ammesso; revisione prezzi oltre 3%; CIG BE65386EC7; CUP G27I25000010006.",
+    "citazioni": [
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Non è previsto l'affidamento di un servizio di manutenzione ordinaria o straordinaria dell'opera ultimata né, di conseguenza, un relativo importo."},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "CIG BE65386EC7 CUP G27I25000010006"}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Piattaforma di gara",
+      "dettaglio": "Il bando indica la piattaforma ASMECOMM; le norme tecniche allegate descrivono la piattaforma TuttoGare. Verificare quale sistema usare per l’offerta.",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "la procedura è interamente svolta mediante la piattaforma di approvvigionamento digitale certificata ASMECOMM"},
+        {"doc": "norme.tecniche.pdf", "testo": "La partecipazione alle procedure di scelta del contraente svolte tramite la Piattaforma TuttoGare"}
+      ]
+    },
+    {
+      "titolo": "Orario limite",
+      "dettaglio": "La pagina gara indica scadenza alle 14:00 del 01/02/2027; le norme tecniche indicano come tardive le integrazioni dalle 12:00:01 (riferimento da verificare).",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Scadenza presentazione 01/02/2027 14:00"},
+        {"doc": "norme.tecniche.pdf", "testo": "le integrazioni caricate o inviate dalle 12:00:01"}
+      ]
+    },
+    {
+      "titolo": "Importo OG1 prevalente",
+      "dettaglio": "Il disciplinare indica OG1 a 1.058.791,73 € (58,20%); il bando indica OG1 a 1.454.221,83 € (79,94%). La somma con OG3 e OS30 torna a 1.819.229,02 solo con il secondo valore.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Opere edili 1.058.791,73 58,20% Qualificazione SOA OG1"},
+        {"doc": "bando.di.gara.signed.pdf", "testo": "OG1 Edifici civili e industriali, comprese le lavorazioni 1.454.221,83 79,94% Prevalente III-bis"}
+      ]
+    },
+    {
+      "titolo": "Certificazione di qualità per classifica III-bis",
+      "dettaglio": "Il disciplinare richiede certificazione UNI EN ISO 9000; l’Allegato A richiede UNI EN ISO 9001.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Per la classifica III-bis l’attestazione reca il possesso della certificazione del sistema di qualità conforme alle norme europee della serie UNI EN ISO 9000"},
+        {"doc": "modulistica.zip/MODULISTICA/Allegato_A_Domanda_di_partecipazione (1).docx", "testo": "Certificazione del sistema di qualità UNI EN ISO 9001 riportata nell’attestazione (necessaria per la classifica III-bis)"}
+      ]
+    },
+    {
+      "titolo": "Importo manodopera",
+      "dettaglio": "Il valore stimato dalla S.A. è 380.822,73 €; il quadro di stima dell’incidenza della manodopera riporta 380.838,33 €.",
+      "citazioni": [
+        {"doc": "modulistica.zip/MODULISTICA/Allegato_I_Offerta_economica.docx", "testo": "I costi della manodopera stimati dalla stazione appaltante sono pari a € 380.822,73 e sono compresi nell’importo soggetto a ribasso."},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/11 - STIMA INCIDENZA MANODOPERA rev.1-signed-signed.pdf", "testo": "Parziale LAVORI A MISURA euro 1´758´547,55 380´838,33 21,656"}
+      ]
+    },
+    {
+      "titolo": "Quantità ringhiere in ferro",
+      "dettaglio": "Il computo riporta 2.426,75 kg; il computo per revisione prezzi 4.455,00 kg; la stima manodopera 6.881,75 kg.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "SOMMANO kg 2´426,75 5,42 13´152,99"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/11 - STIMA INCIDENZA MANODOPERA rev.1-signed-signed.pdf", "testo": "SOMMANO kg 6´881,75 5,42 37´299,09 4´882,45 13,090"}
+      ]
+    },
+    {
+      "titolo": "Superficie pavimento gres 40x40",
+      "dettaglio": "Le voci del computo riportano 160,70 mq, 1.160,00 mq e 1.320,70 mq per la stessa lavorazione.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "SOMMANO mq 1´160,00 45,35 52´606,00"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/11 - STIMA INCIDENZA MANODOPERA rev.1-signed-signed.pdf", "testo": "SOMMANO mq 1´320,70 45,35 59´893,75"}
+      ]
+    },
+    {
+      "titolo": "Dimensioni radiatore a rastrelliera",
+      "dettaglio": "Il computo indica altezza 1.190 mm e resa 595 W; la revisione prezzi indica altezza 1.800 mm e resa 910 W.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "Altezza 1.190 mm, larghezza 500 mm, resa termica 595 ± 5% W. SOMMANO cad 1,00 251,87"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/25 - COMPUTO METRICO PER REVISIONE PREZZI-signed.pdf", "testo": "Altezza 1.800 mm, larghezza 500 mm, resa termica 910 ± 5% W."}
+      ]
+    },
+    {
+      "titolo": "Numero di appartamenti",
+      "dettaglio": "I computi usano moltiplicatore 12 per gli appartamenti, mentre le voci STOA elencano solo appartamenti 1-8, 13 e 14 (10 unità).",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "Quadro di appartamento 1,00 12,000 12,00"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "- appartamento 14 1,00"}
+      ]
+    },
+    {
+      "titolo": "Unità di misura trasporto macerie",
+      "dettaglio": "Il conferimento è computato in mq 60,73 mentre il riferimento alla voce 77 è in mc 33,74.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "SOMMANO mq 60,73 18,99 1´153,26"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "Vedi voce n° 77 [mc 33.74] 1,800 60,73"}
+      ]
+    },
+    {
+      "titolo": "Sviluppo tubazione meteoriche DN 50",
+      "dettaglio": "La descrizione indica 40+4+16 m; la formula di misurazione riporta 40+4+5 m.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "(40 m interrato, 4 m montante, 16 m piano rialzato)"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "(par.ug.=40+4+5)"}
+      ]
+    },
+    {
+      "titolo": "Spessore rasatura esterna",
+      "dettaglio": "La voce 232 descrive lo spessore sia di 6 mm sia di circa 5-6 mm.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "dello spessore di 6 mm, in cui sarà annegata una rete"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "La rasatura complessiva dovrà avere uno spessore complessivo di circa 5-6 mm, sufficiente ad affogare la rete d'armatura."}
+      ]
+    },
+    {
+      "titolo": "Diametro scarico lavastoviglie",
+      "dettaglio": "Nella voce 30.010.010.f il diametro minimo è 50 mm; nella voce 40.010.200.f è 40 mm.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "Lavastoviglie - diametro minimo della tubazione di scarico mm 50"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "Lavastoviglie. Diametro minimo della tubazione di scarico mm 40"}
+      ]
+    },
+    {
+      "titolo": "Diametro scarico lavatrice",
+      "dettaglio": "Nella voce 30.010.010.g il diametro minimo è 50 mm; nella voce 40.010.200.g è 40 mm.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "Lavatrice - diametro minimo della tubazione di scarico mm 50"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "Lavatrice. Diametro minimo della tubazione di scarico mm 40"}
+      ]
+    },
+    {
+      "titolo": "Importo opere edili (categoria M:001)",
+      "dettaglio": "Il computo estimativo riporta M:001 Opere Edili a 1.071.192,60 €; il computo per revisione prezzi riporta la categoria 001 a 1.019.613,13 €.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/11 - STIMA INCIDENZA MANODOPERA rev.1-signed-signed.pdf", "testo": "M:001 Opere Edili euro 1´071´192,60 286´554,87 26,751"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/25 - COMPUTO METRICO PER REVISIONE PREZZI-signed.pdf", "testo": "M:001 T.O.L. 01 Opere edili su edifici e manufatti non soggetti a tutela dei beni culturali. euro 1´019´613,13 56,046-(57,980)"}
+      ]
+    },
+    {
+      "titolo": "Avvalimento per tutte le categorie",
+      "dettaglio": "Il bando ammette l’avvalimento per tutte le categorie; il disciplinare esclude l’avvalimento per requisiti di ordine generale e iscrizione CCIAA.",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "ammesso ai sensi dell’art. 104 del D.lgs. n. 36/2023 per tutte le categorie, alle condizioni stabilite dal disciplinare di gara."},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Non è consentito l’avvalimento per i requisiti di ordine generale e per l’iscrizione alla C.C.I.A.A."}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "CIG non ancora inserito nei moduli: nella domanda e nella causale del bollo il CIG è da completare, anche se la pagina gara riporta il CIG BE65386EC7.",
+      "citazioni": [
+        {"doc": "modulistica.zip/MODULISTICA/Allegato_A_Domanda_di_partecipazione (1).docx", "testo": "CUP G27I25000010006 – CIG [DA COMPLETARE]"}
+      ]
+    },
+    {
+      "punto": "Capitolato speciale d’appalto non letto: importi delle penali e somme assicurate della polizza non sono noti.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "con le somme assicurate indicate nel capitolato speciale d’appalto;"}
+      ]
+    },
+    {
+      "punto": "Numero della deliberazione di G.C. di approvazione del progetto non indicato nel bando (il numero 78 del 25.06.2026 compare solo negli allegati).",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "sulla base del progetto esecutivo approvato con deliberazione di G.C. n."}
+      ]
+    },
+    {
+      "punto": "Varianti: il bando parla di due varianti ma richiama tre sigle (C.1, C.2, C.3); l’Allegato H indica varianti n. 1 e n. 2.",
+      "citazioni": [
+        {"doc": "bando.di.gara.signed.pdf", "testo": "sono ammesse esclusivamente le due varianti progettuali indicate al paragrafo 17 del disciplinare di gara"},
+        {"doc": "modulistica.zip/MODULISTICA/Allegato_H_Dichiarazione_professionista.docx", "testo": "Variante n. 1 – servizi igienici prefabbricati"}
+      ]
+    },
+    {
+      "punto": "Formula degli oneri aziendali di sicurezza (OAP) con parametri SG e U non definiti nei documenti letti; non è chiaro come calcolare la soglia del 2%.",
+      "citazioni": [
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "Se l’importo dichiarato è inferiore agli OAP di oltre il 2%, il RUP chiede per iscritto le giustificazioni."}
+      ]
+    },
+    {
+      "punto": "Computo sicurezza: importo lavori 81.581,21 € con riduzione di costi diretti già compresi nelle lavorazioni per -20.899,74 €; occorre verificare che la quota non soggetta a ribasso sia esattamente 60.681,47 €.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/16 - COMPUTO METRICO COSTI DELLA SICUREZZA-signed-signed.pdf", "testo": "costi diretti compresi nelle lavorazioni -20´899,74"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/16 - COMPUTO METRICO COSTI DELLA SICUREZZA-signed-signed.pdf", "testo": "TOTALE GENERALE euro 60´681,47"}
+      ]
+    },
+    {
+      "punto": "Voce riservata a quantità zero nel computo: non è chiaro cosa rappresenti.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "1 / 677 Voce riservata!!! SOMMANO 0,00 0,00 0,00"}
+      ]
+    },
+    {
+      "punto": "Computo per revisione prezzi del 23/06/2026, redatto da tecnico diverso, con voci di appartamenti (SoH) non presenti nel computo principale: non è chiaro quale documento faccia fede per il corrispettivo.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/25 - COMPUTO METRICO PER REVISIONE PREZZI-signed.pdf", "testo": "COMPUTO METRICO PER INDICE SINTETICO REVISIONE PREZZI"}
+      ]
+    },
+    {
+      "punto": "Lavori su campo da calcetto, parcheggio, rampa e strada di collegamento presenti nel computo ma non nella descrizione dell’appalto del disciplinare: scopo dell’intervento da confermare.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf", "testo": "STRADA DI COLLEGAMENTO VIA FRENTANA/CAMPO BOARIO"}
+      ]
+    },
+    {
+      "punto": "Elenco prezzi rev.1 non datato, mentre l’elenco sicurezza è datato; stima manodopera non firmata con data.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/8 - ELENCO PREZZI rev.1-signed-signed.pdf", "testo": "CASOLI, ____________"},
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/11 - STIMA INCIDENZA MANODOPERA rev.1-signed-signed.pdf", "testo": "CASOLI, __________"}
+      ]
+    },
+    {
+      "punto": "Stima manodopera: voci a corpo per pompe di calore e assistenza con zero di manodopera; l’incidenza reale della manodopera dei componenti impiantistici non è chiara.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/11 - STIMA INCIDENZA MANODOPERA rev.1-signed-signed.pdf", "testo": "SOMMANO a corpo 12,00 5´200,00 62´400,00 0,00"}
+      ]
+    },
+    {
+      "punto": "Quadro economico: lavori in amministrazione diretta esclusi dall’appalto (area verde e imprevisti) e somme a disposizione; occorre capire quali importi restano fuori dalla base di gara.",
+      "citazioni": [
+        {"doc": "progetto.esecutivo.zip/PROGETTO ESECUTIVO/7 - QUADRO ECONOMICO-signed-signed.pdf", "testo": "Lavori in amministrazione diretta previsti in progetto ed esclusi dall’appalto, ivi inclusi i"}
+      ]
+    },
+    {
+      "punto": "Termine di 7 giorni per sostituire l’ausiliaria con motivi di esclusione, diverso dal termine di soccorso istruttorio (5-10 giorni): da verificare quale si applica.",
+      "citazioni": [
+        {"doc": "modulistica.zip/MODULISTICA/Allegato_G_Dichiarazione_impresa_ausiliaria.docx", "testo": "il concorrente è tenuto a sostituirla entro 7 giorni dalla richiesta della stazione appaltante"},
+        {"doc": "disciplinare.di.gara.signed.pdf", "testo": "La stazione appaltante assegna un termine non inferiore a cinque e non superiore a dieci giorni, indicando il contenuto, i soggetti tenuti e la sezione della PAD"}
+      ]
+    },
+    {
+      "punto": "Modulistica con offerte economiche e tecniche alternative (PAD o file firmato): il percorso da seguire va confermato con la PAD prima dell’invio.",
+      "citazioni": [
+        {"doc": "modulistica.zip/MODULISTICA/Allegato_I_Offerta_economica.docx", "testo": "Il presente modello è utilizzabile in alternativa all’offerta generata sulla PAD ed è caricato nella Busta C"}
+      ]
+    }
+  ]
 }
 ```
