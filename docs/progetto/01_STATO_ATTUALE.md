@@ -76,3 +76,10 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Gare usate come esempi:
   - Teramo, CIG BDEB9D9F6E, OS21, 161.470 €;
   - Fossalto, CIG BDEA12F4F7, Unione dei Comuni Sorgenti del Biferno.
+
+
+## Aggiornamento 23/12/2026
+- Il sito pubblica solo index, prezzi, privacy, segui, dati/ e g/ (vedi `_config.yml`; tolto `.nojekyll`). Il resto resta nel repo ma non online.
+- Una nuova cartella interna va aggiunta a `exclude` in `_config.yml`.
+- Quando c'è il dominio garapronta.it: spostare tutto su un hosting adatto a un'attività commerciale.
+- Iscritti veri: nessuno. Codimar è l'unico profilo, di prova.
