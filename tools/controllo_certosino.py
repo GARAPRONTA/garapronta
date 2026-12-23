@@ -42,7 +42,17 @@ def controlla(cig, info, valore=None):
                                            f"pubblicati in forma pubblica alla pagina indicata dall'ente ({info.get('link')}). "
                                            "Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.")
     if info.get("mancanti"):
-        problemi.append(f"mancano {info['mancanti']} documenti dei {info.get('elencati')} elencati sulla pagina")
+        ns = []
+        for f in sorted(glob.glob("testi/*/*/*/rapporto.json"), reverse=True):
+            if f[6:16] == info.get("giorno"):
+                ns = next((x.get("non_scesi") or [] for x in json.load(open(f)) if x.get("cig") == cig), [])
+        chiuse = [x for x in ns if x.endswith("protetta da password")]
+        if chiuse and len(chiuse) == len(ns) and len(chiuse) >= info["mancanti"]:
+            # tutto il resto è letto: la scheda si fa e dice dov'è il progetto (regola del 3/12/2026)
+            dettagli.setdefault("non_pubblicati", []).append(
+                "il progetto: l'ente lo tiene in una cartella online protetta. Link e password sono sulla pagina della gara")
+        else:
+            problemi.append(f"mancano {info['mancanti']} documenti dei {info.get('elencati')} elencati sulla pagina" + (f" ({'; '.join(ns[:4])})" if ns else ""))
     tipi = set(info.get("tipi") or [])
     if info.get("documenti") == "ok" and not tipi & {"disciplinare", "bando", "lettera_invito", "avviso"}:
         problemi.append("tra i documenti non c'è né bando né disciplinare")
@@ -89,8 +99,13 @@ def controlla(cig, info, valore=None):
         if cita_progetto and not di_progetto:
             dettagli.setdefault("non_pubblicati", []).append(
                 "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati")
-    letti = []
+    # La somma che non torna è un limite della NOSTRA lettura automatica del computo, non un documento mancante: l'analisi legge
+    # comunque il testo intero. Il riassunto si fa; la sezione computo resta "da verificare" (analisi_computo: affidabile = no).
+    letti, avvisi, visti = [], [], set()
     for d in computi:
+        if d.get("doppio") or hash(d.get("testo") or "") in visti:
+            continue
+        visti.add(hash(d.get("testo") or ""))
         v = computo.voci(d.get("testo") or "")
         somma = round(sum(x["imp"] for x in v), 2)
         dich = computo.totali_dichiarati(d.get("testo") or "")
@@ -99,11 +114,11 @@ def controlla(cig, info, valore=None):
         letti.append({"file": nome, "voci": len(v), "somma": somma, "totale_scritto": max(dich) if dich else None,
                       "torna": ok if dich else None})
         if dich and not ok:
-            problemi.append(f"computo {nome}: le voci lette sommano {euro(somma)}, il documento scrive {euro(max(dich))}")
+            avvisi.append(f"computo {nome}: le voci lette sommano {euro(somma)}, il documento scrive {euro(max(dich))}")
         if not v:
             con_prezzi = [r for r in (d.get("testo") or "").splitlines() if re.search(r"\bSOMMANO\b", r) and len(re.findall(r"\d,\d\d", r)) >= 2]
             if con_prezzi or dich:
-                problemi.append(f"computo {nome}: ha prezzi ma nessuna voce è stata letta")
+                avvisi.append(f"computo {nome}: ha prezzi ma nessuna voce è stata letta")
             else:
                 letti[-1]["nota"] = "solo quantità, senza prezzi"
     dettagli["computi"] = letti
@@ -114,8 +129,10 @@ def controlla(cig, info, valore=None):
             t = re.sub(r"\s+", " ", d.get("testo") or "")
             for m in re.finditer(r"https?://[^\s<>\"']+", t):
                 vicino = t[max(0, m.start() - 300):m.start()]
+                if not re.match(r"https?://[^/\s]+\.[a-z]{2,}/\S{3,}", m.group(0), re.I):
+                    continue                            # solo il nome del sito (o un indirizzo spezzato a fine riga): non è un link a documenti
                 if re.search(r"scaric|documentazione\s+(tecnica|progettuale|di\s+gara)|elaborati|progetto", vicino, re.I) and \
-                        not re.search(r"start\.(e\.)?toscana|anticorruzione|gdpr|informativa|normativa|registrazione", m.group(0) + vicino[-80:], re.I):
+                        not re.search(r"homepage|start\.(e\.)?toscana|anticorruzione|gdpr|informativa|normativa|registrazione", m.group(0) + vicino[-80:], re.I):
                     problemi.append(f"la documentazione è indicata su un link non ancora letto: {m.group(0)[:120]}")
                     break
             else:
@@ -133,7 +150,9 @@ def controlla(cig, info, valore=None):
             dettagli["computi_sommati"] = f"{len(distinti)} computi diversi, totale {euro(somma_tutti)}"
             tot = somma_tutti
         if not 0.5 <= tot / valore <= 1.6:
-            problemi.append(f"il computo ({euro(tot)}) è lontano dal valore di gara ({euro(valore)})")
+            avvisi.append(f"il computo ({euro(tot)}) è lontano dal valore di gara ({euro(valore)})")
+    if avvisi:
+        dettagli["avvisi_computo"] = list(dict.fromkeys(avvisi))
     return problemi, dettagli
 
 

@@ -19,8 +19,17 @@ from html import unescape
 from urllib.parse import urljoin, urlparse, parse_qs, unquote
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
-MAX_FILE = 250 * 1024 * 1024   # singolo documento (relazioni di calcolo anche da 110 MB: si leggono)
-MAX_ARCH = 300 * 1024 * 1024   # archivi di progetto (anche annidati: zip dentro zip)
+def _memoria():
+    try:
+        return int(re.search(r"MemTotal:\s+(\d+)", open("/proc/meminfo").read()).group(1)) * 1024
+    except Exception:
+        return 4 << 30
+
+
+# 23/12/2026: il limite era 300 MB e i progetti da 340-360 MB (Casoli, Castel Porziano) restavano fuori, computo compreso.
+# Ora decide solo la memoria della macchina: circa 2 GB sui server GitHub. I file grandi si scaricano uno alla volta (file_grande).
+MAX_ARCH = max(300 << 20, min(3 << 30, _memoria() // 7))      # archivi di progetto (anche annidati: zip dentro zip)
+MAX_FILE = max(250 << 20, min(1 << 30, MAX_ARCH // 2))        # singolo documento
 MAX_FILES = 2000    # tutti i documenti elencati sulla pagina (controllo certosino): nessun taglio
 MAX_TESTO = 150_000_000         # caratteri salvati per gara (Cortona: 54 milioni, 111 file di progetto)
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt", ".xls", ".xlsx", ".ods")
@@ -50,6 +59,67 @@ _cookies = http.cookiejar.CookieJar()   # sessione della piattaforma (un process
 _referer = [None]
 
 
+_LUCCHETTO = [None]
+
+
+def file_grande(lung):
+    """Oltre 150 MB si lavora una gara alla volta (tra tutti i processi), per non finire la memoria. Si libera a fine processo."""
+    if lung < 150 << 20 or _LUCCHETTO[0]:
+        return
+    try:
+        import fcntl
+        f = open("/tmp/gp_file_grandi.lock", "w")
+        fcntl.flock(f, fcntl.LOCK_EX)
+        _LUCCHETTO[0] = f
+    except Exception:
+        pass
+
+
+def corpo(r, richiedi, limite):
+    """Scarica il contenuto per intero: controlla la lunghezza dichiarata, riprende da dove si era interrotto e si ferma solo se
+    il server è fermo o lentissimo (meno di 60 KB al secondo). richiedi(da) riapre la connessione dal byte indicato."""
+    try:
+        tot = int(r.headers.get("Content-Length") or 0) if not r.headers.get("Content-Encoding") else 0
+    except ValueError:
+        tot = 0
+    if tot > limite:
+        raise ValueError(f"file troppo grande ({tot >> 20} MB)")
+    file_grande(tot)
+    with tempfile.TemporaryFile() as f:
+        n, inizio, tentativi, avuti = 0, time.time(), 0, 0
+        while True:
+            try:
+                while True:
+                    pezzo = r.read(1 << 20)
+                    if not pezzo:
+                        break
+                    f.write(pezzo)
+                    n += len(pezzo)
+                    avuti += len(pezzo)
+                    if n > limite:
+                        raise ValueError(f"file troppo grande (oltre {limite >> 20} MB)")
+                    passati = time.time() - inizio
+                    if passati > 150 and avuti / passati < 60_000:
+                        raise ValueError(f"server troppo lento ({n >> 20} MB in {passati:.0f} secondi)")
+                if not tot or n >= tot:
+                    break
+            except (TimeoutError, OSError):
+                if not tot:
+                    raise
+            tentativi += 1
+            if tentativi > 6:
+                raise ValueError(f"scaricamento interrotto a {n >> 20} MB su {tot >> 20}")
+            time.sleep(3 * tentativi)
+            try:
+                r = richiedi(n)
+                if getattr(r, "status", 200) != 206:       # il server non sa riprendere: si ricomincia da capo
+                    f.seek(0); f.truncate(); n = 0
+            except OSError:
+                continue
+        f.seek(0)
+        return f.read()
+
+
 def apri(url, proxy=False, max_bytes=MAX_FILE):
     h = {"user-agent": UA, "accept-language": "it-IT,it;q=0.9",
          "accept": "text/html,application/xhtml+xml,application/pdf,*/*;q=0.8"}
@@ -60,19 +130,9 @@ def apri(url, proxy=False, max_bytes=MAX_FILE):
         handlers.append(urllib.request.ProxyHandler({"http": _proxy_url, "https": _proxy_url}))
     opener = urllib.request.build_opener(*handlers)
     req = urllib.request.Request(url, headers=h)
-    fine = time.time() + 90
     with opener.open(req, timeout=30) as r:
-        buf = bytearray()
-        while True:
-            pezzo = r.read(256 * 1024)
-            if not pezzo:
-                break
-            buf += pezzo
-            if len(buf) > max_bytes:
-                raise ValueError("file troppo grande")
-            if time.time() > fine:
-                raise TimeoutError("download troppo lento")
-        return bytes(buf), r.headers, r.geturl()
+        riapri = lambda da: opener.open(urllib.request.Request(url, headers={**h, "Range": f"bytes={da}-"}), timeout=60)
+        return corpo(r, riapri, max_bytes), r.headers, r.geturl()
 
 
 def link_file(html, base, url_pagina):
@@ -361,21 +421,14 @@ def _get1(url, method="GET", data=None, headers=None, _ctx=None):
         gestori.append(urllib.request.HTTPSHandler(context=_ctx))
     opener = urllib.request.build_opener(*gestori)
     req = urllib.request.Request(url, data=data, headers=h, method=method)
-    fine = time.time() + 150
     try:
-        with opener.open(req, timeout=30) as r:
-            buf = bytearray()
-            while True:
-                pezzo = r.read(256 * 1024)
-                if not pezzo:
-                    break
-                buf += pezzo
-                if len(buf) > MAX_ARCH or time.time() > fine:     # archivi di progetto fino a 300 MB
-                    raise ValueError("file troppo grande o lento")
+        with opener.open(req, timeout=60) as r:
+            riapri = lambda da: opener.open(urllib.request.Request(url, data=data, headers={**h, "Range": f"bytes={da}-"}, method=method), timeout=60)
+            buf = corpo(r, riapri, MAX_ARCH)
             hd = {k.lower(): v for k, v in r.headers.items()}
             if "text/html" in hd.get("content-type", ""):
                 _referer[0] = r.geturl()
-            return r.status, hd, bytes(buf), r.geturl()
+            return r.status, hd, buf, r.geturl()
     except urllib.error.HTTPError as e:
         return e.code, {k.lower(): v for k, v in (e.headers or {}).items()}, b"", url
     except urllib.error.URLError as e:
@@ -1117,19 +1170,33 @@ def _gara(cig, url, titolo=""):
     files, t0 = [], time.time()
     # link a cartelle cloud messi direttamente nella pagina della gara (es. "Progetto esecutivo" -> Nextcloud della Provincia)
     PAGINA_CLOUD[:] = [el[1] for el in elementi if el[0] != "file" and CONDIVISI.match(el[1] or "")]
-    for el in sorted(elementi, key=_priorita):
-        if len(files) >= MAX_FILES or time.time() - t0 > 480:
-            break
-        if el[0] == "file":
-            files.append((el[1], el[2]))
-            continue
-        try:
-            st, hd, data, _ = _get(el[1])
-            if st != 200 or ("text/html" in hd.get("content-type", "") and data[:4] != b"%PDF"):
+    # REGOLA: si scaricano TUTTI i documenti. Quelli che non scendono si riprovano alla fine; se restano fuori si scrive quali sono e perché
+    da_fare = sorted(elementi, key=_priorita)
+    for giro in (1, 2):
+        rimasti = []
+        for el in da_fare:
+            if len(files) >= MAX_FILES or time.time() - t0 > 3300:
+                rimasti.append((el, "tempo finito"))
                 continue
-            files.append((nome_file(el[1], hd), data))
-        except Exception:
-            continue
+            if el[0] == "file":
+                files.append((el[1], el[2]))
+                continue
+            try:
+                st, hd, data, _ = _get(el[1])
+                if st != 200:
+                    rimasti.append((el, f"il sito risponde {st}"))
+                    continue
+                if "text/html" in hd.get("content-type", "") and data[:4] != b"%PDF":
+                    continue
+                files.append((nome_file(el[1], hd), data))
+            except Exception as e:
+                rimasti.append((el, str(e)[:90] or type(e).__name__))
+        da_fare = [x for x, _ in rimasti]
+        if not da_fare or not files or giro == 2:
+            break
+        time.sleep(8)
+    if files:
+        NON_SCESI[:] = [f"{_nome_link(x[1])}: {m}" for x, m in rimasti][:60]
     if not files and metodo == "diretto":     # i link c'erano ma non danno file: riprovo come una persona, nel browser
         _, fl = browser_scarica(url, cig, titolo)
         if fl:
@@ -1174,6 +1241,17 @@ def sbusta_p7m(data):
     return b""
 
 
+NON_SCESI = []     # documenti elencati sulla pagina e non scaricati: "nome: motivo"
+
+
+def _nome_link(u):
+    q = parse_qs(urlparse(u).query)
+    try:
+        return base64.b64decode(q["filename"][0]).decode("utf-8", "ignore") if "filename" in q else unquote(os.path.basename(urlparse(u).path))[:90]
+    except Exception:
+        return u[:90]
+
+
 NON_LETTI = []     # file dentro gli archivi non letti (tavole grafiche, formati non testuali): finiscono nel registro
 
 
@@ -1214,13 +1292,13 @@ def espandi(files, livello=0):
                 with tempfile.TemporaryDirectory() as d:
                     a = os.path.join(d, "a." + arch)
                     open(a, "wb").write(data)
-                    subprocess.run(["7z", "x", "-y", f"-o{d}/x", a], capture_output=True, timeout=300)
+                    subprocess.run(["7z", "x", "-y", f"-o{d}/x", a], capture_output=True, timeout=1500)
                     if arch == "rar" and not any(fs for _, _, fs in os.walk(f"{d}/x")):     # il 7z di Ubuntu non apre i RAR
                         for cmd in (["7zz", "x", "-y", f"-o{d}/x", a], ["unrar", "x", "-o+", a, f"{d}/x/"],
                                     ["unar", "-f", "-o", f"{d}/x", a], ["bsdtar", "-xf", a, "-C", f"{d}/x"]):
                             try:
                                 os.makedirs(f"{d}/x", exist_ok=True)
-                                subprocess.run(cmd, capture_output=True, timeout=300)
+                                subprocess.run(cmd, capture_output=True, timeout=1500)
                             except FileNotFoundError:
                                 continue
                             if any(fs for _, _, fs in os.walk(f"{d}/x")):
@@ -1521,7 +1599,7 @@ def carbonio(u, max_file=20):
                                     else "." + n["extension"])
                 if n["__typename"] == "Folder" or n.get("type") == "FOLDER":
                     coda.append((n["id"], f"{percorso}/{n['name']}"))
-                elif (n.get("size") or 0) < MAX_FILE:
+                elif (n.get("size") or 0) < MAX_ARCH:
                     nodi.append((n["id"], nome, f"{percorso}/{nome}"))
             tok = r.get("page_token")
             if not tok:
@@ -1541,7 +1619,7 @@ def carbonio(u, max_file=20):
             url = m.replace("{nid}", nid) if buono else m
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, headers={"user-agent": UA}), timeout=120) as r:
-                    data = r.read(MAX_FILE)
+                    data = r.read(MAX_ARCH)
                 if data[:4] == b"%PDF" or data[:2] == b"PK" or data[:1] == b"0" or data[:4] == b"Rar!":
                     files.append((percorso, data))
                     if not buono:
@@ -1558,21 +1636,14 @@ def carbonio(u, max_file=20):
 
 
 def scarica_esterno(u):
-    """Scarica un progetto da un link di condivisione pubblico (fino a 250 MB)."""
+    """Scarica un progetto da un link di condivisione pubblico (stesso limite degli archivi)."""
     req = urllib.request.Request(u, headers={"user-agent": UA})
     with urllib.request.urlopen(req, timeout=180) as r:
-        buf, fine = bytearray(), time.time() + 170
-        while True:
-            pz = r.read(1 << 20)
-            if not pz:
-                break
-            buf += pz
-            if len(buf) > 250 * 1024 * 1024 or time.time() > fine:
-                raise ValueError("troppo grande o lento")
+        buf = corpo(r, lambda da: urllib.request.urlopen(urllib.request.Request(u, headers={"user-agent": UA, "Range": f"bytes={da}-"}), timeout=60), MAX_ARCH)
         cd = r.headers.get("content-disposition") or ""
         m = re.search(r'filename\*?=(?:UTF-8\'\')?"?([^";]+)', cd)
         nome = unquote(m.group(1)) if m else "progetto_esterno" + (".zip" if buf[:2] == b"PK" else "")
-        return nome, bytes(buf)
+        return nome, buf
 
 
 def senza_doppi(files):
@@ -1682,8 +1753,13 @@ def una(url, cart, cig="", titolo=""):
     elencati = len(lettori.ELENCATI)
     scaricati_pagina += sum(1 for c in cloud_pagina if cloud_diretto(c) in presi_url)   # cartelle cloud della pagina
     mancanti = max(0, elencati - scaricati_pagina)
+    # cartelle cloud della pagina rimaste chiuse: se l'ente scrive che servono una password, si dice (la password la usa l'impresa)
+    for c in cloud_pagina:
+        if cloud_diretto(c) not in presi_url and c not in presi_url:
+            prot = re.search(r"password|parola\s+chiave", PAGINA_TESTO[0] or "", re.I)
+            NON_SCESI.append(f"{c[:160]}: " + ("cartella protetta da password" if prot else "cartella cloud non aperta"))
     print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
-                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_letti": NON_LETTI[:300], "traccia": TRACCIA[:40]}))
+                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_scesi": NON_SCESI, "non_letti": NON_LETTI[:300], "traccia": TRACCIA[:40]}))
 
 
 ACTOR = "nIBsoLkrJU9zeelw0"   # garapronta-fetcher su Apify
@@ -1864,7 +1940,7 @@ def main():
         t = time.time()
         try:
             r = subprocess.run([sys.executable, __file__, "--una", url, f"{base}/{cig}", cig, titoli.get(cig, "")],
-                               capture_output=True, text=True, timeout=1800)
+                               capture_output=True, text=True, timeout=6600)
             ris = json.loads((r.stdout.strip().splitlines() or ["{}"])[-1] or "{}") or {"esito": "errore", "metodo": "-", "file": 0}
             for riga in (r.stderr or "").splitlines():          # avvisi utili (RAR non aperti, progetto su cloud)
                 if riga.startswith(("[rar]", "[cloud]", "[digitalpa]")):

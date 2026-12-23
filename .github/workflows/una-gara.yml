@@ -13,7 +13,7 @@ concurrency: una-gara-${{ github.run_id }}
 jobs:
   scarica:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,7 +30,7 @@ jobs:
           SSHPASS: ${{ secrets.VPS_PASSWORD }}
           IN_DATA: ${{ inputs.data }}
           IN_CIG: ${{ inputs.cig }}
-        run: timeout 3000 python tools/richieste_riprova.py || true
+        run: timeout 12000 python tools/richieste_riprova.py || true
       - name: Schede
         run: python tools/abbonati.py gare | tail -2; python tools/abbonati.py schede | tail -1 || true
       - name: Salva

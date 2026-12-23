@@ -51,7 +51,7 @@ def main():
     for d, cigs in per_giorno.items():
         print(f"== {d}: {', '.join(cigs)}", flush=True)
         subprocess.run([sys.executable, "pipeline/documenti.py"], env={**os.environ, "DATA": d, "SOLO_CIG": ",".join(cigs)},
-                       timeout=2400)
+                       timeout=9000)
     righe = [f"Esito della riprova del {datetime.now():%d/%m/%Y %H:%M} (UTC)"]
     for d, c in lista:
         g = datetime.strptime(d, "%d/%m/%Y")
