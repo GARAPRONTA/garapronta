@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T16:01:35.834762+00:00",
+ "aggiornato": "2026-12-23T16:46:55.355643+00:00",
  "gare": {
   "BE4E6C6E77": {
    "giorno": "2026/12/17",
@@ -23,7 +23,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -51,7 +51,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -79,7 +79,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -107,7 +107,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -283,7 +283,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -307,7 +307,7 @@
     "progetto"
    ],
    "computo": false,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -414,7 +414,7 @@
     "modulistica"
    ],
    "computo": false,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -432,14 +432,19 @@
    "tipi": [
     "altro",
     "bando",
+    "capitolato",
+    "computo",
     "disciplinare",
-    "modulistica"
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
    ],
-   "computo": false,
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 1,
+   "parziale": false,
+   "mancanti": 0,
    "elencati": 5
   },
   "BE59600877": {
@@ -695,7 +700,7 @@
     "relazione"
    ],
    "computo": true,
-   "cosa_si_fa": false,
+   "cosa_si_fa": true,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
@@ -975,7 +980,7 @@
    "scheda": true,
    "parziale": true,
    "mancanti": 1,
-   "elencati": 13
+   "elencati": 16
   },
   "BDED97A94B": {
    "giorno": "2026/11/24",
@@ -1177,8 +1182,8 @@
    "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
-   "parziale": true,
-   "mancanti": 2,
+   "parziale": false,
+   "mancanti": 0,
    "elencati": 7
   },
   "BE4A853596": {
