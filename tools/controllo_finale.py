@@ -103,6 +103,14 @@ def controlla(cig, a, it, res, chiarire):
             if q in scala and scala.index(q) - scala.index(cl) not in (0, 1):
                 err.append(("soa", f"{k}: la scheda dice classifica {cl}, i documenti letti dicono {q}"))
 
+        righe_soa = t[t.find("Classifica minima"):][:2500]
+        vuote = [k for k in scritte if (m2 := re.search(re.escape(re.sub(r"(O[GS])", r"\1 ", k)) + r" · \w+\s*\n[^\n]*\n\s*([^\n]*)", righe_soa)) and m2[1].strip() == "—"]
+        if vuote:
+            err.append(("soa", f"{', '.join(vuote)}: la classifica è nei documenti letti ma manca nella scheda"))
+        for k, _, i in re.findall(r"(O[GS] ?\d{1,2}(?:-[AB])?) · (prevalente|scorporabile)\s*\n\s*([\d.]+) €", t[t.find("Classifica minima"):][:2500]):
+            im = (scritte.get(k.replace(" ", "")) or (None, None))[1]
+            if im and abs(float(i.replace(".", "")) / im - 1) > .01:
+                err.append(("soa", f"{k}: la scheda dice {i} €, i documenti letti dicono {im:,.0f} €".replace(",", ".")))
         tab = re.findall(r"(O[GS] ?\d{1,2}(?:-[AB])?) · (prevalente|scorporabile)\s*\n\s*([\d.]+) €", t[t.find("Classifica minima"):][:2500])
         if len(tab) > 1:
             v = {k: float(i.replace(".", "")) for k, _, i in tab}

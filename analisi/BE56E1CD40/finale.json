@@ -12,11 +12,6 @@
    "testo": "Importo complessivo 148.172.476,39 € = 148.172.476,39 € (bando/disciplinare); coincide con il valore ANAC (148.172.476,00 €)."
   },
   {
-   "tipo": "discordanza spiegata",
-   "esito": "declassata",
-   "testo": "Importo lavori Lotto 4: totale tabella SOA diverso dall'importo a base di gara: 114.213.750,00 € = 110.475.354,00 € + 3.738.396,00 €: basi diverse, non è una discordanza."
-  },
-  {
    "tipo": "scadenza",
    "esito": "DISCORDE",
    "testo": "Scadenza nei documenti 18/02/2027, su ANAC 15/02/2027: verificare rettifiche sul portale."
@@ -35,152 +30,214 @@
   "dati_chiave": {
    "importo_totale": {
     "esito": "confermato",
-    "nota": "Base d'asta Lotto 4 € 123.477.063,66 IVA esclusa e importo complessivo stimato € 148.172.476,39 (base + opzione quinto € 24.695.412,73) confermati dai contesti. Il valore globale di € 895.621.915,33 non è verificabile nei contesti. Nota: il Bando indica un valore stimato di € 176.137.609,01 (probabilmente riferito a un altro lotto o a una base diversa), non riconducibile al Lotto 4."
+    "nota": "Il Lotto 4 a base di gara è € 123.477.063,66 IVA esclusa, confermato dal Disciplinare. Il valore globale di € 895.621.915,33 è confermato dal contesto. Il quinto di € 149.270.319,22 è pari a un quinto di tale valore globale."
    },
    "lavori_a_ribasso": {
-    "esito": "confermato",
-    "nota": "Lavori € 110.475.354,00 a misura, oneri sicurezza € 3.738.396,00, progettazione € 9.263.313,66 con ribasso max 35%: confermati. La somma (110.475.354 + 9.263.313,66 + 3.738.396 = 123.477.063,66) torna con la base d'asta. Si noti però che la formulazione 'lavori € 110.475.354,00' sembra comprendere gli oneri; i contesti non chiariscono se la sicurezza sia inclusa o aggiunta (la somma indica che è inclusa nel totale come voce separata: lavori + sicurezza + progettazione = base)."
+    "esito": "dubbio",
+    "nota": "Il testo indica € 110.475.354,00 di lavori, ma il totale della tabella delle categorie è € 114.213.750,00. Il dato va verificato. Nota: 110.475.354,00 + 3.738.396,00 = 114.213.750,00, quindi la tabella sembra includere gli oneri di sicurezza. Inoltre 123.477.063,66 - 9.263.313,66 - 3.738.396,00 = 110.475.354,00, quindi i lavori netti sono coerenti."
    },
    "manodopera": {
     "esito": "confermato",
-    "nota": "Costi manodopera stimati € 44.013.439,20 e obbligo di indicare costo complessivo manodopera e costi sicurezza aziendali a pena di esclusione confermati."
+    "nota": "€ 44.013.439,20 è confermato dal contesto. L'indicazione dei costi della manodopera e della sicurezza aziendale a pena di esclusione è confermata."
    },
    "oneri_sicurezza": {
     "esito": "confermato",
-    "nota": "€ 3.738.396,00 non soggetti a ribasso confermato."
+    "nota": "€ 3.738.396,00 non soggetti a ribasso, confermato dal contesto."
    },
    "corpo_misura": {
     "esito": "confermato",
-    "nota": "€ 0 a corpo e € 110.475.354,00 a misura confermato."
+    "nota": "€ 0,00 a corpo e € 110.475.354,00 a misura, confermato da Disciplinare e Bando."
    },
    "durata": {
     "esito": "dubbio",
-    "nota": "Il Bando indica 36 mesi; il Disciplinare rimanda all'art. 3.2 dello Schema di AQ, non disponibile. La validità offerta 9 mesi (Bando) non è confermata nel contesto originale (citazione non ritrovata nella contraddizione; nel Bando invece compare 'Durata durante la quale l'offerta deve rimanere valida: 9 Mesi')."
+    "nota": "Il Disciplinare rinvia all'art. 3.2 dello Schema di AQ, non fornito. Il Bando indica 36 mesi e 'Rinnovi massimi: 0', quindi nel valore la dicitura 'con rinnovo, numero non indicato' non è corretta: i rinnovi risultano 0 nel Bando. Il dato resta da verificare sullo Schema."
    },
    "soa_categorie_classifiche": {
     "esito": "confermato",
-    "nota": "Categorie e importi confermati per la parte visibile (OG1 … OS3). Totale tabella € 114.213.750,00 diverso dai lavori a base di gara: vedi contraddizioni."
+    "nota": "Categorie e classifiche confermate dalla tabella. Il requisito di SOA e qualificazione RFI in corso di validità è confermato. L'esclusione dell'avvalimento per RFI e OG2 non è verificata nei contesti forniti."
    },
    "criterio": {
     "esito": "confermato",
-    "nota": "OEPV con miglior rapporto qualità/prezzo confermata dal Disciplinare; apertura preventiva ex art. 107 c.3 confermata. La citazione del Bando 'Secondo criterio: Prezzo' non è stata ritrovata, ma il dato è comunque supportato dal Disciplinare."
+    "nota": "OEPV sul miglior rapporto qualità/prezzo con formula matematica, confermata dal Disciplinare. Il tie-break non è verificato nei contesti forniti."
    },
    "sopralluogo": {
     "esito": "confermato",
-    "nota": "Sopralluogo obbligatorio non previsto."
+    "nota": "Sopralluogo obbligatorio non previsto, confermato."
    },
    "scadenza_offerte": {
     "esito": "confermato",
-    "nota": "15/02/2027 ore 12:00 confermata in Disciplinare e Bando; apertura 18/02/2027 ore 10:00 soggetta a variazione con avviso sul Portale."
+    "nota": "15/02/2027 ore 12:00, confermata da Disciplinare e Bando. Apertura 18/02/2027 ore 10:00, soggetta a variazioni."
    },
    "scadenza_quesiti": {
     "esito": "confermato",
-    "nota": "01/02/2027 ore 23:59 confermata in Disciplinare e Bando."
+    "nota": "01/02/2027 ore 23:59 tramite Messaggistica, confermata da Disciplinare e Bando. Il termine di 6 giorni per le risposte non è verificato nei contesti forniti."
    },
    "garanzie_polizze": {
     "esito": "dubbio",
-    "nota": "Garanzia provvisoria: 2% del valore globale stimato, ma con base di calcolo sul lotto maggiore tra quelli offerti; la definitiva al 2% dell'AQ è confermata. I dettagli su fideiussione (270 giorni, rinnovo 60 giorni), IBAN e 10% per contratti attuativi non sono verificabili nei contesti riportati."
+    "nota": "Base di calcolo della provvisoria incoerente (valore globale oppure lotto maggiore tra quelli offerti). La validità di 270 giorni non ha unità di misura esplicita, mentre il Bando indica 9 mesi. Definitiva al 2% e ulteriore 10% per contratto attuativo confermate."
    },
    "committente": {
     "esito": "confermato",
-    "nota": "RFI S.p.A., Direzione Acquisti – Sede di Roma, confermato. Il nome del referente è nel Bando."
+    "nota": "RFI S.p.A., soggetta a direzione e coordinamento di FSI S.p.A., confermata. RUP per l'affidamento Gennaro Esposito, confermato."
    },
    "foro_controversie": {
     "esito": "confermato",
-    "nota": "TAR Lazio (sede di Roma) o altro TAR competente ex art. 13 D.lgs. 104/2010, ricorso entro 30 giorni; AQ senza clausola compromissoria confermato."
+    "nota": "Ricorso al TAR competente (indicato TAR Lazio, Roma, o altro competente ex art. 13 D.lgs. 104/2010) entro 30 giorni. Nessuna clausola compromissoria."
    },
    "subappalto": {
     "esito": "confermato",
-    "nota": "Divieto di affidare a terzi la prevalente esecuzione della categoria prevalente, obbligo di almeno 20% di subappalto alle PMI (salva diversa soglia indicata in offerta) e divieto di subappalto senza indicazione in offerta confermati."
+    "nota": "Ammesso ex art. 119, con indicazione in offerta, altrimenti divieto. Quota del 20% con PMI confermata. Obbligo di subappalto per i rifiuti confermato. Il divieto di subappalto della prevalente non è verificato nei contesti forniti."
    }
   },
   "contraddizioni": [
    {
-    "titolo": "Importo lavori Lotto 4: totale tabella SOA diverso dall'importo a base di gara",
-    "esito": "vera_rilevante",
-    "motivo": "La tabella SOA riporta 'TOTALE LAVORI € 114.213.750,00', mentre i lavori a base di gara sono € 110.475.354,00 (a misura). Il totale della tabella non coincide con i lavori a base di gara; la differenza (€ 3.738.396,00) corrisponde esattamente agli oneri per la sicurezza, quindi il totale tabella è probabilmente lavori + oneri sicurezza (110.475.354 + 3.738.396 = 114.213.750). Il testo originale non lo dichiara espressamente.",
-    "perche_conta": "Incide sulla qualificazione SOA, sulle classifiche richieste e sulla cifra d'affari richiesta (calcolata sul valore della tabella): errori di base di calcolo possono cambiare i requisiti di partecipazione.",
-    "domanda_alla_stazione_appaltante": "Si chiede conferma che il 'TOTALE LAVORI' di € 114.213.750,00 della tabella SOA comprenda gli oneri della sicurezza (€ 3.738.396,00) rispetto ai lavori a base di gara di € 110.475.354,00, e che i requisiti (compresa la cifra d'affari) siano calcolati su € 114.213.750,00.",
-    "esito_codice": "spiegata_dal_calcolo",
-    "spiegazione_codice": "114.213.750,00 € = 110.475.354,00 € + 3.738.396,00 €: basi diverse, non è una discordanza."
+    "titolo": "Importo dei lavori del Lotto 4",
+    "esito": "falsa",
+    "motivo": "La differenza di € 3.738.396,00 è pari esattamente agli oneri di sicurezza. Il totale della tabella (114.213.750,00) è lavori più sicurezza; i lavori a base sono 110.475.354,00. Si tratta di importi con e senza sicurezza, non dello stesso dato.",
+    "perche_conta": "Va tenuto presente per la base del ribasso e per i requisiti calcolati sul totale.",
+    "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Validità dell'offerta: 9 mesi nel Bando, 270 senza unità nel Disciplinare",
-    "esito": "vera_minore",
-    "motivo": "Il Bando indica 9 mesi, il Disciplinare 270 senza unità di misura (refuso: manca 'giorni'). 270 giorni equivalgono a circa 9 mesi, quindi i due dati sono sostanzialmente coerenti. Il contesto del Bando in questa contraddizione non è stato ritrovato, ma il valore 9 mesi compare altrove nel Bando.",
-    "perche_conta": "Il refuso nel Disciplinare lascia in teoria incertezza sull'unità; praticamente la validità è circa 9 mesi/270 giorni, impatta sulla durata della garanzia provvisoria (270 giorni).",
-    "domanda_alla_stazione_appaltante": "Si chiede conferma che la validità dell'offerta sia di 270 giorni (circa 9 mesi) dalla scadenza del termine di presentazione."
+    "titolo": "Cifra d'affari richiesta Lotto 4",
+    "esito": "falsa",
+    "motivo": "2,5 × 114.213.750,00 = 285.534.375,00, cioè la regola si applica all'importo lavori comprensivo degli oneri di sicurezza. Non è una discordanza ma una base di calcolo coerente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo del quinto dell'Accordo Quadro Lotto 4",
+    "esito": "falsa",
+    "motivo": "€ 149.270.319,22 è un quinto del valore globale di tutti i lotti (895.621.915,33 / 5), non del Lotto 4. L'opzione del Lotto 4 è € 24.695.412,73, pari al 20% di 123.477.063,66. Sono basi di calcolo diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata di validità dell'offerta",
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare indica 270 (senza unità, verosimilmente giorni) dalla scadenza; il Bando indica 9 mesi. 270 giorni è circa 9 mesi ma non coincide esattamente.",
+    "perche_conta": "Incide sulla validità dell'offerta e della garanzia provvisoria, che deve coprire il periodo richiesto. Una validità insufficiente può portare all'esclusione.",
+    "domanda_alla_stazione_appaltante": "La validità dell'offerta e della garanzia provvisoria è di 270 giorni o di 9 mesi dalla scadenza del termine di presentazione? Si chiede conferma dell'unità di misura indicata nel Disciplinare."
    },
    {
     "titolo": "Base di calcolo della garanzia provvisoria",
-    "esito": "falsa",
-    "motivo": "Non è una contraddizione: il Disciplinare dice 2% del valore globale dell'AQ comprensivo delle opzioni e poi specifica che, essendo la gara suddivisa in lotti, il valore da usare è quello del lotto maggiore tra quelli per i quali si presenta offerta. La seconda frase precisa la prima.",
-    "perche_conta": "Resta comunque da applicare correttamente: per chi offre solo sul Lotto 4 la base è € 148.172.476,39 (2% ≈ € 2.963.449,53).",
-    "domanda_alla_stazione_appaltante": ""
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare indica prima il 2% del valore globale stimato dell'AQ e subito dopo precisa che il valore su cui calcolare è quello del lotto maggiore tra quelli offerti. La seconda indicazione specifica la prima, ma resta formulazione ambigua con importi molto diversi.",
+    "perche_conta": "Cambia l'importo della garanzia da prestare: un importo errato può comportare soccorso istruttorio o esclusione, e incide sul costo della fideiussione.",
+    "domanda_alla_stazione_appaltante": "Il 2% della garanzia provvisoria va calcolato sul valore complessivo (comprensivo delle opzioni) del lotto maggiore tra quelli per cui si presenta offerta, e non sul valore globale di tutti i lotti? Si chiede di confermare l'importo per chi offre solo per il Lotto 4."
    },
    {
-    "titolo": "Territori del Lotto 4 (Umbria)",
+    "titolo": "Territori del Lotto 4",
+    "esito": "vera_minore",
+    "motivo": "Il Disciplinare include l'Umbria nell'Area Manager Lazio; il Bando indica solo Lazio e Abruzzo come luoghi di esecuzione. Il lotto è lo stesso (Area Manager Lazio).",
+    "perche_conta": "Potrebbe influire sulla logistica dei cantieri, ma non cambia il prezzo né i requisiti.",
+    "domanda_alla_stazione_appaltante": "L'Umbria rientra tra i luoghi di esecuzione del Lotto 4?"
+   },
+   {
+    "titolo": "Servizi analoghi Lotto 4 rispetto alla regola dell'1x importo",
     "esito": "falsa",
-    "motivo": "Il Bando intitola il lotto 'Area Manager Lazio' senza elencare regioni nel contesto riportato; non contraddice il Disciplinare, che lo dettaglia in Lazio, Abruzzo, Umbria. Non c'è un dato discordante dimostrato.",
+    "motivo": "Il requisito dei servizi analoghi è calcolato per ciascuna classe e categoria (E.20, E.22, IA.04 ecc.) sul valore delle opere progettate, non sul totale lavori. € 88.275.234,00 riguarda solo la categoria E.20, quindi non è confrontabile con l'importo totale dei lavori.",
     "perche_conta": "",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Periodo di riferimento per servizi e lavori",
+    "titolo": "Condizioni contrattuali",
     "esito": "falsa",
-    "motivo": "Le due citazioni riguardano requisiti diversi: i servizi di progettazione (decennio anteriore) e i lavori della categoria prevalente (dieci anni solari ex art. 103). Non sono lo stesso dato. 'Decennio' e 'dieci anni' sono comunque equivalenti.",
+    "motivo": "La citazione del Bando non è stata ritrovata negli originali. Dal contesto del Bando risulta inoltre che le condizioni di esecuzione rimandano allo Schema di Accordo Quadro. Non è una contraddizione verificabile.",
     "perche_conta": "",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Responsabile del procedimento per l'affidamento",
+    "titolo": "Criterio di aggiudicazione",
     "esito": "falsa",
-    "motivo": "Nome del RUP ed e-mail di contatto non sono in contraddizione: l'indirizzo e-mail è un riferimento di contatto (probabilmente di un collaboratore) e può non coincidere con il nome del referente.",
+    "motivo": "Il Bando elenca i criteri di qualità e prezzo con rinvio al documento allegato, il che è compatibile con l'OEPV qualità/prezzo del Disciplinare. La citazione 'Criterio: Prezzo' non è stata ritrovata testualmente, ma il contesto fornito mostra entrambi i criteri.",
     "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Referente della gara",
+    "esito": "vera_minore",
+    "motivo": "Il Bando indica come referente Gennaro Esposito ma riporta l'e-mail p.silvestri@rfi.it, apparentemente di altra persona. Il nome del RUP è confermato dal Disciplinare.",
+    "perche_conta": "Non cambia l'offerta; i quesiti vanno comunque inviati tramite la Messaggistica del Portale.",
     "domanda_alla_stazione_appaltante": ""
    }
   ],
   "da_chiarire": [
    {
-    "titolo": "Durata dell'AQ e termini nello Schema (art. 3.2)",
+    "titolo": "Durata e rinnovi dell'Accordo Quadro",
     "esito": "tenere",
-    "motivo": "La durata è definita nello Schema di AQ, non disponibile nei contesti; il Bando indica 36 mesi. Da verificare nello Schema."
+    "motivo": "La durata dipende dall'art. 3.2 dello Schema di AQ, non fornito. Il Bando indica 36 mesi e rinnovi massimi 0 nel contesto, quindi va chiarito il numero dei rinnovi."
    },
    {
-    "titolo": "Composizione dell'importo stimato del Lotto 4",
+    "titolo": "Importo 'Rinnovi massimi' non attribuito",
     "esito": "scartare",
-    "motivo": "Già confermata dal Disciplinare: base € 123.477.063,66 + opzione quinto € 24.695.412,73 = € 148.172.476,39."
+    "motivo": "La citazione non è stata ritrovata negli originali; il contesto del Bando indica 'Rinnovi massimi: 0' e 176.137.609,01 come valore stimato del lotto 1."
    },
    {
-    "titolo": "Criterio di anomalia: soglia del 10% e scostamento -15%",
+    "titolo": "Servizi di punta: lotto di riferimento delle tabelle",
     "esito": "tenere",
-    "motivo": "Il testo parla di 'soglia determinata dal ∆% del 15%' e di scostamento ≤ -15% dalla media: metodo di calcolo utile da verificare per la strategia di ribasso."
+    "motivo": "Le tabelle dei servizi di punta non riportano intestazione di lotto, o il contesto non permette di individuare la tabella del Lotto 4. Influisce sui requisiti."
    },
    {
-    "titolo": "Requisiti di servizi analoghi e di punta per il Lotto 4",
-    "esito": "tenere",
-    "motivo": "Importi delle tabelle non presenti nei contesti: da estrarre dal Disciplinare per verificare i requisiti di progettazione."
-   },
-   {
-    "titolo": "Categorie OG11 scomposta in alternativa",
-    "esito": "tenere",
-    "motivo": "Il Disciplinare indica OG11 in alternativa a OS3, OS28, OS30 ex All. II.12 art. 18 c.21; la tabella le elenca però tutte come obbligatorie: va chiarito come qualificarsi."
-   },
-   {
-    "titolo": "Data di apertura delle offerte",
+    "titolo": "Elenchi ID delle categorie impiantistiche assenti",
     "esito": "scartare",
-    "motivo": "Variabilità prevista dal Bando stesso, nessuna discordanza; basta monitorare il Portale."
+    "motivo": "Il contesto riporta gli ID analoghi per IA.01 e IA.02. Il rilievo è troppo generico."
    },
    {
-    "titolo": "Pagamenti, penali, anticipazione, autorizzazioni non estratti",
+    "titolo": "Garanzia definitiva e maggiorazione per contratto attuativo",
     "esito": "tenere",
-    "motivo": "Il Bando rimanda allo Schema di AQ per le condizioni di esecuzione: dati da leggere nello Schema."
+    "motivo": "Garanzia definitiva al 2% più ulteriore 10% per ogni contratto attuativo, con maggiorazione ex art. 117. Importa per il costo complessivo delle garanzie."
+   },
+   {
+    "titolo": "Soglia minima di punteggio tecnico",
+    "esito": "tenere",
+    "motivo": "Il Disciplinare rinvia a una soglia minima non riportata nel testo; può comportare esclusione."
+   },
+   {
+    "titolo": "Criteri tecnici e Allegato C non forniti",
+    "esito": "tenere",
+    "motivo": "I criteri e le formule dell'Allegato C non sono disponibili, quindi non si possono stimare i punteggi."
+   },
+   {
+    "titolo": "Verifica di congruità con offerta unica",
+    "esito": "scartare",
+    "motivo": "Il caso è marginale (offerta unica); la formulazione è comprensibile: la verifica scatta se il ribasso è superiore al 10%."
+   },
+   {
+    "titolo": "Garanzia di cauzione provvisoria: causale CIG da compilare",
+    "esito": "scartare",
+    "motivo": "Il modello di causale va compilato dal concorrente; non è un'anomalia."
+   },
+   {
+    "titolo": "Data di apertura offerte",
+    "esito": "scartare",
+    "motivo": "La possibile variazione è una dicitura standard, con comunicazione tramite Messaggistica."
+   },
+   {
+    "titolo": "Clausola sociale non definita",
+    "esito": "tenere",
+    "motivo": "Indicata solo 'Per memoria': occorre capire se vi siano obblighi di assorbimento del personale."
+   },
+   {
+    "titolo": "Informazioni supplementari del Bando troncate",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta l'importo del Lotto 1 in modo completo; il rilievo non è fondato."
+   },
+   {
+    "titolo": "Mancata comprova dei requisiti di esecuzione: riferimento normativo troncato",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta completo il riferimento (art. 1456 c.c.): il troncamento era solo nella citazione."
+   },
+   {
+    "titolo": "Documenti richiamati ma non forniti",
+    "esito": "tenere",
+    "motivo": "Schema di AQ, Allegati B e C e Condizioni Generali non sono disponibili: pagamenti, SAL, penali e revisione prezzi non sono verificabili."
    }
   ],
   "segnalazioni": [
-   "Il Bando indica 'Valore stimato al netto dell'IVA: 176 137 609,01 EUR' nella sezione dei luoghi di esecuzione (Piemonte, Emilia-Romagna), non riconducibile al Lotto 4 (Lazio): verificare a quale lotto si riferisce.",
-   "Nel Disciplinare la validità dell'offerta è riportata come '270' senza unità di misura (refuso).",
-   "Date: la scadenza offerte (15/02/2027) e quesiti (01/02/2027) sono future rispetto ad oggi (23/12/2026); nessuna data già passata."
+   "Nel dato 'importo_totale' e 'lavori_a_ribasso' conviene indicare che 114.213.750,00 = lavori 110.475.354,00 + oneri sicurezza 3.738.396,00, non un errore.",
+   "Il Bando riporta per un lotto lavori a misura di € 127.195.909,56 (non Lotto 4): non confondere con il Lotto 4.",
+   "Il Bando indica Piemonte ed Emilia-Romagna come luoghi di esecuzione nel contesto della durata: sono riferiti al Lotto 1, non al Lotto 4.",
+   "La validità dell'offerta nel Disciplinare è scritta 'per 270 dalla data' senza unità di misura (refuso)."
   ]
  }
 }

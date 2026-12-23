@@ -110,7 +110,8 @@ def controlla(cig, info, valore=None):
         somma = round(sum(x["imp"] for x in v), 2)
         dich = computo.totali_dichiarati(d.get("testo") or "")
         nome = os.path.basename(d.get("nome", ""))
-        ok = any(abs(somma - t) <= max(1, 0.001 * t) for t in dich)
+        # torna anche se la somma è l'importo di gara (lavori + sicurezza) e il totale scritto è solo la parte ribassabile (Tarquinia)
+        ok = any(abs(somma - t) <= max(1, 0.001 * t) for t in dich) or bool(valore and v and abs(somma - valore) <= max(1, 0.001 * valore))
         letti.append({"file": nome, "voci": len(v), "somma": somma, "totale_scritto": max(dich) if dich else None,
                       "torna": ok if dich else None})
         if dich and not ok:

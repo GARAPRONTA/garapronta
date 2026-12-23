@@ -1575,7 +1575,8 @@ def analisi_computo(it, giorno=None):
             if not migliore.get("solo_sicurezza"):
                 if tot < 1000:
                     migliore["affidabile"], migliore["motivo_lettura"] = False, f"il totale letto ({euro(tot)}) è troppo basso per un computo dei lavori"
-                elif not migliore.get("unito") and _dich and not any(abs(_somma - d) <= max(1, 0.001 * d) for d in _dich):
+                elif not migliore.get("unito") and _dich and not any(abs(_somma - d) <= max(1, 0.001 * d) for d in _dich) \
+                        and not (base and abs(_somma - base) <= max(1, 0.001 * base)):      # lavori + sicurezza = importo di gara: torna
                     # CONTROLLO AL CENTESIMO: il computo scrive il suo totale; se le voci lette non lo rifanno, non mostro cifre
                     migliore["affidabile"] = False
                     migliore["motivo_lettura"] = (f"le voci lette sommano {euro(_somma)}, ma il computo riporta un totale di "
@@ -2071,9 +2072,10 @@ def classi_analisi(it):
         m = re.match(r"(O[GS])\s?(\d{1,2})(?:\s?-\s?([AB]))?\b(.*)", z, re.S)
         if not m:
             continue
-        c, coda = f"{m[1]}{m[2]}" + (f"-{m[3]}" if m[3] else ""), m[4]
-        k = (re.match(r"([^.;·]{0,60}?)\b(?:[Cc]lassific\w+|[Cc]lasse|cl\.|CLASSIFICA|CLASSE)\s+(VIII|VII|VI|IV[\s-]?(?:bis|BIS)|IV|V|III[\s-]?(?:bis|BIS)|III|II|I)\b(.{0,45})", coda)
-             or re.match(r"(\s*)(VIII|VII|VI|IV[\s-]?(?:bis|BIS)|IV|V|III[\s-]?(?:bis|BIS)|III|II|I)(?=\s*(?:[,;.(·]|$|e\s*$|prevalente))(.{0,45})", coda))
+        c, coda = f"{m[1]}{int(m[2])}" + (f"-{m[3]}" if m[3] else ""), m[4]
+        CLS = r"(VIII|VII|VI|IV[\s-]?(?:bis|BIS)|IV|V|III[\s-]?(?:bis|BIS)|III|II|I)"
+        k = (re.match(r"((?:[^.;·]|\.(?=\d)){0,70}?)\b(?:[Cc]lassific\w+|[Cc]lasse|[Cc]lass\.|[Cc]l\.|CLASSIFICA|CLASSE|CL\.)\s*" + CLS + r"\b(.{0,45})", coda, re.S)
+             or re.match(r"(\s*)" + CLS + r"(?=\s*(?:[,;.(·]|$|e\s*$|prevalente))(.{0,45})", coda, re.S))
         if not k:
             continue
         cl = re.sub(r"[\s-]?BIS", "-BIS", k[2].upper())
@@ -2095,8 +2097,8 @@ def prevalente_scritta(it):
         m = re.match(r"(O[GS])\s?(\d{1,2})(?:\s?-\s?([AB]))?\b(.*)", z, re.S)
         dopo = re.search(r"(?<!alla )(?<!della )(?<!nella )(?<!sola )prevalente\s*[:(]?\s*(?:è\s+(?:la\s+)?)?$", z, re.I)
         if m:
-            c, coda = f"{m[1]}{m[2]}" + (f"-{m[3]}" if m[3] else ""), m[4][:dopo.start() - len(z)] if dopo else m[4]
-            if prima or re.match(r"(?:(?!scorporabil|secondari|\. )[\s\S]){0,60}?(?<!categoria )(?<!alla )(?<!della )(?<!nella )(?<!sola )\bprevalente\b", coda, re.I) \
+            c, coda = f"{m[1]}{int(m[2])}" + (f"-{m[3]}" if m[3] else ""), m[4][:dopo.start() - len(z)] if dopo else m[4]
+            if prima or re.match(r"(?:(?!scorporabil|secondari|(?<!cl)(?<!class)\. )[\s\S]){0,60}?(?<!categoria )(?<!alla )(?<!della )(?<!nella )(?<!sola )\bprevalente\b", coda, re.I) \
                     or re.match(r"[^.;]{0,40}\(?(?:SOA |unica )?categoria prevalente", coda, re.I):
                 trovate.add(c)
         prima = bool(dopo)
@@ -2122,7 +2124,8 @@ def blocco_partecipa(a, it, rq):
         cl, imp = letti.get(x["cat"].replace(" ", "").upper()) or (None, None)
         if not cl or cl not in scala:
             continue
-        if not x.get("importo") and imp and (not v or imp <= v * 1.35):
+        # gare a lotti: la tabella letta in automatico può essere quella di un altro lotto (Rai Saxa Rubra), l'analisi è del lotto giusto
+        if imp and (not v or imp <= v * 1.35) and (not x.get("importo") or abs(x["importo"] / imp - 1) > .01):
             x["importo"] = imp
         calc = _cl_min(x.get("importo"))
         if not calc or scala.index(cl) - scala.index(calc) not in (0, 1):
