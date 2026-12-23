@@ -106,9 +106,10 @@
   "ente": "Ministero Infrastrutture e Trasporti-alle Oopp Lazio Abruzzo Sardegna Sede di Roma",
   "giorno": "2026/11/20",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "mancano 1 documenti dei 13 elencati sulla pagina"
+  "certa": true,
+  "problemi": [],
+  "non_pubblicati": [
+   "il progetto: l'ente lo tiene in una cartella online protetta. Link e password sono sulla pagina della gara"
   ],
   "computi": []
  },
@@ -552,10 +553,8 @@
   "ente": "Risorse per Roma S.p.a.",
   "giorno": "2026/12/15",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "mancano 2 documenti dei 7 elencati sulla pagina"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BE442231AD": {
@@ -1180,14 +1179,32 @@
   "ente": "Comune di Casoli",
   "giorno": "2026/12/21",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "mancano 1 documenti dei 5 elencati sulla pagina"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "10 - COMPUTO METRICO ESTIMATIVO rev. 1-signed-signed.pdf",
+    "voci": 676,
+    "somma": 1819229.02,
+    "totale_scritto": 1819229.02,
+    "torna": true
+   },
+   {
+    "file": "16 - COMPUTO METRICO COSTI DELLA SICUREZZA-signed-signed.pdf",
+    "voci": 20,
+    "somma": 81581.21,
+    "totale_scritto": 81581.21,
+    "torna": true
+   },
+   {
+    "file": "25 - COMPUTO METRICO PER REVISIONE PREZZI-signed.pdf",
+    "voci": 676,
+    "somma": 1819229.02,
+    "totale_scritto": 1819229.02,
+    "torna": true
+   }
   ],
-  "non_pubblicati": [
-   "gli elaborati del progetto: le regole di gara li citano, ma non sono tra i documenti pubblicati"
-  ],
-  "computi": []
+  "valore_gara": 1819229.02
  },
  "BE63FE6CD8": {
   "ente": "Anas - Societa' per Azioni",
