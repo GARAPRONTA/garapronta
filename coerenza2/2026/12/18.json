@@ -3,92 +3,77 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: richiesta? Di che importo?",
-    "dettaglio": "Il disciplinare la richiede a pena di esclusione, ma l'importo è in bianco; nello stesso paragrafo compare anche la formula 'NON è richiesta la cauzione provvisoria'. Incide sul costo della fideiussione e sui documenti da presentare per non essere esclusi.",
-    "domanda": "La garanzia provvisoria è richiesta? Se sì, di quale importo o percentuale, con quali riduzioni?",
+    "titolo": "Garanzia provvisoria: richiesta o no, e per quale importo",
+    "dettaglio": "Il testo chiede la garanzia provvisoria a pena di esclusione, ma l'importo è lasciato in bianco. Poco dopo restano l'alternativa \"NON è richiesta\" e una nota sull'art. 53, secondo cui di norma non si richiede. Senza chiarimento non si può quantificare il costo della fideiussione né evitare il rischio di esclusione.",
+    "domanda": "La garanzia provvisoria è richiesta per questa gara? In caso affermativo, quale è l'importo esatto (e la percentuale applicata)?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §8 Cauzione",
-      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
+      "dove": "Disciplinare, punto 8",
+      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a €"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §8 Cauzione",
-      "testo": "NON è richiesta la cauzione provvisoria"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, documenti busta A",
-      "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"
+      "dove": "Disciplinare, nota 12 al punto 8",
+      "testo": "la stazione appaltante non richiede le garanzie provvisorie salvo che"
      }
     ]
    },
    {
-    "titolo": "Corrispettivo: a misura o a corpo?",
-    "dettaglio": "L'importo a ribasso (952.194,91 €) è indicato tutto a misura, ma il punto 3.6 elenca anche le opzioni a corpo e il testo sull'offerta cita sia l'appalto a misura sia il caso B a corpo. Cambia il modo di formulare l'offerta e chi porta il rischio sulle quantità.",
-    "domanda": "Il corrispettivo è a misura? Si conferma che l'offerta consiste in un ribasso percentuale sull'elenco prezzi?",
+    "titolo": "Foro competente o arbitrato ANAC: quale clausola vale",
+    "dettaglio": "Il punto 26 riporta due clausole opposte separate da \"oppure\": Foro di Frosinone con arbitrato escluso, oppure arbitrato presso la Camera arbitrale ANAC. Cambiano sede, costi e tempi delle controversie.",
+    "domanda": "Quale delle due clausole del punto 26 si applica: Foro di Frosinone con esclusione dell'arbitrato, oppure arbitrato presso la Camera arbitrale ANAC?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 26",
+      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 26",
+      "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
+     }
+    ]
+   },
+   {
+    "titolo": "Offerte anomale: criteri di definizione in bianco",
+    "dettaglio": "Il punto 16 contiene una prima formulazione in bianco e, dopo \"oppure\", la regola dei quattro quinti dei punti massimi (con almeno tre offerte ammesse). Non è chiaro quale valga, e questo guida la strategia di prezzo.",
+    "domanda": "Per individuare le offerte anormalmente basse si applica la regola dei quattro quinti dei punti massimi, o altro criterio? La prima formulazione del punto 16 è in bianco.",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 16",
+      "testo": "Sono considerate anormalmente basse le offerte che presentano sia i punti relativi al prezzo, sia la somma dei punti relativi agli altri elementi di valutazione"
+     }
+    ]
+   },
+   {
+    "titolo": "Data della prima seduta pubblica incoerente con la scadenza",
+    "dettaglio": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza delle offerte (17/01/2027); portale e timing indicano apertura il 18/01/2027.",
+    "domanda": "La prima seduta pubblica si svolge l'11/01/2027 o il 18/01/2027?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 22",
+      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
+     }
+    ]
+   },
+   {
+    "titolo": "Formula del punteggio prezzo: lineare o bilineare",
+    "dettaglio": "Il prezzo vale 20 punti con formula lineare Ci = Rmax/Ra, dove Ra è il valore imponibile offerto comprensivo di manodopera e sicurezza. Resta riportata anche la formula bilineare, con X da scegliere.",
+    "domanda": "Per il punteggio economico si applica solo la formula lineare Ci = Rmax/Ra? In caso di formula bilineare, quale valore di X si applica?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
       "dove": "Disciplinare, offerta economica",
-      "testo": "appalto con corrispettivo a misura"
+      "testo": "Punteggio ottenuto= 20 x Ci"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, domanda di partecipazione",
-      "testo": "caso B: corrispettivo a corpo (alternativa B.2 offerta a prezzi unitari)"
-     }
-    ]
-   },
-   {
-    "titolo": "Data di apertura delle buste: 11/01 o 18/01/2027?",
-    "dettaglio": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Il timing di gara e il portale indicano l'apertura della documentazione amministrativa il 18/01/2027.",
-    "domanda": "La prima seduta pubblica è il 18/01/2027 e non l'11/01/2027?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §22",
-      "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."
-     },
-     {
-      "doc": "modello5.timinggara.g225.signed.pdf",
-      "dove": "Timing di gara, fasi",
-      "testo": "Apertura della documentazione amministrativa 18/01/2027 09:00"
-     }
-    ]
-   },
-   {
-    "titolo": "Avvalimento: sostituzione ausiliario in 30 o 10 giorni?",
-    "dettaglio": "Lo stesso articolo dà 30 giorni per sostituire l'ausiliario e poco dopo 10 giorni a pena di esclusione. Se si usa l'avvalimento, il termine sbagliato può portare all'esclusione.",
-    "domanda": "Qual è il termine per sostituire l'ausiliario: 30 o 10 giorni?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, avvalimento",
-      "testo": "il concorrente sostituisce l’ausiliario entro 30 (trenta) giorni decorrenti dal ricevimento della richiesta da parte della stazione appaltante."
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, avvalimento",
-      "testo": "L’operatore economico può indicare un altro ausiliario nel termine di dieci giorni, pena l’esclusione dalla gara."
-     }
-    ]
-   },
-   {
-    "titolo": "Importo base: 1.453.252,54 € o 1.500.552,93 €?",
-    "dettaglio": "Il portale indica 'Importo base' 1.453.252,54 €, il disciplinare 1.500.552,93 € totali, di cui 952.194,91 € soggetti a ribasso. Il prezzo del punteggio economico è calcolato sul valore offerto comprensivo di ribasso, sicurezza e manodopera.",
-    "domanda": "Si conferma che l'importo a base di gara è 1.500.552,93 € e che il ribasso si applica solo ai 952.194,91 €?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, §3.4",
-      "testo": "importo complessivo dei lavori: euro 1.500.552,93"
-     },
-     {
-      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Pagina portale",
-      "testo": "Importo base € 1.453.252,54"
+      "dove": "Disciplinare, offerta economica",
+      "testo": "Ra = valore dell’offerta del concorrente i-esimo, pari al valore imponibile (al netto dell’iva) offerto per l’esecuzione del lavoro,"
      }
     ]
    }

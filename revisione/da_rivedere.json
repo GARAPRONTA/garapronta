@@ -773,30 +773,31 @@
  },
  "BE5EDD1062": {
   "giorno": "2026/12/18",
-  "scritta": "2026-12-22 10:05",
-  "costo_$": 0.164,
+  "scritta": "2026-12-23 01:00",
+  "costo_$": 0.175,
   "citazioni_scartate": [],
-  "numeri_da_verificare": [],
+  "numeri_da_verificare": [
+   "05/01/2027"
+  ],
   "rivista": true,
-  "rivista_il": "2026-12-22",
+  "rivista_il": "2026-12-23",
   "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
   "documenti_riletti": 2,
   "documenti_non_entrati": [],
   "correzioni": [
-   "Subappalto: riscritto fedelmente al §20 (il concorrente indica le lavorazioni; altrimenti vietato).",
-   "Sopralluogo: aggiunti termine di richiesta (48 ore prima della scadenza chiarimenti) e modalità autonoma.",
-   "Esonero patente a crediti: SOA 'pari o superiore alla III' (non 'almeno III bis'); fonte corretta.",
-   "Rimosso 'Il portale dice Criterio... risposte entro 11/01/2027': data calcolata senza regola e incompatibile con le fonti; lasciata la regola dei sei giorni.",
-   "Varianti: tolta dai chiarimenti (il §14 è alternativa di modello e il testo ammette solo 'non ammesse' in modo non ambiguo); sostituita con la discordanza sull'importo base.",
-   "Citazione sulla nota 12 sostituita con la frase 'NON è richiesta la cauzione provvisoria', presente nel §8; la nota 12 non è una contraddizione specifica.",
-   "Corretta la dicitura 'uno delle vie' e 'migliorie valutate'; la descrizione dei lavori non sostiene che le migliorie riguardino solo pavimentazione.",
-   "Aggiunte cause di esclusione sui computi metrici di busta B e C e sull'indicazione dei costi di manodopera e sicurezza.",
-   "Importo base del portale spiegato (somma di ribasso e manodopera).",
-   "Fonte del criterio, offerta e punti corretta ai paragrafi §13 e §20."
+   "Patto di integrità: tolto 'obbligatorio' generico e precisato che va allegato nella busta A, con esclusione in caso di mancata accettazione.",
+   "Patente a crediti: non è obbligatoria in assoluto, c'è l'alternativa di esenzione per SOA in classifica pari o superiore alla III.",
+   "Sopralluogo: la richiesta serve solo se non autonomo; aggiunti sopralluogo autonomo e fasce pomeridiane martedì e giovedì.",
+   "Garanzia: aggiunta validità 180 giorni.",
+   "Criterio: aggiunti i punteggi B (12) e C (2) e i computi metrici richiesti a pena di esclusione.",
+   "Lavori: corretto 'scuole' in istituti scolastici, parere Soprintendenza non 'favorevole' ma 'ottenuto' (il testo non dice favorevole), migliorie più complete.",
+   "Offerta: aggiunta incoerenza tra prima seduta pubblica 11/01/2027 (punto 22) e apertura 18/01/2027, e data offerta economica 28/01/2027; il punto 17 citato per la scadenza è in realtà il punto 20.",
+   "Chiarire: sostituita la formula sulla soglia 4/5 con domanda più fedele al testo e aggiunto il punto sulla data della prima seduta; tolto 'validità richiesta' dalla domanda sulla garanzia.",
+   "Manodopera: 'oneri scorporabili' reso come costi della manodopera, come da portale."
   ],
   "dubbi": [
-   "Quantità e lavorazioni del progetto esecutivo non verificabili: i documenti di gara forniti non le contengono (progetto solo via link esterno).",
-   "Importo della garanzia provvisoria e eventuali riduzioni non determinabili dai documenti."
+   "Il programma non ha ritrovato la data 05/01/2027 negli originali: è calcolata (48 ore prima del 07/01/2027 ore 12:00) e applicata solo alla richiesta di sopralluogo accompagnato.",
+   "La data di apertura offerte economiche (28/01/2027) dipende dai lavori della commissione."
   ],
   "citazioni_scartate_revisione": [],
   "costo_revisione_$": 0.094
@@ -1073,5 +1074,40 @@
   ],
   "citazioni_scartate_revisione": [],
   "costo_revisione_$": 0.737
+ },
+ "BE63FE6CD8": {
+  "giorno": "2026/12/21",
+  "scritta": "2026-12-23 01:00",
+  "costo_$": 0.46,
+  "citazioni_scartate": [],
+  "numeri_da_verificare": [
+   "323.316,67",
+   "16/01/2027",
+   "15/01/2027"
+  ],
+  "rivista": true,
+  "rivista_il": "2026-12-23",
+  "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
+  "documenti_riletti": 5,
+  "documenti_non_entrati": [],
+  "correzioni": [
+   "Lavori: tolto «circa» da € 323.316,67 e aggiunta la differenza col CSA Norme Tecniche, che indica € 323.316,66. I due importi sommano rispettivamente 969.950,01 e 969.949,98.",
+   "Lavori: la cisterna da 10.000 litri è dotazione del deposito per il pronto intervento (CSA Norme Tecniche, art. 5), non del servizio invernale. Il servizio invernale richiede 13 mezzi, di cui 3 pale o escavatori.",
+   "Lavori: aggiunti reperibilità h24, arrivo entro 60 minuti, squadra minima e dotazioni. Specificato che il divieto di lavorare con nebbia o neve ammette l'eccezione degli interventi indifferibili.",
+   "Garanzia: aggiunta la validità di 180 giorni della provvisoria.",
+   "Subappalto: la dichiarazione va nella Lettera ufficiale Allegato 1. Il DGUE è richiesto solo per il subappalto qualificante. Segnalato il contrasto con il CSA Parte I sulla cascata.",
+   "Chiarire: la voce 1680 è un prezzo al metro (€ 0,66), non € 5,67 al m². Quel prezzo è della voce 1683 (arresto, zebrature, frecce). Corretto titolo, dettaglio e domanda.",
+   "Chiarire: sostituito il punto sul foro. La citazione dello Schema di contratto non è verificabile nei documenti e negli appunti forniti. Inserito al suo posto il contrasto sul subappalto a cascata, documentato.",
+   "Chiarire (garanzia definitiva): tolto «circa un milione» e «circa € 50.000»; indicati € 49.952,50 e € 99.905,00 calcolati sull'importo.",
+   "Attenzione: il contributo ANAC è condizione di ammissibilità e sanabile con soccorso istruttorio se non risulta registrato, non una causa di esclusione diretta. Aggiunte penali e sanzioni. Il terzo punto contraddittorio è ora il subappalto a cascata, al posto del foro.",
+   "Date di quesiti, offerta, risposte (16/01/2027) e registrazione (15/01/2027): verificate. Nel testo ho scritto la regola di calcolo accanto alle date."
+  ],
+  "dubbi": [
+   "Foro per le controversie sul contratto: il CSA Parte I indica il Giudice ordinario. Lo Schema di contratto (Allegato 5) non mi è stato fornito, quindi non posso verificare se prevede un foro diverso. Il Disciplinare indica il TAR solo per gli atti di gara.",
+   "La differenza di un centesimo tra € 323.316,67 (Stima) e € 323.316,66 (CSA Norme Tecniche) deriva dall'arrotondamento, ma non è esplicitata nei documenti.",
+   "Il testo dell'Elenco Prezzi (voce 1683 e unità di misura) non è tra i documenti forniti per intero: l'incongruenza si basa sugli appunti con citazioni."
+  ],
+  "citazioni_scartate_revisione": [],
+  "costo_revisione_$": 0.431
  }
 }

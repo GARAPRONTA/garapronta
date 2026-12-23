@@ -1,0 +1,460 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 999.050,00 (lavori € 969.950,00 + oneri sicurezza € 29.100,00 non ribassabili), al netto IVA; valore globale con quinto € 1.198.860,00. Importo lavori discordante tra documenti: vedi contraddizioni.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "L’importo complessivo dell’appalto è pari ad € 999.050,00 di cui € 969.950,00 per lavori"},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "Il valore globale stimato dell’appalto è pari ad € 999.050,00 al netto di IVA"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "Ribasso unico percentuale offerto sull'intero importo ribassabile a base d'asta, comprensivo della manodopera e al netto dei costi della sicurezza. Base del ribasso non uniforme nei CSA (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "la percentuale di ribasso indicata dal concorrente deve essere applicata all’intero importo ribassabile a base d’asta, comprensivo del costo della manodopera e al netto dei costi della sicurezza."},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "l’importo sarà calcolato applicando il ribasso offerto sull'importo base di gara depurato dei suoi oneri della sicurezza e non anche dei costi della manodopera."}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 174.591,00 stimati, già inclusi nei lavori soggetti a ribasso; applicato art. 41 co. 14 D.Lgs. 36/2023. Costo manodopera in offerta immodificabile; si adotta la tabella provinciale più alta.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "comprensivi di € 174.591,00 per incidenza della manodopera"},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "Per i costi della manodopera, stimati in € 174.591,00 e già inclusi nell’importo di € 969.950,00 dei lavori"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 29.100,00, non soggetti a ribasso d'asta; in offerta si dichiara che sono totalmente compensati dall'importo indicato nella documentazione di gara.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "oltre € 29.100,00 per oneri della sicurezza non soggetti a ribasso d’asta"},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "€ 29.100,00 per oneri della sicurezza, non assoggettati a ribasso d’asta."}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura, categoria OG3 (Disciplinare, Bando, schema contratto). Il CSA Parte I cita anche lavori a corpo: discordanza segnalata tra le contraddizioni.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Il contratto sarà stipulato a misura"},
+      {"doc": "08_CSA_Parte II_REV.pdf", "testo": "L’appalto sarà stipulato interamente “a misura”, nelle proporzioni e nelle classi d’opere di seguito descritte."}
+    ]
+  },
+  "durata": {
+    "valore": "1095 giorni naturali e consecutivi dalla consegna dei lavori. Procedimento: 5 mesi dalla pubblicazione del bando all'aggiudicazione efficace, più eventuale mese per verifica anomalia. Premio di accelerazione: discordante.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "La durata dell’appalto è di 1095 giorni naturali e consecutivi, dalla data della consegna dei lavori."},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "Durata di 1095 giorni."}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Il Disciplinare indica manutenzione ricorrente con Ordini di Servizio, tempistica variabile, non premio di accelerazione. Il CSA Parte I e lo schema di contratto richiamano l'Accordo Quadro: contraddizione da verificare.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "si tratta di attività di manutenzione ricorrente da effettuarsi mediante appositi Ordini di Servizio"},
+      {"doc": "07_CSA_Parte I.pdf", "testo": "Il Contratto di appalto, ivi incluso l’Accordo Quadro, può essere risolto da Anas"}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG3 prevalente, importo € 999.050,00, classifica III, assoggettabile ad avvalimento. Attestazione SOA in corso di validità; con SOA inferiore alla III serve la patente a crediti. Rinnovo: richiesta almeno 90 giorni prima della scadenza.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Categoria prevalente: OG3 (strade autostrade, ponti, viadotti, ferrovie, metropolitane) importo € 999.050,00 classifica III° assoggettabile ad avvalimento"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Le imprese in possesso dell’attestazione di qualificazione SOA in classifica inferiore alla III°, oltre all'Attestazione SOA, sono tenute al possesso della patente a crediti"}
+    ]
+  },
+  "subappalto": {
+    "valore": "OG3 subappaltabile nel limite inferiore al 50%, non ulteriormente subappaltabile. Subappalto vietato se non dichiarato in offerta e nel DGUE a pena di esclusione. Integrale e prevalente esecuzione non subappaltabili. Obbligo PMI 20%.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "subappaltabile nella misura massima inferiore al 50% ai sensi dell’art. 119 co.2, del Codice non ulteriormente subappaltabile"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "in mancanza di tale indicazione il subappalto è vietato."}
+    ]
+  },
+  "criterio": {
+    "valore": "Minor prezzo ai sensi dell'art. 108 comma 1 D.Lgs. 36/2023, con applicazione dell'art. 54 per offerte anormalmente basse; verifica anomalia solo con almeno 5 offerte ammesse.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "CRITERIO DI AGGIUDICAZIONE: minor prezzo ai sensi dell’art. 108, comma 1 del Codice;"},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "l’appalto sarà aggiudicato con il criterio del minor prezzo e con l’applicazione dell’articolo 54 del D.Lgs."}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Ribasso unico in cifre e lettere con 3 decimali, prevale il valore in lettere in caso di discordanza. Metodo A per la soglia di anomalia (Allegato II.2). In caso di ribassi uguali, sorteggio.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "ribasso unico – espresso in cifre ed in lettere – offerto sull’elenco prezzi posto a base di gara con 3 (tre) cifre decimali"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "prescelto tra quelli indicato nell’Allegato II.2 è METODO A."}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Esclusione automatica delle offerte con ribasso pari o superiore alla soglia di anomalia se almeno 5 offerte ammesse; sotto 5 la soglia non si calcola. Offerte prive di qualificazione inammissibili; ribassi negativi oltre la base inammissibili.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "si procederà all'esclusione automatica dalla gara delle offerte che presentano una percentuale di ribasso pari o superiore alla soglia di anomalia"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "sono inammissibili le offerte prive della qualificazione richiesta dal presente Disciplinare."}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Non obbligatorio; facoltà di prendere visione delle aree. Il CSA prevede comunque la dichiarazione di conoscenza dei luoghi e dei rischi alla consegna dei lavori.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Non è previsto l’obbligo di effettuare sopralluogo, fermo restando la facoltà di prendere visione delle aree interessate dall’appalto."},
+      {"doc": "08_CSA_Parte II_REV.pdf", "testo": "delle quali l’appaltatore dichiara di aver preso completa ed esatta conoscenza."}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "Termine perentorio ore 12:00 del 22/01/2027 sul Portale Acquisti ANAS, a pena di esclusione. Offerta vincolante 180 giorni dalla scadenza.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "entro il termine perentorio delle ore 12:00 del giorno 22/01/2027"},
+      {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "Le offerte digitali, corredate dalla documentazione richiesta, dovranno pervenire sul Portale Acquisti ANAS (https://acquisti.stradeanas.it), a pena di esclusione, entro le ore 12.00 del giorno 22/01/2027."}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Quesiti via Messaggi RDO entro il 12/01/2027 ore 12:00. Risposte fornite almeno 6 giorni prima della scadenza delle offerte.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "entro il giorno 12/01/2027 alle ore 12:00."},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "le risposte a tutte le richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno giorni 6 (sei) prima della scadenza"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria € 9.990,50 (1%), validità 180 giorni con impegno di rinnovo; cauzione via bonifico o PagoPA; fideiussione firmata digitalmente. Definitiva: 5% (Disciplinare) o 10% (CSA): discordanza. CAR pari al contratto; RC terzi massimale 5% min 500.000 max 5.000.000.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria di € 9.990,50 pari all’1% del prezzo a base di appalto."},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "l’aggiudicatario deve presentare la garanzia definitiva pari al 5% dell’importo contrattuale secondo lo schema tipo di cui all’art. 117 comma 12 del Codice."}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione del prezzo 20% sul valore del contratto. SAL al raggiungimento di € 250.000,00 netti; ritenuta di garanzia 0,50%; saldo dopo collaudo; cessione crediti solo con approvazione ANAS. Pagamenti subordinati a DURC e fatture elettroniche con CIG/CUP.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "l’anticipazione del prezzo sarà calcolata in misura pari al 20% sul valore del contratto di appalto."},
+      {"doc": "08_CSA_Parte II_REV.pdf", "testo": "L’Appaltatore avrà diritto al pagamento in acconto ogni qualvolta il suo credito liquido, al netto di ogni ritenuta, raggiunga la somma di € 250.000,00"}
+    ]
+  },
+  "penali": {
+    "valore": "1‰ giornaliero sull'importo netto per ritardo nell'ultimazione; 1/10 della penale per ritardo nel PED; 1‰ degli oneri sicurezza per ritardo documentazione sicurezza; penali pronto intervento da € 200 a € 2.000. Tetto 10% dell'importo, oppure limite art. 126 (discordanza).",
+    "citazioni": [
+      {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "Per ogni giorno di ritardo nell’ultimazione dei lavori, in confronto al termine sopra fissato, sarà applicata una penale pari all’uno per mille dell’importo netto contrattuale."},
+      {"doc": "08_CSA_Parte II_REV.pdf", "testo": "non potrà comunque superare il 10% (dieci per cento) dell’importo del contratto, salvo il danno ulteriore."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 165,00 per il lotto, pagamento verificato prima della valutazione (mancato pagamento = esclusione). Bollo, registro e spese contrattuali a carico dell'aggiudicatario.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Il contributo è dovuto per il lotto per il quale si presenta offerta nella misura di € 165,00 (euro centosessantacinque)."},
+      {"doc": "07_CSA_Parte I.pdf", "testo": "Saranno, inoltre, a carico dell’Aggiudicatario tutte le spese di bollo, di registro e quelle propedeutiche"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Iscrizione CCIAA o albo artigiani; no illeciti professionali (art. 98); antimafia e white list; patente a crediti se SOA inferiore alla III; oltre 50 dipendenti: ultimo rapporto personale pena esclusione. Avvalimento: contratto e risorse obbligatori, ausiliario sostituibile in 10 giorni, no per requisiti generali. Consorzi e RTI con responsabilità solidale. Requisiti via FVOE 2.0 con CIG. Paesi terzi esclusi se senza accordo UE.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Iscrizione nel Registro tenuto dalla Camera di commercio industria, artigianato e agricoltura oppure nel registro delle commissioni provinciali per l’artigianato per attività coerenti con quelle oggetto della presente procedura"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e di idoneità professionale."}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Procedura aperta telematica (RDO) sul Portale Acquisti ANAS; registrazione entro 7 giorni prima della scadenza; firma digitale su ogni singolo documento; offerta economica nella busta economica (Allegato 4); avvalimento nella Busta di Qualifica; RTI: trasmissione dalla capogruppo; comunicazioni via Messaggi.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Per poter presentare offerta è necessario possedere una utenza valida (username e password) sul Portale."},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "La registrazione dovrà avvenire entro 7 (sette) giorni antecedenti il termine di presentazione delle offerte."}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Pronto intervento per ripristino urgente della sicurezza, ordinaria manutenzione, interventi anche notturni ed eventuale sgombero neve e antighiaccio su strade statali ANAS, Centro di Manutenzione B di Teramo, per un periodo triennale.",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Pronto Intervento per il ripristino urgente delle condizioni di sicurezza, nonché per l’esecuzione di lavori di ordinaria manutenzione, interventi anche notturni ed eventuale servizio di sgombero neve e antighiaccio"},
+      {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "relativamente del Centro di Manutenzione B per un periodo triennale."}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Nessun computo quantitativo leggibile. Tratti: SS16, SS80, SS80 var, SS80 Racc (computata doppia), SS81, SS260, SS150, SS259, SS553. Dotazione minima invernale 13 mezzi, di cui 3 pale/escavatori; cisterna min. 10.000 litri.",
+    "citazioni": [
+      {"doc": "04_Stima Lavori.pdf", "testo": "Centro B 80 RACC RACCORDO DI TERAMO (DOPPIA) 0,000 17341,000 34682,000"},
+      {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "una dotazione minima di 13 mezzi (comprensivi di 3 pale caricatrici e/o escavatori)"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Prima di ogni intervento: autorizzazioni ANAS per lavori sulla sede stradale e autorizzazione del personale ANAS o Polizia di Stato. Deviazioni su strade di altri enti con accordo preventivo. Notifica preliminare ASL a cura del committente. Tabelle di cantiere obbligatorie oltre 7 giorni.",
+    "citazioni": [
+      {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "dovranno aver ottenuto le autorizzazioni necessarie, richieste da Anas, per lo svolgimento di lavori lungo la sede stradale, nonchè l’autorizzazione del personale ANAS o della Polizia di Stato."},
+      {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "Quando l’esecuzione di lavori richiede la deviazione su strade appartenenti ad altri Enti proprietari o concessionari occorre l’accordo preventivo di questi ultimi."}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Nessuna attività con scarsa visibilità (nebbia, neve); delimitazione notturna con luci ad alta visibilità; divieto di deposito sulla sede stradale aperta al traffico; accesso mezzi solo a cantiere delimitato; rischio interferenziale con traffico e presenza di più soggetti; lavori in galleria con rischi elettrici.",
+    "citazioni": [
+      {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "Nessuna attività potrà essere svolta nel caso di scarsa o limitata visibilità, come ad esempio per la presenza di nebbia o di precipitazioni nevose"},
+      {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "E’ vietato qualsiasi collocazione di deposito e stoccaggio sia di materiali, attrezzature che di rifiuti sulla sede stradale aperta al traffico."}
+    ]
+  },
+  "committente": {
+    "valore": "Anas S.p.A., Struttura Territoriale Abruzzo e Molise, Centro di Manutenzione B di Teramo. RUP: Ing. Michele Consumini nel Disciplinare; Ing. Marco Bosio negli atti tecnici (discordanza).",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "di competenza del Centro di Manutenzione B di Teramo - Struttura Territoriale Anas Abruzzo e Molise"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Il Responsabile Unico del Progetto ai sensi dell’art. 15 del Codice è l’Ing. Michele Consumini"}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Impugnativa degli atti di gara davanti al TAR competente (ricorso entro 30 giorni). Per il contratto, discordanza: Giudice ordinario (CSA Parte I) oppure Giudice Civile Sezione Specializzata in materia di impresa di L'Aquila (schema).",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Il Foro territorialmente competente per l’eventuale impugnativa degli atti della procedura concorsuale è il Tribunale Amministrativo Regionale competente per territorio."},
+      {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "devolute alla competenza del Giudice Civile, Sezione Specializzata in materia di impresa di L’Aquila."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "Finanziamento fondi F03/MR (perizia CDG-0433328-I del 14/05/2026; decisione di contrarre CDG-0756605-I del 10/08/2026). CCNL Edile F012, ATECO 42.11.00, anche per subappaltatori. CAM strade applicabili. Clausola sociale. Patto di integrità Abruzzo. Inversione procedimentale: verifica requisiti solo sul primo classificato. Lotto unico (discordanza con il Bando).",
+    "citazioni": [
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Il lotto è finanziato con fondi Voce di Budget F03/MR"},
+      {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "la stazione appaltante ha stabilito di ricorrere all’inversione procedimentale procedendo all’esame della documentazione amministrativa, del Concorrente risultato primo in graduatoria."}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo lavori: 969.950,00 contro 999.050,00",
+      "dettaglio": "Il PSC indica 969.950,00 come importo lavori con oneri inclusi; la stima e il Bando riportano 999.050,00 come importo lavori (categoria OG3), con oneri compresi in 999.050,00 e 969.950,00 come base ribassabile. Verificare la base d'asta sugli originali.",
+      "citazioni": [
+        {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "Importo lavori: 969.950,00 euro di cui oneri della sicurezza: 29.100,00 euro"},
+        {"doc": "04_Stima Lavori.pdf", "testo": "TOTALI 364 315,000 29 100,00 323 316,67 323 316,67 323 316,67 969 950,00 999 050,00"}
+      ]
+    },
+    {
+      "titolo": "Base di applicazione del ribasso",
+      "dettaglio": "Il CSA Parte II esclude gli oneri dal ribasso; le Norme Tecniche applicano il ribasso alla base aumentata degli oneri, pur dichiarandoli non soggetti a ribasso.",
+      "citazioni": [
+        {"doc": "08_CSA_Parte II_REV.pdf", "testo": "Nel totale dell’appalto di 999.050,00 sono compresi gli oneri per la sicurezza, D.Lgs. 81/2008 non assoggettabili a ribasso"},
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "applicato all’importo a base di appalto aumentato degli oneri per la sicurezza non soggetti a ribasso"}
+      ]
+    },
+    {
+      "titolo": "Lavori a corpo o a misura",
+      "dettaglio": "Il CSA Parte I richiama lavori a corpo; il CSA Parte II dichiara appalto interamente a misura, con importo a corpo zero.",
+      "citazioni": [
+        {"doc": "07_CSA_Parte I.pdf", "testo": "Nel corrispettivo per l’esecuzione dei lavori a corpo si intende sempre compresa ogni spesa occorrente per dare l’opera compiuta"},
+        {"doc": "08_CSA_Parte II_REV.pdf", "testo": "L’appalto sarà stipulato interamente “a misura”, nelle proporzioni e nelle classi d’opere di seguito descritte."}
+      ]
+    },
+    {
+      "titolo": "Premio di accelerazione",
+      "dettaglio": "Il Disciplinare esclude il premio di accelerazione; il CSA Parte I lo prevede in caso di ultimazione anticipata.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "non è previsto il premio di accelerazione in quanto si tratta di attività di manutenzione ricorrente"},
+        {"doc": "07_CSA_Parte I.pdf", "testo": "Sarà riconosciuto un premio di accelerazione all'Appaltatore se l'ultimazione dei lavori avviene in anticipo"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva: 5% o 10%",
+      "dettaglio": "Il Disciplinare richiede il 5% ex art. 117 c.12; il CSA Parte I richiede il 10% dell'importo contrattuale con aumento per ribassi superiori al 10%.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "l’aggiudicatario deve presentare la garanzia definitiva pari al 5% dell’importo contrattuale secondo lo schema tipo di cui all’art. 117 comma 12 del Codice."},
+        {"doc": "07_CSA_Parte I.pdf", "testo": "L’importo della garanzia definitiva è pari al 10% dell'importo contrattuale."}
+      ]
+    },
+    {
+      "titolo": "Massimale RC verso terzi",
+      "dettaglio": "Il Disciplinare fissa il massimale al 5% della somma assicurata (min 500.000, max 5.000.000); lo schema di contratto indica un massimale di 500.000 euro.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "il cui massimale è pari al 5% della somma assicurata per le opere con un minimo di 500.000 euro ed un massimo di 5.000.000 di euro."},
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "per un massimale contro la responsabilità civile verso terzi di € 500.000,00"}
+      ]
+    },
+    {
+      "titolo": "Tetto delle penali",
+      "dettaglio": "Il CSA Parte I limita le penali al limite dell'art. 126 comma 1 del Codice; il CSA Parte II e lo schema indicano il 10% dell'importo contrattuale.",
+      "citazioni": [
+        {"doc": "07_CSA_Parte I.pdf", "testo": "l'importo complessivo non può superare il limite previsto dall'art.126, comma 1 Codice"},
+        {"doc": "08_CSA_Parte II_REV.pdf", "testo": "non potrà comunque superare il 10% (dieci per cento) dell’importo del contratto, salvo il danno ulteriore."}
+      ]
+    },
+    {
+      "titolo": "Foro competente per il contratto",
+      "dettaglio": "Il Disciplinare e il Bando indicano il TAR per gli atti di gara; il CSA Parte I devolve al Giudice ordinario; lo schema indica il Giudice Civile Sezione Specializzata di L'Aquila.",
+      "citazioni": [
+        {"doc": "07_CSA_Parte I.pdf", "testo": "saranno devolute al Giudice ordinario."},
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "devolute alla competenza del Giudice Civile, Sezione Specializzata in materia di impresa di L’Aquila."}
+      ]
+    },
+    {
+      "titolo": "RUP",
+      "dettaglio": "Il Disciplinare nomina RUP l'Ing. Michele Consumini; le Norme Tecniche e il PSC indicano l'Ing. Marco Bosio come responsabile del procedimento.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Il Responsabile Unico del Progetto ai sensi dell’art. 15 del Codice è l’Ing. Michele Consumini"},
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "Il Responsabile del Procedimento (ing. Marco BOSIO)"}
+      ]
+    },
+    {
+      "titolo": "Lotto unico o più lotti",
+      "dettaglio": "Il Bando indica che l'appalto è suddiviso in lotti, ma poi descrive un unico lotto.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "Questo appalto è suddiviso in lotti:"},
+        {"doc": "0_AQLAV015-26_Bando_1195442.22-12-2026.pdf", "testo": "L’appalto è costituito da un unico lotto in quanto non vi sono criteri funzionali, prestazionali o quantitativi che ne prevedano il ricorso;"}
+      ]
+    },
+    {
+      "titolo": "Natura del contratto: Accordo Quadro o appalto a misura",
+      "dettaglio": "Il Disciplinare esclude l'accordo quadro (manutenzione ricorrente con Ordini di Servizio); il CSA Parte I e lo schema richiamano l'Accordo Quadro e la procedura AQAILAV015-26.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "si tratta di attività di manutenzione ricorrente da effettuarsi mediante appositi Ordini di Servizio"},
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "Anas, con bando di gara ___________, ha indetto una procedura aperta AQAILAV015-26"}
+      ]
+    },
+    {
+      "titolo": "Revisione prezzi",
+      "dettaglio": "Il CSA Norme Tecniche esclude la revisione prezzi; il Disciplinare prevede revisione automatica oltre il 3% (90% dell'eccedenza) e il Bando richiama l'art. 60 e l'art. 119 c.2-bis.",
+      "citazioni": [
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "Non è ammessa la facoltà di procedere alla revisione dei prezzi contrattuali e non si applica il 1° comma dell’art. 1664 del Codice Civile."},
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "la revisione verrà applicata nella misura del 90% del valore eccedente la variazione del 3% in relazione alle lavorazioni eseguite."}
+      ]
+    },
+    {
+      "titolo": "Listino prezzi di riferimento",
+      "dettaglio": "Il CSA Parte II cita il Listino ANAS 2025 Rev.1; la Relazione progettuale e il Disciplinare citano il Listino 2026 Rev.1.",
+      "citazioni": [
+        {"doc": "08_CSA_Parte II_REV.pdf", "testo": "I prezzi adottati sono stati desunti dai Listino Prezzi ANAS 2025 Rev.1 e Manutenzione Ricorrente 2025 Rev.1."},
+        {"doc": "02_Relazione Progettista_.pdf", "testo": "I prezzi adottati sono stati desunti dai Listino Prezzi ANAS 2026 Rev.1 e Manutenzione Ricorrente 2026 Rev.1."}
+      ]
+    },
+    {
+      "titolo": "Riferimento normativo per il recesso",
+      "dettaglio": "Il CSA Parte I richiama l'art. 123 del Codice (D.Lgs. 36/2023); le Norme Tecniche citano l'art. 123 del D.Lgs. 32/2023.",
+      "citazioni": [
+        {"doc": "07_CSA_Parte I.pdf", "testo": "secondo le modalità e criteri di cui all’art. 123 del Codice"},
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "ai sensi dell’art. 123 del D.Lgs. n. 32/2023"}
+      ]
+    },
+    {
+      "titolo": "Riferimento al correttivo del Codice",
+      "dettaglio": "Lo stesso decreto correttivo del 31/12/2024 è citato come n. 209 in un punto e come n. 145/2000 in un altro (probabile errore di impaginazione).",
+      "citazioni": [
+        {"doc": "07_CSA_Parte I.pdf", "testo": "Ad oggi si fa riferimento al D.lgs. 36/2023 come modificato dal Decreto Legislativo 31 dicembre 2024, n. 209"},
+        {"doc": "07_CSA_Parte I.pdf", "testo": "Decreto Legislativo 31 dicembre 2024, n. 145/2000"}
+      ]
+    },
+    {
+      "titolo": "Revisione del modello Avviso/Rapporto di Pronto Intervento",
+      "dettaglio": "Il modello IT.MO.05.51 è indicato Rev. 2 nelle Norme Tecniche e Rev. 1.0 nella copertina della Parte 2.",
+      "citazioni": [
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "il modello IT.MO.05.51 – Rev. 2 (allegato 1)"},
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "IT.MO.05.51 - Rev. 1.0 Pronto Intervento - Servizi invernali antighiaccio e sgombero neve"}
+      ]
+    },
+    {
+      "titolo": "Fuso orario per la scadenza",
+      "dettaglio": "Il Disciplinare indica Europe/Rome; le istruzioni del Portale indicano Europe/Brussels.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "il fuso orario corretto da indicare è CEST/CET – Central European Time (Europe/Rome)."},
+        {"doc": "Allegato 7_Istruzioni Jaggaer Company.pdf", "testo": "il fuso orario corretto da indicare per l’Italia è “CEST/CET - Central European Time (Europe/Brussels)”."}
+      ]
+    },
+    {
+      "titolo": "Strade e tratti dell'appalto",
+      "dettaglio": "Lo schema di contratto indica la S.S. 553 come 'Vibrata'; il PSC indica la S.S. 259 come 'Vibrata' e la S.S. 553 come 'Atri'.",
+      "citazioni": [
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "\"Vibrata\" tra i km 0+400 e km 22+036 - S.S. 553 \"Atri\" tra i km 0+000 e 40+180"},
+        {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "259 “Vibrata” tra i km 0+400 e km 22+036 – S.S.553 “Atri” tra i km 0+000 e 40+180, di competenza del Centro di Manutenzione B di Teramo"}
+      ]
+    },
+    {
+      "titolo": "Periodo di riferimento dei prezzi invernali",
+      "dettaglio": "L'elenco prezzi riporta stagioni invernali 2021-2023; la stima riporta annualità 2027-2029.",
+      "citazioni": [
+        {"doc": "05_Elenco Prezzi.pdf", "testo": "Stagione 2021-2022 e 2022-2023 - AQMRF8B23”"},
+        {"doc": "04_Stima Lavori.pdf", "testo": "€ 2027 2028 2029 €"}
+      ]
+    },
+    {
+      "titolo": "Data informativa antimafia",
+      "dettaglio": "L'informativa antimafia risulta richiesta il 15/05/2025, anteriore al progetto del 14/05/2026.",
+      "citazioni": [
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "ha richiesto in data 15/05/2025 l’informativa antimafia, ex art. 91"},
+        {"doc": "01_Elenco Elaborati.pdf", "testo": "Perizia N° CDG-0433328-Int. del 14/05/2026"}
+      ]
+    },
+    {
+      "titolo": "Area di accumulo del materiale di risulta",
+      "dettaglio": "Il PSC indica in un passaggio che l'area è indicata dalla Direzione Lavori e in un altro dalla committenza.",
+      "citazioni": [
+        {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "Il materiale di risulta dello scavo sarà accumulato in area indicata dalla Direzione Lavori se smaltito in tempi successivi."},
+        {"doc": "12_Piano Di Sicurezza e Coordinamento.pdf", "testo": "Il materiale di risulta dello scavo/accantonamento sarà accumulato in area indicata dalla committenza, ed asportato in tempi successivi, se necessario."}
+      ]
+    },
+    {
+      "titolo": "Unità di misura nella segnaletica orizzontale",
+      "dettaglio": "Alcune voci di segnaletica sono descritte a metro lineare ma il prezzo è espresso a metro quadro.",
+      "citazioni": [
+        {"doc": "05_Elenco Prezzi.pdf", "testo": "Per ogni metro lineare effettivamente ricoperto."},
+        {"doc": "05_Elenco Prezzi.pdf", "testo": "euro (cinque/67) m² 5,67"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Quadro economico della perizia: totale di € 1.009.460,00 con somme a disposizione € 10.410,00, diverso dall'importo a base d'appalto di € 999.050,00. IVA indicata € 221.991,00, che non corrisponde al 22% né dell'importo totale né dei lavori.",
+      "citazioni": [
+        {"doc": "02_Relazione Progettista_.pdf", "testo": "IMPORTO TOTALE PERIZIA 1.009.460,00"},
+        {"doc": "02_Relazione Progettista_.pdf", "testo": "IVA 22,00% € € 221.991,00"}
+      ]
+    },
+    {
+      "punto": "Lavori a corpo: nel quadro economico l'importo è vuoto, quindi non è chiaro se esista una quota a corpo.",
+      "citazioni": [
+        {"doc": "02_Relazione Progettista_.pdf", "testo": "a.2 LAVORI A CORPO €"}
+      ]
+    },
+    {
+      "punto": "Lo schema di contratto contiene campi da compilare (ribasso, importo netto, costo manodopera) che vanno completati in offerta.",
+      "citazioni": [
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "di avere offerto il ribasso percentuale unico del ………. e quindi per un importo netto di ……….."},
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "di avere stimato in € _________ i costi della manodopera da sostenere per tutta la durata dei lavori"}
+      ]
+    },
+    {
+      "punto": "Il computo metrico e le quantità dei lavori non sono leggibili nei documenti forniti; non è possibile verificare la stima delle quantità.",
+      "citazioni": [
+        {"doc": "04_Stima Lavori.pdf", "testo": "(nessun testo presente)"}
+      ]
+    },
+    {
+      "punto": "Elenco prezzi sicurezza non leggibile nel documento fornito: incidenza sicurezza da verificare.",
+      "citazioni": [
+        {"doc": "11_Elenco Prezzi Sicurezza.pdf", "testo": "(nessun testo presente)"}
+      ]
+    },
+    {
+      "punto": "Penali pronto intervento: soglia di ritardo in minuti lasciata in bianco nel testo.",
+      "citazioni": [
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "Per ritardo nell’arrivo della squadra di pronto intervento oltre i ………..(…………… ) minuti dalla chiamata, per ogni quarto d’ora o frazione di ritardo, sanzione di"}
+      ]
+    },
+    {
+      "punto": "Nel listino per la fornitura materiali il gruppo 'AREA CENTRO' non riporta Teramo: verificare l'area di riferimento dei prezzi.",
+      "citazioni": [
+        {"doc": "05_Elenco Prezzi.pdf", "testo": "AREA CENTRO. AN, FI, PG, RM, AQ"}
+      ]
+    },
+    {
+      "punto": "Voci dell'elenco prezzi con testo troncato: la descrizione della voce 2307 non è completa nel documento.",
+      "citazioni": [
+        {"doc": "05_Elenco Prezzi.pdf", "testo": "Giunzione realizzata a bicchiere ad elettrofusione o con guarnizioni elastomeriche di tenuta in EPDM o realizzata con"}
+      ]
+    },
+    {
+      "punto": "Voce dell'elenco prezzi con soggetto indicato come 'ditta appaltante', in contrasto con il resto della voce.",
+      "citazioni": [
+        {"doc": "05_Elenco Prezzi.pdf", "testo": "Secondo le previsioni di capitolato, per km di pavimentazione stradale da trattare con ogni onere e materiale a carico della"}
+      ]
+    },
+    {
+      "punto": "Richiesta di attivazione del pronto intervento: testo interrotto a fine parte; modalità di trasmissione da completare.",
+      "citazioni": [
+        {"doc": "09_CSA_Norme Tecniche_rev.pdf", "testo": "La richiesta di attivazione dell’intervento, trasmessa da ANAS all’indirizzo comunicato"}
+      ]
+    },
+    {
+      "punto": "Dichiarazioni sulla gestione della manodopera richieste con Allegato 4 bis, documento non presente nei documenti forniti.",
+      "citazioni": [
+        {"doc": "0_AQLAV015-26_Disciplinare_1195477.22-12-2026.pdf", "testo": "Dichiarazioni relative alla gestione della manodopera di cui all’Allegato 4 bis;"}
+      ]
+    },
+    {
+      "punto": "Decorrenza della revisione prezzi indicata come gennaio 2027, da verificare con le norme richiamate.",
+      "citazioni": [
+        {"doc": "Allegato 5_Schema di contratto.pdf", "testo": "il corrispettivo dovuto all’Appaltatore/Subappaltatore sarà oggetto di revisione nel rispetto di quanto previsto dalla norma."}
+      ]
+    },
+    {
+      "punto": "Sezione sulla strada statale 150 e sulla SS80 Racc: la SS80 Racc è computata come doppia nella stima; verificare la lunghezza effettiva computata.",
+      "citazioni": [
+        {"doc": "04_Stima Lavori.pdf", "testo": "Centro B 80 RACC RACCORDO DI TERAMO (DOPPIA) 0,000 17341,000 34682,000"}
+      ]
+    }
+  ]
+}
+```
