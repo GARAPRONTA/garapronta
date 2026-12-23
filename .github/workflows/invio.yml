@@ -41,6 +41,8 @@ jobs:
           BREVO_LIST_ID: '5'
         run: |
           python tools/enti_web.py
+          python tools/abbonati.py gare | tail -1 || true
+          python tools/controllo_certosino.py | tail -1 || true
           python pipeline/garapronta.py
           # ultimo controllo sul prodotto finito: pagina = analisi = ANAC. Non blocca mai l'email: se si rompe, arriva l'avviso
           timeout 420 python tools/controllo_finale.py || echo "Controllo finale non riuscito"

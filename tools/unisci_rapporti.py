@@ -57,8 +57,39 @@ def unisci_testi():
             print(f"  {p}: rimessi {len(mancano)} documenti già letti da un altro giro")
 
 
+def unisci_dizionari():
+    """Riassunti e punti da chiarire ({CIG: ...} per giorno): unione a tre vie, gara per gara. Se un altro giro ha scritto o cambiato una
+    gara che qui non è stata toccata, vale la sua (il 23/12/2026 le analisi Rai erano sparite così)."""
+    base = subprocess.run(["git", "merge-base", "HEAD", "origin/main"], capture_output=True, text=True).stdout.strip()
+    nomi = subprocess.run(["git", "diff", "--name-only", "origin/main", "--", "resoconti", "coerenza2"], capture_output=True, text=True).stdout.split("\n")
+
+    def leggi(v, p):
+        r = subprocess.run(["git", "show", f"{v}:{p}"], capture_output=True, text=True)
+        return json.loads(r.stdout) if r.returncode == 0 else {}
+    for p in sorted(x for x in nomi if x.endswith(".json")):
+        try:
+            rem, vecchio = leggi("origin/main", p), leggi(base, p) if base else {}
+            loc = json.load(open(p)) if os.path.exists(p) else {}
+        except Exception as e:
+            print("  non unito", p, repr(e)[:80])
+            continue
+        if not all(isinstance(x, dict) for x in (rem, vecchio, loc)):
+            continue
+        n = 0
+        for c, x in rem.items():
+            if loc.get(c) == x or loc.get(c) != vecchio.get(c):       # uguale, oppure cambiata (o tolta) apposta in questo giro
+                continue
+            loc[c] = x
+            n += 1
+        if n:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            json.dump(loc, open(p, "w"), ensure_ascii=False, indent=1)
+            print(f"  {p}: prese {n} gare da un altro giro")
+
+
 def main():
     unisci_testi()
+    unisci_dizionari()
     nomi = subprocess.run(["git", "ls-files", "-m", "-o", "--exclude-standard", "testi/*/*/*/rapporto.json"],
                           capture_output=True, text=True).stdout.split()
     nomi += subprocess.run(["git", "diff", "--name-only", "origin/main", "--", "testi/*/*/*/rapporto.json"],

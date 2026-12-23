@@ -37,10 +37,13 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python tools/revisione_api.py
       - name: Schede
-        run: python tools/abbonati.py schede | tail -2 || true
+        run: |
+          python tools/abbonati.py gare | tail -1 || true
+          python tools/controllo_certosino.py | tail -1 || true
+          python tools/abbonati.py schede | tail -2 || true
       - name: Salva
         if: always()
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           git add -A analisi/ resoconti/ coerenza2/ revisione/ g/ abbonati/ && git commit -q -m "Catena di analisi $(date -u +%F)" || exit 0
-          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 7; done; exit 1
+          for i in 1 2 3 4 5; do git fetch -q origin main && python tools/unisci_rapporti.py && git add -A testi/ resoconti/ coerenza2/ && (git diff --cached --quiet || git commit -q -m "Registri e riassunti uniti"); git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 7; done; exit 1
