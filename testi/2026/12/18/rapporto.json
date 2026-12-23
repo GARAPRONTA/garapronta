@@ -168,7 +168,7 @@
   ],
   "traccia_server": [
    "[browser] aperta https://sismaischia.acquistitelematici.it/ · titolo 'OK'",
-   "[jaggaer] home senza link esop/bandi_avvisi: https://sismaischia.acquistitelematici.it/ · link: 0 · testo: '200 OK\\n\\n38e01b42a9cbffded2152556a65a4983'"
+   "[jaggaer] home senza link esop/bandi_avvisi: https://sismaischia.acquistitelematici.it/ · link: 0 · testo: '200 OK\\n\\n2b5f754e01f60be4f44dcee9df5a1676'"
   ],
   "non_scesi": []
  },
@@ -360,9 +360,9 @@
   ],
   "traccia_server": [
    "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17980 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1798054239782.3 · link nella pagina: 37",
-   "[trova] codice CTLAV008-26 non presente nella pagina https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true& (link: 37)"
+   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17979 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
+   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1797925015088.1 · link nella pagina: 32",
+   "[trova] codice CTLAV008-26 non presente nella pagina https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true& (link: 32)"
   ],
   "non_scesi": []
  },
@@ -997,7 +997,6 @@
   "elencati": 11,
   "scaricati": 11,
   "mancanti": 0,
-  "non_scesi": [],
   "non_letti": [
    "ALLEGATI AMMINISTRATIVI.zip/ALLEGATI AMMINISTRATIVI/All 3.2 DGUE.xml",
    "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/Allegato 3-7a - Modello A1 scheda informativa servizi - Copia.odp",
@@ -1005,7 +1004,8 @@
   ],
   "traccia": [
    "[mepa] 11 documenti elencati, 11 scaricati"
-  ]
+  ],
+  "non_scesi": []
  },
  {
   "cig": "BE5EDD1062",
@@ -1019,8 +1019,8 @@
   "elencati": 3,
   "scaricati": 3,
   "mancanti": 0,
-  "non_scesi": [],
   "non_letti": [],
-  "traccia": []
+  "traccia": [],
+  "non_scesi": []
  }
 ]
