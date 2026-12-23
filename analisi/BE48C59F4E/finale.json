@@ -1,0 +1,489 @@
+{
+ "cig": "BE48C59F4E",
+ "pubblicata": "2026-12-15",
+ "anac": {
+  "importo": 5355000,
+  "scadenza": "2027-01-18"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 5.355.000,00 € = 5.355.000,00 € (bando/disciplinare); coincide con il valore ANAC (5.355.000,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 18/01/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 18/01/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (2 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "5.355.000,00 € = 5.355.000,00 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€5.355.000 = €5.100.000 lavori + €255.000 sicurezza, IVA esclusa; confermato dalla pagina portale. La frase 'comprensivo dei costi della sicurezza' è coerente con il totale che include la sicurezza."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "Ribasso unico sui prezzi unitari, non sull'importo massimo. Base €5.100.000 confermata dal portale."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€1.874.250 confermati nel disciplinare, nel CSA e sul portale."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€255.000 non ribassabili, coerenti in disciplinare, schema di contratto e portale."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Lavori a misura. Lo schema di contratto contiene un refuso ('parte a corpo e parte a misura') ma precisa che i lavori sono interamente a misura."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "48 mesi con proroga di 12 mesi confermati. Ma il disciplinare dice 'Non sono previste opzioni' al punto 3.3, mentre prevede la proroga; i 120 giorni dei contratti attuativi e i 168 del cronoprogramma PFTE sono riferiti a basi diverse."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OS32 IV prevalente, OG1 IV e OS24 III scorporabili. Gli importi per categoria nel CSA (2.350.000 / 2.035.000 / 970.000) sono comprensivi della sicurezza e coerenti con la tabella del disciplinare."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo, 'Solo prezzo' sul portale. Il richiamo all'art. 50 c.4 e all'art. 107 c.3 nel CSA è un riferimento normativo diverso, da non considerare per l'offerta."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare esclude il sopralluogo, il capitolato tecnico prevede l'ispezione prima dell'offerta."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "18/01/2027 ore 12:00, confermata dal portale. Ancora futura rispetto al 23/12/2026."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Portale 08/01/2027 ore 18:00, coerente con i 10 giorni naturali prima della scadenza."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Garanzia provvisoria non richiesta confermata. La base di calcolo del 2% (importo massimo contro prezzo a base di gara) e la percentuale dei contratti attuativi (5% o 8%) presentano divergenze minori fra i documenti."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare indica Risorse per Roma come stazione appaltante, nelle more dell'affidamento delle funzioni di stazione appaltante ausiliaria, per conto del Dipartimento di Roma Capitale. Il PSC cita Roma Capitale come committente."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio per la gara, Foro di Roma per il contratto, arbitrato escluso."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Condizioni confermate dal disciplinare: indicazione in offerta, divieto di integrale o prevalente esecuzione, quota PMI del 20%."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Delibera di approvazione del prezziario/tariffa Regione Lazio 2023",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare cita la DGR n. 101 con due date diverse (14/03/2023 e 14/04/2023). Il CSA conferma il 14/04/2023, quindi la prima è probabilmente un refuso.",
+    "perche_conta": "Non cambia prezzi né requisiti, ma il prezziario di riferimento va identificato correttamente.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la DGR n. 101 della Regione Lazio è del 14/04/2023?"
+   },
+   {
+    "titolo": "Delibera del prezziario Regione Lazio: n. 101 contro n. 178",
+    "esito": "falsa",
+    "motivo": "La DGR n. 101 è la delibera regionale e la DGC n. 178 è l'adozione di Roma Capitale. Sono atti diversi e complementari. La seconda citazione non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oneri della sicurezza: fuori dall'importo o compresi",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione: €5.100.000 di lavori più €255.000 di sicurezza danno €5.355.000, che è l'importo complessivo comprensivo della sicurezza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dei lavori: PSC contro bando",
+    "esito": "falsa",
+    "motivo": "Il PSC è relativo al PFTE e indica un importo presunto dei lavori di quel progetto, non l'importo a base di gara dell'accordo quadro (€5.100.000).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva accordo quadro: base di calcolo",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare calcola il 2% sull'importo massimo dell'accordo quadro, il CSA sul prezzo a base di gara. Le due basi sono sostanzialmente coincidenti (€5.355.000 o €5.100.000 secondo che includa la sicurezza), con differenza di circa €5.100.",
+    "perche_conta": "Cambia leggermente l'importo della fideiussione (circa €107.100 contro €102.000).",
+    "domanda_alla_stazione_appaltante": "Il 2% della garanzia definitiva si calcola su €5.355.000 o su €5.100.000?"
+   },
+   {
+    "titolo": "Garanzia definitiva contratti attuativi: 5% o 8%",
+    "esito": "vera_minore",
+    "motivo": "Il CSA distingue 5% sotto soglia e 8% sopra soglia, il disciplinare cita solo il 5%. Non è una contraddizione netta ma una specificazione.",
+    "perche_conta": "Per i contratti attuativi sopra soglia la garanzia sarebbe più alta.",
+    "domanda_alla_stazione_appaltante": "Per i contratti attuativi sopra soglia si applica l'8%?"
+   },
+   {
+    "titolo": "Anticipazione: 20% o 30%",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA prevede il 20% dell'importo del contratto attuativo, lo schema di contratto attuativo il 30%.",
+    "perche_conta": "Incide su liquidità e importo della garanzia fideiussoria per l'anticipazione.",
+    "domanda_alla_stazione_appaltante": "L'anticipazione sul contratto attuativo è del 20% o del 30%?"
+   },
+   {
+    "titolo": "Recupero dell'anticipazione",
+    "esito": "vera_rilevante",
+    "motivo": "Trattenute del 20% su ogni SAL nel CSA contro il 30% su ogni pagamento nello schema di accordo quadro.",
+    "perche_conta": "Il ritmo di recupero incide sui flussi di cassa.",
+    "domanda_alla_stazione_appaltante": "Qual è la percentuale di recupero dell'anticipazione, 20% o 30%?"
+   },
+   {
+    "titolo": "Acconti in corso d'opera: 30% o 50%",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA prevede SAL al 30% dell'importo con minimo €100.000, lo schema di contratto attuativo, in deroga, al 50%.",
+    "perche_conta": "Cambia la frequenza dei pagamenti e il fabbisogno finanziario.",
+    "domanda_alla_stazione_appaltante": "Per gli acconti vale la soglia del 30% o del 50%?"
+   },
+   {
+    "titolo": "Criterio di aggiudicazione: riferimento normativo",
+    "esito": "vera_minore",
+    "motivo": "Il criterio è comunque il minor prezzo; cambiano solo i riferimenti normativi (art. 108 c.1 contro art. 50 c.4, art. 107 c.3 contro inversione procedimentale).",
+    "perche_conta": "Non cambia l'offerta, ma conviene essere sicuri sul regime di esclusione automatica delle offerte anomale.",
+    "domanda_alla_stazione_appaltante": "Si conferma che prevale il disciplinare, con inversione procedimentale ex art. 108?"
+   },
+   {
+    "titolo": "Sopralluogo: previsto o non previsto",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare dice 'Non è previsto sopralluogo', mentre il capitolato tecnico impone l'ispezione prima dell'offerta e il CSA la presa visione prima di ogni contratto attuativo.",
+    "perche_conta": "Se richiesto, la mancanza potrebbe comportare l'esclusione o il rifiuto dell'intervento.",
+    "domanda_alla_stazione_appaltante": "Il sopralluogo è obbligatorio per la presentazione dell'offerta? Va allegata una dichiarazione?"
+   },
+   {
+    "titolo": "Opzioni di proroga",
+    "esito": "vera_rilevante",
+    "motivo": "Il punto 3.3 dice 'Non sono previste opzioni', mentre il punto 3.1 riserva una proroga temporale di 12 mesi.",
+    "perche_conta": "La durata potenziale passa da 48 a 60 mesi, con effetti su impegno, prezzi e garanzie.",
+    "domanda_alla_stazione_appaltante": "La proroga di 12 mesi è prevista?"
+   },
+   {
+    "titolo": "Durata dei lavori: 120 giorni o 168 giorni",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare fissa 120 giorni per l'ultimazione (caso di due chioschi nello stesso contratto), mentre il cronoprogramma del PFTE indica 168 giorni per l'intero intervento. Le basi possono essere diverse, ma il termine contrattuale è un fattore di rischio per penali.",
+    "perche_conta": "Incide su organizzazione del cantiere e penali.",
+    "domanda_alla_stazione_appaltante": "Il termine di 120 giorni sostituisce il cronoprogramma di 168 giorni? A quale intervento si riferisce?"
+   },
+   {
+    "titolo": "Committente",
+    "esito": "falsa",
+    "motivo": "Risorse per Roma agisce come stazione appaltante per conto di Roma Capitale, che è il committente; il PSC cita Roma Capitale e il coordinatore appartiene a Risorse per Roma. La prima citazione sul CSA non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di gara",
+    "esito": "vera_minore",
+    "motivo": "Il portale riporta Gara #1146, il DGUE il numero di riferimento 1147.",
+    "perche_conta": "Un errore nel DGUE potrebbe creare confusione; il CIG è comunque unico.",
+    "domanda_alla_stazione_appaltante": "Qual è il numero di riferimento corretto da riportare nel DGUE?"
+   },
+   {
+    "titolo": "Numero di blocchi servizi esistenti",
+    "esito": "vera_minore",
+    "motivo": "Otto blocchi nella relazione idrologica, nove in quella strutturale, nel CSA tecnico e nell'urbanistica. Le planimetrie indicano B1-B9; la demolizione di B9 sembra in appalto.",
+    "perche_conta": "Può influire sulle quantità di demolizione.",
+    "domanda_alla_stazione_appaltante": "I blocchi servizi da demolire sono otto o nove?"
+   },
+   {
+    "titolo": "Numero di chioschi esistenti",
+    "esito": "vera_minore",
+    "motivo": "Cinque chioschi in appalto (C1-C5); il sesto (C6) è oggetto di procedura separata per la demolizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": "Si conferma che i chioschi da demolire sono C1-C5?"
+   },
+   {
+    "titolo": "Numero di nuovi chioschi",
+    "esito": "vera_rilevante",
+    "motivo": "Sette nuovi chioschi (relazione generale) contro otto (sottoservizi). Nelle fasi, C6 e NC1 sono costruiti nella Macrofase 1.",
+    "perche_conta": "Il numero di chioschi da costruire incide sulle quantità e sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Quanti nuovi chioschi sono da costruire, e C6 è compreso?"
+   },
+   {
+    "titolo": "Chioschi nuovi: NC1 o NC1 e NC2",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione generale prevede un solo nuovo chiosco (NC1), quella paesaggistica due (NC1 e NC2). La prima citazione è attribuita a 'VINCA' ma proviene dalla relazione generale.",
+    "perche_conta": "Un chiosco in più è una quantità rilevante per i lavori.",
+    "domanda_alla_stazione_appaltante": "Esiste un chiosco NC2 da realizzare?"
+   },
+   {
+    "titolo": "Chiosco C6: appalto o procedura separata",
+    "esito": "vera_rilevante",
+    "motivo": "La planimetria EG-04 lo esclude dall'appalto ('non oggetto'), ma il cronoprogramma e il PSC prevedono la costruzione di C6 nella Macrofase 1 e l'accesso dal Cancello 8. Solo la demolizione è separata.",
+    "perche_conta": "Cambia l'ambito dei lavori e le quantità.",
+    "domanda_alla_stazione_appaltante": "La ricostruzione del chiosco C6 è compresa nell'appalto, mentre solo la demolizione è esclusa?"
+   },
+   {
+    "titolo": "Demolizione del chiosco C6 e dell'ottavo cancello",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione sottoservizi prevede la demolizione del blocco e chiosco dell'ottavo cancello, mentre gli altri documenti escludono la demolizione di C6.",
+    "perche_conta": "Incide sulle demolizioni a base di gara.",
+    "domanda_alla_stazione_appaltante": "La demolizione del blocco e del chiosco dell'ottavo cancello è compresa nell'appalto?"
+   },
+   {
+    "titolo": "Accesso al chiosco C6 da Cancello 8 e area sotto sequestro",
+    "esito": "vera_rilevante",
+    "motivo": "L'area dell'ottavo cancello è sotto sequestro, ma il piano di cantiere prevede l'accesso al chiosco C6 da lì.",
+    "perche_conta": "Se l'area non è disponibile, il cantiere non può partire e si rischiano ritardi e penali.",
+    "domanda_alla_stazione_appaltante": "L'area del Cancello 8 sarà liberata dal sequestro prima della consegna?"
+   },
+   {
+    "titolo": "Blocchi B3 e B9 e futuro presidio",
+    "esito": "vera_minore",
+    "motivo": "Il cronoprogramma prevede la demolizione di B3 e B9, la planimetria indica un'area di futuro presidio non oggetto dell'appalto, che può non coincidere con B9.",
+    "perche_conta": "Possibile differenza nelle demolizioni.",
+    "domanda_alla_stazione_appaltante": "Il blocco B9 è compreso nelle demolizioni?"
+   },
+   {
+    "titolo": "Superficie complessiva dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "46 ettari nel disciplinare e nel PFTE contro 39 ettari nella relazione paesaggistica.",
+    "perche_conta": "Non cambia prezzo né lavorazioni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie rinaturalizzata",
+    "esito": "vera_minore",
+    "motivo": "Circa 9.400 m² (VINCA) contro circa 9.463 m² (PSC): è un arrotondamento.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie utile lorda totale",
+    "esito": "vera_minore",
+    "motivo": "1.778 + 334 = 2.112 mq, il totale è indicato 'circa 2.100 mq': arrotondamento.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "SUL demolita",
+    "esito": "falsa",
+    "motivo": "I 2.100 mq comprendono blocchi e chioschi, mentre i 1.775 mq si riferiscono a un diverso stralcio e a un diverso insieme di manufatti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie lorda di ciascun nuovo chiosco",
+    "esito": "vera_rilevante",
+    "motivo": "Nella VINCA la superficie è circa 585 mq in un contesto e circa 180 mq in un altro; la relazione generale indica 585 mq lordi di cui 178,5 coperti. Il dato dipende dal significato (area totale o coperta).",
+    "perche_conta": "Dimensione del chiosco incide sui costi.",
+    "domanda_alla_stazione_appaltante": "Qual è la superficie lorda di ciascun nuovo chiosco?"
+   },
+   {
+    "titolo": "Profondità di scavo dei chioschi",
+    "esito": "vera_minore",
+    "motivo": "La tabella riporta 0,50 m per le platee; la nota di circa 80 cm riguarda le aree in prossimità delle vasche di raccolta.",
+    "perche_conta": "Probabilmente basi diverse.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Volume di scavo del chiosco C6",
+    "esito": "falsa",
+    "motivo": "La tabella riporta solo lo scavo di nuova costruzione, la nota il volume totale compresa la demolizione in separata procedura.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Unità di misura dello scavo dei blocchi",
+    "esito": "vera_minore",
+    "motivo": "Lo scavo di B3 è espresso in mq e quello di B9 in mc: probabile refuso su unità di misura.",
+    "perche_conta": "Può creare confusione sulle quantità di terre.",
+    "domanda_alla_stazione_appaltante": "Qual è l'unità di misura corretta per lo scavo di B3?"
+   },
+   {
+    "titolo": "Volume di scavo dei chioschi incluso C6",
+    "esito": "vera_minore",
+    "motivo": "Il totale di 390,54 m³ include C6, la cui demolizione è separata, ma lo scavo per la nuova costruzione può rientrare nell'appalto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Accesso al cantiere",
+    "esito": "vera_minore",
+    "motivo": "Via Litoranea e SP601 sono probabilmente la stessa strada; il PSC cita entrambe le denominazioni.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Interferenza condotta idrica Acea Ato2",
+    "esito": "vera_minore",
+    "motivo": "La tabella segnala 'Interferenza', il testo la esclude presumendo che la condotta sia a quota congrua. Si tratta di una presunzione non verificata.",
+    "perche_conta": "Rischio di interferenza durante gli scavi; il PSC ricorda che non è stato fatto il censimento dei sottoservizi.",
+    "domanda_alla_stazione_appaltante": "Sono disponibili rilievi dei sottoservizi Acea?"
+   },
+   {
+    "titolo": "Destinazione dell'edificio impiantistico",
+    "esito": "vera_minore",
+    "motivo": "Il riferimento a 'tutta la scuola' sembra un residuo di un testo di altro progetto. La seconda citazione non conferma.",
+    "perche_conta": "Errore di redazione senza effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Combustibili fossili e gas metano",
+    "esito": "vera_minore",
+    "motivo": "Gli impianti non usano gas metano, ma c'è un richiamo standard alla pratica per il gas metano: probabile frase tipo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Frequenza di svuotamento della vasca stagna",
+    "esito": "vera_minore",
+    "motivo": "15 giorni contro circa 14 giorni, valori indicativi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Amianto nei manufatti",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione demolizioni esclude amianto, il PSC prescrive campionamento obbligatorio ed eventuale bonifica.",
+    "perche_conta": "Una bonifica non prevista cambierebbe costi e tempi.",
+    "domanda_alla_stazione_appaltante": "È stato fatto il campionamento dell'amianto? Gli oneri di eventuale bonifica sono compresi?"
+   },
+   {
+    "titolo": "Soglie di esposizione al rumore",
+    "esito": "vera_minore",
+    "motivo": "85 dB(A) e 137 dB(C) contro 80 dB(A) e 135 dB(C) per lo stesso valore inferiore di azione; la prima citazione non è stata ritrovata. Il D.Lgs. 81/2008 prevede 80 dB(A) e 135 dB(C).",
+    "perche_conta": "Dettaglio di PSC, nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Esito della movimentazione manuale carichi",
+    "esito": "vera_minore",
+    "motivo": "Dettaglio del PSC analisi rischi.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Proprietà dell'area",
+    "esito": "vera_minore",
+    "motivo": "La relazione idrologica indica proprietà in parte Demanio e in parte Roma Capitale (una sola particella), compatibile con la relazione paesaggistica.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Massimale responsabilità civile",
+    "esito": "falsa",
+    "motivo": "€2.500.000 riguarda la RCT del CSA, €5.000.000 la sezione RC della polizza CAR del contratto attuativo: coperture diverse. Va comunque verificato quale massimale valga per la RCT.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Trasporto massi nella stessa fascia di distanza",
+    "esito": "vera_minore",
+    "motivo": "Le voci F 1.03.2.d e F 1.03.2.f riportano la stessa fascia (151-200 km) con prezzi diversi; la voce f probabilmente è un refuso (oltre 250 km).",
+    "perche_conta": "Improbabile uso nei lavori di questo appalto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Prezzo del punto luce",
+    "esito": "vera_minore",
+    "motivo": "L'esempio usa 15,49 €, la voce di elenco 19,36 €: l'esempio è illustrativo e deriva da una versione precedente del prezziario.",
+    "perche_conta": "Il prezzo valido è quello dell'elenco.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento al CAM Edilizia",
+    "esito": "falsa",
+    "motivo": "Entrambe le citazioni riportano lo stesso D.M. 24 novembre 2025; non c'è alcuna discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Categorie e classifiche SOA",
+    "esito": "scartare",
+    "motivo": "Dato coerente."
+   },
+   {
+    "titolo": "Importo del contratto attuativo e ribasso (campi vuoti)",
+    "esito": "scartare",
+    "motivo": "Campi vuoti nello schema tipo, normali."
+   },
+   {
+    "titolo": "Importo dell'accordo quadro 'comprensivo di IVA' nello schema di contratto",
+    "esito": "tenere",
+    "motivo": "Lo schema parla di importo 'comprensivo di IVA', mentre il disciplinare dice oltre IVA; è un refuso, ma la citazione non è stata ritrovata."
+   },
+   {
+    "titolo": "Percentuale della garanzia definitiva nello schema di accordo quadro",
+    "esito": "scartare",
+    "motivo": "Campo vuoto nello schema tipo."
+   },
+   {
+    "titolo": "Subappalto delle categorie e categoria accessoria",
+    "esito": "scartare",
+    "motivo": "Disciplina coerente con l'art. 119 e il disciplinare."
+   },
+   {
+    "titolo": "Costi di sicurezza aziendali (incidenza vuota)",
+    "esito": "scartare",
+    "motivo": "Campo vuoto normale."
+   },
+   {
+    "titolo": "Incidenza della manodopera del 35%",
+    "esito": "scartare",
+    "motivo": "Il 35% di €5.355.000 non coincide esattamente con €1.874.250 (che è il 35% di €5.355.000), coerente."
+   },
+   {
+    "titolo": "Sicurezza stimata nel PSC di ogni contratto attuativo",
+    "esito": "scartare",
+    "motivo": "Normale per un accordo quadro."
+   },
+   {
+    "titolo": "Demolizione oggetto di altro appalto",
+    "esito": "scartare",
+    "motivo": "Già trattato con il chiosco C6."
+   },
+   {
+    "titolo": "Presa visione dei luoghi prima dell'accettazione dell'intervento",
+    "esito": "tenere",
+    "motivo": "Condizione che, se mancante, equivale a rifiuto dell'intervento: rilevante per il rischio contrattuale e collegata al sopralluogo."
+   },
+   {
+    "titolo": "Edificio non accessibile in fase di rilievo e censimento sottoservizi assente",
+    "esito": "tenere",
+    "motivo": "Rilievi incompleti e censimento sottoservizi non fatto: rischio di imprevisti a carico dell'impresa."
+   },
+   {
+    "titolo": "Falda a modesta profondità negli scavi delle vasche",
+    "esito": "tenere",
+    "motivo": "La citazione non è stata ritrovata, ma è rilevante per il rischio di aggottamento negli scavi fino a 2,80 m se confermata."
+   },
+   {
+    "titolo": "Sovrapprezzo elementi curvi 360%",
+    "esito": "scartare",
+    "motivo": "Voce di prezziario, plausibile e non rilevante."
+   }
+  ],
+  "segnalazioni": [
+   "La data 'ottobre 2026' del PFTE e l'approvazione del progetto sono compatibili con la pubblicazione del 18/12/2026; nessuna data già passata rilevante, scadenza offerte 18/01/2027 ancora futura.",
+   "Nel disciplinare la tabella 2.1 riporta importi per categoria al netto della sicurezza (2.238.095,24 + 1.938.095,24 + 923.809,52 = 5.100.000) diversi dagli importi del CSA (2.350.000 + 2.035.000 + 970.000 = 5.355.000, comprensivi di sicurezza): sono basi diverse, non un errore.",
+   "Diverse citazioni sono state attribuite a documenti sbagliati (es. 'VINCA' per un passo della relazione generale) o non ritrovate negli originali: vanno trattate con cautela.",
+   "Il CSA fa riferimento alla 'pagina portale' per il criterio 'Solo prezzo', coerente con il minor prezzo.",
+   "Il contributo ANAC è di €220,00."
+  ]
+ }
+}
