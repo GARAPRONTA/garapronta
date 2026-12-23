@@ -1,374 +1,405 @@
 ```json
 {
   "importo_totale": {
-    "valore": "Valore complessivo 1.500.552,93 euro (disciplinare e pagina portale). La pagina portale indica anche importo base 1.453.252,54 euro.",
+    "valore": "€ 1.500.552,93, importo complessivo dei lavori, confermato dal portale come valore complessivo. Il dato di 1.900.000,00 (finanziamento) è discordante: vedi contraddizioni.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "importo complessivo dei lavori: euro 1.500.552,93"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo base € 1.453.252,54"}
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Valore complessivo € 1.500.552,93"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "Base d’asta da assoggettare a ribasso: 1.453.252,54 euro secondo la pagina portale (pubblicazione 18/12/2026), che prevale sul disciplinare (952.194,91 euro). Valore rettificato dalla pagina portale; da verificare.",
+    "valore": "Euro 952.194,91 nel disciplinare (importo a base d'asta soggetto a ribasso). Il portale riporta 'Importo base' € 1.453.252,54: discordanza da verificare. In caso di discordanza, prevale il ribasso in lettere.",
     "citazioni": [
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo base € 1.453.252,54"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "importo lavori a base d’asta da assoggettare a ribasso [al netto delle spese di cui ai successivi punti b) e c): euro 952.194,91"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "importo lavori a base d’asta da assoggettare a ribasso [al netto delle spese di cui ai successivi punti b) e c): euro 952.194,91"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo base € 1.453.252,54"}
     ]
   },
   "manodopera": {
-    "valore": "501.057,63 euro, non soggetti a ribasso, scorporati e valutati nella verifica dell’anomalia. Concordante nella pagina portale.",
+    "valore": "Euro 501.057,63, scorporata dall'importo dei lavori e non soggetta a ribasso; da considerare nella verifica di anomalia. Il concorrente deve indicare i costi della manodopera nella dichiarazione d'offerta, a pena di esclusione.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "oneri scorporabili della manodopera (non soggetti a ribasso): euro 501.057,63"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Costi della manodopera € 501.057,63"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "il concorrente deve indicare i costi interni per la sicurezza del lavoro e i costi della manodopera"}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "47.300,39 euro, non soggetti a ribasso. Il concorrente deve indicare i costi interni per la sicurezza del lavoro, a pena di esclusione.",
+    "valore": "Euro 47.300,39, non soggetti a ribasso. Il concorrente deve indicare i costi interni per la sicurezza nella dichiarazione d'offerta, a pena di esclusione.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "oneri per la sicurezza (non soggetti a ribasso): euro 47.300,39"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Costi di sicurezza non soggetti a ribasso € 47.300,39"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "il concorrente deve indicare i costi interni per la sicurezza del lavoro"}
     ]
   },
   "corpo_misura": {
-    "valore": "Appalto a misura, con offerta di ribasso sull’elenco prezzi (952.194,91 euro a misura; lavori a corpo non valorizzati). Il testo contiene alternative non selezionate. Vedi contraddizioni.",
+    "valore": "Appalto a misura per euro 952.194,91; lavori a corpo non valorizzati. Il testo contiene anche un riferimento all'offerta sul prezzo complessivo: vedi contraddizioni. Ribasso sull'elenco prezzi.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "euro 952.194,91 per lavori a misura"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "euro 952.194,91 per lavori a misura • euro .................................... per lavori a corpo"},
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "appalto con corrispettivo a misura offerta di ribasso sull’elenco prezzi"}
     ]
   },
   "durata": {
     "valore": "330 giorni naturali e consecutivi decorrenti dalla data di consegna dei lavori.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "giorni 330 (trecentotrenta) naturali e consecutivi decorrenti dalla data di consegna dei lavori."}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "TERMINE DI ESECUZIONE: giorni 330 (trecentotrenta) naturali e consecutivi decorrenti dalla data di consegna dei lavori."}
     ]
   },
   "accordo_quadro_e_contratti_applicativi": {
-    "valore": "non indicato nei documenti",
-    "citazioni": []
+    "valore": "Non previsti nei passi letti. Presente solo il modulo opzioni con campi vuoti (rinnovo, lavori analoghi, modifiche art. 120) e la proroga tecnica con campi vuoti.",
+    "citazioni": [
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La stazione appaltante si riserva la facoltà, nei limiti di cui all’art. 76, comma 6, del Codice, di affidare"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "D Opzione di proroga tecnica La durata del contratto in corso di esecuzione potrà essere modificata per il tempo strettamente necessario"}
+    ]
   },
   "soa_categorie_classifiche": {
-    "valore": "OG 1 prevalente, classifica III bis, 1.437.560,56 euro (98,92%), qualificazione obbligatoria; OG 11 scorporabile, classifica I, 15.691,98 euro (1,08%). In alternativa alla patente a crediti, SOA in classifica pari o superiore alla III.",
+    "valore": "OG 1 prevalente, classifica III bis, euro 1.437.560,56 (98,92%), subappaltabile nei limiti di legge; OG 11 scorporabile, classifica I, euro 15.691,98 (1,08%). Richiesta attestazione SOA in corso di validità.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "OG 1 si 1.437.560,56 98,92"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "in quanto in possesso dell’attestato di qualificazione SOA in classifica pari o superiore alla III"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Impianti tecnologici OG 11 no 15.691,98 1,08 Scorporabile"}
     ]
   },
   "subappalto": {
-    "valore": "Lavorazioni subappaltabili da indicare in offerta; in mancanza il subappalto è vietato. Non subappaltabile l’integrale né la prevalente esecuzione. Quota minima 20% a PMI.",
+    "valore": "Le lavorazioni da subappaltare devono essere indicate; in mancanza il subappalto è vietato. Non subappaltabili integrale né prevalente esecuzione. Quota minima 20% a PMI. Lavorazioni riservate e divieto di sub-subappalto non compilati.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "In caso di mancata indicazione il subappalto è vietato."},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "in misura non inferiore al 20% delle prestazioni subappaltabili, con piccole e medie imprese"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "I contratti di subappalto sono stipulati, in misura non inferiore al 20% delle prestazioni subappaltabili, con piccole e medie imprese"}
     ]
   },
   "criterio": {
-    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (portale: criterio Qualità prezzo).",
+    "valore": "Offerta economicamente più vantaggiosa (art. 108 D.Lgs. 36/2023), qualità-prezzo, con criteri A (migliorie funzionali), B (migliorie estetiche) e C (sicurezza cantiere).",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’appalto verrà aggiudicato utilizzando il criterio dell’offerta economicamente più vantaggiosa"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’appalto verrà aggiudicato utilizzando il criterio dell’offerta economicamente più vantaggiosa, così come previsto dall’art. 108 del D.Lgs. n. 36/2023 s.m.i.;"},
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Criterio Qualità prezzo"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Tecnica 80 punti (A migliorie funzionali 66; B estetiche 12; C sicurezza 2); economica 20 punti. Formula Ci = Rmax/Ra, Punteggio = 20 x Ci. Formula bilineare alternativa non selezionata; soglia di sbarramento non compilata.",
+    "valore": "Tecnica max 80 punti (A 66, B 12, C 2, somma verificata); economica max 20 punti, formula lineare Ci = Rmax / Ra, punteggio = 20 x Ci. Formula bilineare alternativa non selezionata; soglia di sbarramento tecnica non compilata.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "il punteggio massimo ottenibile con l’offerta tecnica è pari a 80 punti, quello relativo all’offerta economica è pari a 20 punti."},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Ra = valore dell’offerta del concorrente i-esimo, pari al valore imponibile (al netto dell’iva) offerto per l’esecuzione del lavoro, comprensivo di importo soggetto a ribasso, oneri della sicurezza, oneri della manodopera;"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Il punteggio massimo ottenibile con l’offerta tecnica è pari a 80 punti, quello relativo all’offerta economica è pari a 20 punti."},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "A migliorie funzionali 66"}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Offerte anormalmente basse se prezzo e somma degli altri elementi sono entrambi pari o superiori ai 4/5 dei punti massimi; calcolo se offerte ammesse almeno 3. Giustificazioni entro massimo 15 giorni. Offerte plurime o in aumento escluse.",
+    "valore": "Anomalia se punti prezzo e punti altri elementi sono entrambi pari o superiori a 4/5 dei massimi, con almeno tre offerte ammesse. Giustificazioni entro max 15 giorni; mancata presentazione anticipata non causa esclusione. Comunicazioni entro 5 giorni.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Sono considerate anormalmente basse le offerte che presentano sia i punti relativi al prezzo, sia la somma dei punti relativi agli altri elementi di valutazione, entrambi pari o superiori ai quattro quinti"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "A tal fine, assegna un termine non superiore a quindici giorni dal ricevimento della richiesta."}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "entrambi pari o superiori ai quattro quinti dei corrispondenti punti massimi previsti dal bando di gara."},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "provvedendo alle relative comunicazioni entro un termine non superiore a cinque giorni"}
     ]
   },
   "sopralluogo": {
-    "valore": "Sopralluogo richiesto con dichiarazione di presa visione dei luoghi (Modello 3). Richiesta sulla piattaforma almeno 48 ore prima della scadenza dei chiarimenti. Sopralluogo autonomo possibile fino alla scadenza offerte. Mancato sopralluogo causa di esclusione.",
+    "valore": "Obbligatorio; mancata effettuazione causa di esclusione. Accesso con addetto comunale: lunedì-venerdì 9:00-13:00, martedì e giovedì 15:00-17:00, previo appuntamento. Nessun attestato rilasciato: il concorrente autodichiara.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Il sopralluogo autonomo potrà essere effettuato in qualsiasi data antecedente alla scadenza per la presentazione dell’offerta."}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "può essere effettuato nei soli giorni di servizio dal lunedì al venerdì dalle 9:00 alle 13:00 ed il martedì e giovedì dalle 15:00 alle 17:00."}
     ]
   },
   "scadenza_offerte": {
-    "valore": "17/01/2027 ore 23:59, a pena di irricevibilità (concordante con la pagina portale e il timing di gara).",
+    "valore": "17/01/2027 ore 23:59, a pena di irricevibilità. Confermata dalla pagina del portale e dal modello timing.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’offerta deve pervenire entro e non oltre le ore 23:59 del giorno 17/01/2027 a pena di irricevibilità."},
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Scadenza presentazione 17/01/2027 23:59"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "07/01/2027 ore 12:00 per la richiesta di chiarimenti (pagina portale e Modello 5). Risposte almeno sei giorni prima della scadenza offerte.",
+    "valore": "Termine ultimo per la richiesta di chiarimenti 07/01/2027 ore 12:00 (portale e modello timing). Risposte almeno sei giorni prima della scadenza offerte.",
     "citazioni": [
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Richiesta chiarimenti 07/01/2027 12:00"},
-      {"doc": "modello5.timinggara.g225.signed.pdf", "testo": "Termine ultimo per la richiesta di chiarimenti 07/01/2027 12:00"}
+      {"doc": "modello5.timinggara.g225.signed.pdf", "testo": "Termine ultimo per la richiesta di chiarimenti 07/01/2027 12:00"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "verranno fornite almeno sei giorni11 prima della scadenza del termine fissato per la presentazione delle offerte"}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Cauzione provvisoria a pena di esclusione, importo NON compilato (€ __________), base 2% con riduzione possibile. Validità 180 giorni. Esenzione legata alla soglia, campo non compilato. Garanzia definitiva ex art. 117.",
+    "valore": "Garanzia provvisoria: importo non compilato (2% ordinario, riducibile, aumentabile). Obbligo contraddittorio nel testo (richiesta o non richiesta): vedi contraddizioni. Se dovuta, rilascio secondo art. 106 comma 8 e firma da soggetto legittimato. Garanzia definitiva alla stipula su importo contrattuale.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "da una garanzia provvisoria pari a € __________"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "È sanabile, mediante soccorso istruttorio, la mancata presentazione della garanzia provvisoria solo a condizione che sia stata già costituita prima della presentazione dell’offerta."}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "All’atto della stipulazione del contratto, l’aggiudicatario deve presentare la garanzia definitiva da calcolare sull’importo contrattuale"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Aggiornamento indice revisionale con frequenza coincidente con la maturazione dei SAL. Titolo sulle modalità di pagamento presente ma senza contenuto in questa parte.",
+    "valore": "Revisione prezzi: soglia 3% dell'importo complessivo, ristoro del 90% dell'eccedenza. Modalità di pagamento in intestazione, senza contenuto operativo nei passi letti (SAL e anticipazione non individuati).",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "con la frequenza temporale coincidente con la maturazione dei SAL"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "MODALITÀ DI PAGAMENTO DELLE PRESTAZIONI"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "superiore al tre per cento, dell’importo complessivo, i prezzi sono aggiornati nella misura del 90 per cento del valore eccedente la variazione stessa del 3 per cento"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "MODALITÀ DI PAGAMENTO DELLE PRESTAZIONI:"}
     ]
   },
   "penali": {
-    "valore": "Penale calcolata secondo i criteri del capitolato speciale (articolo non compilato). Prestazioni migliorative vincolanti, eventualmente supportate da penali; mancata attuazione grave inadempimento.",
+    "valore": "Penale non quantificata; rinvio al capitolato speciale d'appalto e al contratto. Eventuali penali a supporto delle proposte migliorative.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "stessi criteri stabiliti per il calcolo della penale così come previsto dall’art. … capitolato speciale d’appalto e dal contratto d’appalto."},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "verranno a far parte delle prestazioni contrattuali obbligatorie eventualmente supportate da specifiche penali"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "determinati sulla base degli stessi criteri stabiliti per il calcolo della penale così come previsto dall’art. … capitolato speciale d’appalto e dal contratto d’appalto."},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "verranno a far parte delle prestazioni contrattuali obbligatorie eventualmente supportate da specifiche penali."}
     ]
   },
   "anac_bollo": {
-    "valore": "Contributo ANAC: ricevuta unica. CIG richiesto direttamente sulla piattaforma dal 1/1/2024. Imposta di bollo di 16,00 euro via @e.bollo, bonifico per esteri o marca da bollo con seriale.",
+    "valore": "CIG BE5EDD1062 e CUP G82H25000240005 (portale). Contributo ANAC: ricevuta da allegare in busta A. Imposta di bollo € 16,00 via @e.bollo, con copia pdf del contrassegno obbligatoria. Il disciplinare riporta il CIG come da acquisire in fase di indizione.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "dal 1 gennaio 2024, la richiesta del CIG (Codice Identificativo Gara) da parte delle Pubbliche Amministrazioni avviene direttamente sulla piattaforma certificata"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "CIG BE5EDD1062 CUP G82H25000240005"},
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di € 16,00 viene effettuato o tramite il servizio @e.bollo dell'Agenzia delle Entrate"}
     ]
   },
   "condizioni_partecipazione": {
-    "valore": "Requisiti di ordine generale artt. 94 e 95 D.Lgs. 36/2023; SOA in corso di validità oppure patente a crediti obbligatoria; avvalimento escluso per ordine generale e CCIAA; white list, patto di integrità e divieto ex art. 53 c.16-ter da verificare.",
+    "valore": "Soggetti ex art. 65 c.2 D.Lgs. 36/2023; requisiti ex artt. 94-95 con self-cleaning salvo irregolarità contributive e fiscali; SOA in corso di validità; avvalimento escluso per ordine generale e iscrizione CCIAA; patto di integrità obbligatorio; patente a crediti (esonero con SOA pari o superiore alla III); white list condizionale.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "i partecipanti devono essere in possesso dei requisiti di ordine generale ai sensi dell’artt. 94 e 95 del D.Lgs. n."},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "essere in possesso della “Patente a crediti per la sicurezza nei cantieri edili”, obbligatoria"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Requisiti di ordine speciale: Attestazione rilasciata da società di attestazione (SOA)"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La mancata accettazione delle clausole contenute nel protocollo di legalità patto di integrità costituisce causa di esclusione dalla gara"}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Procedura telematica sulla piattaforma Asmecomm, offerta in tre buste virtuali A (amministrativa), B (tecnica), C (economica). Offerte fuori piattaforma non valide. Firma digitale; file pdf o p7m. Avviare le attività con anticipo.",
+    "valore": "Procedura telematica aperta sulla PAD Asmecomm (il disciplinare parla di procedura negoziata: vedi contraddizioni). Offerta in tre buste A, B, C; formati pdf e p7m; firma digitale; offerte fuori piattaforma non valide. Domanda con DGUE e modelli.",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’offerta è costituita da tre buste virtuali, rispettivamente “A – Documentazione amministrativa”, “ B - Offerta tecnica”, “C - Offerta economica”"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle previste nel presente disciplinare"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La presente procedura è interamente svolta tramite la PAD (Piattaforma di approvvigionamento digitale) Asmecomm"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Sono accettati esclusivamente files con i formati pdf e p7m."}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Messa in sicurezza e riqualificazione urbana dell’area pubblica in località Vascello (rotonda Viale Guglielmo Marconi, Ferentino FR): realizzazione di area a terrazzo con sottostante parcheggio. Edifici ad uso civile ai soli fini del certificato di esecuzione.",
+    "valore": "Realizzazione di terrazzo con sottostante parcheggio, messa in sicurezza e riqualificazione urbana dell'area pubblica in località Vascello, rotonda di Viale Guglielmo Marconi, Ferentino. Classificazione come edifici ad uso civile ai soli fini del certificato di esecuzione.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Realizzazione di terrazzo con sottostante parcheggio."},
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "“Rotonda” sita in Viale Guglielmo Marconi Località Vascello , 03013 Ferentino (FR)"}
     ]
   },
   "quantita_principali": {
-    "valore": "Quantità di progetto non presenti in questa parte; per la pavimentazione è richiesto il quantitativo proposto in mq di superficie pavimentata.",
+    "valore": "Pavimentazione area terrazzo, area parcheggio, solaio di copertura. Quantitativi in mq di superficie pavimentata proposti dal concorrente nell'offerta; quantità di base non indicate nei passi letti.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "il quantitativo proposto in termini di mq di superficie pavimentata"}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Parere favorevole della Soprintendenza Archeologia Belle Arti e Paesaggio ottenuto, allegato al progetto esecutivo. Progetto esecutivo scaricabile tramite link esterno.",
+    "valore": "Parere della Soprintendenza Archeologia Belle Arti e Paesaggio ottenuto e allegato al progetto esecutivo. Elaborato RS04 di rispondenza ai CAM (D.M. 23 giugno 2022) facente parte del progetto esecutivo.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "per l’esecuzione dell’opera è stato ottenuto in parere della competente Soprintendenza Archeologia Belle Arti e Paesaggio, in allegato al progetto esecutivo."},
-      {"doc": "link.per.il.progetto.esecutivo.pdf", "testo": "https://www.swisstransfer.com/dl/01a28339-dfb4-7be3-a805-dcb219c8de0d"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "In particolare, si richiama l’elaborato “RS04 – Relazione Specialistica di rispondenza del progetto ai C.A.M.” facente parte del progetto esecutivo."}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Sito in una delle vie di accesso principali al centro storico, con abitazioni, attività commerciali e istituti scolastici. Vie di accesso con limitazioni nelle dimensioni dei mezzi. Cave e discariche da verificare.",
+    "valore": "Sito in una via di accesso principale al centro storico, con abitazioni, attività commerciali e istituti scolastici; contesto paesaggistico importante; vie di accesso con limitazioni dimensionali dei mezzi. Oneri per rischi da interferenze non soggetti a ribasso in caso di opzioni.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "tenendo conto del sito di lavorazione posto in una delle vie di accesso principali al centro storico con presenza di abitazioni, attività commerciali e istituti scolastici"},
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "le vie di accesso che prevedono limitazioni nelle dimensioni dei mezzi"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Gli operatori economici interessati a presentare offerta per questo particolare criterio dovranno prendere in considerazione in particolare il sito di esecuzione dei lavori e le vie di accesso che prevedono limitazioni nelle dimensioni dei mezzi."}
     ]
   },
   "committente": {
-    "valore": "Stazione Appaltante Qualificata del Comune di Ferentino per conto dello stesso Comune (Settore IV Lavori Pubblici). RUP Perciballi Carlo (pagina portale).",
+    "valore": "Stazione Appaltante Qualificata del Comune di Ferentino per conto dello stesso Comune, Settore IV. RUP Ing. Carlo Perciballi (portale: 'PERCIBALLI CARLO', 'Beneficiario Ferentino').",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Stazione Appaltante Qualificata del Comune di Ferentino per conto dello stesso Comune di Ferentino (FR)"},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Beneficiario Ferentino"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Stazione Appaltante Qualificata del Comune di Ferentino per conto dello stesso Comune di Ferentino (FR) – Settore IV"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "validato dall’Ing. Carlo Perciballi, già Rup dell’opera"}
     ]
   },
   "foro_controversie": {
-    "valore": "Foro competente di Frosinone, arbitrato escluso. Nel testo compare anche una clausola alternativa di arbitrato ANAC non selezionata. Vedi contraddizioni.",
+    "valore": "Foro di Frosinone, esclusa la compromissione in arbitri. Il testo contiene anche una clausola di arbitrato amministrativo presso l'ANAC: vedi contraddizioni.",
     "citazioni": [
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."},
       {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Finanziamento 1.900.000,00 euro con fondi comunali. CUP G82H25000240005. Premio di accelerazione 0,06 per mille al giorno, massimo non compilato. Revisione prezzi oltre il 3%. Offerta vincolante 180 giorni. Varianti non ammesse. CCNL Edilizia Artigianato. CAM da RS04.",
+    "valore": "Da verificare: CCNL Edilizia Artigianato; clausola sociale non compilata; premio di accelerazione senza importo massimo; varianti non ammesse; appalto non suddiviso in lotti (motivazione vuota); commissione di 3 membri; prima seduta pubblica e apertura buste con date discordanti (vedi contraddizioni).",
     "citazioni": [
-      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Intervento finanziato per euro 1.900.000,00 con fondi comunali."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "CIG BE5EDD1062 CUP G82H25000240005"}
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "il contratto collettivo applicabile al personale dipendente impiegato nell’attività oggetto dell’appalto, svolta all’impresa anche in maniera prevalente, in conformità al comma 1 e all’allegato 1.013 è il CCNL Edilizia Artigianato"},
+      {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Non sono ammesse offerte in variante."}
     ]
   },
   "contraddizioni": [
     {
-      "titolo": "Base d’asta a ribasso: due importi diversi",
-      "dettaglio": "Il disciplinare indica 952.194,91 euro come lavori a base d’asta da assoggettare a ribasso; la pagina portale indica importo base 1.453.252,54 euro. Per regola prevale la pagina portale, ma la natura di rettifica non è esplicita: verificare sugli originali.",
+      "titolo": "Importo a base d'asta: 952.194,91 contro 1.453.252,54",
+      "dettaglio": "Il disciplinare indica 952.194,91 euro come lavori a base d'asta soggetti a ribasso; il portale indica come Importo base 1.453.252,54 euro. La somma 952.194,91 + 501.057,63 (manodopera) + 47.300,39 (sicurezza) dà 1.500.552,93, mentre 1.453.252,54 corrisponde a base più manodopera. Verificare quale importo è posto a base di gara.",
       "citazioni": [
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "importo lavori a base d’asta da assoggettare a ribasso [al netto delle spese di cui ai successivi punti b) e c): euro 952.194,91"},
         {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo base € 1.453.252,54"}
       ]
     },
     {
-      "titolo": "Tipologia di corrispettivo: a misura o a corpo",
-      "dettaglio": "Nel blocco offerta economica il corrispettivo è a misura con ribasso sull’elenco prezzi; nelle dichiarazioni di presa d’atto compare l’alternativa caso B a corpo. Il testo è un modello con alternative non selezionate.",
+      "titolo": "Importo finanziato 1.900.000,00 contro importo lavori 1.500.552,93",
+      "dettaglio": "Il disciplinare riporta un finanziamento di 1.900.000,00 euro con fondi comunali, diverso dall'importo complessivo dei lavori di 1.500.552,93 euro. Non è chiaro quale somma rilevi per l'offerta e per le verifiche.",
+      "citazioni": [
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Intervento finanziato per euro 1.900.000,00 con fondi comunali."},
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "importo complessivo dei lavori: euro 1.500.552,93"}
+      ]
+    },
+    {
+      "titolo": "Tipo di corrispettivo: a misura o a corpo",
+      "dettaglio": "Il testo indica un appalto a misura con ribasso sull'elenco prezzi, ma compare anche un'offerta di ribasso sul prezzo complessivo, tipica del corpo.",
       "citazioni": [
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "appalto con corrispettivo a misura offerta di ribasso sull’elenco prezzi"},
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "caso B: corrispettivo a corpo (alternativa B.2 offerta a prezzi unitari)"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "(offerta di ribasso sul prezzo complessivo)"}
       ]
     },
     {
-      "titolo": "Procedura di gara: negoziata o telematica aperta",
-      "dettaglio": "Il disciplinare cita una domanda di partecipazione a procedura negoziata; la pagina portale riporta procedura telematica aperta e la data di pubblicazione è 18/12/2026.",
+      "titolo": "Garanzia provvisoria: dovuta o non richiesta",
+      "dettaglio": "Il testo prevede una garanzia provvisoria a pena di esclusione con importo non compilato, ma riporta anche la voce 'NON è richiesta la cauzione provvisoria' senza condizioni.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Domanda di partecipazione a procedura negoziata"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Gara a procedura telematica aperta per l’appalto dei lavori relativi all’opera denominata"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"},
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "NON è richiesta la cauzione provvisoria:"}
       ]
     },
     {
-      "titolo": "Garanzia provvisoria: richiesta o non richiesta",
-      "dettaglio": "Il punto 8 della lettera d’invito richiede la garanzia provvisoria; una nota indica invece che la stazione appaltante non la richiede salvo particolari esigenze.",
+      "titolo": "Garanzia provvisoria: richiesta al punto 8 o non richiesta salvo casi particolari",
+      "dettaglio": "La lettera d'invito richiede la garanzia provvisoria come documento in busta A, mentre una nota indica che di norma la stazione appaltante non la richiede, salvo specifiche procedure.",
       "citazioni": [
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"},
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "la stazione appaltante non richiede le garanzie provvisorie salvo che, nelle procedure"}
       ]
     },
     {
-      "titolo": "Foro competente o arbitrato",
-      "dettaglio": "Il testo indica sia il foro di Frosinone sia l’arbitrato amministrativo presso la Camera arbitrale ANAC come alternative; la scelta non è evidente.",
+      "titolo": "Tipo di procedura: negoziata o telematica aperta",
+      "dettaglio": "Il disciplinare parla di domanda per procedura negoziata con dichiarazione sostitutiva; la pagina del portale indica procedura telematica aperta.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone"},
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Domanda di partecipazione a procedura negoziata, contenente una dichiarazione sostitutiva"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Gara a procedura telematica aperta per l’appalto dei lavori relativi all’opera denominata “COD."}
       ]
     },
     {
-      "titolo": "Identificativo della gara: ID G225 o g221",
-      "dettaglio": "La pagina portale riporta ID G225, mentre il nome dell’allegato disciplinare riporta g221. Verificare il riferimento corretto della gara.",
+      "titolo": "Identificativo gara: 128863 contro 128769",
+      "dettaglio": "Il link della pagina riporta il codice 128863, mentre il titolo della gara riporta Gara #128769. Verificare il numero corretto della procedura.",
       "citazioni": [
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "ID G225 – MESSA IN SICUREZZA E RIQUALIFICAZIONE URBANA DELL’AREA PUBBLICA IN LOCALITA’ VASCELLO”"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "disciplinaregara-g221-v2-signed.pdf"}
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128863"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Gara #128769"}
       ]
     },
     {
-      "titolo": "Data della prima seduta pubblica",
-      "dettaglio": "Il disciplinare fissa la prima seduta pubblica al 11/01/2027 alle ore 09:00; il Modello 5 fissa l’apertura della documentazione amministrativa al 18/01/2027 alle ore 09:00.",
+      "titolo": "Prima seduta pubblica: 11/01/2027 contro apertura 18/01/2027",
+      "dettaglio": "Il disciplinare indica la prima seduta pubblica il 11/01/2027 alle 09:00; il modello timing indica l'apertura della documentazione amministrativa il 18/01/2027 alle 09:00.",
       "citazioni": [
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La prima seduta pubblica avrà luogo il giorno 11/01/2027 alle ore 09:00."},
         {"doc": "modello5.timinggara.g225.signed.pdf", "testo": "Apertura della documentazione amministrativa 18/01/2027 09:00"}
       ]
     },
     {
-      "titolo": "Sopralluogo: obbligatorio o solo se necessario",
-      "dettaglio": "Una parte definisce il sopralluogo obbligatorio, pena esclusione; un’altra parla di presa visione dei luoghi solo se necessaria, con addetto comunale e previo appuntamento.",
+      "titolo": "Termine di stipula del contratto: 3247 giorni contro 60 giorni",
+      "dettaglio": "Il testo indica una tempistica di 3247 giorni, probabile errore di battitura, e poi un termine di 60 giorni dall'aggiudicazione. Il valore corretto va confermato.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La mancata effettuazione del sopralluogo è causa di esclusione dalla procedura di gara."},
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "La presa visione dei luoghi se necessaria alla presenza di un addetto comunale avverrà previo appuntamento"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Il contratto è stipulato non prima di 3247 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di aggiudicazione e comunque entro 60 giorni dall’aggiudicazione"},
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "entro 60 giorni dall’aggiudicazione"}
       ]
     },
     {
-      "titolo": "Codice CIG",
-      "dettaglio": "Il disciplinare indica un CIG segnaposto da acquisire in fase di indizione; la pagina portale riporta il CIG BE5EDD1062 con il CUP G82H25000240005.",
+      "titolo": "Validità dell'offerta: dies a quo diverso",
+      "dettaglio": "Nella parte 1 la validità è di 180 giorni dalla data di presentazione delle offerte; nella parte 2 è di 180 giorni dalla scadenza del termine di presentazione. Il punto di partenza è diverso.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "CIG (Codice Identificativo di Gara) 1 (da acquisire in fase di indizione gara)"},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "CIG BE5EDD1062 CUP G82H25000240005"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "gli offerenti hanno la facoltà di svincolarsi dalla propria offerta trascorsi centottanta giorni dalla data di presentazione delle offerte."},
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’offerta vincola il concorrente per 180 (centottanta) giorni dalla scadenza del termine indicato per la presentazione dell’offerta."}
       ]
     },
     {
-      "titolo": "Descrizione dell’area a terrazzo",
-      "dettaglio": "Il disciplinare descrive la realizzazione di terrazzo con sottostante parcheggio; la pagina portale parla di area a terrazzo con sottostante parcheggio vetture.",
+      "titolo": "Foro competente o arbitrato amministrativo",
+      "dettaglio": "Il testo contiene due clausole alternative: competenza del Foro di Frosinone ed esclusione della compromissione in arbitri, e risoluzione mediante arbitrato amministrativo presso l'ANAC.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Realizzazione di terrazzo con sottostante parcheggio."},
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Realizzazione di area a terrazzo con sottostante parcheggio vetture"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone"},
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"}
+      ]
+    },
+    {
+      "titolo": "Codice intervento G225 contro nome file g221",
+      "dettaglio": "Il disciplinare riporta il codice ID G225 nel titolo dell'opera, mentre il nome del file del disciplinare e la pagina del portale riferiscono al g221. Il modello timing riporta g225.",
+      "citazioni": [
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "COD. ID G225 – MESSA IN SICUREZZA E RIQUALIFICAZIONE URBANA DELL’AREA PUBBLICA IN LOCALITA’ VASCELLO”."},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "disciplinaregara-g221-v2-signed.pdf"}
+      ]
+    },
+    {
+      "titolo": "Nome del RUP: Perciballi o PERCIBALLI",
+      "dettaglio": "Il disciplinare indica Ing. Carlo Perciballi; il portale riporta PERCIBALLI CARLO. Probabile differenza di grafia, da confermare.",
+      "citazioni": [
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "validato dall’Ing. Carlo Perciballi, già Rup dell’opera"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "RUP PERCIBALLI CARLO Beneficiario Ferentino"}
       ]
     }
   ],
   "da_chiarire": [
     {
-      "punto": "Il ribasso va fatto sull’importo a base d’asta di 952.194,91 euro (disciplinare) o di 1.453.252,54 euro (portale)? Verificare la rettifica prima dell’offerta.",
+      "titolo": "Importo di riferimento per l'offerta",
+      "dettaglio": "Non è chiaro se la base di ribasso sia 952.194,91 (disciplinare) o 1.453.252,54 (portale). Né se la somma di 1.900.000,00 incida sulla gara. Chiedere conferma prima di formulare il ribasso.",
       "citazioni": [
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Intervento finanziato per euro 1.900.000,00 con fondi comunali."},
         {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo base € 1.453.252,54"}
       ]
     },
     {
-      "punto": "Importo della cauzione provvisoria non compilato; la base è il 2% con possibile riduzione.",
+      "titolo": "Garanzia provvisoria: importo e obbligo",
+      "dettaglio": "L'importo della garanzia provvisoria è vuoto e l'obbligo è contraddittorio. Verificare se la cauzione è dovuta, in quale misura e con quali riduzioni.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "da una garanzia provvisoria pari a € __________"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "alla cauzione provvisoria si applicano le riduzioni di cui all’articolo 106, comma 8, del Codice."}
       ]
     },
     {
-      "punto": "Penale: l’articolo del capitolato di riferimento non è compilato.",
-      "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "stessi criteri stabiliti per il calcolo della penale così come previsto dall’art. … capitolato speciale d’appalto e dal contratto d’appalto."}
-      ]
-    },
-    {
-      "punto": "Soglia di sbarramento tecnico non compilata: non è chiaro il punteggio minimo per accedere all’apertura dell’offerta economica.",
+      "titolo": "Soglia di sbarramento tecnica e riparametrazione",
+      "dettaglio": "La soglia di sbarramento della parte tecnica ha campi vuoti; la riparametrazione è prevista come facoltà. Non è chiaro il punteggio minimo richiesto.",
       "citazioni": [
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "saranno esclusi dalla gara e, pertanto, non si procederà all’apertura della loro offerta economica"}
       ]
     },
     {
-      "punto": "Formula bilineare: il coefficiente X e il metodo qualitativo non sono stati scelti nel testo.",
+      "titolo": "Metodo di valutazione tecnica e formula prezzo non selezionati",
+      "dettaglio": "Il metodo di valutazione qualitativa (media dei coefficienti o trasformazione in coefficienti, metodo A, B o C) non è selezionato in modo univoco. La formula prezzo alternativa (bilineare con X) è riportata senza scelta.",
       "citazioni": [
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "A) la media dei coefficienti attribuiti discrezionalmente dai singoli commissari; oppure B) trasformazione in coefficienti"},
         {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "X= 0,80 0,85 0,9022"}
       ]
     },
     {
-      "punto": "Clausole sociali con campo vuoto e quote giovanili e femminili da compilare.",
+      "titolo": "Lavorazioni riservate e sub-subappalto",
+      "dettaglio": "Le lavorazioni che l'affidatario deve eseguire direttamente e il divieto di sub-subappalto risultano non compilati. Chiedere il dettaglio prima di definire il subappalto.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "sottoposta alle seguenti clausole sociali: …………"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "L’affidatario deve eseguire direttamente le seguenti lavorazioni: ……………………================"}
       ]
     },
     {
-      "punto": "Premio di accelerazione: importo massimo non compilato.",
+      "titolo": "Penali non quantificate",
+      "dettaglio": "L'articolo di riferimento per il calcolo delle penali è indicato con puntini e il valore non è definito. Va verificato nel capitolato speciale d'appalto.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "pari al 0,06 per mille, fino ad un massimo di €…………….."}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "determinati sulla base degli stessi criteri stabiliti per il calcolo della penale così come previsto dall’art. … capitolato speciale d’appalto e dal contratto d’appalto."}
       ]
     },
     {
-      "punto": "Opzioni e rinnovi: durata, importo e preavviso non compilati. Non è chiaro il limite della variazione.",
+      "titolo": "Clausola sociale e quote occupazionali non compilate",
+      "dettaglio": "La clausola sociale riporta puntini; le quote di occupazione giovanile e femminile sono da indicare nell'offerta. Verificare cosa richiede esattamente la stazione appaltante.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Variazione fino a concorrenza del quinto dell’importo del contratto:"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "sottoposta alle seguenti clausole sociali: ……………………………………………………………………………"},
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "di assumersi l’obbligo, in caso di aggiudicazione del contratto, di assicurare all’occupazione giovanile una quota di"}
       ]
     },
     {
-      "punto": "Modalità di pagamento delle prestazioni: titolo presente ma senza contenuto nella parte esaminata.",
+      "titolo": "Premio di accelerazione senza importo massimo",
+      "dettaglio": "Il testo prevede un premio di accelerazione con alternative normative e importo massimo non compilato.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "MODALITÀ DI PAGAMENTO DELLE PRESTAZIONI"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "pari al 0,06 per mille, fino ad un massimo di €…………….. per ogni giorno di anticipo"}
       ]
     },
     {
-      "punto": "Stipula del contratto: il termine indicato è 3247 giorni, verosimilmente un refuso; la nota 47 indica una tempistica modificata. Chiedere conferma.",
+      "titolo": "Clausola PNRR tra parentesi quadre",
+      "dettaglio": "Non è chiaro se la clausola PNRR sia applicabile, considerato che i fondi sono indicati come comunali. Chiedere conferma.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Il contratto è stipulato non prima di 3247 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di aggiudicazione"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "[In caso di procedure afferenti gli investimenti pubblici finanziati, in tutto o in parte, con le risorse del Piano nazionale di ripresa e resilienza"}
       ]
     },
     {
-      "punto": "Requisito white list e iscrizione richiesta pena esclusione: va verificato se è pertinente al lavoro oggetto della gara.",
+      "titolo": "White list condizionale",
+      "dettaglio": "L'obbligo di iscrizione nell'elenco dei fornitori (white list) è indicato come pena di esclusione, ma la prescrizione è tra parentesi quadre e da confermare.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Gli operatori economici devono possedere, pena l’esclusione dalla gara, l’iscrizione nell’elenco dei fornitori, prestatori di servizi ed esecutori di lavori non soggetti a tentativo di infiltrazione mafiosa"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Gli operatori economici devono possedere, pena l’esclusione dalla gara, l’iscrizione nell’elenco dei fornitori"}
       ]
     },
     {
-      "punto": "Esclusione per mancata consegna del rapporto sul personale: vanno verificate le soglie di dipendenti e le clausole applicabili.",
+      "titolo": "Modalità di collegamento alle sedute pubbliche",
+      "dettaglio": "Le modalità di collegamento alle sedute pubbliche da remoto non sono compilate.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta dipendenti"}
+        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "[indicare le modalità di collegamento]."}
       ]
     },
     {
-      "punto": "Avvalimento: il testo richiama la documentazione dell’art. ma il riferimento è incompleto.",
+      "titolo": "Progetto esecutivo scaricabile solo tramite link esterno",
+      "dettaglio": "Il progetto esecutivo è accessibile solo tramite link esterno; verificare che il link sia attivo e che i file siano completi.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "Dovrà inoltre dovrà essere prodotta tutta la documentazione prevista dall'art."}
+        {"doc": "link.per.il.progetto.esecutivo.pdf", "testo": "https://www.swisstransfer.com/dl/01a28339-dfb4-7be3-a805-dcb219c8de0d"}
       ]
     },
     {
-      "punto": "Oneri per la sicurezza da interferenze: la clausola di rinegoziazione non è compilata.",
+      "titolo": "Oggetto della gara troncato nel portale",
+      "dettaglio": "L'oggetto della gara sul portale è troncato nella parte letta; il titolo completo va verificato.",
       "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "nonché degli oneri per la sicurezza dovuti a rischi da interferenze"}
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Gara a procedura telematica aperta per l’appalto dei lavori relativi all’opera denominata “COD."}
       ]
     },
     {
-      "punto": "Numero della gara e URL del portale: l’identificativo della gara non coincide con il codice dell’URL. Verificare la pagina corretta prima di presentare l’offerta.",
+      "titolo": "Rettifiche e comunicazioni sul portale",
+      "dettaglio": "Nella pagina del portale letta non risultano rettifiche esplicite. Le scadenze coincidono con il modello timing, con allegati caricati il 17/12/2026. Verificare sul portale eventuali comunicazioni successive.",
       "citazioni": [
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Pagina della gara sul portale https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128863 (letta il 23/12/2026)"}
-      ]
-    },
-    {
-      "punto": "Requisito di qualificazione: la SOA è indicata come obbligatoria per la categoria prevalente, ma la patente a crediti compare come alternativa. Chiarire quale requisito è richiesto.",
-      "citazioni": [
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "in categorie e classifiche adeguate ai lavori da assumere secondo quanto indicato al precedente punto 3.5;"},
-        {"doc": "disciplinaregara.g221.v2.signed.pdf", "testo": "essere in possesso della “Patente a crediti per la sicurezza nei cantieri edili”, obbligatoria"}
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "17/12/2026 09:57 0.96 MB modello5-timinggara-g225-signed.pdf"}
       ]
     }
   ]
