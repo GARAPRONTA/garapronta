@@ -1306,6 +1306,12 @@ def scheda(a, it, soa, tipo):
                          f'<a href="{html.escape(url_scheda(it))}#chiarire" style="color:{BLU};text-decoration:none;font-weight:600">dettagli ›</a></div>')
     else:
         rib_comp = ""
+        coe = coerenza_gara(it, None)
+        if coe and coe["chiarire"]:
+            n_ = len(coe["chiarire"])
+            rib_comp = (f'<div style="font-size:12px;color:#c2410c;margin-top:10px">⚠️ <b>{n_} {"punto" if n_ == 1 else "punti"} da chiarire prima dell\'offerta</b> · '
+                        f'{html.escape(coe["chiarire"][0]["titolo"].lower())}{" e altro" if n_ > 1 else ""} '
+                        f'<a href="{html.escape(url_scheda(it))}#chiarire" style="color:{BLU};text-decoration:none;font-weight:600">domande pronte ›</a></div>')
     if tipo == "bando":
         st = storico(a, it)
         rib = blocco_storico(st) if st else barra_ribasso(next((RIBASSO[c] for c in it["cat"] if c in RIBASSO), RIBASSO_TUTTI))
@@ -1553,11 +1559,31 @@ def analisi_computo(it, giorno=None):
 _COERENZA = {}
 
 
+def coerenza_documenti(cig):
+    """Senza un computo leggibile: le differenze tra i documenti trovate leggendoli (disciplinare, capitolato, relazioni).
+    Come sempre, resta solo ciò che ha ogni frase citata ritrovata parola per parola nel documento."""
+    import glob
+    k = (cig, "documenti")
+    if k not in _COERENZA:
+        from coerenza import verifica_fase2
+        _COERENZA[k] = None
+        f2 = _fase2(cig)
+        ff = sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1] if f2 else []
+        try:
+            testi = [(d.get("nome") or "", d.get("tipo"), d.get("testo") or "") for f in ff for d in json.load(gzip.open(f, "rt"))]
+            v = verifica_fase2(f2, testi) if testi else None
+            if v and v["chiarire"]:
+                _COERENZA[k] = {"ok": [], "chiarire": [dict(x, fase=2) for x in v["chiarire"]], "info": [], "fase2": True, "solo_documenti": True}
+        except Exception as ex:
+            print("coerenza documenti", cig, ex)
+    return _COERENZA[k]
+
+
 def coerenza_gara(it, ac, rq=None):
     """Controllo computo/progetto (pipeline/coerenza.py), una volta per gara."""
     cig = it.get("cig")
     if not ac or not ac.get("_voci") or ac.get("solo_sicurezza") or ac.get("affidabile") is False:
-        return None
+        return coerenza_documenti(cig)
     if cig not in _COERENZA:
         from coerenza import controlla, verifica_fase2
         try:
@@ -1692,7 +1718,13 @@ def scad_di(it, a):
     altrimenti quella dei dati ANAC."""
     esito_documenti(it)
     r = _RAPPORTI.get(it.get("cig") or "") or {}
-    return r.get("scadenza_portale") or it.get("scadenza") or (a or {}).get("scadenza")
+    lotto, avviso = it.get("scadenza"), (a or {}).get("scadenza")
+    # sul singolo lotto ANAC scrive solo il giorno ("2027-02-08+01:00"): letto come orario diventava "ore 01:00".
+    # L'ora vera sta sull'avviso: si usa quella se il giorno è lo stesso, altrimenti il giorno senza ora.
+    if lotto and re.fullmatch(r"\d{4}-\d\d-\d\d(?:Z|[+-]\d\d:\d\d)?", lotto):
+        d_avviso = giorni_a(avviso)[0] if avviso else None
+        lotto = avviso if d_avviso and d_avviso.strftime("%Y-%m-%d") == lotto[:10] else lotto[:10]
+    return r.get("scadenza_portale") or lotto or avviso
 
 
 def documenti_completi(it):
@@ -2000,7 +2032,10 @@ def blocco_date(a, it, rq):
     tempi = []
     du = (rq or {}).get("durata")
     if du:
-        tempi.append(("Durata dei lavori", f'{du["giorni"]} giorni' + (f' · circa {euro(v / du["giorni"])} di lavori al giorno' if v else "")))
+        if du.get("quadro"):
+            tempi.append(("Durata del contratto", f'{du["mesi"]} mesi ({du["quadro"]}: i tempi dei singoli lavori sono nei suoi ordini)'))
+        else:
+            tempi.append(("Durata dei lavori", f'{du["giorni"]} giorni' + (f' · circa {euro(v / du["giorni"])} di lavori al giorno' if v else "")))
     pe = (rq or {}).get("penale")
     if pe:
         tempi.append(("Penale per ritardo", f'{virgola(pe["per_mille"])}‰ dell\'importo al giorno' + (f' · circa {euro(v * pe["per_mille"] / 1000)} per ogni giorno' if v else "")))
@@ -2256,7 +2291,7 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
 </details>
 <p class="f" style="text-align:left;margin-top:12px">Letto in automatico dal computo metrico pubblicato tra i documenti di gara: controlla sempre il documento originale.</p></div>"""
     # sezione ribasso: pipeline/pag_ribasso.py (disegno approvato il 21/12/2026)
-    coe = coerenza_gara(it, ac, rq) if ac else None
+    coe = coerenza_gara(it, ac, rq)
     contesa = any(re.search(r"manodopera", x.get("titolo") or "", re.I) and re.search(r"ribass|scorpor", (x.get("titolo") or "") + (x.get("dettaglio") or ""), re.I)
                   for x in (coe or {}).get("chiarire") or [])
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -2298,9 +2333,12 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
             + f'<div class="q" id="q{i}">{e(x["domanda"])}</div>'
             f'<button class="cp" type="button" onclick="navigator.clipboard.writeText(document.getElementById(\'q{i}\').innerText);'
             f'this.textContent=\'Copiata ✓\'">Copia la domanda</button></div>' for i, x in enumerate(ch))
-        blocco_coe = (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">Computo e progetto: i conti tornano?</h2>'
-                      f'<p class="uff">Abbiamo confrontato il computo metrico con il bando, il quadro economico e l\'elenco prezzi unitari'
-                      + (', e letto relazione tecnica e capitolato voce per voce' if coe.get("fase2") else '') + '.</p>'
+        blocco_coe = ('<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">'
+                      + ('I documenti dicono tutti la stessa cosa?</h2><p class="uff">Abbiamo letto i documenti di gara cercando i punti in cui '
+                         'si contraddicono o non sono chiari.</p>' if coe.get("solo_documenti") else
+                         'Computo e progetto: i conti tornano?</h2><p class="uff">Abbiamo confrontato il computo metrico con il bando, il quadro '
+                         'economico e l\'elenco prezzi unitari'
+                         + (', e letto relazione tecnica e capitolato voce per voce' if coe.get("fase2") else '') + '.</p>')
                       + (f'<h2 style="color:#c2410c">Da chiarire prima dell\'offerta ({len(ch)})</h2>'
                          f'<p class="uff">Per ogni punto c\'è la domanda già scritta da mandare all\'ente'
                          + (f', entro il <b>{e(termine)}</b>' if termine else ' entro il termine per i chiarimenti')
