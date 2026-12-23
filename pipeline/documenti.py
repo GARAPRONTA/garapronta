@@ -900,6 +900,79 @@ def browser_start(url):
 
 
 
+def browser_mepa(url):
+    """Acquisti in Rete (Consip/MEPA): i documenti delle gare sono pubblici, ognuno in un riquadro con un pulsante e il nome del file.
+    Il programma generico non li vedeva (niente link, solo pulsanti) e la scheda diceva "non pubblicati" (Demanio, 23/12/2026).
+    Nessun accesso e nessun trucco: se il sito non risponde o chiede una verifica, ci si ferma."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return []
+    files, nome_doc = [], re.compile(r"\.(pdf|p7m|zip|7z|rar|docx?|odt|rtf|xlsx?|ods|txt|xml)\s*$", re.I)
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        ctx = b.new_context(user_agent=UA, locale="it-IT", accept_downloads=True, viewport={"width": 1300, "height": 1000})
+        pg = ctx.new_page()
+        try:
+            r = pg.goto(url, wait_until="domcontentloaded", timeout=120000)
+            nomi = pg.locator("p").filter(has_text=nome_doc)
+            try:
+                nomi.first.wait_for(state="attached", timeout=60000)
+            except Exception:
+                _tr(f"[mepa] nessun documento nella pagina (risposta {r.status if r else '?'}): {pg.title()[:80]}")
+            pg.wait_for_timeout(2500)
+            try:
+                pg.get_by_text("CHIUDI", exact=True).first.click(timeout=2000)        # avviso sui cookie tecnici
+            except Exception:
+                pass
+            t0, visti = time.time(), set()
+            schede = [None] + [t for t in ("Altra documentazione", "Chiarimenti", "Rettifiche", "Comunicazioni") if pg.get_by_role("link", name=t).count()]
+            for tab in schede:
+                if tab:
+                    try:
+                        pg.get_by_role("link", name=tab).first.click(timeout=4000)
+                        pg.wait_for_timeout(2500)
+                    except Exception:
+                        continue
+                for i in range(nomi.count()):
+                    el = nomi.nth(i)
+                    try:
+                        nome = el.inner_text(timeout=3000).strip()
+                    except Exception:
+                        continue
+                    if not nome or not el.is_visible():
+                        continue
+                    btn = el.locator("xpath=ancestor::*[.//button or .//a][1]").locator("button, a").first
+                    chiave = (nome, (btn.inner_text(timeout=2000) or "").strip(), i)
+                    if chiave in visti or time.time() - t0 > 3000:
+                        continue
+                    visti.add(chiave)
+                    lettori.ELENCATI.append(f"mepa:{i}:{nome}")
+                    for prova in (1, 2):
+                        try:
+                            with pg.expect_download(timeout=180000) as dl:
+                                btn.click(timeout=8000)
+                            d = dl.value
+                            dati = open(d.path(), "rb").read()
+                            if not dati or dati[:15].lower().startswith(b"<!doctype html"):
+                                raise ValueError("il sito non dà il file")
+                            files.append((d.suggested_filename or nome, dati))
+                            break
+                        except Exception as e:
+                            if prova == 2:
+                                NON_SCESI.append(f"{nome[:90]}: {str(e).splitlines()[0][:80] or type(e).__name__}")
+                                _tr(f"[mepa] {nome[:70]}: {str(e).splitlines()[0][:110]}")
+                            pg.wait_for_timeout(3000)
+                    pg.wait_for_timeout(1200)
+            PAGINA_TESTO[0] = pg.locator("main").first.inner_text(timeout=5000) if pg.locator("main").count() else ""
+            _tr(f"[mepa] {len(visti)} documenti elencati, {len(files)} scaricati")
+        except Exception as e:
+            _tr(f"[mepa] {type(e).__name__}: {str(e).splitlines()[0][:140]}")
+        finally:
+            b.close()
+    return files
+
+
 def browser_sintel(cig):
     """Sintel (Lombardia/ARIA): l'ente dà spesso solo il link alla home o alla ricerca. La ricerca pubblica ha il campo
     'Codice CIG': lo compilo come una persona, apro la procedura trovata e scarico gli allegati."""
@@ -1133,6 +1206,11 @@ def _gara(cig, url, titolo=""):
         except Exception:
             pass
         return "nessun file trovato", "api-roma", []
+    if "acquistinretepa.it" in url and re.search(r"/bandi/|idBando=", url):
+        fl = browser_mepa(url)
+        if fl:
+            return "ok", "browser-mepa", fl
+        lettori.ELENCATI.clear(); NON_SCESI.clear()
     if "start.toscana.it" in url:
         try:
             fl = [(e[1], e[2]) for e in lettori.start_toscana(url, _get) if e[0] == "file"]
