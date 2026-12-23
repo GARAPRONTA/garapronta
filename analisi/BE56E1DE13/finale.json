@@ -1,0 +1,196 @@
+{
+ "cig": "BE56E1DE13",
+ "pubblicata": "2026-12-22",
+ "anac": {
+  "importo": 76711781,
+  "scadenza": "2027-02-15"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 76.711.781,29 € = 76.711.781,29 € (bando/disciplinare); coincide con il valore ANAC (76.711.781,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo dei lavori del Lotto 5: 58.865.291,59 € = 56.162.570,18 € + 2.702.721,41 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "DISCORDE",
+   "testo": "Scadenza nei documenti 18/02/2027, su ANAC 15/02/2027: verificare rettifiche sul portale."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (2 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "76.711.781,29 € = 76.711.781,29 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 63.926.484,41 IVA esclusa a base di gara (comprende sicurezza e progettazione esecutiva); € 76.711.781,29 con l'opzione del quinto. Confermati dai contesti."
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "Il testo indica lavori per € 56.162.570,18, ma la tabella delle categorie totalizza € 58.865.291,59. La differenza è pari agli oneri di sicurezza (€ 2.702.721,41): il totale categorie sembra includerli. Il valore va indicato con questa precisazione."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "Costi della manodopera stimati in € 22.256.630,28; non è possibile derogare ai costi unitari. Confermato dai contesti."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 2.702.721,41 non soggetti a ribasso; i costi della sicurezza aziendale indicati dal concorrente non sono scontabili. Confermato."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "€ 0,00 a corpo; € 56.162.570,18 a misura."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare rinvia all'art. 3.2 dello Schema di Accordo Quadro, non fornito. Il bando indica 36 mesi con rinnovi massimi pari a 0. Nella scheda va eliminato il riferimento a rinnovi non nulli."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "Categorie e classifiche confermate. OG1 VIII è prevalente (€ 19.348.155,02). Avvalimento escluso per le categorie del Sistema di Qualificazione RFI. Il totale delle categorie (€ 58.865.291,59) differisce dai lavori (€ 56.162.570,18)."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV con miglior rapporto qualità/prezzo, valutazione con sola formula matematica (Allegato C), apertura preventiva delle offerte ex art. 107 c. 3."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Sopralluogo non obbligatorio."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "15/02/2027 ore 12:00, a pena di irricevibilità. Apertura 18/02/2027 ore 10:00, soggetta a possibili variazioni comunicate via Portale. Date future rispetto a oggi."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti entro il 01/02/2027 (ore 23:59 nel bando), solo tramite Messaggistica del Portale. Il contesto non conferma il termine di pubblicazione delle risposte (6 giorni prima della scadenza offerte)."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "La garanzia provvisoria è del 2% con base di calcolo ambigua: valore globale dell'AQ o lotto maggiore tra quelli offerti. La durata di 270 giorni non è confermata dai contesti, che riportano '270' senza unità. La definitiva è il 2% dell'importo dell'AQ."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "RFI S.p.A., socio unico, soggetta a direzione e coordinamento di FS S.p.A. Direzione Acquisti, Roma."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio (sede di Roma) o altro TAR competente ex art. 13 D.lgs. 104/2010. Ricorso entro 30 giorni. L'AQ non conterrà clausola compromissoria."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "La prevalente esecuzione della categoria prevalente non può essere affidata a terzi. Rifiuti: chi non è qualificato deve subappaltare dichiarandolo in offerta. Il contesto non conferma esplicitamente che le lavorazioni siano subappaltabili solo se dichiarate."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo dei lavori del Lotto 5",
+    "esito": "vera_rilevante",
+    "motivo": "Lavori € 56.162.570,18 nel testo, ma totale delle categorie € 58.865.291,59. La differenza (€ 2.702.721,41) coincide esattamente con gli oneri di sicurezza, quindi il totale categorie li include. L'incoerenza incide sulla base di calcolo di requisiti e importi.",
+    "perche_conta": "Cambia l'importo di riferimento per la cifra d'affari (2,5 volte l'importo dei lavori), per le quote delle categorie e per il calcolo del ribasso.",
+    "domanda_alla_stazione_appaltante": "Il totale delle categorie (€ 58.865.291,59) include gli oneri di sicurezza (€ 2.702.721,41) rispetto ai lavori di € 56.162.570,18? Su quale importo si calcolano i requisiti e il ribasso?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "58.865.291,59 € = 56.162.570,18 € + 2.702.721,41 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Composizione territoriale del Lotto 5",
+    "esito": "falsa",
+    "motivo": "Il contesto del bando indica solo il titolo del lotto (Area Manager Adriatica) e non un elenco di regioni diverso. Non è dimostrata alcuna discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Validità dell'offerta",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare richiede 270 (unità non precisata) dalla scadenza, il bando 9 mesi. 270 giorni sono circa 9 mesi, ma l'unità non è indicata e le due formulazioni possono differire di qualche giorno.",
+    "perche_conta": "Incide sul vincolo dell'offerta e sulla validità della garanzia provvisoria (270 giorni).",
+    "domanda_alla_stazione_appaltante": "Il termine di vincolo dell'offerta è di 270 giorni o di 9 mesi dalla scadenza? Quale prevale?"
+   },
+   {
+    "titolo": "Base di calcolo della garanzia provvisoria",
+    "esito": "vera_rilevante",
+    "motivo": "Il 2% del valore globale dell'AQ (€ 895,6 mln, opzioni incluse) è incompatibile con il 2% del lotto maggiore tra quelli per cui si offre, anche se la seconda frase sembra precisare la prima.",
+    "perche_conta": "Gli importi sono molto diversi (circa € 17,9 mln contro circa € 1,5 mln per il Lotto 5): incide sul costo della fideiussione e sulla validità dell'offerta.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è il 2% del valore del lotto maggiore tra quelli per cui si offre (opzioni incluse), o del valore globale dell'AQ?"
+   },
+   {
+    "titolo": "Soglia di anomalia",
+    "esito": "falsa",
+    "motivo": "Si tratta di due parametri complementari della stessa procedura: il 10% sul miglior ribasso decide se calcolare l'anomalia, il 15% di scostamento dalla media identifica le offerte anomale. Non sono lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lingua di presentazione delle offerte",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare ammette anche la lingua dello Stato UE di sede con traduzione certificata, il bando solo l'italiano. Per un'impresa italiana non cambia nulla.",
+    "perche_conta": "Irrilevante per imprese italiane che redigono in italiano.",
+    "domanda_alla_stazione_appaltante": "Sono ammessi documenti in lingua diversa dall'italiano con traduzione certificata, come indica il disciplinare, o solo in italiano, come indica il bando?"
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Requisito di cifra d'affari del Lotto 5",
+    "esito": "tenere",
+    "motivo": "Il contesto riporta solo i Lotti 1-4, quindi il valore del Lotto 5 non è verificabile. Per il Lotto 5 va chiarita la base di calcolo del 2,5 volte, in relazione alla discordanza sull'importo dei lavori."
+   },
+   {
+    "titolo": "Requisito di fatturato per la progettazione del Lotto 5",
+    "esito": "scartare",
+    "motivo": "Il requisito di € 5.061.192,82 coincide con l'importo della progettazione: è normale che sia calcolato sull'importo del servizio. Nessuna anomalia."
+   },
+   {
+    "titolo": "Capacità professionale del Lotto 5 non indicata",
+    "esito": "tenere",
+    "motivo": "L'elenco degli importi minimi per lavori nel decennio riporta i Lotti 1, 3, 4 e 6 ma non il Lotto 5. Va chiarito se il requisito sia assente o omesso."
+   },
+   {
+    "titolo": "Quinto complessivo indicato",
+    "esito": "tenere",
+    "motivo": "Il quinto di € 149.270.319,22 non corrisponde a un quinto di € 895.621.915,33 (che sarebbe € 179.124.383,07). Per il Lotto 5 il quinto è € 12.785.296,88. Possibile refuso o base diversa."
+   },
+   {
+    "titolo": "Importo ANAC per il Lotto 5 e modalità di pagamento",
+    "esito": "scartare",
+    "motivo": "Il contesto indica solo che il versamento è dovuto per ogni lotto secondo la delibera ANAC: nessuna discordanza."
+   },
+   {
+    "titolo": "Responsabile del procedimento: nome ed e-mail non coerenti",
+    "esito": "scartare",
+    "motivo": "Nome del RUP e e-mail di contatto nel bando possono riferirsi a persone diverse (referente/segreteria): non è una contraddizione dimostrata."
+   },
+   {
+    "titolo": "Organizzazione competente per i ricorsi",
+    "esito": "scartare",
+    "motivo": "La citazione 'LOT-0007' non è stata ritrovata negli originali."
+   },
+   {
+    "titolo": "Durata e rinnovi",
+    "esito": "scartare",
+    "motivo": "Il bando indica 36 mesi e rinnovi massimi 0; i € 176.137.609,01 sono il valore stimato (Lotto 1), non l'importo dei rinnovi. Non c'è ambiguità sul rinnovo."
+   },
+   {
+    "titolo": "Requisiti di esecuzione e giustificativi",
+    "esito": "scartare",
+    "motivo": "Il disciplinare descrive solo la richiesta del file giustificativi (Allegato L): non è una discordanza."
+   }
+  ],
+  "segnalazioni": [
+   "Il bando riporta come valore stimato € 176.137.609,01, che nel disciplinare è l'importo del Lotto 1, non del Lotto 5 (€ 76.711.781,29 con opzioni). Non usare questo valore per il Lotto 5.",
+   "Il bando elenca luoghi di esecuzione (Piemonte, Emilia-Romagna) incoerenti con Area Manager Adriatica: probabile contesto condiviso fra i lotti.",
+   "Nel disciplinare 'Tutta la documentazione essere redatte' contiene un refuso grammaticale, senza effetti."
+  ]
+ }
+}
