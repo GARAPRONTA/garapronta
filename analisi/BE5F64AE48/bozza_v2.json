@@ -1,0 +1,501 @@
+```json
+{
+  "importo_totale": {
+    "valore": "€ 275.479,00 al netto IVA, importo di gara (lavori comprensivi di oneri sicurezza), confermato dalla pagina portale. La relazione indica € 330.000,00 complessivi e il computo QTE € 2.250.000,00 (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "L’importo complessivo a base di gara ammonta a € 275.479,00 al netto dell’IVA e/o altre imposte e contributi di legge"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo di gara: € 275.479,00 di cui:"}
+    ]
+  },
+  "lavori_a_ribasso": {
+    "valore": "€ 268.384,45 soggetti a ribasso (base d'asta), comprensivi di € 99.441,67 di costi della manodopera.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "€ 268.384,45 per lavori soggetto a ribasso, comprensivi di € 99.441,67 per costi della manodopera;"},
+      {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "di cui € 268.384,45 a base d’asta"}
+    ]
+  },
+  "manodopera": {
+    "valore": "€ 99.441,67, compresi nell'importo a ribasso (incidenza 36,098%). Elenco prezzi: operaio 1° livello 34,51 €/ora, 2° livello 38,57 €/ora, 3° livello 41,64 €/ora, utile e spese generali compresi.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "comprensivi di € 99.441,67 per costi della manodopera;"},
+      {"doc": "PROGETTO ESECUTIVO.zip/7 INCIDENZA MANODOPERA.pdf.p7m", "testo": "Parziale LAVORI A MISURA euro 275´479,00 99´441,67 36,098"}
+    ]
+  },
+  "oneri_sicurezza": {
+    "valore": "€ 7.094,55 non soggetti a ribasso (art. 41 c.14 Codice), da disciplinare, lettera e portale. Il capitolato lascia l'importo in bianco; il computo QTE indica € 43.814,60 (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "€ 7.094,55 per oneri della sicurezza non soggetti a ribasso, ai sensi dell’art. 41, comma 14 del Codice;"},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Importo non soggetto a ribasso: € 7.094,55"}
+    ]
+  },
+  "corpo_misura": {
+    "valore": "Appalto a misura con offerta a unico ribasso percentuale; lavori a corpo € 0,00 per la quota economia. Alcune voci sono a corpo (es. bonifica amianto, interventi scarichi).",
+    "citazioni": [
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Misura con offerta a Unico Ribasso"},
+      {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Parziale LAVORI A MISURA euro 1´619´746,00"}
+    ]
+  },
+  "durata": {
+    "valore": "Ultimazione lavori entro 31.12.2027 (disciplinare, lettera, capitolato), ma la determina indica 365 giorni naturali consecutivi (contraddizione). Proroga fino a esaurimento importo, max 12 mesi, agli stessi prezzi, obbligatoria da accettare.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Ultimazione lavori prevista per il 31.12.2027 indipendentemente dalla data del Verbale di consegna."},
+      {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "la durata dell’appalto è fissata in 365 giorni naturali e consecutivi;"}
+    ]
+  },
+  "accordo_quadro_e_contratti_applicativi": {
+    "valore": "Lavori affidati mediante ordinativi, eseguiti secondo necessità (struttura tipo accordo quadro). Trattandosi di lavori non preordinati, non sono quantificabili a priori.",
+    "citazioni": [
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "l’affidamento dei lavori, da eseguire mediante ordinativi, sarà eseguito secondo necessità"},
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Trattandosi di lavori non preordinati, ma resi necessari secondo necessità degli inquilini, e quindi non quantificabili"}
+    ]
+  },
+  "soa_categorie_classifiche": {
+    "valore": "OG1 prevalente, classifica I, 98,76% (€ 272.059,40); OG12 scorporabile, classifica n.d., 1,24% (€ 3.419,60, amianto). OG1 subappaltabile al 50%. Per la procedura ATER è richiesta anche l'iscrizione all'elenco qualificati OG1 I (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Prevalente OG1 I € 272.059,40 98,76%"},
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Scorporabile OG12 n.d. € 3.419,60 1,24%"}
+    ]
+  },
+  "subappalto": {
+    "valore": "Subappalto ammesso solo se indicato in offerta e autorizzato dalla SA (30 gg). Amianto subappaltabile con riserva in offerta; OG1 subappaltabile al 50%. Deposito contratto 20 gg prima. Costi sicurezza e manodopera dei subappaltatori senza ribasso.",
+    "citazioni": [
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "e deve essere sempre autorizzato dalla stazione appaltante."},
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Subappaltabili lavori di eliminazione amianto previa specifica riserva in sede di presentazione dell’offerta"}
+    ]
+  },
+  "criterio": {
+    "valore": "Aggiudicazione al prezzo più basso mediante ribasso percentuale unico, procedura negoziata art. 50 c.1 lett. c) D.Lgs. 36/2023. Base del ribasso indicata in modo diverso tra disciplinare e determina (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "determinato mediante ribasso percentuale unico offerto sull’importo posto a base di gara al netto degli oneri per la sicurezza e dei costi della manodopera."},
+      {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "l’aggiudicazione avverrà con il criterio del minor prezzo, determinato mediante ribasso unico percentuale"}
+    ]
+  },
+  "punteggi_formula_prezzo": {
+    "valore": "Nessuna formula a punteggi: si applica solo il ribasso unico percentuale (max tre decimali). Il capitolato richiama lavorazioni dell'offerta tecnica (OEPV) non previste dalla gara a buste A e B.",
+    "citazioni": [
+      {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "sull’importo a base d’asta, con esclusione automatica delle offerte che risultino anomale"},
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "si terrà conto di eventuali lavorazioni diverse o aggiuntive derivanti dall’offerta tecnica dell'appaltatore"}
+    ]
+  },
+  "esclusione_anomale": {
+    "valore": "Soglia di anomalia con Metodo A Allegato II.2. Esclusione automatica solo se le offerte ammesse sono almeno cinque (art. 18 disciplinare, determina); l'art. 6 la prevede sempre: contraddizione. Riserva di verifica di congruità.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Il metodo di calcolo della soglia di anomalia per l’esclusione automatica delle offerte è il Metodo A dell’Allegato II.2 del Codice."},
+      {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "qualora il numero delle offerte ammesse sia pari o superiore a cinque;"}
+    ]
+  },
+  "sopralluogo": {
+    "valore": "Obbligatorio. Richiesta via e-mail (leonardo.pisani@aterpescara.it) entro 24/12/2026 ore 09:00, confermato dalla pagina portale. Mancato sopralluogo = esclusione; attestazione in documentazione amministrativa.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "La mancata effettuazione del sopralluogo costituisce causa di esclusione dalla procedura di gara."},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza richiesta di sopralluogo: 24/12/2026 09:00 - Europe/Rome"}
+    ]
+  },
+  "scadenza_offerte": {
+    "valore": "04/01/2027 ore 12:00 su piattaforma Traspare, a pena di irricevibilità, confermato dalla pagina portale. Prima seduta pubblica telematica 05/01/2027 ore 09:00. Offerta vincolante 180 giorni.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "L’offerta deve pervenire entro e non oltre le ore 12:00 del giorno 04.01.2027, a pena di irricevibilità."},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data di scadenza ricezione offerte: 04/01/2027 12:00 - Europe/Rome"}
+    ]
+  },
+  "scadenza_quesiti": {
+    "valore": "Quesiti solo via portale Traspare entro il quinto giorno prima della scadenza offerte. La pagina portale (letta il 23/12/2026) indica chiarimenti entro 30/12/2026 ore 12:00, coerente con la regola.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "entro e non oltre il quinto giorno antecedente alla data di scadenza della presentazione delle offerte."},
+      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data scadenza presentazione chiarimenti: 30/12/2026 12:00 - Europe/Rome"}
+    ]
+  },
+  "garanzie_polizze": {
+    "valore": "Garanzia provvisoria 1% (disciplinare) o 2% (capitolato), validità minima 180 gg: contraddizione. Definitiva 10% dell'importo contrattuale alla stipula, anche con ritenuta del 10%. Polizza CAR e RC verso terzi (min 500.000 €, max 5.000.000 €).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "l’offerta deve essere corredata da una garanzia provvisoria pari all’1% del valore complessivo della procedura."},
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "è pari al 10% dell'importo contrattuale (1)."}
+    ]
+  },
+  "pagamenti_anticipazione_sal": {
+    "valore": "Anticipazione NON erogata. SAL ogni volta che i lavori raggiungono € 25.000,00, comunque bimestrale. Ritenute svincolate al collaudo o regolare esecuzione, max 12 mesi dall'ultimazione. Revisione prezzi oltre il 5%, compensazione 80% dell'eccedenza.",
+    "citazioni": [
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "un importo di euro 25.000,00 (Venticinquemila/00) e comunque a cadenza bimestrale nel caso non si raggiunga tale cifra"},
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "non sarà erogata l’anticipazione dovuta ai sensi dell’art."}
+    ]
+  },
+  "penali": {
+    "valore": "Penale giornaliera per ritardo 0,3‰–1‰ dell'importo netto contrattuale (valore specifico illeggibile 1 1)‰, contraddizione). Tetto complessivo 10%. Penali trattenute sulla rata di saldo. Nel patto di integrità danno 8% del valore.",
+    "citazioni": [
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "compresa tra lo 0,3‰ e l'1‰ dell'ammontare netto contrattuale"},
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "viene applicata una penale giornaliera di 1 1)‰ dell'importo netto contrattuale."}
+    ]
+  },
+  "anac_bollo": {
+    "valore": "Contributo ANAC € 18,00 (disciplinare), condizione di ammissibilità verificata su FVOE; altri documenti indicano € 250,00 o € 660,00 (contraddizione). Bollo domanda € 16,00. Imposta di bollo sul contratto € 120.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "pari a € 18,00, secondo le modalità indicate nella delibera ANAC vigente per l’anno 2026."},
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "in regola con l’imposta di bollo (€ 16,00, assolta tramite modello F24 ELIDE o mediante marca da bollo virtuale/annullata)"}
+    ]
+  },
+  "condizioni_partecipazione": {
+    "valore": "Requisiti di ordine generale (artt. 94-95 D.Lgs. 36/2023), idoneità professionale, regolarità contributiva, SOA OG1 classifica I o iscrizione elenco ATER OG1 I, iscrizione Cassa Edile. Offerte di operatori non qualificati inammissibili.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "non trovarsi in alcuna delle cause di esclusione previste dagli artt. 94 e 95 del D.Lgs. n. 36/2023 vigente"},
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "sono considerate inammissibili le offerte presentate da operatori economici privi della qualificazione necessaria."}
+    ]
+  },
+  "come_candidarsi_e_imprese_invitate": {
+    "valore": "Procedura negoziata senza bando con 5 operatori invitati dall'albo telematico ATER, svolta su piattaforma Traspare. Partecipano solo gli invitati iscritti alla piattaforma; offerta composta da A (amministrativa) e B (economica).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Sono ammessi a presentare offerta esclusivamente i soggetti invitati e iscritti sulla piattaforma telematica."},
+      {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "la procedura si svolgerà interamente sulla piattaforma telematica “TRASPARE” previa consultazione di n. 5 operatori economici"}
+    ]
+  },
+  "descrizione_lavori": {
+    "valore": "Manutenzione edile diffusa negli alloggi e fabbricati ATER di Pescara (Lotto 1, anno 2027), eseguita solo su guasto e ordine di lavoro; interventi urgenti di salubrità, igienicità ed eliminazione pericoli. Il computo QTE descrive anche un nuovo edificio (contraddizione).",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Lavori di manutenzione edile diffusa da eseguirsi esclusivamente a seguito di segnalazione di guasto avvenuto e conseguente emissione di apposito ordine di lavoro"},
+      {"doc": "RELAZIONE ILLUSTRATIVA.pdf.p7m", "testo": "Tali interventi sono quelli urgenti e necessari al ripristino delle condizioni di salubrità, eliminazione stati di pericolo ed igienicità degli alloggi."}
+    ]
+  },
+  "quantita_principali": {
+    "valore": "Categorie a misura del capitolato: consolidamento € 34.893,05; manto di copertura € 15.580,00; impianti tecnologici € 87.476,51; opere edili € 67.809,63. Copertura: 1.222 m² di tetto. Quantità del computo QTE non pertinenti (vedi contraddizioni).",
+    "citazioni": [
+      {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Impianti tecnologici € 87.476,51"},
+      {"doc": "PROGETTO ESECUTIVO.zip/8 COSTI SICUREZZA.pdf.p7m", "testo": "SOMMANO m2 1´222,00 3,00 3´666,00 109,98 3,000"}
+    ]
+  },
+  "autorizzazioni_permessi": {
+    "valore": "Esecuzione in proprio dell'amianto richiede iscrizione Albo Gestori Ambientali Cat. 10A/10B. Piano di lavoro ex art. 256 D.Lgs. 81/2008 da trasmettere all'ASL/organo di vigilanza almeno 30 giorni prima. Bonifica conforme al DM 06.09.1994.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "l’iscrizione all’Albo Nazionale Gestori Ambientali per la categoria pertinente (Categoria 10A/10B)."},
+      {"doc": "COMPUTO METRICO_.PDF", "testo": "Redazione di specifico piano di lavoro di cui al art.256 comma 2, del D.Lgs."}
+    ]
+  },
+  "vincoli_e_interferenze_di_cantiere": {
+    "valore": "Lavori in alloggi abitati, su ordine di lavoro; ripristini eseguibili in qualsiasi condizione di piano; interventi festivi su richiesta DL. Tutela alberature autoctone (fascia di rispetto 10 m) e fasce ripariali.",
+    "citazioni": [
+      {"doc": "PROGETTO ESECUTIVO.zip/4 ELENCO PREZZI.pdf.p7m", "testo": "da eseguirsi in qualsiasi condizioni ed altezza di piani."},
+      {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "disposizione dei depositi di materiali di cantiere non in prossimità delle preesistenze arboree e arbustive autoctone (è garantita almeno una fascia di rispetto di dieci metri);"}
+    ]
+  },
+  "committente": {
+    "valore": "ATER Pescara (Azienda Territoriale per l'Edilizia Residenziale per la Provincia di Pescara). RUP arch. Gianni D'Addazio, Dirigente Tecnico; Direttore dei lavori geom. Giuseppe Pisani.",
+    "citazioni": [
+      {"doc": "Lettera di invio_-signed.pdf", "testo": "Azienda Territoriale per l’Edilizia Residenziale per La Provincia di Pescara- Sede:"},
+      {"doc": "RELAZIONE ILLUSTRATIVA.pdf.p7m", "testo": "Direttore dei lavori geom. Giuseppe Pisani."}
+    ]
+  },
+  "foro_controversie": {
+    "valore": "Foro di Pescara competente per le controversie contrattuali; arbitrato espressamente escluso. Il patto di integrità indica il Tribunale di Pescara, sostanzialmente coerente.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "Per le controversie derivanti dal contratto è competente il Foro di Pescara, rimanendo espressamente esclusa la compromissione in arbitri."},
+      {"doc": "Patto di integrità in materia dei contratti pubblici.pdf", "testo": "è competente il Tribunale di Pescara."}
+    ]
+  },
+  "ALTRO_IMPORTANTE": {
+    "valore": "CUP E22D26000120007; CIG BE5F64AE48 (DGUE riporta B9C77C2041). Determina a contrarre n. 178 del 14/12/2026. Offerta vincolante 180 gg. Firma digitale su ogni file; no zip. Soccorso istruttorio 5 gg. Patto di integrità obbligatorio.",
+    "citazioni": [
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "CODICE CUP: E22D26000120007 CODICE CIG:"},
+      {"doc": "Disciplinare di gara-signed.pdf", "testo": "L’offerta è vincolante per 180 giorni dalla scadenza del termine di presentazione."}
+    ]
+  },
+  "contraddizioni": [
+    {
+      "titolo": "Importo complessivo dell'intervento",
+      "dettaglio": "Il disciplinare e il portale indicano € 275.479,00 di base di gara; la relazione indica € 330.000,00 complessivi (con somme a disposizione e IVA); il computo QTE riporta un totale di € 2.250.000,00.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "L’importo complessivo a base di gara ammonta a € 275.479,00 al netto dell’IVA e/o altre imposte e contributi di legge"},
+        {"doc": "RELAZIONE ILLUSTRATIVA.pdf.p7m", "testo": "TOTALE COMPLESSIVO DELL’INTERVENTO € 330.000,00"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "TOTALE euro 2´250´000,00"}
+      ]
+    },
+    {
+      "titolo": "Oneri per la sicurezza",
+      "dettaglio": "€ 7.094,55 non soggetti a ribasso nel disciplinare e nel computo COMPUTO METRICO; € 43.814,60 nel computo QTE.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "€ 7.094,55 per oneri della sicurezza non soggetti a ribasso, ai sensi dell’art. 41, comma 14 del Codice;"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Parziale ONERI SICUREZZA SPECIALI (SpCat 2) euro 43´814,60"}
+      ]
+    },
+    {
+      "titolo": "Base del ribasso d'asta",
+      "dettaglio": "Il disciplinare applica il ribasso sull'importo al netto di oneri sicurezza e manodopera; la determina lo applica sull'importo a base d'asta.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "determinato mediante ribasso percentuale unico offerto sull’importo posto a base di gara al netto degli oneri per la sicurezza e dei costi della manodopera."},
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "sull’importo a base d’asta, con esclusione automatica delle offerte che risultino anomale"}
+      ]
+    },
+    {
+      "titolo": "Garanzia provvisoria",
+      "dettaglio": "1% del valore della procedura nel disciplinare; 2% del valore del appalto nel capitolato (riducibile all'1% o incrementabile al 4%).",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "l’offerta deve essere corredata da una garanzia provvisoria pari all’1% del valore complessivo della procedura."},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "è pari al 2% del valore complessivo del presente appalto."}
+      ]
+    },
+    {
+      "titolo": "Esclusione automatica delle offerte anomale",
+      "dettaglio": "L'art. 6 prevede sempre l'esclusione automatica sopra soglia; l'art. 18 la subordina ad almeno cinque offerte ammesse.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "è prevista l’esclusione automatica delle offerte che presentino una percentuale di ribasso pari o superiore alla soglia di anomalia"},
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "qualora il numero delle offerte ammesse sia pari o superiore a cinque"}
+      ]
+    },
+    {
+      "titolo": "Contributo ANAC",
+      "dettaglio": "€ 18,00 nel disciplinare; € 250,00 nella relazione e nel computo; € 660,00 nel computo QTE.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "pari a € 18,00, secondo le modalità indicate nella delibera ANAC vigente per l’anno 2026."},
+        {"doc": "RELAZIONE ILLUSTRATIVA.pdf.p7m", "testo": "Contributo A.N.AC. € 250,00"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Contributo A.N.AC. euro 660,00"}
+      ]
+    },
+    {
+      "titolo": "Durata dell'appalto e decorrenza",
+      "dettaglio": "Il disciplinare fissa il 31.12.2027 indipendentemente dal verbale di consegna; il capitolato lo fa decorrere dal verbale; la determina prevede 365 giorni naturali e consecutivi.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "Ultimazione lavori prevista per il 31.12.2027 indipendentemente dalla data del Verbale di consegna."},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "si prevede che l'ultimazione delle opere appaltate avvenga entro il 31/12/2027, decorrenti dalla data del verbale di consegna."},
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "la durata dell’appalto è fissata in 365 giorni naturali e consecutivi;"}
+      ]
+    },
+    {
+      "titolo": "Requisito di qualificazione",
+      "dettaglio": "Il disciplinare richiede attestazione SOA OG1 classifica I; la determina richiede iscrizione all'elenco qualificati ATER per OG1 senza indicare SOA.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "Prevalente OG1 I € 272.059,40 98,76%"},
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "iscrizione all’elenco degli operatori economici qualificati dell’A.T.E.R. di Pescara per la categoria OG1"}
+      ]
+    },
+    {
+      "titolo": "Categoria OG1: percentuale",
+      "dettaglio": "98,76% dell'importo (disciplinare) contro 100% (capitolato).",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "Prevalente OG1 I € 272.059,40 98,76%"},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "OG.1 Edifici Civili € 268.384,45 1 100,00"}
+      ]
+    },
+    {
+      "titolo": "Garanzia definitiva",
+      "dettaglio": "Il disciplinare rinvia genericamente all'importo contrattuale; il capitolato fissa il 10%. Coerente, ma da verificare con lo schema di contratto.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "All’atto della stipulazione del contratto, l’aggiudicatario deve presentare la garanzia definitiva calcolata sull’importo contrattuale"},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "è pari al 10% dell'importo contrattuale (1)."}
+      ]
+    },
+    {
+      "titolo": "Offerta tecnica",
+      "dettaglio": "Il capitolato fa riferimento a miglioramenti in offerta tecnica; il disciplinare prevede solo buste A e B, senza busta tecnica.",
+      "citazioni": [
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "contenute nell’offerta tecnica presentata dall’appaltatore, senza ulteriori oneri per la Stazione appaltante."},
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "L’offerta è composta da: • A – Documentazione amministrativa; • B – Offerta economica."}
+      ]
+    },
+    {
+      "titolo": "Cartelli di cantiere e subappaltatori",
+      "dettaglio": "Il capitolato impone di indicare i subappaltatori sui cartelli, ma la sezione cartelli dichiara 'Non ricorre'.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Nei cartelli esposti all'esterno del cantiere sono indicati anche i nominativi di tutte le imprese subappaltatrici."},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "CARTELLI ALL'ESTERNO DEL CANTIERE Non ricorre"}
+      ]
+    },
+    {
+      "titolo": "Penale giornaliera per ritardo",
+      "dettaglio": "Range 0,3‰–1‰ nel testo generale; nel caso specifico il valore è illeggibile (1 1)‰, probabile errore OCR).",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "compresa tra lo 0,3‰ e l'1‰ dell'ammontare netto contrattuale"},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "viene applicata una penale giornaliera di 1 1)‰ dell'importo netto contrattuale."}
+      ]
+    },
+    {
+      "titolo": "CIG della gara",
+      "dettaglio": "Il portale riporta BE5F64AE48; il DGUE riporta B9C77C2041; disciplinare e capitolato lasciano il CIG vuoto.",
+      "citazioni": [
+        {"doc": "05_DGUE-D.Lgs-36-2026.docx", "testo": "CIG_ B9C77C2041"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "BE5F64AE48"}
+      ]
+    },
+    {
+      "titolo": "Data degli elaborati prezzi e computi",
+      "dettaglio": "Elenco prezzi datato 30/11/2026 (Pescara) e 'Pescoro, Dicembre 2026' (probabile OCR); computo QTE datato 01/08/2026 e 'Pescoro, Dicembre 2026'.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/4 ELENCO PREZZI.pdf.p7m", "testo": "Pescara, 30/11/2026"},
+        {"doc": "PROGETTO ESECUTIVO.zip/4 ELENCO PREZZI.pdf.p7m", "testo": "Pescoro, Dicembre 2026"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Pescara, 01/08/2026"}
+      ]
+    },
+    {
+      "titolo": "Fasi dei motori delle macchine operatrici",
+      "dettaglio": "Sezione 2.6.1: fase III A da gennaio 2022 e fase V da gennaio 2026. Sezione 3.1.2: fase III A da gennaio 2024 e fase V da gennaio 2028.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "fase III A minimo a decorrere da gennaio 2022."},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Verranno impiegati motori termici delle macchine operatrici di fase III A minimo, a decorrere da gennaio 2024."},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "e la fase V (le fasi dei motori per macchine mobili non stradali sono definite dal regolamento UE 1628/2016 modificato dal regolamento UE 2020/1040) a decorrere dal gennaio 2028."}
+      ]
+    },
+    {
+      "titolo": "Natura e oggetto del progetto",
+      "dettaglio": "Il computo QTE riporta 'manutenzione edile diffusa' e 'nuovo edificio', con riferimento a 'Ampliamento 2025'; il computo COMPUTO METRICO_ riporta 'Pronto Intervento 2027 Lotto 1'.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "LAVORI DI MANUTENZIONE EDILE DIFFUSA DA ESEGUIRE"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "RALIZZAZIONE AMPLIAMENTO NUOVO EDIFICIO IN VIA CETTEO"},
+        {"doc": "COMPUTO METRICO_.PDF", "testo": "DELLA PROVINCIA DI PESCARA [Progetto Pronto Intervento 2027 Lotto 1.dcf"}
+      ]
+    },
+    {
+      "titolo": "Incentivo tecnico",
+      "dettaglio": "5.509,58 € (art. 45 D.Lgs. 36/2023) nel computo e nella determina; 32.394,92 € con riferimento art. 36 nel computo QTE.",
+      "citazioni": [
+        {"doc": "COMPUTO METRICO_.PDF", "testo": "Incentivo art. 45 D.Lgs 536/2023 comma 3 e 5 euro 5´509,58"},
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "Spese incentivo (art. 45, commi 3–5, D.Lgs. 36/2023) € 5.509,58"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Incentivo art. 36/2023 euro 32´394,92"}
+      ]
+    },
+    {
+      "titolo": "Imprevisti",
+      "dettaglio": "146.220,24 € nel computo QTE; 1.492,67 € nel computo COMPUTO METRICO_.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Imprevisti euro 146´220,24"},
+        {"doc": "COMPUTO METRICO_.PDF", "testo": "Imprevisti euro 1´492,67"}
+      ]
+    },
+    {
+      "titolo": "Riferimento normativo della revisione prezzi",
+      "dettaglio": "Art. 60 D.Lgs. 36/2023 nel computo; art. 36/2023 nella determina.",
+      "citazioni": [
+        {"doc": "COMPUTO METRICO_.PDF", "testo": "Revisione Prezzi art. 60 D.lgs. n.36/2023 euro 658,00"},
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "Revisione prezzi (art. 36/2023)"}
+      ]
+    },
+    {
+      "titolo": "Prezzo strato di fondazione in misto granulare",
+      "dettaglio": "35,98 €/mc nell'elenco prezzi; 35,60 €/mc nel computo QTE.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/4 ELENCO PREZZI.pdf.p7m", "testo": "euro (trentacinque/98) mc 35,98"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "SOMMANO mc 105,60 35,60 3´759,36"}
+      ]
+    },
+    {
+      "titolo": "Importo totale del computo QTE",
+      "dettaglio": "Il computo QTE indica lavori a misura per € 1.619.746,00 e 'Parziale LAVORI' per € 1.575.931,40, incoerenti con l'importo di gara di € 275.479,00.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Lavori euro 1´575´931,40"},
+        {"doc": "COMPUTO METRICO_.PDF", "testo": "Parziale LAVORI A MISURA euro 275´479,00"}
+      ]
+    },
+    {
+      "titolo": "Data di trasmissione del progetto esecutivo",
+      "dettaglio": "La determina indica trasmissione 19/11/2025 e protocollo dell'11/12/2026: date incoerenti.",
+      "citazioni": [
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "trasmesso in data 19/11/2025 ed acquisito al protocollo n. I-2026-0013814 dell’11/12/2026"}
+      ]
+    }
+  ],
+  "da_chiarire": [
+    {
+      "punto": "Oneri di sicurezza non quantificati nel capitolato",
+      "dettaglio": "Il capitolato lascia in bianco l'importo degli oneri non soggetti a ribasso, che il concorrente deve indicare nella dichiarazione.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "i relativi oneri, non soggetti a ribasso d'asta, assommano all'importo di Euro ____________."}
+      ]
+    },
+    {
+      "punto": "Data di inizio lavori e verbale di consegna",
+      "dettaglio": "La data di inizio è in bianco; la consegna avviene entro 45 giorni dalla registrazione in Corte dei conti; resta da chiarire come si combina con la consegna d'urgenza.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "L'esecutore dà inizio ai lavori in data ______________"},
+        {"doc": "PROGETTO ESECUTIVO.zip/2 CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "non oltre 45 giorni dalla data di registrazione alla Corte dei conti del decreto di approvazione del contratto"}
+      ]
+    },
+    {
+      "punto": "CIG e CUP non compilati",
+      "dettaglio": "Il CIG è vuoto nel disciplinare e nel capitolato; il CUP è presente solo nel disciplinare. Verificare il CIG corretto prima di inviare l'offerta.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "CODICE CUP: E22D26000120007 CODICE CIG:"},
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "Codice CIG: _________________"}
+      ]
+    },
+    {
+      "punto": "Elenco degli immobili illeggibile",
+      "dettaglio": "L'elenco ubicazioni è una trascrizione OCR degradata; numero di unità e indirizzi incerti. Va verificato sul file originale prima di computi o sopralluoghi.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/6 UBICAZIONE FABBRICATI.pdf.p7m", "testo": "VIA LAGO DI BORGIANO 21 PESCARA"},
+        {"doc": "PROGETTO ESECUTIVO.zip/6 UBICAZIONE FABBRICATI.pdf.p7m", "testo": "Eloboroti ubicozione fobbricoti"}
+      ]
+    },
+    {
+      "punto": "Computo metrico pubblicato dopo il bando",
+      "dettaglio": "Il COMPUTO METRICO LOTTO 1 (2027) è stato aggiunto dopo la pubblicazione del bando (23/12/2026). Verificare quale computo fa fede per l'offerta.",
+      "citazioni": [
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "COMPUTO METRICO LOTTO 1 (2027) COMPUTO METRICO_.PDF 23/12/2026"},
+        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Data di pubblicazione: 21/12/2026"}
+      ]
+    },
+    {
+      "punto": "Lotti funzionali",
+      "dettaglio": "Il capitolato parla di suddivisione in lotti funzionali per favorire le PMI, ma la gara è per il solo Lotto 1: verificare se esistono altri lotti.",
+      "citazioni": [
+        {"doc": "CAPITOLATO SPECIALE DI APPALTO.pdf.p7m", "testo": "La stazione appaltante ha suddiviso l'appalto in lotti funzionali(1), prestazionali o qualitativi"}
+      ]
+    },
+    {
+      "punto": "Modalità di apertura delle offerte",
+      "dettaglio": "Il disciplinare prevede seduta pubblica telematica; la lettera indica apertura presso l'ATER piano 1°. Chiarire se l'apertura è in presenza o da remoto.",
+      "citazioni": [
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "La prima seduta pubblica telematica avrà luogo il giorno 05.01.2027, a partire dalle ore 09:00."},
+        {"doc": "Lettera di invio_-signed.pdf", "testo": "ore 09:00 del giorno 05.01.2027 presso l'ATER di Pescara, piano 1°,"}
+      ]
+    },
+    {
+      "punto": "Voci del computo QTE non coerenti con manutenzione diffusa",
+      "dettaglio": "Il computo QTE contiene ascensore, impianto fotovoltaico, caldaie, struttura per infermeria e posti letto di degenza: non coerenti con la manutenzione diffusa. Da verificare il perimetro dell'appalto.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "N. 2 POSTI LETTO DI DEGENZA 1,00"},
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Numero 30 moduli fotovoltaici policristallino da 185Wp."}
+      ]
+    },
+    {
+      "punto": "Lavori in economia esclusi dall'appalto",
+      "dettaglio": "15.000,00 € di lavori in economia previsti in progetto ed esclusi dall'appalto (rimborsi previa fattura).",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/5 COMPUTO METRICO - QTE.pdf.p7m", "testo": "Lavori in economia, previsti in progetto, ed esclusi dall'appalto, ivi inclusi i rimborsi previa fattura euro 15´000,00"}
+      ]
+    },
+    {
+      "punto": "Oneri di discarica e smaltimento amianto",
+      "dettaglio": "Gli oneri di discarica sono esclusi dai prezzi unitari di trasporto; restano da valutare nell'offerta, con formulario firmato per il pagamento.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/8 COSTI SICUREZZA.pdf.p7m", "testo": "compresi carico, anche a mano, viaggio di andata e ritorno e scarico con esclusione degli oneri"},
+        {"doc": "PROGETTO ESECUTIVO.zip/4 ELENCO PREZZI.pdf.p7m", "testo": "L'attestazione dello smaltimento dovrà essere attestato a mezzo dell'apposito formulario di identificazione rifiuti debitamente compilato e firmato in ogni sua parte."}
+      ]
+    },
+    {
+      "punto": "Quadro del progetto: primo livello omesso",
+      "dettaglio": "Il progetto esecutivo omette il primo livello di progettazione; verificare che contenga tutti gli elementi necessari.",
+      "citazioni": [
+        {"doc": "prot_13973_del_15_12_2026_ATTO_111821.pdf", "testo": "può essere omesso il primo livello di progettazione, purché il progetto esecutivo contenga tutti gli elementi"}
+      ]
+    },
+    {
+      "punto": "DGUE: subappalto e avvalimento non compilati",
+      "dettaglio": "Il DGUE non riporta dati compilati sull'intenzione di subappaltare; va chiarito come compilare la domanda e se ricorre l'avvalimento.",
+      "citazioni": [
+        {"doc": "05_DGUE-D.Lgs-36-2026.docx", "testo": "L'operatore economico intende subappaltare parte del contratto a terzi?"},
+        {"doc": "05_DGUE-D.Lgs-36-2026.docx", "testo": "l’avvalimento finalizzato a migliorare l’offerta va indicato con una formulazione generica in modo da non anticipare alcun elemento dell’offerta"}
+      ]
+    },
+    {
+      "punto": "Patto di integrità con riferimento a un'altra stazione appaltante",
+      "dettaglio": "Il patto cita l'albo della Provincia di Brescia, incoerente con ATER Pescara: chiedere conferma o rettifica.",
+      "citazioni": [
+        {"doc": "Patto di integrità in materia dei contratti pubblici.pdf", "testo": "elenco/albo dei prestatori e fornitori della Provincia di Brescia."}
+      ]
+    },
+    {
+      "punto": "Garanzie e qualificazione per l'amianto (OG12)",
+      "dettaglio": "Per la ditta amianto il computo richiede iscrizione SOA OG12 eventuale e ISO 9001; la classifica OG12 è non determinata.",
+      "citazioni": [
+        {"doc": "PROGETTO ESECUTIVO.zip/4 ELENCO PREZZI.pdf.p7m", "testo": "eventuale iscrizione SOA nella C.a.t. OGI 12 e certificazione di Qualità ISO9001/ 2000."},
+        {"doc": "Disciplinare di gara-signed.pdf", "testo": "Scorporabile OG12 n.d. € 3.419,60 1,24%"}
+      ]
+    }
+  ]
+}
+```

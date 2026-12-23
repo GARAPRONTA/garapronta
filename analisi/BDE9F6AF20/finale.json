@@ -12,11 +12,6 @@
    "testo": "Importo complessivo 10.099.574,40 € = 1.683.262,40 € + 8.416.312,00 € (bando/disciplinare); coincide con il valore ANAC (10.099.574,00 €)."
   },
   {
-   "tipo": "discordanza spiegata",
-   "esito": "declassata",
-   "testo": "Importo complessivo della gara: 10.099.574,40 € = 8.416.312,00 € + 1.683.262,40 €: basi diverse, non è una discordanza."
-  },
-  {
    "tipo": "scadenza",
    "esito": "ok",
    "testo": "Scadenza 12/01/2027 (martedì) uguale a quella ANAC."
@@ -34,224 +29,265 @@
  "verifica": {
   "dati_chiave": {
    "importo_totale": {
-    "esito": "risolto_dal_codice",
-    "nota": "Il disciplinare indica €8.416.312,00, il portale €10.099.574,40 IVA esclusa. La differenza è esattamente il 20% (quinto d'obbligo): 8.416.312 × 1,2 = 10.099.574,40. Quindi il portale riporta con ogni probabilità il valore massimo stimato comprensivo del quinto, non una rettifica della base di gara. La scheda non deve presentare 10,1 M€ come importo di gara al posto di 8,4 M€ senza chiarimento.",
-    "valore_codice": "10.099.574,40 € = 1.683.262,40 € + 8.416.312,00 €"
+    "esito": "confermato",
+    "nota": "Base di gara €8.416.312,00 (lavori 7.800.000 + pronto intervento 616.312), quinto d'obbligo €1.683.262,40, valore globale stimato €10.099.574,40: coerente tra Disciplinare rettificato e portale. Attenzione: il Disciplinare riporta oneri interferenze non quantificati."
    },
    "lavori_a_ribasso": {
-    "esito": "confermato",
-    "nota": "Base €8.416.312,00 (lavori €7.800.000 + servizi €616.312) confermata dal disciplinare. Ribasso unico sul Prezziario Regione Abruzzo, più valore offerto per i servizi di pronto intervento."
+    "esito": "dubbio",
+    "nota": "Il ribasso è unico sul Prezziario, ma l'importo esatto soggetto a ribasso non è indicato e il valore del servizio di pronto intervento va offerto separatamente. Il perimetro del ribasso non è chiaro."
    },
    "manodopera": {
     "esito": "confermato",
-    "nota": "€3.200.000,00 stimati, non soggetti a ribasso, CCNL F012 con equivalenti F015 e F018: confermato dai contesti."
+    "nota": "€3.200.000,00 stimata, non soggetta a ribasso (art. 41 c.14), confermata dal contesto."
    },
    "oneri_sicurezza": {
     "esito": "confermato",
-    "nota": "Oneri da interferenze determinati per ciascun contratto attuativo; costi aziendali da indicare in offerta. Confermato."
+    "nota": "Oneri da interferenze non quantificati, da determinare per contratto attuativo; costi aziendali da indicare in offerta."
    },
    "corpo_misura": {
     "esito": "confermato",
-    "nota": "Opere in economia max 20% per ordine, spese generali e utili 25% (15%+10%), IVA esclusa: confermato dal capitolato."
+    "nota": "Contabilizzazione a misura/economia con limite del 20% per le opere in economia per ODL; lotto unico confermato."
    },
    "durata": {
     "esito": "confermato",
-    "nota": "4 anni dalla stipula, proroga di 6 mesi: confermato. Il termine di 9 mesi è relativo al procedimento. Il riferimento 'triennale' nelle premesse dello schema è un refuso."
+    "nota": "4 anni confermati sia dal Disciplinare sia dallo schema (art. 5). Il 'triennale' nelle premesse è un refuso."
    },
    "soa_categorie_classifiche": {
     "esito": "confermato",
-    "nota": "OG1 classifica VI confermata dal disciplinare. Non verificabili dai contesti forniti i dettagli su FVOE e avvalimento."
+    "nota": "OG1 classifica VI confermata dal contesto del Disciplinare e della delibera."
    },
    "criterio": {
     "esito": "confermato",
-    "nota": "OEPV con miglior rapporto qualità/prezzo (75 tecnica, 25 economica), confermato anche dal portale."
+    "nota": "OEPV, miglior rapporto qualità/prezzo, 75 tecnica e 25 economica."
    },
    "sopralluogo": {
     "esito": "confermato",
-    "nota": "Rettificato con Delibera 1944 del 04/12/2026: sopralluogo non previsto (art. 12 del disciplinare rettificato)."
+    "nota": "Non previsto dopo la rettifica, come da Disciplinare e delibera."
    },
    "scadenza_offerte": {
     "esito": "confermato",
-    "nota": "12/01/2027 ore 16:00, prima seduta 13/01/2027 ore 10:00, dal portale. Date future rispetto a oggi (23/12/2026)."
+    "nota": "12/01/2027 ore 16:00; prima seduta 13/01/2027 ore 10:00, dal portale. Ancora future rispetto al 23/12/2026."
    },
    "scadenza_quesiti": {
-    "esito": "dubbio",
-    "nota": "Il portale indica il 29/12/2026, esattamente 14 giorni prima del 12/01/2027, coerente con il disciplinare. Resta il fatto che il termine scade tra pochi giorni: va segnalato come urgente. Non verificabile dai contesti la frase sulle risposte entro 6 giorni."
+    "esito": "confermato",
+    "nota": "Quesiti entro 29/12/2026 ore 16:00 secondo il portale; ancora aperti. Il vincolo dei 14 giorni prima della scadenza (28/12/2026) è meno favorevole: il termine del portale prevale ma conviene inviare entro il 28/12."
    },
    "garanzie_polizze": {
     "esito": "dubbio",
-    "nota": "Il 2% è dichiarato pari a €154.133,60, ma non coincide con 2% di 8.416.312 (168.326,24) né di 10.099.574,40 (201.991,49). L'importo corretto va chiarito. Polizza RCT di €5.000.000 e riduzioni 30%/50% non verificabili dai contesti forniti."
+    "nota": "Il 2% indicato non corrisponde a €154.133,60 se calcolato sul valore globale di €10.099.574,40 (circa €201.991). Verificare con la stazione appaltante."
    },
    "committente": {
     "esito": "confermato",
-    "nota": "ASL Lanciano-Vasto-Chieti (ASL n. 2), Via dei Vestini snc, Chieti, P.IVA 02307130696. RUP Ing. Filippo Manci confermato."
+    "nota": "ASL Lanciano-Vasto-Chieti, P.IVA 02307130696; RUP Ing. Filippo Manci, confermato dal Disciplinare."
    },
    "foro_controversie": {
     "esito": "confermato",
-    "nota": "TAR Abruzzo, sezione di Pescara per la gara; Foro di Pescara per il contratto. Ambiti diversi, non in contrasto."
+    "nota": "TAR Pescara per la gara; Foro di Pescara per il contratto (schema art. 26). Il dato è corretto per ambiti diversi."
    },
    "subappalto": {
-    "esito": "dubbio",
-    "nota": "Confermati: indicazione obbligatoria, divieto per la prevalente OG1, quota 20% a PMI. Non verificabili dai contesti i termini di 30 e 20 giorni."
+    "esito": "confermato",
+    "nota": "Subappalto ammesso se indicato in offerta; la prevalente OG1 non è subappaltabile; deposito contratto 20 giorni prima."
    }
   },
   "contraddizioni": [
    {
-    "titolo": "Importo complessivo della gara",
+    "titolo": "Garanzia provvisoria: base di calcolo non coerente con l'importo",
     "esito": "vera_rilevante",
-    "motivo": "Il disciplinare indica €8.416.312,00, il portale €10.099.574,40 IVA esclusa, la delibera 1788 €10.437.106,88 IVA compresa con somme a disposizione. Quest'ultimo non è confrontabile, perché comprende IVA e somme a disposizione. Il portale è esattamente +20% della base, cioè il quinto d'obbligo: probabilmente è un valore massimo stimato e non una nuova base di gara.",
-    "perche_conta": "Cambia la dimensione economica dell'appalto percepita, i requisiti e la base su cui si valuta la convenienza dell'offerta.",
-    "domanda_alla_stazione_appaltante": "L'importo di €10.099.574,40 indicato sul portale include il quinto d'obbligo? Qual è l'importo a base di gara su cui calcolare ribasso e requisiti: €8.416.312,00?",
-    "esito_codice": "spiegata_dal_calcolo",
-    "spiegazione_codice": "10.099.574,40 € = 8.416.312,00 € + 1.683.262,40 €: basi diverse, non è una discordanza."
+    "motivo": "Il Disciplinare dice 2% dell'importo comprensivo del quinto d'obbligo (€10.099.574,40), che darebbe circa €201.991, ma indica €154.133,60 (circa 2% di €7,7 milioni). Sono due valori incompatibili.",
+    "perche_conta": "Una garanzia sottodimensionata può portare all'esclusione a pena di esclusione; una sovrastimata costa di più.",
+    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto della garanzia provvisoria: 2% di €10.099.574,40 (circa €201.991) o €154.133,60? Su quale base è calcolato?"
    },
    {
-    "titolo": "Importo della garanzia provvisoria",
-    "esito": "vera_rilevante",
-    "motivo": "Il disciplinare indica il 2% dell'importo complessivo (comprensivo del quinto) pari a €154.133,60, ma il calcolo non torna con nessuna base: 2% di 8.416.312 = 168.326,24; 2% di 10.099.574,40 = 201.991,49.",
-    "perche_conta": "Una garanzia di importo inferiore al dovuto può essere causa di esclusione; l'impresa deve sapere la cifra esatta.",
-    "domanda_alla_stazione_appaltante": "Qual è l'importo corretto della garanzia provvisoria, e su quale base di calcolo (con o senza quinto d'obbligo)?"
+    "titolo": "Importo complessivo dell'accordo quadro: due valori diversi",
+    "esito": "falsa",
+    "motivo": "€10.437.106,88 è il quadro economico complessivo (include IVA, accantonamenti e ANAC), €10.099.574,40 è il valore globale stimato IVA esclusa. Sono basi di calcolo diverse.",
+    "perche_conta": "Nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Decorrenza della validità di 240 giorni",
+    "titolo": "Importo di gara: portale vs Disciplinare",
+    "esito": "falsa",
+    "motivo": "Il portale riporta il valore globale stimato (con quinto d'obbligo), il Disciplinare la base di gara €8.416.312,00 e anche il valore globale €10.099.574,40: sono grandezze diverse e coerenti.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Soglia di esclusione delle offerte economiche",
+    "esito": "falsa",
+    "motivo": "La soglia di €616.312,00 si riferisce al valore del servizio di pronto intervento offerto (punto 2), non alla base di gara complessiva. Il contesto lo conferma.",
+    "perche_conta": "Chiaro: il valore offerto per il servizio non può superare €616.312,00.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata dell'accordo quadro: triennale o quadriennale",
     "esito": "vera_minore",
-    "motivo": "La garanzia vale 240 giorni dalla data di presentazione, l'offerta vincola 240 giorni dalla scadenza del termine. Sono due decorrenze diverse, ma lo scarto è di pochi giorni al massimo, e si risolve con una garanzia di validità adeguata.",
-    "perche_conta": "Conviene far emettere la garanzia con validità calcolata dalla decorrenza più lunga, cioè dalla scadenza, per evitare lacune.",
-    "domanda_alla_stazione_appaltante": "La validità di 240 giorni della garanzia decorre dalla presentazione o dalla scadenza del termine per le offerte?"
-   },
-   {
-    "titolo": "Durata dell'accordo quadro",
-    "esito": "vera_minore",
-    "motivo": "Le premesse dello schema parlano di 'affidamento triennale', mentre l'art. 5 dello schema, il disciplinare e la delibera indicano 4 anni. Probabile refuso.",
-    "perche_conta": "La durata è chiara negli articoli operativi; il refuso non incide sull'offerta.",
+    "motivo": "'Triennale' compare solo nelle premesse dello schema, mentre art. 5 dello schema e il Disciplinare indicano 4 anni. Probabile refuso.",
+    "perche_conta": "Gli articoli operativi indicano 4 anni, quindi non cambia l'offerta.",
     "domanda_alla_stazione_appaltante": "Si conferma che la durata è di 4 anni e che 'triennale' nelle premesse è un refuso?"
    },
    {
-    "titolo": "Sopralluogo obbligatorio o non necessario",
-    "esito": "falsa",
-    "motivo": "Non è una contraddizione: la Delibera 1944 del 04/12/2026 ha rettificato il disciplinare eliminando l'obbligo, e l'art. 12 rettificato dice che il sopralluogo non è previsto. Il dato vale nella versione rettificata.",
-    "perche_conta": "Nessun obbligo di sopralluogo per partecipare.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Contributo ANAC",
-    "esito": "falsa",
-    "motivo": "Il disciplinare indica €220,00 a carico del concorrente; la delibera 1788 riporta €880,00 negli oneri ANAC del quadro economico, cioè il contributo dovuto dalla stazione appaltante. Sono dati diversi.",
-    "perche_conta": "Il concorrente paga €220,00.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Codice PVL/ANAC",
-    "esito": "falsa",
-    "motivo": "La differenza è solo un errore di trascrizione/OCR (0 e o) nella delibera; il portale riporta il codice corretto. Non incide sull'offerta.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Data della delibera di programmazione n. 1548",
+    "titolo": "CPV principale diverso",
     "esito": "vera_minore",
-    "motivo": "La delibera 1548 è datata 30/09/2026 nel dispositivo e 30/11/2026 nella scheda contabile. Questione interna della stazione appaltante.",
-    "perche_conta": "Non incide su prezzo, requisiti o scadenze.",
+    "motivo": "Il Disciplinare indica 45452000-0, il portale 45453000-7. Differenza di classificazione senza effetto sui requisiti.",
+    "perche_conta": "Non incide su prezzo, requisiti o SOA.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Base del tetto massimo delle penali",
-    "esito": "vera_minore",
-    "motivo": "Tetto del 10% riferito al contratto attuativo in un punto e all'importo contrattuale in un altro, nello stesso capitolato. La base è diversa (singolo ordine o intero accordo), con effetti pratici sul rischio penali.",
-    "perche_conta": "Se il 10% è calcolato sul singolo contratto attuativo, la soglia di risoluzione scatta molto prima rispetto all'importo complessivo.",
-    "domanda_alla_stazione_appaltante": "Il tetto del 10% delle penali va calcolato sul singolo contratto attuativo o sull'importo complessivo dell'accordo quadro?"
+    "titolo": "Oneri ANAC: importi diversi",
+    "esito": "falsa",
+    "motivo": "€880 è l'accantonamento dell'ente nel quadro economico; €220 è il contributo a carico del concorrente. Sono voci diverse.",
+    "perche_conta": "Il concorrente paga €220.",
+    "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Pagamenti: acconti trimestrali o dopo collaudo",
+    "titolo": "Codice PVL/ANAC dell'avviso trascritto in modo diverso",
+    "esito": "vera_minore",
+    "motivo": "Differenza di trascrizione (ofb3/0fb3), citazione della delibera non ritrovata negli originali: refuso senza effetti.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della Delibera DG n. 1548 (programmazione investimenti)",
+    "esito": "vera_minore",
+    "motivo": "La stessa delibera è datata 30/09/2026 e 30/11/2026 nella delibera di indizione: refuso interno all'ente.",
+    "perche_conta": "Riguarda la copertura finanziaria interna, non l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numerazione degli allegati diversa tra Disciplinare e portale",
+    "esito": "vera_minore",
+    "motivo": "Numerazione diversa (Allegato 3 vs C, ecc.) ma i documenti sono identificabili; il portale ha la versione rettificata.",
+    "perche_conta": "Solo rischio di confusione nell'individuare i modelli.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dichiarazione di sopralluogo vs sopralluogo non previsto",
+    "esito": "vera_minore",
+    "motivo": "Il sopralluogo non è richiesto per la gara; la clausola del Capitolato è una dichiarazione contrattuale di presa conoscenza al momento di sottoscrivere ogni ODL.",
+    "perche_conta": "Non impone un sopralluogo in gara, ma l'impresa dichiara di conoscere i luoghi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Responsabile e firmatario della delibera di rettifica",
+    "esito": "falsa",
+    "motivo": "Il RUP è Manci; De Marco firma la proposta come direttore ff. Sono ruoli diversi, non una contraddizione.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente: TAR Pescara vs Foro di Pescara",
+    "esito": "falsa",
+    "motivo": "Riguardano ambiti diversi: la gara (TAR) e l'esecuzione del contratto (Foro). La citazione del Capitolato non è stata ritrovata negli originali.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Base di calcolo del tetto delle penali (singolo contratto vs valore contrattualizzato)",
     "esito": "vera_rilevante",
-    "motivo": "Il capitolato prevede acconti trimestrali a prescindere dall'importo; lo schema di accordo prevede pagamenti nei termini di legge dopo il rilascio dei collaudi del DL.",
-    "perche_conta": "Incide sul flusso di cassa e sul finanziamento dei lavori durante l'esecuzione.",
-    "domanda_alla_stazione_appaltante": "Per i lavori vale il pagamento in acconto trimestrale del capitolato o il pagamento dopo collaudo previsto dallo schema di accordo? Quale prevale?"
+    "motivo": "Il tetto del 10% è riferito al singolo contratto attuativo in alcuni punti e al valore contrattualizzato (complessivo) nella clausola di risoluzione dello schema.",
+    "perche_conta": "Cambia la soglia di risoluzione e il rischio economico per l'appaltatore.",
+    "domanda_alla_stazione_appaltante": "Il tetto del 10% delle penali si calcola sul singolo contratto attuativo o sul valore complessivo contrattualizzato? Quale clausola prevale?"
    },
    {
-    "titolo": "Oneri di sicurezza e prezzi comprensivi della sicurezza",
-    "esito": "falsa",
-    "motivo": "Le due frasi riguardano cose diverse: i prezzi includono in generale le misure di sicurezza, mentre gli oneri specifici per la sicurezza nel cantiere sono non ribassabili e quantificati nel contratto attuativo. Non è una contraddizione.",
-    "perche_conta": "Nessun effetto autonomo.",
+    "titolo": "Tetto penali nel Capitolato: base di calcolo",
+    "esito": "vera_rilevante",
+    "motivo": "Il Capitolato fissa il 10% sull'importo del contratto attuativo in un articolo e sull'importo contrattuale in un altro.",
+    "perche_conta": "Rischio di risoluzione e di penali con basi diverse.",
+    "domanda_alla_stazione_appaltante": "Il 10% di penali nel Capitolato si riferisce al contratto attuativo o all'importo contrattuale complessivo?"
+   },
+   {
+    "titolo": "Presupposti di risoluzione per penali diversi",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato: risoluzione per ritardo oltre il 30% dei tempi; schema: risoluzione con almeno 2 penali in un mese o più di 5 in totale. Criteri diversi e cumulabili.",
+    "perche_conta": "Il rischio di risoluzione è diverso e può essere molto severo.",
+    "domanda_alla_stazione_appaltante": "Quali presupposti di risoluzione per penali valgono e quale clausola prevale tra Capitolato e schema?"
+   },
+   {
+    "titolo": "Sicurezza: oneri da interferenze separati vs prezzi comprensivi",
+    "esito": "vera_minore",
+    "motivo": "I prezzi comprendono le misure di sicurezza generali (costi aziendali), mentre gli oneri da interferenze sono separati e non ribassabili: sono due voci diverse.",
+    "perche_conta": "Chiarire solo per la compilazione dell'offerta.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Oggetto dei lavori",
+    "titolo": "Maggiorazione 25%: soggetta a ribasso o già compresa nei prezzi",
     "esito": "falsa",
-    "motivo": "'Manutenzione ordinaria e straordinaria' è una descrizione generica nella delibera; è lo stesso oggetto della manutenzione edile e accessori di gestione.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Denominazione della stazione appaltante",
-    "esito": "falsa",
-    "motivo": "Stessa entità con denominazioni diverse: ASL n. 2 Lanciano-Vasto-Chieti, stesso codice fiscale.",
-    "perche_conta": "Nessun effetto.",
+    "motivo": "Le due frasi sono compatibili: i prezzi includono il 25% di spese generali e utili e il ribasso si applica anche a tale quota.",
+    "perche_conta": "Il ribasso si applica a prezzo comprensivo del 25%.",
     "domanda_alla_stazione_appaltante": ""
    }
   ],
   "da_chiarire": [
    {
-    "titolo": "Cauzione definitiva con importo in bianco",
+    "titolo": "CIG non compilato nei documenti",
     "esito": "scartare",
-    "motivo": "Campi in bianco tipici di uno schema di contratto da compilare alla stipula."
+    "motivo": "Il CIG è corretto sul portale; i segnaposto nei documenti sono irrilevanti."
    },
    {
-    "titolo": "Riduzione 10% per fideiussione digitale",
+    "titolo": "Garanzia definitiva: importo e modalità non compilati",
     "esito": "scartare",
-    "motivo": "Riduzione prevista dalla normativa, riportata nel modulo; non è una discordanza."
+    "motivo": "È uno schema da compilare alla stipula."
    },
    {
-    "titolo": "Valore offerto per i servizi gestionali e esclusione oltre la base d'asta",
+    "titolo": "Importo presuntivo dell'accordo quadro",
     "esito": "tenere",
-    "motivo": "La formula calcola il ribasso sommando lavori al netto del ribasso e valore dei servizi; per i servizi il valore offerto non può superare la base (€616.312). Utile alle imprese, ma non è una contraddizione."
+    "motivo": "Nessun minimo garantito: rischio rilevante per l'impresa."
    },
    {
-    "titolo": "CIG non indicato nei documenti",
-    "esito": "scartare",
-    "motivo": "Campo da compilare, il CIG è BDE9F6AF20 sul portale. Citazione del disciplinare non ritrovata."
+    "titolo": "Tempo utile dei contratti attuativi non indicato",
+    "esito": "tenere",
+    "motivo": "I tempi sono fissati solo nell'ODL: impossibile stimare tempi e penali."
    },
    {
-    "titolo": "Campo 'Lotto/i a cui si partecipa' nella domanda",
+    "titolo": "Avvalimento SOA: condizioni non chiare",
     "esito": "scartare",
-    "motivo": "Modulo generico; la delibera conferma il lotto unico."
+    "motivo": "Il limite della delibera riguarda solo i casi di crisi d'impresa."
    },
    {
-    "titolo": "Firmatario della proposta di delibera",
-    "esito": "scartare",
-    "motivo": "Dato amministrativo interno, irrilevante per l'offerta."
+    "titolo": "Offerta economica: ribasso su servizi di pronto intervento",
+    "esito": "tenere",
+    "motivo": "Non è chiaro come si ripartisca il ribasso tra lavori e servizi."
    },
    {
     "titolo": "Tabella siti con righe incomplete",
+    "esito": "tenere",
+    "motivo": "Refusi nei dati dei siti che incidono sulla quotazione."
+   },
+   {
+    "titolo": "Elenco immobili indicativo e non esaustivo",
+    "esito": "tenere",
+    "motivo": "Il perimetro non è definito e può ampliarsi."
+   },
+   {
+    "titolo": "Segnaposto e placeholder nei moduli di domanda e bollo",
     "esito": "scartare",
-    "motivo": "Dati catastali con campi vuoti, irrilevanti per l'offerta."
+    "motivo": "Sono moduli da compilare."
    },
    {
-    "titolo": "Direttore dei Lavori e Coordinatore sicurezza non ancora nominati",
-    "esito": "tenere",
-    "motivo": "Le figure saranno nominate con provvedimento successivo; informazione utile ma non è una discordanza. La citazione dello schema non è stata ritrovata."
-   },
-   {
-    "titolo": "Ponteggi esclusi dai prezzi per opere esterne",
-    "esito": "tenere",
-    "motivo": "Rilevante per il prezzo: i ponteggi esterni non sono compresi nei prezzi di elenco e vanno valutati a parte."
-   },
-   {
-    "titolo": "Oneri sicurezza da interferenze non quantificati",
-    "esito": "tenere",
-    "motivo": "Gli oneri da interferenze sono determinati solo per ciascun contratto attuativo, il che influisce sulla valutazione del prezzo."
-   },
-   {
-    "titolo": "Dichiarazione sull'uso di sistemi di intelligenza artificiale",
+    "titolo": "Patto di integrità: accettazione non compilata",
     "esito": "scartare",
-    "motivo": "Dichiarazione standard richiesta nella domanda; nessuna discordanza."
+    "motivo": "Il patto è pubblicato sul portale; il riferimento è da completare dal concorrente."
+   },
+   {
+    "titolo": "Date di pubblicazione dei quesiti e della scadenza non indicate",
+    "esito": "scartare",
+    "motivo": "Il portale riporta la pubblicazione al 24/11/2026 e la scadenza al 12/01/2027."
+   },
+   {
+    "titolo": "Limite dimensione file in gara",
+    "esito": "scartare",
+    "motivo": "Informazione operativa, nessuna discordanza."
+   },
+   {
+    "titolo": "Direttore dei Lavori e CSE da nominare",
+    "esito": "scartare",
+    "motivo": "Prassi ordinaria."
    }
   ],
   "segnalazioni": [
-   "Il termine per i quesiti scade il 29/12/2026, cioè tra 6 giorni: eventuali chiarimenti sulle discordanze (importo, garanzia, pagamenti) vanno inviati subito.",
-   "Il portale riporta come 'Importo Appalto' €10.099.574,40, pari a 8.416.312 × 1,2 (quinto d'obbligo incluso): non va confuso con la base di gara.",
-   "Nel disciplinare la riga 'A) + B) Importo quadriennale complessivo' ripete €8.416.312,00 pur con oneri di interferenza non quantificati: l'importo complessivo coincide con la base solo perché gli oneri non sono stimati.",
-   "Il disciplinare contiene 'omma' al posto di 'comma' e 'CIG …' non compilato: refusi formali senza effetto sull'offerta."
+   "Il quesito scade il 29/12/2026, ma il Disciplinare richiede 14 giorni prima della scadenza offerte (cioè 29/12): i termini coincidono, inviare in anticipo.",
+   "Due citazioni (PVL/ANAC nella delibera 1944 e foro nel Capitolato) non sono state ritrovate negli originali: non usarle come fonti.",
+   "Il testo del Disciplinare contiene riferimenti interni non risolti ('Errore. L'origine riferimento non è stata trovata')."
   ]
  }
 }

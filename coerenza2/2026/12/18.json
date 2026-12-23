@@ -3,48 +3,26 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: è richiesta e per quale importo?",
-    "dettaglio": "Il disciplinare chiede la garanzia a pena di esclusione, con importo in bianco. Subito dopo scrive che la cauzione provvisoria non è richiesta. L'elenco dei documenti della busta A la richiama con un riferimento a un punto della lettera d'invito. Se la ometti e serviva, sei escluso. Se la costituisci senza obbligo, paghi un costo inutile.",
-    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, in quale importo? Confermate anche l'elenco dei documenti della busta A.",
+    "titolo": "Garanzia provvisoria: richiesta o no, e per quale importo",
+    "dettaglio": "Il disciplinare richiede la garanzia a pena di esclusione, con importo in bianco, e la elenca tra i documenti della busta A. Una nota dice invece che la stazione appaltante non la richiede (art. 53 del Codice). Sbagliare comporta l'esclusione o un costo inutile.",
+    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, in quale importo?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8 Cauzione",
-      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 8 Cauzione",
-      "testo": "NON è richiesta la cauzione provvisoria:"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, busta A, documento 4",
+      "dove": "Disciplinare, busta A, punto 4",
       "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"
-     }
-    ]
-   },
-   {
-    "titolo": "Offerta economica: ribasso sull'elenco prezzi o prezzo globale?",
-    "dettaglio": "Il disciplinare prevede un appalto a misura con ribasso percentuale sull'elenco prezzi. Nello stesso testo resta anche un modello di offerta con prezzo globale inferiore al prezzo complessivo. Sono due modi di offrire incompatibili. Sbagliare la formulazione può portare all'esclusione.",
-    "domanda": "L'offerta economica va formulata come ribasso percentuale sull'elenco prezzi (appalto a misura) o come prezzo globale? Confermate che il Modello 6 prevede il ribasso percentuale?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, offerta economica",
-      "testo": "appalto con corrispettivo a misura"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, offerta economica",
-      "testo": "(offerta di ribasso sul prezzo complessivo)"
+      "dove": "Disciplinare, punto 8 Cauzione",
+      "testo": "NON è richiesta la cauzione provvisoria"
      }
     ]
    },
    {
-    "titolo": "Prima seduta pubblica: 11/01/2027 o 18/01/2027?",
-    "dettaglio": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza delle offerte del 17/01/2027. Il timing e il portale indicano l'apertura della documentazione il 18/01/2027 alle 09:00. Serve per sapere quando collegarsi.",
-    "domanda": "Confermate che la prima seduta pubblica è il 18/01/2027 alle ore 09:00 e che l'11/01/2027 è un refuso?",
+    "titolo": "Data della prima seduta pubblica: 11/01 o 18/01/2027",
+    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Il portale indica l'apertura il 18/01/2027 alle 09:00.",
+    "domanda": "Si conferma che la prima seduta pubblica è il 18/01/2027 ore 09:00 come da portale e timing, e che l'11/01/2027 del disciplinare è errata?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
@@ -53,42 +31,59 @@
      },
      {
       "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Scadenze",
+      "dove": "Portale, Scadenze",
       "testo": "Apertura offerte 18/01/2027 09:00"
      }
     ]
    },
    {
-    "titolo": "Controversie: Foro di Frosinone o arbitrato ANAC?",
-    "dettaglio": "Il disciplinare lascia due clausole alternative. La prima indica il Foro di Frosinone ed esclude gli arbitri. La seconda prevede l'arbitrato presso la Camera arbitrale ANAC con clausola compromissoria. Cambiano sede e costi di una eventuale lite.",
-    "domanda": "Per le controversie vale il Foro di Frosinone o l'arbitrato presso la Camera arbitrale ANAC?",
+    "titolo": "Importo base del portale diverso dal disciplinare",
+    "dettaglio": "Il portale indica importo base € 1.453.252,54, mentre il disciplinare indica € 952.194,91 soggetti a ribasso (più manodopera e sicurezza non ribassabili). Le due cifre non coincidono.",
+    "domanda": "Qual è l'importo su cui si applica il ribasso: € 952.194,91 o € 1.453.252,54?",
     "citazioni": [
      {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 26",
-      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone"
+      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
+      "dove": "Portale, Informazioni appalto",
+      "testo": "Importo base € 1.453.252,54"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 26",
-      "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
+      "dove": "Disciplinare, punto 3.4",
+      "testo": "euro 952.194,91 per lavori a misura"
      }
     ]
    },
    {
-    "titolo": "Soglia tecnica di sbarramento e formula del prezzo non definite",
-    "dettaglio": "Il testo prevede l'esclusione di chi sta sotto una soglia tecnica, ma criteri e punteggio sono in bianco. Sul prezzo restano due formule alternative (lineare e bilineare) e per X tre valori. Servono per preparare l'offerta tecnica e decidere il ribasso.",
-    "domanda": "Esiste una soglia di sbarramento sul punteggio tecnico? Se sì, su quali criteri e di quanti punti? Quale formula del prezzo e quale valore di X si applicano?",
+    "titolo": "Corrispettivo a corpo o a misura: quale caso si applica",
+    "dettaglio": "Il disciplinare indica € 952.194,91 a misura e lascia vuoto l'importo a corpo, ma elenca tre modalità alternative non risolte. Cambia il rischio sulle quantità.",
+    "domanda": "Il corrispettivo dei lavori è a misura, a corpo o a corpo e a misura?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13",
-      "testo": "saranno esclusi dalla gara e, pertanto, non si procederà all’apertura della loro offerta"
+      "dove": "Disciplinare, punto 3.4",
+      "testo": "euro 952.194,91 per lavori a misura"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 13",
-      "testo": "X= 0,80 0,85 0,9022"
+      "dove": "Disciplinare, punto 3.6",
+      "testo": "B- corrispettivo a corpo;"
+     }
+    ]
+   },
+   {
+    "titolo": "Foro di Frosinone o arbitrato presso ANAC",
+    "dettaglio": "Il disciplinare riporta due clausole alternative separate da \"oppure\": Foro di Frosinone con esclusione degli arbitri, oppure arbitrato presso la Camera arbitrale ANAC.",
+    "domanda": "Per le controversie contrattuali si applica il Foro di Frosinone o la clausola compromissoria presso la Camera arbitrale ANAC?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 26",
+      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, punto 26",
+      "testo": "sono risolte"
      }
     ]
    }
@@ -313,67 +308,70 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Revisione prezzi: il contratto sembra escluderla",
-    "dettaglio": "Il CSA conferma la revisione prezzi dell'art. 60 (soglia 3%, 90% dell'eccedenza) ma nell'art. 32 dice anche che è esclusa ogni revisione automatica, e lo schema di contratto ripete la stessa frase. Su 462 giorni il rischio di prezzo è rilevante.",
-    "domanda": "Si conferma che la revisione prezzi dell'art. 60 del D.lgs. 36/2023 (soglia 3%) si applica pienamente e che la frase sulla revisione automatica non la limita?",
+    "titolo": "Da quale atto decorrono i 60 giorni della progettazione",
+    "dettaglio": "Il CSA fa partire i 60 giorni dal verbale di consegna delle attività di progettazione, il disciplinare dal verbale di avvio dell'esecuzione delle prestazioni, il contratto dal verbale di avvio del servizio. Incide su tempi e penali (1,5 per mille).",
+    "domanda": "Da quale atto decorrono i 60 giorni per la progettazione esecutiva (verbale di avvio o verbale di consegna)?",
     "citazioni": [
      {
       "doc": "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
-      "dove": "CSA, art. 4",
-      "testo": "Resta ferma l’applicazione della revisione"
+      "dove": "CSA, Art. 18",
+      "testo": "decorrenti dalla data del verbale di consegna delle attività di progettazione;"
+     },
+     {
+      "doc": "RMB1284-CONTRATTO.docx",
+      "dove": "Contratto, Durata dell'appalto",
+      "testo": "decorrenti dalla sottoscrizione del verbale di avvio del servizio"
+     }
+    ]
+   },
+   {
+    "titolo": "Chi incassa il corrispettivo della progettazione",
+    "dettaglio": "Il disciplinare prevede il pagamento diretto al progettista dopo l'approvazione; il contratto una rata unica al 100% all'appaltatore. Cambiano fatturazione e flussi finanziari.",
+    "domanda": "Il corrispettivo della progettazione va fatturato dal progettista o dall'appaltatore? Prevale il disciplinare o lo schema di contratto?",
+    "citazioni": [
+     {
+      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
+      "dove": "Disciplinare, §4.2.1",
+      "testo": "verrà corrisposto direttamente al progettista"
+     },
+     {
+      "doc": "RMB1284-CONTRATTO.docx",
+      "dove": "Contratto, Modalità di pagamento",
+      "testo": "mediante corresponsione di un’unica rata pari al 100% dell’importo contrattuale previsto per tali prestazioni"
+     }
+    ]
+   },
+   {
+    "titolo": "Sopralluogo: facoltativo o richiesto dal parere Open Fiber?",
+    "dettaglio": "Il disciplinare lo dice facoltativo; il parere del concessionario di rete nella determinazione della CdS pone come condizione un sopralluogo preliminare. Va chiarito a carico di chi.",
+    "domanda": "Il sopralluogo preliminare richiesto da Open Fiber è a carico dei concorrenti o dell'aggiudicatario? Resta facoltativo ai fini della partecipazione?",
+    "citazioni": [
+     {
+      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
+      "dove": "Disciplinare, §18",
+      "testo": "Il sopralluogo è facoltativo ed assistito."
+     },
+     {
+      "doc": "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/All. 5.3 Det Concl CdS.pdf",
+      "dove": "Determinazione conclusiva CdS",
+      "testo": "i) sopralluogo preliminare all’intervento in questione;"
+     }
+    ]
+   },
+   {
+    "titolo": "Classi ANGA per 10A e 10B non indicate",
+    "dettaglio": "Per 10A e 10B è scritto solo \"classe adeguata\"; il CSA dice che le classi derivano dalle quantità del PFTE, senza indicarle. Senza iscrizione serve il subappalto necessario dichiarato a pena di esclusione.",
+    "domanda": "Quali classi ANGA sono richieste per le categorie 10A e 10B?",
+    "citazioni": [
+     {
+      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
+      "dove": "Disciplinare, §9.1",
+      "testo": "Categoria 10A – Classe adeguata"
      },
      {
       "doc": "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
-      "dove": "CSA, art. 32",
-      "testo": "Resta esclusa qualsiasi forma di revisione automatica dei corrispettivi"
-     }
-    ]
-   },
-   {
-    "titolo": "Massimale RC professionale del progettista: valore che sembra un refuso",
-    "dettaglio": "Il disciplinare chiede, in alternativa al fatturato, un massimale pari al 10% delle opere, indicato in € 675.727,03. Il 10% di € 6.723.652,02 sarebbe € 672.365,20. Il contratto chiede invece il doppio dell'importo della progettazione.",
-    "domanda": "Quale massimale RC professionale deve avere il progettista per partecipare e quale alla stipula?",
-    "citazioni": [
-     {
-      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
-      "dove": "Disciplinare, par. 10.2",
-      "testo": "non inferiore ad € 675.727,03."
-     }
-    ]
-   },
-   {
-    "titolo": "Importi per categoria dei servizi di progettazione non tornano",
-    "dettaglio": "Le ID opere E.20 (€ 3.563.535,57) e S.03 (€ 3.160.116,50) sommano € 6.723.652,07, non € 6.723.652,02. Differenza di 5 centesimi, ma i servizi di punta si calcolano su questi importi.",
-    "domanda": "Si conferma che per i requisiti valgono gli importi di tabella 7 senza adeguamenti?",
-    "citazioni": [
-     {
-      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
-      "dove": "Disciplinare, par. 11.2",
-      "testo": "€ 3.563.535,57"
-     }
-    ]
-   },
-   {
-    "titolo": "Sopralluogo: facoltativo per il disciplinare, richiesto da Open Fiber",
-    "dettaglio": "Il disciplinare lo dichiara facoltativo, mentre il parere Open Fiber nella determina della conferenza di servizi pone come condizione un sopralluogo preliminare.",
-    "domanda": "Il sopralluogo preliminare richiesto da Open Fiber è un obbligo per l'appaltatore o resta facoltativo?",
-    "citazioni": [
-     {
-      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
-      "dove": "Disciplinare, par. 18",
-      "testo": "Il sopralluogo è facoltativo ed assistito."
-     }
-    ]
-   },
-   {
-    "titolo": "Impianti di conferimento più lontani di quelli dichiarati",
-    "dettaglio": "Gli impianti si dichiarano in gara (criterio D1). Se poi sono più lontani, il contratto prevede penale e nessun rimborso, salvo forza maggiore dimostrata.",
-    "domanda": "Quali sono i casi di forza maggiore che consentono di cambiare impianto senza penali e come si dimostrano?",
-    "citazioni": [
-     {
-      "doc": "RMB1284-CONTRATTO.docx",
-      "dove": "Contratto, conferimento rifiuti",
-      "testo": "Il conferimento presso impianti situati a distanze superiori rispetto a quelle dichiarate in gara sarà consentito previa dimostrazione di comprovate cause di forza maggiore non imputabili all'appaltatore."
+      "dove": "CSA, Art. 5",
+      "testo": "Le classi di iscrizione sopra indicate sono state determinate sulla base delle quantità stimate nel PFTE"
      }
     ]
    }
