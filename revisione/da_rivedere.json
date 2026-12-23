@@ -1137,40 +1137,40 @@
  },
  "BE56E1CD40": {
   "giorno": "2026/12/22",
-  "scritta": "2026-12-23 14:40",
-  "costo_$": 0.141,
+  "scritta": "2026-12-23 14:54",
+  "costo_$": 0.121,
   "citazioni_scartate": [],
-  "numeri_da_verificare": [],
+  "numeri_da_verificare": [
+   "2.963.449,53",
+   "09/02/2027"
+  ],
   "rivista": true,
   "rivista_il": "2026-12-23",
   "revisore": "Sonnet 5.5 via API (documenti decisivi per intero)",
   "documenti_riletti": 2,
   "documenti_non_entrati": [],
   "correzioni": [
-   "Scheda: Lotto 4, Abruzzo e Umbria sono nel Disciplinare e nel Bando, rimosso 'il Disciplinare cita'.",
-   "Aggiunto vincolo di aggiudicazione di 1 solo lotto.",
-   "Sopralluogo: 'non previsto' (non 'non obbligatorio').",
-   "Requisiti: aggiunti cifra d'affari 'cinque esercizi', lavori analoghi nella prevalente, progettazione, ISO, divieto di avvalimento.",
-   "Fatturato richiesto è cifra d'affari in lavori nei cinque esercizi.",
-   "Subappalto: aggiunto divieto di prevalente esecuzione della categoria prevalente e soglia PMI sulle prestazioni subappaltabili.",
-   "Garanzia: aggiunta validità 270 giorni.",
-   "Anomalia: aggiunta regola ≤ -15% dalla media.",
-   "Sostituita la citazione sul 10% delle garanzie definitive con quella sul quinto discorde.",
-   "Scadenza: i documenti danno 15/02/2027 per le offerte e 18/02/2027 per l'apertura; corretta la nota di attenzione.",
-   "Corretta l'ultima nota di attenzione, che era confusa: per il Lotto 4 il valore stimato (€ 148.172.476,39) supera i € 125 milioni, quindi serve la dichiarazione sulle sovvenzioni estere (Allegato II Reg. 2023/1441)."
+   "Garanzia: indicato il calcolo (2% di € 148.172.476,39 = € 2.963.449,53, comprensivo delle opzioni) e la validità di 270 giorni; aggiunta garanzia del 10% sui contratti attuativi.",
+   "Offerta: aggiunta discordanza tra validità 270 giorni (Disciplinare) e 9 mesi (Bando); aggiunto quesito.",
+   "Requisiti: aggiunti requisito di lavori nella categoria prevalente (€ 52.003.750,00), qualificazione RFI e white list con domanda di iscrizione.",
+   "Lavori: tolta l'affermazione generica sui CAM come obbligo pieno ('per quanto applicabili') e rimossa la frase 'durata esatta nello Schema' ambigua.",
+   "Quesito OG11: la citazione precedente non era il testo esatto sull'alternativa; sostituita con quella del Disciplinare.",
+   "Quesito durata: citazione del Disciplinare sostituita con testo copiato esatto.",
+   "Chiarimenti: aggiunto limite di ribasso 35% sulla progettazione e vincolo di stessa forma/composizione tra lotti.",
+   "Subappalto: precisato che il 20% è un obbligo di contratti con PMI, salvo soglia diversa motivata."
   ],
   "dubbi": [
-   "Allegato C (punteggi, soglia tecnica), Schema di Accordo Quadro (durata, garanzie, penali) e Allegato L non forniti.",
-   "Rettifiche e comunicazioni del portale non presenti nei testi forniti: scadenze da verificare.",
-   "Il Disciplinare indica un quinto di € 149.270.319,22 che non corrisponde al Lotto 4."
+   "Punteggi e formula del prezzo stanno nell'Allegato C, non fornito.",
+   "Rettifiche del portale non presenti: la discordanza 15/02/2027 (ANAC) vs 18/02/2027 non è verificabile oltre i documenti.",
+   "Durata, pagamenti, penali e anticipazione stanno nello Schema di AQ, non fornito."
   ],
   "citazioni_scartate_revisione": [],
-  "costo_revisione_$": 0.138
+  "costo_revisione_$": 0.136
  },
  "BE56E1DE13": {
   "giorno": "2026/12/22",
-  "scritta": "2026-12-23 14:40",
-  "costo_$": 0.124,
+  "scritta": "2026-12-23 14:54",
+  "costo_$": 0.126,
   "citazioni_scartate": [],
   "numeri_da_verificare": [],
   "rivista": true,
@@ -1179,21 +1179,21 @@
   "documenti_riletti": 2,
   "documenti_non_entrati": [],
   "correzioni": [
-   "Subappalto: corretto il testo (non può essere affidata a terzi la prevalente esecuzione della prevalente; aggiunto divieto di sub-subappalto, quota PMI 20%).",
-   "Garanzia: aggiunti validità 270 giorni, rinnovo di 60 giorni, definitiva del 10% per i singoli contratti applicativi (la scheda parlava di 'garanzia aggiuntiva' senza misura).",
-   "Avvalimento: la scheda diceva non ammesso 'per queste categorie'; il disciplinare lo esclude per le categorie del Sistema di Qualificazione RFI e per OG2 e LOC001.",
-   "Cifra d'affari: il requisito è presente (€ 147.163.228,98 per il Lotto 5); tolto il quesito sbagliato che lo dava assente e sostituito. Il totale categorie non è una vera discordanza.",
-   "Rimosso il quesito sull'importo lavori Lotto 5 (€ 56,16 mln vs totale categorie): differenza spiegata dagli oneri di sicurezza.",
-   "Criterio: aggiunto limite di un lotto aggiudicabile, ribassi con tre decimali.",
-   "Attenzione: tolto il riferimento ad ANAC come fatto dei documenti; aggiunte cause di esclusione (contributo ANAC, pdf autogenerato, valori economici nell'offerta tecnica).",
-   "Titolo/lavori: elencate le regioni del Lotto 5 e rimossa la dicitura generica su 'edifici civili'.",
-   "Vincolo dell'offerta: la citazione era attribuita a VIII.1, è VIII.3."
+   "Importo e sicurezza: aggiunti riferimenti corretti (paragrafi III e IV.2).",
+   "Requisiti: aggiunto importo cifra d'affari del Lotto 5 (€ 147.163.228,98) e divieto di avvalimento per OG2, LOC001 e categorie RFI.",
+   "Subappalto: aggiunto divieto di subappaltare la prevalente esecuzione della categoria prevalente.",
+   "Garanzia provvisoria: precisato che include le opzioni e la validità di 270 giorni; fonte corretta.",
+   "Offerta: aggiunto vincolo di un solo lotto e validità 270 giorni/9 mesi; segnalata la discordanza fra Bando e Disciplinare.",
+   "Lavori: tolta 'impianti antincendio' non presente e il riferimento all'appaltatore 'redige sempre' la progettazione (è 'ove necessario'); OS18-B ecc. elencate correttamente; tolto 'LOC001, OG2, OG3, OG11 e altre' generico.",
+   "Attenzione: file pdf obbligatorio sia per offerta tecnica sia economica; aggiunto divieto di valori economici nell'offerta tecnica; il punto sulla cifra d'affari riformulato con il calcolo verificato (58.865.291,59 × 2,5).",
+   "Chiarire: quinto riformulato in modo non speculativo; aggiunta la discordanza 270 giorni/9 mesi.",
+   "Criterio: riferimenti X.1 e X.2; anomalia precisata come scostamento dalla media."
   ],
   "dubbi": [
-   "Allegato C (punteggi e formula dell'OEPV) e Schema di Accordo Quadro (durata art. 3.2, foro, penali) non forniti: punteggi e durata contrattuale non verificabili.",
-   "Nessuna rettifica o comunicazione del portale fornita: la discordanza di scadenza con ANAC (15/02/2027) non è verificabile."
+   "Lo Schema di Accordo Quadro (Allegato B), l'Allegato C con i punteggi e la pagina del portale con eventuali rettifiche non sono tra i documenti forniti: punteggi tecnici/economici, durata e termini di esecuzione non verificabili.",
+   "Scadenza offerte: il programma segnala 18/02/2027 su ANAC contro 15/02/2027 nei documenti; i documenti indicano 15/02/2027 per le offerte e 18/02/2027 per l'apertura. Verificare rettifiche sul portale."
   ],
   "citazioni_scartate_revisione": [],
-  "costo_revisione_$": 0.14
+  "costo_revisione_$": 0.136
  }
 }
