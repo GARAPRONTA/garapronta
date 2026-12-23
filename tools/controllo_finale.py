@@ -135,6 +135,8 @@ def controlla_email(corpo):
         err.append("ora notturna in una scadenza")
     if re.search(r"ribasso consigliat|ribasso (?:che|per) vince", t, re.I):
         err.append("dicitura sui ribassi che non usiamo più")
+    if len(corpo.encode()) > 100_000:
+        err.append(f"email troppo lunga ({len(corpo.encode()) // 1000} KB): Gmail taglia oltre i 102")
     for c in set(re.findall(r"/g/([A-Z0-9]{10})\.html", corpo)):
         if not os.path.exists(f"g/{c}.html"):
             err.append(f"link a una scheda che non esiste ({c})")

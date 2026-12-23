@@ -394,3 +394,76 @@ def sezione_fasce(st, co, rq, resta, contesa, aiuti, ente, anni):
             + (f'<h3 class="rb-h">Le ultime gare {e(st["cat"])} di {e(ente)}</h3>{righe_gare(ult, aiuti, False)}' if ult else "")
             + f'{fatti(da_sapere(resta, ea, None, contesa, aiuti, met), chi_vince(co, aiuti))}'
             f'<div class="rb-f">Dati ANAC del passato, non una previsione.<p>Fonte: Banca dati nazionale dei contratti pubblici, ANAC (CC BY-SA 4.0).</p></div></div>')
+
+
+# ------------------------------------------------------------------ riquadro nell'email (stesso disegno, solo tabelle: Gmail e Outlook non leggono il resto)
+def _barra_email(valori):
+    """Come nella scheda: scala uguale per tutte, fascia chiara dal ribasso più basso al più alto, più scuro dove cadono le gare."""
+    fine = 40 if max(valori) <= 40 else 60 if max(valori) <= 60 else 100
+    passi = 40
+    b = lambda v: min(passi - 1, int(v / fine * passi))
+    pieni, lo, hi = {b(v) for v in valori}, b(min(valori)), b(max(valori))
+    col = ["#5aa9ff" if i in pieni else "#cfe4ff" if lo <= i <= hi else "#ececf0" for i in range(passi)]
+    celle, i = "", 0
+    while i < passi:                             # celle vicine dello stesso colore unite: email più leggera
+        j = i
+        while j < passi and col[j] == col[i]:
+            j += 1
+        celle += f'<td width="{(j - i) * 100 / passi:g}%" height="10" bgcolor="{col[i]}" style="height:10px;line-height:10px;font-size:1px;background:{col[i]}">&nbsp;</td>'
+        i = j
+    sc = 'style="font-size:11px;color:#86868b;padding-top:4px"'
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px;table-layout:fixed;border-radius:6px;overflow:hidden"><tr>{celle}</tr></table>'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td {sc}>0%</td><td align="center" {sc}>{fine // 2}%</td><td align="right" {sc}>{fine}%</td></tr></table>')
+
+
+def email(st, rq, resta, crit, contesa, aiuti, url):
+    """Riquadro ribasso dell'email: numero (o forchetta), etichetta, barra, tre gare vere, i fatti da sapere. Stessi numeri della scheda."""
+    if not st:
+        return ""
+    gm = st.get("gemelle")
+    ea, _ = soglia(st, rq)
+    cl, et = vicinanza(*((gm["p25"], gm["p75"]) if gm else (st["p25"], st["p75"])))
+    off = f" Di solito {st['off']} offert{'a' if st['off'] == 1 else 'e'}." if gm and st.get("off") else f" In media {round(st['off'])} offerte." if st.get("off") else ""
+    if gm:
+        G = gm["simili"]
+        tit, lo, hi, med = f"Ribasso nelle {len(G)} gare più simili", gm["min"], gm["max"], gm["med"]
+        frase = (f"{'In media' if gm.get('stat') == 'media' else 'Valore centrale'} <b>{pc(med)}</b>, ma da solo dice poco: guarda le singole gare.{off}" if cl == "d" else
+                 f"Dal <b>{uno(lo)}%</b> al <b>{uno(hi)}%</b>.{off}")
+        valori = [x["r"] for x in G]
+    else:
+        G = (st.get("ultime") or (st.get("ente_poche") or {}).get("ultime") or [])
+        tit, lo, hi, med = "Ribasso nelle gare simili", st["p25"], st["p75"], st["med"]
+        frase = (f"Metà delle {st['n']} gare è in questa forchetta. Al centro <b>{pc(med)}</b>.{off}" if cl == "d" else
+                 f"Metà delle {st['n']} gare è tra <b>{uno(lo)}%</b> e <b>{uno(hi)}%</b>.{off}")
+        valori = []
+    big = f"{uno(lo)} – {uno(hi)}" if cl == "d" else pc(med)[:-1]
+    bg, fg = {"v": ("#e8f7ee", "#1a7f45"), "g": ("#fff6e0", "#8a6100"), "d": ("#fff0e6", "#b4490b")}[cl]
+    righe = ""
+    for x in G[:3]:
+        d, v = x.get("d") or "", vincitore(x.get("v"), aiuti["pubblico"])
+        altri = " e altri" if re.search(r" con (?:un'altra impresa|altre \d+ imprese)$", v) else ""
+        v = re.sub(r" con (?:un'altra impresa|altre \d+ imprese)$", "", v)
+        m_, mx = re.match(r"(.{4,}?(?:S\.r\.l\.s?\.?|S\.p\.A\.|S\.n\.c\.|S\.a\.s\.))\s*[-–,].*$", v), 26 if altri else 34
+        v = m_.group(1) if m_ else v
+        v = (v if len(v) <= mx else re.sub(r"\s+(?:di|e|del|della|-)?$", "", v[:mx - 1].rsplit(" ", 1)[0]) + "…") + altri
+        righe += (f'<tr style="font-size:13px;line-height:1.4"><td width="58" style="padding:4px 8px 4px 0;font-weight:700;color:#1d1d1f;white-space:nowrap">{pc(x["r"])}</td>'
+                  f'<td style="padding:4px 0;color:#3a3a3c">{e(v or "vincitore non indicato")}</td>'
+                  f'<td align="right" style="padding:4px 0 4px 8px;color:#86868b;white-space:nowrap">{d[:4]}</td></tr>')
+    breve = {"Offerta più vantaggiosa": "Offerta più vantaggiosa: conta anche l'offerta tecnica",
+             "Esclusione automatica": "Esclusione automatica: con almeno 5 offerte, chi ribassa troppo è escluso",
+             "Niente esclusione automatica": "Niente esclusione automatica: le offerte troppo basse vengono verificate"}
+    sapere = [re.match(r"<b>(.*?)</b>", t, re.S).group(1) for t in da_sapere(resta or {}, ea, crit, contesa, aiuti)]
+    sapere = [breve.get(t, t + ", di norma fuori dal ribasso" if t.startswith("Manodopera") and not contesa else t) for t in sapere]
+    fatti_ = ("".join(f'<div style="font-size:13px;line-height:1.45;color:#1d1d1f;margin-top:5px">• {t}</div>' for t in sapere))
+    link = f"Vedi tutte le {len(G)} gare ›" if gm and len(G) > 3 else "Vedi i dettagli nella scheda ›"
+    return (f'<div style="margin-top:16px;background:#fbfbfd;border:1px solid #ececf0;border-radius:16px;padding:16px">'
+            f'<div style="font-size:13px;font-weight:600;color:#6e6e73">{tit}</div>'
+            f'<div style="font-size:{34 if cl == "d" else 40}px;font-weight:700;letter-spacing:-.04em;line-height:1.1;color:#1d1d1f;margin:4px 0 8px;white-space:nowrap">{big}<span style="font-size:20px;font-weight:600;color:#86868b;letter-spacing:0">%</span></div>'
+            f'<span style="display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:5px 11px;background:{bg};color:{fg}">{et}</span>'
+            f'{_barra_email(valori) if valori else ""}'
+            f'<div style="font-size:13px;line-height:1.45;color:#3a3a3c;margin:10px 0">{frase}</div>'
+            + (f'<div style="border-top:1px solid #ececf0;padding-top:8px;font-size:12px;color:#86868b">{"Le 3 più simili" if gm and len(G) >= 3 else "Le ultime"} · chi ha vinto</div>'
+               f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{righe}</table>' if righe else "")
+            + f'<div style="padding-top:8px"><a href="{e(url)}#ribasso" style="font-size:13px;font-weight:600;color:#007aff;text-decoration:none">{link}</a></div>'
+            + (f'<div style="font-size:13px;font-weight:700;color:#1d1d1f;margin-top:14px">Da sapere prima di offrire</div>{fatti_}' if fatti_ else "")
+            + '<div style="font-size:11px;color:#86868b;margin-top:12px">Dati ANAC del passato, non una previsione.</div></div>')

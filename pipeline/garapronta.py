@@ -1338,8 +1338,13 @@ def scheda(a, it, soa, tipo):
                         f'<a href="{html.escape(url_scheda(it))}#chiarire" style="color:{BLU};text-decoration:none;font-weight:600">domande pronte ›</a></div>')
     if tipo == "bando":
         st = storico(a, it)
-        rib = blocco_storico(st) if st else barra_ribasso(next((RIBASSO[c] for c in it["cat"] if c in RIBASSO), RIBASSO_TUTTI))
-        rib += blocco_resta(resta(st, ac))
+        # stesso disegno e stessi numeri della scheda (23/12/2026). Senza gare simili non si scrive un numero generico
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import pag_ribasso as _PR
+        contesa = any(re.search(r"manodopera", x.get("titolo") or "", re.I) and re.search(r"ribass|scorpor", (x.get("titolo") or "") + (x.get("dettaglio") or ""), re.I)
+                      for x in (coe or {}).get("chiarire") or [])
+        rib = _PR.email(st, requisiti_gara(it), resta(st, ac), criterio(it), contesa,
+                        {"pulito": pulito, "pubblico": pubblico, "euro": euro, "ente": titolo_ente}, url_scheda(it))
     res, avviso_doc = resoconto_certo(it)
     ufficiale = pulito(a["titolo"] or it["descr"] or "Lavori")
     if len(ufficiale) < 20 and (it.get("descr") or "").strip():   # titoli tipo "Lotto 1": meglio la descrizione
@@ -2819,7 +2824,7 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
     if not (indagini or bandi or elenchi):
         blocchi.insert(1, f'<div style="background:#fff;border-radius:22px;border:1px solid #ececf0;padding:18px 22px;margin-top:20px;font-size:14px;color:{INK}">Ieri nessuna gara nuova per le tue categorie nella tua zona. Ti scriviamo appena esce.</div>')
     corpo = f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
-<body style="margin:0;padding:0;background:#f5f5f7;font-family:{FONT};color:{INK};-webkit-font-smoothing:antialiased">
+<body style="margin:0;padding:0;background:#f5f5f7;font-family:{FONT};color:{INK};overflow-wrap:anywhere;word-break:break-word;-webkit-font-smoothing:antialiased">
 <div style="display:none;max-height:0;overflow:hidden">{len(indagini)} {"invito" if len(indagini) == 1 else "inviti"}, {len(bandi)} {"gara aperta" if len(bandi) == 1 else "gare aperte"} e {len(diretti)} {"lavoro diretto" if len(diretti) == 1 else "lavori diretti"} nella tua zona.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f7"><tr><td align="center" style="padding:20px 12px 40px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px"><tr><td>
