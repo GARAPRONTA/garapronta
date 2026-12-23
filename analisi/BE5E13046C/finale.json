@@ -1,0 +1,370 @@
+{
+ "cig": "BE5E13046C",
+ "pubblicata": "2026-12-22",
+ "anac": {
+  "importo": 3272637,
+  "scadenza": "2027-02-08"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 3.272.637,00 € = 3.272.637,00 € (bando/disciplinare); coincide con il valore ANAC (3.272.637,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/02/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (7 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "3.272.637,00 € = 3.272.637,00 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "risolto_dal_codice",
+    "nota": "Base 2.976.637,00 e totale con opzioni 3.272.637,00 confermati (Tabella 2 e bando). Gli oneri sicurezza non ribassabili sono 91.786,00 nel preambolo dell'art. 3 e 94.151,00 nelle tabelle: discordanza vera, da chiarire. Lavori 2.690.007,00 confermati (Tabella 4).",
+    "valore_codice": "3.272.637,00 € = 3.272.637,00 €"
+   },
+   "lavori_a_ribasso": {
+    "esito": "dubbio",
+    "nota": "2.595.856,00 = 2.690.007 - 94.151, confermato per la sola componente lavori (Tab. 1bis). 2.696.176,50 è la base di calcolo complessiva (35% progettazione + lavori - oneri), quindi non è lo stesso dato. Nota: 286.630×35% = 100.320,50 e 100.320,50 + 2.595.856 = 2.696.176,50, coerente."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "Il valore 1.083.642,00 compare nelle tabelle del disciplinare. La citazione testuale non è stata ritrovata, ma l'obbligo di indicare i costi della manodopera (non pari a 0, 2 decimali) è confermato dal contesto."
+   },
+   "oneri_sicurezza": {
+    "esito": "dubbio",
+    "nota": "94.151,00 nelle tabelle e all'art. 4; 91.786,00 solo nel preambolo dell'art. 3. Oneri aziendali da indicare a pena di esclusione e non pari a 0: confermato."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Atti di esecuzione interamente a misura; il lavoro a corpo è previsto solo per nuovi prezzi/variazioni (art. del Capitolato). Il listino ha poche voci a corpo, relative alla progettazione (A-1.4, A-1.5), non ai lavori. Non è una vera incoerenza."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "24 mesi dalla sottoscrizione del contratto quadro, con esecuzione anticipata in urgenza; tempi dei singoli ordini da cronoprogramma. Confermato dai contesti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OS19 prevalente IV 1.975.075,00; OG3 scorporabile III 714.932,00; totale 2.690.007,00 (Tabella 4); tutte a qualificazione obbligatoria."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV, miglior rapporto qualità/prezzo, art. 108 co. 2 lett. b); a parità prevale il punteggio tecnico più alto."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Le istruzioni di piattaforma descrivono una procedura di richiesta e attestazione del sopralluogo; il disciplinare (punto 11 delle dichiarazioni) richiede solo la presa visione via piattaforma. Obbligatorietà non determinabile dai contesti."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "8/2/2027 ore 12:00 (disciplinare e bando); apertura pubblica 8/2/2027 ore 12:30. Date future rispetto a oggi (3/12/2026)."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Il bando indica 29/01/2027 23:59; il disciplinare indica 10 giorni prima della scadenza (cioè 29/01/2027). Coerenti. Le risposte arrivano almeno 6 giorni prima (confermato). Si segnala solo che il termine bando è alle 23:59."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Garanzia provvisoria 2% a pena di esclusione e massimale RCT 1.500.000 confermati. Gli altri dettagli (180 giorni, riduzioni, definitiva 10%, RCO, 10 giorni prima della consegna) non sono verificabili dai contesti forniti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Infratel Italia S.p.A., via Calabria 46, Roma; RUP Ing. Paolo Corda; RP Avv. Pamela Galassi. Il riferimento a Invitalia nella guida è marginale (la piattaforma è di Invitalia)."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "Disciplinare: ricorsi al TAR Lazio, sede di Roma, arbitrato escluso. Schema di contratto: foro esclusivo di Roma. Ambiti diversi (fase di gara vs esecuzione contrattuale), ma da verificare l'eventuale coordinamento."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Indicazione nel DGUE a pena di divieto; almeno 20% delle attività subappaltabili a PMI; divieto di ulteriore subappalto (art. 119 Codice)."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Oneri della sicurezza non ribassabili",
+    "esito": "vera_rilevante",
+    "motivo": "Il preambolo dell'art. 3 indica 91.786,00, mentre la tabella 1, l'art. 4 e le tabelle 1bis indicano 94.151,00. Lo stesso dato ha due valori diversi nello stesso documento.",
+    "perche_conta": "Gli oneri non ribassabili determinano la quota ribassabile (2.595.856,00 = 2.690.007 - 94.151) e quindi la base su cui calcolare ribasso e offerta.",
+    "domanda_alla_stazione_appaltante": "Si chiede conferma dell'importo corretto degli oneri della sicurezza non ribassabili (91.786,00 o 94.151,00) e dell'importo ribassabile conseguente."
+   },
+   {
+    "titolo": "Esistenza dell'accordo quadro",
+    "esito": "vera_minore",
+    "motivo": "Il campo tecnico del bando indica 'Nessun accordo quadro', mentre il disciplinare disciplina un 'contratto quadro'. È probabile una compilazione formale del modulo GUUE; la disciplina sostanziale è nel disciplinare.",
+    "perche_conta": "Non cambia le condizioni di offerta, ma è utile chiarire la natura del contratto (nessun minimo garantito, atti di esecuzione).",
+    "domanda_alla_stazione_appaltante": "Si chiede conferma che la procedura sia da considerare un contratto quadro come da disciplinare, nonostante l'indicazione 'Nessun accordo quadro' nel bando."
+   },
+   {
+    "titolo": "Validità dell'offerta",
+    "esito": "falsa",
+    "motivo": "6 mesi e 180 giorni sono sostanzialmente equivalenti; non c'è una contraddizione sostanziale.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo lavori ribassabile e totale lavori",
+    "esito": "falsa",
+    "motivo": "Basi di calcolo diverse: 2.595.856,00 è il solo ribassabile dei lavori (B-D); 2.696.176,50 include il 35% della progettazione; 2.690.007,00 è il totale lavori comprensivo di oneri.",
+    "perche_conta": "Nessuna discordanza reale.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lavori a misura o a corpo",
+    "esito": "falsa",
+    "motivo": "Il capitolato prevede atti a misura e il lavoro a corpo solo per variazioni con nuovi prezzi: non è una contraddizione.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sopralluogo obbligatorio o facoltativo",
+    "esito": "vera_rilevante",
+    "motivo": "Le istruzioni di piattaforma descrivono una procedura di richiesta e attestazione del sopralluogo, il disciplinare richiede solo la dichiarazione di presa visione via piattaforma. Il carattere obbligatorio non è chiaro.",
+    "perche_conta": "Se obbligatorio e omesso, potrebbe comportare l'esclusione; i tempi di richiesta incidono sul calendario.",
+    "domanda_alla_stazione_appaltante": "Il sopralluogo è obbligatorio, facoltativo o non previsto? In caso affermativo, entro quale termine va richiesto?"
+   },
+   {
+    "titolo": "Stazione appaltante indicata con nomi diversi",
+    "esito": "falsa",
+    "motivo": "Invitalia è il gestore della piattaforma e delle guide; la stazione appaltante è Infratel Italia. Non è un dato incoerente rilevante.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo PEC per comunicazioni di riserva",
+    "esito": "vera_minore",
+    "motivo": "La guida indica realizzazioneinterventi@pec.invitalia.it, il disciplinare e le istruzioni posta@pec.infratelitalia.it.",
+    "perche_conta": "Utile solo in caso di indisponibilità della piattaforma; prevale l'indirizzo del disciplinare.",
+    "domanda_alla_stazione_appaltante": "Si conferma che in caso di malfunzionamento si usa posta@pec.infratelitalia.it?"
+   },
+   {
+    "titolo": "Modalità di espressione del ribasso",
+    "esito": "falsa",
+    "motivo": "Non è una contraddizione: 'valore assoluto' indica il numero senza segno, e l'esempio mostra che si inserisce 5,12345 per il 5,12345%.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipologia di fibra dei cavi (PFTE)",
+    "esito": "vera_minore",
+    "motivo": "Una delle due citazioni (G.652.D) non è stata ritrovata; il PFTE è un modello preliminare e rimanda alle specifiche Infratel.",
+    "perche_conta": "Non confermata dai contesti; le specifiche tecniche prevalgono.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Diametro massimo voce B-3.1 del listino",
+    "esito": "vera_minore",
+    "motivo": "Titolo 'fino 63 mm', nota '63 cm' (e B-3.2 'superiore a 63 cm'): evidente refuso mm/cm.",
+    "perche_conta": "Il titolo chiarisce l'ambito; lieve rischio interpretativo sull'applicazione della voce.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il limite tra B-3.1 e B-3.2 è 63 mm (e non cm)?"
+   },
+   {
+    "titolo": "Campo di applicazione voce B-3.2 del listino",
+    "esito": "vera_minore",
+    "motivo": "Stesso refuso mm/cm della voce B-3.1 (titolo 64-160 mm, nota 'superiore a 63 cm').",
+    "perche_conta": "Come sopra.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Unità di misura voce C-1.55",
+    "esito": "vera_rilevante",
+    "motivo": "L'indice indica (m), il listino indica cad. a 75,00 €. Il dispositivo di protezione della scorta è un singolo pezzo, quindi cad. è plausibile.",
+    "perche_conta": "Cambia la quantità contabilizzata e quindi l'importo pagato.",
+    "domanda_alla_stazione_appaltante": "La voce C-1.55 va contabilizzata a metro o a cadauno?"
+   },
+   {
+    "titolo": "Resistività di volume della canaletta in vetroresina",
+    "esito": "falsa",
+    "motivo": "Una citazione (Tabella 3) non è stata ritrovata negli originali; non è confermata la discordanza.",
+    "perche_conta": "Non verificabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Peso del nastro di segnalazione",
+    "esito": "falsa",
+    "motivo": "Le citazioni non sono state ritrovate negli originali.",
+    "perche_conta": "Non verificabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Purezza dello zinco di zincatura canaletta FeZn",
+    "esito": "vera_minore",
+    "motivo": "Zn A 98,25 vs Zn A 98,5 nella stessa specifica.",
+    "perche_conta": "Requisito tecnico del materiale fornito: rischio di non conformità; va chiarito.",
+    "domanda_alla_stazione_appaltante": "Quale purezza dello zinco è richiesta per le canalette FeZn (98,25 o 98,5)?"
+   },
+   {
+    "titolo": "Resistenza a trazione dei giunti per minitubi 16/20",
+    "esito": "falsa",
+    "motivo": "Una citazione (≥1200 N) non è stata ritrovata negli originali.",
+    "perche_conta": "Non verificabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di ingressi cavo del Sistema Compatto",
+    "esito": "vera_minore",
+    "motivo": "Il testo riporta 'almeno 6 ingressi utilizzabili' e 'almeno 5' ingressi sulla base; i due requisiti possono coesistere (5 sulla base più uno aggiuntivo).",
+    "perche_conta": "Impatto sulla scelta del materiale; di scarsa portata.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sovrappressione di prova dei moduli ottici",
+    "esito": "falsa",
+    "motivo": "La citazione 402 kPa nel contesto non è stata ritrovata come riportata (il contesto della prova di vibrazione SAI mostra 402 kPa, ma per un altro dato); non conferma la discordanza come presentata.",
+    "perche_conta": "Probabile refuso, nessun impatto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sovrappressione con elio del ROE",
+    "esito": "falsa",
+    "motivo": "Citazione 702 kPa non ritrovata negli originali.",
+    "perche_conta": "Non verificabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sovrappressione nella prova di vibrazione del sistema SAI",
+    "esito": "vera_minore",
+    "motivo": "Il contesto riporta 402 kPa (non 202 come citato) nella prova di vibrazione, contro 20 kPa delle altre prove di ermeticità: il valore è probabile refuso di 40 kPa/20 kPa.",
+    "perche_conta": "Dettaglio di prova tecnica del produttore; nessun effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Temperatura ambiente nella prova di ermeticità con elio",
+    "esito": "vera_minore",
+    "motivo": "'232 °C' è un refuso evidente per 23±2 °C, coerente con 23±3 °C.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Norma di qualità richiesta al distributore dei componenti",
+    "esito": "vera_minore",
+    "motivo": "ISO 9000 per ROE e ISO 9001 per SAI, in sezioni di prodotto diverse.",
+    "perche_conta": "Requisito del fornitore, lieve.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Grado IP del ROE da esterno",
+    "esito": "vera_minore",
+    "motivo": "IP 56 nelle caratteristiche e IP 55 nelle prove per la versione armadio stradale.",
+    "perche_conta": "Il grado IP può incidere sulla scelta dei materiali.",
+    "domanda_alla_stazione_appaltante": "Per il ROE da esterno si richiede IP 55 o IP 56?"
+   },
+   {
+    "titolo": "Dimensioni foro dell'anello portachiusino 90x70",
+    "esito": "falsa",
+    "motivo": "Le dimensioni interne del foro (80x70, 60x60 cm) e le denominazioni dei disegni (700x800, 600x600) sono grandezze diverse (foro interno vs. dimensioni di disegno).",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo e carico per la prova dei pozzetti",
+    "esito": "vera_minore",
+    "motivo": "DM 17.01.2018 per il CLS e DM 14.01.2008 per la resina: norma tecnica citata in modo diverso e superata.",
+    "perche_conta": "Dettaglio di prova di laboratorio.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione dei pozzetti 40x15 / 15x40",
+    "esito": "vera_minore",
+    "motivo": "Inversione di dimensioni nella denominazione dello stesso pozzetto.",
+    "perche_conta": "Refuso senza effetti pratici.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento documento giunti tubi",
+    "esito": "vera_minore",
+    "motivo": "Il file è ST-052-21 ma l'intestazione riporta ST-051-21 (codice del tritubo).",
+    "perche_conta": "Errore di codifica del documento.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Sopralluogo: obbligatorio o facoltativo e tempi di richiesta",
+    "esito": "tenere",
+    "motivo": "Già coperto dalla contraddizione sul sopralluogo; da chiarire con la stazione appaltante."
+   },
+   {
+    "titolo": "Sostituzione del progettista incaricato",
+    "esito": "tenere",
+    "motivo": "'ne è ammessa la sostituzione in caso di carenza dei requisiti' è probabile refuso del tipo 'non è ammessa'; incide sulle regole di partecipazione."
+   },
+   {
+    "titolo": "Importo opzione 296.000 (quinto d'obbligo)",
+    "esito": "tenere",
+    "motivo": "Il quinto d'obbligo è il 20% dell'importo contrattuale: 296.000 corrisponde a circa il 10% di 2.976.637; la base di calcolo va chiarita."
+   },
+   {
+    "titolo": "Importo del PFTE come segnaposto",
+    "esito": "scartare",
+    "motivo": "Il PFTE è un documento tipo con segnaposto [•]; non è un dato della gara."
+   },
+   {
+    "titolo": "Collegamento non compilato nel PFTE e perimetro degli interventi",
+    "esito": "tenere",
+    "motivo": "Il PFTE ha campi vuoti: il perimetro effettivo degli interventi va chiarito."
+   },
+   {
+    "titolo": "Penali: Capitolato tecnico o speciale",
+    "esito": "tenere",
+    "motivo": "Il Capitolato speciale rinvia le penali al Capitolato tecnico (tetto 10%): serve individuare il documento con la misura delle penali."
+   },
+   {
+    "titolo": "Clausola sulla piattaforma interrotta (art. 19)",
+    "esito": "scartare",
+    "motivo": "Il contesto mostra un testo ordinario e non interrotto in modo rilevante."
+   },
+   {
+    "titolo": "Clausole ex artt. 1341-1342 c.c. in bianco nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Normale campo da compilare in sede di stipula."
+   },
+   {
+    "titolo": "Numerazione e art. 37 troncato nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Due articoli numerati 39 è un difetto formale senza effetti sull'offerta."
+   },
+   {
+    "titolo": "Riferimenti a servizi in contratto di lavori",
+    "esito": "scartare",
+    "motivo": "Il contratto include progettazione (servizi): il riferimento è coerente."
+   },
+   {
+    "titolo": "Lunghezze delle bobine di tritubo",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta 350 m +6% in Tabella 1: il dato è presente."
+   },
+   {
+    "titolo": "Valore illeggibile della ricchezza di fibra",
+    "esito": "scartare",
+    "motivo": "Dettaglio tecnico di scarso impatto (270-300 cm probabili)."
+   },
+   {
+    "titolo": "Importi del cartello di cantiere",
+    "esito": "scartare",
+    "motivo": "Sono dati modello del cartello, non della gara."
+   },
+   {
+    "titolo": "Durata della garanzia di buona esecuzione nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Il contesto cita l'art. 20 sulla garanzia degli impianti e un periodo per ciascun ordine attuativo; nessuna mancanza dimostrata."
+   }
+  ],
+  "segnalazioni": [
+   "Il documento INF-ING-ST-052-21 riporta firme datate 03.12.2026 e 14.12.2026 (data di verifica successiva a oggi) e il bando GUUE risulta pubblicato il 21/12/2026, anch'essa successiva a oggi (3/12/2026): date anomale da verificare.",
+   "Il PFTE contiene campi non compilati ([•]) per importo, CUP, commessa e collegamento: documento di modello, non definitivo.",
+   "Lo schema di contratto contiene segnaposto non compilati (RUP, appaltatore, clausole 1341-1342 c.c.).",
+   "Le citazioni su manodopera (importo scorporato), PFTE G.652.D, resistività 1*10^14, peso nastro 19,25, giunto minitubo 1200 N e sovrappressioni 402/702 kPa non sono state ritrovate negli originali."
+  ]
+ }
+}
