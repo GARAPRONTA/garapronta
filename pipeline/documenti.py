@@ -1211,6 +1211,8 @@ def _gara(cig, url, titolo=""):
         if fl:
             return "ok", "browser-mepa", fl
         lettori.ELENCATI.clear(); NON_SCESI.clear()
+        if "/negoziata/" in url and any("Homepage" in x for x in TRACCIA):      # il sito rimanda alla pagina iniziale: gara a inviti
+            return "documenti riservati agli invitati", "browser-mepa", []
     if "start.toscana.it" in url:
         try:
             fl = [(e[1], e[2]) for e in lettori.start_toscana(url, _get) if e[0] == "file"]
