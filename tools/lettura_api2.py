@@ -8,6 +8,7 @@ Parte dagli appunti completi già scritti da Haiku (prove_api/<CIG>/appunti.md, 
      dagli originali, e decide: vera e rilevante per chi fa l'offerta / irrilevante / falsa (con motivo).
 Uso: ANTHROPIC_API_KEY=... python3 tools/lettura_api2.py CIG [CIG ...]
 """
+import datetime as dt
 import glob, gzip, json, os, re, sys
 BASE = __import__("os").environ.get("BASE_API", "prove_api")   # prove: prove_api/ · produzione: analisi/
 sys.path.insert(0, "tools")
@@ -45,7 +46,7 @@ Rispondi SOLO con un JSON valido:
 "falsa" = non è lo stesso dato (basi di calcolo diverse, cose diverse, importo con e senza sicurezza) o il contesto
 non lo conferma. "vera_minore" = discordanza vera ma che non cambia nulla per l'offerta o il cantiere
 (es. dettagli di PSC o di norme tecniche ripetute). "vera_rilevante" = cambia prezzo, rischio, requisiti, scadenze,
-garanzie, durata, foro, committente, lavorazioni o quantità. Oggi è il 3 dicembre 2026."""
+garanzie, durata, foro, committente, lavorazioni o quantità. Oggi è il """ + f"{dt.date.today():%d/%m/%Y}."
 
 
 def compatta(appunti):

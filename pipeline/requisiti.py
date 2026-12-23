@@ -156,21 +156,46 @@ def apertura(docs):
 
 # parole che, scritte subito prima del numero, dicono che non è il tempo dei lavori (soglia per la risoluzione, collaudo, CUIR, proroghe)
 _NON_DURATA = re.compile(r"tempo\s+minimo|superior\w*\s+ad?\b|incrementat|sospension|congruo\s+termine|sanatoria|collaud|certificat|dalla\s+redazione|"
-                         r"consegna\s+del\s+progetto|redazione\s+del\s+pro", re.I)
+                         r"consegna\s+del\s+progetto|redazione\s+del|progettazione|start-?\s?up|riserv[ae]\b|attestat|regolare\s+esecuzione|SPoC|"
+                         r"sede\s+operativa|programma\s+esecutivo|cronoprogramma\s+entro|modello\s+informativo|\bpGI\b|difett|contestazion", re.I)
+_NON_DURATA_FRASE = re.compile(r"start-?\s?up|le\s+riserve|\bSPoC\b|attestato\s+di\s+regolare|\bpGI\b|formulare\s+riserv|finestra\s+temporale|programmazione\s+delle\s+fasi|(?:fissat\w|stabilit\w)\s+per\s+la\s+prima\s+fase", re.I)
+_N_GIORNI = re.compile(r"(?:(\d{1,4}|\d\.\d{3})\s*(?:\([^)]{2,45}\)\s*)?giorni\s+(?:\([^)]{2,45}\)\s*)?(?:naturali|solari|consecutivi)|"
+                       r"giorni\s+(?:n\.?\s*)?(\d{2,4}|\d\.\d{3})\s*(?:\([^)]{2,45}\)\s*)?,?\s*(?:giorni\s+)?(?:naturali|solari|consecutivi))", re.I)
+_TEMPO_LAVORI = re.compile(r"tempo\s+(?:utile|di\s+esecuzione|contrattuale)|termine\s+(?:utile\s+)?(?:per\s+(?:l['’]\s*)?(?:ultima|esecuzion|dare)|di\s+(?:ultimazione|esecuzione))|"
+                           r"ultimazione\s+dei\s+lavori|ultimare\s+(?:tutti\s+)?i\s+lavori|lavori\s+[^.;]{0,60}(?:completati|ultimati|eseguiti)|durata\s+(?:complessiva\s+)?(?:dei\s+lavori|dell['’]\s*appalto|è\s+di)", re.I)
+
+
+def _giorni_validi(f):
+    """Tempi in giorni di una frase, tolti quelli che non sono il tempo dei lavori (progettazione, riserve, avvio, collaudo...)."""
+    for m in _N_GIORNI.finditer(f):
+        n = int((m.group(1) or m.group(2)).replace(".", ""))
+        prima = f[max(0, m.start() - 90):m.start()]
+        prima = re.split(r"(?<=[a-zà])\.\s+(?=[A-Z])", prima)[-1]                 # solo la frase del numero
+        if 10 <= n <= 2000 and not _NON_DURATA.search(prima) \
+                and not re.match(r"[^.]{0,40}(?:dalla\s+redazione|per\s+la\s+redazione)", f[m.end():m.end() + 90], re.I):
+            yield n, prima
 
 
 def durata(docs):
     # accordi e contratti quadro: conta la durata del contratto, non i termini dei singoli ordini
-    for _, f in _cerca(docs, r"durata\s+(?:massima\s+)?del(?:l[ao'’])?\s*(?:presente\s+)?(?:contratto|accordo)\s+quadro", n=20):
-        m = re.search(r"durata\s+[^.]{0,30}quadro[^.]{0,120}?\b(\d{1,2})\s*(?:\([^)]{2,20}\)\s*)?mesi", f, re.I)
-        if m and 3 <= int(m.group(1)) <= 96:
-            return {"giorni": int(m.group(1)) * 30, "mesi": int(m.group(1)), "quadro": "accordo quadro" if re.search(r"accordo\s+quadro", f, re.I) else "contratto quadro", "frase": f}
-    for _, f in _cerca(docs, r"giorni\s+(?:naturali|solari)", n=40):
-        if re.search(r"durata|ultimazion|esecuzion|tempo utile|termine", f, re.I) and not re.search(r"offert|ricezion|garanzia|polizza|pagament|validit", f, re.I):
-            m = re.search(r"(\d{2,4})\s*(?:\([^)]{2,30}\)\s*)?giorni\s+(?:naturali|solari)", f, re.I)
-            if m and 10 <= int(m.group(1)) <= 2000 and not _NON_DURATA.search(f[max(0, m.start() - 90):m.start()]) \
-                    and not re.match(r"[^.]{0,40}(?:dalla\s+redazione|per\s+la\s+redazione)", f[m.end():m.end() + 90], re.I):
-                return {"giorni": int(m.group(1)), "frase": f}
+    for _, f in _cerca(docs, r"durata\s+(?:massima\s+)?del(?:l[ao'’])?\s*(?:presente\s+)?(?:contratto|accordo)\s+quadro|(?:contratto|accordo)\s+quadro\s+(?:ha|avrà)\s+(?:una\s+)?durata", n=20):
+        m = re.search(r"(?:durata\s+[^.]{0,30}quadro[^.]{0,120}?|quadro\s+(?:ha|avrà)\s+(?:una\s+)?durata\s+(?:massima\s+|complessiva\s+)?(?:di|pari\s+a)\s+)\b(\d{1,2})\s*(?:\([^)]{2,20}\)\s*)?(mesi|anni)", f, re.I)
+        if m:
+            mesi = int(m.group(1)) * (12 if m.group(2).lower() == "anni" else 1)
+            if 3 <= mesi <= 96:
+                return {"giorni": mesi * 30, "mesi": mesi, "quadro": "accordo quadro" if re.search(r"accordo\s+quadro", f, re.I) else "contratto quadro", "frase": f}
+    frasi = [f for _, f in _cerca(docs, r"giorni\s+(?:\([^)]{2,45}\)\s*)?(?:n\.?\s*)?(?:naturali|solari|\d{2,4}\s*(?:\([^)]{2,45}\)\s*)?,?\s*(?:giorni\s+)?(?:naturali|solari|consecutivi))", n=60)
+             if not re.search(r"offert|ricezion|garanzia|polizza|pagament|validit", f, re.I) and not _NON_DURATA_FRASE.search(f)]
+    for f in frasi:                      # prima le frasi che parlano proprio del tempo dei lavori
+        for n, prima in _giorni_validi(f):
+            if _TEMPO_LAVORI.search(prima):
+                if re.search(r"per\s+le\s+opere\s", prima, re.I):         # tempi distinti per parti d'opera: vale il più lungo
+                    n = max(x for x, _ in _giorni_validi(f))
+                return {"giorni": n, "frase": f}
+    for f in frasi:
+        if re.search(r"durata|ultimazion|esecuzion|tempo utile|termine", f, re.I):
+            for n, _ in _giorni_validi(f):
+                return {"giorni": n, "frase": f}
     for _, f in _cerca(docs, r"durata", n=20):
         m = re.search(r"durata\s+(?:dei\s+lavori|dell.appalto|del\s+contratto|contrattuale)[^.]{0,60}?(\d{1,2})\s*(?:\(\w+\)\s*)?mesi", f, re.I)
         if m:

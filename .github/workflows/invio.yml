@@ -42,8 +42,10 @@ jobs:
         run: |
           python tools/enti_web.py
           python pipeline/garapronta.py
+          # ultimo controllo sul prodotto finito: pagina = analisi = ANAC. Non blocca mai l'email: se si rompe, arriva l'avviso
+          timeout 420 python tools/controllo_finale.py || echo "Controllo finale non riuscito"
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          git add g indici && git commit -q -m "Schede gare $(TZ=Europe/Rome date +%F)" || true
+          git add g indici abbonati && git commit -q -m "Schede gare $(TZ=Europe/Rome date +%F)" || true
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
           sleep 90   # tempo perché GitHub Pages pubblichi le schede prima che arrivino le email
       - name: Invia le email (con i resoconti, se pronti)
@@ -55,12 +57,17 @@ jobs:
           LIVE: '0'   # PROVA: scrive solo agli indirizzi con +test
           MODE: invio
         run: python pipeline/garapronta.py
+      - name: Avviso al titolare (solo se un dato è rimasto in verifica)
+        if: steps.fatto.outputs.salta != '1'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python tools/controllo_finale.py avviso || true
       - name: Segna come inviata
         if: steps.fatto.outputs.salta != '1'
         run: |
           mkdir -p inviati && date -u +%FT%TZ > "${{ steps.fatto.outputs.file }}"
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          git add inviati && git commit -q -m "Email inviate $(TZ=Europe/Rome date +%F)" || exit 0
+          git add inviati abbonati && git commit -q -m "Email inviate $(TZ=Europe/Rome date +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
       - uses: actions/upload-artifact@v4
         if: steps.fatto.outputs.salta != '1'

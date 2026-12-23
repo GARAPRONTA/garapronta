@@ -74,12 +74,13 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div id="sem-form" style="margin:4px 0 14px;font-size:14px">Scrivi le tue SOA per vedere subito se puoi partecipare:<br>
 <input id="sem-in" placeholder="es. OG3-III, OS21-I" style="font:inherit;padding:8px 12px;border:1px solid #d2d2d7;border-radius:10px;width:220px;margin:6px 6px 0 0">
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
-<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OS 19</b> · prevalente</td><td style="text-align:right">—</td><td style="text-align:right">—</td></tr><tr><td><b>OG 3</b> · scorporabile</td><td style="text-align:right">—</td><td style="text-align:right">—</td></tr></table>
-<p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
+<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OS 19</b> · prevalente</td><td style="text-align:right">1.975.075 €</td><td style="text-align:right">IV</td></tr><tr><td><b>OG 3</b> · scorporabile</td><td style="text-align:right">714.932 €</td><td style="text-align:right">III</td></tr></table>
+<p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC, classifiche dai documenti di gara. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
+
 
 <script>
 (function(){
-var D={"tot": 3272637.0, "cats": [{"c": "OS19", "imp": null, "r": "prevalente"}, {"c": "OG3", "imp": null, "r": "scorporabile"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
+var D={"tot": 3272637.0, "cats": [{"c": "OS19", "imp": 1975075.0, "r": "prevalente"}, {"c": "OG3", "imp": 714932.0, "r": "scorporabile"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
 function leggi(t){var o={};(t||'').toUpperCase().split(/[,;\/]+/).forEach(function(p){p=p.replace(/\s+/g,'');
  var m=p.match(/^(OG|OS)(\d{1,2})(-?[AB])?(?:-?(VIII|VII|VI|V|IV-?BIS|IV|III-?BIS|III|II|I))?$/);
  if(m){var c=m[1]+parseInt(m[2],10)+(m[3]?'-'+m[3].replace('-',''):'');o[c]=m[4]?m[4].replace('BIS','-BIS').replace('--','-'):null;}});return o;}

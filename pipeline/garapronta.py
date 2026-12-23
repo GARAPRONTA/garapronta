@@ -392,7 +392,24 @@ def giorni_a(s):
         return None, None
 
 
-def scad_pill(s):
+CAMPI_VERIFICA = None      # {cig: ["scadenza", "ora", "durata", ...]}: dati che il controllo finale non ha potuto confermare
+VERIFICA_TXT = "in verifica: i documenti riportano dati diversi, controlla sul portale dell'ente"
+
+
+def campi_in_verifica(cig):
+    """Campi segnati da tools/controllo_finale.py: nella scheda e nell'email si scrive 'in verifica' al posto del dato dubbio."""
+    global CAMPI_VERIFICA
+    if CAMPI_VERIFICA is None:
+        try:
+            CAMPI_VERIFICA = {c: g.get("in_verifica") or [] for c, g in json.load(open("abbonati/controllo_finale.json"))["gare"].items()}
+        except Exception:
+            CAMPI_VERIFICA = {}
+    return CAMPI_VERIFICA.get(cig) or []
+
+
+def scad_pill(s, cig=None):
+    if cig and "scadenza" in campi_in_verifica(cig):
+        return pill("Scadenza in verifica", "#b45309", "#fff4e0")
     d, gg = giorni_a(s) if s else (None, None)
     if d is None:
         return ""
@@ -844,6 +861,13 @@ def prevalente(it):
     """Categoria prevalente: prima quella scritta nei documenti di gara (tools/soglia_anomalia.py), purché sia tra le
     categorie ANAC della gara; altrimenti, nei dati PVL l'ordine non è garantito e le OG sono quasi sempre la prevalente."""
     cats = it.get("cat") or []
+    # con due o più importi letti nei documenti non c'è da scegliere: la prevalente è quella di importo più alto
+    if len(cats) > 1 and (it.get("cig") or "") in RESOCONTI:
+        imp = {c: x[1] for c, x in classi_analisi(it).items() if x[1]}
+        if len(imp) > 1:
+            m = max(imp, key=imp.get)
+            if any(c.replace(" ", "") == m for c in cats):
+                return next(c for c in cats if c.replace(" ", "") == m)
     doc = (soglia_anomalia(it.get("cig")) or {}).get("prevalente")
     if doc and any(c.replace(" ", "") == doc for c in cats):
         return next(c for c in cats if c.replace(" ", "") == doc)
@@ -1365,7 +1389,7 @@ def scheda(a, it, soa, tipo):
 {oggetto}{cosa}<table role="presentation" cellpadding="0" cellspacing="0"><tr>
 <td style="font-size:26px;font-weight:700;letter-spacing:-.03em;color:{INK};padding-right:14px">{euro(it.get('valore'))}</td>
 <td style="font-size:12px;color:{INK2}">{html.escape(cats)}</td></tr></table>
-<div style="margin-top:12px">{badge} &nbsp;{scad_pill(scad_di(it, a))}{(' &nbsp;' + pill('Regione vicina · ' + html.escape(regione(it) or ''), INK2, '#f0f0f3')) if it.get('_zona') == 'vicina' else ''}</div>
+<div style="margin-top:12px">{badge} &nbsp;{scad_pill(scad_di(it, a), it.get('cig'))}{(' &nbsp;' + pill('Regione vicina · ' + html.escape(regione(it) or ''), INK2, '#f0f0f3')) if it.get('_zona') == 'vicina' else ''}</div>
 {rib}
 {rib_comp}
 {breve}
@@ -1724,9 +1748,64 @@ def scad_di(it, a):
     if lotto and re.fullmatch(r"\d{4}-\d\d-\d\d(?:Z|[+-]\d\d:\d\d)?", lotto):
         d_avviso = giorni_a(avviso)[0] if avviso else None
         lotto = avviso if d_avviso and d_avviso.strftime("%Y-%m-%d") == lotto[:10] else lotto[:10]
+    if not r.get("scadenza_portale") and isinstance(lotto or avviso, str) and "T" in (lotto or avviso):
+        return ora_italiana(a, it, lotto or avviso)
     s = r.get("scadenza_portale") or lotto or avviso
     # mezzanotte UTC esatta = l'ente ha scritto solo il giorno: niente "ore 01:00" (o 02:00 d'estate)
     return s[:10] if isinstance(s, str) and re.search(r"T00:00:00(?:\.0+)?(?:Z|\+00:00)$", s) else s
+
+
+MESI_N = {m: i + 1 for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split())}
+
+
+def data_ora(t):
+    """Prima data (con l'ora vicina, se c'è) di una frase: 'Entro le ore 12:00 dell'8 febbraio 2027'."""
+    m = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](20\d\d)\b", t)
+    if m:
+        g, me, a = int(m[1]), int(m[2]), int(m[3])
+    else:
+        m = re.search(r"\b(\d{1,2})°?\s+(" + "|".join(MESI_N) + r")\s+(20\d\d)", t, re.I)
+        if not m:
+            return None, None
+        g, me, a = int(m[1]), MESI_N[m[2].lower()], int(m[3])
+    try:
+        d = date(a, me, g)
+    except ValueError:
+        return None, None
+    zona = t[max(0, m.start() - 45):m.end() + 40]
+    altra = re.search(r"\d{1,2}[/.]\d{1,2}(?:[/.]20\d\d)?", t[m.end():m.end() + 40])       # l'ora della seduta non è quella della scadenza
+    if altra:
+        zona = t[max(0, m.start() - 45):m.end() + altra.start()]
+    o = re.search(r"(?:ore|h\.?)\s*(\d{1,2})(?:[:.,](\d{2}))?", zona, re.I)
+    return d, (int(o[1]), int(o[2] or 0)) if o and int(o[1]) < 24 else None
+
+
+# Alcuni portali mandano ad ANAC l'ora italiana con l'etichetta di Greenwich ("12:00Z" = mezzogiorno in Italia): convertita diventava
+# "ore 13:00" o "00:59" del giorno dopo. Verificato il 23/12/2026 confrontando ANAC e disciplinari, e con la distribuzione delle ore per portale.
+ORA_GIA_ITALIANA = re.compile(r"start\.toscana\.it|webs\.rete\.toscana\.it|acquistinretepa\.it|sintel\.regione\.lombardia|ariaspa\.it", re.I)
+
+
+def ora_italiana(a, it, s):
+    """Scadenza con l'ora giusta: 1) quella letta nei documenti, 2) la regola del portale, 3) nel dubbio solo il giorno."""
+    m = re.match(r"(\d{4}-\d\d-\d\d)T(\d\d):(\d\d)", s)
+    utc = re.search(r"(?:Z|\+00:00)$", s)
+    if not m or not utc:
+        return s
+    if (m[2], m[3]) == ("00", "00"):
+        return m[1]                                   # l'ente ha scritto solo il giorno
+    conv, _ = giorni_a(s)
+    scritta = datetime.fromisoformat(f"{m[1]}T{m[2]}:{m[3]}:00")
+    punti = {p.get("t"): p.get("v") or "" for p in (RESOCONTI.get(it.get("cig") or "") or {}).get("punti") or []}
+    d, o = data_ora(punti.get("Offerta") or punti.get("Scadenza") or "")
+    if d and o:
+        letta = datetime(d.year, d.month, d.day, *o)
+        if letta == scritta or (conv and abs((conv.replace(tzinfo=None) - letta).total_seconds()) <= 3600):
+            return letta.strftime("%Y-%m-%dT%H:%M:%S")
+    if (m[2] == "23" and m[3] >= "30") or (m[2] == "00" and m[3] <= "05"):
+        return scritta.strftime("%Y-%m-%dT%H:%M:%S")          # 23:59 è una scadenza vera, 00:59 no
+    if str(it.get("scadenza") or "").endswith("Z") and "acquistitelematici" not in str((a or {}).get("link") or "") and m[2] not in ("21", "22"):
+        return scritta.strftime("%Y-%m-%dT%H:%M:%S") if ORA_GIA_ITALIANA.search(str((a or {}).get("link") or "")) else m[1]
+    return s
 
 
 def documenti_completi(it):
@@ -1955,6 +2034,25 @@ def _cl_min(imp):
     return None
 
 
+def classi_analisi(it):
+    """{categoria: (classifica, importo)} scritte in chiaro nei documenti, dal punto 'Requisiti' dell'analisi. Se per la stessa
+    categoria ci sono due classifiche (alternative) non se ne prende nessuna."""
+    v = next((p.get("v") or "" for p in resoconto_certo(it)[0].get("punti") or [] if p.get("t") == "Requisiti"), "")
+    out, doppie = {}, set()
+    pezzi = re.split(r"(?=\bO[GS]\s?\d{1,2}(?:\s?-\s?[AB])?\b)", v)
+    for z in pezzi:
+        m = re.match(r"(O[GS])\s?(\d{1,2})(?:\s?-\s?([AB]))?\b([^.;·]{0,60}?)\b(?:classific\w+|classe|cl\.)\s+(VIII|VII|VI|IV[\s-]?bis|IV|V|III[\s-]?bis|III|II|I)\b(.{0,45})", z, re.I)
+        if not m:
+            continue
+        c = f"{m[1].upper()}{m[2]}" + (f"-{m[3].upper()}" if m[3] else "")
+        cl = re.sub(r"[\s-]?BIS", "-BIS", m[5].upper())
+        i = re.search(r"(\d{1,3}(?:\.\d{3})+(?:,\d\d)?)\s*€|€\s*(\d{1,3}(?:\.\d{3})+(?:,\d\d)?)", m[4] + m[6])
+        if c in out and out[c][0] != cl:
+            doppie.add(c)
+        out[c] = (cl, float((i[1] or i[2]).replace(".", "").replace(",", ".")) if i else None)
+    return {c: x for c, x in out.items() if c not in doppie}
+
+
 def blocco_partecipa(a, it, rq):
     """Card 'Puoi partecipare?': requisiti dai documenti + semaforo calcolato nel browser con le SOA dell'impresa (?soa=OG3-II,...)."""
     e = html.escape
@@ -1967,9 +2065,22 @@ def blocco_partecipa(a, it, rq):
         cats = [{"cat": c, "importo": (v if len(lista) == 1 else None), "ruolo": "prevalente" if c == pv else "scorporabile"} for c in lista]
     if not cats:
         return ""
+    # le classifiche scritte nei documenti valgono più di quelle calcolate dall'importo (negli accordi quadro l'ente ne chiede spesso una
+    # più bassa) e riempiono le righe rimaste senza importo
+    scala, letti, cats = list(CLASSI), classi_analisi(it), [dict(x) for x in cats]
+    for x in cats:
+        cl, imp = letti.get(x["cat"].replace(" ", "").upper()) or (None, None)
+        if not cl or cl not in scala:
+            continue
+        if not x.get("importo") and imp and (not v or imp <= v * 1.35):
+            x["importo"] = imp
+        calc = _cl_min(x.get("importo"))
+        if not calc or scala.index(cl) - scala.index(calc) not in (0, 1):
+            x["cl"] = cl
+        da_doc = da_doc or None
     righe = "".join(f'<tr><td><b>{e(x["cat"])}</b>{" · prevalente" if x["ruolo"] == "prevalente" else (" · scorporabile" if x["ruolo"] == "scorporabile" else "")}</td>'
                     f'<td style="text-align:right">{euro(x["importo"]) if x.get("importo") else "—"}</td>'
-                    f'<td style="text-align:right">{e(_cl_min(x.get("importo")) or "—")}</td></tr>' for x in cats)
+                    f'<td style="text-align:right">{e(x.get("cl") or _cl_min(x.get("importo")) or "—")}</td></tr>' for x in cats)
     extra = []
     so = (rq or {}).get("sopralluogo")
     if so:
@@ -1983,11 +2094,11 @@ def blocco_partecipa(a, it, rq):
     if ga:
         extra.append(("Garanzia provvisoria", "non richiesta" if not ga["perc"] else f"{virgola(ga['perc'])}% dell'importo (circa {euro(v * ga['perc'] / 100)})"))
     tab_extra = "".join(f"<tr><th>{t}</th><td>{h}</td></tr>" for t, h in extra)
-    dati = json.dumps({"tot": v, "cats": [{"c": x["cat"].replace(" ", ""), "imp": x.get("importo"), "r": x["ruolo"]} for x in cats]})
+    dati = json.dumps({"tot": v, "cats": [{"c": x["cat"].replace(" ", ""), "imp": {**CLASSI, "VIII": 18_600_000}.get(x.get("cl")) or x.get("importo"), "r": x["ruolo"]} for x in cats]})
     sotto = ("Sotto i 150.000 € la SOA non è obbligatoria: bastano i requisiti semplificati dell'art. 28 dell'allegato II.12 "
              "(lavori analoghi negli ultimi 5 anni, costo del personale, attrezzatura)." if v and v < 150_000 else
              "Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.")
-    fonte = "dalla tabella delle lavorazioni del disciplinare" if da_doc else "dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti"
+    fonte = "dalla tabella delle lavorazioni del disciplinare" if da_doc else "dall'avviso ANAC, classifiche dai documenti di gara" if da_doc is None else "dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti"
     js = SEMAFORO_JS.replace("__DATI__", dati).replace("__CLASSI__", CLASSI_JS)
     return f"""<div class="card" id="partecipa"><h2 style="margin-top:0;color:#007aff">Puoi partecipare?</h2>
 <div id="sem" style="display:none;border-radius:16px;padding:14px 16px;margin:6px 0 14px"></div>
@@ -1996,6 +2107,7 @@ def blocco_partecipa(a, it, rq):
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
 <table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr>{righe}</table>
 <p class="uff" style="margin-top:8px;font-size:12px">Categorie {fonte}. {sotto}</p>
+{'<p style="color:#b45309;font-size:13px;margin-top:6px">Classifiche ' + VERIFICA_TXT + '</p>' if "soa" in campi_in_verifica(it.get("cig")) else ''}
 {f'<table style="margin-top:10px">{tab_extra}</table>' if tab_extra else ''}
 <script>{js}</script></div>"""
 
@@ -2011,6 +2123,13 @@ def blocco_date(a, it, rq):
         ev.append(("Sopralluogo obbligatorio", so["termine"]))
     ch = (rq or {}).get("chiarimenti") or {}
     d_off, _ = giorni_a(scad_di(it, a) or "")
+    ver = campi_in_verifica(it.get("cig"))
+    if d_off and "ora" in ver:
+        d_off = datetime(d_off.year, d_off.month, d_off.day)
+    if "scadenza" in ver:
+        d_off = None
+    if "date" in ver:
+        righe, ev, ch = [], [], {}
     if ch.get("termine"):
         righe.append(("Ultimo giorno per i chiarimenti", ch["termine"]))
         ev.append(("Ultimo giorno chiarimenti", ch["termine"]))
@@ -2031,9 +2150,13 @@ def blocco_date(a, it, rq):
         ora = f" ore {d:%H:%M}" if (d.hour or d.minute) else ""
         return f'{d:%d/%m/%Y}{ora} <span style="color:{"#c2410c" if 0 <= resto <= 5 else "#86868b"}">· {q}</span>'
     tab = "".join(f"<tr><th>{e(t)}</th><td>{fmt(d)}</td></tr>" for t, d in sorted(righe, key=lambda x: x[1].replace(tzinfo=None)))
+    tab += "".join(f'<tr><th>{t}</th><td style="color:#b45309">{VERIFICA_TXT}</td></tr>' for k, t in
+                   (("scadenza", "Scadenza dell'offerta"), ("ora", "Ora della scadenza"), ("date", "Chiarimenti e sopralluogo")) if k in ver)
     tempi = []
     du = (rq or {}).get("durata")
-    if du:
+    if "durata" in ver:
+        tempi.append(("Durata dei lavori", VERIFICA_TXT))
+    elif du:
         if du.get("quadro"):
             tempi.append(("Durata del contratto", f'{du["mesi"]} mesi ({du["quadro"]}: i tempi dei singoli lavori sono nei suoi ordini)'))
         else:
@@ -2118,6 +2241,11 @@ def pagina_gara(a, it, tipo):
     luogo = " · ".join(x for x in [it.get("istat") and str(it["istat"]).title(), regione(it)] if x)
     d, gg = giorni_a(scad_di(it, a) or "")
     scad = f"{d:%d/%m/%Y %H:%M}" + (f" · tra {gg} giorni" if gg is not None and gg >= 0 else "") if d else "Non indicata"
+    ver = campi_in_verifica(it.get("cig"))
+    if "scadenza" in ver:
+        scad = "in verifica · controlla sul portale dell'ente"
+    elif d and ("ora" in ver or (d.hour, d.minute) == (0, 0)):
+        scad = f"{d:%d/%m/%Y}" + (" · ora in verifica" if "ora" in ver else "") + (f" · tra {gg} giorni" if gg is not None and gg >= 0 else "")
     e = html.escape
     punti = "".join(f'<tr><th>{e(p.get("t",""))}</th><td>{e(p.get("v",""))}'
                     f'{("<small>" + e(p["fonte"]) + "</small>") if p.get("fonte") else ""}</td></tr>'
@@ -2377,7 +2505,7 @@ table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-s
 <div class="card">
 <div class="ente">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <h1>{e(titolo)}</h1>{badge_arrivo(it, False)}
-<div class="imp">{euro(it.get("valore"))}</div>
+<div class="imp">{euro(it.get("valore"))}</div>{'<p style="color:#b45309;font-size:13px">Importo ' + VERIFICA_TXT + '</p>' if "importo" in ver else ''}
 <span class="pill b">{"Indagine di mercato · candidati per essere invitato" if tipo == "indagine" else "Gara aperta"}</span><span class="pill">{e(" · ".join(it.get("cat") or []) or "categoria n.d.")}</span><span class="pill">Scadenza {e(scad)}</span>
 {f'<p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ {e(avviso_doc)}</p>' if avviso_doc else ""}
 {f'<p style="color:#b45309;font-size:14px;margin-top:14px"><b>📄 Cosa manca ·</b> {e(riga_non_pubblicati(it))}</p>' if res and riga_non_pubblicati(it) else ""}
@@ -2723,6 +2851,9 @@ def giorno_default():
     return (ora if ora.hour >= 18 else ora - timedelta(days=1)).strftime("%d/%m/%Y")
 
 
+PROBLEMI_EMAIL = []
+
+
 def main():
     global RESOCONTI
     giorno = os.environ.get("DATA") or giorno_default()
@@ -2786,6 +2917,15 @@ def main():
     for u in [u for u in utenti if u["settore"] == "Lavori edili"]:
         b, i, e, d = per_iscritto(avvisi, u)
         corpo, n = email_html(u, b, i, e, d, giorno)
+        try:                              # rilettura dell'email finita, prima di spedirla
+            sys.path.insert(0, "tools")
+            from controllo_finale import controlla_email
+            pb = controlla_email(corpo)
+            if pb:
+                PROBLEMI_EMAIL.extend(f"{u.get('nome_prova') or u['email']}: {x}" for x in pb)
+                print("  ATTENZIONE email:", "; ".join(pb))
+        except Exception as ex:
+            print("  controllo dell'email non riuscito:", repr(ex)[:200])
         nome = u["email"].replace("@", "_at_")
         with open(f"anteprime/{nome}.html", "w") as f:
             f.write(corpo)
@@ -2796,6 +2936,7 @@ def main():
         invia(key, u["email"], oggetto, corpo)
         inviate += 1
     print(f"Email inviate: {inviate}")
+    json.dump({"giorno": datetime.now().strftime("%Y-%m-%d"), "problemi": PROBLEMI_EMAIL}, open("abbonati/controllo_email.json", "w"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Provincia di Pistoia · Pistoia · Toscana</div>
 <h1>Appalto integrato per dm ponti 2 - interventi di messa in sicurezza del viadotto pratese - via Galilei in comune di Pistoia Sp47 tangenziale est - km 0+390 - ii lotto - viadotto</h1>
 <div class="imp">3.094.302 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 20/01/2027 11:00 · tra 28 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 20/01/2027 · tra 28 giorni</span>
 <p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ Documenti in verifica: tra quelli scaricati non ci sono ancora bando o disciplinare. Il riassunto compare solo quando li abbiamo letti.</p>
 
 
@@ -76,6 +76,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
 <table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OG 3</b> · prevalente</td><td style="text-align:right">3.094.302 €</td><td style="text-align:right">IV</td></tr></table>
 <p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
+
 <table style="margin-top:10px"><tr><th>Sopralluogo</th><td><b style='color:#c2410c'>obbligatorio</b></td></tr></table>
 <script>
 (function(){
@@ -106,8 +107,8 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>20/01/2027 ore 11:00 <span style="color:#86868b">· tra 28 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
-function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270120T110000"}],T="Appalto integrato per dm ponti 2 - interventi di messa in sicurezza del viadotto \u00b7 CIG BE5D92621C",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>20/01/2027 <span style="color:#86868b">· tra 28 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270120T000000"}],T="Appalto integrato per dm ponti 2 - interventi di messa in sicurezza del viadotto \u00b7 CIG BE5D92621C",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE5D92621C.ics";a.click();}
 </script>

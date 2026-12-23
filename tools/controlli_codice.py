@@ -8,12 +8,13 @@
 5. CRITERIO: letto dai documenti di gara; se i documenti ne indicano uno solo, il "dubbio" del modello cade.
 Uso: python3 tools/controlli_codice.py CIG [suffisso]   (legge prove_api/CIG/bozza_v2<suf>.json e verifica_v2<suf>.json)
 """
+import os
 import datetime as dt, glob, gzip, itertools, json, re, sys
 BASE = __import__("os").environ.get("BASE_API", "prove_api")   # prove: prove_api/ · produzione: analisi/
 sys.path.insert(0, "pipeline")
 from coerenza import NUMX, _n, euro, migliori, totale_computo
 
-OGGI = dt.date(2026, 12, 3)
+OGGI = dt.date.fromisoformat(os.environ["OGGI"]) if os.environ.get("OGGI") else dt.date.today()
 MESI = {m: i + 1 for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split())}
 GIORNI = "lunedì martedì mercoledì giovedì venerdì sabato domenica".split()
 
