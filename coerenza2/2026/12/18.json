@@ -3,14 +3,14 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Garanzia provvisoria: richiesta o no, e per quale importo",
-    "dettaglio": "Il disciplinare richiede la garanzia a pena di esclusione, con importo in bianco, e la elenca tra i documenti della busta A. Una nota dice invece che la stazione appaltante non la richiede (art. 53 del Codice). Sbagliare comporta l'esclusione o un costo inutile.",
-    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, in quale importo?",
+    "titolo": "Garanzia provvisoria: richiesta o no? Importo in bianco",
+    "dettaglio": "Il disciplinare richiede la garanzia provvisoria a pena di esclusione e la elenca tra i documenti della busta A. Riporta però anche la nota che la stazione appaltante non la richiede, e l'importo è vuoto. Sbagliare significa costi inutili oppure esclusione.",
+    "domanda": "La garanzia provvisoria è richiesta? In caso affermativo, per quale importo?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, busta A, punto 4",
-      "testo": "Documento attestante la garanzia provvisoria di cui al punto 8 della lettera d’invito"
+      "dove": "Disciplinare, punto 8 Cauzione",
+      "testo": "L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a € __________"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
@@ -20,9 +20,26 @@
     ]
    },
    {
-    "titolo": "Data della prima seduta pubblica: 11/01 o 18/01/2027",
-    "dettaglio": "Il disciplinare fissa la prima seduta all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Il portale indica l'apertura il 18/01/2027 alle 09:00.",
-    "domanda": "Si conferma che la prima seduta pubblica è il 18/01/2027 ore 09:00 come da portale e timing, e che l'11/01/2027 del disciplinare è errata?",
+    "titolo": "Offerta a misura sull'elenco prezzi o a corpo sul prezzo complessivo?",
+    "dettaglio": "Il punto 3.4 indica solo lavori a misura per € 952.194,91. Il disciplinare però riporta anche i modelli di offerta con ribasso sul prezzo complessivo e le modalità A, B e C non scelte. Un'offerta economica formulata male può costare l'esclusione.",
+    "domanda": "Il corrispettivo è a misura con ribasso percentuale sull'elenco prezzi, o a corpo con ribasso sul prezzo complessivo?",
+    "citazioni": [
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, offerta economica",
+      "testo": "appalto con corrispettivo a misura"
+     },
+     {
+      "doc": "disciplinaregara.g221.v2.signed.pdf",
+      "dove": "Disciplinare, offerta economica",
+      "testo": "(offerta di ribasso sul prezzo complessivo)"
+     }
+    ]
+   },
+   {
+    "titolo": "Prima seduta pubblica: 11/01/2027 o 18/01/2027?",
+    "dettaglio": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza delle offerte (17/01/2027). Portale e timing indicano l'apertura il 18/01/2027 alle 09:00, e questa data prevale.",
+    "domanda": "Si conferma che la prima seduta pubblica è il 18/01/2027 alle ore 09:00 e non l'11/01/2027?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
@@ -31,59 +48,25 @@
      },
      {
       "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Portale, Scadenze",
+      "dove": "Pagina della gara, scadenze",
       "testo": "Apertura offerte 18/01/2027 09:00"
      }
     ]
    },
    {
-    "titolo": "Importo base del portale diverso dal disciplinare",
-    "dettaglio": "Il portale indica importo base € 1.453.252,54, mentre il disciplinare indica € 952.194,91 soggetti a ribasso (più manodopera e sicurezza non ribassabili). Le due cifre non coincidono.",
-    "domanda": "Qual è l'importo su cui si applica il ribasso: € 952.194,91 o € 1.453.252,54?",
-    "citazioni": [
-     {
-      "doc": "PAGINA DELLA GARA SUL PORTALE.txt",
-      "dove": "Portale, Informazioni appalto",
-      "testo": "Importo base € 1.453.252,54"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 3.4",
-      "testo": "euro 952.194,91 per lavori a misura"
-     }
-    ]
-   },
-   {
-    "titolo": "Corrispettivo a corpo o a misura: quale caso si applica",
-    "dettaglio": "Il disciplinare indica € 952.194,91 a misura e lascia vuoto l'importo a corpo, ma elenca tre modalità alternative non risolte. Cambia il rischio sulle quantità.",
-    "domanda": "Il corrispettivo dei lavori è a misura, a corpo o a corpo e a misura?",
-    "citazioni": [
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 3.4",
-      "testo": "euro 952.194,91 per lavori a misura"
-     },
-     {
-      "doc": "disciplinaregara.g221.v2.signed.pdf",
-      "dove": "Disciplinare, punto 3.6",
-      "testo": "B- corrispettivo a corpo;"
-     }
-    ]
-   },
-   {
-    "titolo": "Foro di Frosinone o arbitrato presso ANAC",
-    "dettaglio": "Il disciplinare riporta due clausole alternative separate da \"oppure\": Foro di Frosinone con esclusione degli arbitri, oppure arbitrato presso la Camera arbitrale ANAC.",
-    "domanda": "Per le controversie contrattuali si applica il Foro di Frosinone o la clausola compromissoria presso la Camera arbitrale ANAC?",
+    "titolo": "Foro di Frosinone o arbitrato presso l'ANAC?",
+    "dettaglio": "Il testo riporta due clausole alternative separate da \"oppure\" senza dire quale vale. Una esclude gli arbitri, l'altra prevede la clausola compromissoria, rifiutabile entro venti giorni dall'aggiudicazione. Cambiano sede, costi e rischi delle controversie.",
+    "domanda": "Quale clausola si applica: Foro di Frosinone o arbitrato presso la Camera arbitrale ANAC?",
     "citazioni": [
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
       "dove": "Disciplinare, punto 26",
-      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone, rimanendo espressamente esclusa la compromissione in arbitri."
+      "testo": "Per le controversie derivanti dal contratto è competente il Foro di Frosinone"
      },
      {
       "doc": "disciplinaregara.g221.v2.signed.pdf",
       "dove": "Disciplinare, punto 26",
-      "testo": "sono risolte"
+      "testo": "sono risolte mediante arbitrato amministrativo dalla Camera arbitrale presso l’Autorità Nazionale Anticorruzione"
      }
     ]
    }
@@ -308,70 +291,70 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Da quale atto decorrono i 60 giorni della progettazione",
-    "dettaglio": "Il CSA fa partire i 60 giorni dal verbale di consegna delle attività di progettazione, il disciplinare dal verbale di avvio dell'esecuzione delle prestazioni, il contratto dal verbale di avvio del servizio. Incide su tempi e penali (1,5 per mille).",
-    "domanda": "Da quale atto decorrono i 60 giorni per la progettazione esecutiva (verbale di avvio o verbale di consegna)?",
+    "titolo": "Monitoraggio ambientale € 33.618,26: ribassabile o no?",
+    "dettaglio": "Il disciplinare indica € 33.618,26 come voce 'di cui' compresa nei lavori (€ 6.723.652,02, già pari a € 6.404.450,21 + € 319.201,81). Il CSA lo elenca insieme a sicurezza e manodopera, ma la somma delle voci elencate supera il totale. Non è chiaro se sia dentro i € 6.404.450,21 ribassabili o dentro i costi della sicurezza non ribassabili. Cambia la base su cui si calcola il ribasso.",
+    "domanda": "I € 33.618,26 per il monitoraggio ambientale sono compresi nei € 6.404.450,21 ribassabili o nei € 319.201,81 non ribassabili? Sono soggetti a ribasso?",
     "citazioni": [
      {
-      "doc": "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
-      "dove": "CSA, Art. 18",
-      "testo": "decorrenti dalla data del verbale di consegna delle attività di progettazione;"
+      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
+      "dove": "Disciplinare, §4.2, Tabella 1",
+      "testo": "D di cui costi per il monitoraggio ambientale (di B) € 33.618,26"
      },
      {
-      "doc": "RMB1284-CONTRATTO.docx",
-      "dove": "Contratto, Durata dell'appalto",
-      "testo": "decorrenti dalla sottoscrizione del verbale di avvio del servizio"
+      "doc": "CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
+      "dove": "CSA, art. 2",
+      "testo": "della sicurezza non soggetti a ribasso, € 33.618,26 per costi per il monitoraggio"
      }
     ]
    },
    {
-    "titolo": "Chi incassa il corrispettivo della progettazione",
-    "dettaglio": "Il disciplinare prevede il pagamento diretto al progettista dopo l'approvazione; il contratto una rata unica al 100% all'appaltatore. Cambiano fatturazione e flussi finanziari.",
-    "domanda": "Il corrispettivo della progettazione va fatturato dal progettista o dall'appaltatore? Prevale il disciplinare o lo schema di contratto?",
+    "titolo": "Destinazione dell'escavato non riutilizzato: recupero o discarica",
+    "dettaglio": "Un passaggio del CSA impone la deviazione totale dalla discarica di materiale vegetale, minerale, roccioso e terroso. Un altro prevede il trasporto dell'escavato non riutilizzato alle discariche più vicine. I costi di smaltimento e recupero sono molto diversi.",
+    "domanda": "L'escavato non riutilizzato va a impianti di recupero (deviazione totale dalla discarica) o alle discariche più vicine al cantiere?",
     "citazioni": [
      {
-      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
-      "dove": "Disciplinare, §4.2.1",
-      "testo": "verrà corrisposto direttamente al progettista"
+      "doc": "CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
+      "dove": "CSA, criteri ambientali 2.6.1",
+      "testo": "deviazione totale dalla discarica di tutto il materiale vegetale, minerale, roccioso e terroso"
      },
      {
-      "doc": "RMB1284-CONTRATTO.docx",
-      "dove": "Contratto, Modalità di pagamento",
-      "testo": "mediante corresponsione di un’unica rata pari al 100% dell’importo contrattuale previsto per tali prestazioni"
+      "doc": "CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
+      "dove": "CSA, CAM 2.6.4 Rinterri e riempimenti",
+      "testo": "trasporto dell’escavato non riutilizzato alle discariche più vicine al cantiere."
      }
     ]
    },
    {
-    "titolo": "Sopralluogo: facoltativo o richiesto dal parere Open Fiber?",
-    "dettaglio": "Il disciplinare lo dice facoltativo; il parere del concessionario di rete nella determinazione della CdS pone come condizione un sopralluogo preliminare. Va chiarito a carico di chi.",
-    "domanda": "Il sopralluogo preliminare richiesto da Open Fiber è a carico dei concorrenti o dell'aggiudicatario? Resta facoltativo ai fini della partecipazione?",
+    "titolo": "Limite dimensione file: 30 MB o 14 MB?",
+    "dettaglio": "Il disciplinare ammette 30 MB per file e 100 MB per busta. Le regole del Sistema garantiscono la ricezione fino a 14 MB per file e suggeriscono di frazionare. Con relazione tecnica, oGI e allegati grafici i file possono essere pesanti, e il caricamento a ridosso della scadenza è rischioso.",
+    "domanda": "Qual è il limite per file valido: 30 MB o 14 MB?",
     "citazioni": [
      {
       "doc": "DISCIPLINARE_demolizioni Boston.pdf",
-      "dove": "Disciplinare, §18",
-      "testo": "Il sopralluogo è facoltativo ed assistito."
+      "dove": "Disciplinare, §20.1",
+      "testo": "dimensione massima di 30 MB per singolo file e fino a 100 MB per ciascuna busta."
      },
      {
-      "doc": "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/All. 5.3 Det Concl CdS.pdf",
-      "dove": "Determinazione conclusiva CdS",
-      "testo": "i) sopralluogo preliminare all’intervento in questione;"
+      "doc": "Regole-Sistema-eProcurement.pdf",
+      "dove": "Regole del Sistema, art. 12",
+      "testo": "Il sistema garantisce la tempestiva ricezione dei file di dimensione massima di 14 MB, limite oltre il quale si suggerisce il frazionamento dei documenti in più file."
      }
     ]
    },
    {
-    "titolo": "Classi ANGA per 10A e 10B non indicate",
-    "dettaglio": "Per 10A e 10B è scritto solo \"classe adeguata\"; il CSA dice che le classi derivano dalle quantità del PFTE, senza indicarle. Senza iscrizione serve il subappalto necessario dichiarato a pena di esclusione.",
-    "domanda": "Quali classi ANGA sono richieste per le categorie 10A e 10B?",
+    "titolo": "Decorrenza dei 462 giorni se non ci si presenta alla consegna",
+    "dettaglio": "Il CSA dice che i termini decorrono esclusivamente dal verbale di consegna, ma nello stesso articolo, se l'appaltatore non si presenta senza giustificato motivo, i termini decorrono dalla data della prima convocazione. Il tempo utile può quindi ridursi. Penale 1,5 per mille al giorno, tetto 10%.",
+    "domanda": "Si conferma che la decorrenza dalla prima convocazione vale solo in caso di assenza ingiustificata alla consegna e che in ogni altro caso conta solo il verbale di consegna?",
     "citazioni": [
      {
-      "doc": "DISCIPLINARE_demolizioni Boston.pdf",
-      "dove": "Disciplinare, §9.1",
-      "testo": "Categoria 10A – Classe adeguata"
+      "doc": "CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
+      "dove": "CSA, art. 17",
+      "testo": "I termini per l’esecuzione delle opere decorrono esclusivamente dalla data del verbale di consegna"
      },
      {
-      "doc": "ALLEGATI TECNICI.zip/ALLEGATI TECNICI/CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
-      "dove": "CSA, Art. 5",
-      "testo": "Le classi di iscrizione sopra indicate sono state determinate sulla base delle quantità stimate nel PFTE"
+      "doc": "CSA rev.12_12_2026 - CLEAN-signed_signed.pdf",
+      "dove": "CSA, art. 17",
+      "testo": "i termini per l’esecuzione decorrono comunque dalla data della prima"
      }
     ]
    }

@@ -12,6 +12,11 @@
    "testo": "Importo complessivo 6.847.056,97 € = 6.847.056,97 € (bando/disciplinare); coincide con il valore ANAC (6.847.057,00 €)."
   },
   {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo lavori: dettaglio non coerente con il totale: 6.723.652,02 € = 319.201,81 € + 6.404.450,21 €: basi diverse, non è una discordanza."
+  },
+  {
    "tipo": "scadenza",
    "esito": "ok",
    "testo": "Scadenza 01/02/2027 (lunedì) uguale a quella ANAC."
@@ -29,318 +34,265 @@
  "verifica": {
   "dati_chiave": {
    "importo_totale": {
-    "esito": "confermato",
-    "nota": "€ 6.847.056,97 = lavori € 6.723.652,02 + progettazione € 123.404,95; coincide con il Valore Lotto del portale."
+    "esito": "risolto_dal_codice",
+    "nota": "Il totale di € 6.847.056,97 (progettazione € 123.404,95 + lavori € 6.723.652,02) è confermato da disciplinare e CSA. Il CSA però indica € 33.618,26 di monitoraggio ambientale come voce 'di cui' nei lavori: il dettaglio non somma al totale (vedi contraddizioni).",
+    "valore_codice": "6.847.056,97 € = 6.847.056,97 €"
    },
    "lavori_a_ribasso": {
-    "esito": "dubbio",
-    "nota": "I € 6.404.450,21 sono confermati. Non si ritrovano però nei contesti i € 43.191,73 di servizi di ingegneria ribassabili al 35% né il 65% a prezzo fisso: questa parte va verificata o tolta."
+    "esito": "confermato",
+    "nota": "Il ribasso si applica a € 6.404.450,21, confermato nella tabella 1 e nel contenuto dell'offerta economica. La parte sui servizi di ingegneria (€ 43.191,73) non è verificabile dai contesti riportati: il passaggio è troncato."
    },
    "manodopera": {
     "esito": "confermato",
-    "nota": "€ 3.115.372,58 confermati nel disciplinare e nel CSA. Il campo vuoto dello schema di contratto non è documentato nei contesti di questo dato."
+    "nota": "Costi della manodopera stimati € 3.115.372,58, inclusi in B. Il meccanismo di giustificazione se l'offerta è inferiore è confermato. L'importo nello schema di contratto è lasciato in bianco (modulo)."
    },
    "oneri_sicurezza": {
-    "esito": "dubbio",
-    "nota": "€ 319.201,81 e l'obbligo di indicare oneri aziendali diversi da € 0 sono confermati. Non risulta nei contesti la parte sui servizi di ingegneria a € 0, che andrebbe verificata."
+    "esito": "confermato",
+    "nota": "Costi della sicurezza non ribassabili € 319.201,81 e obbligo di indicare gli oneri aziendali diversi da € 0 sono confermati. Il valore € 0,00 per i servizi di ingegneria non è nei contesti, ma non è contraddetto."
    },
    "corpo_misura": {
     "esito": "confermato",
-    "nota": "Contratto prevalentemente a corpo, con ipotesi limitate a misura, e nessuna clausola di rinegoziazione. Il contesto aggiunge però che, in caso di circostanze straordinarie e imprevedibili, la parte svantaggiata può avanzare richiesta di riequilibrio: la nota va precisata."
+    "nota": "Contratto prevalentemente a corpo (art. 5 All. I.7), con misura limitata; il computo metrico non ha valore negoziale (CSA)."
    },
    "durata": {
     "esito": "confermato",
-    "nota": "60 giorni per la progettazione e 462 per i lavori, con riduzione massima del 30% dei lavori. La decorrenza della progettazione è discordante tra i documenti."
+    "nota": "60 giorni per la progettazione e 462 per i lavori, riducibili fino al 30%, confermati. Il testo dello schema di contratto è in bianco (modulo da compilare)."
    },
    "soa_categorie_classifiche": {
-    "esito": "dubbio",
-    "nota": "OS23, classifica VI, prevalente al 100%, qualificazione obbligatoria: confermati. Non si ritrovano nei contesti le affermazioni su imprese di sola costruzione e su patente a crediti/SOA III."
+    "esito": "confermato",
+    "nota": "OS23 prevalente al 100% per € 6.723.652,02 (CSA) e richiesta SOA OS23 con classifica adeguata (disciplinare). Il dettaglio ANGA è confermato in parte (categorie 4, 5, 10A). Le classifiche non sono indicate numericamente nei contesti."
    },
    "criterio": {
-    "esito": "risolto_dal_codice",
-    "nota": "OEPV ex art. 108 c. 2 e 5 lett. e) confermata; tecnica 80 punti ed economico-temporale 20 punti (Tabella 12) confermati. Il riferimento normativo è discordante: la decisione di contrarre cita anche l'art. 108 c. 1.",
-    "valore_codice": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+    "esito": "confermato",
+    "nota": "OEPV con miglior rapporto qualità/prezzo, procedura aperta, aggiudicazione anche con un'unica offerta valida e congrua, inversione procedimentale ex art. 107 c.3. Il riferimento normativo è citato in modo diverso nella determina (vedi contraddizioni). I punteggi 80/20 non sono letti integralmente nei contesti, ma l'offerta economico-temporale a 20 punti è confermata."
    },
    "sopralluogo": {
     "esito": "confermato",
-    "nota": "Facoltativo e assistito, richieste al RUP entro 11/01/2027 ore 10:00. Il collegamento con il parere dell'operatore di rete (Open Fiber) resta da chiarire."
+    "nota": "Sopralluogo facoltativo e assistito, richieste scritte al RUP entro 11/01/2027 ore 10:00, delegato non utilizzabile da più concorrenti."
    },
    "scadenza_offerte": {
     "esito": "confermato",
-    "nota": "Il portale (01/02/2027 ore 11:00) prevale sul disciplinare (ore 12:00). Per prudenza conviene considerare le 11:00."
+    "nota": "Offerte entro le 12:00 del 01/02/2027, prima seduta pubblica alle 15:00 dello stesso giorno. Le date sono future rispetto a oggi (24/12/2026)."
    },
    "scadenza_quesiti": {
     "esito": "confermato",
-    "nota": "Il portale (18/01/2027 ore 11:00) prevale sul disciplinare (ore 12:00)."
+    "nota": "Quesiti entro il 18/01/2027 ore 12:00, risposte almeno sei giorni prima della scadenza delle offerte."
    },
    "garanzie_polizze": {
     "esito": "dubbio",
-    "nota": "Garanzia provvisoria € 134.473,04 (2% dei lavori) e definitiva sui soli lavori confermate. Non risultano nei contesti validità di 180 giorni, riduzioni e dettagli delle polizze CAR/RCT."
+    "nota": "La garanzia provvisoria di € 134.473,04 (2% dei lavori) e la definitiva sul solo importo lavori sono confermate. Il 2% di € 6.723.652,02 è € 134.473,04, coerente. Riduzioni, validità, RCT e CAR non sono verificabili dai contesti riportati."
    },
    "committente": {
     "esito": "confermato",
-    "nota": "Agenzia del Demanio, Direzione Roma Capitale, con la Struttura per la Progettazione che ha funzioni di stazione appaltante per delega. Il MASE è solo il destinatario dell'opera."
+    "nota": "Stazione Appaltante: Agenzia del Demanio, Direzione Roma Capitale. L'opera è destinata alla sede del MASE; la sede di Via Barberini è indicata solo nell'informativa privacy. RUP: Arch. Isabella Di Marsico, citata nella determina conclusiva della CdS."
    },
    "foro_controversie": {
-    "esito": "confermato",
-    "nota": "TAR Lazio per la gara; Foro di Roma per l'esecuzione, arbitrato escluso. Sono ambiti diversi."
+    "esito": "dubbio",
+    "nota": "Disciplinare (TAR Lazio per le controversie di gara) e contratto (Foro di Roma per l'esecuzione, arbitrato escluso) riguardano fasi diverse: non è una vera contraddizione. Resta da confermare il testo del CSA, non riportato."
    },
    "subappalto": {
-    "esito": "dubbio",
-    "nota": "Limite 49,99% al netto della discarica e divieto di subappalto a cascata sui lavori confermati. Non si ritrovano nei contesti la quota minima del 20% alle PMI e l'esecuzione diretta della progettazione."
+    "esito": "confermato",
+    "nota": "OS23 subappaltabile fino al 49,99% al netto del conferimento a discarica (integralmente subappaltabile), subappalto a cascata vietato. Gli altri elementi non sono verificabili dai contesti."
    }
   },
   "contraddizioni": [
    {
-    "titolo": "Orario termine ricezione offerte",
-    "esito": "falsa",
-    "motivo": "La differenza (12:00 nel disciplinare, 11:00 sul portale) è una rettifica del portale e non una contraddizione. Vale la versione del portale.",
-    "perche_conta": "Per sicurezza considerare scadenza alle 11:00 del 01/02/2027.",
-    "domanda_alla_stazione_appaltante": ""
+    "titolo": "Importo lavori: dettaglio non coerente con il totale",
+    "esito": "vera_rilevante",
+    "motivo": "Il CSA (art. 2) elenca lavori € 6.404.450,21 + sicurezza € 319.201,81 = € 6.723.652,02, e poi indica anche € 33.618,26 di monitoraggio ambientale. Il disciplinare lo presenta come 'di cui' (voce D di B), cioè già compreso. Il CSA dice quindi 'di cui' ma elenca il monitoraggio fra le componenti; la formulazione è ambigua e, se sommato, supererebbe il totale.",
+    "perche_conta": "Se il monitoraggio ambientale è soggetto a ribasso, non è soggetto o è fuori dalla base, cambia la base d'offerta e il prezzo.",
+    "domanda_alla_stazione_appaltante": "I € 33.618,26 per il monitoraggio ambientale sono già compresi nei € 6.404.450,21 ribassabili, nei costi della sicurezza o aggiuntivi? Sono soggetti a ribasso?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "6.723.652,02 € = 319.201,81 € + 6.404.450,21 €: basi diverse, non è una discordanza."
    },
    {
-    "titolo": "Orario termine richiesta chiarimenti",
-    "esito": "falsa",
-    "motivo": "Il portale (ore 11:00) prevale sul disciplinare (ore 12:00). Vale l'orario del portale.",
-    "perche_conta": "Quesiti da inviare entro le 11:00 del 18/01/2027.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Data di chiusura della gara",
-    "esito": "falsa",
-    "motivo": "La citazione 'Data fine: 31/01/2027' non è stata ritrovata nei documenti originali: il contesto non conferma la discordanza.",
-    "perche_conta": "Nessun effetto: vale il termine offerte del portale.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Punteggio offerta economica",
+    "titolo": "Somma per categoria diversa dal totale lavori",
     "esito": "vera_minore",
-    "motivo": "Il sommario indica 205 punti, ma il titolo del paragrafo, la Tabella 12 e le altre sezioni indicano 20 punti (80 + 20 = 100). È un refuso del sommario.",
-    "perche_conta": "Non cambia l'offerta, perché il peso effettivo è 20 punti.",
+    "motivo": "3.160.116,50 + 3.563.535,57 = 6.723.652,07, contro 6.723.652,02: differenza di 5 centesimi, nel calcolo del compenso professionale.",
+    "perche_conta": "Nessun impatto sull'offerta: arrotondamento nel calcolo del compenso.",
+    "domanda_alla_stazione_appaltante": "Si può confermare la ripartizione per categorie progettuali?"
+   },
+   {
+    "titolo": "Anticipazione per la progettazione",
+    "esito": "falsa",
+    "motivo": "Il contesto del CSA mostra che prevede anche l'anticipazione del 10% sulla progettazione (punto precedente) oltre al 20% sui lavori. Il disciplinare è coerente.",
+    "perche_conta": "Nessuna discordanza.",
     "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Piattaforma di gara",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare indica il portale Maggioli per la documentazione, mentre la determina indica che la gara si svolge interamente su www.acquistinretepa.it. Il disciplinare cita comunque anche Acquisti in rete come piattaforma dell'affidamento.",
+    "perche_conta": "Un errore nella piattaforma può impedire la presentazione dell'offerta entro il termine a pena di irricevibilità.",
+    "domanda_alla_stazione_appaltante": "Su quale piattaforma va caricata l'offerta e dove si scarica la documentazione?"
+   },
+   {
+    "titolo": "Dimensione massima dei file",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare ammette 30 MB per file e 100 MB per busta; le regole del Sistema garantiscono la ricezione fino a 14 MB per file, suggerendo il frazionamento.",
+    "perche_conta": "File oltre 14 MB rischiano di non essere ricevuti a ridosso della scadenza.",
+    "domanda_alla_stazione_appaltante": "Qual è il limite per file valido: 30 MB o 14 MB?"
+   },
+   {
+    "titolo": "Indirizzo della Stazione Appaltante",
+    "esito": "falsa",
+    "motivo": "Via Piacenza è la sede della Direzione Roma Capitale; Via Barberini è la sede indicata nell'informativa privacy per l'esercizio dei diritti. Sono dati diversi.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Firmatario per la Stazione Appaltante",
+    "esito": "vera_minore",
+    "motivo": "La determina è della Direzione Territoriale Roma Capitale; lo schema di contratto indica il Direttore Servizi al Patrimonio come firmatario. Atti diversi, ma il contratto mostra incoerenza di denominazioni.",
+    "perche_conta": "Non cambia l'offerta; solo la denominazione in contratto.",
+    "domanda_alla_stazione_appaltante": "Chi firma il contratto per la Stazione Appaltante?"
    },
    {
     "titolo": "Riferimento normativo del criterio OEPV",
     "esito": "vera_minore",
-    "motivo": "La decisione di contrarre cita sia l'art. 108 c. 1 sia l'art. 108 c. 2 lett. e) e il criterio è comunque l'OEPV.",
+    "motivo": "Art. 108 c.2 lett. e) e art. 108 c.1 sono richiami diversi dello stesso criterio OEPV; non cambia il criterio.",
     "perche_conta": "Nessun impatto sull'offerta.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Importo dei lavori comprensivo della sicurezza",
+    "titolo": "Giudice competente",
     "esito": "falsa",
-    "motivo": "La seconda citazione (somma delle categorie S.03 ed E.20) non è stata ritrovata, quindi lo scarto di 0,05 € non è documentato. Il totale 6.723.652,02 è coerente col disciplinare.",
-    "perche_conta": "Nessun effetto.",
+    "motivo": "Disciplinare: controversie sulla procedura di gara (TAR). Contratto: controversie sull'esecuzione (Foro di Roma). Ambiti diversi.",
+    "perche_conta": "Nessun conflitto.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Monitoraggio ambientale incluso o no nei lavori",
-    "esito": "vera_minore",
-    "motivo": "Il monitoraggio (€ 33.618,26) è indicato 'di cui' all'importo lavori, come la manodopera; il CSA lo elenca invece accanto agli altri importi, il che può far pensare a una somma. Dai contesti lavori + sicurezza = totale: la voce è già inclusa e non va sommata.",
-    "perche_conta": "Evita di aggiungere due volte il monitoraggio nel calcolo dell'offerta.",
-    "domanda_alla_stazione_appaltante": "Confermate che il monitoraggio ambientale di € 33.618,26 è compreso nell'importo lavori di € 6.723.652,02 (e non aggiuntivo) e se rientra tra le voci ribassabili?"
-   },
-   {
-    "titolo": "Quadro economico e copertura finanziaria",
-    "esito": "vera_minore",
-    "motivo": "Il finanziamento complessivo (€ 131.919.069,20) copre l'intero intervento, mentre il quadro economico di € 9.172.327,03 riguarda solo le demolizioni; i capitoli di spesa indicati sommano circa 131,9 milioni. Sono basi diverse.",
-    "perche_conta": "Non incide sull'offerta.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Decorrenza termine progettazione esecutiva",
+    "titolo": "Decorrenza del termine contrattuale",
     "esito": "vera_rilevante",
-    "motivo": "Disciplinare e contratto richiamano il verbale di avvio; il CSA il verbale di consegna delle attività di progettazione; il contratto parla anche di avvio dalla sottoscrizione o dall'avvio disposto dal RUP. Le formule non coincidono.",
-    "perche_conta": "Il termine di 60 giorni influisce su tempi e penali.",
-    "domanda_alla_stazione_appaltante": "Da quale atto decorrono i 60 giorni per la progettazione esecutiva (stipula, verbale di avvio, verbale di consegna)?"
-   },
-   {
-    "titolo": "Destinatario del pagamento della progettazione",
-    "esito": "vera_rilevante",
-    "motivo": "Il disciplinare prevede il pagamento diretto al progettista dopo l'approvazione del progetto; il contratto prevede un'unica rata al 100% all'appaltatore dopo la verifica e l'approvazione.",
-    "perche_conta": "Incide su flussi finanziari, fatturazione e rapporto con il progettista indicato o associato.",
-    "domanda_alla_stazione_appaltante": "Il corrispettivo della progettazione va fatturato dal progettista direttamente o dall'appaltatore? Prevale il disciplinare o lo schema di contratto?"
-   },
-   {
-    "titolo": "Identità della Stazione Appaltante",
-    "esito": "falsa",
-    "motivo": "Il MASE è solo il destinatario finale dell'opera; la stazione appaltante è il Demanio (Direzione Roma Capitale / Struttura per la Progettazione per delega). Non è un contrasto.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Qualifica del firmatario Ing. Massimo Babudri",
-    "esito": "vera_minore",
-    "motivo": "Qualifica diversa (Direzione Servizi al Patrimonio nel contratto, Direzione Territoriale Roma Capitale nella decisione di contrarre).",
-    "perche_conta": "Riguarda solo la firma del contratto, non l'offerta.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Nome del RUP",
-    "esito": "vera_minore",
-    "motivo": "'De Marsico' nel CSP è con ogni probabilità un refuso di 'Di Marsico'.",
-    "perche_conta": "Nessun effetto sull'offerta.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "CUP dell’intervento",
-    "esito": "falsa",
-    "motivo": "Il contesto del CSA riporta lo stesso CUP G84H22000360001 del contratto: la discordanza non è confermata.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Coordinate del Bene RMB1284",
-    "esito": "vera_minore",
-    "motivo": "Le coordinate del template (41°37' N, 13°19' E) non corrispondono a Roma EUR (41,829; 12,472), ma sono dati BIM.",
-    "perche_conta": "Nessun impatto sul prezzo; rilevante solo per la gestione informativa.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Paragrafo BIMMS per la consegna su upDATe",
-    "esito": "falsa",
-    "motivo": "Sono servizi diversi (progettazione/CSP e lavori), con paragrafi BIMMS differenti: non è lo stesso dato.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Livello di coordinamento BIM",
-    "esito": "falsa",
-    "motivo": "Documenti per servizi diversi (CSP e progettazione) con verifiche diverse: non è lo stesso dato.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
+    "motivo": "Il termine decorre dal verbale di consegna; se l'appaltatore non si presenta senza giustificato motivo, decorre dalla prima convocazione. Non è una contraddizione ma una regola di ritardo: tuttavia il testo permette di fissare una nuova data tenendo ferma la prima decorrenza.",
+    "perche_conta": "Il tempo utile di 462 giorni può ridursi in caso di mancata presentazione alla consegna.",
+    "domanda_alla_stazione_appaltante": "Conferma che la decorrenza dalla prima convocazione vale solo in caso di assenza ingiustificata?"
    },
    {
     "titolo": "Durata del servizio BIM",
-    "esito": "falsa",
-    "motivo": "Nessun valore numerico discordante: entrambi rinviano al cronoprogramma contrattuale.",
-    "perche_conta": "Nessun effetto.",
+    "esito": "vera_minore",
+    "motivo": "Due specifiche BIM rinviano a documenti diversi (art. 18 del CSA o Capitolato Tecnico Prestazionale) per il cronoprogramma; la consegna è prevista entro 30 giorni dall'ultimazione.",
+    "perche_conta": "Dettaglio documentale; non cambia prezzo.",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Ambito della demolizione",
+    "titolo": "Requisiti motori delle macchine operatrici",
+    "esito": "vera_minore",
+    "motivo": "Fase III A da gennaio 2022 (relazione CAM) contro gennaio 2024 (criterio). Entrambe superate dalle fasi IV (2024) e V (2026) richieste: oggi vale la fase V.",
+    "perche_conta": "Il requisito effettivo è già la fase V, quindi non cambia il costo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Peso della demolizione selettiva",
+    "esito": "vera_minore",
+    "motivo": "45.054,15 t contro 45.054,17 t: refuso di 0,02 t.",
+    "perche_conta": "Nessun impatto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Percentuale di recupero/riciclo",
+    "esito": "vera_minore",
+    "motivo": "86,92% complessivo contro 86,94% per frazione: arrotondamenti.",
+    "perche_conta": "Il CAM richiede il rispetto delle percentuali indicate; differenza trascurabile.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Destinazione dell’escavato non riutilizzato",
     "esito": "vera_rilevante",
-    "motivo": "Il CSA parla di 'demolizione totale' ma esclude la rimozione delle fondazioni profonde (pali), che restano in sito; i plinti si demoliscono fino all'intradosso. Il perimetro è chiaro nel CSA, ma la dicitura 'totale' è fuorviante.",
-    "perche_conta": "Il perimetro delle lavorazioni incide sul prezzo.",
-    "domanda_alla_stazione_appaltante": "Confermate che restano esclusi dall'appalto i pali e che la demolizione si ferma all'intradosso dei plinti?"
+    "motivo": "Un passaggio impone la deviazione totale dalla discarica di materiale vegetale, minerale, roccioso e terroso (recupero); un altro prevede il trasporto dell'escavato non riutilizzato alle discariche più vicine.",
+    "perche_conta": "Cambia costi di smaltimento/recupero e le lavorazioni del cantiere.",
+    "domanda_alla_stazione_appaltante": "L'escavato non riutilizzato va a impianti di recupero (deviazione totale dalla discarica) o alle discariche più vicine?"
    },
    {
-    "titolo": "Peso presunto della demolizione selettiva",
-    "esito": "vera_minore",
-    "motivo": "Il template indica 45054,15 t in un punto e 45054,17 t nella somma (totale 45292,30). 233,14 + 45054,17 = 45287,31, quindi anche il totale non quadra.",
-    "perche_conta": "Differenza trascurabile: sono stime di peso.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Date delle fasi minime dei motori",
-    "esito": "vera_minore",
-    "motivo": "Il CSA riporta date incoerenti sulle fasi dei motori (fase IV da gennaio 2024 o da gennaio 2026). Alla data odierna (23/12/2026) la fase IV da gennaio 2026 è già in vigore; la fase V è prevista dal gennaio 2028.",
-    "perche_conta": "Può incidere sui mezzi da impiegare in cantiere.",
-    "domanda_alla_stazione_appaltante": "Qual è la fase minima richiesta per i motori delle macchine e da quale data?"
-   },
-   {
-    "titolo": "Data del D.M. requisiti minimi",
+    "titolo": "Stazione Appaltante: Agenzia del Demanio o MASE",
     "esito": "falsa",
-    "motivo": "La citazione con '28/110/2025' non è stata ritrovata; si può parlare di refuso, ma non è documentato.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Stato della verifica progetto",
-    "esito": "falsa",
-    "motivo": "Il disciplinare cita il rapporto conclusivo del 28/10/2026, mentre la determinazione CdS riferisce rapporti intermedi del 09/06/2026 e 30/07/2026, anteriori. Sono atti successivi e non contrastano.",
-    "perche_conta": "Nessun effetto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Validità dell’offerta",
-    "esito": "falsa",
-    "motivo": "Le Regole del Sistema indicano la validità fino alla data della RDO come norma generale; il disciplinare specifico fissa 180 giorni. Il disciplinare prevale.",
-    "perche_conta": "Nessun effetto: valgono 180 giorni.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Polizza professionale alternativa alla capacità economica",
-    "esito": "vera_minore",
-    "motivo": "Il 10% di € 6.723.652,02 è € 672.365,20, mentre il disciplinare indica € 675.727,03. Il valore si riferisce probabilmente alle opere di progetto con base diversa. La seconda citazione (garanzia provvisoria) non riguarda il tema.",
-    "perche_conta": "Cifra più alta di circa 3.400 €: vale il minimo del disciplinare (€ 675.727,03).",
-    "domanda_alla_stazione_appaltante": "Confermate il massimale minimo di € 675.727,03 e la base di calcolo?"
-   },
-   {
-    "titolo": "Foro competente",
-    "esito": "falsa",
-    "motivo": "TAR Lazio per le controversie di gara, Foro di Roma per quelle di esecuzione: ambiti diversi e non in conflitto.",
-    "perche_conta": "Nessun effetto.",
+    "motivo": "Il MASE è solo il destinatario finale della nuova sede, non il committente.",
+    "perche_conta": "Nessun impatto.",
     "domanda_alla_stazione_appaltante": ""
    }
   ],
   "da_chiarire": [
    {
-    "titolo": "Classi ANGA non leggibili",
+    "titolo": "CIG diverso nella determina conclusiva CdS",
+    "esito": "scartare",
+    "motivo": "Il CIG B4C1AD81FA riguarda il PFTE, non questa gara."
+   },
+   {
+    "titolo": "Quadro economico € 9.172.327,03 contro finanziamento complessivo",
+    "esito": "scartare",
+    "motivo": "Sono grandezze diverse (quadro economico dell'intervento e finanziamento complessivo)."
+   },
+   {
+    "titolo": "Punteggi economico-temporali (13 + 5 + 2 = 20)",
+    "esito": "scartare",
+    "motivo": "Coerenti con il totale di 20 punti; la citazione non è stata ritrovata ma il dato è confermato altrove."
+   },
+   {
+    "titolo": "Data della relazione del RUP (20/10/2026)",
+    "esito": "scartare",
+    "motivo": "Data passata coerente; nessun problema."
+   },
+   {
+    "titolo": "Iscrizione ANGA categorie e classi",
     "esito": "tenere",
-    "motivo": "Le classi per le categorie 10A e 10B sono 'adeguata' e quindi indeterminate; incidono sui requisiti o sul subappalto."
+    "motivo": "Il contesto mostra classi per le cat. 4 e 5 ma 'classe adeguata' per la 10A: verificare le classi effettive richieste."
    },
    {
-    "titolo": "Revisione prezzi: refuso sulla percentuale",
+    "titolo": "Campi in bianco nello schema di contratto (SOA, manodopera, tempi, garanzia)",
     "esito": "scartare",
-    "motivo": "Il CSA conferma il 90% e il disciplinare ha solo un refuso grammaticale."
+    "motivo": "Modulo da compilare alla stipula."
    },
    {
-    "titolo": "Ribasso: unico sui lavori o sui prezzi unitari",
-    "esito": "scartare",
-    "motivo": "Il ribasso unico dell'offerta si applica poi ai prezzi unitari contrattuali: i due testi sono coerenti."
-   },
-   {
-    "titolo": "Campi vuoti nello schema di contratto",
-    "esito": "scartare",
-    "motivo": "Sono campi da compilare alla stipula, normali in uno schema."
-   },
-   {
-    "titolo": "Costi manodopera nello schema di contratto",
-    "esito": "scartare",
-    "motivo": "Campo da compilare alla stipula; la stima è già nel disciplinare e nel CSA."
-   },
-   {
-    "titolo": "Anticipazione progettazione e lavori",
-    "esito": "scartare",
-    "motivo": "Il CSA indica 10% per la progettazione e 20% per i lavori, e il contratto rinvia all'art. 25 del CSA: coerenti."
-   },
-   {
-    "titolo": "Sopralluogo facoltativo o obbligatorio",
+    "titolo": "Clausole sociali non specificate nel contratto",
     "esito": "tenere",
-    "motivo": "Il parere dell'operatore di rete richiede un sopralluogo preliminare all'intervento; va chiarito se tocca agli offerenti."
+    "motivo": "Il contratto riporta un placeholder per gli obblighi di pari opportunità: chiedere quali siano gli obblighi."
    },
    {
-    "titolo": "CIG nel documento della Conferenza di servizi",
+    "titolo": "Sospensione dei lavori senza direzione tecnica",
     "esito": "scartare",
-    "motivo": "Il CIG B4C1AD81FA si riferisce al PFTE/verifica e non alla gara in esame; la seconda citazione non c'entra."
+    "motivo": "Clausola ordinaria."
    },
    {
-    "titolo": "Fatturato globale uguale al compenso di progettazione",
+    "titolo": "Anticipazione riferita all'art. 25 del Capitolato",
     "esito": "scartare",
-    "motivo": "Il requisito è coerente: una volta l'importo del servizio (coefficiente 1) come da Tabella 5."
+    "motivo": "Il contratto rinvia al capitolato, che riporta le percentuali (10% e 20%)."
    },
    {
-    "titolo": "Struttura di punteggio tecnico",
-    "esito": "scartare",
-    "motivo": "Il totale 80 coincide: 64 punti di criteri tecnici e 16 premianti/welfare nelle diverse tabelle."
+    "titolo": "Occupazione temporanea di terreni privati",
+    "esito": "tenere",
+    "motivo": "Occupazione ancora da formalizzare: può incidere su accessi e tempi di cantiere."
    },
    {
-    "titolo": "Tabella 11: refuso sul fattore tempo",
+    "titolo": "Tabella requisiti servizi tecnici (xlsx non letto)",
     "esito": "scartare",
-    "motivo": "Il refuso Pg/Ph non si ritrova per il fattore tempo e l'effetto sull'offerta è nullo."
+    "motivo": "Citazione non ritrovata."
    },
    {
-    "titolo": "Consegna documentazione BIM",
+    "titolo": "Frequenza aggiornamento PIM e tolleranze (placeholder)",
     "esito": "scartare",
-    "motivo": "Il contesto prevede la consegna entro 30 giorni dall'ultimazione delle opere; 'data drop' è solo una dicitura del modello."
+    "motivo": "Template BIM non compilato."
+   },
+   {
+    "titolo": "Importo del servizio PFTE aggiudicato (€ 5.608.198,57)",
+    "esito": "scartare",
+    "motivo": "Riguarda un altro affidamento (progettazione generale)."
+   },
+   {
+    "titolo": "Verifica del progetto ex art. 42 in corso",
+    "esito": "tenere",
+    "motivo": "La determina conclusiva indica che la verifica era in corso e l'approvazione sarebbe seguita con atto separato: chiedere se il progetto è stato approvato prima della gara."
+   },
+   {
+    "titolo": "DURC in originale o dati per acquisizione d'ufficio",
+    "esito": "scartare",
+    "motivo": "Adempimento ordinario."
    }
   ],
   "segnalazioni": [
-   "La pagina del portale riporta la data di pubblicazione del bando al 18/12/2026, mentre il disciplinare richiama una decisione di contrarre del 13/12/2026 e documenti datati 16-17/12/2026: da verificare, ma non è un errore evidente.",
-   "Il portale riporta anche 'Tipologia: SDA/MePA' tra i bandi simili: non è collegato a questa gara.",
-   "Nelle affermazioni sui servizi di ingegneria (€ 43.191,73 ribassabili al 35%) e su altri dettagli non confermati dai contesti vanno verificati gli importi prima della pubblicazione della scheda.",
-   "Il disciplinare cita un 'Open Filler' o 'Open Fiber': il parere è di Open Fiber (concessionario Infratel)."
+   "Il disciplinare cita una decisione di contrarre del 13/12/2026 e il CSA è rev. 12/12/2026, mentre la determina conclusiva CdS è di ottobre 2026: date coerenti ma da controllare, poiché la verifica del progetto risultava 'in corso' nei rapporti intermedi del 30/07/2026.",
+   "Il contratto contiene placeholder non compilati (garanzia definitiva, tempi, clausole sociali): da verificare nella versione finale.",
+   "Una citazione sul peso (disciplinare, tabella punteggi 'Pg= 5') non è stata ritrovata negli originali; il punteggio del tempo è comunque confermato come 5 nella tabella dell'offerta economico-temporale.",
+   "La determina menziona un finanziamento complessivo di € 131.919.069,20, ma i capitoli indicati sommano 44.353.905 + 46.865.164,2 + 40.700.000 = € 131.919.069,20: coerente."
   ]
  }
 }

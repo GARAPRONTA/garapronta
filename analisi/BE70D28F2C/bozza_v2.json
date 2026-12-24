@@ -1,42 +1,42 @@
 ```json
 {
   "importo_totale": {
-    "valore": "€ 926.113,14 IVA esclusa (importo a base di gara: € 897.635,35 soggetti a ribasso + € 28.477,79 sicurezza non soggetti a ribasso). Confermato dalla pagina del portale del 23/12/2026. Quadro economico totale € 1.124.000,00. Discordanze: vedi contraddizioni.",
+    "valore": "926.113,14 € IVA esclusa a base di gara, di cui 28.477,79 € oneri sicurezza non soggetti a ribasso (il bando riporta 28.447,79 €; il CSA riporta 900.587,19 €: vedi contraddizioni). Nessuna rettifica sul portale.",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "dell’importo complessivo pari ad € 926.113,14, di cui € 28.477,79 per oneri della sicurezza non soggetti a ribasso, ed € 124.547,51 per costi della manodopera."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Valore complessivo € 926.113,14"}
+      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Importo a base di gara complessivo pari ad € 926.113,14, di cui € 28.447,79 per oneri della sicurezza"}
     ]
   },
   "lavori_a_ribasso": {
-    "valore": "€ 897.635,35 soggetti a ribasso. Il ribasso offerto si applica all'importo ribassabile comprensivo della manodopera, al netto degli oneri sicurezza (disciplinare). Ribassabilità della manodopera non univoca: vedi contraddizioni. Il CSA indica € 872.860,52.",
+    "valore": "897.635,35 € soggetti a ribasso (disciplinare). Il ribasso si applica all'importo comprensivo della manodopera, con esclusione della sicurezza; il disciplinare dice poi che la manodopera non è ribassabile (contraddizione).",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "da applicare all’importo soggetto a ribasso pari a € 897.635,35"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "la percentuale di ribasso offerta dall’operatore economico sarà applicata all’intero importo ribassabile a base d’asta comprensivo dei costi della manodopera, ma al netto degli oneri per la sicurezza."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "da applicare all’importo soggetto a ribasso pari a € 897.635,35 oltre ad € 28.477,79 non soggetto a ribasso per oneri della sicurezza"},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "la percentuale di ribasso offerta dall’operatore economico sarà applicata all’intero importo ribassabile a base d’asta comprensivo dei costi della manodopera"}
     ]
   },
   "manodopera": {
-    "valore": "€ 124.547,51 (incidenza 13,4484% sul totale lavorazioni). Disciplinare (par. 3): costi non ribassabili ai sensi art. 41 c.14, salvo giustificazioni. Disciplinare (premessa) e bando: formulazione diversa, vedi contraddizioni.",
+    "valore": "124.547,51 €, scorporati dall'importo ribassabile; non ribassabili ai sensi dell'art. 41 c. 14 del Codice e della delibera ANAC 528/2023 (secondo il disciplinare).",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "€ 124.547,51 per costi della manodopera."},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Ai sensi dell’articolo 41, comma 14 del Codice i costi della manodopera indicati al paragrafo 3 del presente disciplinare non sono ribassabili."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "I costi della manodopera sono scorporati tuttavia, come previsto dalla deliberazione dell’Autorità Nazionale Anticorruzione (ANAC) n. 528 del 15/11/2023"},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "di cui € 124.547,51 per manodopera."}
     ]
   },
   "oneri_sicurezza": {
-    "valore": "€ 28.477,79 non soggetti a ribasso (sicurezza di fase; sicurezza generale e speciale 0,00). Bando riporta € 28.447,79 e CSA € 27.726,67: vedi contraddizioni.",
+    "valore": "28.477,79 € non soggetti a ribasso, al netto IVA (disciplinare, portale, computo). Il bando riporta 28.447,79 € (contraddizione). Nel CSA gli oneri sono 27.726,67 €.",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "€ 28.477,79 per oneri della sicurezza non soggetti a ribasso"},
-      {"doc": "determina.a.contrarre.pdf", "testo": "A2) di cui oneri per la sicurezza non soggetti a ribasso 28.477,79 €"}
+      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "di cui € 28.447,79 per oneri della sicurezza non soggetti a ribasso"}
     ]
   },
   "corpo_misura": {
-    "valore": "Disciplinare e bando: contratto a CORPO. CSA: appalto dato A MISURA (computo: lavorazioni a misura € 897.635,35, a corpo € 0,00). Contraddizione da chiarire prima dell'offerta.",
+    "valore": "Il disciplinare dice a CORPO; il computo metrico riporta voci a misura (lavorazioni a corpo 0,00 €) e il CSA è 'dato a misura': contraddizione da verificare sugli originali.",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il contratto sarà stipulato a CORPO come indicato nei documenti di gara."},
-      {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "Il presente appalto è dato a: MISURA"}
+      {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "Il presente appalto è dato a:"}
     ]
   },
   "durata": {
-    "valore": "Disciplinare: 470 giorni naturali e consecutivi dal verbale di consegna, riduzione massima offerta 30% (141 gg, tempo minimo 329 gg); il termine offerto diventa vincolante. CSA: ultimazione entro 80 giorni dal verbale di consegna, inizio entro 10 gg. Contraddizione grave, vedi contraddizioni.",
+    "valore": "470 giorni naturali consecutivi (disciplinare), con riduzione massima del 30% (141 giorni, tempo minimo 329 giorni). Il CSA fissa invece 80 giorni dal verbale di consegna: contraddizione. Consegna entro 45 giorni dalla registrazione del contratto (CSA).",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "viene individuato in 470 giorni, come dettagliato nel cronoprogramma."},
       {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "L'Appaltatore dovrà dare ultimate tutte le opere appaltate entro il termine di 80 (ottanta) giorni naturali e consecutivi dalla data del verbale di consegna dei lavori."}
@@ -47,597 +47,152 @@
     "citazioni": []
   },
   "soa_categorie_classifiche": {
-    "valore": "Categoria prevalente OG1, classifica III, qualificazione obbligatoria, subappaltabile nei limiti di legge (CPV 45210000-2, importo € 926.133,14, 100%). Attestazione SOA obbligatoria; in carenza RTI o avvalimento. Scorporabili non indicate.",
+    "valore": "OG1 prevalente, classifica III, 100%, non scorporabile (disciplinare e bando). Attestazione SOA obbligatoria in corso di validità. Il CSA non compila la categoria di qualificazione.",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "45210000-2 OG1 III SI € 926.133,14 100 Prevalente"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "In caso di carenza dei requisiti, per la partecipazione alla procedura di gara l’operatore economico dovrà costituire apposito R.T.I. ovvero attivare l’istituto dell’avvalimento."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "attestazione, rilasciata da società organismo di attestazione (SOA) regolarmente autorizzata, in corso di validità"}
     ]
   },
   "subappalto": {
-    "valore": "Disciplinare: fino al 50% di OG1 e 100% delle scorporabili; prestazioni da indicare in offerta, altrimenti vietato; divieto di ulteriore subappalto. CSA: massimo 30%, sempre con autorizzazione, ribasso max 20%, oneri sicurezza senza ribasso. Mod. 1: quota PMI non inferiore al 20%. Contraddizione sul limite.",
+    "valore": "Disciplinare: max 50% OG1 e 100% scorporabili, indicazione obbligatoria in offerta, divieto di ulteriore subappalto. CSA: max 30% della categoria, ribasso max 20%, oneri sicurezza senza ribasso, contratto depositato 20 giorni prima (contraddizione sul limite).",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Ai sensi dell’art 119 comma 1 è consentito il subappalto nel limite massimo del 50% della categoria prevalente (OG1) e del 100% di quelle scorporabili."},
       {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "è stabilita nella misura massima del 30% (trenta per cento) dell'importo della categoria, calcolato con riferimento al prezzo del contratto di appalto."}
     ]
   },
   "criterio": {
-    "valore": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 c.1 D.Lgs. 36/2023), procedura aperta telematica, con inversione procedimentale (art. 107 c.3). Lo schema di contratto cita 'solo prezzo': contraddizione.",
+    "valore": "Disciplinare e bando: offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 c.1), procedura aperta telematica, con inversione procedimentale (art. 107 c.3). Lo schema di contratto parla invece di procedura negoziata sul solo prezzo (contraddizione).",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo."},
-      {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "procedura negoziata previa consultazione di almeno dieci operatori economici seguendo il criterio di aggiudicazione dell’offerta economicamente più vantaggiosa sulla base del solo prezzo"}
+      {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "con procedura negoziata previa consultazione di almeno dieci operatori economici seguendo il criterio di aggiudicazione dell’offerta economicamente più vantaggiosa sulla base del solo prezzo con corrispettivo da stipulare a corpo"}
     ]
   },
   "punteggi_formula_prezzo": {
-    "valore": "Tecnica 80 punti, temporale 5, economica 15 (totale 100). Economica: formula bilineare con X = 0,90 e A soglia = media aritmetica dei ribassi. Tempo: Pt = Rti/Rtmax x 5. Sbarramento tecnico 40 su 80. Riparametrazione: il disciplinare cita 90 punti per il giudizio di qualità: contraddizione.",
+    "valore": "Tecnica 80, temporale 5, economica 15, totale 100. Economica con formula bilineare X=0,90; temporale Pt=Rti/Rtmax x Ptmax; soglia di sbarramento tecnico 40/80. Il punteggio qualità è 90 o 80 nel testo (contraddizione).",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Offerta tecnica 80 Offerta temporale 5 Offerta economica 15 TOTALE 100"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "A soglia = media aritmetica dei valori del ribasso offerto dai concorrenti X = 0,90"}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "è prevista una soglia minima di sbarramento pari a 40 punti su 80 punti massimi ottenibili nella valutazione dell’offerta."}
     ]
   },
   "esclusione_anomale": {
-    "valore": "Anomalia: punti prezzo e punti tecnici non riparametrati pari o superiori a 4/5 del massimo; verifica con spiegazioni entro massimo 15 giorni. Cause art. 94 di esclusione automatica; art. 95 con contraddittorio. Esclusi: prezzo indicato al posto del ribasso, offerte in aumento, mancato superamento soglia tecnica 40 punti.",
+    "valore": "Anomalia: sia prezzo sia punteggi tecnici non riparametrati sopra soglia (con almeno 5 offerte); spiegazioni entro 15 giorni. Esclusione se si indica il prezzo invece del ribasso. Offerte in aumento non ammesse. Possibile aggiudicazione con offerta unica valida e congrua.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "In caso di indicazione del prezzo offerto invece del ribasso percentuale, il concorrente sarà escluso."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "In caso di indicazione del prezzo offerto invece del ribasso percentuale, il concorrente sarà escluso."},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Non sono ammesse offerte in aumento."}
     ]
   },
   "sopralluogo": {
-    "valore": "Non obbligatorio. Dichiarazione sostitutiva in offerta (sopralluogo effettuato o conoscenza dei luoghi). Mod. 6: data del sopralluogo oppure dichiarazione alternativa, con impegno a non contestare lo stato dei luoghi. Mancata contestazione su vincoli accertabili.",
+    "valore": "Non obbligatorio ai fini della partecipazione: in alternativa dichiarazione di conoscenza dello stato dei luoghi con assunzione di responsabilità. Il modello Mod. 1 riferisce il certificato solo 'se previsto il sopralluogo obbligatorio' (da chiarire).",
     "citazioni": [
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il sopralluogo non è obbligatorio ai fini della partecipazione alla gara."},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "di avere effettuato il sopralluogo in loco secondo le modalità indicate nel Disciplinare di Gara o di conoscere lo stato dei luoghi oggetto di intervento;"}
+      {"doc": "modelli.zip/modelli/Mod. 1 - Domanda di partecipazione.docx", "testo": "(Solo se previsto il sopralluogo obbligatorio)"}
     ]
   },
   "scadenza_offerte": {
-    "valore": "28/01/2027 ore 12:00 (confermato dal portale). Prima seduta pubblica: 01/02/2027 ore 10:00. Offerta vincolante per 180 giorni dalla scadenza.",
+    "valore": "28/01/2027 ore 12:00 (confermato dal portale). Prima seduta pubblica 01/02/2027 ore 10:00. Offerta vincolante 180 giorni dalla scadenza.",
     "citazioni": [
-      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Termine ultimo per la presentazione delle offerte: ore 12:00 del giorno 28 Gennaio 2027."},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "entro e non oltre le ore 12:00 del giorno 28/01/2027."},
       {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Scadenza presentazione 28/01/2027 12:00"}
     ]
   },
   "scadenza_quesiti": {
-    "valore": "13/01/2027 ore 12:00, esclusivamente tramite piattaforma (confermato dal portale). Risposte almeno 5 giorni prima della scadenza offerte.",
+    "valore": "13/01/2027 ore 12:00, esclusivamente tramite piattaforma (coerente tra disciplinare, bando e portale).",
     "citazioni": [
-      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Le richieste di chiarimento dovranno pervenire esclusivamente tramite piattaforma entro le ore 12:00 del giorno 13 Gennaio 2027."},
-      {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Richiesta chiarimenti 13/01/2027 12:00"}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "entro il 13/01/2027 ore 12:00 in via telematica"},
+      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Le richieste di chiarimento dovranno pervenire esclusivamente tramite piattaforma entro le ore 12:00 del giorno 13 Gennaio 2027."}
     ]
   },
   "garanzie_polizze": {
-    "valore": "Provvisoria 1% dell'importo a base di gara, validità 180 giorni dalla presentazione, nessuna riduzione (disciplinare); Mod. 1 e CSA prevedono riduzioni: contrasto. Definitiva: 5% (disciplinare) oppure 10% (CSA), con svincolo al 75% e residuo 25%. Polizze: opere (somma almeno pari al contratto) e RC terzi (massimale 1.000.000 €), decennale postuma nel CSA. Durata rinnovo garanzia provvisoria in bianco.",
+    "valore": "Provvisoria 1% dell'importo a base di gara, validità 180 giorni, a pena di esclusione. Il disciplinare esclude riduzioni, ma il Mod. 1 prevede riduzioni del 30% (ISO 9000) e del 50% (PMI): contraddizione. Definitiva 5% (disciplinare) o 10% (CSA). Polizza CAR art. 117 c.10.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "pari al 1% dell’importo a base di gara complessivo"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "la garanzia definitiva pari al 5% dell’importo contrattuale ai sensi dell’articolo 53, comma 4, del Codice"}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Non sono previste riduzioni della cauzione, ai sensi dell’art. 53 comma 4-bis del D.Lgs 36/2023."},
+      {"doc": "modelli.zip/modelli/Mod. 1 - Domanda di partecipazione.docx", "testo": "30% per il possesso della certificazione del sistema di qualità conforme alle norme europee della serie UNI CEI ISO 9000"}
     ]
   },
   "pagamenti_anticipazione_sal": {
-    "valore": "Disciplinare: anticipazione 20% entro 15 giorni dall'inizio lavori, con garanzia fideiussoria. CSA: non è dovuta alcuna anticipazione (contraddizione). Acconti al raggiungimento di € 20.000,00 di credito netto (cifre e lettere discordanti). Fatturazione elettronica obbligatoria. Nessun premio di accelerazione (disciplinare).",
+    "valore": "Disciplinare: anticipazione 20% entro 15 giorni dall'inizio lavori, con garanzia; recupero integrale all'ultimazione. CSA: nessuna anticipazione; pagamenti in acconto ogni 20.000 €. Fatturazione elettronica obbligatoria; CIG e CUP in fattura.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "è prevista la corresponsione a favore dell’appaltatore di un’anticipazione del prezzo pari al 20% dell’importo contrattuale da corrispondere all'appaltatore entro quindici giorni dall'effettivo inizio dei lavori"},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "un’anticipazione del prezzo pari al 20% dell’importo contrattuale da corrispondere all'appaltatore entro quindici giorni dall'effettivo inizio dei lavori"},
       {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "non è dovuta alcuna anticipazione."}
     ]
   },
   "penali": {
-    "valore": "Disciplinare: rinvio al CSA. CSA: penale giornaliera pari all'1 per mille dell'importo netto contrattuale; tetto complessivo 10%; risoluzione se ritardo superiore a 30 giorni; ritenuta sulla rata di saldo.",
+    "valore": "Disciplinare: penali sull'ammontare netto per ogni giorno di ritardo; nessun premio di accelerazione. CSA: penale 1 per mille giornaliera, tetto 10%, risoluzione oltre 30 giorni di ritardo, premio di accelerazione 'se previsto' (contraddizione).",
     "citazioni": [
-      {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "sarà applicata una penale giornaliera dell' 1 per mille (diconsi: uno ogni mille) dell'importo netto contrattuale corrispondente."},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "saranno applicate le penali sull’ammontare netto contrattuale per ogni giorno di ritardo nell’ultimazione dei lavori, come previsto nel Capitolato Speciale d’Appalto."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Non è previsto alcun premio di accelerazione."},
+      {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "all’esecutore potrà essere riconosciuto un premio per ogni giorno di anticipo sul termine finale se precedentemente stabilito."}
     ]
   },
   "anac_bollo": {
-    "valore": "Contributo ANAC € 90,00 da pagare a pena di esclusione (bando: per lotto; appalto unico lotto). Bollo: € 16,00 via F24, @e.bollo o marca con contrassegno; ricevuta del bollo in Busta A. Disciplinare: bollo per l'importo complessivo dell'appalto (contraddizione). Determina: spese varie 500 € incluso contributo ANAC.",
+    "valore": "Contributo ANAC 90,00 € a pena di esclusione (ricevuta in busta A; il Mod. 1 chiede pagamento prima della domanda). Bollo 16,00 € via F24, con allegato ricevuta. Il disciplinare dice bollo sull'importo complessivo dell'appalto (contraddizione). Nella determina le spese varie B5 (500 €) includono il contributo ANAC.",
     "citazioni": [
-      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Il contributo ANAC dovuto per ciascun lotto è pari ad € 90,00."},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "il pagamento del contributo previsto dalla legge in favore dell’Autorità Nazionale Anticorruzione (ANAC), con riferimento all’importo a base di gara ovvero per € 90,00."},
       {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di Euro 16,00 viene effettuato tramite F24"}
     ]
   },
   "condizioni_partecipazione": {
-    "valore": "Patente a crediti obbligatoria, esentati le imprese con SOA pari o superiore alla III. Esclusi gli operatori con oltre 50 dipendenti privi di rapporto periodico sulla situazione del personale. Iscrizione CCIAA o Albo artigiani. Avvalimento non ammesso per requisiti di ordine generale e iscrizione CCIAA. DGUE elettronico, CAM (DM 23/06/2022), dichiarazione IA, dichiarazione di equivalenza CCNL, dichiarazione titolare effettivo, self-cleaning, avvalimento con contratto e DGUE ausiliaria.",
+    "valore": "Esclusione automatica per art. 94 D.Lgs. 36/2023; iscrizione Registro Imprese o Albo artigiani; patente a crediti (esentati SOA ≥ III); requisiti per concorrente singolo su categoria prevalente; DGUE su piattaforma; avvalimento non ammesso per ordine generale e iscrizione CCIAA; elenco prezzi Regione Lazio 2023 ribassato 16%; dichiarazione di remuneratività.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Le imprese in possesso di una certificazione SOA di classifica pari o superiore alla III sono esentate dall'obbligo di ottenere la patente a crediti"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta dipendenti"}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica."},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Le imprese in possesso di una certificazione SOA di classifica pari o superiore alla III sono esentate dall'obbligo di ottenere la patente a crediti"}
     ]
   },
   "come_candidarsi_e_imprese_invitate": {
-    "valore": "Offerta solo telematica sulla piattaforma Tuttogare, composta da Busta A (amministrativa, criptata con password di 12 caratteri, file firmati), Busta B (offerta tecnica, senza prezzi) e Busta C (offerta economica e temporale). Modelli 1-8 allegati. DGUE generato dalla piattaforma. URL della piattaforma discordante tra documenti (vedi contraddizioni). Documentazione gratuita.",
+    "valore": "Offerta solo telematica su piattaforma Tuttogare della CUC (URL diversi nei documenti: contraddizione). Busta A (amministrativa, senza indicazioni economiche, zip firmato, password 12 caratteri), busta B (tecnica, PDF, max 60 pagine), busta C (economica e temporale).",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "L’offerta e la documentazione relativa alla procedura devono essere presentate esclusivamente attraverso la Piattaforma."},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "L’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "L’“OFFERTA” è composta da: A – Documentazione amministrativa; B – Offerta tecnica; C – Offerta economica e temporale."},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle previste nel presente disciplinare."}
     ]
   },
   "descrizione_lavori": {
-    "valore": "Manutenzione, pulizia e messa in sicurezza degli accessi all'arenile e del retroduna, Comune di Fondi (CUP G78E25000080002, CIG BE70D28F2C), litorale tra Pedemontano e Holiday (Capratica). Interventi: pulizia aree, staccionate in legno, passerelle, pavimentazione drenante, fognatura, area servizi, fotovoltaico, pergole, videocamere, Wi-Fi, ricarica EV.",
+    "valore": "Manutenzione, pulizia e messa in sicurezza degli accessi all'arenile e del retroduna, Comune di Fondi (CUP G78E25000080002, CIG BE70D28F2C). Appalto non suddivisibile in lotti. Il progetto allegato include anche fognatura, pergola fotovoltaica, area servizi, videosorveglianza, Wi-Fi e ricarica EV.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "INTERVENTO DI MANUTENZIONE, PULIZIA E MESSA IN SICUREZZA DEGLI ACCESSI ALL'ARENILE E DEL RETRODUNA"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il luogo di svolgimento dei lavori è il Comune di FONDI;"}
+      {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "L'intervento in oggetto ha come obbiettivo la manutenzione, la pulizia e messa in sicurezza degli accessi all'arenile e del retroduna"},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Per la natura dei lavori l’appalto non è suddivisibile in lotti."}
     ]
   },
   "quantita_principali": {
-    "valore": "Da computo metrico (CME): pavimentazione drenante 9.000 mq; taglio vegetazione 4.500 mq; staccionata 400 m; tubazioni PE-AD DN315 590 m; scavo 413 mc (altra voce: 475 mc); pozzetti carrabili 18; chiusini 2.160 kg; panchine 12; elicriso 400 m; impianto FV 18 kW; compattatori 4; colonnine ricarica 3; docce e bagni disabili 14 e 5. Quantità discordanti tra elaborati.",
+    "valore": "Da computo metrico: taglio vegetazione 4.500 mq (computato al 50%), pavimentazione drenante 9.000 mq, staccionata 400 m, cigli 160 m, tubazioni PE-AD DN315 590 m, scavo 413 mc (computo) o 888 mc (SIM): da verificare.",
     "citazioni": [
       {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Sommano mq 9.000,00 27,32 245.880,00"},
-      {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Sommano m 590,00 81,19 47.902,10"}
+      {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Sommano mc 413,00 13,42 5.542,46"}
     ]
   },
   "autorizzazioni_permessi": {
-    "valore": "Autorizzazione paesaggistica semplificata (DPR 31/2017) per tettoia FV, area servizi e impianti (punti B.8, B.12, B.17, B.18); fognatura esclusa (A.15). Vincolo idrogeologico (R.D. 3267/1923), istanza alla Provincia di Latina. Parere paesaggistico n. 1860 del 23/10/2026 acquisito. Parere di congruità Regione Lazio non pervenuto alla data della determina. Conferenza di servizi approvata con determina 1283 del 23/09/2026.",
+    "valore": "Vincolo idrogeologico R.D. 3267/1923 (istanza alla Provincia di Latina, scheda con R.D. 1126/1926: contraddizione); PAI adottato con Del.CIP n. 68 del 26/05/2026; PTPR DCR n.5 del 21.04.2021; autorizzazione paesaggistica semplificata per parte degli interventi; parere congruità Regione Lazio non ancora espresso; parere paesaggistico Settore IV n. 1860 del 23/10/2026.",
     "citazioni": [
-      {"doc": "progetto.zip/progetto/R.02_RELAZIONE_TECNICA_ILLUSTRATIVA_PAESAGGISTICA.pdf.p7m", "testo": "sono identificati ai punti B.8, B.12, B.17 e B.18 e pertanto soggetti ad autorizzazione paesaggistica semplificata."},
-      {"doc": "determina.a.contrarre.pdf", "testo": "alla data del presente provvedimento non risulta pervenuta una determinazione espressa in merito"}
+      {"doc": "progetto.zip/progetto/R.01_RELAZIONE_TECNICA.pdf.p7m", "testo": "PAI Distretto Frane adottato con Del.CIP n. 68 del 26/05/2026 (GU 127 del 04/06/2026)"},
+      {"doc": "progetto.zip/progetto/R.02_RELAZIONE_TECNICA_ILLUSTRATIVA_PAESAGGISTICA.pdf.p7m", "testo": "gli interventi in progetto sono soggetti a richiesta di autorizzazione paesaggistica semplificata"}
     ]
   },
   "vincoli_e_interferenze_di_cantiere": {
-    "valore": "Aree di intervento 1, 2 e 3 in vincolo idrogeologico (area 4 esclusa); PAI Distretto Frane adottato con Del.CIP n. 68 del 26/05/2026 (aree 1-3); PTPR paesaggio naturale di continuità: parcheggi non consentiti, calpestio delle dune vietato, accessi al mare senza nuovi accessi carrabili; falda a circa 2 m; limiti vento 72 km/h (60 km/h per prefabbricati); regolamentazione immissione veicoli.",
+    "valore": "Aree 1, 2, 3 in vincolo idrogeologico (area 4 esclusa); PAI pericolo frana molto elevato/lieve; falda 2 m o 6 m (contraddizione); zona sismica 3B; cantiere in area balneare e su viabilità S.S. 213; circolazione pedonale e veicolare da garantire; lavori sospesi sotto 3°C; trattamenti a caldo tra maggio e settembre.",
     "citazioni": [
       {"doc": "progetto.zip/progetto/R.01_RELAZIONE_TECNICA.pdf.p7m", "testo": "le aree oggetto di intervento denominate area di intervento 1, 2 e 3 ricadono all'interno delle aree tutelate dal vincolo idrogeoloco, ad eccezione invece dell'area di intervento n.4"},
-      {"doc": "progetto.zip/progetto/R.02_RELAZIONE_TECNICA_ILLUSTRATIVA_PAESAGGISTICA.pdf.p7m", "testo": "I parcheggi non sono consentiti."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "minimizzando i disagi nell’area limitrofa al cantiere e del flusso di traffico specialmente durante la stagione balneare."}
     ]
   },
   "committente": {
-    "valore": "Comune di Fondi, ente capofila della Centrale Unica di Committenza (CUC) istituita presso il Comune. RUP fase affidamento: Dott. Alessio Fusco. Progettazione: Arch. Raffaella Truglio (RUP per le determinazioni), con Ing. Simone Avallone indicato negli elaborati (contrasto). Il progetto cita anche Giorgio Maggi come referente.",
+    "valore": "Comune di Fondi, ente capofila della CUC (CUC 25/2026). RUP progettazione Arch. Raffaella Truglio; RUP affidamento Dott. Alessio Fusco (CUC) secondo bando e portale, mentre il disciplinare indica solo la Truglio: contraddizione. Enti aderenti alla CUC indicati nel disciplinare.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "COMUNE DI FONDI - ENTE CAPOFILA"},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Responsabile Unico del Progetto è l’Arch. Raffaella Truglio, Settore V – Lavori Pubblici e Ambiente."}
+      {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Denominazione: Comune di Fondi – Centrale Unica di Committenza Ente delegante: Comune di Fondi"},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "COMUNE DI FONDI - ENTE CAPOFILA"}
     ]
   },
   "foro_controversie": {
-    "valore": "Disciplinare: Foro di Latina, esclusa la compromissione in arbitri. Schema di contratto: Foro di Cassino (contraddizione). CSA: autorità giudiziaria competente, arbitrato solo se previsto dal contratto.",
+    "valore": "Disciplinare: Foro di Latina, arbitrato escluso. Lo schema di contratto indica invece il Foro di Cassino (contraddizione).",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "è competente il Foro di Latina rimanendo espressamente esclusa la compromissione in arbitri."},
-      {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "tutte le controversie tra l’ente committente e l’affidatario derivanti dall’esecuzione del contratto saranno deferite al Foro di Cassino."}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Per le controversie derivanti dal contratto è competente il Foro di Latina rimanendo espressamente esclusa la compromissione in arbitri."},
+      {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "saranno deferite al Foro di Cassino"}
     ]
   },
   "ALTRO_IMPORTANTE": {
-    "valore": "Punti rilevanti: appalto non suddivisibile in lotti (contrasto con riferimenti a lotti); prezzi Tariffa Regione Lazio 2023 decurtati del 16%; CCNL edilizia CNEL F012 o equivalente; quinto d'obbligo; revisione prezzi oltre il 5% (art. 60); Protocollo di legalità Latina; soccorso istruttorio 5-10 giorni; stipula dopo 32 e entro 60 giorni; CUP G78E25000080002; riserva di aggiudicazione con offerta unica; cauzione e spese contrattuali a carico aggiudicatario.",
+    "valore": "Avvalimento obbligatorio se concordato con continuità (art. 372 CCII); soccorso istruttorio 5-10 giorni (non sana l'offerta tecnica); CCNL edilizia CNEL F012; protocollo d'intesa Provincia di Latina; revisione prezzi oltre il 5%; divieto ex dipendenti PA; piano operativo di sicurezza a carico impresa; CAM accettati senza riserva.",
     "citazioni": [
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Per la natura dei lavori l’appalto non è suddivisibile in lotti."},
-      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "CUP: G78E25000080002- CIG:"}
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "è sempre necessario l'avvalimento dei requisiti di un altro soggetto."},
+      {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "L’aggiudicatario dovrà uniformarsi alle disposizioni di cui al “Protocollo d’intesa per la regolarità e la sicurezza del lavoro nel settore degli appalti pubblici di lavori nella Provincia di Latina”"}
     ]
   },
-  "contraddizioni": [
-    {
-      "titolo": "Importo complessivo dell'appalto: 926.113,14 vs 926.133,14",
-      "dettaglio": "Il testo del disciplinare indica € 926.113,14; la tabella dei requisiti (OG1) riporta € 926.133,14. Differenza di € 20,00.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "dell’importo complessivo pari ad € 926.113,14, di cui € 28.477,79 per oneri della sicurezza non soggetti a ribasso, ed € 124.547,51 per costi della manodopera."},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "45210000-2 OG1 III SI € 926.133,14 100 Prevalente"}
-      ]
-    },
-    {
-      "titolo": "Importo lavori nel CSA diverso dagli atti di gara",
-      "dettaglio": "Il CSA indica € 900.587,19 oltre IVA, di cui sicurezza € 27.726,67 e lavori soggetti a ribasso € 872.860,52; il disciplinare indica € 926.113,14 complessivi, € 897.635,35 a ribasso e € 28.477,79 di sicurezza.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "L'importo complessivo dei lavori ed oneri compresi nell'appalto, ammonta ad Euro 900.587,19 oltre IVA di cui per la sicurezza Euro 27.726,67."},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "nonché l'importo di Euro 872.860,52, per i lavori soggetti a ribasso d'asta."}
-      ]
-    },
-    {
-      "titolo": "Importo sicurezza non soggetto a ribasso: tre valori",
-      "dettaglio": "Disciplinare e determina: € 28.477,79. Bando: € 28.447,79. CSA: € 27.726,67.",
-      "citazioni": [
-        {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "di cui € 28.447,79 per oneri della sicurezza non soggetti a ribasso, ed € 124.547,51 per costi della manodopera."},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "€ 28.477,79 per oneri della sicurezza non soggetti a ribasso"}
-      ]
-    },
-    {
-      "titolo": "Ribassabilità della manodopera",
-      "dettaglio": "Il disciplinare (premessa) prevede il ribasso sull'intero importo comprensivo della manodopera; il disciplinare (par. 3) e il bando indicano che i costi della manodopera non sono ribassabili ai sensi dell'art. 41 c.14.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "la percentuale di ribasso offerta dall’operatore economico sarà applicata all’intero importo ribassabile a base d’asta comprensivo dei costi della manodopera, ma al netto degli oneri per la sicurezza."},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Ai sensi dell’articolo 41, comma 14 del Codice i costi della manodopera indicati al paragrafo 3 del presente disciplinare non sono ribassabili."}
-      ]
-    },
-    {
-      "titolo": "Durata di esecuzione: 470 giorni vs 80 giorni",
-      "dettaglio": "Il disciplinare fissa 470 giorni naturali dal verbale di consegna (riducibili fino a 329). Il CSA fissa l'ultimazione entro 80 giorni dal verbale di consegna, con inizio entro 10 giorni.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "viene individuato in 470 giorni, come dettagliato nel cronoprogramma."},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "L'Appaltatore dovrà dare ultimate tutte le opere appaltate entro il termine di 80 (ottanta) giorni naturali e consecutivi dalla data del verbale di consegna dei lavori."}
-      ]
-    },
-    {
-      "titolo": "Corpo vs misura",
-      "dettaglio": "Il disciplinare prevede contratto a corpo; il CSA indica appalto dato a misura e il computo riporta lavorazioni a corpo 0,00 €.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il contratto sarà stipulato a CORPO come indicato nei documenti di gara."},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "Il presente appalto è dato a: MISURA"}
-      ]
-    },
-    {
-      "titolo": "Anticipazione: 20% vs nessuna anticipazione",
-      "dettaglio": "Il disciplinare prevede un'anticipazione del 20% entro 15 giorni dall'inizio lavori; il CSA stabilisce che non è dovuta alcuna anticipazione.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "è prevista la corresponsione a favore dell’appaltatore di un’anticipazione del prezzo pari al 20% dell’importo contrattuale da corrispondere all'appaltatore entro quindici giorni dall'effettivo inizio dei lavori"},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "non è dovuta alcuna anticipazione."}
-      ]
-    },
-    {
-      "titolo": "Garanzia definitiva: 5% vs 10%",
-      "dettaglio": "Il disciplinare richiede il 5% dell'importo contrattuale; il CSA richiede il 10%, con aumento per ribasso oltre il 10%.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "la garanzia definitiva pari al 5% dell’importo contrattuale ai sensi dell’articolo 53, comma 4, del Codice"},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "una garanzia fideiussoria pari al 10% (dieci per cento) dell'importo contrattuale"}
-      ]
-    },
-    {
-      "titolo": "Garanzia provvisoria: riduzioni sì o no",
-      "dettaglio": "Il disciplinare esclude riduzioni della cauzione provvisoria; il modello Mod. 1 e il CSA prevedono riduzioni (es. 50% per ISO 9000 nel CSA, 30% nel Mod. 1). Inoltre il CSA non indica la percentuale.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Non sono previste riduzioni della cauzione, ai sensi dell’art. 53 comma 4-bis del D.Lgs 36/2023."},
-        {"doc": "modelli.zip/modelli/Mod. 1 - Domanda di partecipazione.docx", "testo": "30% per il possesso della certificazione del sistema di qualità conforme alle norme europee della serie UNI CEI ISO 9000"}
-      ]
-    },
-    {
-      "titolo": "Subappalto: 50% vs 30% (e quota PMI)",
-      "dettaglio": "Il disciplinare consente il 50% della categoria OG1; il CSA fissa il 30%, con autorizzazione obbligatoria e limite del 15% per alcune categorie; il Mod. 1 impone una quota PMI non inferiore al 20%.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Ai sensi dell’art 119 comma 1 è consentito il subappalto nel limite massimo del 50% della categoria prevalente (OG1) e del 100% di quelle scorporabili."},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "è stabilita nella misura massima del 30% (trenta per cento) dell'importo della categoria, calcolato con riferimento al prezzo del contratto di appalto."}
-      ]
-    },
-    {
-      "titolo": "Criterio di aggiudicazione: qualità/prezzo vs solo prezzo",
-      "dettaglio": "Disciplinare, bando e determina indicano OEPV con miglior rapporto qualità/prezzo; lo schema di contratto cita l'OEPV 'sulla base del solo prezzo'.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo."},
-        {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "procedura negoziata previa consultazione di almeno dieci operatori economici seguendo il criterio di aggiudicazione dell’offerta economicamente più vantaggiosa sulla base del solo prezzo"}
-      ]
-    },
-    {
-      "titolo": "Punteggio tecnico: 80 vs 90 punti",
-      "dettaglio": "La tabella assegna 80 punti all'offerta tecnica, ma la riparametrazione cita il punteggio massimo del giudizio di qualità come 90 punti.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Offerta tecnica 80 Offerta temporale 5 Offerta economica 15 TOTALE 100"},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Qualora nessun concorrente, a seguito della prima riparametrazione, abbia conseguito il punteggio massimo previsto per il giudizio di qualità (90 punti)"}
-      ]
-    },
-    {
-      "titolo": "Bollo: importo fisso di 16 euro vs importo legato all'appalto",
-      "dettaglio": "Il disciplinare richiede il bollo 'per l'importo complessivo dell'appalto' e, in altro punto, un valore fisso di 16,00 euro via F24.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "devono effettuare il pagamento dell’imposta di bollo ai sensi della normativa vigente per l’importo complessivo dell’appalto."},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il pagamento della suddetta imposta del valore di Euro 16,00 viene effettuato tramite F24"}
-      ]
-    },
-    {
-      "titolo": "Lotti: appalto unico vs riferimenti a più lotti",
-      "dettaglio": "Il bando e il disciplinare dichiarano lotto unico e non suddivisibile; il disciplinare cita una commissione unica 'per entrambi i lotti'; il contributo ANAC è 'per lotto'; la determina richiama un 'precedente atto del Lotto 2'.",
-      "citazioni": [
-        {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "L'appalto è costituito da un unico lotto."},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "La commissione giudicatrice è unica per entrambi i lotti, al fine di garantire uniformità di valutazione"},
-        {"doc": "determina.a.contrarre.pdf", "testo": "sulla base della ripartizione adottata nel precedente atto del Lotto 2"}
-      ]
-    },
-    {
-      "titolo": "Foro competente: Latina vs Cassino",
-      "dettaglio": "Il disciplinare indica il Foro di Latina; lo schema di contratto indica il Foro di Cassino.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "è competente il Foro di Latina rimanendo espressamente esclusa la compromissione in arbitri."},
-        {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "tutte le controversie tra l’ente committente e l’affidatario derivanti dall’esecuzione del contratto saranno deferite al Foro di Cassino."}
-      ]
-    },
-    {
-      "titolo": "Tipo di procedura: aperta vs gara informale",
-      "dettaglio": "Il portale indica Procedura Aperta; il modello Mod. 5 cita 'gara informale'.",
-      "citazioni": [
-        {"doc": "PAGINA DELLA GARA SUL PORTALE.txt", "testo": "Procedura Aperta Tipologia Lavori"},
-        {"doc": "modelli.zip/modelli/Mod. 5 - Dichiarazione impegno.docx", "testo": "Al fine di partecipare alla gara informale indicata in oggetto, e a tal fine"}
-      ]
-    },
-    {
-      "titolo": "URL della piattaforma di gara",
-      "dettaglio": "Il disciplinare indica garecomunedifondi.tuttogare.it; il bando indica comunedifondi.tuttogare.it; la determina indica comunedifondi.tuttogare.it/index.php.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "accessibile all’indirizzo: https://garecomunedifondi.tuttogare.it/"},
-        {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Le offerte dovranno essere presentate esclusivamente mediante la piattaforma telematica Tuttogare raggiungibile all'indirizzo: https://comunedifondi.tuttogare.it"}
-      ]
-    },
-    {
-      "titolo": "RUP: Arch. Truglio vs Ing. Avallone",
-      "dettaglio": "Le determinazioni confermano l'Arch. Raffaella Truglio quale RUP; il blocco firme degli elaborati e la domanda paesaggistica indicano l'Ing. Simone Avallone, con ruolo non chiaro. Il RUP della fase di affidamento è il Dott. Alessio Fusco.",
-      "citazioni": [
-        {"doc": "determina.a.contrarre.pdf", "testo": "DI CONFERMARE quale Responsabile Unico del Progetto l’Arch. Raffaella Truglio"},
-        {"doc": "progetto.zip/progetto/A.07.pdf.p7m", "testo": "Ing. Simone Avallone"}
-      ]
-    },
-    {
-      "titolo": "Titolare del trattamento dei dati",
-      "dettaglio": "Nel disciplinare la CUC è titolare fino alla proposta di aggiudicazione; in un altro punto il titolare è il Comune di Fondi.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Titolare del trattamento dei dati relativamente la presente procedura, fino alla proposta di aggiudicazione, è la Centrale Unica di Committenza"},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Titolare del trattamento dei dati relativamente la presente procedura è il Comune di Fondi."}
-      ]
-    },
-    {
-      "titolo": "Soglia di acconto: cifre vs lettere",
-      "dettaglio": "L'importo della soglia per gli acconti è scritto in cifre (20.000,00) e in lettere (quindicimila).",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "raggiunga la cifra di Euro 20.000,00 (quindicimila/00)."},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "(quindicimila/00)"}
-      ]
-    },
-    {
-      "titolo": "Distanza dei pozzetti di fognatura: 30 m vs 20 m",
-      "dettaglio": "La nota di progetto prescrive un pozzetto ogni 30 m; il profilo riporta distanze parziali di 20 m.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/A.06.pdf.p7m", "testo": "LA DISTANZA DEI POZZETTI DEVE ESSERE DI 30 m"},
-        {"doc": "progetto.zip/progetto/A.06.pdf.p7m", "testo": "DISTANZE PARZIALI 6,00 20,00 20,00 20,00 20,00 20,00 20,00 20,00 20,00"}
-      ]
-    },
-    {
-      "titolo": "Numero di telecamere di videosorveglianza: 10 vs 8",
-      "dettaglio": "La descrizione della voce prevede 10 telecamere; l'elenco dei componenti riporta 8 telecamere ad infrarossi.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/EP.01.pdf.p7m", "testo": "costituito da n. 10 telecamere esterna da installare lungo il perimetro dei corpi da vigilare"},
-        {"doc": "progetto.zip/progetto/EP.01.pdf.p7m", "testo": "n° 8 telecamere ad infrarossi da esterno,"}
-      ]
-    },
-    {
-      "titolo": "Tipologia dei serramenti: battente vs vasistas",
-      "dettaglio": "L'elenco prezzi descrive una finestra a battente; il computo riporta finestre apribili solo a vasistas.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/EP.01.pdf.p7m", "testo": "finestra a 1 anta, a battente"},
-        {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Finstra apribile solo a vasistass"}
-      ]
-    },
-    {
-      "titolo": "Chiusino: telaio 510x510 fisso vs ribaltabile e scorrevole",
-      "dettaglio": "L'elenco prezzi descrive un telaio 510x510 con luce 400x400; il computo descrive un chiusino ribaltabile a 90 gradi e scorrevole.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/EP.01.pdf.p7m", "testo": "Telaio di dimensioni esterne non inferiori a 510x510mm e luce netta non inferiore a 400x400mm"},
-        {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Ribaltabile a 90° sul telaio e scorrevole sullo stesso, per garantire una facile apertura."}
-      ]
-    },
-    {
-      "titolo": "Quantità di scavo: 475 mc vs 413 mc",
-      "dettaglio": "Due voci di scavo a sezione obbligata con stesso prezzo unitario riportano quantità diverse (475 mc e 413 mc).",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Sommano mc 475,00 13,42 6.374,50"},
-        {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Sommano mc 413,00 13,42 5.542,46"}
-      ]
-    },
-    {
-      "titolo": "Potenza nominale del modulo FV: 420 vs 430 Wp",
-      "dettaglio": "La relazione FV indica pannelli da 420 Wp in un punto e 430 Wp in un altro.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "I moduli fotovoltaici impiegati saranno Pannelli Peimar da 420 wp."},
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "di potenza nominale pari a 430 Wp misurati in condizioni standard (STC)"}
-      ]
-    },
-    {
-      "titolo": "Marca del modulo FV: Peimar vs Bisol",
-      "dettaglio": "Nel testo il modulo è Peimar; nella scheda tecnica è Bisol premium.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "saranno Pannelli Peimar da 420 wp"},
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "Denominazione modulo Bisol premium"}
-      ]
-    },
-    {
-      "titolo": "Tensione del modulo e della stringa FV",
-      "dettaglio": "La stringa di 9 moduli è calcolata a 326,4 V, mentre la tensione Vmpp del singolo modulo è riportata a 36,88 V.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "9 x 31.9=326.4V (STC a 25°)"},
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "Tensione nominale Vmpp 36,88 V"}
-      ]
-    },
-    {
-      "titolo": "Copertura su cui è installato il FV: lamiera, tegola o piano",
-      "dettaglio": "La relazione FV indica copertura in lamiera e tetto piano (inclinazione 0), ma anche ancoraggi su tetto con tegola portoghese e una falda unica.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "installato sulla copertura in lamiera del fabbricato adibito a Portineria"},
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "ancorate a staffe adette per ancoraggio su tetto con tegola portoghese"}
-      ]
-    },
-    {
-      "titolo": "Tipologia strutturale: cemento armato vs legno",
-      "dettaglio": "I tabulati indicano Edificio Cemento Armato, mentre materiali e travi sono in legno lamellare GL24h.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.S.04_TABULATI_DI_CALCOLO.pdf.p7m", "testo": "Edificio Cemento Armato"},
-        {"doc": "progetto.zip/progetto/R.S.07_RELAZIONE_SULLA_QUALITA__E_DOSATURA_DEI_MATERIALI.pdf.p7m", "testo": "Legno lamellare: tipo GL24H"}
-      ]
-    },
-    {
-      "titolo": "Falda superficiale: 2 m vs 6 m",
-      "dettaglio": "Lo studio PAI indica falda a circa 2,00 m dal piano campagna in un punto e livelli piezometrici a partire da circa 6 m in un altro.",
-      "citazioni": [
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "Si rileva un livello di falda alla profondità di circa il livello del mare e pertanto a circa 2.00 metri dal p.c. attuale;"},
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "Superficialmente, all’ interno delle coperture quaternarie, nei depositi sabbiosi si rinvengono più livelli piezometrici sovrapposti a partire dalla profondità di circa 6 metri,"}
-      ]
-    },
-    {
-      "titolo": "Altezza dell'avanduna nella sezione 1_2",
-      "dettaglio": "La sezione riporta 7,78 m di altezza massima dal piede; il testo riporta 8,19 m.",
-      "citazioni": [
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "Avanduna Altezza massima dal piede 7,78 metri"},
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "L’avanduna presenta un’altezza di 8,19 metri e un angolo di pendio di 40°."}
-      ]
-    },
-    {
-      "titolo": "Riferimento normativo del vincolo idrogeologico",
-      "dettaglio": "La scheda cita R.D. 1126/1926 (Tab. A); l'istanza e lo studio citano R.D. 3267/1923 (il Mod. 1 cita R.D.L. 3268/1923 nella determina). Riferimenti da uniformare.",
-      "citazioni": [
-        {"doc": "DOCUMENTAZIONE_VINCOLO_IDROGEOLOGICO.zip/signed/SCHEDA NOTIZIE_C.F..pdf.p7m", "testo": "Allegato (2) Tab.A “Tipologie degli interventi in zone boscate e non boscate”"},
-        {"doc": "DOCUMENTAZIONE_VINCOLO_IDROGEOLOGICO.zip/signed/Istanza Vincolo Idrogeologico_Provincia.pdf.p7m", "testo": "ai sensi del R.D. n. 3267 del 30/12/1923."}
-      ]
-    },
-    {
-      "titolo": "Cronoprogramma: durate diverse per la stessa attività",
-      "dettaglio": "Nel cronoprogramma, 'Installazione rete di raccolta acque meteoriche' ha durata 29 g in una fase e 5 g in un'altra.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/CR.01.pdf.p7m", "testo": "Installazione rete di raccolta acque meteoriche 29 g"},
-        {"doc": "progetto.zip/progetto/CR.01.pdf.p7m", "testo": "Installazione rete di raccolta acque meteoriche 5g"}
-      ]
-    },
-    {
-      "titolo": "PSC: date di esecuzione della vasca di raccolta acque incoerenti",
-      "dettaglio": "Il PSC riporta per la stessa vasca date diverse (13-19/03/2026 e 18/02-19/03/2026) in interferenze differenti.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/PSC.01.pdf.p7m", "testo": "Le lavorazioni su elencate sono eseguite rispettivamente dal 13/03/2026 al 19/03/2026 per 5 giorni lavorativi, e dal 18/03/2026 al 27/03/2026 per 8 giorni lavorativi"},
-        {"doc": "progetto.zip/progetto/PSC.01.pdf.p7m", "testo": "Le lavorazioni su elencate sono eseguite rispettivamente dal 18/02/2026 al 19/03/2026 per 22 giorni lavorativi"}
-      ]
-    },
-    {
-      "titolo": "CCNL da applicare: edilizia vs cooperative sociali",
-      "dettaglio": "Il disciplinare richiede il CCNL Edilizia (CNEL F012) o similare; il modello Mod. 8 per l'equivalenza richiama il CCNL Settore Cooperative Sociali, da verificare rispetto ai lavori edili.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "la ditta appaltatrice in sede di esecuzione dei servizi deve applicare il CCNL EDILIZIA codice CNEL F012 o similare."},
-        {"doc": "modelli.zip/modelli/Mod. 8 - Dichiarazione di equivalenza.docx", "testo": "il CCNL Settore Cooperative Sociali individuato dalla Stazione appaltante rispetto ai seguenti parametri:"}
-      ]
-    },
-    {
-      "titolo": "Scadenza del periodo di esecuzione: 30/06/2027 vs 470 giorni dal 01/01/2026",
-      "dettaglio": "Il PSC e il progetto indicano inizio lavori 01/01/2026 e fine presunta 30/06/2027, date anteriori o non coerenti con la gara pubblicata il 22/12/2026 e con la durata di 470 giorni.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/PSC.01.pdf.p7m", "testo": "Data fine lavori (presunta): 30/06/2027"},
-        {"doc": "progetto.zip/progetto/PSC.01.pdf.p7m", "testo": "01/01/2026"}
-      ]
-    },
-    {
-      "titolo": "Quadro economico: totale e somme a disposizione",
-      "dettaglio": "Il totale lavori di € 926.113,14 più somme a disposizione di € 197.886,86 dà € 1.124.000,00; le spese tecniche B2 risultano pari a € 59.000,00 mentre la voce è riportata con un importo di € 20.000,00 non etichettato.",
-      "citazioni": [
-        {"doc": "determina.a.contrarre.pdf", "testo": "Totale importo somme a disposizione B 197.886,86 €"},
-        {"doc": "progetto.zip/progetto/QTE.01.pdf.p7m", "testo": "Sommano 59.000,00 €"}
-      ]
-    }
-  ],
-  "da_chiarire": [
-    {
-      "punto": "Ribasso sul costo della manodopera: va applicato o no? Serve la formula di offerta corretta (ribasso unico su importo ribassabile o su importo al netto della manodopera).",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Ai sensi dell’articolo 41, comma 14 del Codice i costi della manodopera indicati al paragrafo 3 del presente disciplinare non sono ribassabili."},
-        {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Costi della manodopera e sicurezza secondo gli atti progettuali non soggetti a ribasso salvo quanto previsto dall'art. 41, comma 14, del Codice."}
-      ]
-    },
-    {
-      "punto": "Lotto unico o più lotti, e relativo contributo ANAC (€ 90 per lotto o per gara).",
-      "citazioni": [
-        {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "Il contributo ANAC dovuto per ciascun lotto è pari ad € 90,00."},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Per la natura dei lavori l’appalto non è suddivisibile in lotti."}
-      ]
-    },
-    {
-      "punto": "Caratteristiche del contratto non compilate nello schema: importo contrattuale, CIG e antimafia (la clausola indicata è riferita a contratti sotto 150.000 euro, mentre l'importo è di oltre 900.000 euro).",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "è fissato in € , oltre IVA nella misura di legge."},
-        {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "Antimafia C ... dato che il valore del presente contratto è inferiore a € 150.000,00"}
-      ]
-    },
-    {
-      "punto": "Cauzione provvisoria: percentuale non compilata nel CSA; il disciplinare e il bando indicano 1%. Verificare l'importo esatto.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "è fissata nella misura del .............................% dell'importo dei lavori posti a base dell'appalto."},
-        {"doc": "bando.di.gara.22.12.2026.signed.pdf", "testo": "L'offerta dovrà essere corredata da garanzia provvisoria pari al 1% dell'importo a base di gara."}
-      ]
-    },
-    {
-      "punto": "Durata del rinnovo della garanzia provvisoria non indicata nel testo del disciplinare.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "per ulteriori ... [indicare] giorni, nel caso in cui al momento della sua scadenza non sia ancora intervenuta l’aggiudicazione."}
-      ]
-    },
-    {
-      "punto": "Quota di assunzioni femminili e giovanili da indicare nel Mod. 1 (30% previsto), e obblighi di parità di genere in base al numero di dipendenti: campo lasciato in bianco.",
-      "citazioni": [
-        {"doc": "modelli.zip/modelli/Mod. 1 - Domanda di partecipazione.docx", "testo": "assicurare all’occupazione giovanile una quota di …. % [indicare la quota pari o superiore al 30% indicata al punto 9 del Disciplinare]"}
-      ]
-    },
-    {
-      "punto": "Dichiarazione di sopralluogo nel Mod. 1: ente e data del certificato da compilare se il sopralluogo è dichiarato obbligatorio, mentre il disciplinare lo esclude.",
-      "citazioni": [
-        {"doc": "modelli.zip/modelli/Mod. 1 - Domanda di partecipazione.docx", "testo": "DICHIARA di aver preso visione dei luoghi come da certificato rilasciato da ……………. in data …………………;"},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il sopralluogo non è obbligatorio ai fini della partecipazione alla gara."}
-      ]
-    },
-    {
-      "punto": "Relazione tecnica sul fotovoltaico (impianto da 3,87 kWp a Roma, Viale Asia) non risulta riferibile agli accessi all'arenile di Fondi: da verificare se è documentazione errata o estranea alla gara.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "realizzazione di un impianto di produzione di energia elettrica da pannelli fotovoltaici di potenza nominale pari ad 3.87 kWp"},
-        {"doc": "progetto.zip/progetto/R.E.01_RELAZIONE_FOTOVOLTAICO.pdf.p7m", "testo": "01 RELAZIONE IMPIANTO FOTOVOLTAICO"}
-      ]
-    },
-    {
-      "punto": "Classe di duttilità della struttura e regolarità in altezza/pianta: esito non chiaro nella relazione strutturale.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/R.S.01_RELAZIONE_TECNICA_ED_ILLUSTRATIVA.pdf.p7m", "testo": "La struttura in esame è stata progettata in classe di duttilità nessuna \"NON Dissipativa\"."},
-        {"doc": "progetto.zip/progetto/R.S.01_RELAZIONE_TECNICA_ED_ILLUSTRATIVA.pdf.p7m", "testo": "La struttura è pertanto:"}
-      ]
-    },
-    {
-      "punto": "Verifiche di stabilità non soddisfatte in due sezioni (fattori di sicurezza sotto i limiti) nello studio di compatibilità PAI; impatto sulle opere da chiarire prima dell'offerta.",
-      "citazioni": [
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "2_1 0.87 1.10 1.04 1.20 Non Verificate"},
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "2_2 0.99 1.10 1.19 1.20 Non Verificate"}
-      ]
-    },
-    {
-      "punto": "Documenti con contenuto non leggibile (0 caratteri): studio di compatibilità e relazioni allegate; elaborati grafici del vincolo idrogeologico e PAI non verificabili.",
-      "citazioni": [
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C.F.pdf.p7m", "testo": "(tipo altro, 0 caratteri originali)"},
-        {"doc": "DOCUMENTAZIONE_VINCOLO_IDROGEOLOGICO.zip/signed/SCHEDA NOTIZIE_C.F..pdf.p7m", "testo": "09 07 2026 DATA: Fondi, li _____/______/_______"}
-      ]
-    },
-    {
-      "punto": "Profondità della falda e campi vuoti nella scheda del vincolo idrogeologico (falda non indicata); dati geotecnici basati su stime e non su prove di laboratorio.",
-      "citazioni": [
-        {"doc": "DOCUMENTAZIONE_VINCOLO_IDROGEOLOGICO.zip/signed/SCHEDA NOTIZIE_C.F..pdf.p7m", "testo": "Profondità della falda acquifera:"},
-        {"doc": "DOCUMENTAZIONE_PAI.zip/SIGNED/studiodicompatibilità_C(1).F..pdf.p7m", "testo": "Prova eseguita in data 01/12/2020 Profondità prova 8,00 mt"}
-      ]
-    },
-    {
-      "punto": "Spese per incentivi tecnici (B4) riportate troncate nel quadro economico, importo non leggibile; voci B1-B5 da verificare.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/QTE.01.pdf.p7m", "testo": "B4) Incentivi alle funzioni tecniche art."},
-        {"doc": "determina.a.contrarre.pdf", "testo": "B5) Spese varie (Richiesta pareri, Contributo ANAC,ecc…..) 500,00 €"}
-      ]
-    },
-    {
-      "punto": "Analisi prezzi NP004: importo SOMMANO 2.272,79 e prezzo di applicazione 2.272,78 (arrotondamento non coerente). Analisi NP027 con descrizione troncata.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/ANP.01.pdf.p7m", "testo": "SOMMANO 2.272,79"},
-        {"doc": "progetto.zip/progetto/ANP.01.pdf.p7m", "testo": "NP027 Fornitura e posa in opera di pannelli coibentati in"}
-      ]
-    },
-    {
-      "punto": "Il quadro economico del CSA e quello del disciplinare hanno importi di base diversi: va chiarito quale elenco prezzi e computo costituisce la base dell'offerta.",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/CME.01.pdf.p7m", "testo": "Totale progetto € 926.113,14"},
-        {"doc": "progetto.zip/progetto/CSA.01.pdf.p7m", "testo": "nonché l'importo di Euro 872.860,52, per i lavori soggetti a ribasso d'asta."}
-      ]
-    },
-    {
-      "punto": "Obbligo di cauzione e polizza assicurativa del contratto con campi non compilati (numero polizza, compagnia, importo cauzione).",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "l’impresa ha costituito la cauzione definitiva per un importo di € a mezzo garanzia fideiussoria"},
-        {"doc": "progetto.zip/progetto/SC.01.pdf.p7m", "testo": "Codice CIG: ......................................."}
-      ]
-    },
-    {
-      "punto": "Rischi di interferenza e termini di cantiere: il PSC e la relazione di manutenzione rinviano a elaborati non presenti (organigramma, sezioni vuote, schede III-1, III-2, III-3 non stampate).",
-      "citazioni": [
-        {"doc": "progetto.zip/progetto/PSC.01.pdf.p7m", "testo": "ORGANIGRAMMA DEL CANTIERE"},
-        {"doc": "progetto.zip/progetto/FSO.01.pdf.p7m", "testo": "Le schede III-1, III-2 e III-3 non sono state stampate perché all'interno del fascicolo non sono stati indicati elaborati"}
-      ]
-    },
-    {
-      "punto": "Le date di fine lavori e il riferimento temporale del progetto (verifica 22/10/2026, validazione 23/10/2026, inizio 01/01/2026) non sono coerenti con la gara pubblicata il 22/12/2026.",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il Verbale di Verifica Finale, prot. 72977 del 22/10/2026, attestante lo svolgimento dell’attività di verifica del progetto"},
-        {"doc": "progetto.zip/progetto/PSC.01.pdf.p7m", "testo": "01/01/2026"}
-      ]
-    },
-    {
-      "punto": "Parere di congruità tecnico-amministrativa della Regione Lazio non ancora pervenuto: possibile condizione di efficacia o ritardo della gara.",
-      "citazioni": [
-        {"doc": "determina.a.contrarre.pdf", "testo": "alla data del presente provvedimento non risulta pervenuta una determinazione espressa in merito"}
-      ]
-    },
-    {
-      "punto": "Partecipazione del concorrente con RTI/consorzi: quote e DGUE distinti; RTI già costituiti con mandato; concordato preventivo con relazione professionista (art. 372 D.Lgs. 14/2019).",
-      "citazioni": [
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "per ciascuno degli operatori economici partecipanti è presentato un DGUE distinto"},
-        {"doc": "disciplinare.gara.retroduna.v2.signed.pdf", "testo": "Il concorrente presenta una relazione di un professionista in possesso dei requisiti di cui all'articolo 2, comma 1, lettera o)"}
-      ]
-    }
-  ]
+  "CONTRADDIZIONI": "vedi campo contraddizioni"
 }
 ```

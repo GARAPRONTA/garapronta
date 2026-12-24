@@ -34,213 +34,253 @@
  "verifica": {
   "dati_chiave": {
    "importo_totale": {
-    "esito": "confermato",
-    "nota": "€ 1.500.552,93 confermato da disciplinare (punto 3.4) e portale. Il finanziamento di € 1.900.000 è il quadro economico complessivo dell'intervento, non l'importo dei lavori."
+    "esito": "risolto_dal_codice",
+    "nota": "L'importo di € 1.500.552,93 è confermato da disciplinare e portale. Nel disciplinare però i tre addendi (952.194,91 + 501.057,63 + 47.300,39) sommano € 1.500.552,93, mentre la nota di sintesi parla di 'importo base 1.453.252,54 + sicurezza 47.300,39': la composizione è corretta (1.453.252,54 = 952.194,91 + 501.057,63), ma la base soggetta a ribasso è solo € 952.194,91. Il finanziamento di € 1.900.000 non è in contraddizione, è il quadro economico complessivo.",
+    "valore_codice": "1.500.552,93 € = 1.500.552,93 €"
    },
    "lavori_a_ribasso": {
-    "esito": "confermato",
-    "nota": "€ 952.194,91 soggetti a ribasso secondo il disciplinare (1.500.552,93 - 501.057,63 - 47.300,39). Il portale indica come 'importo base' € 1.453.252,54, cioè i lavori inclusa la manodopera e al netto della sicurezza: è una base di calcolo diversa. Per il ribasso vale la cifra del disciplinare."
+    "esito": "dubbio",
+    "nota": "€ 952.194,91 è confermato come importo soggetto a ribasso, a misura. La modalità di offerta (ribasso su elenco prezzi o su prezzo complessivo) è un modello con alternative non selezionate: da chiarire."
    },
    "manodopera": {
     "esito": "confermato",
-    "nota": "€ 501.057,63 coincide in disciplinare e portale."
+    "nota": "€ 501.057,63 confermato da disciplinare e portale; obbligo di indicazione dei costi a pena di esclusione confermato."
    },
    "oneri_sicurezza": {
     "esito": "confermato",
-    "nota": "€ 47.300,39 coincide in disciplinare e portale."
+    "nota": "€ 47.300,39 non soggetti a ribasso, confermato da disciplinare e portale."
    },
    "corpo_misura": {
     "esito": "dubbio",
-    "nota": "Il disciplinare indica € 952.194,91 a misura e lascia vuoto l'importo a corpo, ma il testo riporta le alternative A, B e C senza precisare quale sia applicabile. Da chiarire."
+    "nota": "Il punto 3.4 indica lavori a misura per € 952.194,91 e nessun importo a corpo, ma il punto 3.6 e i modelli di dichiarazione riportano alternative (A corpo e misura, B corpo, C misura) non selezionate. La modalità va confermata con la stazione appaltante."
    },
    "durata": {
     "esito": "confermato",
-    "nota": "330 giorni naturali e consecutivi dalla consegna lavori."
+    "nota": "330 giorni naturali e consecutivi dalla consegna. Il premio di accelerazione è un modello non compilato (importo massimo e articolo del CSA vuoti)."
    },
    "soa_categorie_classifiche": {
     "esito": "confermato",
-    "nota": "OG1 prevalente III bis € 1.437.560,56 e OG11 scorporabile classifica I € 15.691,98, coerenti con la tabella del disciplinare. Nota: nella tabella OG11 risulta 'no' alla colonna 'obbligatoria', da verificare perché sembra incoerente con la classifica richiesta."
+    "nota": "OG 1 class. III bis prevalente (€ 1.437.560,56) e OG 11 class. I scorporabile (€ 15.691,98) confermate dalla tabella. L'alternativa alla patente a crediti non è verificabile dai contesti forniti."
    },
    "criterio": {
     "esito": "confermato",
-    "nota": "Offerta economicamente più vantaggiosa (miglior rapporto qualità/prezzo); 'Qualità prezzo' sul portale è la stessa cosa."
+    "nota": "OEPV, tecnica 80 punti ed economica 20 confermati. Il punteggio A = 66 è confermato; B = 12 e C = 2 non verificabili dai contesti. Soglia di sbarramento e metodo di calcolo sono campi non compilati."
    },
    "sopralluogo": {
     "esito": "confermato",
-    "nota": "Obbligatorio a pena di esclusione, con le modalità indicate nel disciplinare."
+    "nota": "Obbligatorio e a pena di esclusione, senza attestazione, con autodichiarazione. Gli orari esatti (martedì/giovedì 15-17) sono troncati nel contesto."
    },
    "scadenza_offerte": {
     "esito": "confermato",
-    "nota": "Presentazione entro 17/01/2027 ore 23:59 in disciplinare e portale. Verificare che la domenica 17/01/2027 sia scadenza intenzionale. La prima seduta dell'11/01/2027 è anteriore alla scadenza: vedi contraddizioni."
+    "nota": "17/01/2027 ore 23:59 confermata da disciplinare, portale e timing."
    },
    "scadenza_quesiti": {
     "esito": "confermato",
-    "nota": "Richiesta chiarimenti entro 07/01/2027 ore 12:00 (portale)."
+    "nota": "07/01/2027 ore 12:00 confermata da portale e timing."
    },
    "garanzie_polizze": {
     "esito": "dubbio",
-    "nota": "Il disciplinare lascia in bianco l'importo della garanzia provvisoria e contiene un modello contraddittorio (richiesta a pena di esclusione / nota di non richiesta). Garanzia definitiva sull'importo contrattuale (art. 117). Da chiarire con la stazione appaltante."
+    "nota": "Il disciplinare richiede la garanzia provvisoria a pena di esclusione, con importo non compilato, ma contiene anche la dicitura 'NON è richiesta la cauzione provvisoria' e la nota sull'art. 53. Obbligatorietà da chiarire. Validità 180 giorni: decorrenza ambigua. Il conto presso Banca Popolare del Frusinate non è verificabile dai contesti."
    },
    "committente": {
     "esito": "confermato",
-    "nota": "Comune di Ferentino tramite Stazione Appaltante Qualificata, Settore IV; RUP Carlo Perciballi dal portale."
+    "nota": "Stazione Appaltante Qualificata del Comune di Ferentino, RUP Carlo Perciballi, confermato."
    },
    "foro_controversie": {
     "esito": "dubbio",
-    "nota": "Il disciplinare riporta in alternativa (con 'oppure') il Foro di Frosinone con esclusione dell'arbitrato e una clausola compromissoria presso la Camera arbitrale ANAC. Non è chiaro quale si applichi."
+    "nota": "Il testo riporta due clausole alternative ('oppure'): Foro di Frosinone e arbitrato ANAC. Modello non sciolto: da chiarire."
    },
    "subappalto": {
     "esito": "confermato",
-    "nota": "Subappalto da indicare in offerta, non ammesso integrale o prevalente, quota minima 20% a PMI. Restano in bianco le lavorazioni riservate all'affidatario."
+    "nota": "Subappalto vietato se non indicato, vietato in via integrale e prevalente. Quota del 20% a PMI confermata. La responsabilità solidale non è verificabile dai contesti."
    }
   },
   "contraddizioni": [
    {
-    "titolo": "Importo di finanziamento diverso dall'importo dei lavori",
+    "titolo": "Importo del finanziamento vs importo complessivo dei lavori",
     "esito": "falsa",
-    "motivo": "Il finanziamento di € 1.900.000 copre l'intero intervento (lavori più somme a disposizione); l'importo dei lavori è € 1.500.552,93. Sono dati diversi.",
-    "perche_conta": "Nessun impatto sull'offerta.",
+    "motivo": "Non è lo stesso dato: € 1.900.000 è il finanziamento dell'intervento (quadro economico con somme a disposizione), € 1.500.552,93 è l'importo dei lavori.",
+    "perche_conta": "",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Importo soggetto a ribasso diverso tra disciplinare e portale",
+    "titolo": "Base d’asta soggetta a ribasso vs importo base del portale",
     "esito": "falsa",
-    "motivo": "Basi di calcolo diverse: € 952.194,91 è l'importo ribassabile; € 1.453.252,54 del portale è 1.500.552,93 meno sicurezza e comprende la manodopera. Non è lo stesso dato.",
-    "perche_conta": "Per il ribasso va considerato il solo importo del disciplinare.",
+    "motivo": "Basi di calcolo diverse: il portale indica 'Importo base' comprensivo della manodopera (952.194,91 + 501.057,63 = 1.453.252,54), mentre il disciplinare indica la quota soggetta a ribasso. I dati sono coerenti.",
+    "perche_conta": "",
     "domanda_alla_stazione_appaltante": ""
    },
    {
-    "titolo": "Data della prima seduta pubblica",
+    "titolo": "Garanzia provvisoria obbligatoria vs non richiesta",
     "esito": "vera_rilevante",
-    "motivo": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza di presentazione offerte (17/01/2027). Il portale e il timing indicano apertura il 18/01/2027. Il dato dell'11/01 è impossibile rispetto alla scadenza, ed è verosimilmente un residuo del modello.",
-    "perche_conta": "Riguarda le scadenze: serve sapere quando si aprono le buste e quando presentare l'offerta.",
-    "domanda_alla_stazione_appaltante": "Si conferma che la prima seduta pubblica è il 18/01/2027 ore 09:00 come da portale e timing, e che la data dell'11/01/2027 del disciplinare è da considerarsi errata?"
+    "motivo": "Il disciplinare richiede la garanzia provvisoria a pena di esclusione e la elenca tra i documenti della busta A, ma riporta anche 'NON è richiesta la cauzione provvisoria' e la nota art. 53. L'importo è lasciato in bianco.",
+    "perche_conta": "Incide sui costi e sull'ammissione: la mancata presentazione, se richiesta, comporta l'esclusione.",
+    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è richiesta? In caso affermativo, per quale importo?"
    },
    {
-    "titolo": "CIG non assegnato nel disciplinare, presente sul portale",
-    "esito": "vera_minore",
-    "motivo": "Il disciplinare riporta il CIG ancora 'da acquisire'; il portale riporta BE5EDD1062. Il valore valido è quello del portale.",
-    "perche_conta": "Il CIG serve per il contributo ANAC e il PASSOE: usare quello del portale.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Tipo di procedura",
-    "esito": "vera_minore",
-    "motivo": "Il disciplinare parla di procedura aperta; 'procedura negoziata' compare solo nel titolo del modello di domanda, residuo di modello. Il portale conferma procedura aperta.",
-    "perche_conta": "Non cambia le condizioni di partecipazione, ma il modello va adattato.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Identificativo numerico della gara",
-    "esito": "vera_minore",
-    "motivo": "L'URL riporta codice=128863 e il titolo Gara #128769: sono identificativi diversi sulla stessa pagina; non incide sull'offerta.",
-    "perche_conta": "Utile solo per ritrovare la gara sulla piattaforma.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Codice opera G225 vs nome file g221",
-    "esito": "falsa",
-    "motivo": "Il codice G221 compare solo nel nome del file; i contenuti riportano G225. Differenza di denominazione del file.",
-    "perche_conta": "Nessun impatto.",
-    "domanda_alla_stazione_appaltante": ""
-   },
-   {
-    "titolo": "Garanzia provvisoria: obbligatoria o non richiesta",
+    "titolo": "Foro competente vs arbitrato",
     "esito": "vera_rilevante",
-    "motivo": "Il disciplinare dice che l'offerta è corredata a pena di esclusione da garanzia provvisoria (importo in bianco) e chiede il documento in busta A, ma una nota/alternativa indica che non è richiesta (art. 53 Codice).",
-    "perche_conta": "Omettere la garanzia può comportare esclusione; costituirla comporta costi.",
-    "domanda_alla_stazione_appaltante": "La garanzia provvisoria è richiesta? In caso affermativo, in quale importo?"
+    "motivo": "Il testo riporta due clausole alternative separate da 'oppure', senza indicare quale sia applicabile. Il Foro di Frosinone esclude l'arbitrato, l'altra prevede la clausola compromissoria ANAC.",
+    "perche_conta": "Determina la sede e le modalità di risoluzione delle controversie e i relativi costi e rischi.",
+    "domanda_alla_stazione_appaltante": "Quale clausola si applica: Foro di Frosinone o arbitrato presso la Camera arbitrale ANAC?"
    },
    {
-    "titolo": "Nome del criterio di aggiudicazione",
-    "esito": "falsa",
-    "motivo": "'Qualità prezzo' sul portale corrisponde all'offerta economicamente più vantaggiosa del disciplinare: stesso criterio.",
-    "perche_conta": "Nessun impatto.",
+    "titolo": "Corrispettivo a misura vs a corpo",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare riporta in parallelo i modelli di offerta (ribasso sull'elenco prezzi o sul prezzo complessivo) e le tre modalità A/B/C. Solo il punto 3.4 indica lavori a misura.",
+    "perche_conta": "Cambia il modo di formulare l'offerta economica, con rischio di esclusione se errata.",
+    "domanda_alla_stazione_appaltante": "Il corrispettivo è a misura con ribasso percentuale sull'elenco prezzi, o a corpo con ribasso sul prezzo complessivo?"
+   },
+   {
+    "titolo": "Codice identificativo della gara sul portale",
+    "esito": "vera_minore",
+    "motivo": "'Gara #128769' e codice=128863 nell'URL differiscono, ma il CIG BE5EDD1062 è coerente. È un identificativo interno del portale (la pagina è stata anche letta dall'URL citato).",
+    "perche_conta": "Non incide sull'offerta.",
     "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CIG: placeholder nel disciplinare vs CIG valorizzato nel portale",
+    "esito": "falsa",
+    "motivo": "Il disciplinare era predisposto prima dell'indizione ('da acquisire'); il portale riporta il CIG poi acquisito. Non è una contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice gara nel nome del file e nel disciplinare (g221 vs G225)",
+    "esito": "vera_minore",
+    "motivo": "Il nome del file riporta g221, il titolo G225: verosimile refuso nel nome del file, senza effetti sull'offerta.",
+    "perche_conta": "Nessun effetto su prezzo o requisiti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della prima seduta pubblica vs apertura offerte",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare fissa la prima seduta pubblica all'11/01/2027, prima della scadenza di presentazione delle offerte (17/01/2027): impossibile. Portale e timing indicano 18/01/2027. Prevale la data del portale.",
+    "perche_conta": "Una data precedente alla scadenza è errata; il concorrente deve fare riferimento al 18/01/2027 per l'apertura.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la prima seduta pubblica è il 18/01/2027 alle 09:00 e non l'11/01/2027?"
+   },
+   {
+    "titolo": "Termine di stipula del contratto",
+    "esito": "vera_minore",
+    "motivo": "'Non prima di 3247 giorni' è un evidente refuso (il termine ordinario è 32 giorni, con rinvio al D.Lgs. 209/2024); il termine massimo di 60 giorni è chiaro.",
+    "perche_conta": "Il refuso non cambia l'offerta, ma va corretto per la pianificazione della stipula.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il termine dilatorio è di 32 giorni e non 3247?"
+   },
+   {
+    "titolo": "Decorrenza della validità dell’offerta (180 giorni)",
+    "esito": "vera_minore",
+    "motivo": "Le due formulazioni (dalla data di presentazione o dalla scadenza del termine) differiscono di pochi giorni al massimo, sempre che l'offerta sia presentata prima della scadenza.",
+    "perche_conta": "Scarso impatto pratico, ma incide sulla durata della garanzia provvisoria.",
+    "domanda_alla_stazione_appaltante": "La validità di 180 giorni decorre dalla scadenza del termine di presentazione (17/01/2027)?"
    }
   ],
   "da_chiarire": [
    {
-    "titolo": "Varianti: non ammesse / ammesse",
+    "titolo": "Ricevuta contributo ANAC",
     "esito": "scartare",
-    "motivo": "Il testo dice 'Non sono ammesse offerte in variante'; l'alternativa è un residuo del modello."
+    "motivo": "Adempimento ordinario, nessuna anomalia."
    },
    {
-    "titolo": "Lavorazioni da eseguire direttamente (campi in bianco)",
+    "titolo": "Premio di accelerazione con importo non compilato",
     "esito": "tenere",
-    "motivo": "Campi in bianco sull'esecuzione diretta: incidono sul subappalto."
+    "motivo": "Importo massimo e articolo del CSA vuoti, con clausola alternativa 'oppure': non è chiaro se il premio sia applicabile."
    },
    {
-    "titolo": "Clausole sociali in bianco",
+    "titolo": "Garanzia provvisoria con importo in bianco",
+    "esito": "scartare",
+    "motivo": "Già trattato nella contraddizione sulla garanzia provvisoria."
+   },
+   {
+    "titolo": "Clausole sociali non compilate",
     "esito": "tenere",
-    "motivo": "Clausole sociali non compilate: possono comportare obblighi per l'impresa."
+    "motivo": "Il punto 3.8 richiama clausole sociali ma l'elenco è vuoto."
    },
    {
-    "titolo": "Termine di stipula del contratto",
+    "titolo": "Variazione del quinto",
     "esito": "scartare",
-    "motivo": "Nota a piè di pagina '32' riportata nel testo; stipula non prima di 32 giorni e entro 60 giorni: dato regolare."
+    "motivo": "Clausola standard di legge."
    },
    {
-    "titolo": "Soglia di sbarramento tecnica in bianco",
+    "titolo": "Soglia di sbarramento tecnica non compilata",
     "esito": "tenere",
-    "motivo": "Non indicata la soglia di sbarramento e i criteri: influisce sulla strategia dell'offerta tecnica."
+    "motivo": "Soglie e criteri non indicati: incidono sull'esclusione dall'apertura dell'offerta economica."
    },
    {
-    "titolo": "Coefficiente X della formula economica (0,80 0,85 0,90)",
+    "titolo": "Riparametrazione punteggi",
+    "esito": "scartare",
+    "motivo": "Rinvio standard senza anomalie."
+   },
+   {
+    "titolo": "Coefficiente X (0,80/0,85/0,90)",
     "esito": "tenere",
-    "motivo": "Il valore di X non è determinato: incide sul punteggio economico."
+    "motivo": "Il valore di X per la formula dell'offerta economica non è scelto."
    },
    {
-    "titolo": "Garanzia provvisoria importo in bianco",
+    "titolo": "Varianti non ammesse",
     "esito": "scartare",
-    "motivo": "Già trattata nella contraddizione sulla garanzia."
+    "motivo": "Il testo dichiara che non sono ammesse varianti; l'alternativa è un modello, con migliorie previste dai criteri tecnici."
    },
    {
-    "titolo": "Validità garanzia 180 giorni",
+    "titolo": "Lotti",
     "esito": "scartare",
-    "motivo": "Coerente con la validità dell'offerta di 180 giorni."
+    "motivo": "Clausola alternativa standard, appalto a lotto unico (Numero 1 sul portale)."
    },
    {
-    "titolo": "Premio di accelerazione",
-    "esito": "tenere",
-    "motivo": "Importo massimo e articolo del capitolato in bianco, con alternative: il premio potrebbe incidere sul prezzo."
-   },
-   {
-    "titolo": "Premio di accelerazione 0,06 per mille, massimo in bianco",
+    "titolo": "Autorizzazione clausola compromissoria",
     "esito": "scartare",
-    "motivo": "Duplicato del punto precedente."
+    "motivo": "Collegata alla questione foro/arbitrato già trattata."
    },
    {
-    "titolo": "Corrispettivo a corpo: valore non negoziale",
+    "titolo": "Timing offerta economica 28/01/2027",
     "esito": "scartare",
-    "motivo": "Già coperto dal dato corpo_misura."
+    "motivo": "Data indicativa, subordinata alla commissione."
+   },
+   {
+    "titolo": "Domicilio fiscale operatori non residenti",
+    "esito": "scartare",
+    "motivo": "Campo modello non applicabile."
    },
    {
     "titolo": "White list",
     "esito": "tenere",
-    "motivo": "Requisito di iscrizione indicato come inseribile solo in certi casi: verificare se applicabile; l'esclusione è a pena di esclusione."
+    "motivo": "Clausola condizionata ('inserire la seguente prescrizione'): chiarire se applicabile alle lavorazioni."
    },
    {
-    "titolo": "Timing apertura offerta economica 28/01/2027",
-    "esito": "scartare",
-    "motivo": "Data indicativa nel timing, non una discordanza."
+    "titolo": "Link progetto esecutivo Swisstransfer",
+    "esito": "tenere",
+    "motivo": "Link temporaneo a servizio esterno: verificare che sia ancora attivo."
    },
    {
-    "titolo": "Link progetto esecutivo",
+    "titolo": "Data/ora allegati portale",
     "esito": "scartare",
-    "motivo": "Informazione utile ma non è una discordanza."
+    "motivo": "Metadati senza rilevanza."
    },
    {
-    "titolo": "Pagina letta il 23/12/2026",
+    "titolo": "Titolo gara nel portale",
     "esito": "scartare",
-    "motivo": "Data di lettura, non una discordanza."
+    "motivo": "Nessuna discordanza."
+   },
+   {
+    "titolo": "Voce vuota",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione."
+   },
+   {
+    "titolo": "Voce vuota",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione."
+   },
+   {
+    "titolo": "Voce vuota",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione."
    }
   ],
   "segnalazioni": [
-   "La scadenza di presentazione del 17/01/2027 cade di domenica; verificare con la stazione appaltante, anche se coerente tra portale e disciplinare.",
-   "La prima seduta pubblica dell'11/01/2027 è antecedente alla scadenza di presentazione delle offerte: dato impossibile.",
-   "Il disciplinare contiene molti campi in bianco e alternative di modello non risolte (garanzia, foro, corrispettivo, clausole sociali, soglie): vanno chiariti prima di offrire.",
-   "Il termine per i chiarimenti (07/01/2027) lascia 10 giorni alla scadenza: coerente con il termine di sei giorni per le risposte."
+   "Il disciplinare contiene numerosi campi modello non compilati (importo garanzia, premio di accelerazione, clausole sociali, soglie di sbarramento, lavorazioni da eseguire direttamente): documento non rifinito.",
+   "La prima seduta pubblica dell'11/01/2027 cade prima della scadenza delle offerte (17/01/2027): data incompatibile.",
+   "'3247 giorni' per la stipula è un refuso evidente.",
+   "Il disciplinare riporta una lettera d'invito (punto 8) e riferimenti a 'busta A', residui di un modello di procedura diversa."
   ]
  }
 }
