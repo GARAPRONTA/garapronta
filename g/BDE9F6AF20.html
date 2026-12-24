@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Azienda Sanitaria Locale N. 2 Lanciano - Vasto - Chieti · Chieti · Abruzzo</div>
 <h1>Manutenzione edile e accessori di gestione degli immobili ASL · ASL Lanciano-Vasto-Chieti (accordo quadro, Chieti)</h1>
 <div class="imp">10.099.574 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 12/01/2027 16:00 · tra 20 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 1</span><span class="pill">Scadenza 12/01/2027 16:00 · tra 19 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Accordo quadro di 4 anni per la manutenzione edile, ordinaria e straordinaria, degli immobili in uso alla ASL Lanciano-Vasto-Chieti. L&#x27;elenco conta 103 siti, in gran parte presidi sanitari, e può ampliarsi con nuovi immobili. I lavori partono con Ordini di Lavoro, contabilizzati a misura sul Prezziario Regione Abruzzo; le opere in economia non superano il 20% di ogni ordine. In più c&#x27;è un servizio di pronto intervento tecnico con call center. In ospedale si lavora senza intralciare l&#x27;attività sanitaria, con orari concordati con il reparto, anche in giornate prefestive e festive e fuori orario, senza maggiori compensi; nelle emergenze l&#x27;intervento può essere richiesto anche di notte. Il tempo utile di ogni intervento è fissato solo nell&#x27;Ordine di Lavoro.</p>
@@ -107,7 +107,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Chiarimenti (14 giorni prima della scadenza)</th><td>29/12/2026 ore 16:00 <span style="color:#86868b">· tra 6 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>12/01/2027 ore 16:00 <span style="color:#86868b">· tra 20 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Chiarimenti (14 giorni prima della scadenza)</th><td>29/12/2026 ore 16:00 <span style="color:#c2410c">· tra 5 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>12/01/2027 ore 16:00 <span style="color:#86868b">· tra 19 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261229T160000"}, {"t": "Scadenza offerta", "d": "20270112T160000"}],T="Gara, procedura aperta, per la conclusione di un accordo quadro con un unico ope \u00b7 CIG BDE9F6AF20",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BDE9F6AF20.ics";a.click();}
