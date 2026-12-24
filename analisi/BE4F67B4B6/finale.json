@@ -1,0 +1,319 @@
+{
+ "cig": "BE4F67B4B6",
+ "pubblicata": "2026-12-16",
+ "anac": {
+  "importo": 201096,
+  "scadenza": "2027-02-08"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 201.095,65 € = 10.234,70 € + 190.860,95 € (bando/disciplinare); coincide con il valore ANAC (201.096,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo totale del contratto: 201.095,65 € = 10.234,70 € + 190.860,95 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/02/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (2 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "201.095,65 € = 10.234,70 € + 190.860,95 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 201.095,65 in bando e capitolato; anche lo schema di contratto, nelle premesse sul finanziamento, riporta 201.095,65 + IVA. Il valore 202.774,21 è un refuso isolato dello schema."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "€ 190.860,95 compresi costi della manodopera."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "€ 69.302,42 da bando e capitolato. Il quadro F1 (64.649,19) è al netto dei costi della sicurezza: non è una discordanza."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "€ 10.234,70 non soggetti a ribasso. Non segnalare la cifra di 4.653,26 come secondo importo di oneri: coincide, salvo 3 centesimi, con la differenza tra manodopera del bando e quella del quadro F1."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "A misura (bando e art. 3 del capitolato)."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "180 giorni naturali e consecutivi, salvo quanto offerto in offerta tecnica; il bando prevale sul fascicolo O1."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Confermati OG2 classifica I e scorporabile OG11 € 36.131,59. Errato 'SOA richiesta per entrambe': OG11 è sotto 150.000 euro, i requisiti sono quelli dell'art. 28 All. II.12 (lavori analoghi, costo del personale, ecc.) o la SOA; se mancano vanno coperti incrementando la prevalente, con subappalto obbligatorio di OG11."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Offerta economicamente più vantaggiosa; offerta economica 15 punti; ribasso con due decimali."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Obbligatorio a pena di esclusione con prenotazione telefonica: confermato. Nel contesto si legge solo la data del 21/01/2027; 26/01 e 28/01 vanno riscontrate sul bando."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "08/02/2027 ore 13:00 su SATER."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "29/01/2027 ore 12:00, solo tramite SATER."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati: nessuna provvisoria, definitiva 5%, preesistenti 500.000, demolizione 50.000, RC 5% tra 500.000 e 5.000.000; opere pari al valore di aggiudicazione. Non visibili nei contesti il termine di 10 giorni per la CAR e lo svincolo fino all'80%."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Unione dei Comuni della Bassa Romagna per il Comune di Bagnacavallo; RUP Arch. Gabriele Bellini. Paga il Comune."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "TAR Bologna per la giurisdizione amministrativa e Foro di Ravenna per i diritti soggettivi in esecuzione: confermati e non in contraddizione (materie diverse). Non visibili nei contesti il termine di dieci giorni per il ricorso e l'esclusione dell'arbitrato."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati il 50,1% di OG2 in esecuzione diretta, la subappaltabilità del resto e di OG11 e l'obbligo di dichiarare il subappalto di OG11 se non posseduta. La quota PMI del 20% non è visibile nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo totale del contratto",
+    "esito": "vera_minore",
+    "motivo": "202.774,21 compare solo nelle premesse dello schema di contratto; bando, capitolato e lo stesso schema riportano 201.095,65. La base d'offerta non cambia.",
+    "perche_conta": "Refuso da correggere prima della firma del contratto.",
+    "domanda_alla_stazione_appaltante": "Confermate che l'importo dell'appalto è € 201.095,65 e che € 202.774,21 nello schema di contratto è un refuso?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "201.095,65 € = 10.234,70 € + 190.860,95 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Costo della manodopera",
+    "esito": "falsa",
+    "motivo": "Basi diverse: il quadro F1 è al netto dei costi della sicurezza. La differenza (4.653,23) coincide in pratica con la cifra 4.653,26 del PSC, verosimilmente la manodopera degli oneri di sicurezza.",
+    "perche_conta": "Il valore di riferimento resta 69.302,42.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Corpo o misura",
+    "esito": "vera_minore",
+    "motivo": "Frase residua sui lavori a corpo nel capitolato; art. 3 e bando stabiliscono l'appalto interamente a misura e il bando prevale.",
+    "perche_conta": "La contabilità è a misura.",
+    "domanda_alla_stazione_appaltante": "Confermate che tutte le lavorazioni, comprese le migliorie offerte, seguono quanto previsto dal bando per un appalto a misura, senza parti a corpo?"
+   },
+   {
+    "titolo": "Durata dei lavori",
+    "esito": "vera_minore",
+    "motivo": "I 120 giorni sono solo una stima nel fascicolo dell'opera; bando e capitolato fissano 180 giorni e il bando prevale.",
+    "perche_conta": "Il termine contrattuale è 180 giorni, salvo offerta tecnica.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pagamento del saldo",
+    "esito": "vera_rilevante",
+    "motivo": "Schema di contratto: saldo non oltre il 90° giorno dal certificato di regolare esecuzione. Capitolato: 30 giorni dall'esito positivo del collaudo, salvo diverso termine concordato non oltre 60.",
+    "perche_conta": "Incide sui tempi di incasso del saldo.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine di pagamento della rata di saldo: 30 giorni (capitolato) o 90 giorni (schema di contratto)?"
+   },
+   {
+    "titolo": "Collaudo o certificato di regolare esecuzione",
+    "esito": "falsa",
+    "motivo": "L'art. 32 sostituisce il collaudo con il certificato di regolare esecuzione; l'art. 16 usa la formula generale di legge.",
+    "perche_conta": "Vale il certificato di regolare esecuzione, entro tre mesi dall'ultimazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Conto finale dei lavori",
+    "esito": "vera_minore",
+    "motivo": "3 mesi nello schema, 45 giorni nel capitolato; è un adempimento del direttore dei lavori.",
+    "perche_conta": "Può spostare leggermente la liquidazione del saldo.",
+    "domanda_alla_stazione_appaltante": "Il conto finale è redatto entro 45 giorni o entro 3 mesi dall'ultimazione?"
+   },
+   {
+    "titolo": "Penale giornaliera",
+    "esito": "vera_rilevante",
+    "motivo": "0,5 per mille nello schema di contratto contro 0,5% nel capitolato: un rapporto di dieci volte. Lo 0,5% è fuori dall'intervallo dell'art. 126 del Codice (0,5-1,5 per mille), quindi è verosimilmente un refuso. Il contesto del bando non è fornito.",
+    "perche_conta": "Sul netto contrattuale cambia di dieci volte il costo di ogni giorno di ritardo; tetto 10%.",
+    "domanda_alla_stazione_appaltante": "Confermate che la penale giornaliera è lo 0,5 per mille e non lo 0,5% dell'importo netto contrattuale?"
+   },
+   {
+    "titolo": "Finanziamento dell'opera",
+    "esito": "falsa",
+    "motivo": "Entrambi citano il bando SRD09; lo schema lo riassume come contributo regionale senza escludere risorse comunali.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Somma assicurata per demolizione (CAR)",
+    "esito": "falsa",
+    "motivo": "Lo schema è un modello con campi da compilare e le due opzioni; capitolato e bando fissano 50.000 euro.",
+    "perche_conta": "La polizza va fatta con 50.000 euro.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riscaldamento della sala azzurra",
+    "esito": "falsa",
+    "motivo": "Il criterio A chiede espressamente una proposta integrativa alternativa al progetto, mantenendo i termoconvettori e aggiungendo una pompa di calore dedicata.",
+    "perche_conta": "È una miglioria premiata, non un errore.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ingressi esterni",
+    "esito": "falsa",
+    "motivo": "La voce PVC dell'elenco prezzi non risulta dai contesti riferita agli stessi accessi esterni per cui la relazione prevede l'alluminio.",
+    "perche_conta": "Non dimostrata una discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del PSC",
+    "esito": "vera_minore",
+    "motivo": "PSC datato 10/11/2025 con inizio presunto 01/06/2026, ormai passato; progetto di settembre 2026.",
+    "perche_conta": "Cronoprogramma del PSC da aggiornare; non cambia l'offerta.",
+    "domanda_alla_stazione_appaltante": "Qual è la data prevista di consegna dei lavori e il PSC sarà aggiornato?"
+   },
+   {
+    "titolo": "Linee aeree di media tensione",
+    "esito": "vera_rilevante",
+    "motivo": "Il PSC elenca una linea aerea di media tensione tra le interferenze e altrove ne nega la presenza.",
+    "perche_conta": "Rischio elettrico per ponteggi e piattaforme: possibili protezioni, distanze o disalimentazione. Da verificare al sopralluogo.",
+    "domanda_alla_stazione_appaltante": "È presente una linea elettrica aerea di media tensione vicino al cantiere? Se sì, quali misure sono previste e chi ne sostiene il costo?"
+   },
+   {
+    "titolo": "Impianto di riscaldamento",
+    "esito": "vera_minore",
+    "motivo": "Il PSC riporta una scheda generica con caldaia a gas; la relazione tecnica prevede la sostituzione dei termoconvettori con ventilconvettori.",
+    "perche_conta": "Valgono progetto e computo.",
+    "domanda_alla_stazione_appaltante": "Confermate che non è prevista alcuna nuova caldaia a gas?"
+   },
+   {
+    "titolo": "Balconi e parapetti",
+    "esito": "vera_minore",
+    "motivo": "Scheda generica del PSC sulle ringhiere dei balconi; la relazione prevede parapetti sulla scala di ingresso.",
+    "perche_conta": "Dettaglio di PSC.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Destinazione d'uso dell'edificio",
+    "esito": "vera_minore",
+    "motivo": "'Edificio scolastico' nel piano di manutenzione è un refuso.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del DM sui CAM",
+    "esito": "vera_minore",
+    "motivo": "Nella stessa relazione CAM compaiono DM 25 e DM 24 novembre 2025.",
+    "perche_conta": "Refuso; la discordanza che può contare è quella con il DM 23/06/2022 citato dal capitolato.",
+    "domanda_alla_stazione_appaltante": "Quali CAM edilizia si applicano: DM 24 novembre 2025 (relazione CAM) o DM 23 giugno 2022 (capitolato)?"
+   },
+   {
+    "titolo": "Indirizzo della stazione appaltante",
+    "esito": "vera_minore",
+    "motivo": "Piazza della Libertà 12 e 16; il bando indica il 12.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tolleranza della temperatura ambiente",
+    "esito": "falsa",
+    "motivo": "Parametri diversi: scostamento di misura rispetto al progetto e limite massimo di legge.",
+    "perche_conta": "Riguarda la manutenzione.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Oneri di sicurezza: seconda cifra non chiarita",
+    "esito": "scartare",
+    "motivo": "Verosimilmente è la manodopera compresa negli oneri: 64.649,19 + 4.653,26 = 69.302,45."
+   },
+   {
+    "titolo": "Lavorazioni del PSC non previste dal progetto",
+    "esito": "tenere",
+    "motivo": "Il PSC cita fondazioni con soletta in cls e l'allaccio di un'abitazione, estranei al progetto."
+   },
+   {
+    "titolo": "Ambito reale dell'intervento",
+    "esito": "scartare",
+    "motivo": "Il fascicolo O1 non riguarda la sola sala azzurra: cita anche bagno disabili, barriere e riscaldamento."
+   },
+   {
+    "titolo": "Impresa esecutrice e progettisti non nominati",
+    "esito": "scartare",
+    "motivo": "Normale prima della gara."
+   },
+   {
+    "titolo": "Sopralluogo: date e modalità",
+    "esito": "scartare",
+    "motivo": "Il bando è esplicito; è un dato, non un dubbio."
+   },
+   {
+    "titolo": "Parità in graduatoria",
+    "esito": "scartare",
+    "motivo": "Regola chiara del bando."
+   },
+   {
+    "titolo": "Riferimento del protocollo di legalità",
+    "esito": "scartare",
+    "motivo": "Bando e istanza coincidono: 'G.U.' è la Giunta dell'Unione, non la Gazzetta Ufficiale."
+   },
+   {
+    "titolo": "Zona climatica dei serramenti",
+    "esito": "tenere",
+    "motivo": "La voce PVC è indicata per zona A-B con Uw fino a 2,60, mentre per i serramenti in alluminio è indicata la zona E."
+   },
+   {
+    "titolo": "Quantità diverse tra elenco prezzi e computo",
+    "esito": "scartare",
+    "motivo": "I contesti non confermano le quantità indicate."
+   },
+   {
+    "titolo": "Elaborati grafici non leggibili",
+    "esito": "scartare",
+    "motivo": "Nota interna di lettura."
+   },
+   {
+    "titolo": "Pagina del portale letta solo in parte",
+    "esito": "scartare",
+    "motivo": "Nota interna."
+   },
+   {
+    "titolo": "Cronoprogramma e data di inizio lavori",
+    "esito": "scartare",
+    "motivo": "Doppione della discordanza sulla data del PSC."
+   },
+   {
+    "titolo": "Equivalenza CCNL",
+    "esito": "scartare",
+    "motivo": "Regola chiara (F012 per la prevalente, C011 per OG11): è un adempimento, non un dubbio."
+   },
+   {
+    "titolo": "Dichiarazione sull'uso di IA e oscuramento",
+    "esito": "scartare",
+    "motivo": "Adempimenti chiari, da riportare tra le dichiarazioni e non tra i dubbi."
+   }
+  ],
+  "segnalazioni": [
+   "Il capitolato (clausola ambientale) richiama i CAM edilizia del DM 23/06/2022, mentre la relazione CAM applica il DM 24/11/2025: chiedere quale vale.",
+   "L'ultima giornata di sopralluogo indicata (28/01/2027) precede di un giorno il termine dei quesiti (29/01/2027 ore 12:00): conviene fare il sopralluogo il 21/01.",
+   "Nello schema di contratto il campo CAR per opere preesistenti è in bianco ('intero valore a nuovo'): vale l'importo di 500.000 euro di bando e capitolato."
+  ]
+ }
+}

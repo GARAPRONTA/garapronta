@@ -88,3 +88,8 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Le gare si leggono con il piano Claude, non più con le API a consumo (credito finito): procedura in `pipeline/LETTURA_PIANO.md`, due attività programmate (notte e mattina). Motore in `pipeline/motore_analisi.txt`.
 - L'email parte quando l'attività del mattino pubblica `resoconti/AAAA/MM/GG.mattino`; altrimenti dal paracadute delle 8:37 (in pratica 9:10-9:40).
 - Con molti abbonati paganti va rivalutata l'API: il piano ha un limite d'uso.
+
+## Aggiornamento 24/12/2026, sera
+- Schede d'esempio fuori da Lazio e Abruzzo, lette per intero col piano: BE5269568B San Donato Milanese, BE3F94F827 INPS Treviso, BE1CA3558B Cotignola, BE4F67B4B6 Bagnacavallo, BE5994B024 Porto di Ravenna, BE5D98D71A Aradeo.
+- Consumo misurato: circa 1 milione di token a gara (tutti gli agenti sommati), 6 gare in circa 25 minuti lavorando in parallelo.
+- Corretto: file di Google Drive oltre 100 MB, link cloud spezzati a fine riga, progetto non sceso segnalato come mancante.

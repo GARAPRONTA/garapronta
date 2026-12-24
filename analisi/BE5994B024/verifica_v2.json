@@ -1,0 +1,282 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "€ 9.000.000,00 non imponibile IVA (art. 9, co. 1, n. 6, d.P.R. 633/72), comprensivo di € 330.000,00 di costi della sicurezza: confermato da disciplinare e CSA. È un tetto massimo di spesa."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "Ribasso sui prezzi unitari al netto della sicurezza: ECO A per il servizio a corpo, Elenchi Prezzi DEI 2026 e Prezziario Regionale Emilia-Romagna 2026 per i lavori a misura."
+  },
+  "manodopera": {
+   "esito": "confermato",
+   "nota": "€ 3.468.000,00, pari al 40% di € 8.670.000,00; non ribassabili salvo le ragioni indicate nel disciplinare."
+  },
+  "oneri_sicurezza": {
+   "esito": "confermato",
+   "nota": "€ 330.000,00 (202.500 lavori + 127.500 interferenze servizi), come da tabella di disciplinare e CSA. Il dato di 336.000 € del PIP_A è una stima sommaria."
+  },
+  "corpo_misura": {
+   "esito": "confermato",
+   "nota": "Servizio a corpo € 3.400.000,00 e lavori a misura € 5.270.000,00, più € 330.000,00 di sicurezza = € 9.000.000,00. Il testo dell'ECO A riporta invece € 4.000.000,00 per il canone."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "4 anni dalla sottoscrizione; possibile estensione fino a 6 mesi agli stessi prezzi, patti e condizioni (schema AQ, art. 15), senza superare l'importo massimo; cessazione anticipata al raggiungimento del tetto."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "dubbio",
+   "nota": "Nei contesti risultano OG10 IV bis (€ 2.948.000 con sicurezza) e OG3 III bis; OG11 può coprire OS30 con classifica idonea. Le classifiche di OS19 e OS30 non sono visibili nei contesti. La nota * del disciplinare ammette l'incremento di un quinto (classifica IV fino a € 3.098.400, classifica II fino a € 619.200): chiarire a quali categorie si applica."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "OEPV miglior rapporto qualità/prezzo: 70 tecnica, 30 economica. La ripartizione 41/5/24 non è visibile nei contesti (la somma è coerente con 70)."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Nessuna visita dei luoghi richiesta. La presa visione della documentazione riservata è necessaria: inviare l'Impegno alla Riservatezza entro il 14.01.2027."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "02.02.2027 ore 13:00; prima seduta 03.02.2027 ore 10:00; data coerente con la pagina del portale."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "Quesiti entro il 21.01.2027 ore 13:00 tramite PAD; risposte entro il 26.01.2027."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Provvisoria 2% = € 180.000,00 confermata, con riduzioni ex art. 106, co. 8, e definitiva ex art. 117. La validità di 180 giorni e le percentuali di riduzione non sono visibili nei contesti."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "Autorità di Sistema Portuale del Mare Adriatico centro settentrionale, Via Antico Squero 31, Ravenna; RUP Ing. Marco Farinatti."
+  },
+  "foro_controversie": {
+   "esito": "confermato",
+   "nota": "Gara: Tribunale Amministrativo di Bologna; contratto: Tribunale di Ravenna in via esclusiva, arbitrato escluso. Le soglie dell'accordo bonario non sono visibili nei contesti."
+  },
+  "subappalto": {
+   "esito": "dubbio",
+   "nota": "Confermati: indicazione riferita ai contratti applicativi (in mancanza il subappalto è vietato), limite del 49,99% sulla categoria prevalente dei lavori, divieto di sostanziale sostituzione nei servizi. La quota minima del 20% alle PMI e l'esclusione del subappalto necessario non risultano per intero dai contesti."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Tipo di procedura",
+   "esito": "falsa",
+   "motivo": "Procedura aperta è il tipo di gara; 'senza successivo confronto competitivo' descrive il funzionamento dell'Accordo Quadro. Sono dati diversi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Codice CUI",
+   "esito": "falsa",
+   "motivo": "Il frontespizio riporta CUI L92033190395202600018 e CIG BE5994B024; la citazione 'CUI: BE5994B024' non è ritrovata negli originali.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo del canone servizi",
+   "esito": "vera_rilevante",
+   "motivo": "Il testo dell'ECO A indica € 4.000.000,00 per le attività a canone; la tabella dello stesso ECO A, il disciplinare e il CSA indicano € 3.400.000,00.",
+   "perche_conta": "È la base del servizio a corpo su cui si applica il ribasso e incide sulla stima dei ricavi e dell'organizzazione.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che l'importo complessivo a base di gara delle attività a canone è di € 3.400.000,00 e che l'indicazione di € 4.000.000,00 nel testo dell'ECO A è un refuso."
+  },
+  {
+   "titolo": "Oneri di sicurezza",
+   "esito": "vera_minore",
+   "motivo": "Il PIP_A indica 336.000 € come stima sommaria (3,8% dei lavori); disciplinare e CSA fissano € 330.000,00.",
+   "perche_conta": "La base di gara resta quella di disciplinare e CSA; la sicurezza è determinata per ogni contratto applicativo.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare l'importo di € 330.000,00 per i costi della sicurezza non soggetti a ribasso."
+  },
+  {
+   "titolo": "Tempi di reperibilità",
+   "esito": "vera_rilevante",
+   "motivo": "Il CSA indica 2 ore per le emergenze in reperibilità senza distinguere per impianto; la tabella del disciplinare (riferita al CSA) fissa 24 ore lavorative per videosorveglianza, pannelli a messaggio variabile e stazioni meteo e 2 ore solari per gli altri sistemi.",
+   "perche_conta": "Cambia l'organizzazione della reperibilità, il rischio di inadempienza e i tempi da offrire nel criterio premiale.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare se per videosorveglianza, pannelli a messaggio variabile e stazioni meteo il tempo massimo di intervento è di 24 ore lavorative anche in caso di emergenza, o di 2 ore come indicato nel CSA."
+  },
+  {
+   "titolo": "Tempi per interventi non bloccanti",
+   "esito": "vera_minore",
+   "motivo": "Il PIM_A (prime indicazioni di manutenzione) dà tempi di inizio intervento per classi generiche; il CSA impone la risoluzione delle segnalazioni non bloccanti in reperibilità entro 3 giorni lavorativi.",
+   "perche_conta": "Per gli obblighi contrattuali va considerato il termine del CSA.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che per le segnalazioni non bloccanti prevale il termine di risoluzione di 3 giorni lavorativi previsto dal CSA."
+  },
+  {
+   "titolo": "Periodicità della reportistica",
+   "esito": "falsa",
+   "motivo": "Sono report diversi: report settimanali e mensili dal portale dati e report trimestrale alla Stazione Appaltante su contratti applicativi e livelli di servizio.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Sopralluogo e consegna relazioni",
+   "esito": "vera_minore",
+   "motivo": "Il CSA parla di consegna delle relazioni e planimetrie in sede di sopralluogo; il disciplinare non richiede visite e prevede la presa visione su piattaforma di file sharing previo Impegno alla Riservatezza.",
+   "perche_conta": "La modalità operativa è quella del disciplinare: Impegno alla Riservatezza entro il 14.01.2027.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che relazioni specialistiche e planimetrie sono rese disponibili solo tramite file sharing, senza sopralluogo."
+  },
+  {
+   "titolo": "Indirizzo PEC della Direzione Tecnica",
+   "esito": "falsa",
+   "motivo": "Sono indirizzi riportati nelle intestazioni di documenti diversi; chiarimenti e offerte passano comunque dalla piattaforma telematica.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Elaborato di riferimento per segnalamenti e controllo accessi",
+   "esito": "vera_minore",
+   "motivo": "L'ECO A associa i pannelli a messaggio variabile a IMP_B_2026, che è la relazione dei segnalamenti marittimi; il CSA elenca IMP_F_2026 per i pannelli. Il caso del controllo accessi non risulta dai contesti.",
+   "perche_conta": "È un refuso di rinvio: l'importo e il capitolo CSA sono indicati.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che per i pannelli a messaggio variabile la relazione di riferimento è la IMP_F_2026."
+  },
+  {
+   "titolo": "Norma NIS2 di riferimento",
+   "esito": "falsa",
+   "motivo": "La citazione del disciplinare non è ritrovata negli originali.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Classifiche SOA OG10",
+   "esito": "falsa",
+   "motivo": "Il CSA indica OG10 IV bis per € 2.948.000; la nota del disciplinare riguarda l'incremento di un quinto e non è un diverso importo. L'importo di € 3.500.000 non è confermato dai contesti.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimenti CAM illuminazione",
+   "esito": "falsa",
+   "motivo": "Il DM 27 settembre 2017 (forniture e progettazione dell'illuminazione pubblica) e il DM 28 marzo 2018 (servizio di illuminazione pubblica) hanno oggetti diversi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CAM richiamati nell'ECO A",
+   "esito": "vera_minore",
+   "motivo": "L'ECO A richiama il DM 24 dicembre 2015 relativo agli edifici; il CSA richiama il DM 28 marzo 2018 per il servizio di illuminazione pubblica.",
+   "perche_conta": "Incide al più sulle specifiche ambientali da rispettare, non su importi o requisiti.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare quali decreti CAM si applicano alle attività a canone."
+  },
+  {
+   "titolo": "Revisione degli elaborati",
+   "esito": "falsa",
+   "motivo": "La tabella revisioni del GEN_A contiene anche la revisione 3 del 30/10/2026, come il CSA.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Schema tipo della garanzia per l'anticipazione",
+   "esito": "vera_minore",
+   "motivo": "Il contratto applicativo richiama lo Schema Tipo 1.3 del DM 31/2018, il regolamento lo Schema Tipo 1.3 del DM 193/2022.",
+   "perche_conta": "Riguarda il modello di polizza da richiedere al garante per l'anticipazione.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che la garanzia per l'anticipazione va redatta secondo lo Schema Tipo 1.3 del DM 16 settembre 2022, n. 193."
+  },
+  {
+   "titolo": "Elenco prezzi di riferimento",
+   "esito": "vera_minore",
+   "motivo": "Lo schema di AQ cita gli Elenchi Prezzi DEI 2026, il modello di contratto applicativo il DEI 1° semestre 2026: la seconda è una specificazione.",
+   "perche_conta": "L'edizione del listino incide sui prezzi dei lavori a misura.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che per i lavori a misura si applica il prezziario DEI del 1° semestre 2026."
+  },
+  {
+   "titolo": "Forza maggiore per calamità",
+   "esito": "falsa",
+   "motivo": "Sono clausole su istituti diversi: l'art. 16.5 riguarda la forza maggiore nelle sospensioni, l'art. 24.3 i danni di forza maggiore.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Base normativa del contratto applicativo",
+   "esito": "vera_minore",
+   "motivo": "Il modello richiama l'art. 32, co. 14, del D.Lgs. 50/2016 per la firma; il secondo richiamo non è ritrovato negli originali. Il riferimento è superato.",
+   "perche_conta": "Refuso formale senza effetti su offerta o esecuzione.",
+   "domanda_alla_stazione_appaltante": "Si chiede di aggiornare il richiamo al D.Lgs. 36/2023 nel modello di contratto applicativo."
+  },
+  {
+   "titolo": "Termine di erogazione dell'anticipazione",
+   "esito": "vera_minore",
+   "motivo": "Il regolamento indica l'erogazione entro 15 giorni dall'inizio lavori e, per la fattura di anticipo, 30 giorni dalla verifica positiva della polizza.",
+   "perche_conta": "Incide sui tempi di incasso dell'anticipazione del 20%.",
+   "domanda_alla_stazione_appaltante": "Si chiede di chiarire se l'anticipazione è pagata entro 15 giorni dall'effettivo inizio dei lavori o entro 30 giorni dalla verifica della polizza."
+  },
+  {
+   "titolo": "Norma sulla tracciabilità",
+   "esito": "falsa",
+   "motivo": "Entrambe le citazioni non sono ritrovate negli originali.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimenti agli articoli dell'Accordo Quadro",
+   "esito": "falsa",
+   "motivo": "I contesti mostrano i rinvii ma non il contenuto degli articoli richiamati: l'errore non è confermato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Nota * sulle classifiche SOA",
+   "esito": "tenere",
+   "motivo": "Da capire a quali categorie si applica l'incremento di un quinto: con classifica IV (fino a € 3.098.400) si coprirebbe l'importo OG10 di € 2.948.000, mentre è indicata la IV bis."
+  },
+  {
+   "titolo": "Tipologia appalto sul portale",
+   "esito": "scartare",
+   "motivo": "Classificazione del portale; la natura mista è chiara nei documenti."
+  },
+  {
+   "titolo": "Schema AQ non definitivo",
+   "esito": "scartare",
+   "motivo": "Campi vuoti normali in uno schema di contratto; il riferimento rotto è solo formale."
+  },
+  {
+   "titolo": "Riferimento a caserma nel PIP_A",
+   "esito": "scartare",
+   "motivo": "Citazione non ritrovata negli originali."
+  },
+  {
+   "titolo": "Ritenute di garanzia",
+   "esito": "scartare",
+   "motivo": "Il riferimento è completo: art. 11, co. 6, del Codice."
+  },
+  {
+   "titolo": "Riferimenti normativi superati",
+   "esito": "scartare",
+   "motivo": "Citazione non ritrovata negli originali."
+  },
+  {
+   "titolo": "Rinvio all'art. 20.9",
+   "esito": "scartare",
+   "motivo": "Errore di rinvio non dimostrato dai contesti."
+  },
+  {
+   "titolo": "Perimetro esclusi dal contratto",
+   "esito": "scartare",
+   "motivo": "L'esclusione è chiara: rete di trasporto dati di competenza di terzi."
+  },
+  {
+   "titolo": "Foro competente",
+   "esito": "scartare",
+   "motivo": "TAR per la gara e Tribunale ordinario per il contratto sono competenze distinte e coerenti."
+  },
+  {
+   "titolo": "Avvalimento premiale",
+   "esito": "scartare",
+   "motivo": "La regola è chiara, nulla da chiarire."
+  },
+  {
+   "titolo": "Impegno alla riservatezza",
+   "esito": "tenere",
+   "motivo": "Scadenza operativa da evidenziare: 14.01.2027, necessaria per la presa visione della documentazione."
+  }
+ ],
+ "segnalazioni": [
+  "Termine per l'Impegno alla Riservatezza (14.01.2027) anteriore alla scadenza quesiti (21.01.2027) e offerte (02.02.2027): va inviato per tempo.",
+  "Regolamento tecnico amministrativo: 'L'erogazione della garanzia è subordinata alla costituzione...' è un probabile refuso per 'erogazione dell'anticipazione'.",
+  "GEN_A: gli elaborati sono indicati come 'Rev.3 - AGO 2026', mentre la revisione 3 è datata 30/10/2026 (refuso senza effetti)."
+ ]
+}

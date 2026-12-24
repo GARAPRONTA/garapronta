@@ -1,0 +1,338 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "490.000,00 euro è il totale dell'operazione del quadro economico; l'importo a base di gara è 373.654,34 euro IVA esclusa (362.771,20 lavori più 10.883,14 sicurezza)."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "Confermati 362.771,20 euro, di cui manodopera 105.424,56; sicurezza 10.883,14 non ribassabile."
+  },
+  "manodopera": {
+   "esito": "confermato",
+   "nota": "105.424,56 euro (bando e TAV 6B). Lo 0,00 della pagina di gara è un campo del portale non allineato ai documenti."
+  },
+  "oneri_sicurezza": {
+   "esito": "confermato",
+   "nota": "10.883,14 euro (bando, pagina di gara, PSC). I 2.916,18 euro del CSA sono un refuso."
+  },
+  "corpo_misura": {
+   "esito": "confermato",
+   "nota": "Contratto a corpo (CSA e disciplinare)."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "120 giorni naturali e consecutivi dal verbale di consegna; consegna entro 45 giorni dalla stipula."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "confermato",
+   "nota": "OG3 classifica II, 362.771,20 euro. La segnaletica stradale non luminosa è citata dal bando senza importo."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (bando, disciplinare, portale). Il 'minor prezzo' del CSA e il 'solo prezzo' dello schema di contratto sono in contrasto."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Obbligatorio a pena di esclusione; richiesta entro 21/01/2027 ore 12:00. Modalità discordanti: email (disciplinare) o piattaforma (bando)."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "31/01/2027 ore 12:00, apertura 01/02/2027 ore 09:00 (pagina di gara). Il 31/01/2027 è una domenica."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "21/01/2027 ore 12:00."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Confermate provvisoria 7.255,42 euro, validità 180 giorni e definitiva 5%. Il massimale RC terzi di 500.000,00 euro non compare nel contesto fornito."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "Comune di Aradeo, RUP ing. Salvatore Donadei."
+  },
+  "foro_controversie": {
+   "esito": "confermato",
+   "nota": "TAR di Lecce per la procedura; foro di Lecce per il contratto, arbitrato escluso."
+  },
+  "subappalto": {
+   "esito": "confermato",
+   "nota": "Massimo 49%, da indicare in offerta; vietato l'affidamento integrale."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Criterio di aggiudicazione",
+   "esito": "vera_rilevante",
+   "motivo": "Bando e disciplinare: offerta economicamente più vantaggiosa qualità/prezzo; CSA: minor prezzo.",
+   "perche_conta": "Cambia il modo di costruire l'offerta: serve l'offerta tecnica con le migliorie.",
+   "domanda_alla_stazione_appaltante": "Si conferma che l'aggiudicazione avviene con il criterio qualità/prezzo di bando e disciplinare e che il riferimento del CSA al minor prezzo è un refuso?"
+  },
+  {
+   "titolo": "Importo complessivo della gara",
+   "esito": "falsa",
+   "motivo": "490.000,00 è il totale dell'operazione (quadro economico), 373.654,34 è l'importo a base di gara: dati diversi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo complessivo: titolo della pagina e valore del portale",
+   "esito": "falsa",
+   "motivo": "Totale dell'intervento contro valore dell'appalto: dati diversi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo base: schema di contratto e computo",
+   "esito": "falsa",
+   "motivo": "373.654,34 comprende gli oneri di sicurezza, 362.771,20 no.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Costo della manodopera",
+   "esito": "falsa",
+   "motivo": "La manodopera è compresa nei lavori a corpo ed è dichiarata ribassabile: le due affermazioni sono compatibili.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Costo della manodopera: pagina di gara e computo",
+   "esito": "vera_minore",
+   "motivo": "Il portale mostra 0,00; bando, CSA e TAV 6B indicano 105.424,56 euro.",
+   "perche_conta": "Fa fede il valore dei documenti; in offerta vanno indicati i propri costi della manodopera.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il costo della manodopera è 105.424,56 euro e non 0,00 come nella pagina di gara?"
+  },
+  {
+   "titolo": "Lavori a corpo e lavori a ribasso",
+   "esito": "vera_minore",
+   "motivo": "Le voci del CSA (257.343,64 + 105.424,56) danno 362.768,20 contro 362.771,20: scarto di 3,00 euro.",
+   "perche_conta": "Refuso senza effetto pratico: il bando fissa 362.771,20 euro.",
+   "domanda_alla_stazione_appaltante": "Si conferma che i lavori soggetti a ribasso sono 362.771,20 euro?"
+  },
+  {
+   "titolo": "Durata di validità dell'offerta",
+   "esito": "vera_minore",
+   "motivo": "6 mesi dal 31/01/2027 e 180 giorni differiscono di circa un giorno.",
+   "perche_conta": "Conviene far valere validità e cauzione per il periodo più lungo.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Titolare del trattamento dei dati",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare nomina il Comune di Maglie, la stazione appaltante è Aradeo: residuo di modello.",
+   "perche_conta": "Riguarda solo l'informativa privacy.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il titolare del trattamento è il Comune di Aradeo?"
+  },
+  {
+   "titolo": "Riferimento normativo dell'incentivo",
+   "esito": "falsa",
+   "motivo": "Il quadro economico cita l'art. 45 per l'incentivo; lo schema di contratto richiama il D.Lgs. 50/2016 come normativa generale: non è lo stesso dato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Garanzia provvisoria",
+   "esito": "vera_rilevante",
+   "motivo": "Il CSA la esclude; bando e disciplinare chiedono 7.255,42 euro.",
+   "perche_conta": "Chi seguisse il CSA presenterebbe l'offerta senza cauzione.",
+   "domanda_alla_stazione_appaltante": "Si conferma che è dovuta la garanzia provvisoria di 7.255,42 euro indicata da bando e disciplinare?"
+  },
+  {
+   "titolo": "Revisione prezzi",
+   "esito": "vera_rilevante",
+   "motivo": "CSA: soglia 5% e riconoscimento all'80%; disciplinare: soglia 3% e 90% dell'eccedenza.",
+   "perche_conta": "Cambia il rischio sull'aumento dei costi, in particolare del bitume.",
+   "domanda_alla_stazione_appaltante": "Quale clausola di revisione prezzi sarà inserita nel contratto: 3% e 90% (disciplinare) o 5% e 80% (CSA)?"
+  },
+  {
+   "titolo": "Categorie della Tabella A",
+   "esito": "vera_minore",
+   "motivo": "La somma delle categorie è 362.771,06 contro 362.771,20: scarto di 0,14 euro.",
+   "perche_conta": "Arrotondamento senza effetto.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Categoria scorporabile",
+   "esito": "vera_minore",
+   "motivo": "Il bando cita la segnaletica senza importo, il CSA non indica scorporabili; OG3 vale il 100%.",
+   "perche_conta": "La qualificazione richiesta resta OG3 classifica II.",
+   "domanda_alla_stazione_appaltante": "La segnaletica stradale non luminosa ha un importo e una categoria propri, o è compresa nella OG3?"
+  },
+  {
+   "titolo": "Oneri per la sicurezza",
+   "esito": "vera_minore",
+   "motivo": "2.916,18 compare solo in una clausola del CSA; bando, portale, PSC e art. 3 del CSA indicano 10.883,14.",
+   "perche_conta": "Il valore corretto è 10.883,14 euro.",
+   "domanda_alla_stazione_appaltante": "Si conferma che gli oneri di sicurezza non ribassabili sono 10.883,14 euro e non 2.916,18?"
+  },
+  {
+   "titolo": "Stabilità Marshall",
+   "esito": "falsa",
+   "motivo": "1200 kg è il valore richiesto; 900/1000/1100 kg sono i limiti minimi di accettazione con detrazione: soglie diverse.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Spessore del binder",
+   "esito": "vera_minore",
+   "motivo": "La specifica del CSA riguarda il binder/monostrato da 6 cm in su; la voce di prezzo arriva a 5 cm: norma tecnica generica.",
+   "perche_conta": "Per le quantità valgono le voci del computo.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il binder va eseguito con gli spessori del computo (fino a 5 cm)?"
+  },
+  {
+   "titolo": "Dosaggio di bitume del binder",
+   "esito": "vera_minore",
+   "motivo": "Il 5,40% del CSA è riferito a spessori tra 6 e 12 cm; l'elenco prezzi fissa un minimo del 4,2% per la voce fino a 5 cm.",
+   "perche_conta": "Va chiarito quale dosaggio sarà controllato in cantiere.",
+   "domanda_alla_stazione_appaltante": "Per il binder fino a 5 cm vale il dosaggio minimo del 4,2% dell'elenco prezzi o il 5,40% del CSA?"
+  },
+  {
+   "titolo": "Dosaggio di bitume dell'usura",
+   "esito": "vera_rilevante",
+   "motivo": "Il CSA chiede 5,80% per usura da 3 a 5 cm; l'elenco prezzi indica un minimo del 4,8%.",
+   "perche_conta": "Un punto di bitume in più aumenta il costo del conglomerato in un appalto a corpo.",
+   "domanda_alla_stazione_appaltante": "Per lo strato di usura il dosaggio di bitume da rispettare è 4,8% (elenco prezzi) o 5,80% (CSA)?"
+  },
+  {
+   "titolo": "Materiale riciclato",
+   "esito": "vera_rilevante",
+   "motivo": "Il CSA esclude il materiale riciclato; l'elenco prezzi ammette conglomerato di recupero fino al 20% (e al 30% per un'altra voce).",
+   "perche_conta": "Cambia il costo della miscela e la scelta dell'impianto.",
+   "domanda_alla_stazione_appaltante": "È ammesso il conglomerato di recupero rigenerato nelle percentuali dell'elenco prezzi, nonostante il divieto del CSA?"
+  },
+  {
+   "titolo": "Pozzetti via Gallo",
+   "esito": "vera_minore",
+   "motivo": "Testo 5 pozzetti, quantità 2 (60 euro l'uno).",
+   "perche_conta": "Differenza di 180 euro, a carico dell'impresa se i pozzetti sono 5 (appalto a corpo).",
+   "domanda_alla_stazione_appaltante": "In via Gallo i pozzetti da innalzare sono 2 o 5?"
+  },
+  {
+   "titolo": "Pozzetti via Osanna",
+   "esito": "vera_minore",
+   "motivo": "Testo 5, quantità 4.",
+   "perche_conta": "Differenza di 60 euro in un appalto a corpo.",
+   "domanda_alla_stazione_appaltante": "In via Osanna i pozzetti da innalzare sono 4 o 5?"
+  },
+  {
+   "titolo": "Pozzetti via Viale Puglie",
+   "esito": "vera_minore",
+   "motivo": "Testo 5, quantità 3.",
+   "perche_conta": "Differenza di 120 euro in un appalto a corpo.",
+   "domanda_alla_stazione_appaltante": "In Viale Puglie/Via Torino i pozzetti da innalzare sono 3 o 5?"
+  },
+  {
+   "titolo": "Presenza di scuole in via Martinez",
+   "esito": "vera_minore",
+   "motivo": "Il computo cita una scuola di nuova edificazione, il PSC esclude scuole nelle vicinanze.",
+   "perche_conta": "Dettaglio di sicurezza: possibili cautele su orari e accessi se la scuola è attiva.",
+   "domanda_alla_stazione_appaltante": "La scuola di via Martinez sarà attiva durante i lavori? Il PSC va aggiornato?"
+  },
+  {
+   "titolo": "Lunghezza via Caravaggio",
+   "esito": "vera_minore",
+   "motivo": "190,00 contro 190,20 m: arrotondamento.",
+   "perche_conta": "Scarto trascurabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Via Don Sturzo / Foresta",
+   "esito": "vera_rilevante",
+   "motivo": "Planimetria: 155,15, 92,85 e 90,70 m; computo: 45,10, 28,30 e 110,30 m, con larghezze diverse. La legenda della planimetria ripete quasi le misure di via Manzoni.",
+   "perche_conta": "In un appalto a corpo la superficie reale da pavimentare va verificata: la differenza di lunghezza è di circa 155 m.",
+   "domanda_alla_stazione_appaltante": "Quali sono lunghezze e larghezze corrette dei tratti di via Don Sturzo/Foresta: quelle della planimetria o del computo?"
+  },
+  {
+   "titolo": "Sopralluogo: modalità di richiesta",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare: appuntamento via email; bando: richiesta tramite piattaforma.",
+   "perche_conta": "Il sopralluogo è a pena di esclusione.",
+   "domanda_alla_stazione_appaltante": "La richiesta di sopralluogo va inviata tramite piattaforma, via email a tecnico@comune.aradeo.le.it o con entrambe le modalità?"
+  },
+  {
+   "titolo": "Avvalimento",
+   "esito": "falsa",
+   "motivo": "Il bando ammette l'avvalimento; il disciplinare lo esclude solo per requisiti generali e CCIAA: compatibili.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Criteri ambientali minimi",
+   "esito": "vera_minore",
+   "motivo": "Bando: D.M. 11.10.2017; CSA: D.M. 23 giugno 2022, entrambi riferiti all'edilizia.",
+   "perche_conta": "Può incidere sui riferimenti da citare nell'offerta tecnica.",
+   "domanda_alla_stazione_appaltante": "Quali Criteri Ambientali Minimi vanno rispettati nelle proposte migliorative e in esecuzione?"
+  },
+  {
+   "titolo": "Criterio nello schema di contratto",
+   "esito": "vera_minore",
+   "motivo": "Lo schema, non compilato, parla di 'solo prezzo': bando, disciplinare e portale indicano qualità/prezzo.",
+   "perche_conta": "Il criterio di gara è quello di bando e disciplinare; il contrasto è già segnalato per il CSA.",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Voci di lavorazione applicate",
+   "esito": "scartare",
+   "motivo": "Norme tecniche generiche del CSA; le lavorazioni in appalto sono quelle del computo."
+  },
+  {
+   "titolo": "Elenco vie e voce senza nome",
+   "esito": "scartare",
+   "motivo": "Refuso nella relazione senza effetto: le lavorazioni per via sono nel computo."
+  },
+  {
+   "titolo": "Cronoprogramma",
+   "esito": "scartare",
+   "motivo": "La Tav 11 contiene le righe del Gantt con le date: l'affermazione che sia vuota è errata."
+  },
+  {
+   "titolo": "Riferimento alla Regione del Veneto",
+   "esito": "tenere",
+   "motivo": "Clausola residua di altro appalto su contratti collettivi e Casse Edili: va chiarito che valgono quelli del luogo dei lavori."
+  },
+  {
+   "titolo": "Normativa richiamata superata",
+   "esito": "scartare",
+   "motivo": "Citazione non ritrovata negli originali."
+  },
+  {
+   "titolo": "Schema di contratto non compilato",
+   "esito": "scartare",
+   "motivo": "Modello da compilare dopo l'aggiudicazione."
+  },
+  {
+   "titolo": "Riferimenti a altre province nello schema",
+   "esito": "scartare",
+   "motivo": "Residuo di modello senza effetto sull'offerta."
+  },
+  {
+   "titolo": "Subappalto nel CSA",
+   "esito": "scartare",
+   "motivo": "Tabella vuota; il limite è fissato da bando e disciplinare."
+  },
+  {
+   "titolo": "Campo pronto soccorso del PSC",
+   "esito": "scartare",
+   "motivo": "Residuo di modello nel PSC."
+  },
+  {
+   "titolo": "Imprese esecutrici non definite",
+   "esito": "scartare",
+   "motivo": "Normale prima dell'aggiudicazione."
+  },
+  {
+   "titolo": "Piano di manutenzione",
+   "esito": "scartare",
+   "motivo": "Coerente con l'oggetto del bando."
+  }
+ ],
+ "segnalazioni": [
+  "La scadenza di presentazione delle offerte (31/01/2027 ore 12:00) cade di domenica: conviene inviare entro venerdì 29/01/2027.",
+  "Il cronoprogramma (PSC e Tav 11) parte dal 04/01/2027, prima della scadenza delle offerte: le date sono solo indicative.",
+  "La garanzia provvisoria di 7.255,42 euro è il 2% di 362.771,20; il bando parla di 2% della base d'asta, che su 373.654,34 darebbe 7.473,09 euro."
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "Base di gara 377.496,09 € (364.741,35 + 12.754,74) confermata da disciplinare e CSA; valore stimato 452.996,09 € oltre IVA confermato dal disciplinare."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "364.741,35 € a misura con ribasso percentuale unico: confermato. La regola sulla prevalenza delle lettere sulle cifre non compare nei contesti: non riportarla senza riscontro."
+  },
+  "manodopera": {
+   "esito": "confermato",
+   "nota": "40.186,78 € (11,018%) e CCNL Metalmeccanica Industria C011 confermati."
+  },
+  "oneri_sicurezza": {
+   "esito": "confermato",
+   "nota": "12.754,74 € non ribassabili. 25.000 € del quadro economico è la stima precedente; 12.754,54 € del PSC è un refuso."
+  },
+  "corpo_misura": {
+   "esito": "confermato",
+   "nota": "Appalto a misura confermato."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "50 giorni, consegna entro 45 giorni dalla stipula (CSA), approvvigionamenti max 60 giorni, verbale di consegna con efficacia dal 14/06/2027: confermati. Il cronoprogramma riporta date fino al 13/08/2027."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "confermato",
+   "nota": "OS6 classifica II prevalente al 100%, nessuna scorporabile. Il computo distingue 11.240,83 € in OG1, senza effetto sul requisito dichiarato nel disciplinare."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "Minor prezzo, procedura aperta su Sintel. Esclusione automatica delle offerte anomale con almeno 5 offerte ammesse, metodo A."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Facoltativo; richiesta via PEC entro le ore 10 del 15/01/2027."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "28/01/2027 ore 12:00; prima seduta alle 14:30 dello stesso giorno."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "18/01/2027 ore 10:00 confermato. Il termine di 6 giorni per le risposte non è visibile nel contesto."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Confermati: nessuna provvisoria e definitiva 5% (CSA art. 38). Svincolo progressivo, ritenuta alternativa del 10% e massimali CAR/RCT di 500.000 € non compaiono nei contesti. Il disciplinare richiama l'art. 117 del Codice, il CSA l'art. 53 c.4."
+  },
+  "committente": {
+   "esito": "dubbio",
+   "nota": "Comune, indirizzo, RUP Cavenaghi e responsabile di fase Branca confermati (il disciplinare scrive per refuso \"Cavenghi\"). Il dirigente Ing. Martini non compare nei contesti."
+  },
+  "foro_controversie": {
+   "esito": "confermato",
+   "nota": "TAR Lombardia Milano per la gara; Tribunale di Milano per l'esecuzione, arbitrato escluso."
+  },
+  "subappalto": {
+   "esito": "dubbio",
+   "nota": "Confermati l'obbligo di indicare le prestazioni e il 51% della prevalente in esecuzione diretta. La quota del 20% a PMI è troncata nel contesto."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Importo lavori nel quadro economico",
+   "esito": "falsa",
+   "motivo": "332.000 € è la colonna della stima precedente (det. 406/2026), 364.741,35 € quella del progetto esecutivo.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Totale lavori: 357.000,00 € contro 377.496,09 €",
+   "esito": "falsa",
+   "motivo": "357.000 € e 377.496,09 € sono due fasi diverse del quadro economico.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo lavori nel PSC",
+   "esito": "vera_minore",
+   "motivo": "Il PSC riporta 353.660,63 €, diverso dalla base di gara; per l'offerta vale il disciplinare.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Oneri per la sicurezza non soggetti a ribasso",
+   "esito": "falsa",
+   "motivo": "25.000 € è la stima precedente; il valore di gara è 12.754,74 € ovunque.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Oneri di sicurezza nel PSC",
+   "esito": "vera_minore",
+   "motivo": "Refuso di 0,20 € nel PSC.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Opzioni e modifiche: qualificazione dei 75.500,00 €",
+   "esito": "falsa",
+   "motivo": "Stesso importo e stessa sostanza; la citazione del CSA non è stata ritrovata.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo delle opzioni: 75.000,00 € contro 75.500,00 €",
+   "esito": "falsa",
+   "motivo": "75.000 € è il testo del CSA superato, rimosso dopo la verifica; disciplinare e determina indicano 75.500 €.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Categoria prevalente: OS6 al 100% oppure OG1",
+   "esito": "vera_minore",
+   "motivo": "Il computo distingue 11.240,83 € di opere OG1 (circa 3%); il requisito resta OS6 II al 100%.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tipo di scuola: primaria o primo grado",
+   "esito": "vera_minore",
+   "motivo": "Denominazione incoerente della scuola, stesso edificio.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Civico dell'edificio: 13 o 15",
+   "esito": "vera_minore",
+   "motivo": "Civico 13 o 15: stesso edificio; accesso di cantiere dal civico 13 secondo il PSC.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Scuola: denominazione nello schema contratto e nel RVP",
+   "esito": "vera_minore",
+   "motivo": "Doppione delle incoerenze su denominazione e civico.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numero e dimensioni dei serramenti",
+   "esito": "falsa",
+   "motivo": "Unità diverse: il computo conta 12 aperture composite larghe 6,20 m, il CSA conta i singoli moduli.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numero di frangisole",
+   "esito": "falsa",
+   "motivo": "I 12 e 3 sono solo due tipi di frangisole; il totale di tutte le voci non è nei contesti.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Interventi previsti: CSA e Relazione Generale",
+   "esito": "falsa",
+   "motivo": "L'elenco degli interventi del CSA non è stato ritrovato negli originali.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo del CSA: D.Lgs. 50/2016 o D.Lgs. 36/2023",
+   "esito": "vera_minore",
+   "motivo": "Richiami superati al D.Lgs. 50/2016 nel capitolato tecnico; si applica il D.Lgs. 36/2023.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CAM edilizia: DM 24/11/2025 o DM 24/12/2015",
+   "esito": "vera_minore",
+   "motivo": "Riferimento CAM superato nella relazione generale; il disciplinare indica il DM 24/11/2025.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CAM nella relazione tecnica specialistica",
+   "esito": "vera_minore",
+   "motivo": "Doppione: stesso riferimento CAM superato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numero del criterio CAM acustica",
+   "esito": "vera_minore",
+   "motivo": "Doppia numerazione del criterio acustico; la prestazione richiesta non cambia.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Decreto CAM citato nella relazione CAM",
+   "esito": "vera_minore",
+   "motivo": "Refuso residuo sul DM 2022 nella relazione CAM; vale il DM 24/11/2025.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Decreto CAM segnalato dalla verifica RVP",
+   "esito": "falsa",
+   "motivo": "La verifica segnala un errore poi corretto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Trasmittanza Uw nella relazione CAM",
+   "esito": "falsa",
+   "motivo": "1,40 è il limite regionale, 1,30 il valore di progetto più restrittivo.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Isolamento acustico di facciata: 48 dB o 42,6 dB",
+   "esito": "vera_minore",
+   "motivo": "La verifica indica come refuso i 48 dB; il valore di calcolo è 42,6 dB con limite 42 dB.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Isolamento acustico: Rw richiesto 41 dB o 36 dB nell'elenco prezzi",
+   "esito": "vera_rilevante",
+   "motivo": "Il capitolato tecnico richiede Rw almeno 41 dB (la relazione specialistica usa 42 dB), mentre la voce di elenco prezzi e computo descrive un serramento da 36 dB.",
+   "perche_conta": "Un serramento prezzato sulla voce di listino non rispetta il requisito: cambia il costo di fornitura e il rischio di non accettazione.",
+   "domanda_alla_stazione_appaltante": "Si conferma che i serramenti devono garantire Rw almeno 41 o 42 dB nonostante la voce di elenco prezzi indichi 36 dB, e che il relativo maggior costo è compreso nel prezzo?"
+  },
+  {
+   "titolo": "Isolamento acustico: Rw 42 dB nella relazione o 36 dB nel computo",
+   "esito": "vera_minore",
+   "motivo": "Doppione della discordanza sul potere fonoisolante (36 dB contro 41-42 dB).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Fonoisolamento ante-operam",
+   "esito": "falsa",
+   "motivo": "26 dB è l'isolamento della facciata, 23 dB il potere fonoisolante del vecchio infisso.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Resistenza al vento dei frangisole: 800 Pa o 650 Pa",
+   "esito": "vera_rilevante",
+   "motivo": "La specifica chiede classe 6 con carico di rottura 800 Pa; la scheda del prodotto allegata documenta rottura a 650 Pa.",
+   "perche_conta": "Il modello preso a riferimento potrebbe non essere accettato: incide sulla scelta e sul prezzo dei frangisole.",
+   "domanda_alla_stazione_appaltante": "Per i frangisole è richiesto un carico di rottura di 800 Pa o è sufficiente la classe 6 UNI EN 13659 con prova a 650 Pa?"
+  },
+  {
+   "titolo": "Range di orientamento delle lame del frangisole",
+   "esito": "vera_minore",
+   "motivo": "Differenza tra specifica (35-87 gradi) e scheda prodotto (35-80 gradi).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Materiale dei serramenti esistenti",
+   "esito": "vera_minore",
+   "motivo": "Campo non compilato nella relazione; la sostituzione è comunque prevista.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Trasmittanza del serramento: Uw 1,30 o 1,4",
+   "esito": "falsa",
+   "motivo": "1,4 è un dato di catalogo per una finestra standard, non il requisito di progetto (1,30).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Classe di resistenza al carico del vento: C5 o C3",
+   "esito": "vera_rilevante",
+   "motivo": "Il capitolato tecnico richiede classe C5; la voce di elenco prezzi descrive C3.",
+   "perche_conta": "La classe di vento cambia profilo, ferramenta e prezzo del serramento.",
+   "domanda_alla_stazione_appaltante": "Si conferma la classe C5 di resistenza al vento anche se la voce di elenco prezzi indica C3, e che il prezzo la comprende?"
+  },
+  {
+   "titolo": "Classe di resistenza al vento nel disciplinare e nel RVP",
+   "esito": "falsa",
+   "motivo": "L'osservazione della verifica riguarda il capitolato tecnico, non il disciplinare; la discordanza residua è quella con l'elenco prezzi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tenuta all'acqua: classe 9A o 7A",
+   "esito": "vera_rilevante",
+   "motivo": "Il capitolato tecnico richiede tenuta all'acqua 9A; la voce di elenco prezzi descrive 7A.",
+   "perche_conta": "La classe di tenuta incide su prodotto, prezzo e accettazione in cantiere.",
+   "domanda_alla_stazione_appaltante": "Si conferma la classe 9A di tenuta all'acqua anche se la voce di elenco prezzi indica 7A, e che il prezzo la comprende?"
+  },
+  {
+   "titolo": "Trasmittanza termica dei serramenti: minimo 1,3 o Uw 1",
+   "esito": "falsa",
+   "motivo": "La voce con Uw 1 è migliorativa rispetto al requisito di 1,3: non c'è incompatibilità.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Trasmittanza delle vetrate: Ug 1,60 o 1,30",
+   "esito": "falsa",
+   "motivo": "Il valore 1,60 è stato corretto a 1,30 dopo la verifica.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tipo di vetrazione: selettiva o basso emissiva",
+   "esito": "falsa",
+   "motivo": "La voce di vetratura da 4 mm è distinta e non è dimostrato che riguardi i serramenti nuovi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Frangisole fissi o orientabili",
+   "esito": "vera_minore",
+   "motivo": "Refuso nella relazione CAM; i frangisole sono orientabili e motorizzati.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Schiuma poliuretanica",
+   "esito": "falsa",
+   "motivo": "È vietata la schiuma monocomponente standard; la relazione CAM tratta un altro criterio e non la autorizza.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Protocollo del progetto esecutivo",
+   "esito": "vera_minore",
+   "motivo": "Due protocolli per il progetto esecutivo negli atti di validazione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Volume lordo riscaldato",
+   "esito": "vera_minore",
+   "motivo": "Volumi diversi nella relazione energetica, senza effetto sui lavori.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CPV dell'appalto",
+   "esito": "vera_minore",
+   "motivo": "CPV diversi tra determina, DGUE e disciplinare (45340000-2); il requisito di partecipazione non cambia.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Cappotto esistente o da realizzare",
+   "esito": "vera_minore",
+   "motivo": "Il PSC cita un cappotto che la verifica dichiara esistente e fuori progetto: testo non pertinente.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ponteggi sulle facciate",
+   "esito": "vera_rilevante",
+   "motivo": "Il PSC esclude ponteggi lungo le facciate ma altrove prevede un ponteggio perimetrale; le voci di stima escludono i ponteggi esterni.",
+   "perche_conta": "I frangisole si posano all'esterno: il mezzo di accesso in quota incide su costi e sicurezza.",
+   "domanda_alla_stazione_appaltante": "Per la posa esterna di serramenti e frangisole è previsto un ponteggio o altro mezzo di accesso, e in quale voce o costo della sicurezza è compensato?"
+  },
+  {
+   "titolo": "Gru di cantiere",
+   "esito": "vera_minore",
+   "motivo": "Indicazioni del PSC incoerenti sulla gru; la movimentazione indicata avviene con argani, autogrù o camion gru.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Oggetto dei lavori nel PSC",
+   "esito": "vera_minore",
+   "motivo": "Il riferimento ai setti in c.a. è un residuo di testo estraneo all'intervento.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tipo di scuola nel PSC e nella relazione CAM",
+   "esito": "vera_minore",
+   "motivo": "Denominazione incoerente della scuola.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Suddivisione in fasi",
+   "esito": "vera_minore",
+   "motivo": "Il PSC organizza comunque il cantiere in 6 macrofasi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numero di piani dell'edificio",
+   "esito": "vera_minore",
+   "motivo": "Descrizioni dei livelli formulate diversamente.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Durata dei lavori: 50 giorni o circa 60 giorni",
+   "esito": "vera_minore",
+   "motivo": "La durata contrattuale è 50 giorni in disciplinare e PSC; la griglia del cronoprogramma arriva al 13/08/2027, cioè circa 60 giorni, da chiarire ma prevale il termine contrattuale.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Periodo di esecuzione",
+   "esito": "vera_minore",
+   "motivo": "Il PSC indica il 14/06/2026, data già passata: refuso per il 2027.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Date del fascicolo tecnico e del cronoprogramma",
+   "esito": "vera_minore",
+   "motivo": "Il fascicolo tecnico riporta un periodo non coerente; valgono disciplinare e cronoprogramma (giugno 2027).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Consegna lavori: non oltre 45 giorni dalla stipula o verbale al 14/06/2027",
+   "esito": "vera_minore",
+   "motivo": "Il CSA indica 45 giorni dalla stipula, il disciplinare fissa l'efficacia della consegna al 14/06/2027 per non interferire con la scuola.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Codice di comportamento: delibera 38/2025 o 140/2025",
+   "esito": "vera_minore",
+   "motivo": "Il patto di integrità attribuisce al codice di comportamento il numero 38/2025, che è quello del patto; il codice è la DGC 140/2025.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Prezziario di riferimento",
+   "esito": "falsa",
+   "motivo": "Edizione 1 e primo semestre 2026 indicano lo stesso prezzario.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Prezzo del quadro per tre motori (NP-COLL3)",
+   "esito": "falsa",
+   "motivo": "Non è dimostrato che i 293,90 € per 5 unità riguardino la voce NP-COLL3.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Garanzia definitiva: importo e riferimento normativo",
+   "esito": "tenere",
+   "motivo": "Il disciplinare richiama l'art. 117 del Codice, il CSA fissa il 5% ai sensi dell'art. 53 c.4: chiarire la misura applicata."
+  },
+  {
+   "titolo": "Codice CCNL nello schema contratto",
+   "esito": "scartare",
+   "motivo": "Campo da compilare nello schema; il CCNL C011 è indicato nel disciplinare."
+  },
+  {
+   "titolo": "Soglia per l'esclusione automatica delle offerte anomale",
+   "esito": "scartare",
+   "motivo": "La soglia è riportata: offerte ammesse pari o superiori a 5."
+  },
+  {
+   "titolo": "Esclusione per offerte in aumento: refuso nel testo",
+   "esito": "scartare",
+   "motivo": "Refuso senza effetto."
+  },
+  {
+   "titolo": "Limiti dimensionali del frangisole",
+   "esito": "tenere",
+   "motivo": "La scheda indica larghezza massima 2850 mm e 8 mq per tenda, le voci prevedono 6200x1900: verificare se servono più moduli."
+  },
+  {
+   "titolo": "Inferriate e vie di fuga",
+   "esito": "tenere",
+   "motivo": "Il capitolato vieta inferriate fisse sulle vie di esodo; verificare le posizioni prima di fornire."
+  },
+  {
+   "titolo": "Voci dell'elenco prezzi con importo identico",
+   "esito": "scartare",
+   "motivo": "L'importo 293,90 € precede la voce 46 e appartiene alla voce 45; il resto non è dimostrato."
+  },
+  {
+   "titolo": "Voce Tassa gara nel quadro economico",
+   "esito": "scartare",
+   "motivo": "Voce amministrativa del quadro economico."
+  },
+  {
+   "titolo": "Revisione prezzi (TOL) nel quadro economico",
+   "esito": "scartare",
+   "motivo": "Voce del quadro economico, non incide sull'offerta."
+  },
+  {
+   "titolo": "Imprevisti e spese generali",
+   "esito": "scartare",
+   "motivo": "Scelte interne al quadro economico."
+  },
+  {
+   "titolo": "Costi della sicurezza e utili d'impresa",
+   "esito": "scartare",
+   "motivo": "Osservazione di verifica interna al computo sicurezza."
+  },
+  {
+   "titolo": "Piano di sicurezza e piano di manutenzione",
+   "esito": "scartare",
+   "motivo": "Aspetti documentali interni."
+  },
+  {
+   "titolo": "Controtelaio",
+   "esito": "tenere",
+   "motivo": "La voce esclude il controtelaio mentre il capitolato prevede la posa su controtelai: capire chi lo paga."
+  },
+  {
+   "titolo": "Sigillatura termoacustica",
+   "esito": "tenere",
+   "motivo": "La sigillatura perimetrale è prescritta ma non risulta in computo: verificare come è compensata."
+  },
+  {
+   "titolo": "Dimensioni dei serramenti",
+   "esito": "tenere",
+   "motivo": "L'appaltatore deve rilevare le misure in sito prima di ordinare."
+  },
+  {
+   "titolo": "Parere finale della verifica QSC",
+   "esito": "scartare",
+   "motivo": "La validazione riporta un rapporto conclusivo di verifica con esito positivo."
+  },
+  {
+   "titolo": "Schema contratto escluso dalla verifica QSC",
+   "esito": "scartare",
+   "motivo": "Non incide sull'offerta."
+  },
+  {
+   "titolo": "Articoli dello schema contratto con dicitura Omiss",
+   "esito": "scartare",
+   "motivo": "La verifica indica che gli articoli sono stati inseriti."
+  },
+  {
+   "titolo": "Osservazione residua sul nodo di posa",
+   "esito": "tenere",
+   "motivo": "Modalità di isolamento del controtelaio e sigillatura del nodo non definite nei dettagli."
+  },
+  {
+   "titolo": "Bonifica e avviso ad ARPA",
+   "esito": "scartare",
+   "motivo": "Clausola standard non pertinente."
+  },
+  {
+   "titolo": "Clausola su opere lineari con riferimento anomalo",
+   "esito": "scartare",
+   "motivo": "Refuso non pertinente all'intervento."
+  },
+  {
+   "titolo": "DUVRI e rischi interferenti",
+   "esito": "scartare",
+   "motivo": "I costi della sicurezza da interferenze sono indicati in gara."
+  },
+  {
+   "titolo": "Appalto riservato",
+   "esito": "scartare",
+   "motivo": "Nessun contesto indica che l'appalto sia riservato."
+  },
+  {
+   "titolo": "Figure della sicurezza da nominare",
+   "esito": "scartare",
+   "motivo": "Nomine successive della stazione appaltante."
+  },
+  {
+   "titolo": "Quadro economico dell'opera",
+   "esito": "scartare",
+   "motivo": "Il quadro economico comprende somme a disposizione: grandezza diversa."
+  },
+  {
+   "titolo": "Esclusioni nelle voci della stima",
+   "esito": "tenere",
+   "motivo": "Le voci escludono assistenza muraria, piani di lavoro e ponteggi esterni: valutare i costi."
+  },
+  {
+   "titolo": "Prezziario di riferimento per le singole voci",
+   "esito": "scartare",
+   "motivo": "Normale uso di listini e analisi prezzi."
+  }
+ ],
+ "segnalazioni": [
+  "PSC: inizio lavori indicato al 14/06/2026, data già passata (il cronoprogramma indica il 14/06/2027).",
+  "Disciplinare: cognome del RUP scritto \"Cavenghi\" invece di \"Cavenaghi\".",
+  "Il disciplinare rinvia all'art. 2 c.5 del CSA per i limiti delle modifiche da 75.500 €, ma la verifica riferisce che la voce da 75.000 € è stata rimossa: controllare quali modifiche sono ammesse.",
+  "La relazione generale comprende anche zanzariere, inferriate e revisione dei serramenti non sostituiti.",
+  "Il dato di catalogo Uw 1,4 (due lastre) non soddisfa il requisito di 1,30: scegliere la configurazione di vetro adeguata."
+ ]
+}

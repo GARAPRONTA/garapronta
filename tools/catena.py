@@ -163,7 +163,9 @@ def controlla_scheda(cig, S):
     S["chiarire"] = tenuti
     R = S.get("resoconto") or {}
     testo_scheda = json.dumps({k: R.get(k) for k in ("lavori", "punti", "attenzione")}, ensure_ascii=False)
-    t_orig = orig[0]
+    # stessi numeri e date scritti in modo diverso: "19´744,45" = 19.744,45 · "18.01.2027" = 18/01/2027
+    t_orig = orig[0] + " " + " ".join(re.sub(r"[´'’]", ".", x) for x in re.findall(r"\d{1,3}(?:[´'’]\d{3})+(?:,\d+)?", orig[0])) \
+        + " " + " ".join("/".join(x) for x in re.findall(r"\b(\d{1,2})[.\-/]+(\d{1,2})[.\-/]+(20\d\d)\b", orig[0]))
     for m in set(re.findall(NUMX, testo_scheda)):
         if m not in t_orig and m not in extra and m.replace(".", "") not in t_orig:
             numeri_assenti.append(m)

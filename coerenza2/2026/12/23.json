@@ -89,5 +89,136 @@
    }
   ],
   "fonte": "catena"
+ },
+ "BE5269568B": {
+  "ok": [],
+  "chiarire": [
+   {
+    "titolo": "Isolamento acustico: 41 o 42 dB, listino a 36 dB",
+    "dettaglio": "Il capitolato chiede Rw almeno 41 dB e la relazione specialistica calcola con 42 dB. L'elenco prezzi descrive infissi da 36 dB; il computo aggiunge in coda alle voci 41 dB, Uw 1,30 e sigillatura perimetrale, a prezzo invariato. Il prezzo può non coprire il prodotto richiesto.",
+    "domanda": "Si chiede di confermare il potere fonoisolante minimo dei serramenti (Rw 41 o 42 dB) e se il prezzo unitario comprende il prodotto con tali prestazioni.",
+    "citazioni": [
+     {
+      "doc": "PE_SDM_05_E17 Capitolato parte tecnica",
+      "dove": "Capitolato parte tecnica, isolamento acustico",
+      "testo": "il serramento dovrà avere un potere fonoisolante Rw >= 41dB"
+     },
+     {
+      "doc": "PE_SDM_05_E03 Relazione tecnica specialistica",
+      "dove": "Relazione tecnica specialistica, acustica",
+      "testo": "Rw ≥ 42 dB (con valore di correzione al rumore da traffico"
+     },
+     {
+      "doc": "PE_SDM_05_E12 Elenco Prezzi Unitari",
+      "dove": "Elenco Prezzi Unitari, voce 20",
+      "testo": "potere fonoisolante (Rw) [dB] = 36"
+     },
+     {
+      "doc": "PE_SDM_05_E13 Computo Metrico Estimativo",
+      "dove": "Computo, nota in coda alle voci dei serramenti",
+      "testo": "potere fonoisolante (Rw) [dB] = 41 | trasmittanza termica minima (Uw)"
+     }
+    ]
+   },
+   {
+    "titolo": "Vento e tenuta all'acqua: C5 e 9A contro C3 e 7A",
+    "dettaglio": "Il capitolato tecnico chiede vento C5 (art. 3.9.3) ma nel riepilogo dell'art. 3.4 indica C3; per l'acqua chiede 9A. L'elenco prezzi descrive finestre C3 e 7A. La differenza incide su profili, ferramenta, prezzo e accettazione in cantiere.",
+    "domanda": "Si chiede di confermare le classi richieste per i serramenti (vento C5 o C3; acqua 9A o 7A) e, se valgono C5 e 9A, se il maggior costo è compreso nei prezzi a base di gara.",
+    "citazioni": [
+     {
+      "doc": "PE_SDM_05_E17 Capitolato parte tecnica",
+      "dove": "Capitolato parte tecnica, § 3.9.3",
+      "testo": "I serramenti devono presentare un valore di resistenza al carico del vento: Classe C5"
+     },
+     {
+      "doc": "PE_SDM_05_E17 Capitolato parte tecnica",
+      "dove": "Capitolato parte tecnica, art. 3.4",
+      "testo": "Classe di resistenza al vento: C3"
+     },
+     {
+      "doc": "PE_SDM_05_E12 Elenco Prezzi Unitari",
+      "dove": "Elenco Prezzi Unitari, finestra a battente",
+      "testo": "resistenza al vento [classe] = C3"
+     },
+     {
+      "doc": "PE_SDM_05_E17 Capitolato parte tecnica",
+      "dove": "Capitolato parte tecnica, § 3.9.2",
+      "testo": "I serramenti devono presentare un valore di tenuta all'acqua: Classe 9A"
+     },
+     {
+      "doc": "PE_SDM_05_E12 Elenco Prezzi Unitari",
+      "dove": "Elenco Prezzi Unitari, finestra a battente",
+      "testo": "tenuta all'acqua [classe] = 7A"
+     }
+    ]
+   },
+   {
+    "titolo": "Frangisole: resistenza 800 Pa e larghezze da verificare",
+    "dettaglio": "La specifica chiede carico di rottura 800 Pa; la scheda del prodotto di riferimento documenta 650 Pa. La scheda indica anche larghezza massima 2850 mm e 8 mq per tenda, mentre le voci prevedono elementi fino a 6200x1900 mm.",
+    "domanda": "Si chiede di confermare il carico di rottura richiesto per i frangisole (800 Pa o 650 Pa) e se gli elementi larghi 6200 mm possono essere realizzati in più moduli affiancati.",
+    "citazioni": [
+     {
+      "doc": "Progetto Scuola Mazzini - Via Kennedy_PE_SDM_05_E03 - Relazione Tecnica Specialistica rev 1.0.pdf.p7m",
+      "dove": "Relazione tecnica specialistica, frangisole",
+      "testo": "Certificazione di resistenza al vento classe 6 UNI EN 13659, carico di rottura pari a 800 Pa"
+     },
+     {
+      "doc": "Progetto Scuola Mazzini - Via Kennedy_PE_SDM_05_E03 - Relazione Tecnica Specialistica rev 1.0.pdf.p7m",
+      "dove": "Relazione tecnica specialistica, scheda prodotto",
+      "testo": "in quanto ha raggiunto una Pressione di rottura pari a 650 Pa, corrispondente a circa 120 km/h."
+     },
+     {
+      "doc": "PE_SDM_05_E12 Elenco Prezzi Unitari",
+      "dove": "Elenco Prezzi Unitari, frangisole",
+      "testo": "Fornitura e posa frangisole orientabile ed impacchettabile tramite catena aperta 6200x1900"
+     }
+    ]
+   },
+   {
+    "titolo": "Quantità: 25 o 27 frangisole, inferriate in locali diversi",
+    "dettaglio": "La relazione generale indica 25 frangisole; le voci del computo ne sommano 27 (12+3+2+4+1+1+1+3). Il capitolato prevede inferriate in Aula 18, Aula 19, laboratorio informatica e refettorio 1; il computo le mette in Aula 19, Aula 20, laboratorio, refettorio A e refettorio B.",
+    "domanda": "Si chiede di confermare il numero dei frangisole da fornire (25 o 27) e i locali in cui posare le inferriate.",
+    "citazioni": [
+     {
+      "doc": "PE_SDM_05_E02 Relazione Generale",
+      "dove": "Relazione generale",
+      "testo": "Si prevede di posare 25 frangisole, in particolare a copertura dei serramenti delle aule."
+     },
+     {
+      "doc": "PE_SDM_05_E16 Capitolato speciale d'appalto",
+      "dove": "Capitolato speciale, art. 1",
+      "testo": "Posa inferiate di protezione per Aula 18, Aula 19, Laboratorio informatica e refettorio 1"
+     },
+     {
+      "doc": "PE_SDM_05_E13 Computo Metrico Estimativo",
+      "dove": "Computo, inferriate",
+      "testo": "Aula 20 1,00 1,00"
+     }
+    ]
+   },
+   {
+    "titolo": "Controtelaio e sigillatura del nodo di posa",
+    "dettaglio": "Le voci del serramento escludono il controtelaio e lo danno per già predisposto, mentre il capitolato tecnico prevede la posa su controtelai. La verifica del progetto segnala che isolamento del controtelaio e sigillatura termoacustica non sono definiti nei dettagli.",
+    "domanda": "Si chiede di precisare se i controtelai esistenti vanno mantenuti o sostituiti, come va isolato e sigillato il nodo di posa e in quale voce sono compensati questi oneri.",
+    "citazioni": [
+     {
+      "doc": "PE_SDM_05_E12 Elenco Prezzi Unitari",
+      "dove": "Elenco Prezzi Unitari, voce 20",
+      "testo": "Escluso: controtelaio."
+     },
+     {
+      "doc": "PE_SDM_05_E17 Capitolato parte tecnica",
+      "dove": "Capitolato parte tecnica, § 3.11.3",
+      "testo": "Le nestre devono essere collocate su propri controtelai"
+     },
+     {
+      "doc": "QSC260269 Rapporto Finale Verifica PE",
+      "dove": "Rapporto finale di verifica del progetto",
+      "testo": "non risultano ancora esplicitate le modalità di isolamento del controtelaio e di sigillatura termoacustica del nodo di posa"
+     }
+    ]
+   }
+  ],
+  "fonte": "catena"
  }
 }

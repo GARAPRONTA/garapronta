@@ -1,0 +1,201 @@
+{
+ "cig": "BE1CA3558B",
+ "pubblicata": "2026-12-04",
+ "anac": {
+  "importo": 438842,
+  "scadenza": "2027-01-25"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 438.842,34 € = 9.242,06 € + 429.600,28 € (bando/disciplinare); coincide con il valore ANAC (438.842,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: 5-CME+MAN_def.pdf 429.600,28 €"
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 25/01/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (2 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "438.842,34 € = 9.242,06 € + 429.600,28 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 429.600,28 + € 9.242,06 = € 438.842,34. I € 600.000,00 dello schema di contratto sono l'importo del progetto approvato, non dell'appalto."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": ""
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "Il bando riporta € 99.503,44. Il CSA riporta € 93.333,91 nei lavori a misura più € 6.192,18 nella sicurezza, in totale € 99.526,09 (differenza € 22,65). Il valore del bando prevale; indicare che comprende la quota relativa alla sicurezza."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": ""
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura. Gli oneri di sicurezza sono indicati a corpo nei documenti di progetto."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "60 giorni e consegna entro 45 giorni dalla stipula confermati. Il termine di 3 mesi per il certificato di regolare esecuzione non è riscontrabile nei contesti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG3 classifica II, unica categoria prevalente. Non va definita 'scorporabile': è subappaltabile nei limiti del 49,9%. OS10 indicata ai soli fini del subappalto."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "I punteggi dei singoli criteri non sono riportati nei contesti."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio a pena di esclusione. Resta utile solo il 14/01/2027."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "Scadenza 25/01/2027 ore 13:00 e apertura 26/01/2027 ore 08:00 confermate."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "15/01/2027 ore 12:00 confermato. Il termine di 6 giorni per le risposte non è leggibile per intero nel contesto."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermate l'assenza di garanzia provvisoria e la garanzia definitiva del 5%. Massimali CAR e RC terzi non riscontrabili nei contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Cotignola committente e finanziatore (PSC); l'Unione dei Comuni della Bassa Romagna procede all'appalto (schema di contratto)."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Bologna per la giurisdizione amministrativa, Ravenna per i diritti soggettivi. L'esclusione dell'arbitrato non è riscontrabile nei contesti."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati esecuzione diretta di almeno il 50,1% della OG3 e OS10 € 17.175,04 (3,91%). La quota del 20% alle PMI non è riscontrabile nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Lunghezza e superficie dei tratti",
+    "esito": "falsa",
+    "motivo": "Il testo dice 'circa' 4.750 m e 18.570 m²: sono arrotondamenti di 4.748 m e 18.567 m².",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Nome della via Belisario / Bellisario",
+    "esito": "vera_minore",
+    "motivo": "Grafia diversa tra bando (Belisario) e relazione tecnica (Bellisario): la strada è identificabile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costo complessivo della manodopera",
+    "esito": "vera_minore",
+    "motivo": "€ 99.503,44 nel bando contro € 99.526,09 (93.333,91 + 6.192,18) negli elaborati: differenza € 22,65. La base d'asta non cambia.",
+    "perche_conta": "È il riferimento per il costo della manodopera da indicare in offerta: il valore del bando comprende anche la quota della sicurezza, non soggetta a ribasso.",
+    "domanda_alla_stazione_appaltante": "Si chiede di confermare il costo della manodopera di riferimento (€ 99.503,44 del bando oppure € 99.526,09 del computo) e quale quota si riferisca ai soli lavori soggetti a ribasso (€ 93.333,91)."
+   },
+   {
+    "titolo": "Incidenza della manodopera",
+    "esito": "falsa",
+    "motivo": "Basi diverse: 21,726% = 93.333,91 sui lavori a misura; 22,679% = 99.526,09 sul totale con sicurezza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Manodopera nei costi della sicurezza",
+    "esito": "falsa",
+    "motivo": "Il PSC spiega che la stima analitica (€ 6.145,75, 66,50%) è arrotondata nel computo al 67% (€ 6.192,18). Gli oneri di € 9.242,06 restano invariati.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza dei pali di castagno",
+    "esito": "vera_rilevante",
+    "motivo": "L'elenco prezzi (voce C04.106.003.c) prevede pali lunghi fino a 7 m; il CSA li richiede fino a 5 m secondo ordine della DL, con lo stesso codice di voce.",
+    "perche_conta": "La lunghezza massima ordinabile incide sul costo di fornitura e infissione dei pali.",
+    "domanda_alla_stazione_appaltante": "Per la voce C04.106.003.c si chiede di confermare la lunghezza massima dei pali di castagno: 5 m (CSA) o 7 m (elenco prezzi)."
+   },
+   {
+    "titolo": "Sanzione per mancato pagamento del contributo ANAC",
+    "esito": "falsa",
+    "motivo": "'A pena di esclusione' nel bando e 'a pena di inammissibilità dell'offerta' nell'istanza portano alla stessa conseguenza: l'offerta non è ammessa.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Momento di liquidazione del premio di accelerazione",
+    "esito": "vera_minore",
+    "motivo": "Il premio è riconosciuto dopo il certificato di regolare esecuzione ma corrisposto dopo il collaudo: riconoscimento e pagamento sono momenti distinti, e il richiamo al collaudo appare un refuso dello schema.",
+    "perche_conta": "Incide solo sul momento di incasso di un eventuale premio.",
+    "domanda_alla_stazione_appaltante": "Si chiede di confermare che il premio di accelerazione è pagato dopo l'approvazione del certificato di regolare esecuzione."
+   },
+   {
+    "titolo": "Foro competente",
+    "esito": "falsa",
+    "motivo": "Materie diverse: TAR Bologna per la giurisdizione amministrativa (gara), Foro di Ravenna per i diritti soggettivi in esecuzione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo complessivo del progetto",
+    "esito": "falsa",
+    "motivo": "€ 438.842,34 è l'importo dell'appalto; € 600.000,00 è il progetto approvato, comprese le somme a disposizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Sopralluogo: prima data già trascorsa",
+    "esito": "tenere",
+    "motivo": "Il 17/12/2026 è passato: resta solo il 14/01/2027, con prenotazione telefonica; adempimento a pena di esclusione."
+   },
+   {
+    "titolo": "Ruoli RUP e responsabile del procedimento",
+    "esito": "scartare",
+    "motivo": "Ruoli distinti e compatibili: Gaudenzi RUP (e responsabile dei lavori nel PSC), Cenni responsabile della fase di affidamento."
+   },
+   {
+    "titolo": "Link della seduta pubblica",
+    "esito": "scartare",
+    "motivo": "Il bando riporta il link: http://intercenter.regione.emilia-romagna.it/."
+   },
+   {
+    "titolo": "Direttore tecnico di cantiere",
+    "esito": "scartare",
+    "motivo": "È un obbligo dell'appaltatore, che nomina il tecnico; non è un dato mancante della stazione appaltante."
+   },
+   {
+    "titolo": "CIG da inserire nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Campo dello schema da compilare alla stipula, senza effetti sull'offerta."
+   }
+  ],
+  "segnalazioni": [
+   "La data di sopralluogo del 17/12/2026 è già passata: resta il 14/01/2027.",
+   "Lo schema di contratto contiene note redazionali di modello non eliminate, ad esempio '(se presente tra i parametri di valutazione delle offerte) (fine OEPV)' vicino all'art. 9.1."
+  ]
+ }
+}

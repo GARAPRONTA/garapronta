@@ -1,0 +1,256 @@
+{
+ "cig": "BE3F94F827",
+ "pubblicata": "2026-12-14",
+ "anac": {
+  "importo": 904000,
+  "scadenza": "2027-02-04"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 904.000,00 €."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 04/02/2027 (giovedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (5 volte)."
+  }
+ ],
+ "correzioni": {
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "824.000,00 = 800.000,00 a base di gara + 24.000,00 di oneri non ribassabili; valore massimo stimato 904.000,00 IVA esclusa. 1.127.660,00 è il totale del quadro economico firmato, comprensivo delle somme a disposizione della stazione appaltante: non è l'importo dell'appalto."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "800.000,00 a base di gara, di cui 176.000,00 di manodopera; ribasso unico percentuale."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "176.000,00, non ribassabili secondo il Disciplinare (salvo più efficiente organizzazione aziendale o condizioni fiscali e contributive di maggior favore). Il Capitolato dice che in contabilità sono assoggettati al ribasso."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "24.000,00 non soggetti a ribasso. Il Capitolato li liquida in percentuale sui lavori ordinati: 1% per le interferenze (DUVRI) e 1,5% per la sicurezza di cantiere (POS/PSC). Il DUVRI non indica alcun importo."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "A misura, per casi particolari a corpo, al netto del ribasso, con prezzario Regione Veneto 2026. Che il corpo sia deciso dalla Direzione Lavori non risulta dai contesti."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "210 giorni naturali consecutivi dal verbale di consegna generale dei lavori: Disciplinare e Capitolato dicono la stessa cosa, non due decorrenze diverse. I contratti applicativi stipulati entro la validità possono proseguire oltre. La proroga massima di 60 giorni non è riscontrata nei contesti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG1 II 350.000 (prevalente), OS30 I 200.000, OG12 I 120.000, OS28 I 100.000, OS3 I 30.000: totale 800.000, 100%. Richiesta anche l'abilitazione D.M. 37/2008."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo (art. 50, c. 4) con ribasso unico percentuale; il Capitolato prevede la verifica di congruità delle offerte anormalmente basse. I tre decimali e l'art. 110 non compaiono nei contesti."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio a pena di inammissibilità, dal 07/01/2027 (refuso '07/01//2027') al 22/01/2027; richiesta tramite Piattaforma almeno 3 giorni prima."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "04/02/2027 ore 18:00; prima seduta 11/02/2027 ore 10:30. Validità offerta discordante: 180 giorni (Disciplinare) e 270 (Allegato 3)."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "26/01/2027 ore 12:00; risposte almeno 6 giorni prima della scadenza delle offerte."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati: nessuna garanzia provvisoria; polizza C.A.R. con somma non inferiore all'importo del contratto, più 1.000.000,00 per le opere preesistenti e una partita per demolizioni. Non riscontrati nei contesti: modalità della garanzia definitiva e minimo RCT/RCO di 500.000."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "INPS, via Ciro il Grande 21, Roma; Direzione Centrale Risorse Strumentali e Centrale Unica Acquisti."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Controversie contrattuali: Autorità giudiziaria ordinaria di Venezia, arbitrato escluso. Per i ricorsi il Bando indica il TAR Lazio; il Disciplinare, per le decisioni sull'oscuramento, rinvia al tribunale amministrativo di competenza: non è una contraddizione."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati: OG1 fino al 40%, OS30, OG12, OS28 e OS3 fino al 100%, subappalto vietato se non indicato in offerta. Non riscontrate nei contesti la quota minima del 20% a PMI e la clausola del Capitolato sul 60% di OG1."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Natura dell'appalto",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare: adeguamento del piano terra. Capitolato: manutenzione straordinaria da eseguire prevalentemente in via Bolzano 10, anche su aree esterne o di terzi in locazione. Formulazione più ampia, ma stesso intervento principale.",
+    "perche_conta": "Il testo del Capitolato lascia spazio a ordini anche fuori dal piano terra.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i contratti applicativi riguardano solo l'adeguamento del piano terra di via Bolzano 10?"
+   },
+   {
+    "titolo": "Ribassabilità della manodopera",
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare esclude il ribasso sulla manodopera; il Capitolato (punto 5) afferma che in contabilità è assoggettata al ribasso offerto.",
+    "perche_conta": "Cambia il corrispettivo effettivo di ogni contratto applicativo e il calcolo del ribasso sostenibile.",
+    "domanda_alla_stazione_appaltante": "In contabilità il ribasso offerto si applica anche alla quota di manodopera, nonostante il Disciplinare la dichiari non ribassabile?"
+   },
+   {
+    "titolo": "Validità dell'offerta",
+    "esito": "vera_rilevante",
+    "motivo": "180 giorni nel Disciplinare, 270 giorni consecutivi nella dichiarazione dell'Allegato 3.",
+    "perche_conta": "L'impresa firma un impegno più lungo di tre mesi rispetto al Disciplinare.",
+    "domanda_alla_stazione_appaltante": "La validità dell'offerta è di 180 o di 270 giorni? L'Allegato 3 va rettificato?"
+   },
+   {
+    "titolo": "Versione del Capitolato",
+    "esito": "falsa",
+    "motivo": "Lo scarto di pochi caratteri tra copia firmata e non firmata non dimostra differenze di contenuto; in ogni caso prevale la copia firmata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine di accettazione dei contratti applicativi",
+    "esito": "vera_minore",
+    "motivo": "Art. 10: contrarietà da comunicare entro 2 giorni consecutivi, altrimenti accettazione; nella procedura: restituzione firmata entro 2 giorni lavorativi. Atti collegati con conteggio diverso.",
+    "perche_conta": "Con un invio a ridosso del fine settimana il termine per opporsi può scadere prima di quello per restituire il contratto firmato.",
+    "domanda_alla_stazione_appaltante": "I 2 giorni per contestare il contratto applicativo sono consecutivi o lavorativi?"
+   },
+   {
+    "titolo": "Orari di lavoro e di movimentazione",
+    "esito": "falsa",
+    "motivo": "Cose diverse: il Capitolato regola le lavorazioni che interferiscono con l'attività INPS, il DUVRI il trasporto di materiale sugli accessi condivisi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Serramenti e porte",
+    "esito": "falsa",
+    "motivo": "Le porte interne rientrano nella voce generica 'sostituzione serramenti'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sicurezza da interferenza (DUVRI)",
+    "esito": "vera_rilevante",
+    "motivo": "Il Capitolato rinvia a oneri da interferenza dell'1% 'stabiliti nel DUVRI' (più 1,5% per la sicurezza di cantiere); il DUVRI li definisce minimi senza importo, mentre il Disciplinare fissa 24.000,00 (3% di 800.000).",
+    "perche_conta": "Le percentuali sommate (2,5%) non corrispondono ai 24.000,00: cambia quanto viene liquidato per la sicurezza.",
+    "domanda_alla_stazione_appaltante": "Gli oneri della sicurezza si liquidano all'1% più 1,5% dei lavori ordinati oppure fino a 24.000,00? Il DUVRI quale importo prevede?"
+   },
+   {
+    "titolo": "Totale del quadro economico",
+    "esito": "vera_minore",
+    "motivo": "1.127.660,00 (firmato) contro 1.128.660,00 (non firmato): la differenza di 1.000,00 sono le voci c) e d) da 500,00. Riguarda le somme della stazione appaltante; prevale il firmato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spese tecniche (voce E.8)",
+    "esito": "falsa",
+    "motivo": "13.184,00 è esattamente l'80% di 16.480,00: nel quadro firmato la voce è ripartita con la quota di incentivo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Misure anticrimine e opere di mitigazione (lett. c e d)",
+    "esito": "vera_minore",
+    "motivo": "0,00 nella versione firmata, 500,00 ciascuna in quella non firmata; prevale la firmata e l'importo dei lavori non cambia.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quota di assunzioni giovanili e femminili",
+    "esito": "falsa",
+    "motivo": "Lo schema di Accordo Quadro è un modello con campo da compilare; l'Allegato 3 indica 30% giovani e 10% donne.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Nome della struttura che indice la gara",
+    "esito": "vera_minore",
+    "motivo": "Il DGUE riporta 'Direzione Centrale Acquisti e Appalti' invece di 'Risorse Strumentali e Centrale Unica Acquisti'; stesso ente e codice fiscale.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Designazione del responsabile del trattamento dati",
+    "esito": "vera_minore",
+    "motivo": "Il contratto cita l'allegato E, ma l'elenco allegati dello stesso schema indica la designazione come Allegato D: refuso interno.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Giudice competente per i ricorsi",
+    "esito": "falsa",
+    "motivo": "'Tribunale amministrativo di competenza' non contraddice il TAR Lazio indicato dal Bando; il passo del Disciplinare riguarda le decisioni sull'oscuramento.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Quadro economico: voci E non quadrano",
+    "esito": "scartare",
+    "motivo": "Somme a disposizione della stazione appaltante, senza effetto su offerta o cantiere; la mancata quadratura non è verificabile dal testo estratto."
+   },
+   {
+    "titolo": "Importo dell'AQ e costi non compilati nello schema",
+    "esito": "scartare",
+    "motivo": "Campi di un modello da compilare alla stipula; gli importi sono nel Disciplinare."
+   },
+   {
+    "titolo": "Penali: riferimento all'articolo applicabile",
+    "esito": "tenere",
+    "motivo": "Il contratto applicativo rinvia all'art. 19 dell'Accordo Quadro, lo schema AQ richiama anche le penali del Capitolato: va chiarito quale regime e quale misura si applicano."
+   },
+   {
+    "titolo": "Premio di accelerazione",
+    "esito": "scartare",
+    "motivo": "Disciplinare e contratto rinviano chiaramente all'art. 20 dello schema di Accordo Quadro."
+   },
+   {
+    "titolo": "Revisione prezzi nel modello AQ",
+    "esito": "scartare",
+    "motivo": "L'art. 7-bis ha il testo: aggiornamento per variazioni oltre il 3% ai sensi dell'art. 60."
+   },
+   {
+    "titolo": "Clausola SOA per imprese in cantieri temporanei",
+    "esito": "scartare",
+    "motivo": "La clausola riguarda la patente a crediti (non richiesta a chi ha SOA di classifica III o superiore), non un'esenzione dalla SOA di gara."
+   },
+   {
+    "titolo": "Articolo 29-bis (clausola sociale)",
+    "esito": "scartare",
+    "motivo": "Clausola indicata come eventuale nel modello; nessun contesto mostra obblighi di assorbimento."
+   },
+   {
+    "titolo": "Tabella lavorazioni e allegati mancanti",
+    "esito": "scartare",
+    "motivo": "Limiti dell'estrazione del testo, non difetti dei documenti di gara."
+   },
+   {
+    "titolo": "Quadro economico non letto nell'elaborato non firmato",
+    "esito": "scartare",
+    "motivo": "Il quadro non firmato risulta letto nei contesti (totale 1.128.660,00) e prevale comunque quello firmato."
+   }
+  ],
+  "segnalazioni": [
+   "Refuso nella data di inizio sopralluogo: '07/01//2027'.",
+   "Nessuna scadenza risulta passata al 24/12/2026. Per il sopralluogo del 22/01/2027 la richiesta va inviata almeno 3 giorni prima.",
+   "Il valore di 'durata' oppone a torto Disciplinare e Capitolato: entrambi decorrono dal verbale di consegna generale dei lavori.",
+   "Lavorazioni interferenti in orari non ordinari, sabato e festivi: riconosciute solo le maggiorazioni sul costo della manodopera, senza spese generali e utile.",
+   "Contratti applicativi: senza contestazione entro 2 giorni consecutivi si intendono accettati; i lavori vanno iniziati entro 7 giorni lavorativi dalla PEC anche se il contratto non è ancora restituito.",
+   "Allegato 3: impegno ad assicurare 30% di occupazione giovanile e 10% femminile sulle assunzioni necessarie.",
+   "Polizza C.A.R.: partita opere preesistenti di 1.000.000,00.",
+   "Anticipazione del 20% dell'importo contrattuale, su richiesta."
+  ]
+ }
+}
