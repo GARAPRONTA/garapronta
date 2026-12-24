@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 24/12/2026 06:16 · 31 giorni · 852 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 24/12/2026 10:41 · 31 giorni · 852 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 524 su 852 (62%)**
-- Sulle gare con documenti pubblici (escluse 55 a inviti): **66%**
+- **Lette con i documenti: 542 su 852 (64%)**
+- Sulle gare con documenti pubblici (escluse 55 a inviti): **68%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 524 |
-| nessun file trovato | 168 |
+| ok | 542 |
+| nessun file trovato | 149 |
 | documenti riservati agli invitati | 55 |
-| bloccata | 50 |
-| sito non raggiungibile ora | 42 |
+| bloccata | 48 |
+| sito non raggiungibile ora | 45 |
 | troppo lenta | 7 |
 | link senza file | 3 |
 | progetto su cloud da scaricare dall'Italia | 2 |
@@ -23,10 +23,10 @@ Ultimo aggiornamento: 24/12/2026 06:16 · 31 giorni · 852 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 94 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 84 |
+| da sistemare (lettore o sito) | 90 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 67 |
 | gara a inviti (documenti solo agli invitati) | 55 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 42 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 45 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 39 |
 | gara già chiusa: l'ente ha tolto i documenti | 14 |
 
@@ -34,11 +34,11 @@ Ultimo aggiornamento: 24/12/2026 06:16 · 31 giorni · 852 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 43 | 52 | nessun file trovato 22, bloccata 16, sito non raggiungibile ora 9, documenti riservati agli invitati 4, link senza file 1 |
-| acquisti.stradeanas.it | 18 | 32 | nessun file trovato 20, bloccata 12 |
+| Traspare | 43 | 52 | nessun file trovato 19, bloccata 16, sito non raggiungibile ora 12, documenti riservati agli invitati 4, link senza file 1 |
 | Maggioli PortaleAppalti | 141 | 29 | sito non raggiungibile ora 18, nessun file trovato 9, progetto su cloud da scaricare dall'Italia 2 |
 | TuttoGare | 48 | 25 | documenti riservati agli invitati 24, nessun file trovato 1 |
 | www.acquistinretepa.it | 7 | 19 | nessun file trovato 8, documenti riservati agli invitati 7, troppo lenta 4 |
+| acquisti.stradeanas.it | 35 | 15 | bloccata 12, nessun file trovato 3 |
 | app.albofornitori.it | 0 | 13 | nessun file trovato 13 |
 | piattaforma.asmecomm.it | 30 | 12 | documenti riservati agli invitati 12 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 8 | documenti riservati agli invitati 8 |
@@ -60,10 +60,10 @@ Ultimo aggiornamento: 24/12/2026 06:16 · 31 giorni · 852 gare di lavori (bandi
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | publicasaspa.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | ingate.invitalia.it | 2 | 3 | bloccata 2, errore TargetClosedError 1 |
-| start.toscana.it | 28 | 2 | bloccata 2 |
 | vigevano.e-pal.it | 0 | 2 | nessun file trovato 2 |
 | www.halleyweb.com | 0 | 2 | nessun file trovato 1, sito non raggiungibile ora 1 |
 | sac3.halleysac.it | 0 | 2 | sito non raggiungibile ora 2 |
+| eappalti.regione.fvg.it | 0 | 2 | nessun file trovato 2 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -105,28 +105,10 @@ Ultimo aggiornamento: 24/12/2026 06:16 · 31 giorni · 852 gare di lavori (bandi
 | 2026/12/22 | BE671B467C | asiabenevento.acquistitelematici.it | nessun file trovato | https://asiabenevento.acquistitelematici.it/tender/1830 |
 | 2026/12/22 | BE669C5A72 | uniacque.acquistitelematici.it | nessun file trovato | https://uniacque.acquistitelematici.it/tender/2370 |
 | 2026/12/22 | BE63A5226F | provincia-enna.acquistitelematici.it | nessun file trovato | https://provincia-enna.acquistitelematici.it |
-| 2026/12/22 | BE6339EA56 | start.toscana.it | bloccata (START non raggiungibile: URLError) | https://start.toscana.it/tendering/tenders/054678-2026/view/detail/1 |
 | 2026/12/22 | BE612EF1AE | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://gtprmc.regione.marche.it/PortaleAppalti/it/procedure/codice/G03722 |
 | 2026/12/22 | BE60CD9BF7 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://gtprmc.regione.marche.it/PortaleAppalti/it/procedure/codice/G03732 |
 | 2026/12/22 | BE5FD9D996 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia |
 | 2026/12/22 | BE51D28F43 | www.comune.bustoarsizio.va.it | link senza file | https://www.comune.bustoarsizio.va.it/it |
-| 2026/12/22 | BE519CDA66 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519CC993 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519CB8C0 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519CA7ED | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C971A | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C8647 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C7574 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C64A1 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C53CE | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C42FB | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C3228 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C2155 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C1082 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519C0FAA | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519BFED7 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519BEE04 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
-| 2026/12/22 | BE519BDD31 | acquisti.stradeanas.it | nessun file trovato | https://acquisti.stradeanas.it/web/bandi_avvisi.html |
 | 2026/12/21 | BE65518A86 | Traspare | sito non raggiungibile ora (riprovo) | https://www.coselag.it/it/amministrazione-trasparente-72533 |
 | 2026/12/21 | BE654E5073 | Traspare | bloccata (HTTP 403) | https://cuclungro.traspare.com/announcements/622 |
 | 2026/12/21 | BE645056B9 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_provinciafermo |
@@ -149,3 +131,21 @@ Ultimo aggiornamento: 24/12/2026 06:16 · 31 giorni · 852 gare di lavori (bandi
 | 2026/12/18 | BE51D084DE | sismaischia.acquistitelematici.it | nessun file trovato | https://sismaischia.acquistitelematici.it/ |
 | 2026/12/18 | BE488F9652 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_cev?customEntryView=elencoBandiAlboByLinkEntry |
 | 2026/12/17 | BE570F02BA | TuttoGare | documenti riservati agli invitati | https://cucsimericrichi.tuttogare.it/gare/dettaglio.php?codice=394 |
+| 2026/12/17 | BE5681B8E2 | enacservizi.acquistitelematici.it | nessun file trovato | https://enacservizi.acquistitelematici.it/tender-esiti/dettaglio/25 |
+| 2026/12/17 | BE558F9BF4 | www.comune.verona.it | nessun file trovato | https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Atti-e- |
+| 2026/12/17 | BE553D1AA8 | Traspare | bloccata (HTTP 403) | https://servizi.provincia.biella.it/openweb/trasparenza/index.php?layout=true |
+| 2026/12/17 | BE53E1F35C | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1E289 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53E1D1B6 | Traspare | sito non raggiungibile ora (riprovo) | https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_cbb8a384-fa1c-4f2f-b |
+| 2026/12/17 | BE53401A04 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_lendlease |
+| 2026/12/17 | BE530AA873 | Traspare | nessun file trovato | https://torrevecchiapia.trasparenza-valutazione-merito.it/ |
+| 2026/12/17 | BE52F2DE08 | sua-mbcmm.acquistitelematici.it | nessun file trovato | https://sua-mbcmm.acquistitelematici.it/tender/760 |
+| 2026/12/17 | BE51CD9E12 | TuttoGare | documenti riservati agli invitati | https://sabap-aq-te.tuttogare.it/gare/dettaglio.php?codice=175 |
+| 2026/12/17 | BE51926099 | TuttoGare | documenti riservati agli invitati | https://acisantantonio.tuttogare.it/gare/dettaglio.php?codice=774 |
+| 2026/12/17 | BE50F18476 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://appaltisuam.regione.marche.it/PortaleAppalti/it/procedure/codice/G12032 |
+| 2026/12/17 | BE50C19B81 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128898 |
+| 2026/12/17 | BE49CA1ED9 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_regioneumbria?customEntryView=elencoBandiAlboB |
+| 2026/12/17 | BE49CA0E06 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_regioneumbria?customEntryView=elencoBandiAlboB |
+| 2026/12/17 | BE49C9FD33 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_regioneumbria?customEntryView=elencoBandiAlboB |
+| 2026/12/17 | BE469BBE27 | www.comune.varazze.sv.it | nessun file trovato | http://www.comune.varazze.sv.it/  |
+| 2026/12/17 | BE40DC7C55 | www.aulss6.veneto.it | sito non raggiungibile ora (riprovo) | https://www.aulss6.veneto.it/bandi-di-gara?id=15647 |
