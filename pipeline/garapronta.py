@@ -1746,11 +1746,30 @@ def chiusa_sul_portale(it):
     return bool(s and CHIUSA.search(s) and not re.search(r"in corso|aperta|in pubblicazione", s, re.I))
 
 
+def _scadenza_traspare(cig, r):
+    """Traspare: la scadenza sta nella pagina della gara salvata con i documenti ("Data di scadenza ricezione offerte: 04/01/2027 12:00"),
+    e comprende le proroghe che ANAC non sempre riceve (Ater Pescara, 24/12/2026: ANAC 28/12, portale e disciplinare 04/01)."""
+    import glob
+    r["_traspare"] = True
+    for f in glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"):
+        try:
+            for d in json.load(gzip.open(f, "rt")):
+                m = "PAGINA DELLA GARA" in (d.get("nome") or "") and re.search(
+                    r"scadenza ricezione offerte\s*:?\s*(\d\d)/(\d\d)/(20\d\d)\s+(\d\d):(\d\d)", d.get("testo") or "", re.I)
+                if m:
+                    from zoneinfo import ZoneInfo
+                    r["scadenza_portale"] = datetime(int(m[3]), int(m[2]), int(m[1]), int(m[4]), int(m[5]), tzinfo=ZoneInfo("Europe/Rome")).isoformat()
+        except Exception as ex:
+            print("  pagina Traspare non letta", cig, ex)
+
+
 def scad_di(it, a):
     """Scadenza dell'offerta: quella letta ORA sul portale della gara (tiene conto delle rettifiche/proroghe),
     altrimenti quella dei dati ANAC."""
     esito_documenti(it)
     r = _RAPPORTI.get(it.get("cig") or "") or {}
+    if "traspare.com" in (r.get("url") or "") and not r.get("scadenza_portale") and not r.get("_traspare"):
+        _scadenza_traspare(it["cig"], r)
     lotto, avviso = it.get("scadenza"), (a or {}).get("scadenza")
     # sul singolo lotto ANAC scrive solo il giorno ("2027-02-08+01:00"): letto come orario diventava "ore 01:00".
     # L'ora vera sta sull'avviso: si usa quella se il giorno è lo stesso, altrimenti il giorno senza ora.
@@ -1927,6 +1946,26 @@ def resoconto_certo(it):
 _REQ = {}
 
 
+def _durata_del_lotto(out, docs, cig):
+    """Gare a lotti con tempi diversi ("Lotto 1 - in 151 giorni; Lotto 2 - in 190 giorni"): vale il tempo del lotto di questo CIG,
+    riconosciuto dall'analisi della gara. Se non si sa quale sia, la durata non si scrive: meglio niente che quella di un altro lotto."""
+    du = out.get("durata")
+    if not du or du.get("quadro"):
+        return out
+    lotti = {}
+    for d in docs:
+        for n, g in re.findall(r"\bLotto\s+(\d{1,2})\s*[–—:\-]?\s*(?:in\s+)?(\d{2,4})\s*(?:\([^)]{2,45}\)\s*)?giorni", d.get("testo") or "", re.I):
+            lotti.setdefault(n, int(g))
+    if len(set(lotti.values())) < 2:
+        return out
+    detti = {int(x) for x in re.findall(r"\b(\d{2,4})\s*giorni", json.dumps(RESOCONTI.get(cig) or {}, ensure_ascii=False))} & set(lotti.values())
+    if len(detti) == 1:
+        out["durata"] = {"giorni": detti.pop(), "frase": du.get("frase")}
+    else:
+        out.pop("durata")
+    return out
+
+
 def requisiti_gara(it):
     """Requisiti, date e tempi dai documenti scaricati (testi/AAAA/MM/GG/CIG/testi.json.gz)."""
     import glob
@@ -1939,7 +1978,9 @@ def requisiti_gara(it):
         out = {}
         for f in sorted(glob.glob(f"testi/*/*/*/{cig}/testi.json.gz"), reverse=True)[:1]:
             try:
-                out = _R.estrai(json.load(gzip.open(f, "rt")), it.get("valore"), it.get("cat"))
+                docs = json.load(gzip.open(f, "rt"))
+                out = _R.estrai(docs, it.get("valore"), it.get("cat"))
+                out = _durata_del_lotto(out, docs, cig)
             except Exception as ex:
                 print("  requisiti non letti", cig, ex)
         _REQ[cig] = out
