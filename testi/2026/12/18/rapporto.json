@@ -62,6 +62,22 @@
   "non_letti": []
  },
  {
+  "cig": "BE58A5FFC2",
+  "url": "https://consorziobaraggia.acquistitelematici.it/tender/4781",
+  "piattaforma": "consorziobaraggia.acquistitelematici.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "non_scesi": []
+ },
+ {
   "cig": "BE59DA89E8",
   "url": "https://inrim.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03138",
   "piattaforma": "Maggioli PortaleAppalti",
@@ -134,6 +150,48 @@
   ]
  },
  {
+  "cig": "BE51D084DE",
+  "url": "https://sismaischia.acquistitelematici.it/",
+  "piattaforma": "sismaischia.acquistitelematici.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [
+   "[browser] aperta https://sismaischia.acquistitelematici.it/ · titolo 'OK'",
+   "[jaggaer] home senza link esop/bandi_avvisi: https://sismaischia.acquistitelematici.it/ · link: 0 · testo: '200 OK\\n\\nec81ad64bbcd24f1b68a1d166bca8cdc'"
+  ],
+  "traccia_server": [
+   "[browser] aperta https://sismaischia.acquistitelematici.it/ · titolo 'OK'",
+   "[jaggaer] home senza link esop/bandi_avvisi: https://sismaischia.acquistitelematici.it/ · link: 0 · testo: '200 OK\\n\\nbb54ea1861f3c56db6b0bec27b293d42'"
+  ],
+  "non_scesi": []
+ },
+ {
+  "cig": "BE5A48C99B",
+  "url": "https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/bandi",
+  "piattaforma": "www.halleyweb.com",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "traccia_server": [
+   "[trova] codice SVIZZERA 2021-27 trovato e aperto: https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/dettaglio-bando/bando/236"
+  ],
+  "non_scesi": []
+ },
+ {
   "cig": "BE58F0CB8F",
   "url": "https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@19506170",
   "piattaforma": "intercenter.regione.emilia-romagna.it",
@@ -162,6 +220,22 @@
   "non_scesi": [],
   "non_letti": [],
   "traccia": []
+ },
+ {
+  "cig": "BE5A49B5FD",
+  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=5af9fb27-1d66-4d9f-a2c7-6c7e7f63b82c",
+  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "non_scesi": []
  },
  {
   "cig": "BE529D11D6",
@@ -250,6 +324,49 @@
   "non_letti": []
  },
  {
+  "cig": "BE488F9652",
+  "url": "https://app.albofornitori.it/alboeproc/albo_cev?customEntryView=elencoBandiAlboByLinkEntryView&idProcedura=1266",
+  "piattaforma": "app.albofornitori.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "non_scesi": []
+ },
+ {
+  "cig": "BE5E7C3148",
+  "url": "https://acquisti.stradeanas.it/",
+  "piattaforma": "acquisti.stradeanas.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [
+   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
+   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17980 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
+   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1798073742042.4 · link nella pagina: 37",
+   "[trova] codice CTLAV008-26 non presente nella pagina https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true& (link: 37)"
+  ],
+  "traccia_server": [
+   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
+   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17980 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
+   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1798074117725.4 · link nella pagina: 37",
+   "[trova] codice CTLAV008-26 non presente nella pagina https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true& (link: 37)"
+  ],
+  "non_scesi": []
+ },
+ {
   "cig": "BE5D3D8174",
   "url": "https://start.toscana.it/tendering/tenders/054470-2026/view/detail/1",
   "piattaforma": "start.toscana.it",
@@ -276,6 +393,22 @@
   "scaricati": 2,
   "mancanti": 0,
   "non_letti": []
+ },
+ {
+  "cig": "BE5D90FF1D",
+  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=ebdb8707-9d49-424f-b580-0bb13a6bad2d",
+  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "non_scesi": []
  },
  {
   "cig": "BE5B21B9F7",
@@ -320,6 +453,22 @@
   "non_letti": [],
   "non_scesi": [],
   "traccia": []
+ },
+ {
+  "cig": "BE5A69036E",
+  "url": "https://consorziobaraggia.acquistitelematici.it/tender/4782",
+  "piattaforma": "consorziobaraggia.acquistitelematici.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "nessun file trovato",
+  "metodo": "browser",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "non_scesi": []
  },
  {
   "cig": "BE27AE542C",
@@ -376,6 +525,22 @@
   "scaricati": 1,
   "mancanti": 0,
   "non_letti": []
+ },
+ {
+  "cig": "BE5A290665",
+  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=464407c9-be60-451e-bdfa-280afc21ed49",
+  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "sito non raggiungibile ora (riprovo)",
+  "metodo": "diretto",
+  "file": 0,
+  "elencati": 0,
+  "scaricati": 0,
+  "mancanti": 0,
+  "non_letti": [],
+  "traccia": [],
+  "non_scesi": []
  },
  {
   "cig": "BE575D3B13",
@@ -853,168 +1018,6 @@
   "file": 4,
   "elencati": 3,
   "scaricati": 3,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE58A5FFC2",
-  "url": "https://consorziobaraggia.acquistitelematici.it/tender/4781",
-  "piattaforma": "consorziobaraggia.acquistitelematici.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE51D084DE",
-  "url": "https://sismaischia.acquistitelematici.it/",
-  "piattaforma": "sismaischia.acquistitelematici.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": [
-   "[browser] aperta https://sismaischia.acquistitelematici.it/ · titolo 'OK'",
-   "[jaggaer] home senza link esop/bandi_avvisi: https://sismaischia.acquistitelematici.it/ · link: 0 · testo: '200 OK\\n\\nec81ad64bbcd24f1b68a1d166bca8cdc'"
-  ],
-  "traccia_server": [
-   "[browser] aperta https://sismaischia.acquistitelematici.it/ · titolo 'OK'",
-   "[jaggaer] home senza link esop/bandi_avvisi: https://sismaischia.acquistitelematici.it/ · link: 0 · testo: '200 OK\\n\\nbb54ea1861f3c56db6b0bec27b293d42'"
-  ]
- },
- {
-  "cig": "BE5A48C99B",
-  "url": "https://www.halleyweb.com/cnrzprcr/zf/index.php/bandi-gara/bandi-gara/bandi",
-  "piattaforma": "www.halleyweb.com",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "sito non raggiungibile ora (riprovo)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE5A49B5FD",
-  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=5af9fb27-1d66-4d9f-a2c7-6c7e7f63b82c",
-  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "sito non raggiungibile ora (riprovo)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE488F9652",
-  "url": "https://app.albofornitori.it/alboeproc/albo_cev?customEntryView=elencoBandiAlboByLinkEntryView&idProcedura=1266",
-  "piattaforma": "app.albofornitori.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE5E7C3148",
-  "url": "https://acquisti.stradeanas.it/",
-  "piattaforma": "acquisti.stradeanas.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": [
-   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17980 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1798073742042.4 · link nella pagina: 37",
-   "[trova] codice CTLAV008-26 non presente nella pagina https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true& (link: 37)"
-  ],
-  "traccia_server": [
-   "[browser] aperta https://acquisti.stradeanas.it/web/login.html · titolo 'Anas – Portale d’acquisto'",
-   "[jaggaer] risposta 200 · ora su https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=17980 · titolo 'Appalti in corso (Portale Acquisti ANAS)' · tes",
-   "[jaggaer] home -> elenco gare in corso: https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true&_ncp=1798074117725.4 · link nella pagina: 37",
-   "[trova] codice CTLAV008-26 non presente nella pagina https://acquisti.stradeanas.it/esop/toolkit/opportunity/current/list.si?reset=true&resetstored=true& (link: 37)"
-  ]
- },
- {
-  "cig": "BE5D90FF1D",
-  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=ebdb8707-9d49-424f-b580-0bb13a6bad2d",
-  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "sito non raggiungibile ora (riprovo)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE5A69036E",
-  "url": "https://consorziobaraggia.acquistitelematici.it/tender/4782",
-  "piattaforma": "consorziobaraggia.acquistitelematici.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "nessun file trovato",
-  "metodo": "browser",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
-  "mancanti": 0,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
-  "cig": "BE5A290665",
-  "url": "https://cloudanac.cittametropolitana.na.it:9191/DettaglioGara.aspx?id=464407c9-be60-451e-bdfa-280afc21ed49",
-  "piattaforma": "cloudanac.cittametropolitana.na.it:9191",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "sito non raggiungibile ora (riprovo)",
-  "metodo": "diretto",
-  "file": 0,
-  "elencati": 0,
-  "scaricati": 0,
   "mancanti": 0,
   "non_scesi": [],
   "non_letti": [],
