@@ -1657,6 +1657,8 @@ _PREFISSO = re.compile(r"^\s*(?:-\s*)?(?:(?:la\s+)?fornitura|f\.\s*e\s*p\.?|posa
 
 def nome_voce(d):
     """Nome breve di una voce di computo: 'Fornitura e posa in opera di INFISSO IN PVC...' -> 'Infisso in PVC...'."""
+    # prezzario Lombardia 2026: "OPERA: Sistema finestra, a battente di lega..." → l'etichetta non è il nome della lavorazione
+    d = re.sub(r"^\s*(?:OPERA|LAVORAZIONE|PRODOTTO|RISORSA)\s*:\s*", "", d or "")
     t = re.sub(r"\s+", " ", d or "").strip()
     dove = re.search(r"\bsu\s+(?:parete|pareti|superfici\w*|copertur\w*|solai\w*|muratur\w*)(?:\s+\w+)?", t[:80], re.I)
     for _ in range(2):

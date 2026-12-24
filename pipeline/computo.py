@@ -163,6 +163,8 @@ def voci(testo):
     # scarta righe senza importo plausibile
     out = [v for v in out if v["imp"] and (v["imp"] > 0 or (v["prezzo"] is not None and v["prezzo"] < 0 and v["qta"]
                                                     and abs(v["qta"] * v["prezzo"] - v["imp"]) <= 0.05))]   # anche detrazioni/arrotondamenti
+    for v in out:       # "1 m²" (prezzario Lombardia 2026) è un'unità: si scrive "m²"
+        v["um"] = re.sub(r"^1\s+(?=\D)", "", str(v.get("um") or ""))
     # la lettura a tabella solo per i fogli di calcolo: sui PDF di PriMus scambierebbe le righe di misura per voci
     return out if len(out) >= 3 or not testo.startswith(FOGLIO) else (voci_tabella(testo) or out)
 
