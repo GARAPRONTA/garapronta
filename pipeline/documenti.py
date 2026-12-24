@@ -1503,8 +1503,18 @@ def cloud_diretto(u):
         return f"https://drive.google.com/embeddedfolderview?id={m.group(1)}" if m else None
     if "drive.google.com" in u:
         m = re.search(r"/d/([\w-]{20,})|id=([\w-]{20,})", u)
-        return f"https://drive.google.com/uc?export=download&id={m.group(1) or m.group(2)}" if m else None
+        return f"https://drive.usercontent.google.com/download?export=download&confirm=t&id={m.group(1) or m.group(2)}" if m else None
     return None
+
+
+def unisci_link(t):
+    """Link cloud spezzati a fine riga nei PDF ("...com/drive/folders/\\n1VV-zZ...", "...all-RV04-Progetto-\\nesecutivo.zip?rlkey=...")."""
+    for _ in range(4):
+        n = re.sub(r"(https?://(?:www\.)?(?:dropbox\.com|drive\.google\.com|[\w-]+\.sharepoint\.com)/[^\s\"'<>]*[-/=&?_%])[ \t]*\n\s*([\w%][^\s\"'<>]{3,})", r"\1\2", t)
+        if n == t:
+            break
+        t = n
+    return t
 
 
 def link_esterni(files, anche_pagine=True):
@@ -1529,6 +1539,7 @@ def link_esterni(files, anche_pagine=True):
                 pass
         # link spezzati su due righe nel PDF ("...access/pev7QtLP2Q\n   k0UEslgjz2TU6ew...")
         t = re.sub(r"(/files/public/link/(?:access|download)/[A-Za-z0-9]+)\s*\n\s*([A-Za-z0-9]{8,})", r"\1\2", t)
+        t = unisci_link(t)
         out += [m.group(0) for m in re.finditer(r"https?://[^\s\"'<>/]+/share/[A-Za-z0-9_-]{6,}", t)]
         for u in CONDIVISI.findall(t.replace("\n", " ")):
             d = cloud_diretto(u)
@@ -1557,13 +1568,13 @@ def pagina_con_file(u, html_txt, max_file=12):
     if "embeddedfolderview" in u:      # cartella pubblica di Google Drive: file (e sottocartelle) con il loro nome
         links = []
         for fid, nome in re.findall(r'href="https://drive\.google\.com/file/d/([\w-]{20,})[^"]*"[^>]*>.*?flip-entry-title">([^<]+)<', html_txt, re.S):
-            links.append((nome, f"https://drive.google.com/uc?export=download&id={fid}"))
+            links.append((nome, f"https://drive.usercontent.google.com/download?export=download&confirm=t&id={fid}"))
         for sid in re.findall(r'href="https://drive\.google\.com/drive/folders/([\w-]{20,})', html_txt)[:6]:
             try:
                 sub = urllib.request.urlopen(urllib.request.Request(f"https://drive.google.com/embeddedfolderview?id={sid}",
                                                                     headers={"user-agent": UA}), timeout=60).read().decode("utf-8", "ignore")
                 for fid, nome in re.findall(r'href="https://drive\.google\.com/file/d/([\w-]{20,})[^"]*"[^>]*>.*?flip-entry-title">([^<]+)<', sub, re.S):
-                    links.append((nome, f"https://drive.google.com/uc?export=download&id={fid}"))
+                    links.append((nome, f"https://drive.usercontent.google.com/download?export=download&confirm=t&id={fid}"))
             except Exception:
                 pass
         links.sort(key=lambda x: _priorita(x[0]))
@@ -1857,6 +1868,11 @@ def una(url, cart, cig="", titolo=""):
         if cloud_diretto(c) not in presi_url and c not in presi_url:
             prot = re.search(r"password|parola\s+chiave", PAGINA_TESTO[0] or "", re.I)
             NON_SCESI.append(f"{c[:160]}: " + ("cartella protetta da password" if prot else "cartella cloud non aperta"))
+    # REGOLA (24/12/2026): il progetto indicato con un link dentro un documento e non sceso va detto, mai passare la gara per completa
+    if nf and not any(x["tipo"] in ("computo", "elenco_prezzi") for x in docs):
+        persi = [u for u in esterni if u not in presi_url and re.search(r"google|dropbox|sharepoint|/s/[A-Za-z0-9]{8,}|/files/public/link/", u)]
+        NON_SCESI.extend(f"progetto indicato con un link nei documenti di gara ({u[:110]}): non scaricato" for u in persi[:5])
+        mancanti += len(persi)
     print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
                       "scaricati": scaricati_pagina, "mancanti": mancanti, "non_scesi": NON_SCESI, "non_letti": NON_LETTI[:300], "traccia": TRACCIA[:40]}))
 

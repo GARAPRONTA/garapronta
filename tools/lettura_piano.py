@@ -24,7 +24,8 @@ MAX_PIANO = int(os.environ.get("MAX_PIANO", "12"))       # il piano ha un limite
 
 
 def giorno(c):
-    return json.load(open("abbonati/gare.json"))["gare"][c]["giorno"]
+    g = json.load(open("abbonati/gare.json"))["gare"].get(c, {}).get("giorno")
+    return g or glob.glob(f"testi/*/*/*/{c}")[0][6:16]        # gara d'esempio, fuori dagli elenchi degli abbonati
 
 
 def da_fare():
