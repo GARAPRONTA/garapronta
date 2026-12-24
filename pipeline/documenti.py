@@ -798,7 +798,7 @@ def browser_scarica(url, cig="", titolo=""):
         try:
             lento = "/esop/" in url     # JAGGAER (Anas, Acea, FS, eAppalti FVG): la pagina pubblica si carica in più passaggi
             pg.goto(url, wait_until="domcontentloaded", timeout=60000)
-            if cig and "/esop/" not in url and urlparse(url).path in ("", "/", "/web/login.html", "/web/index.html"):
+            if cig and "/esop/" not in url and (urlparse(url).path in ("", "/") or re.fullmatch(r"/web/[\w-]+\.html", urlparse(url).path)):
                 pg.wait_for_timeout(3000)
                 _tr(f"[browser] aperta {pg.url[:120]} · titolo {pg.title()[:60]!r}")
                 try:      # home di un portale JAGGAER: la gara sta nell'elenco pubblico "Gare in corso"
