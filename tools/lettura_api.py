@@ -63,8 +63,18 @@ def api(metodo, percorso, corpo=None):
                                  data=json.dumps(corpo).encode() if corpo is not None else None,
                                  headers={"x-api-key": KEY, "anthropic-version": "2023-06-01",
                                           "content-type": "application/json"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        return r.read()
+    for prova in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            testo = e.read().decode("utf-8", "ignore")[:400]
+            if e.code not in (408, 409, 429, 500, 502, 503, 504, 529) or prova == 4:
+                raise RuntimeError(f"API {e.code}: {testo}") from None     # il motivo vero (es. credito finito), non solo il numero
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if metodo != "GET" or prova == 4:       # un invio non si ripete alla cieca: si pagherebbe due volte
+                raise
+        time.sleep(20 * (prova + 1))
 
 
 def batch(richieste, etichetta):
@@ -83,6 +93,7 @@ def batch(richieste, etichetta):
             m = r["result"]["message"]
             out[r["custom_id"]] = ("".join(c.get("text", "") for c in m["content"]), m["usage"], m.get("stop_reason"))
         else:
+            print(f"[{etichetta}] {r['custom_id']}: {json.dumps(r['result'], ensure_ascii=False)[:300]}", flush=True)
             out[r["custom_id"]] = (None, {}, r["result"]["type"])
     return out
 

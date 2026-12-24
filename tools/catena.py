@@ -12,7 +12,7 @@ Le gare scritte dalla catena vanno in revisione/da_rivedere.json: nelle prime se
 per intero sugli originali.
 Uso:  ANTHROPIC_API_KEY=... python3 tools/catena.py [CIG ...]      (senza CIG: tutte quelle da fare, scadenza più vicina prima)
 """
-import datetime as dt, glob, gzip, hashlib, json, os, re, sys
+import datetime as dt, glob, gzip, hashlib, json, os, re, subprocess, sys, traceback
 os.environ.setdefault("BASE_API", "analisi")
 os.environ["SOLO_LETTURA"] = "1"
 os.environ.setdefault("EFFORT_VERIFICA", "medium")
@@ -51,18 +51,40 @@ importi in euro come nei documenti. Legge un'impresa: non nominare mai il progra
 ragionamenti a metà, solo il fatto accertato. Oggi è il """ + f"{dt.date.today():%d/%m/%Y}."
 
 
+def _parole(nome, t):
+    """Parole, date e numeri di un documento, senza ordine né spazi: lo stesso PDF letto da due versioni di pdftotext dà lo stesso risultato."""
+    if "PAGINA DELLA GARA" in nome:
+        m = re.search(r"\(letta il (\d\d/\d\d/\d{4})\)", t)
+        t = re.sub(r"\(letta il \d\d/\d\d/\d{4}\)", "", t)
+        if m:       # orologio della pagina = data di lettura + ora (es. "24/12/2026 03 : 01"): cambia a ogni lettura
+            t = re.sub(re.escape(m.group(1)) + r"[\s,\-]*(?:ore\s*)?\d{1,2}\s*:\s*\d{2}(?:\s*:\s*\d{2})?", "", t)
+        t = re.sub(r"(?i)data e ora (ufficiale|corrente|attuale)\s*:?\s*\d{1,2}/\d{1,2}/\d{4}\s*\d{1,2}\s*:\s*\d{2}(\s*:\s*\d{2})?", "", t)
+    return sorted(set(re.findall(r"\d[\d.,/:\-]*\d|\w+", t.lower())))
+
+
 def firma(cig, giorno):
-    """Impronta del testo salvato della gara (senza la data di lettura della pagina del portale)."""
-    h = hashlib.sha256()
-    for f in sorted(glob.glob(f"testi/{giorno}/{cig}/*.json.gz")):
+    """Impronta del CONTENUTO dei documenti della gara. Cambia se cambia una parola, una data o un importo; non se cambiano
+    impaginazione, ordine dei file o orologio del portale (fino al 24/12/2026 bastava questo a far rileggere e ripagare la gara)."""
+    righe = set()
+    for f in glob.glob(f"testi/{giorno}/{cig}/*.json.gz"):
         for d in json.load(gzip.open(f)):
-            t = d.get("testo") or ""
-            if "PAGINA DELLA GARA" in (d.get("nome") or ""):
-                t = re.sub(r"\(letta il \d\d/\d\d/\d{4}\)", "", t)
-                # orologio della pagina (es. Maggioli "Sezione data e ora ufficiale: 04/12/2026 07:51"): cambia a ogni lettura
-                t = re.sub(r"(?i)data e ora (ufficiale|corrente|attuale)\s*:?\s*\d{1,2}/\d{1,2}/\d{4}\s*\d{1,2}:\d{2}(:\d{2})?", "", t)
-            h.update((d.get("nome", "") + t).encode())
-    return h.hexdigest()[:16]
+            nome = d.get("nome") or ""
+            righe.add(os.path.basename(nome) + "|" + " ".join(_parole(nome, d.get("testo") or "")))
+    return hashlib.sha256("\n".join(sorted(righe)).encode()).hexdigest()[:16]
+
+
+def gia_letta(cig, giorno):
+    """Vero se questi stessi documenti sono già stati analizzati (firma.txt: una riga per ogni versione già letta;
+    alcuni portali alternano due versioni della stessa pagina)."""
+    f = f"{BASE}/{cig}/firma.txt"
+    return os.path.exists(f) and firma(cig, giorno) in open(f).read().split()
+
+
+def segna_letta(cig, giorno):
+    f = f"{BASE}/{cig}/firma.txt"
+    viste = open(f).read().split() if os.path.exists(f) else []
+    x = firma(cig, giorno)
+    open(f, "w").write("\n".join([v for v in viste if v != x][-5:] + [x]) + "\n")
 
 
 def da_fare():
@@ -78,10 +100,9 @@ def da_fare():
             reso = json.load(open(f"resoconti/{giorno}.json")).get(cig) or {}
         except Exception:
             pass
-        fatto = f"{BASE}/{cig}/firma.txt"
         if reso and reso.get("fonte") != "catena":
             continue                    # scheda già scritta (e verificata) leggendo tutto: non si tocca
-        if reso and os.path.exists(fatto) and open(fatto).read().strip() == firma(cig, giorno):
+        if reso and gia_letta(cig, giorno):
             continue                    # già analizzata e i documenti non sono cambiati
         s = (CC.anac(cig) or {}).get("s") or "9999-12-31"
         if s < str(dt.date.today()):
@@ -157,6 +178,15 @@ def controlla_scheda(cig, S):
     return scartati, numeri_assenti
 
 
+STATO = "abbonati/catena_stato.json"
+
+
+def stato(errore=""):
+    """Esito dell'ultimo giro: se l'analisi si ferma (es. credito API finito) il titolare lo sa dall'avviso del mattino."""
+    print("[catena] stato:", errore or "ok", flush=True)
+    json.dump({"ora": f"{dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%MZ}", "errore": errore[:600]}, open(STATO, "w"), ensure_ascii=False, indent=1)
+
+
 def main(argv):
     if argv:
         gare = json.load(open("abbonati/gare.json"))["gare"]
@@ -164,13 +194,25 @@ def main(argv):
     else:
         lista = da_fare()
     print(f"[catena] gare da analizzare: {len(lista)}", flush=True)
+    # prova da un centesimo di centesimo: se la chiave o il credito API non vanno lo si sa subito, anche nei giorni senza gare nuove
+    lettura_api.api("POST", "messages", {"model": lettura_api.LETTORE, "max_tokens": 1, "messages": [{"role": "user", "content": "ok"}]})
     if not lista:
         return
     cigs = [c for c, _ in lista]
     if os.environ.get("RIPRENDI") == "1":     # lettura completa già fatta: si riparte dagli appunti salvati, senza ripagarla
         cigs = [c for c in cigs if os.path.exists(f"{BASE}/{c}/appunti.md")]
     else:
-        lettura_api.main(cigs)            # lettura completa (Haiku)
+        conti = lettura_api.main(cigs)    # lettura completa (Haiku)
+        # REGOLA: si leggono sempre tutti i documenti per intero. Se una parte non è stata letta la scheda non si scrive: si riprova al prossimo giro
+        monche = [c for c in cigs if conti[c]["parti_fallite"]]
+        if monche:
+            stato(f"lettura incompleta, da riprovare: {', '.join(monche)}")
+            cigs = [c for c in cigs if c not in monche]
+            for c in monche:
+                if os.path.exists(f"{BASE}/{c}/scheda.json"):     # restano gli appunti della lettura completa precedente
+                    subprocess.run(["git", "checkout", "-q", "--", f"{BASE}/{c}/appunti.md", f"{BASE}/{c}/costo_lettura.json"])
+        if not cigs:
+            sys.exit(1)
     lettura_api2.main(cigs)               # bozza (Haiku) + verifica sugli originali (Sonnet)
     for c in cigs:
         try:
@@ -178,7 +220,7 @@ def main(argv):
             os.replace(f"{BASE}/{c}/finale_v2.json", f"{BASE}/{c}/finale.json")
         except Exception as e:
             print(f"[catena] {c}: controlli non riusciti {e!r}", flush=True)
-    pronte = [(c, g) for c, g in lista if os.path.exists(f"{BASE}/{c}/finale.json")]
+    pronte = [(c, g) for c, g in lista if c in cigs and os.path.exists(f"{BASE}/{c}/finale.json")]
     if not pronte:
         print("[catena] nessuna gara pronta per la scheda", flush=True)
         return
@@ -213,7 +255,7 @@ def main(argv):
         c2 = json.load(open(f2)) if os.path.exists(f2) else {}
         c2[c] = {"ok": S.get("ok") or [], "chiarire": S.get("chiarire") or [], "fonte": "catena"}
         json.dump(c2, open(f2, "w"), ensure_ascii=False, indent=1)
-        open(f"{BASE}/{c}/firma.txt", "w").write(firma(c, g))
+        segna_letta(c, g)
         json.dump(S, open(f"{BASE}/{c}/scheda.json", "w"), ensure_ascii=False, indent=1)
         cs = json.load(open(f"{BASE}/{c}/costo_v2.json"))
         tot = cs["totale_$"] + costo(u, SINTESI)[2]
@@ -227,4 +269,10 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    try:
+        stato()
+        main(sys.argv[1:])
+    except Exception as e:
+        traceback.print_exc()
+        stato(f"{type(e).__name__}: {e}")
+        sys.exit(1)

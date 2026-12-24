@@ -237,7 +237,8 @@ def avviso():
     fermo = not str(d.get("aggiornato") or "").startswith(oggi)
     gare = {c: r for c, r in (d.get("gare") or {}).items() if c in mie}           # si avvisa per le gare che arrivano a un abbonato
     brutte = mail.get("problemi") if mail.get("giorno") == oggi else None
-    if not gare and not brutte and not fermo:
+    cat = (json.load(open("abbonati/catena_stato.json")) if os.path.exists("abbonati/catena_stato.json") else {}).get("errore")
+    if not gare and not brutte and not fermo and not cat:
         print("Tutto torna: nessun avviso")
         return
     e = html.escape
@@ -247,6 +248,8 @@ def avviso():
     if gare:
         corpo += "<p>In queste gare un dato non torna. Nella scheda e nell'email compare «in verifica» al suo posto.</p>" + "".join(
             f"<p><b>{e(r['ente'] or '')}</b> · <a href='{G.SITE}g/{c}.html'>{c}</a><br>" + "<br>".join(e(x) for x in r["problemi"]) + "</p>" for c, r in gare.items())
+    if cat:
+        corpo += f"<p><b>L'ultima analisi delle gare si è fermata:</b> {e(cat)}</p>"
     if brutte:
         corpo += "<p><b>Nell'email:</b><br>" + "<br>".join(e(x) for x in brutte) + "</p>"
     key = os.environ.get("BREVO_API_KEY")

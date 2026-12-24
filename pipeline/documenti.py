@@ -1428,6 +1428,17 @@ def salva_gara(files, cart):
             formato, testo = "errore", ""
         docs.append({"nome": nome[:150], "tipo": tipo_da_testo(tipo_doc(nome), testo), "formato": formato,
                      "kb": len(data) // 1024, "caratteri": len(testo), "testo": testo})
+    # lo stesso file scansionato può dare più o meno testo da un giro all'altro (tempo dell'OCR): si tiene la lettura migliore
+    prima = {x["nome"]: x for x in vecchi if x.get("nome")}
+    for x in docs:
+        v = prima.get(x["nome"])
+        if not v or v.get("doppio") or v.get("kb") != x["kb"] or "PAGINA DELLA GARA" in x["nome"]:
+            continue
+        a, b = set(re.findall(r"\w+", x["testo"].lower())), set(re.findall(r"\w+", (v.get("testo") or "").lower()))
+        nuove = a - b
+        if len(b) > 30 and len(a) < len(b) and (len(a) < 0.7 * len(b) or (len(nuove) <= 0.01 * len(b) and not any(c.isdigit() for w in nuove for c in w))):
+            print(f"[salva] {x['nome'][-60:]}: tengo la lettura precedente ({len(b)} parole contro {len(a)})", file=sys.stderr)
+            x["testo"], x["caratteri"] = v["testo"], len(v["testo"])
     docs.sort(key=lambda x: PRIORITA.index(x["tipo"]))
     # computo metrico ed elenco prezzi: testo intero a parte (servono all'analisi del margine)
     comp = [{"nome": x["nome"], "tipo": x["tipo"], "testo": x["testo"][:3_000_000]} for x in docs
