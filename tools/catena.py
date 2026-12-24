@@ -187,7 +187,16 @@ def stato(errore=""):
     json.dump({"ora": f"{dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%MZ}", "errore": errore[:600]}, open(STATO, "w"), ensure_ascii=False, indent=1)
 
 
+def motore():
+    """"piano" = le gare le legge l'attività programmata col piano Claude (tools/lettura_piano.py); "api" = questa catena, a consumo."""
+    f = "pipeline/motore_analisi.txt"
+    return open(f).read().strip() if os.path.exists(f) else "api"
+
+
 def main(argv):
+    if motore() != "api":
+        print("[catena] motore: piano Claude, nessuna chiamata API", flush=True)
+        return
     if argv:
         gare = json.load(open("abbonati/gare.json"))["gare"]
         lista = [(c, gare[c]["giorno"] if c in gare else glob.glob(f"testi/*/*/*/{c}")[0][6:16]) for c in argv]

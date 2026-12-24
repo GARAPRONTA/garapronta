@@ -17,7 +17,7 @@ sys.path.insert(0, "tools")
 sys.path.insert(0, "pipeline")
 import controlli_codice as CC
 from lettura_api import batch, costo, SINTESI
-from catena import controlla_scheda, computo_riepilogo, BASE
+from catena import controlla_scheda, computo_riepilogo, motore, BASE
 from coerenza import migliori
 
 DECIDONO = re.compile(r"PAGINA DELLA GARA|bando|disciplinar|lettera.{0,10}invito|avviso|capitolato|\bcsa\b|rettific|chiariment|quesit|faq", re.I)
@@ -72,6 +72,9 @@ def appunti_altri(cig):
 
 
 def main(argv):
+    if motore() != "api":
+        print("[revisione] motore: piano Claude, nessuna chiamata API", flush=True)
+        return
     rev = json.load(open("revisione/da_rivedere.json"))
     oggi = str(dt.date.today())
     lista = []

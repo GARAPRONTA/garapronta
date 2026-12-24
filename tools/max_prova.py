@@ -13,13 +13,13 @@ Tutto in prove_max/<CIG>/ : non tocca schede, resoconti, coerenza2 o revisione.
   python3 tools/max_prova.py confronta CIG        → confronto.json con la scheda della catena API
 """
 import datetime as dt, json, os, re, sys
-os.environ["BASE_API"] = "prove_max"
+os.environ["BASE_API"] = os.environ.get("BASE_MAX", "prove_max")
 os.environ.setdefault("ANTHROPIC_API_KEY", "non-usata")
 sys.path.insert(0, "tools")
 sys.path.insert(0, "pipeline")
 import lettura_api as L1, lettura_api2 as L2, controlli_codice as CC, catena as CA, revisione_api as RV
 
-B = "prove_max"
+B = os.environ["BASE_API"]
 
 
 def d(c):

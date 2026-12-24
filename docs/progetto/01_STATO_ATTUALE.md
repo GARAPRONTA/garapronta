@@ -83,3 +83,8 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Una nuova cartella interna va aggiunta a `exclude` in `_config.yml`.
 - Quando c'è il dominio garapronta.it: spostare tutto su un hosting adatto a un'attività commerciale.
 - Iscritti veri: nessuno. Codimar è l'unico profilo, di prova.
+
+## Aggiornamento 24/12/2026
+- Le gare si leggono con il piano Claude, non più con le API a consumo (credito finito): procedura in `pipeline/LETTURA_PIANO.md`, due attività programmate (notte e mattina). Motore in `pipeline/motore_analisi.txt`.
+- L'email parte quando l'attività del mattino pubblica `resoconti/AAAA/MM/GG.mattino`; altrimenti dal paracadute delle 8:37 (in pratica 9:10-9:40).
+- Con molti abbonati paganti va rivalutata l'API: il piano ha un limite d'uso.

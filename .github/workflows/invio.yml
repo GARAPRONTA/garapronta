@@ -1,11 +1,7 @@
 name: GaraPronta invio email
 on:
   push:
-    paths: ['resoconti/**']   # parte appena Claude ha scritto i resoconti del giorno
-  workflow_run:                # di solito parte da qui: appena finisce l'ultima analisi del mattino, riuscita o no
-    workflows: ["Catena di analisi (API)"]
-    branches: [main]
-    types: [completed]
+    paths: ['resoconti/**/*.mattino']   # parte appena l'attività del mattino ha finito (resoconti/AAAA/MM/GG.mattino)
   schedule:
     - cron: '37 7 * * *'      # paracadute: 08:37 ora italiana (GitHub lo fa partire anche un'ora dopo)
   workflow_dispatch:
@@ -31,7 +27,6 @@ jobs:
           if [ -f "$F" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Email di oggi già inviata"; fi
           ORA=$(TZ=Europe/Rome date +%-H)
           if [ "${{ github.event_name }}" = "push" ] && { [ "$ORA" -lt 5 ] || [ "$ORA" -gt 13 ]; }; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Resoconti della sera: le email partono al mattino"; fi
-          if [ "${{ github.event_name }}" = "workflow_run" ] && { [ "$ORA" -lt 7 ] || [ "$ORA" -gt 13 ]; }; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Giro della notte: manca ancora quello del mattino"; fi
       - uses: actions/setup-python@v5
         if: steps.fatto.outputs.salta != '1'
         with: { python-version: '3.12' }
