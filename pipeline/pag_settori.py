@@ -256,7 +256,7 @@ def scegli(avvisi, u):
         if a.get("tipo") != "avviso":
             continue
         t = a.get("tipologia") or ""
-        k = ("bandi" if t == "BANDI" else "indagini" if t.startswith("INDAGINI") else "elenchi" if t == "ELENCHI_OPERATORI_ECONOMICI" else
+        k = ("bandi" if t == "BANDI" else "indagini" if t.startswith("INDAGINI") else "elenchi" if t in ("ELENCHI_OPERATORI_ECONOMICI", "SISTEMI_DI_QUALIFICAZIONE") else
              "diretti" if t.startswith("AFFIDAMENTI_DIR") else "esiti" if t == "RISULTATI" else None)
         for it in (a.get("items") or []) if k else []:
             d = S.di(a, it)

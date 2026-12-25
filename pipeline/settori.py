@@ -127,7 +127,40 @@ def di(a, it):
     return _CACHE[k]
 
 
+# Frasi che bastano da sole: il lavoro è su un impianto, qualunque sia il luogo (piscina, caserma, cimitero, base navale) e il CPV scelto dall'ente
+_IMP = r"(?:impiant\w+ (?:di |degli |dei )?(?:\w+ ){0,2}?(?:elettric|termic|termoidraul|idraulic|idric[oi]\b|antincend|elevator|tecnologic|climatizz|riscaldam|condizionam|videosorvegl|antintrus|illuminaz|pubblica illum|fotovolt|depuraz|sollevam)|" \
+       r"ascensor|estintor|presidi antincend|caldai|central[ei] termic|videosorvegl|gruppi? elettrogen|cabin[ae] elettric|terzo responsabile)"
+_NETTO_IMP = _R(r"(?:manutenz|conduz|riparaz|installaz|posa in opera|verific|revision|gestione)\w*.{0,90}?" + _IMP + r"|^.{0,40}" + _IMP + r".{0,60}?(?:manutenz|conduz|riparaz|installaz)")
+_NETTO_TEC = _R(r"^.{0,140}?(?:direzione (?:dei )?lavori|coordinamento (?:della |per la )?sicurezza|progettazione (?:esecutiv|di fattibilit|definitiv)|collaudo (?:static|tecnic)|servizi\w* di ingegneria e architettura)")
+# oggetti che non sono mai impianti di edifici
+_MAI_IMP = _R(r"veicol|autobus|automezz|autovettur|locomotor|locomotiv|convogli|rotabil|treni\b|tram\b|\bnav[ei]\b|natant|scafo|aeromobil|elicotter|ambulanz|emodialisi|risonanza|angiograf|ecograf|radiolog|elettromedical|"
+               r"carrozz|ferroviari|trazione elettric|trattamento dei dati|\btagli\b|unit[àa] navali|software|licenz|emittent|isoradio|pubblicitari|fontan[ae]|acqua (?:potabile re|biosm)|doppstadt|centrifug|carrell|smaltimento|raccolta|global service (?:centro|educ)|disabil|natator|"
+               r"materiale elettrico|sorveglianza armata|pattugli|vigilanza|bioessicc|centri natatori|gas medical")
+_CONCESSIONE_ALTRO = _R(r"impianti? sportiv.{0,60}(?:gestione|concession)|(?:gestione|concession)\w*.{0,80}(?:impianti? sportiv|campo|stadio|bar\b|chiosco|cimiterial)")
+_EDILE = _R(r"coperture?\b|manti|facciat|restauro|ristrutturaz|sismic|ampliament|nuova costruzione|costruzione|asfalt|ciclovia|ciclab|strad|viabilit|serramenti|intonac|demolizion|sorgent|\breti\b|acquedott|fognatur")
+
+
 def _di(a, it):
+    r = _regole(a, it)
+    if r:
+        return r
+    nat = (it.get("natura") or "").lower()
+    t = re.sub(r"[_\s]+", " ", _FRASE_DI_LEGGE.sub("", (it.get("descr") or "") + " · " + (a.get("titolo") or "")))
+    if nat == "servizi" and _NETTO_TEC.search(t) and not _NO_TEC.search(t) and not re.search(r"concession|finanza di progetto|project financing|partenariato|gestione", t, re.I) \
+            and not re.search(r"software|medic|social|rifiut", str(it.get("cpv") or ""), re.I):
+        return TECNICI, [SPECIALITA[TECNICI][i] for i in (_spec(_T_TEC, t) or [5])]
+    if _NETTO_IMP.search(t) and not _MAI_IMP.search(t) and not _CONCESSIONE_ALTRO.search(t) and not re.search(r"medic|sportiv|software|veicol", str(it.get("cpv") or ""), re.I):
+        s = [SPECIALITA[IMPIANTI][i] for i in (_spec(_T_IMP, t) or [6])]
+        if nat == "servizi":
+            return IMPIANTI, s
+        if nat == "forniture" and re.search(r"posa in opera|installazion|con posa|fornitura e posa", t, re.I) and a.get("tipologia") != "RISULTATI":
+            return IMPIANTI, s
+        if nat == "lavori" and not it.get("cat") and not _EDILE.search(t):       # indagini di lavori senza categoria SOA scritta
+            return IMPIANTI, s
+    return None
+
+
+def _regole(a, it):
     nat = (it.get("natura") or "").lower()
     if nat == "lavori":
         s = _soa(it)
@@ -136,7 +169,7 @@ def _di(a, it):
         return None
     cpv, t = str(it.get("cpv") or ""), re.sub(r"[_\s]+", " ", _FRASE_DI_LEGGE.sub("", (it.get("descr") or "") + " · " + (a.get("titolo") or "")))
     # il CPV è sbagliato quando l'oggetto è tutt'altro (rifiuti, percolato, poligoni di tiro, analisi di laboratorio)
-    if re.search(r"raccolta[^.]{0,40}(?:trasporto|rifiuti)|percolato|poligono di tiro|campionamento ed analisi|suoli agricoli", t, re.I) and not re.search(r"progettazione (?:esecutiv|di fatt|definit)|direzione (?:dei )?lavori", t, re.I):
+    if re.search(r"raccolta[^.]{0,40}(?:trasporto|rifiuti)|percolato|del poligono di tiro in uso|campionamento ed analisi|suoli agricoli", t, re.I) and not re.search(r"progettazione (?:esecutiv|di fatt|definit)|direzione (?:dei )?lavori", t, re.I):
         return None
     if a.get("tipologia") in ("BANDI", "RISULTATI") or (a.get("tipologia") or "").startswith("INDAGINI"):
         if _CPV_TEC.search(cpv) and not re.search(r"software|informat|ferroviaria", cpv, re.I):

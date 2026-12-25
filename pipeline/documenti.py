@@ -2048,7 +2048,7 @@ def main():
     solo = {x.strip() for x in (os.environ.get("SOLO_CIG") or "").split(",") if x.strip()}
     righe, titoli, ted, cf_di = [], {}, {}, {}
     for a in avvisi:
-        if a["tipo"] != "avviso" or a["tipologia"] not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
+        if a["tipo"] != "avviso" or a["tipologia"] not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA", "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA"):
             continue
         # si apre la pagina una volta sola per avviso; se è chiesto un lotto preciso (es. il 4) si usa quello, non il primo
         for it in sorted(a["items"], key=lambda i: 0 if i.get("cig") in solo else 1):
@@ -2225,7 +2225,7 @@ def main():
     # gare a lotti: i documenti sono gli stessi per tutti i lotti dello stesso avviso -> li copio a ogni lotto
     fatti = {r["cig"]: r for r in rapporto}
     for a in avvisi:
-        if a.get("tipo") != "avviso" or a.get("tipologia") not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
+        if a.get("tipo") != "avviso" or a.get("tipologia") not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA", "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA"):
             continue
         lotti = [it["cig"] for it in a.get("items") or [] if it.get("cig") and _nostra(a, it)]
         primo = next((c for c in lotti if c in fatti), None)

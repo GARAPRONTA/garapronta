@@ -95,7 +95,7 @@ def controlla(cig, a, it, res, chiarire):
         if not any(abs(n / valore - 1) < .02 for n in nn) and not any(.45 < n / valore < 1.35 for n in nn):
             err.append(("importo", f"ANAC dice {valore:,.0f} €, nei documenti letti il più vicino è {min(nn, key=lambda n: abs(n - valore)):,.0f} €".replace(",", ".")))
 
-    if (it.get("natura") or "").lower() == "servizi":        # niente SOA né computo: restano i controlli su valori vuoti e sezioni
+    if (it.get("natura") or "").lower() != "lavori":        # niente SOA né computo: restano i controlli su valori vuoti e sezioni
         if chiarire and "Da chiarire prima dell'offerta" not in t:
             err.append(("chiarire", f"{chiarire} punti da chiarire trovati ma non mostrati"))
         if re.search(r"\bNone\b|\bnan\b|\bNaN\b|undefined|\{[a-z_]+\}|/1970\b", t) or G._NOTA_INTERNA.search(t):

@@ -2368,7 +2368,7 @@ def scrivi_csv_computo(cig, ac, anno):
 
 def pagina_gara(a, it, tipo):
     """Scheda web completa della gara (si apre da 'Leggi tutto' nell'email)."""
-    if (it.get("natura") or "").lower() == "servizi":        # impianti-manutenzioni e servizi tecnici hanno la loro scheda
+    if (it.get("natura") or "").lower() != "lavori":        # impianti-manutenzioni e servizi tecnici hanno la loro scheda
         import pag_settori
         return pag_settori.pagina(a, it, tipo)
     completa_categorie(it)
