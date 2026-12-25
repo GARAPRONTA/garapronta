@@ -1,6 +1,6 @@
-piattaforme 855 da leggere 16
-lette 16 errori []
-gare aperte 132 [(('Aperta', 'Gara'), 105), (('Negoziata', 'Indagine'), 9), (('Negoziata', 'Gara'), 8), (('Affidamento diretto / RDO', 'Richiesta di offerta'), 5), (('Affidamento con indagine di mercato', 'Indagine'), 4), (('Richiesta di preventivo aperta', 'Richiesta di offerta'), 1)]
-Counter({'Servizi': 67, 'Lavori': 45, 'Servizi Tecnici': 14, 'Forniture': 6}) Counter({'Pubblicato': 132})
-albi 263 [(('F', 'Scaduto'), 83), (('F', 'Pubblicato'), 76), (('P', 'Pubblicato'), 60), (('P', 'Scaduto'), 40), (('F', 'Sospeso'), 4)]
-filtri [('{"Tutti": "", "Pubblicato": "20", "Scaduto": "21", "In valutazione": "25", "Proposta di aggiudicazione": "30", "Verifica anomalie": "31", "Aggiudicazione definitiva": "35", "Inviato esito": "50", "Sospesa": "80", "Annullato": "90", "Deserto": "95", "Non aggiudicato": "99", "Completo": "100"}', 16)]
+piattaforme 855 da leggere 855
+lette 831 errori [("JSONDecodeError('Expecting value: line 1 column 1 (char 0)')", 23), ('URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERI', 1)]
+gare aperte 411 [(('Aperta', 'Gara'), 277), (('Affidamento diretto / RDO', 'Richiesta di offerta'), 40), (('Negoziata', 'Indagine'), 28), (('Affidamento con indagine di mercato', 'Indagine'), 21), (('Negoziata', 'Gara'), 20), (('Consultazione preliminare', 'Consultazione'), 12), (('Richiesta di preventivo aperta', 'Richiesta di offerta'), 10), (('Ristretta', 'Gara'), 2), (('Affidamento con indagine di mercato', 'Gara'), 1)]
+Counter({'Servizi': 238, 'Lavori': 113, 'Forniture': 37, 'Servizi Tecnici': 23}) Counter({'Pubblicato': 411})
+albi 1994 [(('F', 'Pubblicato'), 853), (('F', 'Scaduto'), 531), (('P', 'Pubblicato'), 377), (('P', 'Scaduto'), 186), (('F', 'Sospeso'), 36), (('P', 'Sospeso'), 10), (('F', 'Elaborazione'), 1)]
+filtri [('{"Tutti": "", "Pubblicato": "20", "Scaduto": "21", "In valutazione": "25", "Proposta di aggiudicazione": "30", "Verifica anomalie": "31", "Aggiudicazione definitiva": "35", "Inviato esito": "50", "Sospesa": "80", "Annullato": "90", "Deserto": "95", "Non aggiudicato": "99", "Completo": "100"}', 828), ('{}', 26), ('null', 1)]
