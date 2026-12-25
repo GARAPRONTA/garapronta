@@ -692,8 +692,11 @@ def _jaggaer_allegati(pg, ctx):
     # Con calma, come una persona: il portale Anas regge circa 20 file al minuto. Più veloce risponde "429 troppe richieste"
     # e poi chiude la sessione (401) e rientrare subito non basta (403). Verificato il 20/12/2026: con 1,5 s di pausa
     # mancavano gli ultimi 5 (elenco prezzi, CSA norme tecniche, tipologici); con 3 s arrivano tutti i 45.
-    files, persi = [], []
+    files, persi, peso, da = [], [], 0, time.time()
     for i, (u, t) in enumerate(voci[:MAX_FILES]):
+        if time.time() - da > 3000:      # resta il tempo per leggere quello che è già sceso
+            persi.append(f"{t[:60]} (tempo finito)")
+            continue
         if i:
             time.sleep(3.0)
         b, cd, stato = b"", "", 0
@@ -730,6 +733,10 @@ def _jaggaer_allegati(pg, ctx):
         if not b or len(b) > MAX_ARCH:
             persi.append(f"{t[:60]} ({stato if not b else 'troppo grande'})")
             continue
+        if peso + len(b) > _memoria() // 4:      # gare con decine di zip enormi (Invitalia 20646): oltre questa soglia la macchina si spegneva
+            persi.append(f"{t[:60]} (gara troppo pesante: {len(b) >> 20} MB oltre la memoria disponibile)")
+            continue
+        peso += len(b)
         nm = re.search(r"filename\*=UTF-8''([^;]+)|filename=\"?([^\";]+)", cd)
         nome = unquote((nm.group(1) or nm.group(2)) if nm else t) or "allegato"
         files.append((nome, b))
@@ -2421,6 +2428,10 @@ def main():
 
 if __name__ == "__main__":
     if len(sys.argv) >= 4 and sys.argv[1] == "--una":
+        try:      # se la memoria finisce si ferma solo questa gara, non tutta la macchina con le altre
+            open("/proc/self/oom_score_adj", "w").write("1000")
+        except OSError:
+            pass
         una(sys.argv[2], sys.argv[3], *(sys.argv[4:6]))
     elif len(sys.argv) == 4 and sys.argv[1] == "--lista":
         lista(sys.argv[2], sys.argv[3])
