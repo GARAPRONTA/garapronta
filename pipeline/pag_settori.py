@@ -45,7 +45,7 @@ _BUROCRAZIA = re.compile(r"^.{0,60}?\b(?:procedura|gara|affidamento|avviso|appal
 def succo(t):
     """Toglie la formula burocratica iniziale quando dopo resta un oggetto vero: "Procedura aperta per ... relativi a: Messa in sicurezza..." -> "Messa in sicurezza..."."""
     r = _BUROCRAZIA.sub("", t, count=1).strip(" .-–:;\"'“”_«»")
-    r = r if len(r) >= 30 else t
+    r = re.sub(r"^(?:del|dei|della|delle|di|un|al|all[’'])\s+(?=[A-Za-z])", "", r if len(r) >= 30 else t)
     return r[:1].upper() + r[1:]
 
 

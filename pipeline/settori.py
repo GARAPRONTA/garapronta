@@ -135,6 +135,9 @@ def _di(a, it):
     if nat != "servizi":
         return None
     cpv, t = str(it.get("cpv") or ""), re.sub(r"[_\s]+", " ", _FRASE_DI_LEGGE.sub("", (it.get("descr") or "") + " · " + (a.get("titolo") or "")))
+    # il CPV è sbagliato quando l'oggetto è tutt'altro (rifiuti, percolato, poligoni di tiro, analisi di laboratorio)
+    if re.search(r"raccolta[^.]{0,40}(?:trasporto|rifiuti)|percolato|poligono di tiro|campionamento ed analisi|suoli agricoli", t, re.I) and not re.search(r"progettazione (?:esecutiv|di fatt|definit)|direzione (?:dei )?lavori", t, re.I):
+        return None
     if a.get("tipologia") in ("BANDI", "RISULTATI") or (a.get("tipologia") or "").startswith("INDAGINI"):
         if _CPV_TEC.search(cpv) and not re.search(r"software|informat|ferroviaria", cpv, re.I):
             # il CPV "ingegneria" a volte è messo su manutenzioni o consulenze che non c'entrano: comanda il testo se è netto
