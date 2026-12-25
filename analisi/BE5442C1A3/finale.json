@@ -1,0 +1,326 @@
+{
+ "cig": "BE5442C1A3",
+ "pubblicata": "2026-12-18",
+ "anac": {
+  "importo": 127532.8,
+  "scadenza": "2027-02-01"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 127.532,80 € = 127.532,80 € (bando/disciplinare); coincide con il valore ANAC (127.532,80 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Manodopera del lotto 1 (centesimo): 5.151,82 € = 3.434,54 € + 1.717,27 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 01/02/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 01/02/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (3 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "127.532,80 € = 127.532,80 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "127.532,80 euro = G 54.158,94 + H 52.035,06 + sicurezza 100 + quinto 21.238,80. La quota H è a richiesta: tetto non vincolante per RAI."
+   },
+   "canone_ed_extracanone": {
+    "esito": "confermato",
+    "nota": "Somma corretta. Base 24 mesi (70.796,00) e proroga (35.398,00) comprendono anche le voci a richiesta, non garantite."
+   },
+   "importo_a_ribasso": {
+    "esito": "confermato",
+    "nota": "Ritrovata nel Disciplinare, tabella 1.1: A+B 54.158,94 soggetto a ribasso; C+D 52.035,06 a richiesta."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "3.434,54 + 1.717,27 = 5.151,81; il Disciplinare indica 5.151,82 (arrotondamento)."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "100,00 euro non soggetti a ribasso, indicativi: il DUVRI definitivo arriva dopo l'affidamento."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "24 mesi dal perfezionamento (il capitolato dice dalla sottoscrizione)."
+   },
+   "rinnovi_proroghe_opzioni": {
+    "esito": "confermato",
+    "nota": "Proroga 12 mesi, quinto 21.238,80 e prosecuzione se l'importo non è esaurito. Possibile anche la proroga tecnica fino al nuovo contraente (art. 120 c. 11)."
+   },
+   "impianti_ed_edifici_consistenza": {
+    "esito": "confermato",
+    "nota": "Elenco di 10 tipologie; la frase '17 mezzi e 6 gruppi' è ambigua nell'originale."
+   },
+   "tempi_di_intervento_e_reperibilita": {
+    "esito": "confermato",
+    "nota": "Nessun termine massimo per il lotto 1. Aggiungere: capacità di almeno 8 ticket al giorno; soccorso anche su tutto il territorio nazionale."
+   },
+   "abilitazioni_dm37_fgas_e_certificazioni": {
+    "esito": "dubbio",
+    "nota": "Incompleto. Il capitolato lotto 1 richiede anche: centro di assistenza tecnica qualificato e garantito per la manutenzione di gruppi elettrogeni e distribuzione ricambi; costruttore e installatore di gruppi elettrogeni mobili e relativi impianti. Oltre ad Albo gestori ambientali e ISO 9001:2015. Sede operativa per almeno 2 veicoli contemporaneamente."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "Appalto di servizi: nessuna SOA indicata."
+   },
+   "fatturato_requisiti_economici": {
+    "esito": "confermato",
+    "nota": "Disciplinare 14.3."
+   },
+   "servizi_analoghi": {
+    "esito": "confermato",
+    "nota": "89.300,00 euro negli ultimi 10 anni."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV: 60 tecnica + 40 economica (10 ticket, 30 ricambi), inversione procedimentale."
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "confermato",
+    "nota": "Tabella lotto 1 confermata (46 D + 14 T: certificazioni 8 e garanzie 6). La guida del lotto 1 contiene solo la scala dei coefficienti: il contenuto dei criteri non risulta."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Disciplinare punto 21."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "01/02/2027 ore 11:00, confermata dal portale (nessuna comunicazione o rettifica). Il Disciplinare esclude sedute pubbliche ma indica la prima sessione in videostreaming."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "18/01/2027, confermata dal portale; risposte 23/01/2027."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "2.550,65 euro, 180 giorni. Riduzioni: 30% ISO 9000 oppure 50% MPMI (non cumulabili tra loro), più 10% e 20% nei casi previsti. Definitiva: il CGC art. 16 non indica la percentuale."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Committente e RUP confermati anche dal portale."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Ritrovata nel CGC art. 33: Foro di Roma in via esclusiva. Procedura: TAR di Roma. L'art. 34 prevede arbitrato solo per imprese con sede legale estera."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Vietata anche l'esecuzione integrale o prevalente in subappalto. Il limite di ribasso del 20% del CGC si fonda sul D.Lgs. 163/2006, abrogato."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "CIG del lotto 1: copertina diversa dai riferimenti",
+    "esito": "falsa",
+    "motivo": "Citazione non ritrovata: la copertina originale riporta lotto 1 BE5442C1A3, lotto 2 BE5442D276, lotto 3 BE5442E349, lotto 4 BE5442F41C. L'errore nasce dall'impaginazione del testo estratto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto e CIG del lotto 1 nel modulo 1_6",
+    "esito": "vera_minore",
+    "motivo": "Il modulo 1_6 riporta autocarri attrezzati, altro Id procedura e CIG BCB44D6972. Serve solo a chi applica un CCNL diverso.",
+    "perche_conta": "Chi usa il modulo così com'è dichiara oggetto e CIG sbagliati: vanno corretti prima di firmare.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il modello 1.6 va compilato sostituendo oggetto, Id procedura e CIG con quelli della presente gara (lotto 1 CIG BE5442C1A3)? Sarà pubblicato un modello corretto?"
+   },
+   {
+    "titolo": "Decorrenza della durata del lotto 1",
+    "esito": "vera_minore",
+    "motivo": "Testi diversi (perfezionamento / sottoscrizione). Secondo il CGC art. 2 l'accettazione si formula con la sottoscrizione della proposta: in pratica coincidono.",
+    "perche_conta": "Effetto limitato sulla data di avvio dei 24 mesi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i 24 mesi decorrono dalla sottoscrizione del contratto, coincidente con il suo perfezionamento?"
+   },
+   {
+    "titolo": "Sede operativa del fornitore del lotto 1",
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare ammette l'area metropolitana di Roma oppure fino a 60 km stradali da Saxa Rubra; il capitolato solo la Città Metropolitana di Roma.",
+    "perche_conta": "Decide se un'impresa con sede fuori provincia ma entro 60 km può eseguire l'appalto.",
+    "domanda_alla_stazione_appaltante": "È ammessa una sede operativa fuori dalla Città Metropolitana di Roma ma entro 60 km stradali da Saxa Rubra?"
+   },
+   {
+    "titolo": "Sede della prestazione del lotto 1",
+    "esito": "falsa",
+    "motivo": "Sono sezioni distinte del documento sicurezza, una per ogni insediamento (Saxa Rubra, Teulada, Nomentano, Teatro delle Vittorie, attività esterne, Foro Italico).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Recapito telefonico del RSPP del committente",
+    "esito": "vera_minore",
+    "motivo": "Numeri diversi in sezioni diverse del documento sicurezza; dettaglio da verificare in riunione di coordinamento.",
+    "perche_conta": "Non incide sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Quale recapito del RSPP del committente è aggiornato?"
+   },
+   {
+    "titolo": "E-mail del RSPP del committente",
+    "esito": "vera_minore",
+    "motivo": "Indirizzo personale in alcune sezioni, casella safetyeambiente@rai.it in altre.",
+    "perche_conta": "Non incide sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Quale indirizzo e-mail del RSPP va usato?"
+   },
+   {
+    "titolo": "Nome del RSPP del committente",
+    "esito": "vera_minore",
+    "motivo": "Turriziani Colonna nelle sezioni delle sedi; Emanuele Visconti in una sezione generica successiva del documento del lotto 1.",
+    "perche_conta": "Non incide sull'offerta; va allineato nel DUVRI definitivo.",
+    "domanda_alla_stazione_appaltante": "Chi è il RSPP del committente in carica per il lotto 1?"
+   },
+   {
+    "titolo": "Data del documento sicurezza (DUVRI) del lotto 1",
+    "esito": "vera_minore",
+    "motivo": "Sezioni con date diverse (2024 e 2025). Si tratta di documenti informativi preliminari, non del DUVRI definitivo.",
+    "perche_conta": "Non incide sull'offerta: il DUVRI effettivo sarà consegnato prima dell'avvio.",
+    "domanda_alla_stazione_appaltante": "Quale versione del documento informativo sicurezza è quella vigente per il lotto 1?"
+   },
+   {
+    "titolo": "Revisione dei prezzi del lotto 1",
+    "esito": "vera_rilevante",
+    "motivo": "CGC art. 21: prezzi fissi (salvo quanto previsto dal D.Lgs. 163/2006). Disciplinare art. 7: aggiornamento oltre il 5%, all'80% dell'eccedenza. Nell'ordine di prevalenza del CGC (art. 3) il contratto precede il CGC, ma lo schema di contratto non risulta pubblicato.",
+    "perche_conta": "Cambia il rischio di aumento dei costi su 36 mesi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la revisione prezzi dell'art. 7 del Disciplinare prevale sull'art. 21 del CGC e che sarà riportata nel contratto?"
+   },
+   {
+    "titolo": "Durata della garanzia sui ricambi del lotto 1",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato: 1 anno sui ricambi sostituiti. CGC: 24 mesi di buon funzionamento di beni e opere, salvo diversa previsione nel contratto. Nell'ordine di prevalenza il CGC precede il capitolato.",
+    "perche_conta": "Cambia il costo e il rischio della garanzia e il punto di partenza per l'offerta migliorativa (criterio 2.2 Garanzie).",
+    "domanda_alla_stazione_appaltante": "La garanzia sui ricambi e sugli interventi è di 12 mesi (capitolato) o di 24 mesi (CGC)?"
+   },
+   {
+    "titolo": "Occupazione femminile",
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare deroga il 30% femminile e conserva quello giovanile; la domanda chiede quota femminile pari o superiore al 30%. Lo stesso Disciplinare dichiara non sanabile l'omesso impegno su giovani e donne.",
+    "perche_conta": "Una compilazione errata della domanda può portare all'esclusione o a un obbligo di assunzione non dovuto.",
+    "domanda_alla_stazione_appaltante": "Nella domanda quale percentuale femminile va indicata, considerata la deroga? Il campo può essere lasciato vuoto o barrato senza conseguenze?"
+   },
+   {
+    "titolo": "Pronto intervento H24 del lotto 1",
+    "esito": "vera_rilevante",
+    "motivo": "Il Disciplinare impone assistenza H24 e soccorso sul territorio nazionale, dice 'senza oneri aggiuntivi per RAI' e insieme 'remunerato applicando lo sconto offerto alle tariffe ACI'; per il lotto 1 non esistono né voce economica né sconto sul pronto intervento.",
+    "perche_conta": "Non si capisce se le uscite H24 sono pagate o vanno assorbite nel ticket e nel prezzo.",
+    "domanda_alla_stazione_appaltante": "Per il lotto 1 le uscite di pronto intervento e soccorso sono remunerate? Con quale voce, tariffa e sconto, o sono comprese nel ticket?"
+   },
+   {
+    "titolo": "Manodopera del lotto 1 (centesimo)",
+    "esito": "vera_minore",
+    "motivo": "Differenza di 0,01 euro dovuta agli arrotondamenti.",
+    "perche_conta": "Nessun effetto pratico; nell'offerta riferirsi a 5.151,82 euro.",
+    "domanda_alla_stazione_appaltante": "Si conferma l'importo di 5.151,82 euro come costo della manodopera su 36 mesi?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "5.151,82 € = 3.434,54 € + 1.717,27 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Riferimento normativo del codice appalti nel CGC",
+    "esito": "vera_minore",
+    "motivo": "Il CGC richiama il D.Lgs. 163/2006, abrogato (anche per cauzione definitiva, polizza e subappalto). L'art. 113 citato nel Disciplinare riguarda il codice vigente e un tema diverso.",
+    "perche_conta": "Le regole applicabili a garanzia definitiva e subappalto vanno lette secondo il D.Lgs. 36/2023.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i richiami del CGC al D.Lgs. 163/2006 si intendono riferiti alle corrispondenti norme del D.Lgs. 36/2023?"
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Numero dei commissari",
+    "esito": "scartare",
+    "motivo": "Il numero è leggibile: 3 membri."
+   },
+   {
+    "titolo": "Importo della garanzia provvisoria",
+    "esito": "scartare",
+    "motivo": "Il Disciplinare fissa 2.550,65 euro; differenza di meno di un centesimo e importo errato sanabile."
+   },
+   {
+    "titolo": "Tempi massimi di intervento del lotto 1",
+    "esito": "tenere",
+    "motivo": "Confermato: nessun termine per il lotto 1."
+   },
+   {
+    "titolo": "Quantità dei ticket del 2026",
+    "esito": "scartare",
+    "motivo": "61,20 e 58,80 sono la ripartizione 51%/49% di 120 ticket; i prodotti tornano."
+   },
+   {
+    "titolo": "Tariffa a base d’asta del ticket",
+    "esito": "scartare",
+    "motivo": "È nel Disciplinare: 56,65 euro, di cui 28,06 di manodopera."
+   },
+   {
+    "titolo": "Consistenza del parco mezzi",
+    "esito": "tenere",
+    "motivo": "Formulazione ambigua e nessuna quantità per tipologia."
+   },
+   {
+    "titolo": "Elenco del personale uscente",
+    "esito": "tenere",
+    "motivo": "L'elenco pubblicato riguarda solo il lotto 3, ma la clausola sociale vale per la procedura: chiedere se per il lotto 1 c'è personale da assorbire."
+   },
+   {
+    "titolo": "DUVRI e costi della sicurezza da interferenza",
+    "esito": "scartare",
+    "motivo": "Già chiaro nei documenti: DUVRI dopo l'affidamento, costi definitivi allora."
+   },
+   {
+    "titolo": "Perimetro del CPTV di Roma (attività esterne)",
+    "esito": "scartare",
+    "motivo": "Scheda rischi standard; il luogo di esecuzione è definito dal capitolato (Roma metropolitana e territorio nazionale)."
+   },
+   {
+    "titolo": "Patto di integrità con riferimento a un altro bando",
+    "esito": "tenere",
+    "motivo": "Confermato: il modello cita un altro appalto ed è da firmare a pena di esclusione."
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "tenere",
+    "motivo": "Il CGC non indica la percentuale e rinvia a un fac-simile allegato al contratto."
+   },
+   {
+    "titolo": "Massimali della polizza di responsabilità civile",
+    "esito": "tenere",
+    "motivo": "Rinviati al contratto, il cui schema non risulta pubblicato."
+   },
+   {
+    "titolo": "Orario di prestazione 24 ore",
+    "esito": "scartare",
+    "motivo": "Tabella generica degli ambienti; il capitolato chiede reperibilità, non presidio."
+   },
+   {
+    "titolo": "Ente della certificazione parità di genere e criteri del lotto 1",
+    "esito": "tenere",
+    "motivo": "La parità di genere non è nella tabella del lotto 1, ma resta aperto il punto vero: la guida non dice quali certificazioni e garanzie danno i 14 punti tabellari."
+   },
+   {
+    "titolo": "Nominativi dei responsabili della sicurezza",
+    "esito": "scartare",
+    "motivo": "Ordinario: i nominativi vengono comunicati dopo l'aggiudicazione."
+   }
+  ],
+  "segnalazioni": [
+   "Offerta tecnica: il Disciplinare indica massimo 20 pagine A4 e subito dopo '25 facciate' comprensive di allegati, copertina e indice. Le pagine eccedenti non sono valutate: chiedere il limite; in mancanza di risposta stare entro 20.",
+   "Ricambi (30 punti su 40 economici): l'offerta economica chiede lo sconto sull'importo a corpo di 43.758,00 euro, mentre la nota alla tabella 1.1 e il paragrafo 5.1 dicono che lo sconto si applica alla maggiorazione del 15%. Chiedere la base esatta del ribasso.",
+   "Guida all'offerta tecnica del lotto 1: contiene solo la scala dei coefficienti, senza il contenuto dei criteri né l'elenco di certificazioni e garanzie che danno i 14 punti tabellari.",
+   "Il Disciplinare elenca lo '4.0 - Schema di contratto e relativi allegati', che non compare tra i documenti pubblicati sul portale: chiederne la pubblicazione (revisione prezzi, massimali, garanzia definitiva).",
+   "Tabella prezzi del lotto 1: le annualità sono etichettate 2026, 2027 e 2028, ma le offerte scadono nel 2027: il contratto non può iniziare nel 2026 (etichette da intendere come 1a, 2a annualità e proroga).",
+   "Requisiti del capitolato lotto 1 da mettere in evidenza nella scheda: centro di assistenza qualificato e costruttore/installatore di gruppi elettrogeni mobili.",
+   "Sedute: il Disciplinare dice che non ci sono sedute pubbliche ma anche che la prima sessione si svolge in videostreaming."
+  ]
+ }
+}

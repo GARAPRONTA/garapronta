@@ -127,21 +127,37 @@ def blocco_simili(a, it, settore, spec):
             f'<p class="f" style="text-align:left;margin-top:12px">{ARIA}.{nota}</p></div>')
 
 
+def quota_ribassabile(docs):
+    """(importo fisso, importo ribassabile) scritti nel disciplinare, solo se non ci sono versioni diverse."""
+    fissi, rib = set(), set()
+    for d in docs:
+        if d.get("tipo") not in ("bando", "disciplinare", "lettera_invito", "avviso"):
+            continue
+        t = re.sub(r"\s+", " ", d.get("testo") or "")
+        for m in re.finditer(r"(non )?soggett[oi] a ribasso[^€\d]{0,40}€?\s*(\d{1,3}(?:\.\d{3})+,\d\d)", t, re.I):
+            (fissi if m[1] else rib).add(float(m[2].replace(".", "").replace(",", ".")))
+    return (next(iter(fissi)) if len(fissi) == 1 else None, next(iter(rib)) if len(rib) == 1 else None)
+
+
 def blocco_compenso(it, docs):
-    """Regole del compenso dei servizi di ingegneria e architettura (art. 41, commi 15-15 quater, d.lgs. 36/2023 dopo il correttivo 209/2024)."""
+    """Regole del compenso dei servizi di ingegneria e architettura (art. 41, commi 15-15 quater, d.lgs. 36/2023 dopo il correttivo 209/2024).
+    Gli importi della gara si scrivono solo se letti nel disciplinare: la quota ribassabile cambia da ente a ente (ASL Avezzano: 21,8%, solo le spese)."""
     v = it.get("valore") or 0
     if not v:
         return ""
-    if v >= 140_000:
-        corpo = (f'<p>Da 140.000 € in su il <b>65% dell\'importo è a prezzo fisso</b> e il ribasso si può fare solo sul restante 35%. Su questa gara: '
-                 f'<b>{g.euro(v * .65)}</b> fissi e <b>{g.euro(v * .35)}</b> ribassabili, se l\'importo indicato da ANAC è tutto compenso professionale. '
-                 f'Il punteggio dell\'offerta economica non può superare 30 punti su 100: conta soprattutto l\'offerta tecnica.</p>')
+    fisso, rib = quota_ribassabile(docs)
+    if fisso and rib and abs(fisso + rib - v) <= max(2, .001 * v):
+        corpo = (f'<p>In questa gara il ribasso si fa solo su <b>{g.euro(rib)}</b> ({g.virgola(round(rib / v * 100, 1))}% dell\'importo). '
+                 f'Gli altri <b>{g.euro(fisso)}</b> sono fissi: li prendi per intero.</p><p class="uff" style="margin-top:8px">Importi scritti nel disciplinare.</p>')
+    elif v >= 140_000:
+        corpo = ('<p>Da 140.000 € in su, di regola il <b>65% dell\'importo è a prezzo fisso</b> e il ribasso si può fare solo sul restante 35%. '
+                 'Il prezzo non può valere più di 30 punti su 100: conta soprattutto l\'offerta tecnica. La quota ribassabile di questa gara è nel disciplinare: '
+                 'alcuni enti fanno ribassare solo le spese.</p>')
     else:
         corpo = ('<p>Sotto i 140.000 € l\'ente può affidare l\'incarico direttamente: il compenso si calcola con i parametri dell\'allegato I.13 '
                  'e può essere ridotto <b>al massimo del 20%</b>.</p>')
     return ('<div class="card" id="compenso"><h2 style="margin-top:0;color:#007aff">Il compenso</h2>' + corpo +
-            '<p class="f" style="text-align:left;margin-top:12px">Vale per i servizi di ingegneria e architettura: art. 41, commi 15-bis e 15-quater, d.lgs. 36/2023. '
-            'Controlla nel disciplinare la parte ribassabile e il calcolo dei corrispettivi.</p></div>')
+            '<p class="f" style="text-align:left;margin-top:12px">Regola per i servizi di ingegneria e architettura: art. 41, commi 15-bis e 15-quater, d.lgs. 36/2023.</p></div>')
 
 
 def blocco_opere(docs):

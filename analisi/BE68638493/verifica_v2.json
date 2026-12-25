@@ -1,0 +1,217 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "3.684.059,70 € coincide tra disciplinare e portale. 3.349.145,18 x 1,10 (gestione informativa digitale) = base di gara. La parcella (3.915.737,98 €) è la base prima della riduzione e senza il +10%: non è un importo di gara alternativo, quindi la frase 'vedi contraddizioni' va tolta."
+  },
+  "parte_fissa_e_parte_ribassabile": {
+   "esito": "confermato",
+   "nota": "2.880.144,21 + 803.915,49 = 3.684.059,70. Ribasso solo su 803.915,49 € con due decimali."
+  },
+  "prestazioni_richieste": {
+   "esito": "confermato",
+   "nota": "Coerente con disciplinare e capitolato. Il corrispettivo comprende anche gli elaborati per pareri, nulla osta e autorizzazioni (disciplinare art. 3)."
+  },
+  "prestazioni_opzionali": {
+   "esito": "dubbio",
+   "nota": "Incompleto e impreciso. Mancano il quinto d'obbligo e le modifiche ex art. 120 (catasto, antincendio, accreditamento sanitario, archeologo). L'art. 5 del contratto riguarda le 'altre prestazioni eventuali'. Il capitolato esclude dalle accessorie, in modo chiaro, ciò che è già dovuto; il dubbio vero è il confine con il disciplinare, che include nel corrispettivo gli elaborati per pareri e autorizzazioni."
+  },
+  "id_opere_classi_categorie_importi": {
+   "esito": "confermato",
+   "nota": "Coincide con la Tabella 2 del disciplinare."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "1.095 giorni dalla consegna definitiva dei lavori, da integrare con 'oltre a eventuali proroghe e tempi per documenti finali e assistenza ai collaudi'."
+  },
+  "tempi_di_consegna_per_fase": {
+   "esito": "confermato",
+   "nota": "Coerente col capitolato (riunioni settimanali, verbali in 2 giorni lavorativi, 7 giorni per i materiali). Il report mensile va entro il quinto giorno lavorativo del mese successivo."
+  },
+  "gruppo_di_lavoro_figure_professionali": {
+   "esito": "dubbio",
+   "nota": "Le figure sono corrette, ma manca un requisito a pena di partecipazione: in caso di RT è obbligatorio almeno un giovane professionista (art. 39, c.1, All. II.12). Il referente impianti meccanici segue anche la modellazione energetica dinamica."
+  },
+  "fatturato_o_copertura_assicurativa": {
+   "esito": "confermato",
+   "nota": "Coincide col disciplinare par. 6.2 (alternativa fatturato / massimale)."
+  },
+  "servizi_analoghi": {
+   "esito": "confermato",
+   "nota": "Importi pari a 1,5 volte le categorie, come in Tabella 3."
+  },
+  "servizi_di_punta": {
+   "esito": "confermato",
+   "nota": "Importi come in Tabella 4 (0,60 volte)."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "Disciplinare e portale concordano."
+  },
+  "criteri_offerta_tecnica_punteggi": {
+   "esito": "dubbio",
+   "nota": "Punteggi corretti (80/20; 40+28+4+5+3). Manca la soglia di sbarramento: esclusione sotto 40 punti tecnici, calcolati prima della riparametrazione. Vanno aggiunti anche la formula economica non lineare con alfa 0,2."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Nei testi non risulta alcun sopralluogo obbligatorio."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "22/02/2027 ore 12:00, seduta 23/02/2027 ore 10:00: disciplinare e portale concordano."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "08/02/2027; l'ora 10:00 è indicata dal portale."
+  },
+  "garanzie_polizze": {
+   "esito": "confermato",
+   "nota": "2% = 73.681,19 €, 240 giorni, riduzioni come da disciplinare."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "Coerente con disciplinare e schema di contratto."
+  },
+  "foro_controversie": {
+   "esito": "confermato",
+   "nota": "La clausola riguarda le controversie della procedura di gara (TAR Abruzzo); nei testi non risulta un foro specifico per l'esecuzione del contratto. La scheda deve dirlo."
+  },
+  "subappalto": {
+   "esito": "dubbio",
+   "nota": "La quota del 20% alle PMI nella domanda vale solo 'nel caso in cui l'appalto comprenda anche altre prestazioni non riconducibili ai servizi di ingegneria e architettura': non è un obbligo generale."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Importo a base di gara",
+   "esito": "falsa",
+   "motivo": "Sono basi diverse: 3.915.737,98 € ridotto a 3.349.145,18 € e poi maggiorato del 10% per il BIM dà 3.684.059,70 €, come spiega il disciplinare.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo del finanziamento dell'opera",
+   "esito": "falsa",
+   "motivo": "118.867.070,85 € è la quota Stato+Regione della delibera 2023; il totale di 132.926.418,58 € del disciplinare aggiunge 14.059.347,83 € di fondi ASL.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Quota della Regione Abruzzo",
+   "esito": "vera_minore",
+   "motivo": "Differenza di 0,10 € tra disciplinare (,65) e delibera (,75); ciascun totale quadra con il proprio valore.",
+   "perche_conta": "Non incide sull'offerta: il compenso non è subordinato al finanziamento.",
+   "domanda_alla_stazione_appaltante": "Qual è l'importo corretto della quota regionale: 20.179.267,65 € o 20.179.267,75 €?"
+  },
+  {
+   "titolo": "Anticipazione del prezzo",
+   "esito": "vera_minore",
+   "motivo": "Il capitolato rinvia genericamente alla 'misura di legge', il disciplinare fissa il 5% nei limiti del quadro economico.",
+   "perche_conta": "Incide sulla liquidità iniziale se la misura di legge fosse intesa diversa dal 5%.",
+   "domanda_alla_stazione_appaltante": "Si conferma che l'anticipazione è pari al 5% del valore del contratto?"
+  },
+  {
+   "titolo": "Requisiti del coordinatore BIM",
+   "esito": "vera_rilevante",
+   "motivo": "Il disciplinare chiede titolo e requisiti di norma; il capitolato aggiunge l'esperienza di coordinamento BIM in esecuzione di lavori edilizi complessi.",
+   "perche_conta": "Cambia chi può essere indicato nel gruppo di lavoro.",
+   "domanda_alla_stazione_appaltante": "Il coordinatore BIM deve possedere già in sede di offerta l'esperienza in lavori complessi richiesta dal capitolato? Come va comprovata?"
+  },
+  {
+   "titolo": "Requisito dell'esperto CAM",
+   "esito": "vera_rilevante",
+   "motivo": "Il disciplinare in un punto ritiene sufficiente una certificazione energetico-ambientale ISO/IEC 17024; la sua stessa tabella e il capitolato chiedono LEED AP e WELL AP (il capitolato anche comprovata esperienza).",
+   "perche_conta": "Requisito del gruppo di lavoro: un errore può compromettere l'ammissione.",
+   "domanda_alla_stazione_appaltante": "Per l'esperto CAM bastano una certificazione ISO/IEC 17024 o servono entrambe le credenziali LEED AP e WELL AP? Possono essere ripartite tra più esperti?"
+  },
+  {
+   "titolo": "Riduzione della garanzia provvisoria del 50%",
+   "esito": "falsa",
+   "motivo": "Anche il disciplinare estende il 50% ai raggruppamenti e consorzi ordinari costituiti esclusivamente da MPMI: stesso contenuto della domanda.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Cumulabilità delle penali",
+   "esito": "vera_minore",
+   "motivo": "'Le penali sono cumulabili' è generico; il capitolato esclude solo il cumulo per il medesimo fatto o periodo. Il tetto del 10% resta in entrambi.",
+   "perche_conta": "Conta solo in caso di più contestazioni sullo stesso fatto.",
+   "domanda_alla_stazione_appaltante": "Si conferma che, per il medesimo fatto o periodo, non si cumulano più penali, come previsto dal capitolato?"
+  },
+  {
+   "titolo": "Base di calcolo delle penali",
+   "esito": "falsa",
+   "motivo": "'Intero importo dei corrispettivi' (non la sola fase) e 'ammontare netto contrattuale' (al netto di IVA e ribasso) sono compatibili.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Prestazioni accessorie nel contratto",
+   "esito": "falsa",
+   "motivo": "Le accessorie 'comprese' sono quelle necessarie a compiere i servizi affidati; l'ordine scritto riguarda l'art. 5, 'altre prestazioni eventuali'.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Formula del punteggio economico",
+   "esito": "scartare",
+   "motivo": "L'esponente è indicato: alfa = 0,2."
+  },
+  {
+   "titolo": "Corrispettivo nello schema di contratto",
+   "esito": "scartare",
+   "motivo": "Campo in bianco normale in uno schema: si compila con l'esito della gara."
+  },
+  {
+   "titolo": "CIG non compilato",
+   "esito": "scartare",
+   "motivo": "Falso: il contesto riporta il CIG BE68638493."
+  },
+  {
+   "titolo": "Prestazioni accessorie nel capitolato",
+   "esito": "tenere",
+   "motivo": "Il testo del capitolato non è ambiguo (esclude dalle accessorie ciò che è già dovuto). Va però chiarito il confine: il disciplinare comprende nel corrispettivo gli elaborati per pareri, nulla osta e autorizzazioni, mentre il capitolato elenca pratiche antincendio e autorizzazioni tra le accessorie."
+  },
+  {
+   "titolo": "Link del PFTE",
+   "esito": "scartare",
+   "motivo": "Il link è presente nel documento; la mancanza era solo negli appunti interni."
+  },
+  {
+   "titolo": "Cessione dei terreni da parte del Comune",
+   "esito": "scartare",
+   "motivo": "Stato risalente alla delibera del 2023 ('presente anno'): non descrive la situazione attuale né cambia l'offerta."
+  },
+  {
+   "titolo": "Variante urbanistica e autorizzazioni",
+   "esito": "scartare",
+   "motivo": "La variante al PRG è della fase di approvazione del progetto (delibera 2023), non della DL-CSE; il dubbio sulle autorizzazioni è già nella voce sulle accessorie."
+  },
+  {
+   "titolo": "Subappalto alle PMI",
+   "esito": "scartare",
+   "motivo": "La condizione sulle prestazioni non di ingegneria e architettura c'è, tra parentesi quadre nel contesto."
+  },
+  {
+   "titolo": "Qualifica del contraente nello schema",
+   "esito": "scartare",
+   "motivo": "Solo terminologia, senza effetti."
+  },
+  {
+   "titolo": "Rettifiche della gara",
+   "esito": "scartare",
+   "motivo": "Non è un dubbio sui documenti: è un promemoria di ricontrollo."
+  }
+ ],
+ "segnalazioni": [
+  "Parcella: 3.915.737,98 - 566.592,80 = 3.349.145,18 €, ma lo sconto applicato è circa il 14,47% e non il 14,5% dichiarato (il 14,5% esatto darebbe 3.347.955,97 €, 1.189,21 € in meno). La base di gara pubblicata resta 3.684.059,70 €.",
+  "La parte ribassabile (803.915,49 €) è circa il 21,8% della base, mentre l'art. 41, c. 15-bis, D.Lgs. 36/2023 prevede di norma 65% fisso e 35% ribassabile (riferimento normativo non presente nei contesti, da verificare); nel caso, porre quesito.",
+  "Soglia di sbarramento tecnica di 40 punti, prima della riparametrazione: va messa in evidenza in scheda.",
+  "RT: obbligatorio un giovane professionista.",
+  "Disciplinare: nella formula di calcolo dei punteggi resta il testo del modello '[indicare il valore di n]'.",
+  "Contratto: la sospensione oltre 180 giorni consente il recesso e oltre un anno risolve il contratto, senza indennizzi: rischio da segnalare.",
+  "Il committente può far eseguire da terzi le 'altre prestazioni eventuali' dell'art. 5 del contratto senza motivazione."
+ ]
+}

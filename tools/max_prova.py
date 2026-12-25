@@ -46,6 +46,13 @@ def prepara(c):
     if sett:          # impianti-manutenzioni e servizi tecnici: stesse regole, campi e scheda del loro settore
         I = IS.istruzioni(sett, *I.values(), L1.CAMPI)
         print(f"{c}: istruzioni per {sett}")
+        _, a, it = IS.avviso(c)
+        lotti = [x for x in a.get("items") or [] if x.get("cig")]
+        if len(lotti) > 1:          # più lotti: la scheda è di uno solo, i valori degli altri non sono contraddizioni
+            nota = (f"\n\nATTENZIONE, PIÙ LOTTI: la gara ha {len(lotti)} lotti. Il lavoro riguarda SOLO il lotto con CIG {c}: {(it.get('descr') or '')[:300]} "
+                    f"(importo ANAC {it.get('valore') or 0:.2f} euro). Negli appunti scrivi sempre di quale lotto è ogni dato; nella bozza, nella scheda e nella revisione "
+                    "usa solo i dati di questo lotto e quelli comuni a tutti. I valori diversi degli altri lotti NON sono contraddizioni.")
+            I = {k: t + nota for k, t in I.items()}
     for k, t in I.items():
         open(f"{p}/istruzioni/{k}.txt", "w").write(t)
     print(f"{c}: {len(parti)} parti, {sum(map(len, parti)):,} caratteri")
