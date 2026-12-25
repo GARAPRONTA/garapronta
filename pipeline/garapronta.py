@@ -1912,7 +1912,7 @@ def riga_non_pubblicati(it):
         return ""
     a_mano = [x.split(": ", 1)[1] for x in m if x.startswith("verifica manuale: ")]
     if a_mano:                       # pagina dell'ente con "non sono un robot": la apre l'impresa, noi non aggiriamo il blocco
-        t = ("Altri documenti (di solito il progetto) sono su una pagina dell'ente che chiede di confermare di non essere un robot: aprila tu da "
+        t = ("Altri documenti (di solito il progetto) sono su una pagina dell'ente che il nostro programma non può aprire (di solito chiede di confermare di non essere un robot): aprila tu da "
              + " e ".join(a_mano) + ". Il riassunto è fatto sui documenti pubblicati sul portale di gara, letti tutti.")
         m = [x for x in m if not x.startswith("verifica manuale: ")]
         return t + (" Non pubblicati dall'ente: " + "; ".join(m) + "." if m else "")

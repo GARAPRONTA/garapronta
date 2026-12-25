@@ -1858,6 +1858,14 @@ def una(url, cart, cig="", titolo=""):
             print(f"[cloud] browser: {len(fb)} file", file=sys.stderr)
         except Exception as e:
             print(f"[cloud] browser errore {e!r}"[:200], file=sys.stderr)
+    # un documento che serve solo a dare un link ("link PFTE.pdf"): se quella pagina non si è aperta, per qualunque motivo, la scheda lo dice
+    for nome, data in files:
+        try:
+            corto = len(re.sub(r"\s+", " ", testo_da(nome, data)[1] or "")) < 1500 if len(data) < 400_000 else False
+        except Exception:
+            corto = False
+        if corto:
+            VERIFICA_MANUALE.extend(u for u in link_esterni([(nome, data)]) if u not in presi_url and u not in VERIFICA_MANUALE)
     lettori.ELENCATI[:] = elenco_gara
     try:
         scad_p = scadenza_portale(url) if url.startswith("http") else None
