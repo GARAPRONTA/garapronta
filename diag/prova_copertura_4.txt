@@ -1,221 +1,127 @@
-03/12/2026 == 03/12/2026: 3 gare da leggere · proxy no
-  [  1]   98s nessun file trovato       0 file  procurement-gruppoacea.app.jaggaer.com
-  [  2]   99s bloccata (HTTP 403)       0 file  servizi.comune.seregno.mb.it
-        BE18600C43 [cloud] https://app.albofornitori.it/alboeproc/albo_agrorinasce -> pagina web (1625 byte), provo col browser
-        BE18600C43 [cloud] browser: 0 file
-  [  3]  222s progetto su cloud da scaricare dall'Italia  6 file  app.albofornitori.it
-
-== Server italiano: riprovo 3 pagine
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 0/3 gare con documenti (0%)
-Esiti: {"progetto su cloud da scaricare dall'Italia": 1, 'bloccata': 1, 'nessun file trovato': 1}
-  app.albofornitori.it                          {"progetto su cloud da scaricare dall'Italia": 1}
-  servizi.comune.seregno.mb.it                  {'bloccata': 1}
-  procurement-gruppoacea.app.jaggaer.com        {'nessun file trovato': 1}
- Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
-  VPS servizi.comune.seregno.mb.it: nessun file trovato (browser)
-  VPS app.albofornitori.it: troppo lenta (-)
-  VPS procurement-gruppoacea.app.jaggaer.com: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-  VPS www.comune.villadibriano.ce.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-04/12/2026 == 04/12/2026: 1 gare da leggere · proxy no
-        BE1E91C5E8 [digitalpa] pubblicazioni 2333: http 200, 674 byte, elenco no (https://uniacque.acquistitelematici.it/tender/publications/2333)
-  [  1]  101s nessun file trovato       0 file  uniacque.acquistitelematici.it
+03/12/2026 == 03/12/2026: 1 gare da leggere · proxy no
+  [  1]  183s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
 
 == Server italiano: riprovo 1 pagine
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'nessun file trovato': 1}
-  uniacque.acquistitelematici.it                {'nessun file trovato': 1}
-   VPS uniacque.acquistitelematici.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-  VPS www.uniacque.bg.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-07/12/2026 == 07/12/2026: 3 gare da leggere · proxy no
-  [  1]   34s ok                        8 file  soginprocurement.tle.app.jaggaer.com
-        BE2369549E [cloud] https://www.regione.sardegna.it/atti-bandi-archivi/atti-amministrativi/bandi/1796308025861 -> pagina con 5 file
-  [  2]  241s ok                       11 file  www.regione.sardegna.it
-  [  3]  242s sito non raggiungibile ora (riprovo)  0 file  bellizzi-appalti.maggiolicloud.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                       15 file  bellizzi-appalti.maggiolicloud.it
-
-COPERTURA: 3/3 gare con documenti (100%)
-Esiti: {'ok': 3}
-  www.regione.sardegna.it                       {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  soginprocurement.tle.app.jaggaer.com          {'ok': 1}
- 
-09/12/2026 == 09/12/2026: 3 gare da leggere · proxy no
-  [  1]    4s ok                        2 file  acquisti.gruppocap.it
-        BE250EF398 [cloud] https://sogesid.tuttogare.it/gare/index.php -> pagina web (42130 byte), provo col browser
-        BE250EF398 [cloud] browser: 0 file
-  [  2]   37s progetto su cloud da scaricare dall'Italia  8 file  sogesid.tuttogare.it
-  [  3]  242s sito non raggiungibile ora (riprovo)  0 file  comunequarto-appalti.maggiolicloud.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        3 file  comunequarto-appalti.maggiolicloud.it
-  server  ok                        8 file  sogesid.tuttogare.it
-
-COPERTURA: 3/3 gare con documenti (100%)
-Esiti: {'ok': 3}
-  TuttoGare                                     {'ok': 1}
-  acquisti.gruppocap.it                         {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
- 
-10/12/2026 == 10/12/2026: 1 gare da leggere · proxy no
-        BE327BF86C [cloud] https://intercenter.regione.emilia-romagna.it/servizi-imprese/bandi-altri-enti/bandi-altri -> pagina web (333656 byte), provo col browser
-        BE327BF86C [cloud] browser: 0 file
-        BE327BF86C [cloud] https://allegatigare.comune.re.it/Lavori_via_Signorelli/ -> pagina con 2 file
-  [  1]  125s ok                       17 file  intercenter.regione.emilia-romagna.it
+  server  ok                        8 file  start.toscana.it
 
 COPERTURA: 1/1 gare con documenti (100%)
 Esiti: {'ok': 1}
-  intercenter.regione.emilia-romagna.it         {'ok': 1}
- 
-11/12/2026 == 11/12/2026: 3 gare da leggere · proxy no
-  [  1]  181s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
-  [  2]  248s sito non raggiungibile ora (riprovo)  0 file  cloudanac.cittametropolitana.na.it:9191
-        BE34D724AF [cloud] https://www.regione.sardegna.it/atti-bandi-archivi/atti-amministrativi/bandi/1796825131917 -> pagina web (200463 byte), provo col browser
-        BE34D724AF [cloud] browser: 3 file
-  [  3]  297s ok                        7 file  www.regione.sardegna.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        3 file  start.toscana.it
-  server  ok                        9 file  cloudanac.cittametropolitana.na.it:9191
-
-COPERTURA: 3/3 gare con documenti (100%)
-Esiti: {'ok': 3}
   start.toscana.it                              {'ok': 1}
-  www.regione.sardegna.it                       {'ok': 1}
-  cloudanac.cittametropolitana.na.it:9191       {'ok': 1}
- 
-14/12/2026 == 14/12/2026: 3 gare da leggere · proxy no
-  [  1]   23s sito non raggiungibile ora (riprovo)  0 file  halleyweb.com
-  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  eappalti-bandigara.regione.fvg.it
-  [  3] 2117s ok                       17 file  gare.provincia.fr.it
+ Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
 
-== Server italiano: riprovo 2 pagine
-  server  ok                        8 file  halleyweb.com
+09/12/2026 == 09/12/2026: 2 gare da leggere · proxy no
+        BE250EF398 [cloud] https://sogesid.tuttogare.it/gare/index.php -> pagina web (42130 byte), provo col browser
+        BE250EF398 [cloud] browser: 0 file
+  [  1]   42s progetto su cloud da scaricare dall'Italia  8 file  sogesid.tuttogare.it
+  [  2]  307s ok                       11 file  app.albofornitori.it
 
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'ok': 2, 'sito non raggiungibile ora': 1}
-  halleyweb.com                                 {'ok': 1}
-  gare.provincia.fr.it                          {'ok': 1}
-  eappalti-bandigara.regione.fvg.it             {'sito non raggiungibile ora': 1}
-   VPS eappalti-bandigara.regione.fvg.it: nessun file trovato (browser)
-
-15/12/2026 == 15/12/2026: 2 gare da leggere · proxy no
-  [  1]    2s documenti riservati agli invitati  0 file  lccsiracusa.tuttogare.it
-  [  2]  100s bloccata (HTTP 403)       0 file  cmvs.etrasparenza.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        3 file  cmvs.etrasparenza.it
-
-COPERTURA: 1/2 gare con documenti (50%)
-Esiti: {'documenti riservati agli invitati': 1, 'ok': 1}
-  TuttoGare                                     {'documenti riservati agli invitati': 1}
-  Traspare                                      {'ok': 1}
-   VPS lccsiracusa.tuttogare.it: documenti riservati agli invitati (diretto)
-
-16/12/2026 == 16/12/2026: 2 gare da leggere · proxy no
-        BE499917E1 [cloud] https://drive.google.com/embeddedfolderview?id=1tBP95jDtAitApSW63Agh1YSLBuS_nyxv -> pagina con 16 file
-  [  1]   52s ok                       27 file  portaleappalti.comune.palermo.it
-  [  2]   93s ok                        6 file  barano.tuttogare.it
+== Server italiano: riprovo 1 pagine
+  server  ok                        8 file  sogesid.tuttogare.it
 
 COPERTURA: 2/2 gare con documenti (100%)
 Esiti: {'ok': 2}
   TuttoGare                                     {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
+  app.albofornitori.it                          {'ok': 1}
  
-17/12/2026 == 17/12/2026: 3 gare da leggere · proxy no
-  [  1]   28s ok                       13 file  appaltiareavesuviana.it
-  [  2]   48s ok                        7 file  cucvallodidiano.tuttogare.it
-  [  3]   65s nessun file trovato       0 file  www.comune.varazze.sv.it
+11/12/2026 == 11/12/2026: 3 gare da leggere · proxy no
+  [  1]   57s nessun file trovato       0 file  www.comune.lanusei.og.it
+  [  2]  177s bloccata (HTTP 522)       0 file  portaleappalti.gesap.it
+  [  3]  182s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
+
+== Server italiano: riprovo 3 pagine
+  server  ok                        9 file  start.toscana.it
+
+COPERTURA: 1/3 gare con documenti (33%)
+Esiti: {'bloccata': 1, 'nessun file trovato': 1, 'ok': 1}
+  Maggioli PortaleAppalti                       {'bloccata': 1}
+  www.comune.lanusei.og.it                      {'nessun file trovato': 1}
+  start.toscana.it                              {'ok': 1}
+   VPS www.comune.lanusei.og.it: nessun file trovato (browser)
+
+14/12/2026 == 14/12/2026: 1 gare da leggere · proxy no
+  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  eappalti-bandigara.regione.fvg.it
 
 == Server italiano: riprovo 1 pagine
 
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'ok': 2, 'nessun file trovato': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  www.comune.varazze.sv.it                      {'nessun file trovato': 1}
-  TuttoGare                                     {'ok': 1}
-   VPS www.comune.varazze.sv.it: nessun file trovato (browser)
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'sito non raggiungibile ora': 1}
+  eappalti-bandigara.regione.fvg.it             {'sito non raggiungibile ora': 1}
+   VPS eappalti-bandigara.regione.fvg.it: nessun file trovato (browser)
   VPS nessun risultato; ultime righe: 
 
-18/12/2026 == 18/12/2026: 1 gare da leggere · proxy no
-  [  1]  100s bloccata (HTTP 403)       0 file  servizionline.provincia.vr.it
+16/12/2026 == 16/12/2026: 2 gare da leggere · proxy no
+  [  1]    3s bloccata (RemoteDisconnected)  0 file  portalegare.cittametropolitanaroma.it
+  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  cmvallecamonica-appalti.maggiolicloud.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                        3 file  cmvallecamonica-appalti.maggiolicloud.it
+
+COPERTURA: 1/2 gare con documenti (50%)
+Esiti: {'ok': 1, 'bloccata': 1}
+  Maggioli PortaleAppalti                       {'ok': 1}
+  portalegare.cittametropolitanaroma.it         {'bloccata': 1}
+   VPS portalegare.cittametropolitanaroma.it: bloccata (RemoteDisconnected) (diretto)
+
+18/12/2026 == 18/12/2026: 2 gare da leggere · proxy no
+  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  appalti-cmmontilattari.maggiolicloud.it
+  [  2]  248s sito non raggiungibile ora (riprovo)  0 file  cloudanac.cittametropolitana.na.it:9191
+
+== Server italiano: riprovo 2 pagine
+  server  ok                        9 file  cloudanac.cittametropolitana.na.it:9191
+  server  ok                       13 file  appalti-cmmontilattari.maggiolicloud.it
+
+COPERTURA: 2/2 gare con documenti (100%)
+Esiti: {'ok': 2}
+  Maggioli PortaleAppalti                       {'ok': 1}
+  cloudanac.cittametropolitana.na.it:9191       {'ok': 1}
+ 
+22/12/2026 == 22/12/2026: 3 gare da leggere · proxy no
+  [  1]   79s nessun file trovato       0 file  www.comune.bustoarsizio.va.it
+  [  2]  104s nessun file trovato       0 file  www.empulia.it
+  [  3]  132s bloccata (HTTP 401)       0 file  acquisti.gruppocap.it
+
+== Server italiano: riprovo 3 pagine
+
+COPERTURA: 0/3 gare con documenti (0%)
+Esiti: {'nessun file trovato': 2, 'bloccata': 1}
+  www.empulia.it                                {'nessun file trovato': 1}
+  acquisti.gruppocap.it                         {'bloccata': 1}
+  www.comune.bustoarsizio.va.it                 {'nessun file trovato': 1}
+   VPS www.empulia.it: nessun file trovato (browser)
+  VPS acquisti.gruppocap.it: bloccata (HTTP 401) (diretto)
+  VPS www.comune.bustoarsizio.va.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+23/12/2026 == 23/12/2026: 1 gare da leggere · proxy no
+        BE65409AE3 [cloud] https://www.cdp.it/sitointernet/it/etica.page -> pagina web (110050 byte), provo col browser
+        BE65409AE3 [cloud] browser: 0 file
+  [  1]  132s progetto su cloud da scaricare dall'Italia 16 file  portaleacquisti.cdp.it
 
 == Server italiano: riprovo 1 pagine
-  server  ok                       13 file  servizionline.provincia.vr.it
+  server  ok                       16 file  portaleacquisti.cdp.it
 
 COPERTURA: 1/1 gare con documenti (100%)
 Esiti: {'ok': 1}
-  servizionline.provincia.vr.it                 {'ok': 1}
+  portaleacquisti.cdp.it                        {'ok': 1}
  
-22/12/2026 == 22/12/2026: 3 gare da leggere · proxy no
-  [  1]   46s nessun file trovato       0 file  www.ariaspa.it
-        BE669C5A72 [digitalpa] pubblicazioni 2370: http 200, 674 byte, elenco no (https://uniacque.acquistitelematici.it/tender/publications/2370)
-  [  2]  101s nessun file trovato       0 file  uniacque.acquistitelematici.it
-        BE5732EC65 [cloud] https://www.sivsrl.vda.it/gare.html -> pagina web (19849 byte), provo col browser
-        BE5732EC65 [cloud] browser errore TargetClosedError('Playwright connection closed')
-  [  3]  698s progetto su cloud da scaricare dall'Italia 18 file  place-vda.aflink.it
-
-== Server italiano: riprovo 3 pagine
-  server  ok                       18 file  place-vda.aflink.it
-
-== Sito dell'ente: 2 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 1/3 gare con documenti (33%)
-Esiti: {'nessun file trovato': 2, 'ok': 1}
-  www.ariaspa.it                                {'nessun file trovato': 1}
-  uniacque.acquistitelematici.it                {'nessun file trovato': 1}
-  place-vda.aflink.it                           {'ok': 1}
-   VPS www.ariaspa.it: nessun file trovato (browser-sintel)
-  VPS uniacque.acquistitelematici.it: nessun file trovato (browser)
-  VPS www.comune.prevalle.bs.it: link senza file (diretto)
-  VPS www.uniacque.bg.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-23/12/2026 == 23/12/2026: 3 gare da leggere · proxy no
-        BE727DC86D [cloud] https://drive.google.com/embeddedfolderview?id=18107vV7WjcdrCmlwmgsbhDTanKjBYwpd -> pagina con 67 file
-  [  1]  114s ok                       69 file  www.consorzioit.net
-  [  2]  145s ok                        5 file  altotrevigianoservizi.it
-        BE68638493 [cloud] https://trasparenza.asl1abruzzo.it/page/10/details/283558/intervento-realizzazione-nuovo-o -> pagina web (139902 byte), provo col browser
-        BE68638493 [cloud] browser: 0 file
-  [  3]  248s ok                        9 file  giada.areacom.eu
-
-COPERTURA: 3/3 gare con documenti (100%)
-Esiti: {'ok': 3}
-  altotrevigianoservizi.it                      {'ok': 1}
-  giada.areacom.eu                              {'ok': 1}
-  www.consorzioit.net                           {'ok': 1}
- 
-24/12/2026 == 24/12/2026: 3 gare da leggere · proxy no
+24/12/2026 == 24/12/2026: 4 gare da leggere · proxy no
+        BE7870A3E4 [cloud] link cloud nella pagina della gara: ['https://sznit-my.sharepoint.com/:f:/g/personal/mariacristina_majello_szn_it/IgDduspb7oPaRqAqKFU-ojPqAZNXosEjhaAAuRL2k2UbXME?e=lpQd7j']
+  [  1]   24s ok                       15 file  szn.ubuy.cineca.it
         BE776E3F91 [cloud] https://www.halleyweb.com/aradeo/zf/index.php/trasparenza/index/index -> URLError, provo col browser
         BE776E3F91 [cloud] browser: 0 file
-  [  1]   24s progetto su cloud da scaricare dall'Italia  4 file  www.cucserresalentine.it
-  [  2]  110s nessun file trovato       0 file  www.empulia.it
-  [  3]  241s sito non raggiungibile ora (riprovo)  0 file  www.bandi-altoadige.it
+  [  2]   26s progetto su cloud da scaricare dall'Italia  4 file  www.cucserresalentine.it
+  [  3]   79s nessun file trovato       0 file  www.comune.osiosotto.bg.it
+  [  4]   81s nessun file trovato       0 file  comune.varazze.sv.it
 
 == Server italiano: riprovo 3 pagine
-  server  ok                        4 file  www.bandi-altoadige.it
   server  ok                        4 file  www.cucserresalentine.it
 
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'ok': 2, 'nessun file trovato': 1}
+COPERTURA: 2/4 gare con documenti (50%)
+Esiti: {'ok': 2, 'nessun file trovato': 2}
   www.cucserresalentine.it                      {'ok': 1}
-  www.empulia.it                                {'nessun file trovato': 1}
-  www.bandi-altoadige.it                        {'ok': 1}
-   VPS www.empulia.it: nessun file trovato (browser)
+  Maggioli PortaleAppalti                       {'ok': 1}
+  www.comune.osiosotto.bg.it                    {'nessun file trovato': 1}
+  comune.varazze.sv.it                          {'nessun file trovato': 1}
+   VPS www.comune.osiosotto.bg.it: nessun file trovato (browser)
+  VPS comune.varazze.sv.it: nessun file trovato (browser)
 
