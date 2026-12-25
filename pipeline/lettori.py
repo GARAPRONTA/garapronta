@@ -8,7 +8,7 @@ Uso: trova(url, cig, titolo, get) -> lista di elementi:
 import base64, json, re, time
 import unicodedata
 from html import unescape
-from urllib.parse import urljoin, urlparse, parse_qs, unquote
+from urllib.parse import urlencode, urljoin, urlparse, parse_qs, unquote
 
 JS_START = """async (tid) => {
   const j = async u => { const r = await fetch(u); return r.ok ? r.json() : null };
@@ -285,27 +285,44 @@ def cerca_nel_sito(html, base, cig, titolo, get, max_pagine=28):
 
 def empulia(cig, titolo, get):
     """EmPULIA: l'ente dà il link alla pagina iniziale; l'elenco pubblico dei bandi ha titolo e link "Vedi Dettaglio" (stessa famiglia di SardegnaCAT)."""
-    radice = "http://www.empulia.it/tno-a/empulia/"
-    cand = {}
-    for p in ("SitePages/Home.aspx", "Empulia/SitePages/Bandi%20di%20gara.aspx"):
-        st, h, body, fu = get(radice + p)
-        t = unescape(body.decode("utf-8", "ignore")) if st == 200 else ""
-        ult = 0
-        for m in re.finditer(r"href=[\"']([^\"']*getdettaglio=yes[^\"']*)", t, re.I):
-            i = re.search(r"bando=(\d+)", m[1])
-            if i:
-                sim = somiglia(titolo, _testo(t[max(ult, m.start() - 2500):m.start()]))
-                cand[i[1]] = max(cand.get(i[1], (0, ""))[0], sim), urljoin(fu, m[1].replace(" ", "%20"))
-            ult = m.end()
-    for sim, u in sorted(cand.values(), reverse=True)[:4]:
-        if sim < .4:
+    base = "http://www.empulia.it/tno-a/empulia/Empulia/SitePages/Bandi%20di%20gara%20new.aspx"
+    st, h, body, fu = get(base)
+    if st != 200:
+        return []
+    prima = body.decode("utf-8", "ignore")
+
+    def righe(html):
+        """[(testo della riga, link al dettaglio)]"""
+        out = []
+        for x in re.split(r"(?i)<tr\b", html)[1:]:
+            m = re.search(r"href=[\"']([^\"']*getdettaglio=yes[^\"']*)", x, re.I)
+            if m:
+                out.append((_testo("<tr" + x[:m.start() + 4000]), urljoin(fu, unescape(m[1]).replace(" ", "%20"))))
+        return out
+    pagine, nascosti = [prima], {unescape(a): unescape(b) for a, b in re.findall(r"<input[^>]+type=[\"']hidden[\"'][^>]+name=[\"']([^\"']+)[\"'][^>]*?value=[\"']([^\"']*)[\"']", prima, re.I)}
+    bersagli = list(dict.fromkeys(re.findall(r"__doPostBack\((?:'|&#39;)([^'&]*dgList\$ctl01\$ctl\d+)", prima)))
+    PASSI[:] = [f"empulia: {len(righe(prima))} bandi a pagina 1, altre pagine {len(bersagli)}"]
+    cand = []
+    for k in range(len(bersagli) + 1):
+        if k:
+            time.sleep(1.5)
+            st, h, body, _ = get(base, method="POST", data=urlencode({**nascosti, "__EVENTTARGET": bersagli[k - 1], "__EVENTARGUMENT": ""}).encode(),
+                                 headers={"content-type": "application/x-www-form-urlencoded"})
+            pagine.append(body.decode("utf-8", "ignore") if st == 200 else "")
+        for t, u in righe(pagine[-1]):
+            if cig in t:
+                cand.insert(0, u)
+            elif somiglia(titolo, t) >= .6:
+                cand.append(u)
+        if cand and cig in " ".join(t for t, u in righe(pagine[-1]) if u == cand[0]):
             break
-        st, h, body, fu = get(u)
+    for u in cand[:4]:      # gare a più lotti: nell'elenco il CIG è vuoto, si controlla nel dettaglio
+        st, h, body, fu2 = get(u)
         x = body.decode("utf-8", "ignore")
-        if st == 200 and (cig in x or sim >= .85):
-            l = link_file(x, fu)
-            if l:
-                return [("url", y) for y in l]
+        if st == 200 and cig in x:
+            l = link_file(x, fu2)
+            PASSI.append(f"trovata: {u[-150:]}, allegati {len(l)}")
+            return [("url", y) for y in l]
     return []
 
 

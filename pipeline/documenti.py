@@ -995,7 +995,7 @@ def browser_net4market(url, cig, titolo=""):
         def righe():      # righe dell'elenco: hanno due date (apertura e chiusura) e un pulsante
             return pg.evaluate("""() => { const out = []; document.querySelectorAll('tr').forEach(r => {
                 const t = r.innerText.replace(/\\s+/g, ' ').trim(), n = r.querySelectorAll('tr').length;
-                if ((t.match(/\\d\\d\\/\\d\\d\\/\\d{4}/g) || []).length === 2 && t.length < 1500 && r.offsetParent && r.querySelector('table') && r.cells.length >= 6) { r.setAttribute('data-gp', out.length); out.push(t); } });
+                if ((t.match(/\\d\\d\\/\\d\\d\\/\\d{4}/g) || []).length >= 1 && r.cells.length === 7 && t.length < 1500 && r.offsetParent && r.querySelector('table') && r.cells.length >= 6) { r.setAttribute('data-gp', out.length); out.push(t); } });
                 return out; }""")
         try:
             pg.goto(url, wait_until="domcontentloaded", timeout=90000)
@@ -1006,32 +1006,48 @@ def browser_net4market(url, cig, titolo=""):
                 if R or (cig and cig in (pg.inner_text("body") or "")):
                     break
             _tr(f"[net4market] {len(R)} gare in elenco su {pg.url[:90]}")
-            trovata = cig and cig in (pg.inner_text("body") or "")
-            ordine = sorted(range(len(R)), key=lambda i: -lettori.somiglia(titolo, R[i]))[:12]
-            for i in ordine if not trovata else []:
-                righe()
-                pg.locator(f"tr[data-gp='{i}'] td table").last.click(timeout=8000)
-                for _ in range(8):
-                    pg.wait_for_timeout(1500)
-                    if cig in (pg.inner_text("body") or ""):
-                        trovata = True
+            # alcuni enti dividono l'elenco: "in corso servizi" e "in corso lavori" (Commissario dissesto Sicilia)
+            schede = pg.get_by_text(re.compile(r"^\s*Elenco bandi e avvisi in corso.*", re.I))
+            trovata, n_schede = False, max(1, schede.count())
+            for k in range(n_schede):
+                if k:
+                    try:
+                        schede.nth(k).click(timeout=5000)
+                        pg.wait_for_timeout(4000)
+                    except Exception:
+                        continue
+                R = righe()
+                _tr(f"[net4market] scheda {k + 1}: {len(R)} gare")
+                for x in sorted(range(len(R)), key=lambda i: (cig not in R[i], -lettori.somiglia(titolo, R[i])))[:12]:
+                    righe()
+                    try:
+                        pg.locator(f"tr[data-gp='{x}'] td table").last.click(timeout=8000)
+                    except Exception:
+                        continue
+                    for _ in range(8):
+                        pg.wait_for_timeout(1500)
+                        corpo_t = pg.inner_text("body") or ""
+                        if cig in corpo_t and "Tipo allegato" in corpo_t:
+                            trovata = True
+                            break
+                    if trovata:
+                        break
+                    try:      # non è lei: torno all'elenco
+                        schede.nth(k).click(timeout=4000)
+                        pg.wait_for_timeout(1500)
+                    except Exception:
                         break
                 if trovata:
-                    break
-                try:      # non è lei: chiudo la scheda e torno all'elenco
-                    pg.get_by_text("Elenco bandi e avvisi in corso").first.click(timeout=4000)
-                    pg.wait_for_timeout(1200)
-                except Exception:
                     break
             if not trovata:
                 _tr("[net4market] CIG non trovato tra le gare in corso")
                 return []
             pg.wait_for_timeout(2500)
             PAGINA_TESTO[0] = pg.inner_text("body")
-            # allegati: righe con numero e una sola data, ognuna con il pulsante di scaricamento
-            nomi = pg.evaluate("""() => { const out = []; document.querySelectorAll('tr').forEach(r => { const t = r.innerText.replace(/\\s+/g, ' ').trim();
-                if ((t.match(/\\d\\d\\/\\d\\d\\/\\d{4}/g) || []).length === 1 && /\\d{4}$/.test(t) && t.length < 400 && r.offsetParent && r.cells.length >= 4 && r.cells[0].querySelector('table')) {
-                  r.setAttribute('data-all', out.length); out.push(t); } }); return out; }""")
+            # allegati: 5 colonne (pulsante, tipo, descrizione, numero, data); numero e data a volte mancano (Siracusa)
+            nomi = pg.evaluate("""() => { const out = []; document.querySelectorAll('tr').forEach(r => { const c = r.cells;
+                if (c.length === 5 && r.offsetParent && c[0].querySelector('table') && !c[0].innerText.trim() && c[1].innerText.trim() && c[2].innerText.trim() && !c[4].querySelector('table')) {
+                  r.setAttribute('data-all', out.length); out.push((c[2].innerText + ' (' + c[1].innerText + ')').replace(/\\s+/g, ' ').trim()); } }); return out; }""")
             lettori.ELENCATI[:] = [f"net4market:{i}:{t}" for i, t in enumerate(nomi)]
             for i, t in enumerate(nomi):
                 for prova in (1, 2):
@@ -2077,7 +2093,7 @@ def vps_giro(falliti, unici, titoli, base):
     """Manda le gare fallite al server italiano, le fa leggere lì e riporta indietro i testi."""
     host, d = os.environ["VPS_HOST"], os.path.dirname(os.path.abspath(__file__))
     # cartelle separate per giorno E per giro: la passata completa e una gara rifatta a mano possono girare insieme
-    tag = re.sub(r"\W", "", base)[-8:] + f"_{os.environ.get('GITHUB_RUN_ID', os.getpid())}"
+    tag = re.sub(r"\W", "", base)[-8:] + f"_{os.environ.get('GITHUB_RUN_ID', '')}_{os.getpid()}_{int(time.time())}"      # unica anche quando più parti dello stesso giro lavorano insieme
     ssh = ["sshpass", "-e", "ssh", "-o", "StrictHostKeyChecking=no", "-o", "ConnectTimeout=20", f"root@{host}"]
     scp = ["sshpass", "-e", "scp", "-o", "StrictHostKeyChecking=no"]
     with open(f"/tmp/vps_{tag}.tsv", "w", encoding="utf-8") as f:
