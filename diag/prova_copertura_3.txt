@@ -1,0 +1,237 @@
+01/12/2026 == 01/12/2026: 1 gare da leggere · proxy no
+  [  1]  113s nessun file trovato       0 file  seamilano.bravosolution.com
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
+  seamilano.bravosolution.com                   {'nessun file trovato': 1}
+ Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
+  VPS seamilano.bravosolution.com: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+03/12/2026 == 03/12/2026: 1 gare da leggere · proxy no
+        BE154AA5AA [cloud] https://www.provinciasondrio.it/amministrazione-trasparente/disposizioni-generali/atti-gen -> pagina con 4 file
+        BE154AA5AA [cloud] https://www.provinciasondrio.it/amministrazione-trasparente/altri-contenuti/accessibilita- -> pagina con 10 file
+  [  1]  174s ok                       26 file  www.sintel.regione.lombardia.it
+
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
+  www.sintel.regione.lombardia.it               {'ok': 1}
+ 
+04/12/2026 == 04/12/2026: 3 gare da leggere · proxy no
+  [  1]  143s nessun file trovato       0 file  supplier.snam.it
+        BE1DD509B8 [cloud] https://www.provinciasondrio.it/amministrazione-trasparente/disposizioni-generali/atti-gen -> pagina con 4 file
+        BE1DD509B8 [cloud] https://www.provinciasondrio.it/amministrazione-trasparente/altri-contenuti/accessibilita- -> pagina con 10 file
+  [  2]  173s ok                       27 file  www.sintel.regione.lombardia.it
+  [  3]  214s ok                       19 file  www.sintel.regione.lombardia.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 2/3 gare con documenti (67%)
+Esiti: {'nessun file trovato': 1, 'ok': 2}
+  www.sintel.regione.lombardia.it               {'ok': 2}
+  supplier.snam.it                              {'nessun file trovato': 1}
+   VPS supplier.snam.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+07/12/2026 == 07/12/2026: 2 gare da leggere · proxy no
+  [  1]  121s ok                       20 file  viveracquaprocurement.bravosolution.com
+  [  2]  161s ok                        5 file  www.ariaspa.it
+
+COPERTURA: 2/2 gare con documenti (100%)
+Esiti: {'ok': 2}
+  viveracquaprocurement.bravosolution.com       {'ok': 1}
+  www.ariaspa.it                                {'ok': 1}
+ 
+09/12/2026 == 09/12/2026: 1 gare da leggere · proxy no
+  [  1]   33s nessun file trovato       0 file  app.albofornitori.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
+  app.albofornitori.it                          {'nessun file trovato': 1}
+   VPS app.albofornitori.it: nessun file trovato (browser-net4market)
+  VPS nessun risultato; ultime righe: 
+
+10/12/2026 == 10/12/2026: 1 gare da leggere · proxy no
+  [  1]   89s nessun file trovato       0 file  www.empulia.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
+  www.empulia.it                                {'nessun file trovato': 1}
+   VPS www.empulia.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+11/12/2026 == 11/12/2026: 1 gare da leggere · proxy no
+  [  1]  138s ok                       10 file  aler.mi.it
+
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
+  aler.mi.it                                    {'ok': 1}
+ 
+14/12/2026 == 14/12/2026: 2 gare da leggere · proxy no
+  [  1]   99s bloccata (HTTP 403)       0 file  comunedimolinara.traspare.com
+  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  www.ausschreibungen-suedtirol.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                       10 file  www.ausschreibungen-suedtirol.it
+
+== Sito dell'ente: 1 gare da cercare sul sito istituzionale
+  sito dell'ente: 0 recuperate
+
+COPERTURA: 1/2 gare con documenti (50%)
+Esiti: {'bloccata': 1, 'ok': 1}
+  Traspare                                      {'bloccata': 1}
+  www.ausschreibungen-suedtirol.it              {'ok': 1}
+   VPS comunedimolinara.traspare.com: bloccata (HTTP 403) (diretto)
+  VPS www.comune.molinara.bn.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+15/12/2026 == 15/12/2026: 2 gare da leggere · proxy no
+        BE3E22D12C [cloud] http://www.cittametropolitana.torino.it/servizi/appalti/gare.shtml#bando542 -> pagina web (767580 byte), provo col browser
+        BE3E22D12C [cloud] browser: 61 file
+        BE3E22D12C [cloud] https://www.istat.it/it/archivio/286358 -> pagina con 1 file
+        BE3E22D12C [cloud] https://cmto.nextshare.csi.it/s/mdK2mfqa9eX2ekT/download -> HTTPError, provo col browser
+        BE3E22D12C [cloud] browser: 0 file
+  [  1]  578s ok                       180 file  www.cittametropolitana.torino.it
+        BE0D42139A [cloud] https://www.comune.sandonatomilanese.mi.it/amministrazione/uffici/ufficio-contratti -> pagina web (268032 byte), provo col browser
+        BE0D42139A [cloud] browser: 1 file
+        BE0D42139A [cloud] https://www.comune.sandonatomilanese.mi.it/informativa-privacy -> pagina web (303526 byte), provo col browser
+        BE0D42139A [cloud] browser: 0 file
+        BE0D42139A [cloud] https://servizi.comune.sandonatomilanese.mi.it/L190/?idSezione=9221&id=&sort=&activePag -> pagina web (131050 byte), provo col browser
+        BE0D42139A [cloud] browser: 0 file
+        BE0D42139A [cloud] https://servizi.comune.sandonatomilanese.mi.it/L190/?idSezione=295260&id=&sort=& -> pagina web (21177 byte), provo col browser
+        BE0D42139A [cloud] browser: 0 file
+  [  2]  835s ok                       46 file  www.sintel.regione.lombardia.it
+
+COPERTURA: 2/2 gare con documenti (100%)
+Esiti: {'ok': 2}
+  www.cittametropolitana.torino.it              {'ok': 1}
+  www.sintel.regione.lombardia.it               {'ok': 1}
+ 
+16/12/2026 == 16/12/2026: 1 gare da leggere · proxy no
+  [  1]   69s nessun file trovato       0 file  www.comune.sellero.bs.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
+  www.comune.sellero.bs.it                      {'nessun file trovato': 1}
+   VPS www.comune.sellero.bs.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+17/12/2026 == 17/12/2026: 1 gare da leggere · proxy no
+  [  1]  241s sito non raggiungibile ora (riprovo)  0 file  cuc.comunevicoequense.it
+
+== Server italiano: riprovo 1 pagine
+
+== Sito dell'ente: 1 gare da cercare sul sito istituzionale
+  sito dell'ente: 0 recuperate
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'sito non raggiungibile ora': 1}
+  Maggioli PortaleAppalti                       {'sito non raggiungibile ora': 1}
+   VPS cuc.comunevicoequense.it: troppo lenta (-)
+  VPS nessun risultato; ultime righe: 
+  VPS www.comune.vicoequense.na.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+18/12/2026 == 18/12/2026: 5 gare da leggere · proxy no
+  [  1]    9s ok                        8 file  intercenter.regione.emilia-romagna.it
+  [  2]   12s ok                       10 file  bandieconcorsi.comune.trieste.it
+        BE5D98D71A [cloud] https://www.halleyweb.com/aradeo/zf/index.php/trasparenza/index/index -> URLError, provo col browser
+        BE5D98D71A [cloud] browser: 0 file
+  [  3]   22s progetto su cloud da scaricare dall'Italia  4 file  www.cucserresalentine.it
+  [  4]  241s sito non raggiungibile ora (riprovo)  0 file  provinciacomo-appalti.maggiolicloud.it
+  [  5]  241s sito non raggiungibile ora (riprovo)  0 file  appalti-cmmontilattari.maggiolicloud.it
+
+== Server italiano: riprovo 3 pagine
+  server  ok                        4 file  provinciacomo-appalti.maggiolicloud.it
+  server  ok                        4 file  www.cucserresalentine.it
+  server  ok                       13 file  appalti-cmmontilattari.maggiolicloud.it
+
+COPERTURA: 5/5 gare con documenti (100%)
+Esiti: {'ok': 5}
+  Maggioli PortaleAppalti                       {'ok': 2}
+  intercenter.regione.emilia-romagna.it         {'ok': 1}
+  www.cucserresalentine.it                      {'ok': 1}
+  bandieconcorsi.comune.trieste.it              {'ok': 1}
+ 
+21/12/2026 == 21/12/2026: 1 gare da leggere · proxy no
+  [  1]   99s bloccata (HTTP 403)       0 file  servizi.comune.seregno.mb.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'bloccata': 1}
+  servizi.comune.seregno.mb.it                  {'bloccata': 1}
+   VPS servizi.comune.seregno.mb.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+22/12/2026 == 22/12/2026: 5 gare da leggere · proxy no
+  [  1]   57s nessun file trovato       0 file  vigevano.e-pal.it
+  [  2]   85s nessun file trovato       0 file  www.comune.cassinettadilugagnano.mi.it
+  [  3]  131s bloccata (HTTP 401)       0 file  acquisti.gruppocap.it
+        BE6ABD6F7D [cloud] http://www.protezionecivilesicilia.it:8080/cfd_sicilia/ -> URLError, provo col browser
+        BE6ABD6F7D [cloud] browser: 0 file
+        BE6ABD6F7D [cloud] https://www.sitr.regione.sicilia.it/download/tematismi/carte-delluso-del-suolo -> HTTPError, provo col browser
+        BE6ABD6F7D [cloud] browser: 0 file
+  [  4]  328s progetto su cloud da scaricare dall'Italia 54 file  appalti.ragusa.lavoripubblici.sicilia.it
+        BE592092DE [cloud] https://www.sivsrl.vda.it/gare.html -> pagina web (19849 byte), provo col browser
+        BE592092DE [cloud] browser errore TargetClosedError('Playwright connection closed')
+  [  5]  643s ok                       13 file  place-vda.aflink.it
+
+== Server italiano: riprovo 4 pagine
+  server  ok                       54 file  appalti.ragusa.lavoripubblici.sicilia.it
+
+COPERTURA: 2/5 gare con documenti (40%)
+Esiti: {'nessun file trovato': 2, 'ok': 2, 'bloccata': 1}
+  www.comune.cassinettadilugagnano.mi.it        {'nessun file trovato': 1}
+  place-vda.aflink.it                           {'ok': 1}
+  appalti.ragusa.lavoripubblici.sicilia.it      {'ok': 1}
+  acquisti.gruppocap.it                         {'bloccata': 1}
+  vigevano.e-pal.it                             {'nessun file trovato': 1}
+   VPS www.comune.cassinettadilugagnano.mi.it: nessun file trovato (browser)
+  VPS vigevano.e-pal.it: nessun file trovato (browser)
+  VPS acquisti.gruppocap.it: bloccata (HTTP 401) (diretto)
+
+23/12/2026 == 23/12/2026: 2 gare da leggere · proxy no
+  [  1]  143s nessun file trovato       0 file  supplier.snam.it
+  [  2]  181s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                       14 file  start.toscana.it
+
+COPERTURA: 1/2 gare con documenti (50%)
+Esiti: {'ok': 1, 'nessun file trovato': 1}
+  start.toscana.it                              {'ok': 1}
+  supplier.snam.it                              {'nessun file trovato': 1}
+   VPS supplier.snam.it: nessun file trovato (browser)
+
+24/12/2026 == 24/12/2026: 5 gare da leggere · proxy no
+  [  1]   16s ok                        5 file  cuc.unionecomunimessapia.it
+        BE74D7D5D5 [cloud] https://www.luigifadda.it/deliberazione-di-giunta-di-autorizzazione-e-quantificazione-del- -> pagina web (155233 byte), provo col browser
+        BE74D7D5D5 [cloud] browser: 0 file
+  [  2]   46s progetto su cloud da scaricare dall'Italia 19 file  intercenter.regione.emilia-romagna.it
+  [  3]   64s nessun file trovato       0 file  www.comune.sansepolcro.ar.it
+  [  4]   72s nessun file trovato       0 file  comune.varazze.sv.it
+  [  5]   90s nessun file trovato       0 file  www.empulia.it
+
+== Server italiano: riprovo 4 pagine
+  server  ok                       19 file  intercenter.regione.emilia-romagna.it
+
+COPERTURA: 2/5 gare con documenti (40%)
+Esiti: {'ok': 2, 'nessun file trovato': 3}
+  cuc.unionecomunimessapia.it                   {'ok': 1}
+  www.comune.sansepolcro.ar.it                  {'nessun file trovato': 1}
+  intercenter.regione.emilia-romagna.it         {'ok': 1}
+  comune.varazze.sv.it                          {'nessun file trovato': 1}
+  www.empulia.it                                {'nessun file trovato': 1}
+   VPS comune.varazze.sv.it: nessun file trovato (browser)
+  VPS www.comune.sansepolcro.ar.it: nessun file trovato (browser)
+  VPS www.empulia.it: nessun file trovato (browser)
+
