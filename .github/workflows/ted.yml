@@ -1,0 +1,33 @@
+name: Gazzetta europea (TED)
+on:
+  schedule:
+    - cron: '40 2 * * *'   # prima del giro giornaliero delle 03:17
+  push:
+    paths: ['.github/workflows/ted.yml']
+  workflow_dispatch:
+    inputs:
+      da: { description: 'dal (AAAAMMGG), vuoto = ultimi 4 giorni', required: false }
+      a: { description: 'al (AAAAMMGG)', required: false }
+permissions:
+  contents: write
+concurrency: ted
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Avvisi italiani dalla Gazzetta europea
+        env:
+          DA: ${{ github.event_name == 'push' && '20261001' || github.event.inputs.da }}
+          A: ${{ github.event.inputs.a }}
+        run: python tools/ted.py "$DA" "$A"
+      - name: Salva
+        run: |
+          git config user.name "GaraPronta bot"
+          git config user.email "garapronta@users.noreply.github.com"
+          git add data/ted
+          git commit -m "Gazzetta europea $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
