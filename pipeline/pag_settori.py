@@ -342,6 +342,12 @@ def email(u, sel, aperte, giorno):
         P.append(_EU.blocco(u, giorno))
     except Exception as ex:
         print("  Gazzetta europea non inserita:", repr(ex)[:200])
+    try:   # avvisi piccoli ed elenchi letti sui siti e sulle piattaforme degli enti
+        import enti_avvisi as _EA
+        P.append(_EA.blocco(u))
+        P.append(_EA.blocco_albi(u))
+    except Exception as ex:
+        print("  avvisi degli enti non inseriti:", repr(ex)[:200])
     if el:
         P.append(g.titolo_sezione("Elenchi aperti", "Iscriviti e fatti chiamare", f"Enti che stanno raccogliendo {chi} da invitare: chi non è in elenco non viene chiamato.") +
                  _TAB.format("".join(_riga(e(a.get("ente") or ""), g._breve(titolo_di(a, it), 160), f'<a href="{e(a.get("link") or g.SITE)}" style="color:{g.BLU};font-weight:600;text-decoration:none">Come iscriversi →</a>') for a, it, s in el[:6]), ""))

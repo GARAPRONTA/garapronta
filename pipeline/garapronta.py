@@ -2909,6 +2909,12 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
         blocchi.append(_EU.blocco(u, giorno))
     except Exception as ex:
         print("  Gazzetta europea non inserita:", repr(ex)[:200])
+    try:   # avvisi piccoli ed elenchi letti sui siti e sulle piattaforme degli enti
+        import enti_avvisi as _EA
+        blocchi.append(_EA.blocco(u))
+        blocchi.append(_EA.blocco_albi(u))
+    except Exception as ex:
+        print("  avvisi degli enti non inseriti:", repr(ex)[:200])
     if elenchi:
         blocchi.append(titolo_sezione("Elenchi aperti", "Iscriviti e fatti chiamare", "Enti che stanno raccogliendo le imprese da invitare.") +
                        "".join(f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 12px;background:#fff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:18px 22px">
