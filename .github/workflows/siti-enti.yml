@@ -27,3 +27,4 @@ jobs:
           git add indici/siti_enti.json.gz diag/siti_enti.txt 2>/dev/null || git add diag/siti_enti.txt
           git commit -m "Avvisi sui siti degli enti $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+# giro 2
