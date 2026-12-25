@@ -148,6 +148,10 @@ def _accenti(t):
 
 def _ente(x, v):
     """Nome dell'ente: dalla riga, altrimenti quello delle altre gare della stessa piattaforma (se è una sola)."""
+    if x["ente"] and not re.match(r"(?:ufficio|uffici|settore|servizio|dipartimento|area|direzione|unit[àa]|u\.?o\.?)\b(?!.*ricostruzione)", x["ente"], re.I):
+        return _accenti(x["ente"])
+    if v.get("titolo") or len(v.get("enti") or {}) == 1:       # la riga dice solo l'ufficio: si usa il nome dell'ente
+        return _accenti(v.get("titolo") or next(iter(v["enti"].values())))
     if x["ente"]:
         return _accenti(x["ente"])
     nomi = {g["ente"] for g in v.get("gare") or [] if g["ente"]} | set((v.get("enti") or {}).values())
@@ -201,7 +205,7 @@ def albi():
             for x in v.get("albi") or []:
                 x = dict(x, t=_accenti(x["t"]))
                 t = re.split(r"fatta eccezione|ad (?:esclusione|eccezione)|con esclusione|esclus[ie]", x["t"], flags=re.I)[0]
-                if x["stato"] != "Pubblicato" or len(t) < 6 or re.search(r"commission|commissar|parchimetr|esperti in|comunicazione istituz|pubblicit|componenti (?:di|del)|collegio consultivo|avvocat|legal[ei]|^aggiornament|agronom|forestal|agrotecnic|notai|commercialist|assicura|sociale\b|sociali\b|sanitar|medic|assistent|rating", t[:260], re.I):
+                if x["stato"] != "Pubblicato" or len(t) < 6 or re.search(r"commission|commissar|parchimetr|scuolabus|autovettur|veicol|autobus|pneumatic|morosit|esperti in|comunicazione istituz|pubblicit|componenti (?:di|del)|collegio consultivo|avvocat|legal[ei]|^aggiornament|agronom|forestal|agrotecnic|notai|commercialist|assicura|sociale\b|sociali\b|sanitar|medic|assistent|rating", t[:260], re.I):
                     continue
                 s = {}
                 tec = re.search(r"ingegner|architett|servizi tecnici|\bSIA\b|progettazion|geolog|geometr|collaud|direzione (?:dei )?lavori|studi (?:di impatto|ambiental)|verific\w+ (?:del progett|progett|preliminare)|professionist\w* tecnic|tecnici", t, re.I)
@@ -210,7 +214,8 @@ def albi():
                 if tec or (x["tip"] == "P" and gen):
                     s[S.TECNICI] = []
                 if x["tip"] == "F" and not verde:
-                    solo = re.search(r"fornitur|serviz", t, re.I) and not re.search(r"\blavori\b", t, re.I) and (not re.search(r"albo (?:dei |degli |unico )?(?:fornitori|operatori)", t, re.I) or re.search(r"servizi e forniture|forniture e servizi|per (?:le )?forniture|sezione (?:servizi|forniture)", t, re.I))
+                    nudo = re.sub(r"albo\w* (?:dei |degli |unico |telematico )*(?:fornitori|operatori)|elenco fornitori", " ", t, flags=re.I)
+                    solo = re.search(r"operatori economici di (?:servizi|forniture) di cui|sezione (?:\w+ ?[-–] ?)?(?:servizi|forniture)", t, re.I) or (re.search(r"fornitur|serviz|\bbeni\b", nudo, re.I) and not re.search(r"\blavori\b|\bopere\b|manutenz", nudo, re.I))
                     imp = S._spec(S._T_IMP, t) or re.search(r"\bimpiant|OG ?1[01]|OS ?(?:28|30|3)\b", t, re.I)
                     if re.search(r"\blavori\b|\bopere\b|manto stradale|\bO[GS] ?\d", t, re.I) or (gen and not tec and not solo):
                         s["Lavori edili"] = []
