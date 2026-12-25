@@ -1,0 +1,236 @@
+01/12/2026 == 01/12/2026: 1 gare da leggere · proxy no
+        BE0A52A1E9 [cloud] https://pgt.acerpiacenza.it:442/portale/ -> pagina web (32239 byte), provo col browser
+        BE0A52A1E9 [cloud] browser: 0 file
+  [  1]  299s ok                       61 file  pgt.acerpiacenza.it:442
+
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
+  pgt.acerpiacenza.it:442                       {'ok': 1}
+ 
+03/12/2026 == 03/12/2026: 3 gare da leggere · proxy no
+        BE16129590 [cloud] https://www.comune.padova.it/node/105313 -> pagina web (31746 byte), provo col browser
+        BE16129590 [cloud] browser: 3 file
+  [  1]   13s ok                        6 file  www.comune.padova.it
+        BE15DFE84D [cloud] https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/index.php -> pagina web (61779 byte), provo col browser
+        BE15DFE84D [cloud] browser: 0 file
+        BE15DFE84D [cloud] https://www.lavoripubblici.sicilia.it/appalti-telematici -> pagina web (96583 byte), provo col browser
+        BE15DFE84D [cloud] browser: 0 file
+  [  2]   99s progetto su cloud da scaricare dall'Italia 26 file  appalti.regionesiciliana.lavoripubblici.sicilia.it
+  [  3]  242s sito non raggiungibile ora (riprovo)  0 file  gare-provincia-trapani.maggiolicloud.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                       14 file  gare-provincia-trapani.maggiolicloud.it
+  server  ok                       26 file  appalti.regionesiciliana.lavoripubblici.sicilia.it
+
+COPERTURA: 3/3 gare con documenti (100%)
+Esiti: {'ok': 3}
+  www.comune.padova.it                          {'ok': 1}
+  appalti.regionesiciliana.lavoripubblici.sicilia.it {'ok': 1}
+  Maggioli PortaleAppalti                       {'ok': 1}
+ Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
+
+04/12/2026 == 04/12/2026: 1 gare da leggere · proxy no
+  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  portaleappalti-rap.maggiolicloud.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'sito non raggiungibile ora': 1}
+  Maggioli PortaleAppalti                       {'sito non raggiungibile ora': 1}
+   VPS nessun risultato; ultime righe: Read from remote host 212.237.8.30: Connection reset by peer | client_loop: send disconnect: Broken pipe
+
+09/12/2026 == 09/12/2026: 1 gare da leggere · proxy no
+  [  1]  241s sito non raggiungibile ora (riprovo)  0 file  www.bandi-altoadige.it
+
+== Server italiano: riprovo 1 pagine
+  server  ok                        5 file  www.bandi-altoadige.it
+
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
+  www.bandi-altoadige.it                        {'ok': 1}
+ 
+11/12/2026 == 11/12/2026: 2 gare da leggere · proxy no
+  [  1]   48s nessun file trovato       0 file  www.comune.lanusei.og.it
+        BE3AA993DA [cloud] https://gare.provincia.fr.it/backend/gare/panel.php?codice=5478 -> HTTPError, provo col browser
+        BE3AA993DA [cloud] browser: 0 file
+  [  2]   74s progetto su cloud da scaricare dall'Italia  7 file  gare.provincia.fr.it
+
+== Server italiano: riprovo 2 pagine
+
+COPERTURA: 0/2 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1, "progetto su cloud da scaricare dall'Italia": 1}
+  www.comune.lanusei.og.it                      {'nessun file trovato': 1}
+  gare.provincia.fr.it                          {"progetto su cloud da scaricare dall'Italia": 1}
+   VPS www.comune.lanusei.og.it: nessun file trovato (browser)
+  VPS gare.provincia.fr.it: troppo lenta (-)
+  VPS nessun risultato; ultime righe: 
+
+14/12/2026 == 14/12/2026: 1 gare da leggere · proxy no
+  [  1]   11s nessun file trovato       0 file  app.albofornitori.it
+
+== Server italiano: riprovo 1 pagine
+
+== Sito dell'ente: 1 gare da cercare sul sito istituzionale
+  sito dell'ente: 0 recuperate
+
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
+  app.albofornitori.it                          {'nessun file trovato': 1}
+   VPS app.albofornitori.it: nessun file trovato (browser-net4market)
+  VPS nessun risultato; ultime righe: 
+  VPS www.eavsrl.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+15/12/2026 == 15/12/2026: 3 gare da leggere · proxy no
+  [  1]   35s ok                       17 file  sardegnacat.regione.sardegna.it
+  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  appalti.fnmgroup.it
+  [  3]  242s sito non raggiungibile ora (riprovo)  0 file  bellizzi-appalti.maggiolicloud.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                       12 file  bellizzi-appalti.maggiolicloud.it
+  server  ok                       23 file  appalti.fnmgroup.it
+
+COPERTURA: 3/3 gare con documenti (100%)
+Esiti: {'ok': 3}
+  Maggioli PortaleAppalti                       {'ok': 2}
+  sardegnacat.regione.sardegna.it               {'ok': 1}
+ 
+16/12/2026 == 16/12/2026: 4 gare da leggere · proxy no
+  [  1]    2s bloccata (RemoteDisconnected)  0 file  portalegare.cittametropolitanaroma.it
+  [  2]   99s bloccata (HTTP 403)       0 file  comunesanbartolomeoingaldo.traspare.com
+        BE44119629 [cloud] https://app.albofornitori.it/alboeproc/albo_agrorinasce -> pagina web (1625 byte), provo col browser
+        BE44119629 [cloud] browser: 0 file
+  [  3]  119s progetto su cloud da scaricare dall'Italia  6 file  app.albofornitori.it
+  [  4]  138s nessun file trovato       0 file  www.comune.mazzano.bs.it
+
+== Server italiano: riprovo 4 pagine
+  server  ok                        6 file  app.albofornitori.it
+
+== Sito dell'ente: 1 gare da cercare sul sito istituzionale
+  sito dell'ente: 0 recuperate
+
+COPERTURA: 1/4 gare con documenti (25%)
+Esiti: {'bloccata': 2, 'nessun file trovato': 1, 'ok': 1}
+  Traspare                                      {'bloccata': 1}
+  www.comune.mazzano.bs.it                      {'nessun file trovato': 1}
+  portalegare.cittametropolitanaroma.it         {'bloccata': 1}
+  app.albofornitori.it                          {'ok': 1}
+   VPS portalegare.cittametropolitanaroma.it: bloccata (RemoteDisconnected) (diretto)
+  VPS www.comune.mazzano.bs.it: nessun file trovato (browser)
+  VPS comunesanbartolomeoingaldo.traspare.com: bloccata (HTTP 403) (diretto)
+  VPS www.comune.sanlupo.bn.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+17/12/2026 == 17/12/2026: 2 gare da leggere · proxy no
+  [  1]   33s nessun file trovato       0 file  app.albofornitori.it
+  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  eappalti-bandigara.regione.fvg.it
+
+== Server italiano: riprovo 2 pagine
+
+COPERTURA: 0/2 gare con documenti (0%)
+Esiti: {'sito non raggiungibile ora': 1, 'nessun file trovato': 1}
+  eappalti-bandigara.regione.fvg.it             {'sito non raggiungibile ora': 1}
+  app.albofornitori.it                          {'nessun file trovato': 1}
+   VPS app.albofornitori.it: nessun file trovato (browser-net4market)
+  VPS eappalti-bandigara.regione.fvg.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+18/12/2026 == 18/12/2026: 5 gare da leggere · proxy no
+  [  1]   46s ok                       26 file  www.concorsiarchibo.eu
+  [  2]   99s bloccata (HTTP 403)       0 file  cucdellagodiocchito.traspare.com
+        BE50142981 [cloud] http://www.aosgmoscati.av.it/obblighi-normativi-per-i-dipendenti-pubblici -> URLError, provo col browser
+        BE50142981 [cloud] browser: 0 file
+  [  3]  124s progetto su cloud da scaricare dall'Italia 32 file  www.acquistinretepa.it
+        BE590285EE [cloud] https://aler.mi.it/codice-etico-aler/ -> pagina con 1 file
+  [  4]  152s ok                       10 file  aler.mi.it
+  [  5]  242s sito non raggiungibile ora (riprovo)  0 file  appalti.cittametropolitana.ct.it
+
+== Server italiano: riprovo 3 pagine
+  server  ok                       22 file  appalti.cittametropolitana.ct.it
+  server  ok                       32 file  www.acquistinretepa.it
+
+== Sito dell'ente: 1 gare da cercare sul sito istituzionale
+  sito dell'ente: 0 recuperate
+
+COPERTURA: 4/5 gare con documenti (80%)
+Esiti: {'ok': 4, 'bloccata': 1}
+  www.acquistinretepa.it                        {'ok': 1}
+  aler.mi.it                                    {'ok': 1}
+  Maggioli PortaleAppalti                       {'ok': 1}
+  www.concorsiarchibo.eu                        {'ok': 1}
+  Traspare                                      {'bloccata': 1}
+   VPS cucdellagodiocchito.traspare.com: bloccata (HTTP 403) (diretto)
+  VPS www.comune.valledimaddaloni.ce.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+21/12/2026 == 21/12/2026: 1 gare da leggere · proxy no
+  [  1]   78s ok                        6 file  procurement-gruppoacea.app.jaggaer.com
+
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
+  procurement-gruppoacea.app.jaggaer.com        {'ok': 1}
+ 
+22/12/2026 == 22/12/2026: 4 gare da leggere · proxy no
+  [  1]   70s nessun file trovato       0 file  www.comune.bustoarsizio.va.it
+        BE68CE9A2E [cloud] https://servizi.unionevallesavio.it/applicazioniweb/docbandiunione/ -> pagina web (633 byte), provo col browser
+        BE68CE9A2E [cloud] browser: 0 file
+  [  2]   73s ok                        8 file  intercenter.regione.emilia-romagna.it
+  [  3]  129s ok                       28 file  acquisti.stradeanas.it
+        BE69F20238 [cloud] https://unibs.amministrazionetrasparente.cineca.it/pagina566_bandi-di-gara-e-contratti.htm -> HTTPError, provo col browser
+        BE69F20238 [cloud] browser: 0 file
+  [  4]  446s ok                       23 file  www.ariaspa.it
+
+== Server italiano: riprovo 1 pagine
+
+COPERTURA: 3/4 gare con documenti (75%)
+Esiti: {'ok': 3, 'nessun file trovato': 1}
+  acquisti.stradeanas.it                        {'ok': 1}
+  www.comune.bustoarsizio.va.it                 {'nessun file trovato': 1}
+  www.ariaspa.it                                {'ok': 1}
+  intercenter.regione.emilia-romagna.it         {'ok': 1}
+   VPS www.comune.bustoarsizio.va.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+
+23/12/2026 == 23/12/2026: 4 gare da leggere · proxy no
+  [  1]   13s ok                        3 file  provincia.pistoia.it
+  [  2]   83s nessun file trovato       0 file  place-vda.aflink.it
+  [  3]  242s sito non raggiungibile ora (riprovo)  0 file  provinciacomo-appalti.maggiolicloud.it
+        BE6FB30B23 [cloud] https://www.consorzioit.net/centrale-unica-committenza/dettaglio-servizio -> pagina con 6 file
+        BE6FB30B23 [cloud] https://www.consorzioit.net/sites/default/files/informativa_cuc_consorzio.it_.pdf -> HTTPError, provo col browser
+        BE6FB30B23 [cloud] browser: 1 file
+        BE6FB30B23 [cloud] https://forms.gle/4AuxmEmtAXznKszHA -> pagina web (202683 byte), provo col browser
+        BE6FB30B23 [cloud] browser: 1 file
+        BE6FB30B23 [cloud] https://drive.google.com/embeddedfolderview?id=1oqDrqTDpK1KNGWyTKJuNjwB2fT9x0uqb -> pagina web (6286 byte), provo col browser
+        BE6FB30B23 [cloud] browser: 0 file
+  [  4]  391s ok                       12 file  www.consorzioit.net
+
+== Server italiano: riprovo 2 pagine
+  server  ok                        5 file  provinciacomo-appalti.maggiolicloud.it
+
+COPERTURA: 3/4 gare con documenti (75%)
+Esiti: {'nessun file trovato': 1, 'ok': 3}
+  place-vda.aflink.it                           {'nessun file trovato': 1}
+  www.consorzioit.net                           {'ok': 1}
+  provincia.pistoia.it                          {'ok': 1}
+  Maggioli PortaleAppalti                       {'ok': 1}
+   VPS place-vda.aflink.it: nessun file trovato (browser)
+
+24/12/2026 == 24/12/2026: 2 gare da leggere · proxy no
+  [  1]   80s bloccata (HTTP 403)       0 file  dati.anticorruzione.it
+  [  2]  109s nessun file trovato       0 file  sardegnacat.regione.sardegna.it
+
+== Server italiano: riprovo 2 pagine
+
+== Sito dell'ente: 1 gare da cercare sul sito istituzionale
+  sito dell'ente: 0 recuperate
+
+COPERTURA: 0/2 gare con documenti (0%)
+Esiti: {'bloccata': 1, 'nessun file trovato': 1}
+  dati.anticorruzione.it                        {'bloccata': 1}
+  sardegnacat.regione.sardegna.it               {'nessun file trovato': 1}
+   VPS dati.anticorruzione.it: nessun file trovato (browser)
+  VPS sardegnacat.regione.sardegna.it: nessun file trovato (browser)
+  VPS nessun risultato; ultime righe: 
+  VPS www.alfavarese.it: bloccata (HTTP 403) (diretto)
+  VPS nessun risultato; ultime righe: 
+
