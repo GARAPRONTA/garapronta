@@ -1,198 +1,153 @@
-01/12/2026 == 01/12/2026: 1 gare da leggere · proxy no
-  [  1]   22s ok                       13 file  piattaforma.asmecomm.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  piattaforma.asmecomm.it                       {'ok': 1}
- 
-03/12/2026 == 03/12/2026: 1 gare da leggere · proxy no
-  [  1]  182s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
-
-== Server italiano: riprovo 1 pagine
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'bloccata': 1}
-  start.toscana.it                              {'bloccata': 1}
- Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
-  VPS start.toscana.it: troppo lenta (-)
-  VPS nessun risultato; ultime righe: 
-
-04/12/2026 == 04/12/2026: 2 gare da leggere · proxy no
-  [  1]   69s ok                       17 file  tea.tle.app.jaggaer.com
-  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  comunesantantonioabate-appalti.maggiolicloud.it
+04/12/2026 == 04/12/2026: 1 gare da leggere · proxy no
+  [  1]  243s sito non raggiungibile ora (riprovo)  0 file  comunesantantonioabate-appalti.maggiolicloud.it
 
 == Server italiano: riprovo 1 pagine
   server  ok                        9 file  comunesantantonioabate-appalti.maggiolicloud.it
 
-COPERTURA: 2/2 gare con documenti (100%)
-Esiti: {'ok': 2}
-  tea.tle.app.jaggaer.com                       {'ok': 1}
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
   Maggioli PortaleAppalti                       {'ok': 1}
- 
+ Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
+
 09/12/2026 == 09/12/2026: 1 gare da leggere · proxy no
-        BE2AF56AD3 [digitalpa] pubblicazioni 506: http 200, 674 byte, elenco no (https://provincia-enna.acquistitelematici.it/tender/publications/506)
-  [  1]  101s nessun file trovato       0 file  provincia-enna.acquistitelematici.it
+  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  comunequarto-appalti.maggiolicloud.it
 
 == Server italiano: riprovo 1 pagine
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'nessun file trovato': 1}
-  provincia-enna.acquistitelematici.it          {'nessun file trovato': 1}
-   VPS provincia-enna.acquistitelematici.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-  VPS www.provincia.enna.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-10/12/2026 == 10/12/2026: 1 gare da leggere · proxy no
-  [  1]   52s ok                        4 file  sardegnacat.regione.sardegna.it
+  server  ok                        3 file  comunequarto-appalti.maggiolicloud.it
 
 COPERTURA: 1/1 gare con documenti (100%)
 Esiti: {'ok': 1}
-  sardegnacat.regione.sardegna.it               {'ok': 1}
+  Maggioli PortaleAppalti                       {'ok': 1}
  
-11/12/2026 == 11/12/2026: 1 gare da leggere · proxy no
-  [  1]  241s sito non raggiungibile ora (riprovo)  0 file  ausschreibungen-suedtirol.it
+10/12/2026 == 10/12/2026: 1 gare da leggere · proxy no
+  [  1]   99s nessun file trovato       0 file  www.empulia.it
 
 == Server italiano: riprovo 1 pagine
 
 COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'sito non raggiungibile ora': 1}
-  ausschreibungen-suedtirol.it                  {'sito non raggiungibile ora': 1}
-   VPS ausschreibungen-suedtirol.it: nessun file trovato (browser)
+Esiti: {'nessun file trovato': 1}
+  www.empulia.it                                {'nessun file trovato': 1}
+   VPS www.empulia.it: nessun file trovato (browser)
   VPS nessun risultato; ultime righe: 
 
-14/12/2026 == 14/12/2026: 3 gare da leggere · proxy no
-  [  1]    8s ok                        3 file  www.cittametropolitana.torino.it
-  [  2]   90s nessun file trovato       0 file  www.empulia.it
-  [  3]  241s sito non raggiungibile ora (riprovo)  0 file  appalti.cittametropolitana.me.it
+11/12/2026 == 11/12/2026: 2 gare da leggere · proxy no
+        BE3AA993DA [cloud] https://gare.provincia.fr.it/backend/gare/panel.php?codice=5478 -> HTTPError, provo col browser
+        BE3AA993DA [cloud] browser: 0 file
+  [  1]  109s progetto su cloud da scaricare dall'Italia  7 file  gare.provincia.fr.it
+        BE38257B10 [cloud] https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia -> pagina web (1632 byte), provo col browser
+        BE38257B10 [cloud] browser: 0 file
+        BE38257B10 [cloud] https://app.albofornitoti.it/alboeproc/albo_ucomidrogeosicilia -> URLError, provo col browser
+        BE38257B10 [cloud] browser: 0 file
+  [  2]  638s progetto su cloud da scaricare dall'Italia  6 file  app.albofornitori.it
 
 == Server italiano: riprovo 2 pagine
-  server  ok                        7 file  appalti.cittametropolitana.me.it
-
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'ok': 2, 'nessun file trovato': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  www.empulia.it                                {'nessun file trovato': 1}
-  www.cittametropolitana.torino.it              {'ok': 1}
-   VPS www.empulia.it: nessun file trovato (browser)
-
-16/12/2026 == 16/12/2026: 2 gare da leggere · proxy no
-  [  1]   31s nessun file trovato       0 file  www.ariaspa.it
-  [  2]   33s ok                        3 file  web.comune.santangelolodigiano.lo.it
-
-== Server italiano: riprovo 1 pagine
+  Server italiano non disponibile: Command '['sshpass', '-e', 'ssh', '-o', 'StrictHostKeyChecking=no', '-o', 'ConnectTimeout=20', 'root@212.237.8.30', 'cd /opt/garapronta && rm -rf /tmp/gp_20261211_51823958809_3459_1798222196 && mkdir -p /tmp/gp_20261211_51823958809_3459_1798222196 && SERVER_IT=1 ./venv/bin/python documenti.py --lista vps_20261211_51823958809_3459_1798222196.tsv /tmp/gp_20261211_51823958809_3459_1798222196']' timed out after 3600 seconds
 
 == Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 1 recuperate
+  sito dell'ente: 0 recuperate
 
 COPERTURA: 2/2 gare con documenti (100%)
 Esiti: {'ok': 2}
-  www.ariaspa.it                                {'ok': 1}
-  Traspare                                      {'ok': 1}
-   VPS www.ariaspa.it: nessun file trovato (browser-sintel)
+  app.albofornitori.it                          {'ok': 1}
+  gare.provincia.fr.it                          {'ok': 1}
+   VPS www.ucomidrogeosicilia.it: nessun file trovato (browser)
   VPS nessun risultato; ultime righe: 
 
-18/12/2026 == 18/12/2026: 5 gare da leggere · proxy no
-  [  1]   24s ok                        7 file  sardegnacat.regione.sardegna.it
-  [  2]   70s documenti riservati agli invitati  0 file  www.acquistinretepa.it
-  [  3]   89s nessun file trovato       0 file  acquisti.stradeanas.it
-  [  4]  229s ok                       14 file  www.sintel.regione.lombardia.it
-  [  5]  247s sito non raggiungibile ora (riprovo)  0 file  cloudanac.cittametropolitana.na.it:9191
+15/12/2026 == 15/12/2026: 2 gare da leggere · proxy no
+  [  1]  100s bloccata (HTTP 403)       0 file  cmvs.etrasparenza.it
+  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  appalti.fnmgroup.it
 
-== Server italiano: riprovo 3 pagine
-  server  ok                        9 file  cloudanac.cittametropolitana.na.it:9191
+== Server italiano: riprovo 2 pagine
+  server  ok                        3 file  cmvs.etrasparenza.it
+  server  ok                       13 file  appalti.fnmgroup.it
 
-COPERTURA: 3/5 gare con documenti (60%)
-Esiti: {'ok': 3, 'nessun file trovato': 1, 'documenti riservati agli invitati': 1}
-  cloudanac.cittametropolitana.na.it:9191       {'ok': 1}
-  acquisti.stradeanas.it                        {'nessun file trovato': 1}
-  www.acquistinretepa.it                        {'documenti riservati agli invitati': 1}
-  www.sintel.regione.lombardia.it               {'ok': 1}
-  sardegnacat.regione.sardegna.it               {'ok': 1}
-   VPS www.acquistinretepa.it: documenti riservati agli invitati (browser-mepa)
-  VPS acquisti.stradeanas.it: nessun file trovato (browser)
+COPERTURA: 2/2 gare con documenti (100%)
+Esiti: {'ok': 2}
+  Maggioli PortaleAppalti                       {'ok': 1}
+  Traspare                                      {'ok': 1}
+ 
+16/12/2026 == 16/12/2026: 1 gare da leggere · proxy no
+        BE44119629 [cloud] https://app.albofornitori.it/alboeproc/albo_agrorinasce -> pagina web (1625 byte), provo col browser
+        BE44119629 [cloud] browser: 0 file
+  [  1]  122s progetto su cloud da scaricare dall'Italia  6 file  app.albofornitori.it
 
-22/12/2026 == 22/12/2026: 6 gare da leggere · proxy no
-  [  1]   34s nessun file trovato       0 file  app.albofornitori.it
-  [  2]   56s ok                        4 file  eappalti.regione.fvg.it
-  [  3]   73s ok                        2 file  eprocurement.gruppofs.it
-        BE671B467C [digitalpa] pubblicazioni 1830: http 200, 674 byte, elenco no (https://asiabenevento.acquistitelematici.it/tender/publications/1830)
-  [  4]  101s nessun file trovato       0 file  asiabenevento.acquistitelematici.it
-        BE67E75CD7 [cloud] https://www.unionemontanavalsesia.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gar -> pagina web (52765 byte), provo col browser
-        BE67E75CD7 [cloud] browser: 0 file
-        BE67E75CD7 [cloud] https://mega.nz/folder/F0o1jDaS#QXVrhJQfB9YyGMHmzfh4Zg -> pagina web (2226 byte), provo col browser
-        BE67E75CD7 [cloud] browser: 0 file
-  [  5]  142s progetto su cloud da scaricare dall'Italia  8 file  www.unionemontanavalsesia.it
-  [  6]  375s errore TargetClosedError  0 file  ingate.invitalia.it
+== Server italiano: riprovo 1 pagine
+  server  ok                        6 file  app.albofornitori.it
 
-== Server italiano: riprovo 4 pagine
-  server  ok                        8 file  www.unionemontanavalsesia.it
-
-== Sito dell'ente: 2 gare da cercare sul sito istituzionale
-  sito dell'ente: 1 recuperate
-
-COPERTURA: 4/6 gare con documenti (67%)
-Esiti: {'ok': 4, 'nessun file trovato': 1, 'errore TargetClosedError': 1}
-  www.unionemontanavalsesia.it                  {'ok': 1}
-  asiabenevento.acquistitelematici.it           {'nessun file trovato': 1}
-  ingate.invitalia.it                           {'errore TargetClosedError': 1}
-  eprocurement.gruppofs.it                      {'ok': 1}
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
   app.albofornitori.it                          {'ok': 1}
-  eappalti.regione.fvg.it                       {'ok': 1}
-   VPS asiabenevento.acquistitelematici.it: nessun file trovato (browser)
-  VPS app.albofornitori.it: nessun file trovato (browser-net4market)
-  VPS ingate.invitalia.it: errore TargetClosedError (diretto)
-  VPS www.asiabenevento.it: nessun file trovato (browser)
+ 
+17/12/2026 == 17/12/2026: 1 gare da leggere · proxy no
+        BE48A71C99 [cloud] https://www.ares118.it/gare-in-corso.html -> pagina web (104837 byte), provo col browser
+        BE48A71C99 [cloud] browser: 0 file
+  [  1]  149s progetto su cloud da scaricare dall'Italia 18 file  centraleacquisti.regione.lazio.it
 
-23/12/2026 == 23/12/2026: 3 gare da leggere · proxy no
-  [  1]    8s ok                        6 file  bandieconcorsi.comune.trieste.it
-  [  2]  124s ok                        3 file  www.ariaspa.it
-  [  3]  148s nessun file trovato       0 file  mm.pro-q.it
+== Server italiano: riprovo 1 pagine
+  Server italiano non disponibile: Command '['sshpass', '-e', 'ssh', '-o', 'StrictHostKeyChecking=no', '-o', 'ConnectTimeout=20', 'root@212.237.8.30', 'cd /opt/garapronta && rm -rf /tmp/gp_20261217_51823958809_5650_1798226740 && mkdir -p /tmp/gp_20261217_51823958809_5650_1798226740 && SERVER_IT=1 ./venv/bin/python documenti.py --lista vps_20261217_51823958809_5650_1798226740.tsv /tmp/gp_20261217_51823958809_5650_1798226740']' timed out after 3600 seconds
+
+COPERTURA: 1/1 gare con documenti (100%)
+Esiti: {'ok': 1}
+  centraleacquisti.regione.lazio.it             {'ok': 1}
+ 
+18/12/2026 == 18/12/2026: 2 gare da leggere · proxy no
+        BE5D98D71A [cloud] https://www.halleyweb.com/aradeo/zf/index.php/trasparenza/index/index -> URLError, provo col browser
+        BE5D98D71A [cloud] browser: 0 file
+  [  1]   25s progetto su cloud da scaricare dall'Italia  4 file  www.cucserresalentine.it
+  [  2]   93s nessun file trovato       0 file  acquisti.stradeanas.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                        4 file  www.cucserresalentine.it
+
+COPERTURA: 1/2 gare con documenti (50%)
+Esiti: {'ok': 1, 'nessun file trovato': 1}
+  www.cucserresalentine.it                      {'ok': 1}
+  acquisti.stradeanas.it                        {'nessun file trovato': 1}
+   VPS acquisti.stradeanas.it: nessun file trovato (browser)
+
+22/12/2026 == 22/12/2026: 2 gare da leggere · proxy no
+  [  1]   59s nessun file trovato       0 file  vigevano.e-pal.it
+        BE67EC0ABC [cloud] https://www.cucoltrepomantovano.it/procedure-e-gare/ -> pagina web (159038 byte), provo col browser
+        BE67EC0ABC [cloud] browser: 0 file
+  [  2]   90s progetto su cloud da scaricare dall'Italia  3 file  www.sintel.regione.lombardia.it
+
+== Server italiano: riprovo 2 pagine
+  server  ok                        3 file  www.sintel.regione.lombardia.it
+
+COPERTURA: 1/2 gare con documenti (50%)
+Esiti: {'nessun file trovato': 1, 'ok': 1}
+  vigevano.e-pal.it                             {'nessun file trovato': 1}
+  www.sintel.regione.lombardia.it               {'ok': 1}
+   VPS vigevano.e-pal.it: nessun file trovato (browser)
+
+23/12/2026 == 23/12/2026: 1 gare da leggere · proxy no
+  [  1]   85s nessun file trovato       0 file  place-vda.aflink.it
 
 == Server italiano: riprovo 1 pagine
 
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'nessun file trovato': 1, 'ok': 2}
-  mm.pro-q.it                                   {'nessun file trovato': 1}
-  bandieconcorsi.comune.trieste.it              {'ok': 1}
-  www.ariaspa.it                                {'ok': 1}
-   VPS mm.pro-q.it: nessun file trovato (browser)
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
+  place-vda.aflink.it                           {'nessun file trovato': 1}
+   VPS place-vda.aflink.it: nessun file trovato (browser)
   VPS nessun risultato; ultime righe: 
 
-24/12/2026 == 24/12/2026: 7 gare da leggere · proxy no
-  [  1]   11s ok                        7 file  piattaforma.asmecomm.it
-        BE7870A3E4 [cloud] link cloud nella pagina della gara: ['https://sznit-my.sharepoint.com/:f:/g/personal/mariacristina_majello_szn_it/IgDduspb7oPaRqAqKFU-ojPqAZNXosEjhaAAuRL2k2UbXME?e=lpQd7j']
-  [  2]   19s ok                       15 file  szn.ubuy.cineca.it
-  [  3]   33s nessun file trovato       0 file  app.albofornitori.it
-  [  4]   49s nessun file trovato       0 file  www.goriacqua.com
-        BE76351931 [digitalpa] pubblicazioni 524: http 200, 674 byte, elenco no (https://provincia-enna.acquistitelematici.it/tender/publications/524)
-  [  5]  101s nessun file trovato       0 file  provincia-enna.acquistitelematici.it
-  [  6]  104s nessun file trovato       0 file  sardegnacat.regione.sardegna.it
-  [  7]  182s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
+24/12/2026 == 24/12/2026: 5 gare da leggere · proxy no
+  [  1]  120s nessun file trovato       0 file  www.empulia.it
+        BE63DA50B4 [cloud] link cloud nella pagina della gara: ['https://comrho.sharepoint.com/sites/IntranetConsiglieri', 'https://comrho.sharepoint.com/sites/Intranet']
+  [  2]  140s link senza file           0 file  comune.rho.mi.it
+  [  3]  180s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
+  [  4]  241s sito non raggiungibile ora (riprovo)  0 file  ausschreibungen-suedtirol.it
 
-== Server italiano: riprovo 5 pagine
+== Server italiano: riprovo 4 pagine
   server  ok                        3 file  start.toscana.it
 
-== Sito dell'ente: 2 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 3/7 gare con documenti (43%)
-Esiti: {'nessun file trovato': 4, 'ok': 3}
-  www.goriacqua.com                             {'nessun file trovato': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
+COPERTURA: 1/5 gare con documenti (20%)
+Esiti: {'nessun file trovato': 2, 'sito non raggiungibile ora': 1, 'ok': 1, 'link senza file': 1}
+  www.empulia.it                                {'nessun file trovato': 2}
+  ausschreibungen-suedtirol.it                  {'sito non raggiungibile ora': 1}
   start.toscana.it                              {'ok': 1}
-  sardegnacat.regione.sardegna.it               {'nessun file trovato': 1}
-  piattaforma.asmecomm.it                       {'ok': 1}
-  app.albofornitori.it                          {'nessun file trovato': 1}
-  provincia-enna.acquistitelematici.it          {'nessun file trovato': 1}
-   VPS sardegnacat.regione.sardegna.it: nessun file trovato (browser)
-  VPS www.goriacqua.com: nessun file trovato (browser)
-  VPS app.albofornitori.it: nessun file trovato (browser)
-  VPS provincia-enna.acquistitelematici.it: nessun file trovato (browser)
-  VPS www.bonificasarno.it: nessun file trovato (browser)
-  VPS www.provincia.enna.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
+  comune.rho.mi.it                              {'link senza file': 1}
+   VPS www.empulia.it: nessun file trovato (browser)
+  VPS comune.rho.mi.it: link senza file (diretto)
+  VPS ausschreibungen-suedtirol.it: nessun file trovato (browser)
 
