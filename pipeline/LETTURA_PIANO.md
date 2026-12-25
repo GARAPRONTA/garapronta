@@ -23,3 +23,8 @@ Chi coordina NON legge i documenti: lancia gli agenti (strumento Agent, `model` 
 Una gara che non si riesce a completare NON si pubblica: si scartano i suoi file (`git checkout -- analisi/CIG; git clean -fdq analisi/CIG`) e si riprova al giro dopo.
 Alla fine: `python3 tools/lettura_piano.py fine` (la mattina `fine mattino`: il push fa partire l'email), `git clean -fdq g`, poi commit e push di
 `abbonati g resoconti`. Per tornare alle API: scrivere `api` in pipeline/motore_analisi.txt.
+
+## Impianti e manutenzioni, servizi tecnici (dal 25/12/2026)
+La procedura è la stessa: `prepara` riconosce il settore e mette in P/istruzioni/ le istruzioni giuste (tools/istruzioni_settori.py), compresa la nota
+"PIÙ LOTTI" quando serve: passala sempre anche agli agenti. Lotti della stessa gara con gli stessi documenti: gli appunti di un lotto si possono riusare
+per gli altri solo se riportano i dati di tutti i lotti. Gli altri campi della scheda sono `opere`, `impianti` e `punteggi` (la somma deve fare 100).

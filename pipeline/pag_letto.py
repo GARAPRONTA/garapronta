@@ -3,7 +3,8 @@ import glob, html, json
 import garapronta as g
 
 e = html.escape
-CSS = """.att li{color:#c2410c;font-size:14px;margin:4px 0} .dc{border:1px solid #fde2d0;background:#fff8f3;border-radius:18px;padding:16px 16px 14px;margin-top:12px} .dc b{color:#c2410c}
+CSS = """@media(max-width:560px){#breve th,#breve td{display:block;width:auto;padding:0} #breve th{padding-top:12px;font-weight:650;color:#1d1d1f} #breve td{border-top:0;padding:2px 0 12px;font-size:15px}}
+.att li{color:#c2410c;font-size:14px;margin:4px 0} .dc{border:1px solid #fde2d0;background:#fff8f3;border-radius:18px;padding:16px 16px 14px;margin-top:12px} .dc b{color:#c2410c}
 .q{background:#fff;border:1px solid #e5e5ea;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px;line-height:1.5}
 .cit{font-size:13px;color:#3a3a3c;margin-top:8px;padding-left:10px;border-left:3px solid #fdba8c} .cit span{display:block;font-size:11px;color:#86868b;text-transform:uppercase;letter-spacing:.03em}
 .cp{margin-top:10px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 13px Inter,sans-serif;padding:9px 16px;cursor:pointer}
@@ -52,7 +53,7 @@ def tabelle(res):
     if pt:
         mx = max(x["punti"] for x in pt)
         out += '<div class="card" id="punteggi"><h2 style="margin-top:0;color:#007aff">Dove si vincono i punti</h2>' + "".join(
-            f'<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>{T(x.get("criterio"))}</span><b>{g.virgola(x["punti"])}</b></div>'
+            f'<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>{T(x.get("criterio"))}</span><b style="white-space:nowrap;flex:none">{g.virgola(x["punti"])}</b></div>'
             f'<div style="height:6px;background:#f0f0f3;border-radius:3px;margin-top:4px"><div style="height:6px;width:{round(x["punti"] / mx * 100)}%;background:#007aff;border-radius:3px"></div></div></div>'
             for x in pt) + f'<p class="f" style="text-align:left;margin-top:12px">Punti su {g.virgola(sum(x["punti"] for x in pt))}, dai documenti di gara.</p></div>'
     return out

@@ -98,5 +98,6 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - `pipeline/settori.py`: riconosce il settore (CPV per gare e indagini, regole severe sul testo per gli affidamenti diretti, categorie SOA impiantistiche per i lavori), le specialità, la regione, la fine dei contratti scritta dall'ente, gli ID opere.
 - `pipeline/pag_settori.py`: scheda web ed email dei due settori nuovi. `tools/settori_indice.py`: indice degli enti, esiti e contratti in scadenza (ogni 7 giorni). `tools/settori_aperte.py schede | prova "Settore" "Regioni"`.
 - Iscritti Brevo: attributo SETTORE uguale al nome del settore; SPECIALITA facoltativo, separato da ";". Con LIVE=0 non parte nulla ai non "+test".
-- Documenti: `documenti.py` scarica anche le gare di questi settori. La lettura completa con il piano ("Cosa chiedono", requisiti, punteggi) per i due settori è ancora da adattare.
+- Documenti: `documenti.py` scarica anche le gare di questi settori. La lettura completa con il piano è adattata (tools/istruzioni_settori.py, pipeline/pag_letto.py) e provata su ASL Avezzano BE68638493 e Rai BE5442C1A3. Iscritto di un settore nuovo: `"settore"` in pipeline/abbonati.json, poi entra da solo in documenti, controlli e lettura notturna.
+- Pagine con "non sono un robot": non si aggirano; `verifica_manuale` nel rapporto e avviso con il link nella scheda.
 
