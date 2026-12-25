@@ -698,6 +698,17 @@ def _jaggaer_allegati(pg, ctx):
         b, cd, stato = b"", "", 0
         for prova in range(4):
             try:
+                # il file si scarica a pezzi con la stessa visita (stessi cookie): il browser tiene tutto in memoria e con gli zip
+                # molto grandi si chiudeva, perdendo anche gli allegati già presi (Invitalia 20646, 34 allegati, 25/12/2026)
+                if prova == 0:
+                    ck = "; ".join(f"{c['name']}={c['value']}" for c in ctx.cookies(u))
+                    stato, hd, corpo_file, _ = _get(u, headers={"referer": det, "cookie": ck})
+                    if stato == 200 and corpo_file and "text/html" not in hd.get("content-type", ""):
+                        b, cd = corpo_file, hd.get("content-disposition", "")
+                        break
+                    if stato in (429, 503):
+                        time.sleep(45)
+                    continue
                 r = ctx.request.get(u, timeout=120000, headers={"referer": det})
                 stato = r.status
                 if r.ok:
