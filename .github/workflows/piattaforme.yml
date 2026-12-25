@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - env: { MINUTI: '70' }
-        run: pip install -q certifi && (python -u tools/piattaforme.py ${{ github.event_name == 'push' && '16' || github.event.inputs.quanti }} > diag/piattaforme.txt 2>&1 || echo "NON RIUSCITO" >> diag/piattaforme.txt)
+        run: pip install -q certifi && (python -u tools/piattaforme.py ${{ github.event.inputs.quanti }} > diag/piattaforme.txt 2>&1 || echo "NON RIUSCITO" >> diag/piattaforme.txt)
       - run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           git add diag/piattaforme.txt; git add indici/piattaforme.json.gz 2>/dev/null || true
