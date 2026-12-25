@@ -1,127 +1,23 @@
-03/12/2026 == 03/12/2026: 1 gare da leggere · proxy no
-  [  1]  183s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
+24/12/2026 == 24/12/2026: 1 gare da leggere · proxy no
+        BE791FCC2A [cloud] http://bd01.leggiditalia.it/cgi-bin/FulShow?TIPO=5&amp;NOTXT=1&amp;KEY=01LX0000777897ART14 -> pagina web (6678 byte), provo col browser
+        BE791FCC2A [cloud] browser: 0 file
+        BE791FCC2A [cloud] http://bd01.leggiditalia.it/cgi-bin/FulShow?TIPO=5&amp;NOTXT=1&amp;KEY=01LX0000858860ART26 -> pagina web (6678 byte), provo col browser
+        BE791FCC2A [cloud] browser: 0 file
+        BE791FCC2A [cloud] http://bd01.leggiditalia.it/cgi-bin/FulShow?TIPO=5&amp;NOTXT=1&amp;KEY=01LX0000856745ART51 -> pagina web (6678 byte), provo col browser
+        BE791FCC2A [cloud] browser: 0 file
+        BE791FCC2A [cloud] http://bd01.leggiditalia.it/cgi-bin/FulShow?TIPO=5&amp;NOTXT=1&amp;KEY=01LX0000817352ART13 -> pagina web (6678 byte), provo col browser
+        BE791FCC2A [cloud] browser: 0 file
+        BE791FCC2A [cloud] http://bd01.leggiditalia.it/cgi-bin/FulShow?TIPO=5&amp;NOTXT=1&amp;KEY=01LX0000805571ART18 -> pagina web (6678 byte), provo col browser
+        BE791FCC2A [cloud] browser: 0 file
+        BE791FCC2A [cloud] http://bd01.leggiditalia.it/cgi-bin/FulShow?TIPO=5&amp;NOTXT=1&amp;KEY=01LX0000805571ART13 -> pagina web (6678 byte), provo col browser
+        BE791FCC2A [cloud] browser: 0 file
+  [  1]  226s progetto su cloud da scaricare dall'Italia 12 file  www.empulia.it
 
 == Server italiano: riprovo 1 pagine
-  server  ok                        8 file  start.toscana.it
+  server  ok                       12 file  www.empulia.it
 
 COPERTURA: 1/1 gare con documenti (100%)
 Esiti: {'ok': 1}
-  start.toscana.it                              {'ok': 1}
+  www.empulia.it                                {'ok': 1}
  Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
-
-09/12/2026 == 09/12/2026: 2 gare da leggere · proxy no
-        BE250EF398 [cloud] https://sogesid.tuttogare.it/gare/index.php -> pagina web (42130 byte), provo col browser
-        BE250EF398 [cloud] browser: 0 file
-  [  1]   42s progetto su cloud da scaricare dall'Italia  8 file  sogesid.tuttogare.it
-  [  2]  307s ok                       11 file  app.albofornitori.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                        8 file  sogesid.tuttogare.it
-
-COPERTURA: 2/2 gare con documenti (100%)
-Esiti: {'ok': 2}
-  TuttoGare                                     {'ok': 1}
-  app.albofornitori.it                          {'ok': 1}
- 
-11/12/2026 == 11/12/2026: 3 gare da leggere · proxy no
-  [  1]   57s nessun file trovato       0 file  www.comune.lanusei.og.it
-  [  2]  177s bloccata (HTTP 522)       0 file  portaleappalti.gesap.it
-  [  3]  182s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
-
-== Server italiano: riprovo 3 pagine
-  server  ok                        9 file  start.toscana.it
-
-COPERTURA: 1/3 gare con documenti (33%)
-Esiti: {'bloccata': 1, 'nessun file trovato': 1, 'ok': 1}
-  Maggioli PortaleAppalti                       {'bloccata': 1}
-  www.comune.lanusei.og.it                      {'nessun file trovato': 1}
-  start.toscana.it                              {'ok': 1}
-   VPS www.comune.lanusei.og.it: nessun file trovato (browser)
-
-14/12/2026 == 14/12/2026: 1 gare da leggere · proxy no
-  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  eappalti-bandigara.regione.fvg.it
-
-== Server italiano: riprovo 1 pagine
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'sito non raggiungibile ora': 1}
-  eappalti-bandigara.regione.fvg.it             {'sito non raggiungibile ora': 1}
-   VPS eappalti-bandigara.regione.fvg.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-16/12/2026 == 16/12/2026: 2 gare da leggere · proxy no
-  [  1]    3s bloccata (RemoteDisconnected)  0 file  portalegare.cittametropolitanaroma.it
-  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  cmvallecamonica-appalti.maggiolicloud.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        3 file  cmvallecamonica-appalti.maggiolicloud.it
-
-COPERTURA: 1/2 gare con documenti (50%)
-Esiti: {'ok': 1, 'bloccata': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  portalegare.cittametropolitanaroma.it         {'bloccata': 1}
-   VPS portalegare.cittametropolitanaroma.it: bloccata (RemoteDisconnected) (diretto)
-
-18/12/2026 == 18/12/2026: 2 gare da leggere · proxy no
-  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  appalti-cmmontilattari.maggiolicloud.it
-  [  2]  248s sito non raggiungibile ora (riprovo)  0 file  cloudanac.cittametropolitana.na.it:9191
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        9 file  cloudanac.cittametropolitana.na.it:9191
-  server  ok                       13 file  appalti-cmmontilattari.maggiolicloud.it
-
-COPERTURA: 2/2 gare con documenti (100%)
-Esiti: {'ok': 2}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  cloudanac.cittametropolitana.na.it:9191       {'ok': 1}
- 
-22/12/2026 == 22/12/2026: 3 gare da leggere · proxy no
-  [  1]   79s nessun file trovato       0 file  www.comune.bustoarsizio.va.it
-  [  2]  104s nessun file trovato       0 file  www.empulia.it
-  [  3]  132s bloccata (HTTP 401)       0 file  acquisti.gruppocap.it
-
-== Server italiano: riprovo 3 pagine
-
-COPERTURA: 0/3 gare con documenti (0%)
-Esiti: {'nessun file trovato': 2, 'bloccata': 1}
-  www.empulia.it                                {'nessun file trovato': 1}
-  acquisti.gruppocap.it                         {'bloccata': 1}
-  www.comune.bustoarsizio.va.it                 {'nessun file trovato': 1}
-   VPS www.empulia.it: nessun file trovato (browser)
-  VPS acquisti.gruppocap.it: bloccata (HTTP 401) (diretto)
-  VPS www.comune.bustoarsizio.va.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-23/12/2026 == 23/12/2026: 1 gare da leggere · proxy no
-        BE65409AE3 [cloud] https://www.cdp.it/sitointernet/it/etica.page -> pagina web (110050 byte), provo col browser
-        BE65409AE3 [cloud] browser: 0 file
-  [  1]  132s progetto su cloud da scaricare dall'Italia 16 file  portaleacquisti.cdp.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                       16 file  portaleacquisti.cdp.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  portaleacquisti.cdp.it                        {'ok': 1}
- 
-24/12/2026 == 24/12/2026: 4 gare da leggere · proxy no
-        BE7870A3E4 [cloud] link cloud nella pagina della gara: ['https://sznit-my.sharepoint.com/:f:/g/personal/mariacristina_majello_szn_it/IgDduspb7oPaRqAqKFU-ojPqAZNXosEjhaAAuRL2k2UbXME?e=lpQd7j']
-  [  1]   24s ok                       15 file  szn.ubuy.cineca.it
-        BE776E3F91 [cloud] https://www.halleyweb.com/aradeo/zf/index.php/trasparenza/index/index -> URLError, provo col browser
-        BE776E3F91 [cloud] browser: 0 file
-  [  2]   26s progetto su cloud da scaricare dall'Italia  4 file  www.cucserresalentine.it
-  [  3]   79s nessun file trovato       0 file  www.comune.osiosotto.bg.it
-  [  4]   81s nessun file trovato       0 file  comune.varazze.sv.it
-
-== Server italiano: riprovo 3 pagine
-  server  ok                        4 file  www.cucserresalentine.it
-
-COPERTURA: 2/4 gare con documenti (50%)
-Esiti: {'ok': 2, 'nessun file trovato': 2}
-  www.cucserresalentine.it                      {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  www.comune.osiosotto.bg.it                    {'nessun file trovato': 1}
-  comune.varazze.sv.it                          {'nessun file trovato': 1}
-   VPS www.comune.osiosotto.bg.it: nessun file trovato (browser)
-  VPS comune.varazze.sv.it: nessun file trovato (browser)
 
