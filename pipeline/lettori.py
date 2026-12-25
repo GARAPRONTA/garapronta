@@ -316,6 +316,7 @@ def empulia(cig, titolo, get):
             st, h, body, _ = get(base, method="POST", data=urlencode({**nascosti, "__EVENTTARGET": bersagli[k - 1], "__EVENTARGUMENT": ""}).encode(),
                                  headers={"content-type": "application/x-www-form-urlencoded"})
             pagine.append(body.decode("utf-8", "ignore") if st == 200 else "")
+            PASSI.append(f"pagina {k + 1}: risposta {st}, {len(righe(pagine[-1]))} bandi")
         for t, u in righe(pagine[-1]):
             if cig in t:
                 cand.insert(0, u)

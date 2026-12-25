@@ -1087,7 +1087,7 @@ def browser_sintel(cig, titolo=""):
         try:
             pg.goto("https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml", wait_until="domcontentloaded", timeout=60000)
             pg.wait_for_timeout(5000)
-            pg.locator("input[id$=cigCodeArca]").first.fill(cig, timeout=5000)
+            pg.locator("input[id$=cigCodeArca]").first.fill(cig, timeout=20000)
             pg.get_by_role("button", name="Applica").first.click(timeout=5000)
             pg.wait_for_timeout(8000)
             det = pg.locator("a[href*=auctionDetail]")
@@ -1096,7 +1096,7 @@ def browser_sintel(cig, titolo=""):
                 _tr(f"[sintel] CIG {cig} non trovato, cerco per nome: {nome[:80]}")
                 pg.goto("https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml", wait_until="domcontentloaded", timeout=60000)
                 pg.wait_for_timeout(4000)
-                pg.get_by_label("Nome procedura").first.fill(nome, timeout=5000)
+                pg.get_by_label("Nome procedura").first.fill(nome, timeout=20000)
                 pg.get_by_role("button", name="Applica").first.click(timeout=5000)
                 pg.wait_for_timeout(9000)
                 hr = [x for x in dict.fromkeys(pg.locator("a[href*=auctionDetail]").evaluate_all("a => a.map(x => x.getAttribute('href'))"))][:6]
