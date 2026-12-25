@@ -1901,13 +1901,21 @@ def _controllo_certosino():
 def non_pubblicati(it):
     """Documenti citati dalla gara ma non pubblicati dall'ente (tutto il resto letto per intero): la scheda lo dice."""
     cc = _controllo_certosino().get(it.get("cig") or "") or {}
-    return cc.get("non_pubblicati") or [] if cc.get("certa") else []
+    esito_documenti(it)
+    a_mano = [f"verifica manuale: {u}" for u in ((_RAPPORTI.get(it.get("cig") or "") or {}).get("verifica_manuale") or [])[:2]]
+    return ((cc.get("non_pubblicati") or []) if cc.get("certa") else []) + a_mano
 
 
 def riga_non_pubblicati(it):
     m = non_pubblicati(it)
     if not m:
         return ""
+    a_mano = [x.split(": ", 1)[1] for x in m if x.startswith("verifica manuale: ")]
+    if a_mano:                       # pagina dell'ente con "non sono un robot": la apre l'impresa, noi non aggiriamo il blocco
+        t = ("Altri documenti (di solito il progetto) sono su una pagina dell'ente che chiede di confermare di non essere un robot: aprila tu da "
+             + " e ".join(a_mano) + ". Il riassunto è fatto sui documenti pubblicati sul portale di gara, letti tutti.")
+        m = [x for x in m if not x.startswith("verifica manuale: ")]
+        return t + (" Non pubblicati dall'ente: " + "; ".join(m) + "." if m else "")
     chiusi = [x for x in m if "protetta" in x]
     if chiusi:                       # il documento c'è, ma lo apre l'impresa con la password scritta dall'ente
         m = [x for x in m if x not in chiusi]

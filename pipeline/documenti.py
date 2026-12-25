@@ -1509,12 +1509,19 @@ def cloud_diretto(u):
 
 def unisci_link(t):
     """Link cloud spezzati a fine riga nei PDF ("...com/drive/folders/\\n1VV-zZ...", "...all-RV04-Progetto-\\nesecutivo.zip?rlkey=...")."""
-    for _ in range(4):
+    for _ in range(8):
         n = re.sub(r"(https?://(?:www\.)?(?:dropbox\.com|drive\.google\.com|[\w-]+\.sharepoint\.com)/[^\s\"'<>]*[-/=&?_%])[ \t]*\n\s*([\w%][^\s\"'<>]{3,})", r"\1\2", t)
+        # pagine dell'ente con l'indirizzo lungo spezzato dopo un trattino (ASL Avezzano, 25/12/2026: "...nuovo-ospedale-di-\navezzano-aq-...")
+        n = re.sub(r"(https?://[^\s\"'<>]{30,}-)[ \t]*\n[ \t]*([a-z0-9][^\s\"'<>]{3,})", r"\1\2", n)
         if n == t:
             break
         t = n
     return t
+
+
+# Pagine che chiedono di dimostrare di essere una persona: il programma non le aggira. Lo si dice nella scheda, con il link da aprire a mano.
+ROBOT = re.compile(r"i am not a robot|non sono un robot|authentic user check|g-recaptcha|hcaptcha|cf-challenge|verify you are human", re.I)
+VERIFICA_MANUALE = []
 
 
 def link_esterni(files, anche_pagine=True):
@@ -1828,8 +1835,18 @@ def una(url, cart, cig="", titolo=""):
                 presi += 1; presi_url.add(u)
                 print(f"[cloud] {u[:90]} -> pagina con {len(fp)} file", file=sys.stderr)
                 continue
+            if len(buf) < 60_000 and ROBOT.search(buf.decode("utf-8", "ignore")):
+                VERIFICA_MANUALE.append(u)
+                print(f"[cloud] {u[:90]} -> chiede una verifica manuale: non la aggiro", file=sys.stderr)
+                continue
             print(f"[cloud] {u[:90]} -> pagina web ({len(buf)} byte), provo col browser", file=sys.stderr)
         except Exception as e:
+            try:
+                if ROBOT.search(e.read(60_000).decode("utf-8", "ignore")):         # la pagina di verifica arriva con un codice di errore
+                    VERIFICA_MANUALE.append(u)
+                    continue
+            except Exception:
+                pass
             print(f"[cloud] {u[:90]} -> {type(e).__name__}, provo col browser", file=sys.stderr)
         try:            # pagine di condivisione che scaricano solo da un pulsante (webmail dell'ente, Carbonio, OneDrive)
             _, fb = browser_scarica(u)
@@ -1860,7 +1877,7 @@ def una(url, cart, cig="", titolo=""):
         nf = len(files)
         if not any(x["caratteri"] > 500 for x in docs):
             esito = "file senza testo (scansioni?)"
-        elif esterni and not presi and not os.environ.get("SERVER_IT"):
+        elif [u for u in esterni if u not in VERIFICA_MANUALE] and not presi and not os.environ.get("SERVER_IT"):
             esito = "progetto su cloud da scaricare dall'Italia"   # lo riprova il server italiano (se anche lì non scende, i documenti di gara restano buoni)
     # CONTROLLO CERTOSINO: i documenti elencati sulla pagina della gara devono essere stati scaricati tutti.
     # Se ne manca anche uno, la gara non è "completa": la mail non deve dare per certo quello che c'è nei documenti.
@@ -1878,7 +1895,7 @@ def una(url, cart, cig="", titolo=""):
         NON_SCESI.extend(f"progetto indicato con un link nei documenti di gara ({u[:110]}): non scaricato" for u in persi[:5])
         mancanti += len(persi)
     print(json.dumps({"scadenza_portale": scad_p, "stato_portale": STATO_PORTALE[0], "esito": esito, "metodo": metodo, "file": nf, "elencati": elencati,
-                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_scesi": NON_SCESI, "non_letti": NON_LETTI[:300], "traccia": TRACCIA[:40]}))
+                      "scaricati": scaricati_pagina, "mancanti": mancanti, "non_scesi": NON_SCESI, "verifica_manuale": VERIFICA_MANUALE, "non_letti": NON_LETTI[:300], "traccia": TRACCIA[:40]}))
 
 
 ACTOR = "nIBsoLkrJU9zeelw0"   # garapronta-fetcher su Apify
