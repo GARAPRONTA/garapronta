@@ -101,10 +101,10 @@ def blocco(u, giorno, n=8):
         d, q = g.giorni_a(a["scadenza"] or "")
         quando = f"offerte entro il <b>{d:%d/%m/%Y}</b>{(' ore ' + a['ora']) if a['ora'] else ''}" if d else "scadenza nell'avviso"
         val = a["valore"] if len(its) == len(a["items"]) else sum(i["valore"] or 0 for i in its) or None
-        sotto = f'{P.importo(val)}{f" in {len(its)} lotti" if len(its) > 1 else ""} · {quando} · <a href="{P.e(a["link"])}" style="color:{g.BLU};font-weight:600;text-decoration:none">avviso ufficiale ›</a>'
+        sotto = f'{P.importo(val)}{f" in {len(its)} lotti" if len(its) > 1 else ""}{" (solo la tua zona)" if len(its) < len(a["items"]) else ""} · {quando} · <a href="{P.e(a["link"])}" style="color:{g.BLU};font-weight:600;text-decoration:none">avviso ufficiale ›</a>'
         if a["doc"]:
             sotto += f' · <a href="{P.e(a["doc"])}" style="color:{g.BLU};text-decoration:none">sito della gara ›</a>'
-        r += P._riga(P.e(a["ente"]), g._breve(a["titolo"], 170), sotto)
+        r += P._riga(P.e(g._breve(a["ente"], 80)), g._breve(a["titolo"], 170), sotto)
     nota = "La categoria SOA non è scritta nell'avviso europeo: la trovi nel disciplinare. " if (u.get("settore") or "") not in __import__("settori").ATTIVI else ""
     return g.titolo_sezione("In anticipo", "Appena uscite in Gazzetta europea", "Sul portale ANAC non ci sono ancora. " + nota + "La nostra scheda completa arriva quando ANAC le pubblica.") + P._TAB.format(r, "")
 

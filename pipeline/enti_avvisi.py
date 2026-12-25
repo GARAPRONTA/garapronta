@@ -106,6 +106,8 @@ def aperti():
                     continue
             elif not pub or (oggi - dt.date.fromisoformat(pub)).days > (45 if k == "elenco" else 15):
                 continue
+            if re.search(r"(?:gestione|affidamento) in concessione|concessione (?:in uso|d.uso|di valorizz)|finanza di progetto", det["testo"][:1500], re.I):     # non è un lavoro o un incarico: è una gestione
+                continue
             s = settori_di(a)
             chi = (a["cf"], re.sub(r"\W+", "", a["t"].lower())[:90])
             if s and chi not in visti:
@@ -199,18 +201,18 @@ def albi():
             for x in v.get("albi") or []:
                 x = dict(x, t=_accenti(x["t"]))
                 t = re.split(r"fatta eccezione|ad (?:esclusione|eccezione)|con esclusione|esclus[ie]", x["t"], flags=re.I)[0]
-                if x["stato"] != "Pubblicato" or len(t) < 6 or re.search(r"commission|componenti (?:di|del)|collegio consultivo|avvocat|legal[ei]|^aggiornament|agronom|forestal|agrotecnic|notai|commercialist|assicura|sociale\b|sociali\b|sanitar|medic|assistent|rating", t[:260], re.I):
+                if x["stato"] != "Pubblicato" or len(t) < 6 or re.search(r"commission|commissar|parchimetr|esperti in|comunicazione istituz|pubblicit|componenti (?:di|del)|collegio consultivo|avvocat|legal[ei]|^aggiornament|agronom|forestal|agrotecnic|notai|commercialist|assicura|sociale\b|sociali\b|sanitar|medic|assistent|rating", t[:260], re.I):
                     continue
                 s = {}
-                tec = re.search(r"ingegner|architett|servizi tecnici|\bSIA\b|progettazion|geolog|geometr|collaudator|direzione (?:dei )?lavori|professionist\w* tecnic|tecnici", t, re.I)
-                gen = re.search(r"operator\w* economic|impres[ae]|fornitor|ditte|appaltator|lavori(?:,| e|/) ?(?:servizi|forniture)|lavori (?:di importo|pubblici)", t, re.I)
+                tec = re.search(r"ingegner|architett|servizi tecnici|\bSIA\b|progettazion|geolog|geometr|collaud|direzione (?:dei )?lavori|studi (?:di impatto|ambiental)|verific\w+ (?:del progett|progett|preliminare)|professionist\w* tecnic|tecnici", t, re.I)
+                gen = re.search(r"operator\w* economic|impres[ae]|fornitor|ditte|appaltator|professionist|lavori(?:,| e|/) ?(?:servizi|forniture)|lavori (?:di importo|pubblici)", t, re.I)
                 verde = re.search(r"zone verdi|aree verdi|del verde|potatur", t, re.I)
                 if tec or (x["tip"] == "P" and gen):
                     s[S.TECNICI] = []
                 if x["tip"] == "F" and not verde:
-                    solo = re.search(r"fornitur|serviz", t, re.I) and not re.search(r"\blavori\b", t, re.I) and not re.search(r"albo (?:dei |degli |unico )?(?:fornitori|operatori)", t, re.I)
+                    solo = re.search(r"fornitur|serviz", t, re.I) and not re.search(r"\blavori\b", t, re.I) and (not re.search(r"albo (?:dei |degli |unico )?(?:fornitori|operatori)", t, re.I) or re.search(r"servizi e forniture|forniture e servizi|per (?:le )?forniture|sezione (?:servizi|forniture)", t, re.I))
                     imp = S._spec(S._T_IMP, t) or re.search(r"\bimpiant|OG ?1[01]|OS ?(?:28|30|3)\b", t, re.I)
-                    if re.search(r"\blavori\b|\bopere\b|manto stradale", t, re.I) or (gen and not tec and not solo):
+                    if re.search(r"\blavori\b|\bopere\b|manto stradale|\bO[GS] ?\d", t, re.I) or (gen and not tec and not solo):
                         s["Lavori edili"] = []
                     if imp or (gen and not solo and not tec):
                         s[S.IMPIANTI] = []
@@ -266,7 +268,14 @@ def blocco_albi(u, n=6):
     M = L if lun else nuovi
     if not M:
         return ""
-    r = "".join(P._riga(f'{P.e(g.ente_bello(a["ente"]))} · {P.e(a["reg"])}', g._breve(pulito(a["t"]), 170), f'{"avviso del " + dt.date.fromisoformat(a["pub"]).strftime("%d/%m/%Y") + " · " if a["pub"] else ""}<a href="{P.e(a["u"])}" style="color:{g.BLU};font-weight:600;text-decoration:none">vai all\'elenco ›</a>', a["u"]) for a in M[:n])
+    per, uno = {}, []      # un ente con molte sezioni occupa una riga sola
+    for a in M:
+        per.setdefault((a["ente"].lower(), a["reg"]), []).append(a)
+    for G in per.values():
+        k = len(G) - 1
+        uno.append(dict(G[0], altre=f" · e altre {k} sezioni" if k > 1 else " · e un'altra sezione" if k else ""))
+    M = uno
+    r = "".join(P._riga(f'{P.e(g.ente_bello(a["ente"]))} · {P.e(a["reg"])}{a["altre"]}', g._breve(pulito(a["t"]), 170), f'{"avviso del " + dt.date.fromisoformat(a["pub"]).strftime("%d/%m/%Y") + " · " if a["pub"] else ""}<a href="{P.e(a["u"])}" style="color:{g.BLU};font-weight:600;text-decoration:none">vai all\'elenco ›</a>', a["u"]) for a in M[:n])
     altre = " ".join(f'<a href="{g.SITE}g/elenchi/{_slug(x)}.html#{_slug(mio)}" style="color:{g.BLU};font-size:14px;font-weight:600;text-decoration:none">Tutti in {P.e(x)} →</a>&nbsp;&nbsp;' for x in dict.fromkeys(a["reg"] for a in L)) if regs else ""
     return g.titolo_sezione("Elenchi aperti", "Dove iscriverti per farti chiamare", f'{len(L)} elenchi {"di imprese" if mio != "Servizi tecnici" else "di professionisti"} aperti nella tua zona: gli enti invitano chi è iscritto.' if lun else "Usciti negli ultimi 7 giorni nella tua zona.") + P._TAB.format(r, f'<div style="padding-top:10px">{altre}</div>')
 
