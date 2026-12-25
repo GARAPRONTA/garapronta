@@ -1,170 +1,17 @@
-03/12/2026 == 03/12/2026: 2 gare da leggere · proxy no
-        BE15DFE84D [cloud] https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/index.php -> pagina web (61779 byte), provo col browser
-        BE15DFE84D [cloud] browser: 0 file
-        BE15DFE84D [cloud] https://www.lavoripubblici.sicilia.it/appalti-telematici -> pagina web (96583 byte), provo col browser
-        BE15DFE84D [cloud] browser: 0 file
-  [  1]  101s progetto su cloud da scaricare dall'Italia 26 file  appalti.regionesiciliana.lavoripubblici.sicilia.it
-        BE18600C43 [cloud] https://app.albofornitori.it/alboeproc/albo_agrorinasce -> pagina web (1625 byte), provo col browser
-        BE18600C43 [cloud] browser: 0 file
-  [  2]  204s progetto su cloud da scaricare dall'Italia  6 file  app.albofornitori.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                       26 file  appalti.regionesiciliana.lavoripubblici.sicilia.it
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 2/2 gare con documenti (100%)
-Esiti: {'ok': 2}
-  app.albofornitori.it                          {'ok': 1}
-  appalti.regionesiciliana.lavoripubblici.sicilia.it {'ok': 1}
- Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
-  VPS app.albofornitori.it: troppo lenta (-)
-  VPS www.comune.villadibriano.ce.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-04/12/2026 == 04/12/2026: 1 gare da leggere · proxy no
-  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  provinciacomo-appalti.maggiolicloud.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                        5 file  provinciacomo-appalti.maggiolicloud.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
- 
-11/12/2026 == 11/12/2026: 3 gare da leggere · proxy no
-  [  1]  182s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
-  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  ausschreibungen-suedtirol.it
-  [  3]  242s sito non raggiungibile ora (riprovo)  0 file  infogare.comune.brescia.it
-
-== Server italiano: riprovo 3 pagine
-  server  ok                        5 file  infogare.comune.brescia.it
-  server  ok                        3 file  start.toscana.it
-
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'ok': 2, 'sito non raggiungibile ora': 1}
-  start.toscana.it                              {'ok': 1}
-  ausschreibungen-suedtirol.it                  {'sito non raggiungibile ora': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-   VPS ausschreibungen-suedtirol.it: nessun file trovato (browser)
-
-14/12/2026 == 14/12/2026: 2 gare da leggere · proxy no
-  [  1]   33s nessun file trovato       0 file  app.albofornitori.it
-  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  www.ausschreibungen-suedtirol.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        7 file  www.ausschreibungen-suedtirol.it
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 1/2 gare con documenti (50%)
-Esiti: {'nessun file trovato': 1, 'ok': 1}
-  app.albofornitori.it                          {'nessun file trovato': 1}
-  www.ausschreibungen-suedtirol.it              {'ok': 1}
-   VPS app.albofornitori.it: nessun file trovato (browser-net4market)
-  VPS www.eavsrl.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-16/12/2026 == 16/12/2026: 1 gare da leggere · proxy no
-        BE27E7B9B9 [cloud] https://app.albofornitori.it/alboeproc/albo_comunecercola -> pagina web (1627 byte), provo col browser
-        BE27E7B9B9 [cloud] browser: 0 file
-        BE27E7B9B9 [cloud] http://trasparenzacercola.openacta.it/index.php?action=index&p=287 -> pagina web (18070 byte), provo col browser
-        BE27E7B9B9 [cloud] browser: 0 file
-  [  1]   77s progetto su cloud da scaricare dall'Italia 10 file  trasparenzacercola.openacta.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                       10 file  trasparenzacercola.openacta.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  Traspare                                      {'ok': 1}
- 
-17/12/2026 == 17/12/2026: 2 gare da leggere · proxy no
-  [  1]   64s nessun file trovato       0 file  www.comune.varazze.sv.it
-  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  eappalti-bandigara.regione.fvg.it
-
-== Server italiano: riprovo 2 pagine
-
-COPERTURA: 0/2 gare con documenti (0%)
-Esiti: {'sito non raggiungibile ora': 1, 'nessun file trovato': 1}
-  eappalti-bandigara.regione.fvg.it             {'sito non raggiungibile ora': 1}
-  www.comune.varazze.sv.it                      {'nessun file trovato': 1}
-   VPS www.comune.varazze.sv.it: nessun file trovato (browser)
-  VPS eappalti-bandigara.regione.fvg.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-18/12/2026 == 18/12/2026: 2 gare da leggere · proxy no
-  [  1]   80s nessun file trovato       0 file  www.halleyweb.com
-  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  provinciacomo-appalti.maggiolicloud.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        4 file  provinciacomo-appalti.maggiolicloud.it
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 1/2 gare con documenti (50%)
-Esiti: {'nessun file trovato': 1, 'ok': 1}
-  www.halleyweb.com                             {'nessun file trovato': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-   VPS www.halleyweb.com: nessun file trovato (browser)
-  VPS www.parcolura.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
 22/12/2026 == 22/12/2026: 1 gare da leggere · proxy no
-        BE67E75CD7 [cloud] https://www.unionemontanavalsesia.it/it-it/amministrazione/atti-pubblicazioni/bandi-di-gar -> pagina web (52765 byte), provo col browser
-        BE67E75CD7 [cloud] browser: 0 file
-        BE67E75CD7 [cloud] https://mega.nz/folder/F0o1jDaS#QXVrhJQfB9YyGMHmzfh4Zg -> pagina web (2226 byte), provo col browser
-        BE67E75CD7 [cloud] browser: 0 file
-  [  1]  139s progetto su cloud da scaricare dall'Italia  8 file  www.unionemontanavalsesia.it
+  [  1]   50s nessun file trovato       0 file  www.ariaspa.it
 
 == Server italiano: riprovo 1 pagine
-  server  ok                        8 file  www.unionemontanavalsesia.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  www.unionemontanavalsesia.it                  {'ok': 1}
- 
-23/12/2026 == 23/12/2026: 3 gare da leggere · proxy no
-  [  1]   29s nessun file trovato       0 file  www.ariaspa.it
-  [  2]  181s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
-        BE6FB30B23 [cloud] https://www.consorzioit.net/centrale-unica-committenza/dettaglio-servizio -> pagina con 6 file
-        BE6FB30B23 [cloud] https://www.consorzioit.net/sites/default/files/informativa_cuc_consorzio.it_.pdf -> HTTPError, provo col browser
-        BE6FB30B23 [cloud] browser: 1 file
-        BE6FB30B23 [cloud] https://forms.gle/4AuxmEmtAXznKszHA -> pagina web (202461 byte), provo col browser
-        BE6FB30B23 [cloud] browser: 1 file
-        BE6FB30B23 [cloud] https://drive.google.com/embeddedfolderview?id=1oqDrqTDpK1KNGWyTKJuNjwB2fT9x0uqb -> pagina web (6286 byte), provo col browser
-        BE6FB30B23 [cloud] browser: 0 file
-  [  3]  397s ok                       12 file  www.consorzioit.net
-
-== Server italiano: riprovo 2 pagine
-  server  ok                       14 file  start.toscana.it
 
 == Sito dell'ente: 1 gare da cercare sul sito istituzionale
   sito dell'ente: 0 recuperate
 
-COPERTURA: 2/3 gare con documenti (67%)
-Esiti: {'nessun file trovato': 1, 'ok': 2}
+COPERTURA: 0/1 gare con documenti (0%)
+Esiti: {'nessun file trovato': 1}
   www.ariaspa.it                                {'nessun file trovato': 1}
-  start.toscana.it                              {'ok': 1}
-  www.consorzioit.net                           {'ok': 1}
-   VPS www.ariaspa.it: nessun file trovato (browser-sintel)
-  VPS www.asst-pavia.it: nessun file trovato (browser)
+ Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
+  VPS www.ariaspa.it: nessun file trovato (browser-sintel)
   VPS nessun risultato; ultime righe: 
-
-24/12/2026 == 24/12/2026: 2 gare da leggere · proxy no
-  [  1]  101s nessun file trovato       0 file  sardegnacat.regione.sardegna.it
-  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  www.bandi-altoadige.it
-
-== Server italiano: riprovo 2 pagine
-
-COPERTURA: 0/2 gare con documenti (0%)
-Esiti: {'nessun file trovato': 1, 'sito non raggiungibile ora': 1}
-  sardegnacat.regione.sardegna.it               {'nessun file trovato': 1}
-  www.bandi-altoadige.it                        {'sito non raggiungibile ora': 1}
-   VPS www.bandi-altoadige.it: nessun file trovato (browser)
-  VPS sardegnacat.regione.sardegna.it: nessun file trovato (browser)
+  VPS www.comune.prevalle.bs.it: link senza file (diretto)
   VPS nessun risultato; ultime righe: 
 
