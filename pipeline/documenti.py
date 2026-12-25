@@ -2234,8 +2234,18 @@ def main():
         unici.setdefault(url, cig)
     from concurrent.futures import ThreadPoolExecutor
     fatte = [0]
+    import threading
+    uno_alla_volta = threading.Lock()
 
-    def lancia(item):
+    def lancia(item):      # Traspare: una gara alla volta e con una pausa, per non pesare sul loro sito
+        if "traspare.com" not in item[0]:
+            return lancia_una(item)
+        with uno_alla_volta:
+            ris = lancia_una(item)
+            time.sleep(10)
+            return ris
+
+    def lancia_una(item):
         url, cig = item
         t = time.time()
         try:
