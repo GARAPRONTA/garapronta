@@ -28,7 +28,7 @@ jobs:
           BREVO_LIST_ID: '5'
           DATA: ${{ github.event.inputs.data }}
           LIVE: '0'
-          MODE: ${{ github.event_name == 'schedule' && 'dati' || 'tutto' }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && 'tutto' || 'dati' }}   # l'email parte solo da invio.yml, mai per una modifica al programma
         run: python pipeline/garapronta.py
       - name: Anteprime email
         uses: actions/upload-artifact@v4
