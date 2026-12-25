@@ -1,145 +1,5 @@
-03/12/2026 == 03/12/2026: 2 gare da leggere · proxy no
-  [  1]  100s bloccata (HTTP 403)       0 file  servizi.comune.seregno.mb.it
-  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  gare-provincia-trapani.maggiolicloud.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                       14 file  gare-provincia-trapani.maggiolicloud.it
-
-COPERTURA: 1/2 gare con documenti (50%)
-Esiti: {'bloccata': 1, 'ok': 1}
-  servizi.comune.seregno.mb.it                  {'bloccata': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
- Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
-  VPS servizi.comune.seregno.mb.it: nessun file trovato (browser)
-
-04/12/2026 == 04/12/2026: 2 gare da leggere · proxy no
-  [  1]  176s bloccata (HTTP 522)       0 file  portaleappalti.gesap.it
-  [  2]  241s sito non raggiungibile ora (riprovo)  0 file  gare.aeroporto.catania.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                        7 file  gare.aeroporto.catania.it
-
-COPERTURA: 1/2 gare con documenti (50%)
-Esiti: {'bloccata': 1, 'ok': 1}
-  Maggioli PortaleAppalti                       {'bloccata': 1, 'ok': 1}
- 
-11/12/2026 == 11/12/2026: 1 gare da leggere · proxy no
-        BE34D724AF [cloud] https://www.regione.sardegna.it/atti-bandi-archivi/atti-amministrativi/bandi/1796825131917 -> pagina web (200463 byte), provo col browser
-        BE34D724AF [cloud] browser: 2 file
-  [  1]  277s ok                        7 file  www.regione.sardegna.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  www.regione.sardegna.it                       {'ok': 1}
- 
-14/12/2026 == 14/12/2026: 1 gare da leggere · proxy no
-  [  1]  242s sito non raggiungibile ora (riprovo)  0 file  appalti.cittametropolitana.me.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                        7 file  appalti.cittametropolitana.me.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
- 
-15/12/2026 == 15/12/2026: 3 gare da leggere · proxy no
-        BE2FD633AD [cloud] https://app.albofornitori.it/alboeproc/albo_cittasiracusa -> pagina web (1627 byte), provo col browser
-        BE2FD633AD [cloud] browser: 0 file
-  [  1]   83s progetto su cloud da scaricare dall'Italia 13 file  app.albofornitori.it
-  [  2]  242s sito non raggiungibile ora (riprovo)  0 file  bellizzi-appalti.maggiolicloud.it
-        BE3E22D12C [cloud] http://www.cittametropolitana.torino.it/servizi/appalti/gare.shtml#bando542 -> pagina web (767580 byte), provo col browser
-        BE3E22D12C [cloud] browser: 61 file
-        BE3E22D12C [cloud] https://www.istat.it/it/archivio/286358 -> pagina con 1 file
-        BE3E22D12C [cloud] https://cmto.nextshare.csi.it/s/mdK2mfqa9eX2ekT/download -> HTTPError, provo col browser
-        BE3E22D12C [cloud] browser: 0 file
-  [  3]  804s ok                       180 file  www.cittametropolitana.torino.it
-
-== Server italiano: riprovo 2 pagine
-  server  ok                       12 file  bellizzi-appalti.maggiolicloud.it
-
-== Sito dell'ente: 1 gare da cercare sul sito istituzionale
-  sito dell'ente: 0 recuperate
-
-COPERTURA: 3/3 gare con documenti (100%)
-Esiti: {'ok': 3}
-  www.cittametropolitana.torino.it              {'ok': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-  app.albofornitori.it                          {'ok': 1}
-   VPS app.albofornitori.it: nessun file trovato (browser-net4market)
-  VPS www.comune.siracusa.it: bloccata (HTTP 403) (diretto)
-  VPS nessun risultato; ultime righe: 
-
-16/12/2026 == 16/12/2026: 1 gare da leggere · proxy no
-  [  1] 1411s errore TargetClosedError  0 file  ingate.invitalia.it
-
-== Server italiano: riprovo 1 pagine
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'errore TargetClosedError': 1}
-  ingate.invitalia.it                           {'errore TargetClosedError': 1}
-   VPS ingate.invitalia.it: errore TargetClosedError (diretto)
-  VPS nessun risultato; ultime righe: 
-
-17/12/2026 == 17/12/2026: 1 gare da leggere · proxy no
-  [  1]  346s ok                       10 file  app.albofornitori.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  app.albofornitori.it                          {'ok': 1}
- 
-18/12/2026 == 18/12/2026: 1 gare da leggere · proxy no
-  [  1]  101s bloccata (HTTP 403)       0 file  servizionline.provincia.vr.it
-
-== Server italiano: riprovo 1 pagine
-  server  ok                       13 file  servizionline.provincia.vr.it
-
-COPERTURA: 1/1 gare con documenti (100%)
-Esiti: {'ok': 1}
-  servizionline.provincia.vr.it                 {'ok': 1}
- 
-21/12/2026 == 21/12/2026: 1 gare da leggere · proxy no
-  [  1]  100s bloccata (HTTP 403)       0 file  servizi.comune.seregno.mb.it
-
-== Server italiano: riprovo 1 pagine
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'bloccata': 1}
-  servizi.comune.seregno.mb.it                  {'bloccata': 1}
-   VPS servizi.comune.seregno.mb.it: nessun file trovato (browser)
-  VPS nessun risultato; ultime righe: 
-
-22/12/2026 == 22/12/2026: 1 gare da leggere · proxy no
-  [  1]  373s errore TargetClosedError  0 file  ingate.invitalia.it
-
-== Server italiano: riprovo 1 pagine
-
-COPERTURA: 0/1 gare con documenti (0%)
-Esiti: {'errore TargetClosedError': 1}
-  ingate.invitalia.it                           {'errore TargetClosedError': 1}
-   VPS ingate.invitalia.it: errore TargetClosedError (diretto)
-  VPS nessun risultato; ultime righe: 
-
-23/12/2026 == 23/12/2026: 4 gare da leggere · proxy no
-  [  1]   83s nessun file trovato       0 file  place-vda.aflink.it
-  [  2]  145s nessun file trovato       0 file  supplier.snam.it
-  [  3]  182s bloccata (START non raggiungibile: URLError)  0 file  start.toscana.it
-  [  4]  242s sito non raggiungibile ora (riprovo)  0 file  provinciacomo-appalti.maggiolicloud.it
-
-== Server italiano: riprovo 4 pagine
-  server  ok                        5 file  provinciacomo-appalti.maggiolicloud.it
-  server  ok                       14 file  start.toscana.it
-
-COPERTURA: 2/4 gare con documenti (50%)
-Esiti: {'ok': 2, 'nessun file trovato': 2}
-  start.toscana.it                              {'ok': 1}
-  place-vda.aflink.it                           {'nessun file trovato': 1}
-  supplier.snam.it                              {'nessun file trovato': 1}
-  Maggioli PortaleAppalti                       {'ok': 1}
-   VPS place-vda.aflink.it: nessun file trovato (browser)
-  VPS supplier.snam.it: nessun file trovato (browser)
-
-24/12/2026 == 24/12/2026: 1 gare da leggere · proxy no
-  [  1]   34s nessun file trovato       0 file  app.albofornitori.it
+23/12/2026 == 23/12/2026: 1 gare da leggere · proxy no
+  [  1]   48s nessun file trovato       0 file  www.ariaspa.it
 
 == Server italiano: riprovo 1 pagine
 
@@ -148,9 +8,10 @@ Esiti: {'ok': 2, 'nessun file trovato': 2}
 
 COPERTURA: 0/1 gare con documenti (0%)
 Esiti: {'nessun file trovato': 1}
-  app.albofornitori.it                          {'nessun file trovato': 1}
-   VPS app.albofornitori.it: nessun file trovato (browser-net4market)
+  www.ariaspa.it                                {'nessun file trovato': 1}
+ Warning: Permanently added '212.237.8.30' (ED25519) to the list of known hosts.
+  VPS www.ariaspa.it: nessun file trovato (browser-sintel)
   VPS nessun risultato; ultime righe: 
-  VPS www.bonificasarno.it: nessun file trovato (browser)
+  VPS www.asst-pavia.it: nessun file trovato (browser)
   VPS nessun risultato; ultime righe: 
 
