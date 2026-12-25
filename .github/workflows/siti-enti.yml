@@ -19,7 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Pagine pubbliche degli enti
-        run: pip install -q certifi && mkdir -p diag && (timeout 3000 python -u tools/siti_enti.py ${{ github.event.inputs.quanti }} > diag/siti_enti.txt 2>&1 || echo "NON RIUSCITO" >> diag/siti_enti.txt)
+        env: { SOLO_DETTAGLI: "${{ github.event_name == 'push' && '1' || '' }}" }
+        run: pip install -q certifi pypdf cryptography && mkdir -p diag && (timeout 3000 python -u tools/siti_enti.py ${{ github.event.inputs.quanti }} > diag/siti_enti.txt 2>&1 || echo "NON RIUSCITO" >> diag/siti_enti.txt)
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"

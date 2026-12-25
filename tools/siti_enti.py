@@ -140,6 +140,95 @@ def leggi(ente):
     return r
 
 
+def testo_pdf(b):
+    try:
+        import io, logging, pypdf
+        logging.disable(logging.CRITICAL)
+        return "\n".join((p.extract_text() or "") for p in pypdf.PdfReader(io.BytesIO(b)).pages[:12])
+    except Exception:
+        return ""
+
+
+def dettaglio(s, a):
+    """Apre l'avviso e i suoi allegati PDF (al massimo 4): testo, scadenza e pubblicazione scritte dall'ente."""
+    import enti_avvisi as V
+    det, allegati = {"letto": dt.date.today().isoformat(), "testo": ""}, []
+    if s.rob is None:
+        s.robots()
+    if re.search(r"\.pdf(?:$|\?)", a["u"], re.I):
+        allegati = [(a["u"], a["t"])]; pag = ""
+    else:
+        u, t = s.pagina(a["u"])
+        if not u:
+            det["nota"] = "pagina non leggibile"; return det
+        corpo = re.search(r"(?is)<main\b.*?</main>|<article\b.*?</article>", t)
+        corpo = corpo[0] if corpo and len(netto(corpo[0])) > 200 else t
+        pag = netto(re.sub(r"(?is)<(nav|header|footer)\b.*?</\1>", " ", corpo))
+        i = pag.lower().find(netto(a["t"]).lower()[:40]); pag = pag[max(0, i):][:9000]
+        allegati = [(l, x) for l, x, _, _ in collegamenti(u, corpo) if re.search(r"\.pdf(?:$|\?)|/download|/allegat|/media/documento", l, re.I) and not V.MODULO.search(x)]
+    doc = ""
+    for l, x in list(dict(allegati).items())[:4]:
+        if VIETATI.search(l) or not s.rob.can_fetch("GaraPronta", l):
+            continue
+        try:
+            r, b = s.grezzo(l)
+        except Exception:
+            continue
+        if b[:5] == b"%PDF-":
+            p = re.sub(r"\s+", " ", testo_pdf(b))
+            det.setdefault("doc", []).append({"u": l, "n": x[:120], "car": len(p)}); doc += " " + p[:30000]
+    det["testo"] = (pag[:2500] + " " + doc[:2500]).strip()
+    det["pub"] = V.pubblicato(pag)
+    det["scad"], det["ora"] = V.scadenza(pag)
+    if not det["scad"]:
+        det["scad"], det["ora"] = V.scadenza(doc)
+    det["cig"] = sorted(set(re.findall(r"\b[AB][A-F0-9]{9}\b", pag + doc)))[:6]
+    return det
+
+
+def approfondisci(A):
+    """Per gli avvisi dei nostri settori, recenti o senza data e mai aperti: legge pagina e allegati. Poi segna quelli che ANAC ha già."""
+    import enti_avvisi as V, ted_abbina as T
+    oggi, per = dt.date.today(), collections.defaultdict(list)
+    for a in A.values():
+        if a.get("det") or not V.tipo(a) or V.ALTRO.search(a["t"]) or VIETATI.search(a["u"]):
+            continue
+        if a.get("g") and a["g"] < (oggi - dt.timedelta(120)).isoformat():
+            continue
+        anni = [int(x) for x in re.findall(r"20[12]\d", a["t"] + " " + a["u"])]
+        if not a.get("g") and anni and max(anni) < oggi.year:
+            continue
+        per[up.urlparse(a["u"]).netloc].append(a)
+    print("avvisi da aprire", sum(map(len, per.values())), "su", len(per), "siti")
+    def lavora(x):
+        s = Sito(x[1][0]["u"])
+        for a in x[1][:40]:
+            try:
+                a["det"] = dettaglio(s, a)
+            except Stop as e:
+                a["det"] = {"letto": oggi.isoformat(), "testo": "", "nota": str(e)}; return
+            except Exception as e:
+                a["det"] = {"letto": oggi.isoformat(), "testo": "", "nota": repr(e)[:100]}
+    with cf.ThreadPoolExecutor(24) as ex:
+        list(ex.map(lavora, per.items()))
+    anac = T.Anac((oggi - dt.timedelta(120)).isoformat())
+    perente = collections.defaultdict(list)
+    for x in anac.r:
+        perente[x["cf"]].append(x); 
+    n = 0
+    for a in A.values():
+        d = a.get("det")
+        if not d or d.get("anac") or not d.get("testo"):
+            continue
+        w, e = T.parole(a["t"]), T.parole(a["ente"])
+        trovato = any(c in anac.cig for c in d.get("cig") or [])
+        if not trovato and len(w) >= 4:
+            trovato = any(len(w & x["w"]) / len(w) >= .75 for x in anac.r if x["cf"] == a["cf"] or (e and x["e"] and len(e & x["e"]) / len(e | x["e"]) >= .75))
+        if trovato:
+            d["anac"] = True; n += 1
+    print("aperti e letti", sum(1 for a in A.values() if (a.get("det") or {}).get("testo")), "· già su ANAC", n)
+
+
 def enti():
     import garapronta as g
     E, S, out = json.load(gzip.open("indici/enti.json.gz", "rt")), json.load(gzip.open("indici/ipa_siti.json.gz", "rt")), {}
@@ -153,6 +242,8 @@ def enti():
 
 if __name__ == "__main__":
     L = enti(); print("enti con sito", len(L), collections.Counter(x["reg"] for x in L))
+    if os.environ.get("SOLO_DETTAGLI"):
+        D = json.load(gzip.open(FILE, "rt")); approfondisci(D["avvisi"]); gzip.open(FILE, "wt").write(json.dumps(D, ensure_ascii=False)); sys.exit()
     q = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1] else 0
     if q: L = L[::max(1, len(L) // q)][:q]
     oggi = dt.date.today().isoformat()
@@ -168,6 +259,10 @@ if __name__ == "__main__":
                 A[k] = {**a, "ente": r["ente"], "cf": r["cf"], "reg": r["reg"], "visto": oggi, "base": not noto}   # base = c'era già al primo passaggio
             A[k]["ultimo"] = oggi
         vecchi["enti"][r["cf"]] = r
+    if not os.environ.get("SOLO_ELENCO"):
+        approfondisci(A)
+    lim = (dt.date.today() - dt.timedelta(400)).isoformat()
+    vecchi["avvisi"] = {k: a for k, a in A.items() if a["ultimo"] >= lim}
     gzip.open(FILE, "wt").write(json.dumps(vecchi, ensure_ascii=False))
     print("enti letti", len(R), "con avvisi", len({a["cf"] for a in A.values()}), "avvisi", len(A), "richieste", sum(r["richieste"] for r in R))
     print("fermati", collections.Counter(r.get("stop") for r in R if r.get("stop")), "errori", collections.Counter(re.sub(r"[^A-Za-z ]", "", r["errore"])[:60] for r in R if r.get("errore")).most_common(8))
