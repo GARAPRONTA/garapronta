@@ -39,7 +39,9 @@ jobs:
           python tools/controllo_certosino.py | tail -1 || true
           python tools/soglia_anomalia.py | tail -1 || true
       - name: Scheda per ogni gara ancora aperta (niente link rotti)
-        run: python tools/abbonati.py schede | tail -2 || true
+        run: |
+          python tools/abbonati.py schede | tail -2 || true
+          python tools/settori_aperte.py schede | tail -1 || true
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"

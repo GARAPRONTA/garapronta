@@ -2008,6 +2008,15 @@ def link_ted(url_ted):
             visti.append(u)
     return visti[:3]
 
+def _nostra(a, it):
+    """Lavori, più impianti-manutenzioni e servizi tecnici (pipeline/settori.py)."""
+    if (it.get("natura") or "").lower() == "lavori":
+        return True
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import settori
+    return bool(settori.di(a, it))
+
+
 def giorno_default():
     """Di sera (dalle 18 ora italiana) il giorno stesso, per il giro serale; altrimenti ieri."""
     from zoneinfo import ZoneInfo
@@ -2026,7 +2035,7 @@ def main():
             continue
         # si apre la pagina una volta sola per avviso; se è chiesto un lotto preciso (es. il 4) si usa quello, non il primo
         for it in sorted(a["items"], key=lambda i: 0 if i.get("cig") in solo else 1):
-            if (it.get("natura") or "").lower() == "lavori" and a.get("link") and it.get("cig"):
+            if _nostra(a, it) and a.get("link") and it.get("cig"):
                 righe.append((it["cig"], a["link"], a["tipologia"]))
                 if a.get("ted"):
                     ted[it["cig"]] = a["ted"]
@@ -2046,7 +2055,7 @@ def main():
     if os.environ.get("SOLO_URL"):      # prove mirate: solo le gare il cui link corrisponde (es. traspare|acquistinretepa)
         righe = [r for r in righe if re.search(os.environ["SOLO_URL"], r[1])]
     righe = righe[: int(os.environ.get("MAX_GARE", "200"))]
-    print(f"== {giorno}: {len(righe)} gare di lavori da leggere · proxy {'sì' if os.environ.get('APIFY_TOKEN') else 'no'}", flush=True)
+    print(f"== {giorno}: {len(righe)} gare da leggere · proxy {'sì' if os.environ.get('APIFY_TOKEN') else 'no'}", flush=True)
     base = f"testi/{d:%Y/%m/%d}"
     unici = {}
     for cig, url, _ in righe:
@@ -2201,7 +2210,7 @@ def main():
     for a in avvisi:
         if a.get("tipo") != "avviso" or a.get("tipologia") not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA"):
             continue
-        lotti = [it["cig"] for it in a.get("items") or [] if it.get("cig") and (it.get("natura") or "").lower() == "lavori"]
+        lotti = [it["cig"] for it in a.get("items") or [] if it.get("cig") and _nostra(a, it)]
         primo = next((c for c in lotti if c in fatti), None)
         if not primo:
             continue

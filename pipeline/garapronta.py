@@ -236,6 +236,7 @@ def iscritti(key, lista):
             soa, classi = leggi_soa(at.get("SOA") or "")
             out.append({"email": c["email"], "soa": soa, "classi": classi, "regione": (at.get("REGIONE") or "Tutta Italia").strip(),
                         "settore": (at.get("SETTORE") or "Lavori edili").strip(),
+                        "specialita": [x.strip() for x in (at.get("SPECIALITA") or "").split(";") if x.strip()],
                         "enti": [x for x in (at.get("ENTI") or "").split(",") if x.strip()],
                         "no_enti": [x for x in (at.get("ENTI_NO") or "").split(",") if x.strip()]})
         if len(cs) < 500:
@@ -3036,13 +3037,23 @@ def main():
             print(f"  profilo dell'abbonato di prova non letto: {e!r}")
     os.makedirs("anteprime", exist_ok=True)
     inviate = 0
-    attesa = [u for u in utenti if u["settore"] != "Lavori edili"]
+    import settori as _S
+    attesa = [u for u in utenti if u["settore"] != "Lavori edili" and u["settore"] not in _S.ATTIVI]
     if attesa:
         print(f"In lista d'attesa (settori non ancora attivi): {len(attesa)} · " +
               ", ".join(f"{k}: {v}" for k, v in Counter(u['settore'] for u in attesa).most_common()))
-    for u in [u for u in utenti if u["settore"] == "Lavori edili"]:
-        b, i, e, d = per_iscritto(avvisi, u)
-        corpo, n = email_html(u, b, i, e, d, giorno)
+    aperte_settori = None
+    for u in [u for u in utenti if u["settore"] == "Lavori edili" or u["settore"] in _S.ATTIVI]:
+        if u["settore"] in _S.ATTIVI:           # impianti e manutenzioni, servizi tecnici: pipeline/pag_settori.py
+            sys.path.insert(0, "tools")
+            import pag_settori as _P, settori_aperte as _A
+            aperte_settori = aperte_settori or _A.aperte()
+            sel = _P.scegli(avvisi, u)
+            corpo, n = _P.email(u, sel, _A.per_utente(aperte_settori, u), giorno)
+            b, i, e, d = sel["bandi"], sel["indagini"], sel["elenchi"], sel["diretti"]
+        else:
+            b, i, e, d = per_iscritto(avvisi, u)
+            corpo, n = email_html(u, b, i, e, d, giorno)
         try:                              # rilettura dell'email finita, prima di spedirla
             sys.path.insert(0, "tools")
             from controllo_finale import controlla_email
@@ -3058,7 +3069,7 @@ def main():
         print(f"  {u['email']}: {len(b)} bandi, {len(i)} indagini, {len(e)} elenchi, {len(d)} affid. diretti")
         if dry or (not live and "+test" not in u["email"]):
             continue
-        oggetto = f"{n} {'occasione' if n == 1 else 'occasioni'} per te oggi · {' '.join(u['soa'][:3]) or 'GaraPronta'}" if n else "GaraPronta · il punto di oggi"
+        oggetto = f"{n} {'occasione' if n == 1 else 'occasioni'} per te oggi · {(u['settore'] if u['settore'] in _S.ATTIVI else ' '.join(u['soa'][:3])) or 'GaraPronta'}" if n else "GaraPronta · il punto di oggi"
         invia(key, u["email"], oggetto, corpo)
         inviate += 1
     print(f"Email inviate: {inviate}")

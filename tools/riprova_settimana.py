@@ -1,6 +1,9 @@
 """Riprova le gare non lette dei 6 giorni precedenti: molti enti caricano i documenti qualche giorno dopo l'avviso.
 Si riprovano anche le gare "riservate agli invitati": una pagina chiusa può diventare pubblica dopo qualche giorno
 (caso Cappelle sul Tavo, 19/12/2026: segnata riservata, poi documenti pubblici e gara annullata sul portale)."""
+import sys
+sys.path.insert(0, "pipeline")
+from documenti import _nostra
 import gzip, json, os, subprocess, sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -17,7 +20,7 @@ for n in range(1, 8):
         for a in json.load(gzip.open(dati, "rt")):
             if a.get("tipo") != "avviso" or a.get("tipologia") not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA") or not a.get("link"):
                 continue
-            lotti = [i["cig"] for i in a.get("items") or [] if i.get("cig") and (i.get("natura") or "").lower() == "lavori"]
+            lotti = [i["cig"] for i in a.get("items") or [] if i.get("cig") and _nostra(a, i)]
             if lotti and not any(c in visti for c in lotti):
                 mai.append(lotti[0])
     falliti = mai + falliti

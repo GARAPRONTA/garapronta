@@ -93,3 +93,10 @@ Il servizio gira da solo ogni giorno e manda un'email completa di gare, analisi 
 - Schede d'esempio fuori da Lazio e Abruzzo, lette per intero col piano: BE5269568B San Donato Milanese, BE3F94F827 INPS Treviso, BE1CA3558B Cotignola, BE4F67B4B6 Bagnacavallo, BE5994B024 Porto di Ravenna, BE5D98D71A Aradeo.
 - Consumo misurato: circa 1 milione di token a gara (tutti gli agenti sommati), 6 gare in circa 25 minuti lavorando in parallelo.
 - Corretto: file di Google Drive oltre 100 MB, link cloud spezzati a fine riga, progetto non sceso segnalato come mancante.
+
+## 25/12/2026 · Tre settori: lavori edili, impianti e manutenzioni, servizi tecnici
+- `pipeline/settori.py`: riconosce il settore (CPV per gare e indagini, regole severe sul testo per gli affidamenti diretti, categorie SOA impiantistiche per i lavori), le specialità, la regione, la fine dei contratti scritta dall'ente, gli ID opere.
+- `pipeline/pag_settori.py`: scheda web ed email dei due settori nuovi. `tools/settori_indice.py`: indice degli enti, esiti e contratti in scadenza (ogni 7 giorni). `tools/settori_aperte.py schede | prova "Settore" "Regioni"`.
+- Iscritti Brevo: attributo SETTORE uguale al nome del settore; SPECIALITA facoltativo, separato da ";". Con LIVE=0 non parte nulla ai non "+test".
+- Documenti: `documenti.py` scarica anche le gare di questi settori. La lettura completa con il piano ("Cosa chiedono", requisiti, punteggi) per i due settori è ancora da adattare.
+
