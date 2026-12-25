@@ -81,6 +81,10 @@ def leggi(h, vecchio):
         if not r.get("op"):
             r["op"] = s.stato()
         cod = next((v for k, v in r["op"].items() if re.match(r"pubblicat|attiv|in corso|aperte", k, re.I)), "")
+        if "titolo" not in r:      # nome dell'ente scritto nel titolo della piattaforma ("Comune dell'Aquila - TUTTOGARE")
+            r["titolo"] = ripara(re.sub(r"\s*[-–|]\s*TUTTOGARE.*$", "", testo((re.search(r"(?is)<title>(.*?)</title>", s.get("/index.php")) or ["", ""])[1]), flags=re.I))[:120]
+            if re.fullmatch(r"(?i)\s*(tuttogare|asmecomm|homepage)?\s*", r["titolo"]):
+                r["titolo"] = ""
         r["gare"], r["letto"] = s.gare(cod), OGGI.isoformat()
         if (r.get("albi_letti") or "") < (OGGI - dt.timedelta(6)).isoformat():
             r["albi"], r["albi_letti"] = s.albi(), OGGI.isoformat()

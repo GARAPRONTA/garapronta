@@ -150,7 +150,9 @@ def _ente(x, v):
         return _accenti(x["ente"])
     nomi = {g["ente"] for g in v.get("gare") or [] if g["ente"]} | set((v.get("enti") or {}).values())
     com = [n for n in nomi if re.search(r"^(?:comune|provincia|citt|unione|azienda|consorzio|universit|regione|asl|a\.?s)", n, re.I)]
-    return _accenti(nomi.pop() if len(nomi) == 1 else com[0] if len(com) == 1 else "")
+    if len(nomi) == 1 or len(com) == 1:
+        return _accenti(com[0] if len(com) == 1 else nomi.pop())
+    return _accenti(v.get("titolo") or next(iter((v.get("enti") or {}).values()), ""))
 
 
 def _regione(ente, reg_host):
@@ -197,7 +199,7 @@ def albi():
             for x in v.get("albi") or []:
                 x = dict(x, t=_accenti(x["t"]))
                 t = re.split(r"fatta eccezione|ad (?:esclusione|eccezione)|con esclusione|esclus[ie]", x["t"], flags=re.I)[0]
-                if x["stato"] != "Pubblicato" or len(t) < 6 or re.search(r"commission|componenti (?:di|del)|collegio consultivo|avvocat|legal[ei]|agronom|forestal|agrotecnic|notai|commercialist|assicura|sociale\b|sociali\b|sanitar|medic|assistent|rating", t[:260], re.I):
+                if x["stato"] != "Pubblicato" or len(t) < 6 or re.search(r"commission|componenti (?:di|del)|collegio consultivo|avvocat|legal[ei]|^aggiornament|agronom|forestal|agrotecnic|notai|commercialist|assicura|sociale\b|sociali\b|sanitar|medic|assistent|rating", t[:260], re.I):
                     continue
                 s = {}
                 tec = re.search(r"ingegner|architett|servizi tecnici|\bSIA\b|progettazion|geolog|geometr|collaudator|direzione (?:dei )?lavori|professionist\w* tecnic|tecnici", t, re.I)
