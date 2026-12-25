@@ -27,8 +27,8 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <a class="btn" style="background:#f0f0f3;color:#1d1d1f;margin-right:8px" href="https://pubblicitalegale.anticorruzione.it/bandi/b574a6c9-f150-4ba5-8563-65e2c47990ce">Avviso ufficiale ANAC</a></div></div>
 
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>06/01/2027 ore 12:00 <span style="color:#86868b">· tra 12 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
-function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270106T120000"}],T="Servizi tecnici forestali \u00b7 CIG BE6BC875B1",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
+<table><tr><th>Ultimo giorno per i chiarimenti</th><td>28/12/2026 <span style="color:#c2410c">· tra 3 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>06/01/2027 ore 12:00 <span style="color:#86868b">· tra 12 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20261228T000000"}, {"t": "Scadenza offerta", "d": "20270106T120000"}],T="Servizi tecnici forestali \u00b7 CIG BE6BC875B1",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE6BC875B1.ics";a.click();}
 </script>
@@ -43,6 +43,6 @@ L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjec
 <div class="card"><table><tr><th>Ente</th><td>Unione dei Comuni del Frignano</td></tr><tr><th>CIG</th><td>BE6BC875B1</td></tr>
 <tr><th>Settore</th><td>Servizi tecnici</td></tr><tr><th>Categoria CPV</th><td>Servizi architettonici, di ingegneria e misurazione</td></tr>
 <tr><th>Procedura</th><td>Indagine di mercato</td></tr>
-<tr><th>Pubblicata</th><td>23/12/2026</td></tr><tr><th>Documenti</th><td>Non ancora scaricati: aprili dal portale</td></tr></table></div>
+<tr><th>Pubblicata</th><td>23/12/2026</td></tr><tr><th>Documenti</th><td>7 documenti scaricati e letti dal programma<details style="margin-top:6px"><summary style="cursor:pointer;color:#007aff">Elenco</summary><ul style="padding-left:18px;font-size:13px"><li>02_Avviso_consultazione_mercato_FOR.pdf.p7m</li><li>03_Allegato_A_manifestazione_interesse FOR.docx</li><li>05_Capitolato_FOR.pdf</li><li>06_Schema_contratto_FOR.pdf</li><li>DET_496_211226.PDF</li><li>04_Allegato_B_scheda_verifica FOR.docx</li></ul></details></td></tr></table></div>
 <p class="f">Fonte: Piattaforma di pubblicità legale ANAC (CC BY 4.0). Controlla sempre i documenti ufficiali prima di partecipare. · <a href="https://garapronta.github.io/garapronta/privacy.html" style="color:#86868b">Privacy</a></p>
 </div></body></html>
