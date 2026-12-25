@@ -19,6 +19,7 @@ jobs:
         run: pip install -q certifi && (python -u tools/piattaforme.py ${{ github.event.inputs.quanti }} > diag/piattaforme.txt 2>&1 || echo "NON RIUSCITO" >> diag/piattaforme.txt)
       - run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          git add diag/piattaforme.txt; git add indici/piattaforme.json.gz 2>/dev/null || true
+          python pipeline/enti_avvisi.py >> diag/piattaforme.txt 2>&1 || true
+          git add diag/piattaforme.txt; git add g/elenchi 2>/dev/null || true; git add indici/piattaforme.json.gz 2>/dev/null || true
           git commit -m "Albi e gare dalle piattaforme $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
