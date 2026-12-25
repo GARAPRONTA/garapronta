@@ -6,6 +6,7 @@ Uso: trova(url, cig, titolo, get) -> lista di elementi:
 `get(url, method="GET", data=None, headers=None)` -> (status, headers_minuscoli, bytes, url_finale)
 """
 import base64, json, re, time
+import unicodedata
 from html import unescape
 from urllib.parse import urljoin, urlparse, parse_qs, unquote
 
@@ -141,8 +142,8 @@ def start_toscana(url, get):
             and not a.get("isDeleted")]
     atts.sort(key=lambda a: _prio(((a.get("description") or {}).get("it_IT") or "") + (a["file"].get("fileName") or "")))
     out, t0 = [], time.time()
-    for a in atts[:15]:
-        if time.time() - t0 > 240:
+    for a in atts:          # REGOLA: tutti i documenti, nessun taglio
+        if time.time() - t0 > 1500:
             break
         try:     # un allegato che non scende (troppo grande, lento) non deve far perdere gli altri
             st, h, body, _ = get(f"{host}/tendering-api/tenders/{tipo}/{tid}/attachments/{a['id']}/template",
@@ -161,6 +162,153 @@ def start_toscana(url, get):
 
 
 # ---------------------------------------------------------------- link generici (home page dell'ente)
+VUOTE_T = set("""della delle dello degli dell dalla nella sulla alla agli per con del dei gara procedura aperta negoziata appalto affidamento lavori servizio servizi
+europea telematica sensi art artt dlgs lgs decreto legislativo comune lotto lotti accordo quadro criterio offerta economicamente vantaggiosa avviso bando indagine mercato
+manifestazione interesse complessivi procedure pubblico pubblica intervento interventi opere realizzazione progetto manutenzione straordinaria ordinaria ristrutturazione""".split())
+
+
+def parole_chiave(t):
+    """Parole che distinguono una gara dalle altre (niente formule comuni a tutte)."""
+    t = unicodedata.normalize("NFD", unescape(t or "").lower()).encode("ascii", "ignore").decode()
+    return [w for w in dict.fromkeys(re.findall(r"[a-z0-9]{4,}", t)) if w not in VUOTE_T and not re.fullmatch(r"20[12]\d", w)]
+
+
+def somiglia(titolo, testo):
+    """Quota delle parole distintive del titolo presenti nel testo (0 se il titolo è troppo generico per dirlo)."""
+    w = parole_chiave(titolo)[:18]
+    if len(w) < 3:
+        return 0
+    x = set(parole_chiave(testo))
+    return sum(1 for a in w if a in x) / len(w)
+
+
+def _testo(h):
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", h or "")))).strip()
+
+
+def pagina_generica(url, html="", titolo=""):
+    """Il link dell'ente non porta alla gara ma alla pagina iniziale o a un elenco: i file che si vedono lì possono essere di altre gare."""
+    u = urlparse(url)
+    if re.search(r"\d{3,}|codice=|[?&]id\w*=|uuid=", u.path + "?" + u.query, re.I):
+        return False
+    if re.fullmatch(r"/?(?:it|it-it|home|index\.\w+|homepage|portale|sitepages/home\.aspx)?/?", u.path, re.I):
+        return True
+    if len(parole_chiave(titolo)) < 3:       # titolo troppo generico per giudicare: si prende la pagina com'è
+        return False
+    capo = " ".join(" ".join(x) for x in re.findall(r"(?is)<title>(.*?)</title>|<h1[^>]*>(.*?)</h1>", html or ""))
+    return somiglia(titolo, _testo(capo)) < .5
+
+
+def blocco_della_gara(html, base, cig, titolo):
+    """Pagina con l'elenco di tante gare: solo i documenti del riquadro che nomina il CIG (o il titolo) della nostra."""
+    tutti = len(link_file(html, base))
+    for tag in (r"<tr\b", r"<article\b", r"<(?:div|section)[^>]+accordion-item", r"<(?:div|section|li)[^>]+class=[\"'][^\"']*\bcard\b", r"<h6\b", r"<h5\b", r"<h4\b", r"<h3\b", r"<h2\b", r"<li\b"):
+        pezzi = re.split(f"(?i)(?={tag})", html)
+        if len(pezzi) < 3:
+            continue
+        for x in pezzi[1:]:
+            t = _testo(x[:60000])
+            if (cig and cig in t) or somiglia(titolo, t[:1500]) >= .7:
+                l = link_file(x, base)
+                if l and len(l) < max(2, tutti * .7):
+                    return l
+    return []
+
+
+SEZIONI = [(9, r"bandi di gara in corso|gare in corso|procedure in corso|bandi (?:e avvisi )?(?:attivi|in corso)|avvisi (?:di gara|e bandi)|gare e appalti|gare d.appalto|manifestazion\w+ (?:di |d.)interesse|indagin\w+ di mercato"),
+           (8, r"bandi di gara e contratti|bandi[-_ ]di[-_ ]gara|bandi[-_ ]gara|gare[-_ ]e[-_ ]contratti|bandi e avvisi|avvisi e bandi|atti relativi alle procedure|informazioni sulle singole procedure"),
+           (6, r"^\s*(?:bandi|gare|avvisi|appalti)\s*$|/novita/avvisi|/avvisi/?$|/bandi/?$|albo pretorio"),
+           (4, r"amministrazione[-_ ]trasparente|societ[àa][-_ ]trasparente|^\s*novit[àa]\s*$|/novita/?$|^\s*notizie\s*$")]
+
+
+def cerca_nel_sito(html, base, cig, titolo, get, max_pagine=28):
+    """Dalla pagina iniziale dell'ente alla pagina della nostra gara, come farebbe una persona: sezioni bandi/avvisi, poi il titolo o il CIG.
+    Si accetta SOLO una pagina che nomina il CIG o ha il titolo della gara: mai documenti presi a caso."""
+    radice = ".".join(urlparse(base).netloc.lower().split(":")[0].split(".")[-2:])
+    visti, coda, n, passi = {base.rstrip("/")}, [], 0, []
+
+    def buona(h, u):
+        t = _testo(h)
+        capo = " ".join(" ".join(x) for x in re.findall(r"(?is)<title>(.*?)</title>|<h[12][^>]*>(.*?)</h[12]>", h))
+        return somiglia(titolo, _testo(capo)) >= .6 or (cig and cig in t and len(set(re.findall(r"\b[AB][A-F0-9]{9}\b", t))) <= 12)
+
+    def esamina(h, u, prof):
+        for m in re.finditer(r"(?is)<a\b([^>]*)>(.*?)</a>", h):
+            hr = re.search(r"(?is)href\s*=\s*[\"']([^\"'#]+)", m[1])
+            if not hr or hr[1].lower().startswith(("javascript", "mailto", "tel")):
+                continue
+            l = urljoin(u, unescape(hr[1]).strip())
+            if not l.startswith("http") or l.rstrip("/") in visti:
+                continue
+            ti = re.search(r"(?is)title\s*=\s*\"([^\"]+)\"", m[1])
+            x = _testo(m[2]) + " " + (unescape(ti[1]) if ti else "")
+            som = somiglia(titolo, x + " " + unquote(urlparse(l).path).replace("-", " "))
+            if som >= .6 or (cig and (cig in x or cig.lower() in l.lower())):
+                visti.add(l.rstrip("/")); coda.append((-20 - som, len(coda), l, prof)); continue
+            if re.search(r"\.(?:pdf|zip|p7m|docx?|xlsx?|jpe?g|png)(?:$|\?)", l, re.I) or not urlparse(l).netloc.lower().split(":")[0].endswith(radice):
+                continue
+            for v, reg in SEZIONI:
+                if re.search(reg, x.strip(), re.I) or re.search(reg, urlparse(l).path.replace("-", " "), re.I):
+                    visti.add(l.rstrip("/")); coda.append((-v + prof, len(coda), l, prof + 1)); break
+            else:
+                if prof and re.search(r"[?&]page=\d|/page/\d|pagina", l, re.I) and prof < 4:
+                    visti.add(l.rstrip("/")); coda.append((-3 + prof, len(coda), l, prof + 1))
+    esamina(html, base, 0)
+    t0 = time.time()
+    while coda and n < max_pagine and time.time() - t0 < 200:
+        coda.sort(); peso, _, l, prof = coda.pop(0); n += 1
+        try:
+            time.sleep(.6)
+            st, hh, body, fu = get(l)
+        except Exception:
+            continue
+        if st != 200:
+            continue
+        if body[:4] == b"%PDF":
+            if peso <= -20:
+                return [("file", unquote(urlparse(l).path.rsplit("/", 1)[-1]) or "documento.pdf", body)], passi + [l]
+            continue
+        h = body.decode("utf-8", "ignore")
+        if buona(h, fu):
+            f = link_file(h, fu)
+            if f:
+                return [("url", x) for x in f], passi + [fu]
+            ponti = [x for x in re.findall(r"href=[\"'](https?://[^\"'#]+)", unescape(h)) if re.search(r"/gare/dettaglio|/tender/|PortaleAppalti|/procedure/codice|auctionDetail|/tenders/|trovabando|DettaglioProcedura|opportunity/detail|traspare\.com/(?:announcements|procedure)", x)]
+            if ponti:
+                return [("ponte", ponti[0])], passi + [fu]
+        b = blocco_della_gara(h, fu, cig, titolo) if cig in h or somiglia(titolo, _testo(h)) >= .8 else []
+        if b:
+            return [("url", x) for x in b], passi + [fu]
+        passi.append(fu); esamina(h, fu, max(1, prof))
+    return [], passi
+
+
+def empulia(cig, titolo, get):
+    """EmPULIA: l'ente dà il link alla pagina iniziale; l'elenco pubblico dei bandi ha titolo e link "Vedi Dettaglio" (stessa famiglia di SardegnaCAT)."""
+    radice = "http://www.empulia.it/tno-a/empulia/"
+    cand = {}
+    for p in ("SitePages/Home.aspx", "Empulia/SitePages/Bandi%20di%20gara.aspx"):
+        st, h, body, fu = get(radice + p)
+        t = unescape(body.decode("utf-8", "ignore")) if st == 200 else ""
+        ult = 0
+        for m in re.finditer(r"href=[\"']([^\"']*getdettaglio=yes[^\"']*)", t, re.I):
+            i = re.search(r"bando=(\d+)", m[1])
+            if i:
+                sim = somiglia(titolo, _testo(t[max(ult, m.start() - 2500):m.start()]))
+                cand[i[1]] = max(cand.get(i[1], (0, ""))[0], sim), urljoin(fu, m[1].replace(" ", "%20"))
+            ult = m.end()
+    for sim, u in sorted(cand.values(), reverse=True)[:4]:
+        if sim < .4:
+            break
+        st, h, body, fu = get(u)
+        x = body.decode("utf-8", "ignore")
+        if st == 200 and (cig in x or sim >= .85):
+            l = link_file(x, fu)
+            if l:
+                return [("url", y) for y in l]
+    return []
+
+
 def cerca_cig(html, base, cig, titolo, get, profondita=2, max_pagine=12):
     """Il link ANAC porta spesso alla home o all'elenco bandi: cerca la pagina della gara tramite CIG o titolo."""
     parole = [w for w in re.findall(r"[a-zà-ù]{5,}", (titolo or "").lower())][:8]
@@ -229,7 +377,7 @@ def intercenter(url, get):
     d = ((json.loads(body).get("@components") or {}).get("intercenter-data") or {}).get("data") or {}
     alle = [a for a in d.get("allegati") or [] if a.get("url")]
     alle.sort(key=lambda a: _prio((a.get("descrizione") or "") + " " + (a.get("nome") or "")))
-    return [("url", a["url"].replace(" ", "%20")) for a in alle[:15]]
+    return [("url", a["url"].replace(" ", "%20")) for a in alle]
 
 
 class Riservata(Exception):
@@ -266,6 +414,8 @@ def trova(url, cig, titolo, get):
         return intercenter(url, get)
     if "start.toscana.it" in url and "/tenders/" in url:
         return start_toscana(url, get)
+    if "empulia.it" in url and "getdettaglio" not in url:
+        return empulia(cig, titolo, get)
     st, h, body, fu = get(url)
     if st >= 400:
         raise PermissionError(f"HTTP {st}")
@@ -275,7 +425,19 @@ def trova(url, cig, titolo, get):
     if "/gare/dettaglio.php" in url and len(body) < 400 and re.search(rb"refresh[^>]+index\.php", body, re.I):
         raise Riservata()
     html = body.decode("utf-8", "ignore")
+    if cig and pagina_generica(fu, html, titolo) and not (cig in html and len(link_file(html, fu)) < 25 and len(set(re.findall(r"\b[AB][A-F0-9]{9}\b", html))) < 8):
+        ELENCATI.clear()
+        b = blocco_della_gara(html, fu, cig, titolo)
+        el, passi = ([("url", x) for x in b], [fu]) if b else cerca_nel_sito(html, fu, cig, titolo, get)
+        PASSI[:] = passi[-12:]
+        ELENCATI[:] = [x[1] for x in el if x[0] == "url"]
+        if el and el[0][0] == "ponte":
+            return trova(el[0][1], cig, titolo, get)
+        return el
     links = link_file(html, fu)
     if links:
         return [("url", x) for x in links]
     return cerca_cig(html, fu, cig, titolo, get)
+
+
+PASSI = []        # pagine visitate cercando la gara nel sito dell'ente (diagnosi)

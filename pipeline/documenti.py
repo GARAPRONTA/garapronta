@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 from html import unescape
 from urllib.parse import urljoin, urlparse, parse_qs, unquote
 
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 GaraPronta/1.0 (+https://garapronta.github.io/garapronta/)"
 def _memoria():
     try:
         return int(re.search(r"MemTotal:\s+(\d+)", open("/proc/meminfo").read()).group(1)) * 1024
@@ -410,7 +410,13 @@ def _get(url, method="GET", data=None, headers=None, _ctx=None):
     return r
 
 
+def _indirizzo(u):
+    """Spazi, accenti e parentesi negli indirizzi ("Progetto Bando per sito2.pdf"): si scrivono come li scrive un browser."""
+    return urllib.parse.quote(u.strip(), safe=":/?&=%#+,;@~!$'()*[]")
+
+
 def _get1(url, method="GET", data=None, headers=None, _ctx=None):
+    url = _indirizzo(url)
     h = {"user-agent": UA, "accept-language": "it-IT,it;q=0.9",
          "accept": "text/html,application/xhtml+xml,application/pdf,application/json,*/*;q=0.8"}
     if _referer[0]:
@@ -823,10 +829,11 @@ def browser_scarica(url, cig="", titolo=""):
                     pass
                 if pg.locator("a").count() > 15:
                     break
+            casa = bool(cig) and "/opportunity/" not in pg.url and lettori.pagina_generica(pg.url, pg.content(), titolo) and cig not in (pg.inner_text("body") or "")
             links, files = ([], _jaggaer_allegati(pg, ctx)) if "/opportunity/" in pg.url and "detail.si" in pg.url else ([], [])
-            if not files:
+            if not files and not casa:
                 links, files = _scarica_pagina(pg, ctx, t0)          # prima così com'è (JAGGAER: i link sono già lì)
-            if not files:
+            if not files and not casa:
                 _cookie_e_sezione(pg)
                 links, files = _scarica_pagina(pg, ctx, t0)
             if not files and cig and _trova_gara(pg, cig, titolo):
@@ -836,7 +843,7 @@ def browser_scarica(url, cig="", titolo=""):
                 if not files:
                     _cookie_e_sezione(pg)
                     links, files = _scarica_pagina(pg, ctx, time.time())
-            if not files and rete:      # documenti che la pagina stessa ha caricato (portali con elenco via JavaScript)
+            if not files and rete and not casa:      # documenti che la pagina stessa ha caricato (portali con elenco via JavaScript)
                 for u in dict.fromkeys(rete):
                     if len(files) >= MAX_FILES:
                         break
@@ -973,7 +980,83 @@ def browser_mepa(url):
     return files
 
 
-def browser_sintel(cig):
+def browser_net4market(url, cig, titolo=""):
+    """Net4market (app.albofornitori.it): l'ente dà il link alla pagina iniziale, dove c'è l'elenco pubblico "bandi e avvisi in corso".
+    Si apre il dettaglio delle gare finché si trova il nostro CIG e si scaricano gli allegati pubblici. Nessun accesso."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return []
+    files = []
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        ctx = b.new_context(user_agent=UA, locale="it-IT", accept_downloads=True, viewport={"width": 1500, "height": 1000})
+        pg = ctx.new_page()
+        def righe():      # righe dell'elenco: hanno due date (apertura e chiusura) e un pulsante
+            return pg.evaluate("""() => { const out = []; document.querySelectorAll('tr').forEach(r => {
+                const t = r.innerText.replace(/\\s+/g, ' ').trim(), n = r.querySelectorAll('tr').length;
+                if ((t.match(/\\d\\d\\/\\d\\d\\/\\d{4}/g) || []).length === 2 && t.length < 1500 && r.offsetParent && r.querySelector('table') && r.cells.length >= 6) { r.setAttribute('data-gp', out.length); out.push(t); } });
+                return out; }""")
+        try:
+            pg.goto(url, wait_until="domcontentloaded", timeout=90000)
+            R = []
+            for _ in range(15):
+                pg.wait_for_timeout(2000)
+                R = righe()
+                if R or (cig and cig in (pg.inner_text("body") or "")):
+                    break
+            _tr(f"[net4market] {len(R)} gare in elenco su {pg.url[:90]}")
+            trovata = cig and cig in (pg.inner_text("body") or "")
+            ordine = sorted(range(len(R)), key=lambda i: -lettori.somiglia(titolo, R[i]))[:12]
+            for i in ordine if not trovata else []:
+                righe()
+                pg.locator(f"tr[data-gp='{i}'] td table").last.click(timeout=8000)
+                for _ in range(8):
+                    pg.wait_for_timeout(1500)
+                    if cig in (pg.inner_text("body") or ""):
+                        trovata = True
+                        break
+                if trovata:
+                    break
+                try:      # non è lei: chiudo la scheda e torno all'elenco
+                    pg.get_by_text("Elenco bandi e avvisi in corso").first.click(timeout=4000)
+                    pg.wait_for_timeout(1200)
+                except Exception:
+                    break
+            if not trovata:
+                _tr("[net4market] CIG non trovato tra le gare in corso")
+                return []
+            pg.wait_for_timeout(2500)
+            PAGINA_TESTO[0] = pg.inner_text("body")
+            # allegati: righe con numero e una sola data, ognuna con il pulsante di scaricamento
+            nomi = pg.evaluate("""() => { const out = []; document.querySelectorAll('tr').forEach(r => { const t = r.innerText.replace(/\\s+/g, ' ').trim();
+                if ((t.match(/\\d\\d\\/\\d\\d\\/\\d{4}/g) || []).length === 1 && /\\d{4}$/.test(t) && t.length < 400 && r.offsetParent && r.cells.length >= 4 && r.cells[0].querySelector('table')) {
+                  r.setAttribute('data-all', out.length); out.push(t); } }); return out; }""")
+            lettori.ELENCATI[:] = [f"net4market:{i}:{t}" for i, t in enumerate(nomi)]
+            for i, t in enumerate(nomi):
+                for prova in (1, 2):
+                    try:
+                        el = pg.locator(f"tr[data-all='{i}'] td table").first
+                        el.scroll_into_view_if_needed(timeout=5000)
+                        with pg.expect_download(timeout=180000) as dl:
+                            el.click(timeout=8000)
+                        d = dl.value
+                        files.append((d.suggested_filename or t, open(d.path(), "rb").read()))
+                        break
+                    except Exception as e:
+                        if prova == 2:
+                            NON_SCESI.append(f"{t[:90]}: {str(e).splitlines()[0][:80]}")
+                        pg.wait_for_timeout(2500)
+                pg.wait_for_timeout(1000)
+            _tr(f"[net4market] {len(nomi)} allegati elencati, {len(files)} scaricati")
+        except Exception as e:
+            _tr(f"[net4market] {type(e).__name__}: {str(e).splitlines()[0][:140]}")
+        finally:
+            b.close()
+    return files
+
+
+def browser_sintel(cig, titolo=""):
     """Sintel (Lombardia/ARIA): l'ente dà spesso solo il link alla home o alla ricerca. La ricerca pubblica ha il campo
     'Codice CIG': lo compilo come una persona, apro la procedura trovata e scarico gli allegati."""
     try:
@@ -992,14 +1075,33 @@ def browser_sintel(cig):
             pg.get_by_role("button", name="Applica").first.click(timeout=5000)
             pg.wait_for_timeout(8000)
             det = pg.locator("a[href*=auctionDetail]")
+            if not det.count():       # gare a lotti o CIG non ancora indicizzato: cerco per nome e controllo che il CIG sia nella scheda
+                nome = " ".join((titolo or "").split()[:7])
+                _tr(f"[sintel] CIG {cig} non trovato, cerco per nome: {nome[:80]}")
+                pg.goto("https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml", wait_until="domcontentloaded", timeout=60000)
+                pg.wait_for_timeout(4000)
+                pg.get_by_label("Nome procedura").first.fill(nome, timeout=5000)
+                pg.get_by_role("button", name="Applica").first.click(timeout=5000)
+                pg.wait_for_timeout(9000)
+                hr = [x for x in dict.fromkeys(pg.locator("a[href*=auctionDetail]").evaluate_all("a => a.map(x => x.getAttribute('href'))"))][:6]
+                buona = None
+                for h in hr:
+                    pg.goto(urljoin("https://www.sintel.regione.lombardia.it/eprocdata/", h), wait_until="domcontentloaded", timeout=60000)
+                    pg.wait_for_timeout(4000)
+                    if cig in pg.content() or lettori.somiglia(titolo, pg.inner_text("body")) >= .9:
+                        buona = h
+                        break
+                _tr(f"[sintel] per nome: {len(hr)} procedure, {'trovata' if buona else 'nessuna con questo CIG'}")
+                if not buona:
+                    return []
             if det.count():
                 href = det.first.get_attribute("href")
                 pg.goto(urljoin("https://www.sintel.regione.lombardia.it/eprocdata/", href), wait_until="domcontentloaded", timeout=60000)
                 pg.wait_for_timeout(5000)
                 _cookie_e_sezione(pg)
                 _, files = _scarica_pagina(pg, ctx, time.time())
-        except Exception:
-            pass
+        except Exception as e:
+            _tr(f"[sintel] {type(e).__name__}: {str(e).splitlines()[0][:140]}")
         finally:
             b.close()
     return files
@@ -1125,7 +1227,9 @@ def scadenza_portale(url):
     t = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", body.decode("utf-8", "ignore"))))
     PAGINA_TESTO[0] = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ",
                                                                                    body.decode("utf-8", "ignore")))))
-    st_m = re.search(r"\bStato\s*:\s*([^:]{3,90}?)(?=\s+(?:Riferimento|Centro di costo|Data|Lotti|Termine|Importo|CIG|Tipologia)\b|$)", t)
+    st_m = re.search(r"\bStato (?:della )?procedura\s*:?\s*(Revocat[oa]|Annullat[oa]|Aggiudicat[oa]|Sospes[oa]|Desert[oa]|Chius[oa]|In corso|Pubblicat[oa]|Apert[oa])", t, re.I) or \
+        re.search(r"\b(?:BANDO|GARA|PROCEDURA|AVVISO) (REVOCAT[OA]|ANNULLAT[OA])\b", t) or \
+        re.search(r"\bStato\s*:\s*([^:]{3,90}?)(?=\s+(?:Riferimento|Centro di costo|Data|Lotti|Termine|Importo|CIG|Tipologia)\b|$)", t)
     if not st_m:      # TuttoGare/ASMECOMM: lo stato è un'etichetta senza "Stato:" subito dopo "Dettaglio" (es. "Dettaglio Annullato Gara #128500")
         st_m = re.search(r"\bDettaglio\s+(Annullat[oa]|Revocat[oa]|Aggiudicat[oa]|Sospes[oa]|Desert[oa]|Conclus[oa]|Scadut[oa]|"
                          r"Chius[oa]|In corso|Aperta|Attiva)\b", t)
@@ -1173,7 +1277,7 @@ def _gara(cig, url, titolo=""):
     """Scarica i documenti di una gara. Restituisce (esito, metodo, files)."""
     metodo = "diretto"
     if "sintel.regione.lombardia.it" in url or re.search(r"ariaspa\.it/?($|wps|\?)", url):
-        fl = browser_sintel(cig)
+        fl = browser_sintel(cig, titolo)
         if fl:
             return "ok", "browser-sintel", fl
         if "auctionDetail" not in url:
@@ -1206,6 +1310,9 @@ def _gara(cig, url, titolo=""):
         except Exception:
             pass
         return "nessun file trovato", "api-roma", []
+    if "albofornitori.it/alboeproc/" in url:
+        fl = browser_net4market(url, cig, titolo)
+        return ("ok" if fl else "nessun file trovato"), "browser-net4market", fl
     if "acquistinretepa.it" in url and re.search(r"/bandi/|idBando=", url):
         fl = browser_mepa(url)
         if fl:
@@ -1239,6 +1346,8 @@ def _gara(cig, url, titolo=""):
         if "certificate" in testo:
             return "sito con certificato non valido", metodo, []        # scaduto/self-signed: non si forza la verifica TLS
         return f"bloccata ({motivo})", metodo, []
+    if lettori.PASSI:
+        _tr("[sito] pagine visitate: " + " | ".join(x[-70:] for x in lettori.PASSI))
     if not elementi:
         links, fl = browser_scarica(url, cig, titolo)
         metodo = "browser"
@@ -2054,7 +2163,7 @@ def main():
     d = datetime.strptime(giorno, "%d/%m/%Y")
     avvisi = json.load(gzip.open(f"data/{d:%Y/%m/%d}.json.gz", "rt"))
     solo = {x.strip() for x in (os.environ.get("SOLO_CIG") or "").split(",") if x.strip()}
-    righe, titoli, ted, cf_di = [], {}, {}, {}
+    righe, titoli, ted, cf_di, ente_di = [], {}, {}, {}, {}
     for a in avvisi:
         if a["tipo"] != "avviso" or a["tipologia"] not in ("BANDI", "INDAGINI_DI_MERCATO_SOTTO_SOGLIA", "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA"):
             continue
@@ -2064,9 +2173,11 @@ def main():
                 righe.append((it["cig"], a["link"], a["tipologia"]))
                 if a.get("ted"):
                     ted[it["cig"]] = a["ted"]
+                ente_di[it["cig"]] = a.get("ente") or ""
                 if a.get("cf_ente"):
                     cf_di[it["cig"]] = a["cf_ente"]
-                titoli[it["cig"]] = (a.get("titolo") or it.get("descr") or "")[:200]
+                t = a.get("titolo") or ""
+                titoli[it["cig"]] = (t if len(lettori.parole_chiave(t)) >= 5 else f'{t} {it.get("descr") or ""}'.strip())[:500]
                 break
     if solo:
         righe = [r for r in righe if r[0] in solo]
@@ -2107,10 +2218,11 @@ def main():
         return url, ris
     with ThreadPoolExecutor(max_workers=8) as ex:
         risultati = dict(ex.map(lancia, unici.items()))
-    DA_RIFARE = ("bloccata", "link senza file", "nessun file trovato", "troppo lenta", "errore", "file senza testo",
+    # 25/12/2026: "sito non raggiungibile ora" e gli errori di rete mancavano: il server italiano non li riprovava mai (60 gare perse a dicembre)
+    DA_RIFARE = ("sito non raggiungibile ora", "sito con certificato non valido", "bloccata", "link senza file", "nessun file trovato", "troppo lenta", "errore", "file senza testo",
                  "progetto su cloud da scaricare dall'Italia", "documenti riservati agli invitati")   # riservata: la pagina può aprirsi dopo
     # --- secondo giro: server italiano (Aruba) con Chrome, gratis
-    falliti = [u for u, r in risultati.items() if r["esito"].split(" (")[0] in DA_RIFARE]
+    falliti = [u for u, r in risultati.items() if r["esito"].startswith(DA_RIFARE)]
     if falliti and os.environ.get("VPS_HOST") and os.environ.get("SSHPASS"):
         print(f"\n== Server italiano: riprovo {len(falliti)} pagine", flush=True)
         try:
@@ -2124,7 +2236,7 @@ def main():
                 risultati[u]["traccia_server"] = tr[:40]
     # --- terzo giro: le pagine ancora fallite passano dal programma su Apify (proxy residenziale)
     tok = os.environ.get("APIFY_TOKEN")
-    falliti = [u for u, r in risultati.items() if r["esito"].split(" (")[0] in DA_RIFARE]
+    falliti = [u for u, r in risultati.items() if r["esito"].startswith(DA_RIFARE)]
     SOLO = ("traspare",)   # piattaforme dove il proxy Apify ha dato risultati
     falliti = [u for u in falliti if any(k in u for k in SOLO)]
     if tok and falliti:
@@ -2157,7 +2269,7 @@ def main():
             except Exception as e:
                 print(f"  Apify browser non disponibile: {e}", flush=True)
     # --- giro TED: per le gare europee l'avviso TED indica l'indirizzo dei documenti, spesso diverso da quello dato all'ANAC
-    falliti = [u for u, r in risultati.items() if r["esito"].split(" (")[0] in DA_RIFARE and unici[u] in ted]
+    falliti = [u for u, r in risultati.items() if r["esito"].startswith(DA_RIFARE) and unici[u] in ted]
     if falliti:
         alt = {}
         for u in falliti:
@@ -2192,14 +2304,23 @@ def main():
         alt_cf = {c: v.get("cf", "") for c, v in json.load(open("diag/alternative.json")).items()}
     except Exception:
         alt_cf = {}
-    bloccate = [u for u, r in risultati.items() if r["esito"] != "ok" and re.search(r"traspare\.com|acquistinretepa", u)]
+    nomi_enti = {}
+    try:
+        E = json.load(gzip.open("indici/enti.json.gz", "rt"))
+        import garapronta as _g
+        nomi_enti = {c: (E.get(_g._norm(n)) or {}).get("cf", "") for c, n in ente_di.items()}
+    except Exception as ex:
+        print("  nomi degli enti non disponibili:", repr(ex)[:120], flush=True)
+    # piattaforme che non si possono leggere (rispettiamo il rifiuto) o link generici: la strada giusta è il sito dell'ente, che per legge pubblica gli stessi atti
+    bloccate = [u for u, r in risultati.items() if r["esito"] != "ok" and not r["esito"].startswith("documenti riservati")
+                and re.search(r"traspare\.com|acquistinretepa|acquistitelematici|maggiolicloud|PortaleAppalti|sintel|ariaspa|anticorruzione|albofornitori|jaggaer|halley", u, re.I)]
     da_sito = {}
     for u in bloccate:
-        cf = cf_di.get(unici[u]) or alt_cf.get(unici[u], "")
+        cf = cf_di.get(unici[u]) or alt_cf.get(unici[u], "") or nomi_enti.get(unici[u], "")
         if siti.get(cf):
-            da_sito[siti[cf]] = u
+            da_sito[siti[cf].rstrip("/") + "/#" + unici[u]] = u
     if da_sito:
-        print(f"\n== Sito dell'ente: {len(da_sito)} gare Traspare/MEPA da cercare sul sito istituzionale", flush=True)
+        print(f"\n== Sito dell'ente: {len(da_sito)} gare da cercare sul sito istituzionale", flush=True)
         ancora = list(da_sito)
         if os.environ.get("VPS_HOST") and os.environ.get("SSHPASS"):
             try:
