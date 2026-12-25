@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Risorse per Roma S.p.a. · Roma · Lazio</div>
 <h1>Interventi di rinaturalizzazione dell&#x27;area demaniale di Castel Porziano e riqualificazione delle strutture ricettive stagionali (accordo quadro) · Risorse per Roma S.p.A. per Roma Capitale</h1>
 <div class="imp">5.355.000 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 24 · OS 32 · OG 1</span><span class="pill">Scadenza 18/01/2027 12:00 · tra 25 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 24 · OS 32 · OG 1</span><span class="pill">Scadenza 18/01/2027 12:00 · tra 24 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Accordo quadro con un solo operatore (48 mesi) per interventi sulla spiaggia dei Cancelli di Castel Porziano (Roma): demolizione dei blocchi servizi e dei chioschi esistenti con rimozione delle fosse settiche, ricostruzione e riposizionamento dei chioschi in legno (circa 585 mq lordi ciascuno, 178,5 mq coperti), installazione di impianti igienico-sanitari, elettrici, termici e fotovoltaici, rinaturalizzazione delle aree liberate. Le quantità effettive saranno definite nei singoli contratti attuativi; il numero esatto di chioschi e demolizioni nel progetto va chiarito. Si lavora in zona protetta Rete Natura 2000: accesso dalla Via Litoranea, divieto di calpestio delle dune, arenile interdetto ai bagnanti. Condizione minima di esecuzione: capacità di eseguire contemporaneamente due chioschi; se affidati con un solo contratto attuativo, ultimazione entro 120 giorni dalla sottoscrizione (o dal verbale di consegna anticipata).</p>
@@ -107,7 +107,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>18/01/2027 ore 12:00 <span style="color:#86868b">· tra 25 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>18/01/2027 ore 12:00 <span style="color:#86868b">· tra 24 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270118T120000"}],T="Accordo quadro con un solo operatore economico ex art. 59, comma 3, del d. lgs.  \u00b7 CIG BE48C59F4E",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE48C59F4E.ics";a.click();}

@@ -725,22 +725,6 @@
   "non_letti": []
  },
  {
-  "cig": "BE2EE04469",
-  "url": "https://start.toscana.it/tendering/tenders/051331-2026/view/detail/1",
-  "piattaforma": "start.toscana.it",
-  "scadenza_portale": null,
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "server-IT/api-start",
-  "file": 4,
-  "elencati": 112,
-  "scaricati": 4,
-  "mancanti": 108,
-  "non_scesi": [],
-  "non_letti": [],
-  "traccia": []
- },
- {
   "cig": "BE1C430DDC",
   "url": "https://cacip.acquistitelematici.it/tender-esiti/dettaglio/1626",
   "piattaforma": "cacip.acquistitelematici.it",
@@ -1097,6 +1081,22 @@
   "elencati": 0,
   "scaricati": 0,
   "mancanti": 0,
+  "non_scesi": [],
+  "non_letti": [],
+  "traccia": []
+ },
+ {
+  "cig": "BE2EE04469",
+  "url": "https://start.toscana.it/tendering/tenders/051331-2026/view/detail/1",
+  "piattaforma": "start.toscana.it",
+  "scadenza_portale": null,
+  "stato_portale": null,
+  "esito": "bloccata (START non raggiungibile: URLError)",
+  "metodo": "api-start",
+  "file": 0,
+  "elencati": 112,
+  "scaricati": 0,
+  "mancanti": 112,
   "non_scesi": [],
   "non_letti": [],
   "traccia": []

@@ -72,22 +72,6 @@
   "non_letti": []
  },
  {
-  "cig": "BE388E3227",
-  "url": "https://cmdrc.tuttogare.it/gare/dettaglio.php?codice=471",
-  "piattaforma": "TuttoGare",
-  "scadenza_portale": "2026-12-28T09:00:00+01:00",
-  "stato_portale": null,
-  "esito": "ok",
-  "metodo": "diretto+cloud",
-  "file": 17,
-  "elencati": 112,
-  "scaricati": 8,
-  "mancanti": 104,
-  "non_letti": [],
-  "non_scesi": [],
-  "traccia": []
- },
- {
   "cig": "BE38257B10",
   "url": "https://app.albofornitori.it/alboeproc/albo_ucomidrogeosicilia",
   "piattaforma": "app.albofornitori.it",
@@ -505,6 +489,24 @@
   "scaricati": 0,
   "mancanti": 0,
   "non_scesi": [],
+  "non_letti": [],
+  "traccia": []
+ },
+ {
+  "cig": "BE388E3227",
+  "url": "https://cmdrc.tuttogare.it/gare/dettaglio.php?codice=471",
+  "piattaforma": "TuttoGare",
+  "scadenza_portale": "2026-12-28T09:00:00+01:00",
+  "stato_portale": null,
+  "esito": "ok",
+  "metodo": "diretto+cloud",
+  "file": 17,
+  "elencati": 112,
+  "scaricati": 8,
+  "mancanti": 105,
+  "non_scesi": [
+   "progetto indicato con un link nei documenti di gara (https://www.dropbox.com/scl/fi/swsjts82z0c9hjgytvu4x/Elaborati-GRECANICA-20261210T105252Z-1-001.zip?rlkey=vigp): non scaricato"
+  ],
   "non_letti": [],
   "traccia": []
  }
