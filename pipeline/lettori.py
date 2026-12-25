@@ -221,6 +221,9 @@ SEZIONI = [(9, r"bandi di gara in corso|gare in corso|procedure in corso|bandi (
            (4, r"amministrazione[-_ ]trasparente|societ[àa][-_ ]trasparente|^\s*novit[àa]\s*$|/novita/?$|^\s*notizie\s*$")]
 
 
+ALTROVE = re.compile(r"anticorruzione\.it|normattiva|gazzettaufficiale|europa\.eu|facebook|instagram|twitter|youtube|google|linkedin|whatsapp|telegram|traspare\.com|acquistitelematici|acquistinretepa", re.I)     # altri siti generali, o piattaforme che non si leggono
+
+
 def cerca_nel_sito(html, base, cig, titolo, get, max_pagine=28):
     """Dalla pagina iniziale dell'ente alla pagina della nostra gara, come farebbe una persona: sezioni bandi/avvisi, poi il titolo o il CIG.
     Si accetta SOLO una pagina che nomina il CIG o ha il titolo della gara: mai documenti presi a caso."""
@@ -245,13 +248,17 @@ def cerca_nel_sito(html, base, cig, titolo, get, max_pagine=28):
             som = somiglia(titolo, x + " " + unquote(urlparse(l).path).replace("-", " "))
             if som >= .6 or (cig and (cig in x or cig.lower() in l.lower())):
                 visti.add(l.rstrip("/")); coda.append((-20 - som, len(coda), l, prof)); continue
-            if re.search(r"\.(?:pdf|zip|p7m|docx?|xlsx?|jpe?g|png)(?:$|\?)", l, re.I) or not urlparse(l).netloc.lower().split(":")[0].endswith(radice):
+            if re.search(r"\.(?:pdf|zip|p7m|docx?|xlsx?|jpe?g|png)(?:$|\?)", l, re.I):
+                continue
+            # "Amministrazione trasparente" e "Bandi di gara" stanno spesso su un altro indirizzo (gestionale dell'ente): si segue solo il link con quel nome
+            fuori = not urlparse(l).netloc.lower().split(":")[0].endswith(radice)
+            if fuori and (prof > 1 or not any(re.search(reg, x.strip(), re.I) for _, reg in SEZIONI) or ALTROVE.search(l)):
                 continue
             for v, reg in SEZIONI:
                 if re.search(reg, x.strip(), re.I) or re.search(reg, urlparse(l).path.replace("-", " "), re.I):
                     visti.add(l.rstrip("/")); coda.append((-v + prof, len(coda), l, prof + 1)); break
             else:
-                if prof and re.search(r"[?&]page=\d|/page/\d|pagina", l, re.I) and prof < 4:
+                if prof and not fuori and re.search(r"[?&]page=\d|/page/\d|pagina", l, re.I) and prof < 4:
                     visti.add(l.rstrip("/")); coda.append((-3 + prof, len(coda), l, prof + 1))
     esamina(html, base, 0)
     t0 = time.time()
@@ -446,7 +453,7 @@ def trova(url, cig, titolo, get):
         ELENCATI.clear()
         b = blocco_della_gara(html, fu, cig, titolo)
         el, passi = ([("url", x) for x in b], [fu]) if b else cerca_nel_sito(html, fu, cig, titolo, get)
-        PASSI[:] = passi[-12:]
+        PASSI[:] = passi[-12:] or ["nessuna sezione bandi trovata nella pagina iniziale"]
         ELENCATI[:] = [x[1] for x in el if x[0] == "url"]
         if el and el[0][0] == "ponte":
             return trova(el[0][1], cig, titolo, get)

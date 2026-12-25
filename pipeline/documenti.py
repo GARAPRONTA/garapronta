@@ -2129,6 +2129,7 @@ def vps_giro(falliti, unici, titoli, base):
         os.makedirs(base, exist_ok=True)
         tar = subprocess.run(ssh + [f"tar czf - -C /tmp/gp_{tag} ."], capture_output=True, timeout=600).stdout
         subprocess.run(["tar", "xzf", "-", "-C", base], input=tar, check=True)
+    subprocess.run(ssh + [f"rm -rf /tmp/gp_{tag} /opt/garapronta/vps_{tag}.tsv"], capture_output=True, timeout=120)      # la cartella temporanea di questo giro
     return ok
 
 
@@ -2354,6 +2355,12 @@ def main():
             except Exception as e:
                 print(f"  Server italiano non disponibile (sito ente): {e}", flush=True)
         print(f"  sito dell'ente: {sum(1 for v in da_sito if risultati[da_sito[v]]['esito'] == 'ok')} recuperate", flush=True)
+    # documenti di gara scaricati, manca solo il progetto messo su un cloud: la gara è letta ma INCOMPLETA (non "fallita"), e la scheda dice cosa manca
+    for u, x in risultati.items():
+        if x["esito"].startswith("progetto su cloud") and x.get("file"):
+            x["esito"], x["mancanti"] = "ok", max(1, x.get("mancanti") or 0)
+            if not x.get("non_scesi"):
+                x["non_scesi"] = ["progetto indicato con un link nei documenti di gara: non scaricato"]
     esiti, per_piatt, rapporto = Counter(), {}, []
     for cig, url, tip in righe:
         r = risultati[url]
