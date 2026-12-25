@@ -8,7 +8,7 @@ Uso: trova(url, cig, titolo, get) -> lista di elementi:
 import base64, json, re, time
 import unicodedata
 from html import unescape
-from urllib.parse import urlencode, urljoin, urlparse, parse_qs, unquote
+from urllib.parse import urljoin, urlparse, parse_qs, unquote
 
 JS_START = """async (tid) => {
   const j = async u => { const r = await fetch(u); return r.ok ? r.json() : null };
@@ -33,6 +33,7 @@ JS_START = """async (tid) => {
 
 CLOUD = re.compile(r"^https?://[^\s\"'<>]*(?:/index\.php/s/[A-Za-z0-9]{8,}|/s/[A-Za-z0-9]{12,}$|/files/public/link/|dropbox\.com/|"
                    r"drive\.google\.com/|sharepoint\.com/|1drv\.ms/|we\.tl/|wetransfer\.com/)", re.I)
+UA = ""      # lo imposta documenti.py: ci presentiamo sempre come GaraPronta
 EST = (".pdf", ".p7m", ".zip", ".doc", ".docx", ".rtf", ".odt")
 PATTERN = [
     r"/?allegati/open\.php\?[^\"'\s<>]+",                                   # TuttoGare
@@ -306,24 +307,41 @@ def empulia(cig, titolo, get):
             if m:
                 out.append((_testo("<tr" + x[:m.start() + 4000]), urljoin(fu, unescape(m[1]).replace(" ", "%20"))))
         return out
-    pagine, nascosti = [prima], {unescape(a): unescape(b) for a, b in re.findall(r"<input[^>]+type=[\"']hidden[\"'][^>]+name=[\"']([^\"']+)[\"'][^>]*?value=[\"']([^\"']*)[\"']", prima, re.I)}
-    bersagli = list(dict.fromkeys(re.findall(r"__doPostBack\((?:'|&#39;)([^'&]*dgList\$ctl01\$ctl\d+)", prima)))
-    PASSI[:] = [f"empulia: {len(righe(prima))} bandi a pagina 1, altre pagine {len(bersagli)}"]
-    cand = []
-    for k in range(len(bersagli) + 1):
-        if k:
-            time.sleep(1.5)
-            st, h, body, _ = get(base, method="POST", data=urlencode({**nascosti, "__EVENTTARGET": bersagli[k - 1], "__EVENTARGUMENT": ""}).encode(),
-                                 headers={"content-type": "application/x-www-form-urlencoded"})
-            pagine.append(body.decode("utf-8", "ignore") if st == 200 else "")
-            PASSI.append(f"pagina {k + 1}: risposta {st}, {len(righe(pagine[-1]))} bandi")
-        for t, u in righe(pagine[-1]):
+    def scegli(html):
+        """Mette da parte i dettagli possibili; vero se il CIG è proprio in questo elenco."""
+        for t, u in righe(html):
             if cig in t:
                 cand.insert(0, u)
-            elif somiglia(titolo, t) >= .6:
+                return True
+            if somiglia(titolo, t) >= .6:
                 cand.append(u)
-        if cand and cig in " ".join(t for t, u in righe(pagine[-1]) if u == cand[0]):
-            break
+        return False
+    cand = []
+    PASSI[:] = [f"empulia: {len(righe(prima))} bandi a pagina 1"]
+    if not scegli(prima):
+        # le altre pagine si aprono solo con il pulsante della pagina (inviando il modulo a mano il portale risponde senza elenco)
+        try:
+            from playwright.sync_api import sync_playwright
+            with sync_playwright() as p:
+                b = p.chromium.launch()
+                pg = b.new_context(user_agent=UA or None, locale="it-IT").new_page()
+                try:
+                    pg.goto(base, wait_until="domcontentloaded", timeout=60000)
+                    for n in range(2, 16):
+                        time.sleep(1.5)
+                        l = pg.locator("a[href*='dgList$ctl01$ctl']").filter(has_text=re.compile(rf"^\s*{n}\s*$"))
+                        if not l.count():
+                            break
+                        with pg.expect_navigation(wait_until="domcontentloaded", timeout=60000):
+                            l.first.click()
+                        html = pg.content()
+                        PASSI.append(f"pagina {n}: {len(righe(html))} bandi")
+                        if scegli(html):
+                            break
+                finally:
+                    b.close()
+        except Exception as e:
+            PASSI.append(f"altre pagine non aperte: {type(e).__name__} {str(e)[:80]}")
     for u in cand[:4]:      # gare a più lotti: nell'elenco il CIG è vuoto, si controlla nel dettaglio
         st, h, body, fu2 = get(u)
         x = body.decode("utf-8", "ignore")
