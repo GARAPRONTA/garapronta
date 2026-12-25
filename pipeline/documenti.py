@@ -1747,9 +1747,11 @@ def carbonio(u, max_file=20):
 
 def scarica_esterno(u):
     """Scarica un progetto da un link di condivisione pubblico (stesso limite degli archivi)."""
-    req = urllib.request.Request(u, headers={"user-agent": UA})
+    # ci si presenta solo come GaraPronta: a chi sembra un browser Dropbox manda la pagina web, non il file (25/12/2026)
+    ua = "GaraPronta/1.0 (+https://garapronta.github.io/garapronta/)"
+    req = urllib.request.Request(u, headers={"user-agent": ua})
     with urllib.request.urlopen(req, timeout=180) as r:
-        buf = corpo(r, lambda da: urllib.request.urlopen(urllib.request.Request(u, headers={"user-agent": UA, "Range": f"bytes={da}-"}), timeout=60), MAX_ARCH)
+        buf = corpo(r, lambda da: urllib.request.urlopen(urllib.request.Request(u, headers={"user-agent": ua, "Range": f"bytes={da}-"}), timeout=60), MAX_ARCH)
         cd = r.headers.get("content-disposition") or ""
         m = re.search(r'filename\*?=(?:UTF-8\'\')?"?([^";]+)', cd)
         nome = unquote(m.group(1)) if m else "progetto_esterno" + (".zip" if buf[:2] == b"PK" else "")
@@ -1791,6 +1793,7 @@ def una(url, cart, cig="", titolo=""):
     esterni = [d for d in map(cloud_diretto, cloud_pagina) if d] + \
         link_esterni(files + gia, True)     # REGOLA: i link alla documentazione si seguono sempre
     esterni, presi, presi_url = list(dict.fromkeys(esterni)), 0, set()
+    elenco_gara = list(lettori.ELENCATI)      # i collegamenti delle pagine esterne (es. i 112 di Dropbox) non sono documenti della gara
     if cloud_pagina:
         print(f"[cloud] link cloud nella pagina della gara: {cloud_pagina[:3]}", file=sys.stderr)
     for u in esterni:
@@ -1838,6 +1841,7 @@ def una(url, cart, cig="", titolo=""):
             print(f"[cloud] browser: {len(fb)} file", file=sys.stderr)
         except Exception as e:
             print(f"[cloud] browser errore {e!r}"[:200], file=sys.stderr)
+    lettori.ELENCATI[:] = elenco_gara
     try:
         scad_p = scadenza_portale(url) if url.startswith("http") else None
     except Exception:
