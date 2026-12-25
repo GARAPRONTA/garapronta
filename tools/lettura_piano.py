@@ -63,6 +63,9 @@ def pubblica(c):
     R = S["resoconto"] = S.get("resoconto") if isinstance(S.get("resoconto"), dict) else {}
     S["chiarire"] = [dict(x, citazioni=[k for k in x.get("citazioni") or [] if isinstance(k, dict)]) for x in S.get("chiarire") or [] if isinstance(x, dict)]
     R["punti"] = [x for x in R.get("punti") or [] if isinstance(x, dict)]
+    for k in ("opere", "impianti", "punteggi"):          # campi dei settori impianti e servizi tecnici
+        if k in R:
+            R[k] = [x for x in R.get(k) or [] if isinstance(x, dict)]
     R["lavorazioni"] = [x for x in R.get("lavorazioni") or [] if isinstance(x, dict)]
     if not R.get("titolo") or not R.get("lavori") or not R["punti"]:
         sys.exit(f"{c}: SCHEDA INCOMPLETA, non pubblicata")
@@ -93,7 +96,7 @@ def pubblica(c):
 
 
 def fine(quando=""):
-    for a in (["tools/abbonati.py", "gare"], ["tools/controllo_certosino.py"], ["tools/abbonati.py", "schede"]):
+    for a in (["tools/abbonati.py", "gare"], ["tools/controllo_certosino.py"], ["tools/abbonati.py", "schede"], ["tools/settori_aperte.py", "schede"]):
         subprocess.run([sys.executable] + a, stdout=subprocess.DEVNULL, check=True)
     CA.stato()
     if quando == "mattino":        # il push di questo file fa partire l'email (invio.yml), anche se non c'erano gare nuove

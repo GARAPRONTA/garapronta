@@ -12,6 +12,7 @@ import os
 import datetime as dt, glob, gzip, itertools, json, re, sys
 BASE = __import__("os").environ.get("BASE_API", "prove_api")   # prove: prove_api/ · produzione: analisi/
 sys.path.insert(0, "pipeline")
+sys.path.insert(0, "tools")
 from coerenza import NUMX, _n, euro, migliori, totale_computo
 
 OGGI = dt.date.fromisoformat(os.environ["OGGI"]) if os.environ.get("OGGI") else dt.date.today()
@@ -58,6 +59,12 @@ def anac(cig):
         r = giro(json.load(open(f)))
         if r:
             return r
+    # le gare di servizi (impianti, servizi tecnici) non sono in g/aperte: importo e scadenza dall'avviso ANAC
+    import istruzioni_settori as IS
+    x = IS.avviso(cig)
+    if x:
+        s = x[2].get("scadenza") or x[1].get("scadenza") or ""
+        return {"cig": cig, "v": x[2].get("valore"), "s": s[:10] or None}
     return {}
 
 

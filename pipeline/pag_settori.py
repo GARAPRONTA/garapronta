@@ -3,7 +3,7 @@ Tutti i numeri vengono dagli avvisi ANAC degli ultimi 12 mesi (indici/settori.js
 import glob, gzip, html, json, os, re
 from collections import Counter
 from datetime import date, datetime, timedelta
-import garapronta as g, settori as S
+import garapronta as g, pag_letto as PL, settori as S
 
 e = html.escape
 ARIA = "Avvisi ANAC degli ultimi 12 mesi (CC BY 4.0)"
@@ -157,9 +157,8 @@ def blocco_opere(docs):
 def pagina(a, it, tipo):
     settore, spec = S.di(a, it)
     cig, docs = it.get("cig") or "", docs_di(it.get("cig") or "")
-    tit, res = titolo_di(a, it), {}
-    if cig in g.RESOCONTI:
-        res, _ = g.resoconto_certo(it)
+    tit, ver = titolo_di(a, it), g.campi_in_verifica(cig)
+    res, avviso_doc = g.resoconto_certo(it)
     luogo = " · ".join(dict.fromkeys(x for x in [it.get("istat") and str(it["istat"]).title(), ", ".join(S.regioni_di(a, it))] if x))
     uff = " — ".join(dict.fromkeys(x for x in (re.sub(r"\s+", " ", a.get("titolo") or "").strip(), re.sub(r"\s+", " ", it.get("descr") or "").strip()) if x)) or tit
     fratelli = [x for x in a.get("items") or [] if x.get("cig") and x["cig"] != cig and S.di(a, x)]
@@ -175,6 +174,11 @@ def pagina(a, it, tipo):
     d, gg = g.giorni_a(g.scad_di(it, a) or "")
     ora = d and (d.hour, d.minute) != (0, 0)
     scad = (f"{d:%d/%m/%Y %H:%M}" if ora else f"{d:%d/%m/%Y}") + (f" · tra {gg} giorni" if gg >= 0 else " · scaduta") if d else "Non indicata"
+    if "scadenza" in ver:
+        scad = "in verifica · controlla sul portale dell'ente"
+    elif d and "ora" in ver:
+        scad = f"{d:%d/%m/%Y} · ora in verifica"
+    manca = g.riga_non_pubblicati(it) if res else ""
     rq = {k: v for k, v in (g.requisiti_gara(it) or {}).items() if k in ("sopralluogo", "chiarimenti")}
     date_ = g.blocco_date(a, it, rq)
     dur = S.durata(docs)
@@ -182,22 +186,25 @@ def pagina(a, it, tipo):
     crit = {"prezzo": "Prezzo più basso", "oepv": "Qualità e prezzo (offerta economicamente più vantaggiosa)"}.get(g.criterio(it))
     r = g._RAPPORTI.get(cig) or {}
     n_doc = f'{len(docs)} documenti scaricati e letti dal programma' if docs else "Non ancora scaricati: aprili dal portale"
-    punti = "".join(f'<tr><th>{e(p.get("t", ""))}</th><td>{e(p.get("v", ""))}{("<small>" + e(p["fonte"]) + "</small>") if p.get("fonte") else ""}</td></tr>' for p in res.get("punti") or [])
     elenco = "".join(f"<li>{e(x)}</li>" for x in dict.fromkeys(re.sub(r"^.*/", "", x.get("nome") or "") for x in docs[:60]) if x and "PAGINA DELLA GARA" not in x)
     corpo = f"""<div class="card"><div class="ente">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <h1>{e(res.get("titolo") or g._breve(tit, 190))}</h1><div class="imp">{importo(it.get("valore"))}</div>
 <span class="pill b">{"Indagine di mercato · candidati per essere invitato" if tipo == "indagine" else "Gara aperta"}</span>{"".join(f'<span class="pill">{e(x)}</span>' for x in spec)}<span class="pill">Scadenza {e(scad)}</span>
 {f'<h2>Cosa chiedono</h2><p>{e(res["lavori"])}</p>' if res.get("lavori") else ""}
+{f'<p style="color:#c2410c;font-size:14px;margin-top:14px">⏳ {e(avviso_doc)}</p>' if avviso_doc and not res else ""}
+{f'<p style="color:#b45309;font-size:14px;margin-top:14px"><b>📄 Cosa manca ·</b> {e(manca)}</p>' if manca else ""}
 <h2>Oggetto ufficiale</h2><p class="uff">{e(uff)}</p>
 <div style="margin-top:22px"><a class="btn" style="margin-right:8px" href="{e(a.get("link") or g.SITE)}">Apri i documenti di gara</a>
 {f'<a class="btn" style="background:#f0f0f3;color:#1d1d1f;margin-right:8px" href="{e(g.url_anac(a))}">Avviso ufficiale ANAC</a>' if g.url_anac(a) else ''}</div></div>
+{PL.breve(res)}
 {date_}
+{PL.tabelle(res)}
+{PL.chiarire(cig, rq) if res else ""}
 {lotti}
-{blocco_opere(docs) if settore == S.TECNICI else ""}
-{blocco_compenso(it, docs) if settore == S.TECNICI else ""}
+{blocco_opere(docs) if settore == S.TECNICI and not res.get("opere") else ""}
+{blocco_compenso(it, docs) if settore == S.TECNICI and not re.search("concorso di (?:progettazione|idee)", uff, re.I) else ""}
 {blocco_ente(a, settore, spec)}
 {blocco_simili(a, it, settore, spec)}
-{f'<div class="card"><h2 style="margin-top:0;color:#007aff">In breve · letto dai documenti di gara</h2><table>{punti}</table></div>' if punti else ""}
 <div class="card"><table><tr><th>Ente</th><td>{e(a.get("ente") or "")}</td></tr><tr><th>CIG</th><td>{e(cig)}</td></tr>
 <tr><th>Settore</th><td>{e(settore)}</td></tr>{f'<tr><th>Categoria CPV</th><td>{e(str(it.get("cpv")))}</td></tr>' if it.get("cpv") else ""}
 <tr><th>Procedura</th><td>{e(a.get("procedura") or ("Indagine di mercato" if tipo == "indagine" else "Bando"))}</td></tr>{f"<tr><th>Criterio</th><td>{e(crit)}</td></tr>" if crit else ""}
@@ -205,7 +212,7 @@ def pagina(a, it, tipo):
 <p class="f">Fonte: Piattaforma di pubblicità legale ANAC (CC BY 4.0). Controlla sempre i documenti ufficiali prima di partecipare. · <a href="{g.SITE}privacy.html" style="color:#86868b">Privacy</a></p>"""
     return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(g._breve(res.get("titolo") or tit, 90))} · GaraPronta</title><meta name="robots" content="noindex">
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet"><style>{CSS}</style></head><body><div class="w">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet"><style>{CSS}{PL.CSS}</style></head><body><div class="w">
 <header><a href="{g.SITE}">● GaraPronta</a></header>
 {corpo}
 </div></body></html>"""
@@ -291,9 +298,9 @@ def _scheda(a, it, spec, tipo, lotti=1, tot=0):
     return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;background:#ffffff;border-radius:22px;border:1px solid #ececf0">
 <tr><td style="padding:20px 22px;border-left:4px solid {g.BLU if tipo == "indagine" else "#34c759"};border-radius:22px">
 <div style="font-size:12px;color:{g.INK3};margin-bottom:6px">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
-<div style="font-size:17px;font-weight:650;line-height:1.3;color:{g.INK};letter-spacing:-.01em;margin-bottom:12px"><a href="{e(link)}" style="color:{g.INK};text-decoration:none">{e(g._breve(titolo_di(a, it), 170))}</a></div>
+<div style="font-size:17px;font-weight:650;line-height:1.3;color:{g.INK};letter-spacing:-.01em;margin-bottom:12px"><a href="{e(link)}" style="color:{g.INK};text-decoration:none">{e(g._breve(PL.reso(it.get("cig")).get("titolo") or titolo_di(a, it), 170))}</a></div>
 <div style="font-size:26px;font-weight:700;letter-spacing:-.03em;color:{g.INK}">{importo(tot or it.get("valore"))}{f'<span style="font-size:13px;font-weight:500;letter-spacing:0;color:{g.INK2}"> in {lotti} lotti</span>' if lotti > 1 else ""}</div>
-<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{ente}
+<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{PL.in_email(it.get("cig"))}{ente}
 <div style="margin-top:16px"><a href="{e(link)}" style="display:inline-block;background:{g.BLU};border-radius:999px;padding:10px 18px;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none">Apri la scheda</a>
 &nbsp; <a href="{e(a.get("link") or g.SITE)}" style="font-size:12px;color:{g.INK2};text-decoration:none">Documenti ›</a></div></td></tr></table>"""
 

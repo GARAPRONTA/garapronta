@@ -1,0 +1,82 @@
+"""Pezzi della scheda di impianti e servizi tecnici che vengono dalla LETTURA COMPLETA dei documenti (resoconti/ e coerenza2/)."""
+import glob, html, json
+import garapronta as g
+
+e = html.escape
+CSS = """.att li{color:#c2410c;font-size:14px;margin:4px 0} .dc{border:1px solid #fde2d0;background:#fff8f3;border-radius:18px;padding:16px 16px 14px;margin-top:12px} .dc b{color:#c2410c}
+.q{background:#fff;border:1px solid #e5e5ea;border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px;line-height:1.5}
+.cit{font-size:13px;color:#3a3a3c;margin-top:8px;padding-left:10px;border-left:3px solid #fdba8c} .cit span{display:block;font-size:11px;color:#86868b;text-transform:uppercase;letter-spacing:.03em}
+.cp{margin-top:10px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 13px Inter,sans-serif;padding:9px 16px;cursor:pointer}
+"""
+
+
+def chiarire(cig, rq):
+    """Contraddizioni trovate leggendo tutti i documenti: solo quelle con le frasi ritrovate parola per parola."""
+    coe = g.coerenza_documenti(cig)
+    if not coe or not coe.get("chiarire"):
+        return ""
+    t = ((rq or {}).get("chiarimenti") or {}).get("termine")
+    t = t.strftime("%d/%m/%Y") if hasattr(t, "strftime") else t
+    dc = ""
+    for i, x in enumerate(coe["chiarire"]):
+        cit = "".join(f'<p class="cit"><span>{e(c.get("dove") or c.get("doc") or "")}</span>«{e(c["testo"])}»</p>' for c in x.get("citazioni") or [])
+        copia = f"navigator.clipboard.writeText(document.getElementById('q{i}').innerText);this.textContent='Copiata ✓'"
+        dc += (f'<div class="dc"><b>{e(x["titolo"])}</b><p class="uff" style="margin-top:4px">{e(x["dettaglio"])}</p>{cit}'
+               f'<div class="q" id="q{i}">{e(x["domanda"])}</div><button class="cp" type="button" onclick="{copia}">Copia la domanda</button></div>')
+    entro = f"entro il <b>{e(str(t))}</b>" if t else "entro il termine per i chiarimenti"
+    return (f'<div class="card" id="chiarire"><h2 style="margin-top:0;color:#c2410c">Da chiarire prima dell\'offerta ({len(coe["chiarire"])})</h2>'
+            f'<p class="uff">Punti in cui i documenti si contraddicono o non sono chiari. La domanda per l\'ente è già scritta: mandala {entro}.</p>{dc}</div>')
+
+
+def breve(res):
+    if not res.get("punti"):
+        return ""
+    righe = "".join(f'<tr><th>{e(p.get("t", ""))}</th><td>{e(p.get("v", ""))}{("<small>" + e(p["fonte"]) + "</small>") if p.get("fonte") else ""}</td></tr>' for p in res["punti"])
+    att = "".join(f"<li>{e(x)}</li>" for x in res.get("attenzione") or [])
+    return ('<div class="card" id="breve"><h2 style="margin-top:0;color:#007aff">In breve · letto dai documenti di gara</h2>'
+            f'<table>{righe}</table>{f"""<h2>Attenzione</h2><ul class="att" style="padding-left:20px;margin:0">{att}</ul>""" if att else ""}</div>')
+
+
+def tabelle(res):
+    """ID opere con gli importi, impianti da mantenere, punteggi."""
+    T = lambda x: e(str(x if x is not None else ""))
+    out = ""
+    if res.get("opere"):
+        out += ('<div class="card" id="opere"><h2 style="margin-top:0;color:#007aff">Le opere dell\'incarico</h2><p class="uff">ID opere e importi scritti nei documenti: '
+                'controlla di avere servizi svolti in questi ID.</p><table class="u" style="margin-top:8px"><tr><th>ID</th><th>Opera</th><th style="text-align:right">Importo</th></tr>' +
+                "".join(f'<tr><td><b>{T(x.get("id"))}</b></td><td>{T(x.get("cosa"))}</td><td style="text-align:right;white-space:nowrap">{T(x.get("importo"))}</td></tr>' for x in res["opere"]) + "</table></div>")
+    if res.get("impianti"):
+        out += ('<div class="card" id="impianti"><h2 style="margin-top:0;color:#007aff">Cosa c\'è da mantenere</h2><table>' +
+                "".join(f'<tr><td>{T(x.get("cosa"))}</td><td style="text-align:right"><b>{T(x.get("quanti"))}</b></td></tr>' for x in res["impianti"]) + "</table></div>")
+    pt = [x for x in res.get("punteggi") or [] if isinstance(x.get("punti"), (int, float)) and x["punti"] > 0]
+    if pt:
+        mx = max(x["punti"] for x in pt)
+        out += '<div class="card" id="punteggi"><h2 style="margin-top:0;color:#007aff">Dove si vincono i punti</h2>' + "".join(
+            f'<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span>{T(x.get("criterio"))}</span><b>{g.virgola(x["punti"])}</b></div>'
+            f'<div style="height:6px;background:#f0f0f3;border-radius:3px;margin-top:4px"><div style="height:6px;width:{round(x["punti"] / mx * 100)}%;background:#007aff;border-radius:3px"></div></div></div>'
+            for x in pt) + f'<p class="f" style="text-align:left;margin-top:12px">Punti su {g.virgola(sum(x["punti"] for x in pt))}, dai documenti di gara.</p></div>'
+    return out
+
+
+_R = {}
+
+
+def reso(cig):
+    """Scheda letta dai documenti, se c'è (per l'email)."""
+    if not _R:
+        _R["_"] = {}
+        for f in sorted(glob.glob("resoconti/*/*/*.json"))[-60:]:
+            try:
+                _R.update(json.load(open(f)))
+            except Exception:
+                pass
+    return _R.get(cig) or {}
+
+
+def in_email(cig):
+    R = reso(cig)
+    if not R.get("lavori"):
+        return ""
+    n = len((g._fase2(cig) or {}).get("chiarire") or [])
+    return (f'<div style="font-size:14px;color:{g.INK};line-height:1.5;margin:12px 0 0"><b style="color:{g.BLU}">Cosa chiedono ·</b> {e(R["lavori"])}</div>' +
+            (f'<div style="font-size:12px;color:#c2410c;margin-top:8px">⚠️ <b>{n} {"punto" if n == 1 else "punti"} da chiarire prima dell\'offerta</b>, con la domanda già scritta</div>' if n else ""))

@@ -95,6 +95,15 @@ def controlla(cig, a, it, res, chiarire):
         if not any(abs(n / valore - 1) < .02 for n in nn) and not any(.45 < n / valore < 1.35 for n in nn):
             err.append(("importo", f"ANAC dice {valore:,.0f} €, nei documenti letti il più vicino è {min(nn, key=lambda n: abs(n - valore)):,.0f} €".replace(",", ".")))
 
+    if (it.get("natura") or "").lower() == "servizi":        # niente SOA né computo: restano i controlli su valori vuoti e sezioni
+        if chiarire and "Da chiarire prima dell'offerta" not in t:
+            err.append(("chiarire", f"{chiarire} punti da chiarire trovati ma non mostrati"))
+        if re.search(r"\bNone\b|\bnan\b|\bNaN\b|undefined|\{[a-z_]+\}|/1970\b", t) or G._NOTA_INTERNA.search(t):
+            err.append(("pagina", "c'è un valore vuoto o una nota interna nella pagina"))
+        if res.get("lavori") and G.resoconto_certo(it)[0] and "Cosa chiedono" not in t:
+            err.append(("pagina", "l'analisi c'è ma nella scheda manca 'Cosa chiedono'"))
+        return err
+
     # 4. SOA: classifica della tabella contro quella scritta nei documenti (il quinto permette un gradino in meno)
     if not ok("soa"):
         scala, scritte = list(G.CLASSI), G.classi_analisi(it)

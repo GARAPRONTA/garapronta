@@ -44,6 +44,7 @@ jobs:
           python tools/abbonati.py gare | tail -1 || true
           python tools/controllo_certosino.py | tail -1 || true
           python pipeline/garapronta.py
+          python tools/settori_aperte.py schede | tail -1 || true
           # ultimo controllo sul prodotto finito: pagina = analisi = ANAC. Non blocca mai l'email: se si rompe, arriva l'avviso
           timeout 420 python tools/controllo_finale.py || echo "Controllo finale non riuscito"
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"

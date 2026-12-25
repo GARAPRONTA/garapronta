@@ -133,6 +133,10 @@ def materiale(cig, giorno):
     P = json.load(open(f"{BASE}/{cig}/pacchetto_v2.json"))
     B = CC.js(f"{BASE}/{cig}/bozza_v2.json")
     gara = json.load(open("abbonati/gare.json"))["gare"].get(cig, {})
+    if not gara:
+        import istruzioni_settori as IS
+        x = IS.avviso(cig)
+        gara = {"ente": x[1].get("ente"), "titolo": x[2].get("descr") or x[1].get("titolo")} if x else {}
     return {"cig": cig, "ente": gara.get("ente"), "oggetto": gara.get("titolo"),
             "controlli_del_programma": fin["controlli"], "correzioni_del_programma": fin["correzioni"],
             "dati": {k: v for k, v in B.items() if isinstance(v, dict) and "valore" in v},
@@ -162,7 +166,7 @@ def controlla_scheda(cig, S):
             tenuti.append(dict(x, citazioni=cits))
     S["chiarire"] = tenuti
     R = S.get("resoconto") or {}
-    testo_scheda = json.dumps({k: R.get(k) for k in ("lavori", "punti", "attenzione")}, ensure_ascii=False)
+    testo_scheda = json.dumps({k: R.get(k) for k in ("lavori", "punti", "attenzione", "opere", "impianti")}, ensure_ascii=False)
     # stessi numeri e date scritti in modo diverso: "19´744,45" = 19.744,45 · "18.01.2027" = 18/01/2027
     t_orig = orig[0] + " " + " ".join(re.sub(r"[´'’]", ".", x) for x in re.findall(r"\d{1,3}(?:[´'’]\d{3})+(?:,\d+)?", orig[0])) \
         + " " + " ".join("/".join(x) for x in re.findall(r"\b(\d{1,2})[.\-/]+(\d{1,2})[.\-/]+(20\d\d)\b", orig[0]))
@@ -177,6 +181,9 @@ def controlla_scheda(cig, S):
     q = [l.get("quota") for l in R.get("lavorazioni") or [] if isinstance(l.get("quota"), (int, float))]
     if q and not 85 <= sum(q) <= 101:
         numeri_assenti.append(f"quote lavorazioni sommano a {sum(q)}")
+    pt = [x.get("punti") for x in R.get("punteggi") or [] if isinstance(x, dict) and isinstance(x.get("punti"), (int, float))]
+    if pt and abs(sum(pt) - 100) > 0.01:
+        numeri_assenti.append(f"punteggi sommano a {sum(pt)} e non a 100")
     return scartati, numeri_assenti
 
 

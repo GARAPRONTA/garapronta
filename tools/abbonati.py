@@ -51,7 +51,7 @@ def profili():
     out = []
     for p in json.load(open("pipeline/abbonati.json"))["abbonati"]:
         soa, classi = g.leggi_soa(p["soa"])
-        out.append({**p, "soa": soa, "classi": classi, "settore": "Lavori edili", "enti": [], "no_enti": []})
+        out.append({**p, "soa": soa, "classi": classi, "settore": p.get("settore") or "Lavori edili", "enti": [], "no_enti": []})
     return out
 
 
@@ -88,7 +88,18 @@ def gare():
     for cig, (giorno, a, it) in tutte.items():
         per_giorno[giorno].append(dict(a, items=[it]))
     out = {}
+    import settori as S
+    aperte_settori = None
     for p in profili():
+        if p["settore"] in S.ATTIVI:
+            import settori_aperte as SA
+            aperte_settori = aperte_settori or SA.aperte()
+            for gi, a, it, _ in SA.per_utente(aperte_settori, p):
+                x = out.setdefault(it["cig"], {"giorno": gi, "ente": a.get("ente"), "titolo": (it.get("descr") or a.get("titolo") or "")[:120],
+                                               "link": a.get("link"), "abbonati": [], "settore": p["settore"] if (it.get("natura") or "").lower() != "lavori" else "Lavori edili"})
+                if p["piva"] not in x["abbonati"]:
+                    x["abbonati"].append(p["piva"])
+            continue
         avvisi = [a for l in per_giorno.values() for a in l]
         b, i, _, _ = g.per_iscritto(avvisi, p)
         # giorno per giorno, come nella mail: entrano anche le gare delle regioni vicine che la mail di quel giorno ha mandato
@@ -127,7 +138,7 @@ def documenti():
     for cig, x in out.items():
         if x["documenti"].startswith(NON_RIPROVARE):
             continue
-        if os.environ.get("TUTTE") or x["documenti"] != "ok" or x["parziale"] or not x["computo"]:   # TUTTE=1: si riscaricano tutte
+        if os.environ.get("TUTTE") or x["documenti"] != "ok" or x["parziale"] or (not x["computo"] and x.get("settore", "Lavori edili") == "Lavori edili"):   # TUTTE=1: si riscaricano tutte
             da_fare[x["giorno"]].append(cig)
     for giorno, cigs in sorted(da_fare.items()):
         d = datetime.strptime(giorno, "%Y/%m/%d").strftime("%d/%m/%Y")

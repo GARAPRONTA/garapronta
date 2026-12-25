@@ -17,7 +17,7 @@ os.environ["BASE_API"] = os.environ.get("BASE_MAX", "prove_max")
 os.environ.setdefault("ANTHROPIC_API_KEY", "non-usata")
 sys.path.insert(0, "tools")
 sys.path.insert(0, "pipeline")
-import lettura_api as L1, lettura_api2 as L2, controlli_codice as CC, catena as CA, revisione_api as RV
+import lettura_api as L1, lettura_api2 as L2, controlli_codice as CC, catena as CA, revisione_api as RV, istruzioni_settori as IS
 
 B = os.environ["BASE_API"]
 
@@ -41,11 +41,13 @@ def prepara(c):
     parti = L1.parti(c)
     for i, t in enumerate(parti):
         open(f"{p}/parti/parte_{i + 1:03d}.txt", "w").write(f"Gara CIG {c}, parte {i + 1} di {len(parti)}.\n\n{t}")
-    open(f"{p}/istruzioni/1_lettura.txt", "w").write(L1.SYS_LETTORE)
-    open(f"{p}/istruzioni/2_bozza.txt", "w").write(L2.SYS_BOZZA)
-    open(f"{p}/istruzioni/3_verifica.txt", "w").write(L2.SYS_VERIFICA)
-    open(f"{p}/istruzioni/4_scheda.txt", "w").write(CA.SYS_SCHEDA)
-    open(f"{p}/istruzioni/5_revisione.txt", "w").write(RV.SYS)
+    I = {"1_lettura": L1.SYS_LETTORE, "2_bozza": L2.SYS_BOZZA, "3_verifica": L2.SYS_VERIFICA, "4_scheda": CA.SYS_SCHEDA, "5_revisione": RV.SYS}
+    sett = IS.settore(c)
+    if sett:          # impianti-manutenzioni e servizi tecnici: stesse regole, campi e scheda del loro settore
+        I = IS.istruzioni(sett, *I.values(), L1.CAMPI)
+        print(f"{c}: istruzioni per {sett}")
+    for k, t in I.items():
+        open(f"{p}/istruzioni/{k}.txt", "w").write(t)
     print(f"{c}: {len(parti)} parti, {sum(map(len, parti)):,} caratteri")
 
 
@@ -61,7 +63,7 @@ def bozza_input(c):
 def verifica_input(c):
     p = d(c)
     bozza = CC.js(f"{p}/bozza_v2.json")
-    pac = L2.pacchetto(c, bozza, L2.originali(c))
+    pac = L2.pacchetto(c, bozza, L2.originali(c), IS.CHIAVI.get(IS.settore(c)))
     json.dump(pac, open(f"{p}/pacchetto_v2.json", "w"), ensure_ascii=False, indent=1)
     json.dump(pac, open(f"{p}/input_verifica.json", "w"), ensure_ascii=False)
     print(f"{c}: pacchetto con {len(pac['contraddizioni'])} discordanze candidate")

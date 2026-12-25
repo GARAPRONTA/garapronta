@@ -93,8 +93,8 @@ def contesto(cit, orig):
     return t[max(0, i - 300): i + len(c) + 300]
 
 
-def pacchetto(cig, bozza, orig):
-    chiave = ["importo_totale", "lavori_a_ribasso", "manodopera", "oneri_sicurezza", "corpo_misura", "durata",
+def pacchetto(cig, bozza, orig, chiave=None):
+    chiave = chiave or ["importo_totale", "lavori_a_ribasso", "manodopera", "oneri_sicurezza", "corpo_misura", "durata",
               "soa_categorie_classifiche", "criterio", "sopralluogo", "scadenza_offerte", "scadenza_quesiti",
               "garanzie_polizze", "committente", "foro_controversie", "subappalto"]
 
