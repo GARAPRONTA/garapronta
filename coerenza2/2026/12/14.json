@@ -50,60 +50,92 @@
   "ok": [],
   "chiarire": [
    {
-    "titolo": "Il DUVRI allegato sembra riferito a un altro intervento",
-    "dettaglio": "Il DUVRI, redatto il 23/10/2025, indica come oggetto la ristrutturazione interna dell'edificio 171, mentre l'autocertificazione parla di restauro presso gli edifici di P.G. I costi di sicurezza da interferenza (€ 173.807,71 per il Lotto 2) non sono ribassabili e non sono verificati in anomalia: se il DUVRI non è questo, rischi e costi potrebbero essere sottostimati.",
-    "domanda": "Il DUVRI allegato (ALL 4) si riferisce a questo appalto? Potete fornire il DUVRI corretto per gli Edifici C, D, E, con elenco degli edifici e planimetria?",
+    "titolo": "Prezzo fisso o revisione prezzi? Testi in contrasto",
+    "dettaglio": "Il disciplinare dice che il prezzo è fisso, ma prevede anche la revisione oltre il 5%, all'80% della variazione, con indici dei prezzi al consumo. Il Mod. 3 parla invece dell'80% della sola eccedenza e richiama l'art. 29 del DL 4/2022; il Mod. 1b fa rinunciare a ogni azione sui rincari. Da questo dipende quanta parte dei rincari resta all'impresa.",
+    "domanda": "Quale disciplina di revisione prezzi si applica ai lavori ai sensi dell'art. 60 del D.Lgs. 36/2023, con quali soglia, percentuale e indici? Si conferma che il par. 17 del disciplinare, il punto 10 del Mod. 1b e il Mod. 3 non la limitano? Quale testo prevale tra il par. 3.2, il par. 17 e l'art. 2.21.1 del CSA?",
+    "citazioni": [
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, § 17",
+      "testo": "Il prezzo così determinato deve rimanere fisso e invariato per tutta la durata dell’appalto."
+     },
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, § 3.2",
+      "testo": "i prezzi sono aggiornati, nella misura dell’ottanta per cento della variazione, in relazione alle prestazioni da eseguire."
+     },
+     {
+      "doc": "MOD 1b_MOD DICHIARAZIONI INTEGRATIVE.pdf",
+      "dove": "Mod. 1b, punto 10",
+      "testo": "rinunciando fin d’ora a qualsiasi azione o eccezione in merito"
+     },
+     {
+      "doc": "MOD 3_Dichiarazione revisione prezzi.pdf",
+      "dove": "Mod. 3",
+      "testo": "e comunque in misura pari all’80 per cento di detta eccedenza"
+     }
+    ]
+   },
+   {
+    "titolo": "Formula del punteggio prezzo da confermare",
+    "dettaglio": "La formula Ci = Rmax / Ra è detta di \"interpolazione lineare\" e definisce entrambi i termini come \"importo ribassato\". Letta sui prezzi offerti, riduce molto le differenze tra le offerte sui 20 punti; riferita ai ribassi, così come scritta darebbe coefficienti superiori a uno per i ribassi minori. La scelta del ribasso dipende da questo.",
+    "domanda": "Nella formula Ci = Rmax / Ra, i termini Ra e Rmax indicano il ribasso offerto o il prezzo risultante dopo il ribasso? Si chiede di confermare la formula corretta, con un esempio numerico.",
+    "citazioni": [
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, § 18.3",
+      "testo": "Ci = Rmax / Ra"
+     },
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, § 18.3",
+      "testo": "Rmax = importo ribassato dell’offerta risultata tra tutte la più conveniente"
+     }
+    ]
+   },
+   {
+    "titolo": "Progettazione esecutiva: importo non indicato",
+    "dettaglio": "Il disciplinare applica il ribasso anche ai servizi di progettazione esecutiva, ma non ne indica il corrispettivo, e tra i documenti di gara c'è già un Progetto Esecutivo. Per il Lotto 2 è indicato solo l'importo ribassabile di € 1.861.802,59. Se la progettazione è a carico dell'impresa, incide sul prezzo e sui requisiti del progettista.",
+    "domanda": "La progettazione esecutiva è compresa nell'appalto del Lotto 2? In caso affermativo, quale ne è il corrispettivo, dove è compreso e quali requisiti deve avere il progettista?",
+    "citazioni": [
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, importi e ribasso",
+      "testo": "I ribassi si applicano contrattualmente all’importo dei lavori ed ai servizi di progettazione esecutiva posti a base di gara"
+     }
+    ]
+   },
+   {
+    "titolo": "Termine finale dell'Addendum PCM non riportato",
+    "dettaglio": "Il Lotto 2 ha 190 giorni dalla consegna, ma va rispettato in ogni caso il termine dell'Addendum alla convenzione del 22 dicembre 2023. La data di quel termine non è indicata. Il tempo reale per eseguire potrebbe essere più breve.",
+    "domanda": "Quale è il termine per la conclusione dell'intervento previsto dall'Addendum alla convenzione del 22 dicembre 2023? Prevale sui 190 giorni se la consegna dei lavori avviene in ritardo, e con quali conseguenze per l'appaltatore?",
+    "citazioni": [
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, § 3.1",
+      "testo": "L’esecuzione dei lavori dovrà in qualunque caso rispettare il termine per la conclusione dell’intervento come previsto nell’ “Addendum alla convenzione del 22 dicembre 2023”"
+     },
+     {
+      "doc": "Disciplinare di gara.pdf",
+      "dove": "Disciplinare, § 3.1",
+      "testo": "in 190 (cento novanta) giorni naturali consecutivi decorrenti dalla data del verbale di consegna dei lavori"
+     }
+    ]
+   },
+   {
+    "titolo": "Il DUVRI allegato parla di un altro edificio",
+    "dettaglio": "Il DUVRI precontrattuale, datato 23/10/2025, riguarda ristrutturazioni interne all'edificio 171. L'appalto riguarda invece il restauro degli edifici da A a E. Rischi, vincoli in area militare e costi per le interferenze potrebbero non corrispondere.",
+    "domanda": "Il DUVRI allegato, riferito all'edificio 171 e datato 23/10/2025, è quello di questo appalto? A quali edifici del Lotto 2 si riferisce e sarà aggiornato prima della consegna dei lavori?",
     "citazioni": [
      {
       "doc": "ALL 4_DUVRI Precontrattuale AM.pdf",
-      "dove": "ALL 4 DUVRI, frontespizio",
+      "dove": "DUVRI precontrattuale, oggetto",
       "testo": "Lavorazioni di ristrutturazione interna da eseguirsi presso edificio 171 di P.G"
      },
      {
-      "doc": "ALL 4_DUVRI Precontrattuale AM.pdf",
-      "dove": "ALL 4 DUVRI, autocertificazione",
-      "testo": "Lavorazioni di restauro da eseguirsi presso gli edifici di P.G"
-     }
-    ]
-   },
-   {
-    "titolo": "Chi è il committente e chi dà le istruzioni di cantiere",
-    "dettaglio": "Il codice di comportamento indica come stazione appaltante il Comune di Guidonia Montecelio, con RUP Arch. Fabbietti. Il DUVRI è intestato all'Aeronautica Militare - 60° Stormo, con RUP indicato diverso (T.Col De Paoli). I lavori sono in area militare, con accessi regolati e nessuna pretesa per i ritardi: sapere chi decide incide su tempi e costi.",
-    "domanda": "Chi è il committente e chi sono RUP e direttore dei lavori dell'appalto? Che ruolo ha l'Aeronautica Militare rispetto al DUVRI e alla gestione degli accessi in cantiere?",
-    "citazioni": [
-     {
-      "doc": "ALL 3_Codice di comportamento.pdf",
-      "dove": "ALL 3 Codice di comportamento, intestazione",
-      "testo": "ALLA STAZIONE APPALTANTE COMUNE DI GUIDONIA MONTECELIO"
-     },
-     {
-      "doc": "ALL 4_DUVRI Precontrattuale AM.pdf",
-      "dove": "ALL 4 DUVRI, §1",
-      "testo": "ragione sociale: AERONAUTICA MILITARE – 60° STORMO"
-     }
-    ]
-   },
-   {
-    "titolo": "CIG dei lotti ancora da assegnare",
-    "dettaglio": "Bando e disciplinare indicano i CIG dei lotti come 'da assegnare al termine della procedura'. Il contributo ANAC di € 60,00 per lotto è condizione di ammissibilità dell'offerta e va allegato.",
-    "domanda": "Quale CIG va indicato per il Lotto 2 per il pagamento del contributo ANAC e nei modelli di offerta?",
-    "citazioni": [
-     {
       "doc": "Disciplinare di gara.pdf",
-      "dove": "Disciplinare di gara, premesse",
-      "testo": "CIG Lotto 2: da assegnare al termine della procedura"
-     }
-    ]
-   },
-   {
-    "titolo": "Importo della garanzia provvisoria scritto in modo anomalo",
-    "dettaglio": "Per il Lotto 2 l'importo è scritto con un punto al posto della virgola; 1% di € 2.035.610,30 è € 20.356,10.",
-    "domanda": "Confermate che la garanzia provvisoria per il Lotto 2 è di € 20.356,10?",
-    "citazioni": [
-     {
-      "doc": "Disciplinare di gara.pdf",
-      "dove": "Disciplinare di gara, §10",
-      "testo": "€ 20.356.10 per il Lotto 2."
+      "dove": "Disciplinare, § 3",
+      "testo": "Lotto funzionale n. 2 - Edificio C Vasca idrodinamica + Edificio D Galleria del vento + Edificio E"
      }
     ]
    }
