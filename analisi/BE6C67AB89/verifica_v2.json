@@ -1,0 +1,183 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "Lavori € 880.437,16 (834.718,82 + 45.718,34) e valore della concessione € 1.151.062,84 IVA esclusa (incentivo CT 3.0 € 1.001.062,84 + canoni € 150.000,00): somme corrette. L'investimento complessivo è discordante (€ 1.019.081,58 nel disciplinare, € 1.132.355,29 nella determina)."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "€ 834.718,82 a base di gara, oneri di sicurezza € 45.718,34 esclusi dal ribasso; canone EPC € 7.500,00 annui soggetto a ribasso. Il ribasso è calcolato sull'importo comprensivo della manodopera. L'importo base di € 150.000,00 del portale corrisponde per cifra ai canoni di 20 anni, non ai lavori."
+  },
+  "manodopera": {
+   "esito": "dubbio",
+   "nota": "Il dato documentale è € 269.651,09 (disciplinare e determina concordi). Lo € 0,00 è un campo della pagina del portale, non una rettifica motivata, e non è credibile per lavori di ristrutturazione: indicare € 269.651,09 e chiedere conferma. Non presentarlo come valore rettificato."
+  },
+  "oneri_sicurezza": {
+   "esito": "dubbio",
+   "nota": "Il dato documentale è € 45.718,34 (disciplinare e determina concordi). Il valore del portale (€ 1.001.062,84) supera l'intero importo dei lavori e coincide con l'incentivo CT 3.0: è un evidente errore di compilazione, non una rettifica. Indicare € 45.718,34 e chiedere la correzione."
+  },
+  "corpo_misura": {
+   "esito": "dubbio",
+   "nota": "Nessun contesto originale disponibile: non si può confermare che il dato manchi. Verificare sullo schema di contratto e sul capitolato."
+  },
+  "durata": {
+   "esito": "dubbio",
+   "nota": "Confermati: lavori entro il 31/12/2027, gestione dal 01/01/2028 per 20 anni. La 'durata del procedimento: 9 mesi' non ha riscontro nei contesti: toglierla se non verificata."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "confermato",
+   "nota": "OG1 II € 488.300,45 prevalente, OS6 I € 96.219,42, OS28 I € 127.137,55, OS30 I € 123.061,40. La somma è € 834.718,82, quindi senza oneri di sicurezza, benché la tabella si intitoli 'comprensivo degli oneri per la sicurezza'. La percentuale 49% della prevalente è la quota subappaltabile, non il peso di OG1 (58,51%)."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "Offerta economicamente più vantaggiosa: 90 punti tecnica, 10 economica, soglia di sbarramento tecnica 60/90. Ammessa l'aggiudicazione con una sola offerta valida. Non suddiviso in lotti."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Obbligatorio; richiesta entro il 29/12/2026 ore 14:00 (portale). Bando e disciplinare riportano per refuso 2027. Le modalità (richiesta via PAD, nominativo, di persona, preavviso di 2 giorni) non compaiono nei contesti."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "07/01/2027 ore 10:00, concorde tra disciplinare, bando e portale. Il portale indica l'apertura alle 10:01; bando e disciplinare dicevano che la data sarebbe stata comunicata in piattaforma."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "30/12/2026 ore 12:00 (portale; bando e disciplinare riportano per refuso 2027). Risposte almeno 4 giorni prima della scadenza offerte."
+  },
+  "garanzie_polizze": {
+   "esito": "confermato",
+   "nota": "Provvisoria € 23.021,25 (2% di € 1.151.062,84), validità 180 giorni, a pena di esclusione. Riduzioni visibili nei contesti: 50% MPMI, 10% fideiussione su piattaforma o verificabile online, 20% certificazioni dell'allegato II.13. La riduzione 30% ISO 9000 non compare nei contesti. La polizza professionale (10% delle opere) è un requisito di capacità economica; la definitiva segue l'art. 117 sull'importo contrattuale."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "Comune di Castilenti ente concedente, C.U.C. Valfino centrale di committenza, RUP Geom. Biagio Lupinetti."
+  },
+  "foro_controversie": {
+   "esito": "dubbio",
+   "nota": "Il testo del disciplinare è riportato fedelmente, ma il TAR Abruzzo non ha una sede a Teramo: per la provincia di Teramo è competente il TAR Abruzzo, sede di L'Aquila. Il termine di 10 giorni riguarda solo le decisioni sulle richieste di oscuramento delle offerte, non tutte le decisioni di gara."
+  },
+  "subappalto": {
+   "esito": "confermato",
+   "nota": "Vietato se non indicato in offerta; OG1 subappaltabile fino al 49%, scorporabili al 100%; quota PMI almeno 20% salvo motivazione; responsabilità solidale."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Oneri per la sicurezza da interferenze: lavori o servizi tecnici",
+   "esito": "falsa",
+   "motivo": "Sono due voci diverse: € 45.718,34 riguarda i lavori, € 0,00 i servizi tecnici (progettazione).",
+   "perche_conta": "Nessun effetto: per i lavori gli oneri non ribassabili sono € 45.718,34.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Investimento complessivo",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare € 1.019.081,58, determina € 1.132.355,29 per la stessa voce (investimento complessivo); lo scarto è di € 113.273,71.",
+   "perche_conta": "L'investimento è la base del piano economico-finanziario e della valutazione di convenienza della concessione.",
+   "domanda_alla_stazione_appaltante": "Quale è l'investimento complessivo corretto del PFTE, € 1.019.081,58 o € 1.132.355,29, e da quali voci è composto?"
+  },
+  {
+   "titolo": "Costo della manodopera",
+   "esito": "vera_rilevante",
+   "motivo": "La pagina del portale riporta € 0,00 contro € 269.651,09 di disciplinare e determina. Il campo del portale appare compilato in modo errato.",
+   "perche_conta": "La manodopera incide sulla formulazione del ribasso e sulla verifica di anomalia.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il costo della manodopera è € 269.651,09 e che il valore € 0,00 sulla piattaforma è un errore materiale da correggere?"
+  },
+  {
+   "titolo": "Oneri di sicurezza non soggetti a ribasso",
+   "esito": "vera_rilevante",
+   "motivo": "La pagina del portale riporta € 1.001.062,84 (pari all'incentivo CT 3.0) contro € 45.718,34 di disciplinare e determina.",
+   "perche_conta": "Un operatore che si basi sul portale sbaglierebbe la base ribassabile.",
+   "domanda_alla_stazione_appaltante": "Si conferma che gli oneri di sicurezza non ribassabili sono € 45.718,34 e si corregge il campo della piattaforma?"
+  },
+  {
+   "titolo": "Validità dell'offerta e della garanzia provvisoria",
+   "esito": "falsa",
+   "motivo": "Sono due atti diversi (garanzia e offerta), entrambi di 180 giorni. Cambia solo la decorrenza: presentazione dell'offerta per la garanzia, scadenza del termine per l'offerta.",
+   "perche_conta": "Per prudenza far decorrere la garanzia dal 07/01/2027, così copre tutta la validità dell'offerta.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riduzione della garanzia provvisoria, lettera c)",
+   "esito": "falsa",
+   "motivo": "La lettera c) (10%, fideiussioni su piattaforme o verificabili online) e la lettera d) (20%, certificazioni) sono riduzioni distinte e cumulabili.",
+   "perche_conta": "Nessuna discordanza.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo della procedura",
+   "esito": "vera_minore",
+   "motivo": "'D.Lgs. 36/2026' è un refuso per D.Lgs. 36/2023; compare anche nel contesto del disciplinare. La citazione dell'Allegato B non è stata ritrovata.",
+   "perche_conta": "Non cambia nulla per l'offerta.",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Importo base indicato sul portale",
+   "esito": "tenere",
+   "motivo": "€ 150.000,00 corrisponde ai canoni nominali dei 20 anni; il portale non lo precisa. Chiedere su quale base la piattaforma applica il ribasso (lavori € 834.718,82 e canone annuo € 7.500,00)."
+  },
+  {
+   "titolo": "Importo della garanzia provvisoria",
+   "esito": "scartare",
+   "motivo": "Scarto di un centesimo da arrotondamento; il disciplinare fissa € 23.021,25."
+  },
+  {
+   "titolo": "Garanzia definitiva",
+   "esito": "scartare",
+   "motivo": "Il contesto è chiaro: art. 117 del Codice, sull'importo contrattuale."
+  },
+  {
+   "titolo": "Data di fine lavori troncata nel bando",
+   "esito": "scartare",
+   "motivo": "Refuso: il disciplinare indica 31/12/2027."
+  },
+  {
+   "titolo": "Date di sopralluogo e chiarimenti",
+   "esito": "scartare",
+   "motivo": "Refuso 2027 risolto dal portale: 29/12/2026 e 30/12/2026."
+  },
+  {
+   "titolo": "Documenti PFTE senza testo estratto",
+   "esito": "scartare",
+   "motivo": "Limite di estrazione, non quesito alla stazione appaltante; i PDF vanno aperti a vista. La manodopera risulta comunque da disciplinare e determina."
+  },
+  {
+   "titolo": "Elenco dei casi di esclusione dell'offerta troncato",
+   "esito": "scartare",
+   "motivo": "Troncamento degli appunti, non del documento: l'elenco è presente nel disciplinare."
+  },
+  {
+   "titolo": "Incentivo Conto Termico 3.0 non garantito",
+   "esito": "tenere",
+   "motivo": "La determina lo dice subordinato al riconoscimento del GSE, con rischio operativo sul concessionario: è la parte prevalente del valore della concessione."
+  },
+  {
+   "titolo": "Clausola PNRR condizionale",
+   "esito": "scartare",
+   "motivo": "Clausola standard del modello, condizionata a fondi PNRR; il finanziamento indicato è il Conto Termico 3.0."
+  },
+  {
+   "titolo": "CCNL applicabile",
+   "esito": "scartare",
+   "motivo": "Nessuna ambiguità: F012 o equivalenti, con dichiarazione di equivalenza."
+  },
+  {
+   "titolo": "Elementi non presenti negli appunti",
+   "esito": "scartare",
+   "motivo": "Nota di lavorazione interna, senza riscontro da verificare."
+  }
+ ],
+ "segnalazioni": [
+  "Urgenza: al 25/12/2026 restano pochi giorni per il sopralluogo obbligatorio (richiesta entro il 29/12/2026 ore 14:00) e per i quesiti (30/12/2026 ore 12:00); offerte entro il 07/01/2027 ore 10:00.",
+  "Bando e disciplinare riportano 29/12/2027 e 30/12/2027, date successive alla scadenza delle offerte: refusi per 2026.",
+  "Il bando riporta la fine lavori come '31/12/202' (refuso); il disciplinare indica 31/12/2027.",
+  "La pagina del portale ha campi economici errati (importo base € 150.000,00, manodopera € 0,00, sicurezza € 1.001.062,84): non usarli come rettifiche.",
+  "'Tribunale Amministrativo Regionale sede di Teramo': tale sede non esiste; competente è il TAR Abruzzo, L'Aquila.",
+  "Disciplinare: 'D.Lgs. 36/2026' anziché 36/2023; 'Monteforte (TE)' nell'intestazione, verosimilmente per Montefino.",
+  "La tabella SOA è intitolata 'comprensivo degli oneri per la sicurezza' ma le categorie sommano € 834.718,82, cioè senza i € 45.718,34.",
+  "Il 2% di € 1.151.062,84 è € 23.021,26; il disciplinare indica € 23.021,25.",
+  "Gli elaborati PFTE senza testo estraibile (incidenza manodopera, relazione al PEF) vanno controllati a vista prima di fissare ribasso e canone."
+ ]
+}
