@@ -10,7 +10,7 @@ CAMPI = ['publication-number', 'publication-date', 'notice-type', 'notice-subtyp
          'contract-nature-main-proc', 'main-classification-proc', 'estimated-value-proc', 'identifier-lot', 'internal-identifier-lot', 'title-lot',
          'description-lot', 'contract-nature-main-lot', 'main-classification-lot', 'estimated-value-lot', 'deadline-receipt-tender-date-lot',
          'deadline-receipt-tender-time-lot', 'deadline-receipt-request-date-lot', 'place-of-performance-subdiv-lot', 'place-of-performance-city-lot',
-         'document-url-lot', 'submission-url-lot', 'change-notice-version-identifier', 'links']
+         'document-url-lot', 'submission-url-lot', 'change-notice-version-identifier']
 
 def chiedi(corpo):
     for giro in range(5):

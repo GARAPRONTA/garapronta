@@ -25,12 +25,12 @@ SOA_IMPIANTI = {"OG 9": 0, "OG 10": 0, "OS 30": 0, "OS 3": 1, "OS 28": 1, "OS 4"
 # ---------------------------------------------------------------- fuori settore: vincono su tutto
 _NO_IMP = _R(r"medic|chirurg|sanitar|diagnost|raggi x|radiolog|ecograf|odontoiat|protes|veicol|autobus|automobil|autovettur|automezz|camion|\bnav[ei]\b|navale|natant|"
              r"aeromobil|elicotter|locomotiv|ferrovi|rotabil|rotaie|pneumatic|carrozzer|software|informatic|applicativ|personal computer|macchine per ufficio|"
-             r"fotocopiat|stampant|laborator|strumentazione scientific|bilance|armi\b|arma\b|parchi giochi|\bgiochi\b|zone verdi|aree verdi|\bverde\b|giardin|alber|"
-             r"cimiter|(?:campo|centro|palazzetto|struttura|impiant[oi]) (?:polivalent\w+ )?sportiv|palestr|smaltiment|fangh|vegetazion|arginal|\balveo|corsi d.acqua|train ?scanner|carrell|transpallet|cappe\b|centralino|votiv|legale\b|piscin|balnear|mobili\b|arred|musical|orolog|segnaletic|manto stradal|(?<!illuminazione )stradale\b|strade\b|\bsosta\b|autostrad|neve|cucin|ristorazion|lavatric|"
+             r"fotocopiat|stampant|laborator|strumentazione scientific|bilance|armi\b|arma\b|parchi giochi|\bgiochi\b|zone verdi|aree verdi|\bverde\b|giardin|\balber(?!g)|"
+             r"cimiter|(?:campo|centro|palazzetto|struttura|impiant[oi]) (?:polivalent\w+ )?sportiv|palestr|smaltiment|fangh|vegetazion|arginal|\balveo|corsi d.acqua|train ?scanner|carrell|transpallet|cappe\b|centralino|votiv|legale\b|piscin|balnear|\bmobili\b|arred|musical|orolog|segnaletic|manto stradal|(?<!illuminazione )stradale\b|strade\b|\bsosta\b|autostrad|neve|cucin|ristorazion|lavatric|"
              r"audiovis|televisiv|radiocomunic|distributori automat|parcometr|escavator|trattor|mezzi d.opera|attrezzature agricol|biciclett|sito web|siti web|hosting|"
-             r"assistenza domicil|formazion|corso\b|corsi\b|rifiut|spurgo|pulizi|vigilanza armata|guardiania|portierat|brokera|assicuraz|contabil|protocollo")
+             r"assistenza domicil|formazion|\bcorsi\b|\bcorso (?:di|per|base|online)\b|rifiut|spurgo|pulizi|vigilanza armata|guardiania|portierat|brokera|assicuraz|contabil|protocollo")
 _NO_TEC = _R(r"progettazione (?:grafic|educativ|didattic|social|europe|formativ|cultural|multimedial|editorial|di sit)|co-?progettazion|europrogettazion|grafic[oai]|sito web|"
-             r"siti web|software|applicativ|ricerca e sviluppo|formazion|corso\b|corsi\b|didattic|social[ei]\b|ferroviaria$|medic|sanitari[oa]\b|assistenza domicil|"
+             r"siti web|software|applicativ|ricerca e sviluppo|formazion|\bcorsi\b|\bcorso (?:di|per|base|online)\b|didattic|social[ei]\b|ferroviaria$|medic|sanitari[oa]\b|assistenza domicil|"
              r"direzione artistic|direttore artistic|direzione musical|direzione sanitar|direzione scientific|spettacol|mostra\b|museal|teatral|marketing|comunicazione|"
              r"assicuraz|polizz|verifica contabil|veicol|contator|estintor|assistenza legale|supporto legale|DAE\b|defibrill|allestiment|sperimentazion|museo|videomapping|dell.evento|stragiudizial|\bnave\b|piattaforma web|logistica|nido\b|mensa|refezion|tribut|"
              r"consulenza gestional|risorse umane|clinic|farmac|RSPP|responsabile del servizio di prevenzione|DPO\b|protezione dei dati|medico competente")
@@ -66,7 +66,7 @@ _T_IMP = [
     (3, _R(r"ascensor|elevator|montacarich|servoscal|piattaform\w+ elevatric|scale mobili|montascal")),
     (4, _R(r"videosorvegl|antintrusion|anti-intrusion|impiant\w+ (?:di )?allarm|sistem[ai] di allarm|controllo accessi|citofon|telecamer|lettura targhe")),
     (5, _R(r"depurator|impiant\w+ (?:di )?(?:depuraz|sollevam|potabilizz)|autoclav|elettropomp|acquedott|addolcitor")),
-    (6, _R(r"manutenzion\w+ edil|manutenzion\w+ (?:ordinari\w+ |straordinari\w+ |e |programmat\w+ |edil\w+ |ed |del |della |degli |delle |dei |dell.)*(?:immobil|edific|stabil[ei]\b|fabbricat|alloggi|patrimonio (?:edil|immobil|comunal)|plessi|scuol)|"
+    (6, _R(r"manutenzion\w+ edil|manutenzion\w+ (?:ordinari\w+ |straordinari\w+ |full risk |e |programmat\w+ |edil\w+ |ed |del |della |degli |delle |dei |dell.)*(?:immobil|edific|stabil[ei]\b|fabbricat|alloggi|patrimonio (?:edil|immobil|comunal)|plessi|scuol)|"
               r"global service|facility management|infissi|serrament|cancell[oi] automatic|porte automatic|opere (?:edil|da fabbro|da imbianchin|da falegnam)|minuto mantenimento|minuta manutenzion")),
 ]
 _AZIONE_IMP = _R(r"manutenz|riparaz|installaz|conduzion|gestione|revision|verific|sostituz|fornitura e posa|assistenza tecnic|pronto intervento|adeguament|interven|controllo|terzo responsabile|global service|"
@@ -132,6 +132,9 @@ _IMP = r"(?:impiant\w+ (?:di |degli |dei )?(?:\w+ ){0,2}?(?:elettric|termic|term
        r"ascensor|estintor|presidi antincend|caldai|central[ei] termic|videosorvegl|gruppi? elettrogen|cabin[ae] elettric|terzo responsabile)"
 _NETTO_IMP = _R(r"(?:manutenz|conduz|riparaz|installaz|posa in opera|verific|revision|gestione)\w*.{0,90}?" + _IMP + r"|^.{0,40}" + _IMP + r".{0,60}?(?:manutenz|conduz|riparaz|installaz)")
 _NETTO_TEC = _R(r"^.{0,140}?(?:direzione (?:dei )?lavori|coordinamento (?:della |per la )?sicurezza|progettazione (?:esecutiv|di fattibilit|definitiv)|collaudo (?:static|tecnic)|servizi\w* di ingegneria e architettura)")
+# incarichi scritti in modo inequivocabile: valgono anche se nell'oggetto ci sono parole di altri settori (ambulatori, farmacia, nido)
+_CERTO_TEC = _R(r"concors\w+ (?:internazional\w+ )?(?:di |per la )?(?:progettazione|idee)\b(?!.{0,60}(?:grafic|software|logo))|servizi\w* tecnic[oi] di (?:progettazione|direzione)|servizi\w* (?:tecnic\w+ )?(?:di|attinenti a?ll.?) ?(?:architettura e (?:l.)?ingegneria|ingegneria e (?:l.)?architettura)|"
+                r"valutazione della sicurezza.{0,60}(?:pont[ei]|viadott|opere d.arte)|servizi\w* di collaudo (?:tecnic|static)|incarico professionale (?:di |per )(?:la )?(?:progettazione|direzione|collaudo)|(?:incarico|servizio) di (?:direzione (?:dei )?lavori|collaudo static)")
 # oggetti che non sono mai impianti di edifici
 _MAI_IMP = _R(r"veicol|autobus|automezz|autovettur|locomotor|locomotiv|convogli|rotabil|treni\b|tram\b|\bnav[ei]\b|natant|scafo|aeromobil|elicotter|ambulanz|emodialisi|risonanza|angiograf|ecograf|radiolog|elettromedical|"
                r"carrozz|ferroviari|trazione elettric|trattamento dei dati|\btagli\b|unit[àa] navali|software|licenz|emittent|isoradio|pubblicitari|fontan[ae]|acqua (?:potabile re|biosm)|doppstadt|centrifug|carrell|smaltimento|raccolta|global service (?:centro|educ)|disabil|natator|"
@@ -144,6 +147,10 @@ def _di(a, it):
     r = _regole(a, it)
     if r:
         return r
+    if (a.get("tipologia") or "") != "RISULTATI" and (it.get("natura") or "").lower() == "servizi":
+        t = _FRASE_DI_LEGGE.sub("", (it.get("descr") or "") + " · " + (a.get("titolo") or ""))
+        if _CERTO_TEC.search(t) and not re.search(r"concession|finanza di progetto|project financing|partenariato|gestione (?:dei?|del)", t, re.I):
+            return TECNICI, [SPECIALITA[TECNICI][i] for i in (_spec(_T_TEC, t) or [5])]
     nat = (it.get("natura") or "").lower()
     t = re.sub(r"[_\s]+", " ", _FRASE_DI_LEGGE.sub("", (it.get("descr") or "") + " · " + (a.get("titolo") or "")))
     if nat == "servizi" and _NETTO_TEC.search(t) and not _NO_TEC.search(t) and not re.search(r"concession|finanza di progetto|project financing|partenariato|gestione", t, re.I) \

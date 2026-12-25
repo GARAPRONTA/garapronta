@@ -2904,6 +2904,11 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
         blocchi.append(titolo_sezione("Gare aperte", "Le gare per le tue categorie",
                                       "Ordinate per importo. Il verde vuol dire che hai già tutto.") +
                        "".join(scheda(a, it, soa, "bando") for a, it in bandi[:10]))
+    try:   # gare uscite in Gazzetta europea e non ancora su ANAC
+        import europa as _EU
+        blocchi.append(_EU.blocco(u, giorno))
+    except Exception as ex:
+        print("  Gazzetta europea non inserita:", repr(ex)[:200])
     if elenchi:
         blocchi.append(titolo_sezione("Elenchi aperti", "Iscriviti e fatti chiamare", "Enti che stanno raccogliendo le imprese da invitare.") +
                        "".join(f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 12px;background:#fff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:18px 22px">

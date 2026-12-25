@@ -337,6 +337,11 @@ def email(u, sel, aperte, giorno):
         P.append(g.titolo_sezione("Fatti invitare", f"Cercano {chi} come te", "Candidati entro la scadenza per essere invitato.") + "".join(_scheda(a, it, s, "indagine", k, v) for a, it, s, k, v in i[:8]))
     if b:
         P.append(g.titolo_sezione("Gare nuove", "Uscite ieri nella tua zona", "Ordinate per importo.") + "".join(_scheda(a, it, s, "bando", k, v) for a, it, s, k, v in b[:10]))
+    try:   # gare uscite in Gazzetta europea e non ancora su ANAC
+        import europa as _EU
+        P.append(_EU.blocco(u, giorno))
+    except Exception as ex:
+        print("  Gazzetta europea non inserita:", repr(ex)[:200])
     if el:
         P.append(g.titolo_sezione("Elenchi aperti", "Iscriviti e fatti chiamare", f"Enti che stanno raccogliendo {chi} da invitare: chi non è in elenco non viene chiamato.") +
                  _TAB.format("".join(_riga(e(a.get("ente") or ""), g._breve(titolo_di(a, it), 160), f'<a href="{e(a.get("link") or g.SITE)}" style="color:{g.BLU};font-weight:600;text-decoration:none">Come iscriversi →</a>') for a, it, s in el[:6]), ""))

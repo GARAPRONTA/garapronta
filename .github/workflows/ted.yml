@@ -21,16 +21,17 @@ jobs:
         with: { python-version: '3.12' }
       - name: Avvisi italiani dalla Gazzetta europea
         env:
-          DA: ${{ github.event_name == 'push' && '20261001' || github.event.inputs.da }}
+          DA: ${{ github.event.inputs.da }}
           A: ${{ github.event.inputs.a }}
         run: |
           mkdir -p data/ted
           python tools/ted.py "$DA" "$A" > data/ted/registro.txt 2>&1 || echo "NON RIUSCITO" >> data/ted/registro.txt
+      - run: python pipeline/europa.py indice >> data/ted/registro.txt 2>&1 || true
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"
           git config user.email "garapronta@users.noreply.github.com"
-          git add data/ted
+          git add data/ted indici/cpv_nomi.json
           git commit -m "Gazzetta europea $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
 # giro 2
