@@ -23,7 +23,9 @@ jobs:
         env:
           DA: ${{ github.event_name == 'push' && '20261001' || github.event.inputs.da }}
           A: ${{ github.event.inputs.a }}
-        run: python tools/ted.py "$DA" "$A"
+        run: |
+          mkdir -p data/ted
+          python tools/ted.py "$DA" "$A" > data/ted/registro.txt 2>&1 || echo "NON RIUSCITO" >> data/ted/registro.txt
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"
