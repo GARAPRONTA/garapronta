@@ -1281,7 +1281,7 @@ def barra_ribasso(r):
 
 
 def scheda(a, it, soa, tipo):
-    cats = " · ".join(it["cat"]) or "categoria n.d."
+    cats = " · ".join(completa_categorie(it)["cat"] or []) or "categoria n.d."
     if tipo == "indagine":
         badge = pill("✉︎ Candidati per essere invitato", BLU, "#e8f1ff")
         accento = BLU
@@ -2146,6 +2146,18 @@ def classi_analisi(it):
     return {c: x for c, x in out.items() if c not in doppie}
 
 
+def completa_categorie(it):
+    """A volte l'avviso ANAC riporta solo la prevalente (Palasport di Asti, 25/12/2026: OG 1, ma il disciplinare chiede anche OG 3, OS 13 e
+    OS 28). Le altre si aggiungono solo se i loro importi, scritti nei documenti, sommati fanno l'importo della gara: così è certo che
+    sono tutte le categorie dell'appalto e non un'alternativa."""
+    it_cat = [c.replace(" ", "") for c in it.get("cat") or []]
+    cl, val = classi_analisi(it), it.get("valore") or 0
+    if val and len(cl) > 1 and set(it_cat) < set(cl) and all(x[1] for x in cl.values()) and abs(sum(x[1] for x in cl.values()) - val) <= 0.005 * val:
+        modello = (it.get("cat") or ["OG 1"])[0]
+        it["cat"] = list(it.get("cat") or []) + [re.sub(r"(O[GS])", r"\1 ", c) if " " in modello else c for c in cl if c not in it_cat]
+    return it
+
+
 _RX_CAT = re.compile(r"(?=\bO[GS]\s?\d{1,2}(?:\s?-\s?[AB])?\b)")
 
 
@@ -2347,6 +2359,7 @@ def scrivi_csv_computo(cig, ac, anno):
 
 def pagina_gara(a, it, tipo):
     """Scheda web completa della gara (si apre da 'Leggi tutto' nell'email)."""
+    completa_categorie(it)
     res, avviso_doc = resoconto_certo(it)
     ufficiale = pulito(a.get("titolo") or it.get("descr") or "Lavori")
     descr = pulito(it.get("descr") or "")
