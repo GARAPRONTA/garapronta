@@ -28,7 +28,7 @@ def chiedi(corpo):
 
 def scarica(da, a):
     campi, avvisi, token = list(CAMPI), [], None
-    q = f'(buyer-country=ITA) AND (publication-date>={da}) AND (publication-date<={a}) AND (form-type IN (competition planning)) SORT BY publication-number ASC'
+    q = f'(buyer-country=ITA) AND (publication-date>={da}) AND (publication-date<={a}) AND (form-type IN (competition planning))'
     while True:
         c = {'query': q, 'fields': campi, 'limit': 100, 'scope': 'ALL', 'paginationMode': 'ITERATION', 'checkQuerySyntax': False}
         if token: c['iterationNextToken'] = token

@@ -33,3 +33,4 @@ jobs:
           git add data/ted
           git commit -m "Gazzetta europea $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+# giro 2
