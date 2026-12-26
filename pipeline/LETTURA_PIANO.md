@@ -21,7 +21,10 @@ Chi coordina NON legge i documenti: lancia gli agenti (strumento Agent, `model` 
 8. Dopo OGNI gara pubblicata: `git add -A analisi resoconti coerenza2 revisione && git commit && git pull --rebase && git push`: se il limite d'uso arriva a metà, il lavoro fatto resta.
 
 Una gara che non si riesce a completare NON si pubblica: si scartano i suoi file (`git checkout -- analisi/CIG; git clean -fdq analisi/CIG`) e si riprova al giro dopo.
-Alla fine: `python3 tools/lettura_piano.py fine` (la mattina `fine mattino`: il push fa partire l'email), `git clean -fdq g`, poi commit e push di
+**L'EMAIL PARTE SOLO QUANDO TUTTE LE ANALISI SONO FINITE (26/12/2026).** Si va avanti finché `da_fare` dice TOTALE 0 (se dice "rimandate al prossimo giro",
+si rilancia `da_fare` e si continua), senza saltare le gare lunghe. `python3 tools/pronta_email.py` dice PRONTA oppure che cosa manca; invio.yml fa lo stesso
+controllo e senza PRONTA non spedisce. Se un'email salta, quella dopo comprende anche le gare di quel giorno.
+Alla fine: `python3 tools/lettura_piano.py fine` (la mattina `fine mattino`: il push chiede l'invio), `git clean -fdq g`, poi commit e push di
 `abbonati g resoconti`. Per tornare alle API: scrivere `api` in pipeline/motore_analisi.txt.
 
 ## Impianti e manutenzioni, servizi tecnici (dal 25/12/2026)

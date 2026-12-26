@@ -3033,6 +3033,17 @@ def main():
         return
     rp = f"resoconti/{dd:%Y/%m/%d}.json"
     RESOCONTI = json.load(open(rp)) if os.path.exists(rp) else {}
+    for g in (os.environ.get("ANCHE_GIORNI") or "").split() if modo == "invio" else []:      # giorni la cui email non è partita: le loro gare entrano in questa
+        g2 = datetime.strptime(g, "%d/%m/%Y")
+        if g == giorno or not os.path.exists(f"data/{g2:%Y/%m/%d}.json.gz"):
+            continue
+        altri = json.load(gzip.open(f"data/{g2:%Y/%m/%d}.json.gz", "rt"))
+        gia_cig = {it.get("cig") for a in avvisi for it in a.get("items") or [] if it.get("cig")}
+        altri = [a for a in altri if not any(it.get("cig") in gia_cig for it in a.get("items") or [])]
+        avvisi += altri
+        r2 = f"resoconti/{g2:%Y/%m/%d}.json"
+        RESOCONTI = {**(json.load(open(r2)) if os.path.exists(r2) else {}), **RESOCONTI}
+        print(f"Aggiunti {len(altri)} avvisi del {g}: quel giorno l'email non era partita")
     print(f"Resoconti disponibili: {len(RESOCONTI)}")
     print("Per tipologia:", dict(Counter(a["tipologia"] for a in avvisi if a["tipo"] == "avviso").most_common()))
 

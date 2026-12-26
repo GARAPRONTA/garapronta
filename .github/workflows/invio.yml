@@ -1,16 +1,19 @@
 name: GaraPronta invio email
+# L'EMAIL PARTE SOLO QUANDO TUTTE LE ANALISI SONO FINITE (titolare, 26/12/2026): decide tools/pronta_email.py.
+# Ogni volta che finisce qualcosa si ricontrolla; se manca anche una sola gara non parte niente.
 on:
   push:
-    paths: ['resoconti/**/*.mattino']   # parte appena l'attività del mattino ha finito (resoconti/AAAA/MM/GG.mattino)
+    paths: ['resoconti/**']       # una gara letta in più, oppure il segnale di fine dell'attività del mattino (.mattino)
+  workflow_run:
+    workflows: ["Gare degli abbonati complete", "Gazzetta europea (TED)", "Avvisi sui siti degli enti", "Albi e gare sulle piattaforme pubbliche"]
+    branches: [main]
+    types: [completed]
   schedule:
-    - cron: '37 7 * * *'      # paracadute: 08:37 ora italiana (GitHub lo fa partire anche un'ora dopo)
+    - cron: '37 7,9,11,13 * * *'      # ricontrolli, se nessun altro segnale arriva
   workflow_dispatch:
-    inputs:
-      data:
-        description: 'Giorno (gg/mm/aaaa), vuoto = ieri'
-        required: false
 permissions:
   contents: write
+  actions: read
 concurrency: invio
 jobs:
   invia:
@@ -24,18 +27,32 @@ jobs:
           git pull -q
           F="inviati/$(TZ=Europe/Rome date +%F)"
           echo "file=$F" >> $GITHUB_OUTPUT
-          if [ -f "$F" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Email di oggi già inviata"; fi
+          if [ -f "$F" ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Email di oggi già inviata"; fi
           ORA=$(TZ=Europe/Rome date +%-H)
-          if [ "${{ github.event_name }}" = "push" ] && { [ "$ORA" -lt 5 ] || [ "$ORA" -gt 13 ]; }; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Resoconti della sera: le email partono al mattino"; fi
+          if [ "$ORA" -lt 7 ] || [ "$ORA" -gt 17 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Le email partono tra le 7 e le 18"; fi
       - uses: actions/setup-python@v5
         if: steps.fatto.outputs.salta != '1'
         with: { python-version: '3.12' }
       - run: pip install -q pandas scikit-learn==1.9.1 || true   # modello dei ribassi (senza: si usano le gemelle)
         if: steps.fatto.outputs.salta != '1'
-      - name: Pubblica le schede complete delle gare (link "Leggi la descrizione completa")
+      - name: Tutte le analisi sono finite?
+        id: tutto
         if: steps.fatto.outputs.salta != '1'
         env:
-          DATA: ${{ github.event.inputs.data }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          python tools/abbonati.py gare | tail -1
+          python tools/controllo_certosino.py | tail -1
+          python tools/pronta_email.py avvisa | tee -a $GITHUB_STEP_SUMMARY
+          if [ -f abbonati/attesa_email.json ]; then
+            git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+            git add abbonati/attesa_email.json && (git diff --cached --quiet || (git commit -q -m "Email in attesa: titolare avvisato [skip ci]" && git stash -q && git pull -q --rebase -X theirs origin main && git push -q; git stash pop -q || true))
+          fi
+      - name: Pubblica le schede complete delle gare (link "Leggi la descrizione completa")
+        if: steps.tutto.outputs.pronta == '1'
+        env:
+          GIORNI: ${{ steps.tutto.outputs.giorni }}
           MODE: schede
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: '5'
@@ -43,7 +60,7 @@ jobs:
           python tools/enti_web.py
           python tools/abbonati.py gare | tail -1 || true
           python tools/controllo_certosino.py | tail -1 || true
-          python pipeline/garapronta.py
+          for g in $GIORNI; do DATA=$g python pipeline/garapronta.py; done      # ieri, più i giorni la cui email non è partita
           python tools/settori_aperte.py schede | tail -1 || true
           # ultimo controllo sul prodotto finito: pagina = analisi = ANAC. Non blocca mai l'email: se si rompe, arriva l'avviso
           timeout 420 python tools/controllo_finale.py || echo "Controllo finale non riuscito"
@@ -52,26 +69,28 @@ jobs:
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
           sleep 90   # tempo perché GitHub Pages pubblichi le schede prima che arrivino le email
       - name: Invia le email (con i resoconti, se pronti)
-        if: steps.fatto.outputs.salta != '1'
+        if: steps.tutto.outputs.pronta == '1'
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: '5'
-          DATA: ${{ github.event.inputs.data }}
+          GIORNI: ${{ steps.tutto.outputs.giorni }}
           LIVE: '0'   # PROVA: scrive solo agli indirizzi con +test
           MODE: invio
-        run: python pipeline/garapronta.py
+        run: |
+          export DATA="${GIORNI##* }" ANCHE_GIORNI="${GIORNI% *}"
+          python pipeline/garapronta.py
       - name: Avviso al titolare (solo se un dato è rimasto in verifica)
-        if: steps.fatto.outputs.salta != '1'
+        if: steps.tutto.outputs.pronta == '1'
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
         run: python tools/controllo_finale.py avviso || true
       - name: Segna come inviata
-        if: steps.fatto.outputs.salta != '1'
+        if: steps.tutto.outputs.pronta == '1'
         run: |
           mkdir -p inviati && date -u +%FT%TZ > "${{ steps.fatto.outputs.file }}"
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           git add inviati abbonati && git commit -q -m "Email inviate $(TZ=Europe/Rome date +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 7; done
       - uses: actions/upload-artifact@v4
-        if: steps.fatto.outputs.salta != '1'
+        if: steps.tutto.outputs.pronta == '1'
         with: { name: anteprime, path: anteprime/, retention-days: 7 }
