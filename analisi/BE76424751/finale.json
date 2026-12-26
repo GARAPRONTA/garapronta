@@ -1,0 +1,359 @@
+{
+ "cig": "BE76424751",
+ "pubblicata": "2026-12-24",
+ "anac": {
+  "importo": 966000,
+  "scadenza": "2027-01-22"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 966.000,00 € = 966.000,00 € (bando/disciplinare); coincide con il valore ANAC (966.000,00 €)."
+  },
+  {
+   "tipo": "discordanza spiegata",
+   "esito": "declassata",
+   "testo": "Importo a base di gara: con o senza IVA e oneri di sicurezza: 1.178.520,00 € = 212.520,00 € + 966.000,00 €: basi diverse, non è una discordanza."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 22/01/2027 (venerdì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo il minor prezzo (4 volte)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "966.000,00 € = 966.000,00 €",
+  "criterio": "Minor prezzo (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "966.000,00 = 920.000,00 + 46.000,00; totale con IVA 1.178.520,00 confermato dal quadro economico della determina."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "920.000,00 a misura; il ribasso si applica ai prezzi dell'elenco prezzi e non al valore dell'accordo quadro (SAQ e disciplinare)."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "301.818,18 = 41,50% di 727.272,73 (920.000 al netto di utile 10% e spese generali 15%). 318.818,18 nel SAQ è un errore."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "46.000,00; la ripartizione per categoria (25.300 + 11.500 + 6.900 + 2.300) torna con la tabella del SAQ."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Appalto a misura su Tariffa Regione Lazio 2023, con ribasso offerto."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "Massimo 36 mesi o esaurimento importo (disciplinare, bando, SAQ). 'Quadriennale' in RTG e PMO è un refuso. La frase sull'esecuzione dei contratti applicativi oltre la scadenza non è leggibile per intero nei contesti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "Importi e percentuali tornano (totale 966.000,00). OS30 (144.900) e OG12 (48.300) sono sotto 150.000: il disciplinare indica i requisiti tecnico-organizzativi per chi non ha la SOA. La scheda deve citare anche l'iscrizione all'Albo Gestori Ambientali (niente avvalimento, ammesso subappalto qualificante)."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Minor prezzo con inversione procedimentale, niente offerte in aumento, offerta vincolante 180 giorni."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "L'assenza non è verificabile dai contesti: scrivere 'non risulta indicato nei documenti esaminati' e chiedere conferma."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "22/01/2027 ore 18:00 (disciplinare e bando); apertura 25/01/2027 ore 10:00."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Sette giorni prima della scadenza: 15/01/2027 (data ricavata per calcolo, senza orario indicato). Il termine per le risposte (4 giorni) non compare nel contesto."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati: niente provvisoria e definitiva AQ al 2% (SAQ). Non compaiono nei contesti il 10% per contratto applicativo e i massimali CAR/RC: ricontrollarli sugli originali. Il disciplinare richiama l'art. 53 c.4 del codice, che per quanto noto prevede il 5% dell'importo contrattuale: non coincide con 2% né con 10%."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Roma Capitale, Municipio IV, Direzione Tecnica; RUP ing. Valentina Rossi."
+   },
+   "foro_controversie": {
+    "esito": "dubbio",
+    "nota": "TAR Lazio (gara) e Foro di Roma (contratto) confermati. Togliere il rinvio a contraddizioni sui termini: i 30 giorni (bando, D.Lgs. 104/2010) riguardano il ricorso in genere, i 10 giorni le decisioni sull'oscuramento delle offerte."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati: indicazione in offerta, no subappalto integrale né a cascata, 20% a PMI. White list e ribasso massimo del 20% sui prezzi di subappalto non compaiono nei contesti: verificarli prima di pubblicare."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Durata dell'accordo quadro: 36 mesi (triennale) vs quadriennale",
+    "esito": "vera_minore",
+    "motivo": "RTG e PMO dicono 'quadriennale'; disciplinare, bando e SAQ fissano 36 mesi. Refuso in elaborati non prevalenti sulla durata.",
+    "perche_conta": "La durata da considerare è 36 mesi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la durata massima è di 36 mesi e che 'quadriennale' in RTG e PMO è un refuso?"
+   },
+   {
+    "titolo": "Durata: 'servizio' nel bando vs 'lavori' nel disciplinare",
+    "esito": "vera_minore",
+    "motivo": "'Servizio' nel bando è un refuso per 'lavori': la decorrenza dal verbale del primo contratto attuativo è la stessa.",
+    "perche_conta": "Non cambia decorrenza né durata.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la decorrenza è dal verbale di consegna dei lavori del primo contratto applicativo?"
+   },
+   {
+    "titolo": "Manodopera: 301.818,18 euro vs 318.818,18 euro",
+    "esito": "vera_rilevante",
+    "motivo": "Lo stesso SAQ riporta 301.818,18 e 318.818,18. Il primo è aritmeticamente corretto (41,50% di 727.272,73) e coincide con disciplinare e determina.",
+    "perche_conta": "Il costo della manodopera non è ribassabile salvo giustificazione ed è il riferimento per l'offerta; la differenza è di 17.000 euro. Usare 301.818,18.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il costo della manodopera è 301.818,18 euro e che 318.818,18 nello schema di accordo quadro è un errore materiale?"
+   },
+   {
+    "titolo": "Manodopera: non ribassabile vs compresa nell'importo soggetto a ribasso",
+    "esito": "falsa",
+    "motivo": "Disciplinare e determina dicono la stessa cosa: la manodopera è compresa nell'importo a ribasso, con possibilità di ribassarla solo dimostrando ragioni organizzative (art. 41 D.Lgs. 36/2023).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo a base di gara: con o senza IVA e oneri di sicurezza",
+    "esito": "vera_minore",
+    "motivo": "La lettera di trasmissione dei progettisti (non la determina) scrive 'IVA ed oneri esclusi' e '966.00,0'; quadro economico e disciplinare includono i 46.000 euro nei 966.000.",
+    "perche_conta": "È solo una dicitura imprecisa: la composizione dell'importo è chiara.",
+    "domanda_alla_stazione_appaltante": "Si conferma che 966.000,00 euro comprende i 46.000,00 euro di oneri della sicurezza?",
+    "esito_codice": "spiegata_dal_calcolo",
+    "spiegazione_codice": "1.178.520,00 € = 212.520,00 € + 966.000,00 €: basi diverse, non è una discordanza."
+   },
+   {
+    "titolo": "Penale per ritardo: 1,5 per mille vs 1 per mille",
+    "esito": "vera_rilevante",
+    "motivo": "Due penali diverse nello stesso SAQ per il ritardo nell'ultimazione: 1,5 per mille del contratto applicativo e 1 per mille dell'importo contrattuale con tetto 10%.",
+    "perche_conta": "Cambia il rischio economico per ogni giorno di ritardo (differenza del 50% a parità di base).",
+    "domanda_alla_stazione_appaltante": "Quale penale si applica al ritardo nell'ultimazione: 1,5 per mille o 1 per mille, su quale importo e con quale tetto massimo?"
+   },
+   {
+    "titolo": "Garanzia definitiva: base di calcolo diversa",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare rinvia all'art. 53 c.4 sull'importo contrattuale; il SAQ fissa il 2% dell'accordo quadro con maggiorazioni per ribassi oltre il 10%.",
+    "perche_conta": "Incide sul costo della fideiussione e sul ribasso sostenibile.",
+    "domanda_alla_stazione_appaltante": "Qual è la percentuale della garanzia definitiva per l'accordo quadro e per i contratti applicativi, su quale base si calcola e si applicano le maggiorazioni per ribasso?"
+   },
+   {
+    "titolo": "Validità della garanzia definitiva dell'accordo quadro",
+    "esito": "vera_rilevante",
+    "motivo": "Il SAQ indica come termine sia la stipula dell'ultimo contratto applicativo sia il certificato di regolare esecuzione. La seconda frase potrebbe riferirsi ai contratti applicativi, ma il testo non lo chiarisce.",
+    "perche_conta": "Cambia la durata, e quindi il costo, della fideiussione.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva dell'accordo quadro cessa alla stipula dell'ultimo contratto applicativo o all'emissione del certificato di regolare esecuzione?"
+   },
+   {
+    "titolo": "Telefono del Municipio IV",
+    "esito": "falsa",
+    "motivo": "801 e 802 sono entrambi numeri dello stesso ufficio (il computo li riporta insieme come 801/802).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sede dell'ufficio Municipio IV / Direzione Tecnica",
+    "esito": "vera_minore",
+    "motivo": "Il computo metrico riporta nell'intestazione Via di Scorticabove 77; gli altri documenti Via Tiburtina 1163.",
+    "perche_conta": "Nessun effetto sull'offerta, che si presenta sulla piattaforma telematica.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la sede della Direzione Tecnica è in Via Tiburtina 1163?"
+   },
+   {
+    "titolo": "Oggetto: patrimonio non scolastico vs scolastico",
+    "esito": "vera_minore",
+    "motivo": "Intestazioni e passaggi su scuole e asili nido sono residui di altri testi; bando, disciplinare e SAQ indicano il patrimonio non scolastico e l'elenco beni non comprende scuole.",
+    "perche_conta": "Non cambia l'oggetto contrattuale; da segnalare perché alcune prescrizioni (asili nido) sono fuori contesto.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'accordo quadro non comprende edifici scolastici e asili nido?"
+   },
+   {
+    "titolo": "Oggetto dei lavori: edilizia scolastica (PSC, PMO) vs patrimonio municipale (SAQ)",
+    "esito": "vera_minore",
+    "motivo": "Stesso residuo di intestazione della voce su patrimonio scolastico e non scolastico: da accorpare. Il SAQ limita l'oggetto alla manutenzione ordinaria.",
+    "perche_conta": "Nessun effetto ulteriore.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'oggetto è la sola manutenzione ordinaria del patrimonio non scolastico?"
+   },
+   {
+    "titolo": "Tipologia dei beni: uffici e patrimonio municipale vs strutture scolastiche (fascicolo FO)",
+    "esito": "vera_minore",
+    "motivo": "Il fascicolo FO dice 'strutture scolastiche' ma elenca subito dopo le stesse tipologie non scolastiche del SAQ. Doppione: da accorpare.",
+    "perche_conta": "Nessun effetto sull'elenco dei beni.",
+    "domanda_alla_stazione_appaltante": "Si conferma che vale l'elenco tipologico dell'art. 5 dello schema di accordo quadro?"
+   },
+   {
+    "titolo": "CAM: patrimonio non scolastico vs scolastico",
+    "esito": "vera_minore",
+    "motivo": "La premessa dei CAM dice non scolastico, il par. 2.5.1 scolastico: refuso. Doppione: da accorpare.",
+    "perche_conta": "Non cambia i criteri ambientali da rispettare.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il riferimento al patrimonio scolastico nella relazione CAM è un refuso?"
+   },
+   {
+    "titolo": "Municipio nel PSC: I vs IV",
+    "esito": "vera_minore",
+    "motivo": "'Municipio I' nel PSC è un refuso: tutti gli altri riferimenti, compreso il testo dello stesso PSC, indicano il Municipio IV.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il PSC si riferisce al Municipio IV?"
+   },
+   {
+    "titolo": "Numero di lavoratori in cantiere",
+    "esito": "vera_minore",
+    "motivo": "Il PSC presume al massimo 3 lavoratori; il SAQ impone almeno 2 squadre per 2 interventi contemporanei. La composizione numerica delle squadre non è visibile nel contesto. È una stima del PSC.",
+    "perche_conta": "L'obbligo delle 2 squadre del SAQ va comunque considerato nell'organizzazione; il PSC andrà adeguato.",
+    "domanda_alla_stazione_appaltante": "Quanti operai minimi deve avere ciascuna squadra e il PSC sarà aggiornato di conseguenza?"
+   },
+   {
+    "titolo": "Numero imprese in cantiere",
+    "esito": "vera_minore",
+    "motivo": "'1 impresa' è una previsione del PSC, superabile con il suo aggiornamento in caso di subappalto.",
+    "perche_conta": "Non limita il subappalto ammesso dal disciplinare.",
+    "domanda_alla_stazione_appaltante": "Il PSC sarà aggiornato in caso di subappalti?"
+   },
+   {
+    "titolo": "Prezzario per i costi di bonifica (ordigni)",
+    "esito": "vera_minore",
+    "motivo": "Il PSC rinvia al prezzario 'vigente' per la bonifica ordigni; il SAQ fissa la Tariffa 2023 per la contabilizzazione.",
+    "perche_conta": "Rileva solo se vi fosse un'edizione successiva; il punto più importante è l'onere di valutazione ordigni posto sulla ditta.",
+    "domanda_alla_stazione_appaltante": "Per gli eventuali costi di bonifica bellica si applica la Tariffa 2023 con il ribasso offerto, e chi li sostiene?"
+   },
+   {
+    "titolo": "Data della Delibera Regione Lazio n. 101 (Tariffa 2023)",
+    "esito": "vera_minore",
+    "motivo": "La data 26/07/2022 nel computo è un refuso: SAQ, RTG e determina indicano la DGR 101 del 14/04/2023.",
+    "perche_conta": "La tariffa di riferimento (edizione 2023) non cambia.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la Tariffa 2023 è quella approvata con DGR 101 del 14/04/2023?"
+   },
+   {
+    "titolo": "Categoria OS30: impianti elettrici vs idrico-sanitario",
+    "esito": "vera_minore",
+    "motivo": "La tabella del SAQ descrive la OS30 come idrico-sanitario (copiata dalla OS3); disciplinare e SCM indicano correttamente impianti elettrici, telefonici e televisivi.",
+    "perche_conta": "Codice, importo e requisito non cambiano.",
+    "domanda_alla_stazione_appaltante": "Si conferma che la OS30 riguarda gli impianti elettrici, telefonici, radiotelefonici e televisivi?"
+   },
+   {
+    "titolo": "Proprietà dei manufatti di risulta delle rimozioni",
+    "esito": "falsa",
+    "motivo": "Cose diverse: la proprietà della stazione appaltante riguarda i materiali recuperabili da conservare secondo indicazione della DL; i 'manufatti di risulta' della specifica voce sui controsoffitti vanno all'impresa per lo smaltimento.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Imballaggi in plastica per oli lubrificanti: 25% vs 50% riciclata",
+    "esito": "vera_minore",
+    "motivo": "25% nel CSA (testo basato sui CAM precedenti) contro 50% post-consumo nella relazione CAM.",
+    "perche_conta": "Dettaglio di fornitura; per prudenza rispettare il 50%.",
+    "domanda_alla_stazione_appaltante": "Per gli imballaggi degli oli lubrificanti vale il minimo del 50% di plastica riciclata post-consumo?"
+   },
+   {
+    "titolo": "Ricorsi: 30 giorni vs 10 giorni",
+    "esito": "falsa",
+    "motivo": "Termini diversi per atti diversi: 30 giorni per i ricorsi ex art. 120 D.Lgs. 104/2010, 10 giorni per le decisioni sull'oscuramento delle offerte.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Sopralluogo",
+    "esito": "tenere",
+    "motivo": "Nessuna indicazione disponibile: chiedere se è obbligatorio e con quali modalità."
+   },
+   {
+    "titolo": "Incidenza manodopera e base di calcolo",
+    "esito": "scartare",
+    "motivo": "La base è esplicita: 41,50% dei lavori netti 727.272,73 (920.000 al netto di utile e spese generali)."
+   },
+   {
+    "titolo": "Oneri di sicurezza inclusi nei prezzi vs separati",
+    "esito": "tenere",
+    "motivo": "RTG dice che i prezzi di tariffa comprendono gli oneri della sicurezza, il disciplinare tiene 46.000 non ribassabili come costi da interferenze: chiedere se il ribasso colpisce anche la quota di sicurezza compresa nei prezzi e come si contabilizzano i 46.000."
+   },
+   {
+    "titolo": "Oneri di sicurezza per interventi non ancora individuati",
+    "esito": "scartare",
+    "motivo": "Normale per un accordo quadro: il documento lo spiega."
+   },
+   {
+    "titolo": "Requisito OS30 e OG12: classifica I o solo 'assimilabile'",
+    "esito": "scartare",
+    "motivo": "Il disciplinare spiega i requisiti: lavori sotto 150.000 euro, dimostrabili con requisiti tecnico-organizzativi o con SOA."
+   },
+   {
+    "titolo": "Giustificativi del costo manodopera",
+    "esito": "scartare",
+    "motivo": "Il disciplinare è chiaro: anticiparli è facoltativo e la mancanza non esclude."
+   },
+   {
+    "titolo": "CSP (coordinatore sicurezza in progettazione): Bruzzaniti o Luzzi",
+    "esito": "scartare",
+    "motivo": "PSC e PSC-FO indicano entrambi Luzzi; la citazione RTG è solo il blocco firme."
+   },
+   {
+    "titolo": "CSE in fase di esecuzione non nominato",
+    "esito": "scartare",
+    "motivo": "Normale prima dell'affidamento."
+   },
+   {
+    "titolo": "Importo presunto dei lavori del PSC non compilato",
+    "esito": "scartare",
+    "motivo": "Falso: il contesto del PSC riporta 966.000,00 euro."
+   },
+   {
+    "titolo": "Interventi fuori dalla manutenzione ordinaria nei fascicoli",
+    "esito": "scartare",
+    "motivo": "Una citazione non è ritrovata e l'altra è una scheda di rischio generica."
+   },
+   {
+    "titolo": "Fascicolo FO riferito a un altro cantiere (scuola e asilo)",
+    "esito": "scartare",
+    "motivo": "Residuo di copia-incolla in un testo generico del fascicolo, senza effetti sull'offerta."
+   },
+   {
+    "titolo": "Riferimento normativo CAM",
+    "esito": "tenere",
+    "motivo": "Il CSA richiama espressamente il DM 23 giugno 2022, RTG e SAQ il DM 24 novembre 2025 (in vigore dal 2 febbraio 2026): chiedere quale si applica."
+   },
+   {
+    "titolo": "Regime transitorio della revisione prezzi",
+    "esito": "scartare",
+    "motivo": "La citazione sul regime transitorio non è ritrovata; l'art. 20 SAQ disciplina la revisione (soglia 3%, 90% dell'eccedenza)."
+   },
+   {
+    "titolo": "Protocollo d'intesa Roma Capitale - Prefettura (2011)",
+    "esito": "scartare",
+    "motivo": "Nessun elemento nei contesti su effetti specifici per questa offerta."
+   },
+   {
+    "titolo": "Note di compilazione lasciate nei testi",
+    "esito": "scartare",
+    "motivo": "Refusi redazionali senza effetti."
+   },
+   {
+    "titolo": "Clausola sociale b): CCNL da applicare",
+    "esito": "scartare",
+    "motivo": "I CCNL sono leggibili: F012 edilizia (prevalente) e C011 per gli impianti."
+   },
+   {
+    "titolo": "Trattamento dati personali nello schema SAQ",
+    "esito": "scartare",
+    "motivo": "Istruzione redazionale rimasta nel modello, irrilevante per l'offerta."
+   }
+  ],
+  "segnalazioni": [
+   "Requisito da mettere in evidenza nella scheda: iscrizione all'Albo Nazionale Gestori Ambientali, non soddisfabile con avvalimento (ammesso il subappalto qualificante). Il SAQ richiede anche mezzi autorizzati a raccolta e trasporto di specifici codici rifiuto: verificare categoria e codici sugli originali.",
+   "Clausola sociale (SAQ): l'offerta economica deve illustrare le modalità di applicazione della misura, eventualmente con un piano di riassorbimento del personale. Verificare sugli originali e inserirlo tra gli adempimenti.",
+   "Il PSC-FASI pone a carico della ditta la valutazione della presenza di ordigni bellici in corrispondenza degli scavi: onere e rischio da segnalare.",
+   "Il pagamento del contributo ANAC è condizione di ammissibilità dell'offerta (delibera ANAC n. 524 del 22/12/2025).",
+   "Il CSA richiama norme superate (D.Lgs. 50/2016, Cap. Gen. DM 145/2000, CAM DM 23 giugno 2022).",
+   "Refuso nella lettera dei progettisti: importo scritto '€ 966.00,0' invece di € 966.000,00.",
+   "Due citazioni candidate non risultano ritrovate negli originali (nuovo impianto idrico-sanitario nel PSC-FASI; regime transitorio della revisione prezzi nel SAQ): non usarle nella scheda."
+  ]
+ }
+}
