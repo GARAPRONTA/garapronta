@@ -74,7 +74,7 @@ def reso(cig):
     return _R.get(cig) or {}
 
 
-SINTESI = (("Requisiti", "Cosa devi avere"), ("Servizi svolti", "Lavori già fatti richiesti"), ("Gruppo di lavoro", "Chi serve in squadra"), ("Criterio", "Come si vince"),
+SINTESI = (("Parcella", "La parcella, voce per voce"), ("Requisiti", "Cosa devi avere"), ("Servizi svolti", "Lavori già fatti richiesti"), ("Gruppo di lavoro", "Chi serve in squadra"), ("Criterio", "Come si vince"),
            ("Durata", "Durata"), ("Pagamenti", "Pagamenti"), ("Penali", "Penali"), ("Chiarimenti", "Domande all'ente"))
 
 

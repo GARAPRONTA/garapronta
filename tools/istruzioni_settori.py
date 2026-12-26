@@ -6,7 +6,7 @@ sys.path.insert(0, "pipeline")
 import settori as S
 
 CAMPI = {
-    S.TECNICI: ("importo_totale, corrispettivo_calcolo_parcella, parte_fissa_e_parte_ribassabile, prestazioni_richieste, prestazioni_opzionali, importo_dell_opera, "
+    S.TECNICI: ("importo_totale, corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase, parte_fissa_e_parte_ribassabile, prestazioni_richieste, prestazioni_opzionali, importo_dell_opera, "
                 "id_opere_classi_categorie_importi, durata, tempi_di_consegna_per_fase, gruppo_di_lavoro_figure_professionali, ordini_e_abilitazioni_richieste, "
                 "fatturato_o_copertura_assicurativa, servizi_analoghi, servizi_di_punta, raggruppamenti_e_giovane_professionista, subappalto, avvalimento, criterio, "
                 "criteri_offerta_tecnica_punteggi, formula_punteggio_prezzo, soglia_di_sbarramento, formato_offerta_tecnica_limiti_pagine, esclusione_anomale, sopralluogo, "
@@ -20,7 +20,7 @@ CAMPI = {
                  "committente, foro_controversie, ALTRO_IMPORTANTE"),
 }
 CHIAVI = {     # dati che la verifica controlla sempre sul testo originale
-    S.TECNICI: ["importo_totale", "parte_fissa_e_parte_ribassabile", "prestazioni_richieste", "prestazioni_opzionali", "id_opere_classi_categorie_importi", "durata", "tempi_di_consegna_per_fase",
+    S.TECNICI: ["importo_totale", "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase", "parte_fissa_e_parte_ribassabile", "prestazioni_richieste", "prestazioni_opzionali", "id_opere_classi_categorie_importi", "durata", "tempi_di_consegna_per_fase",
                 "gruppo_di_lavoro_figure_professionali", "fatturato_o_copertura_assicurativa", "servizi_analoghi", "servizi_di_punta", "criterio", "criteri_offerta_tecnica_punteggi",
                 "sopralluogo", "scadenza_offerte", "scadenza_quesiti", "garanzie_polizze", "committente", "foro_controversie", "subappalto"],
     S.IMPIANTI: ["importo_totale", "canone_ed_extracanone", "importo_a_ribasso", "manodopera", "oneri_sicurezza", "durata", "rinnovi_proroghe_opzioni", "impianti_ed_edifici_consistenza",
@@ -39,8 +39,9 @@ _FORMATO = {
               quelle opzionali, quanto vale l'opera, i tempi di consegna, le condizioni che pesano sul lavoro",
    "opere": [{"id": "ID opere come nei documenti (es. S.03)", "cosa": "max 8 parole", "importo": "importo dell'opera per quell'ID, come nei documenti"}]  (tutte quelle elencate; se i documenti non le indicano: lista vuota),
    "punteggi": [{"criterio": "max 10 parole", "punti": numero}]  (criteri principali dell'offerta tecnica più la voce "Prezzo" e, se c'è, "Tempo"; la somma deve fare il totale scritto nei documenti; senza offerta tecnica: lista vuota),
-   "punti": [{"t": "Importo|Prestazioni|Requisiti|Servizi svolti|Gruppo di lavoro|Offerta tecnica|Criterio|Sopralluogo|Garanzia|Durata|Chiarimenti|Offerta",
-              "v": "valore breve e preciso", "fonte": "documento + paragrafo, breve"}]  (in quest'ordine, max 12; in Importo scrivi la parte fissa e quella ribassabile se i documenti le indicano;
+   "punti": [{"t": "Importo|Parcella|Prestazioni|Requisiti|Servizi svolti|Gruppo di lavoro|Offerta tecnica|Criterio|Sopralluogo|Garanzia|Durata|Chiarimenti|Offerta",
+              "v": "valore breve e preciso", "fonte": "documento + paragrafo, breve"}]  (in quest'ordine, max 13; in Parcella: quanto vale ogni prestazione o fase nel calcolo dei corrispettivi
+              (progetto, relazione geologica, sicurezza, direzione lavori, contabilità, collaudi, spese), solo con gli importi scritti nei documenti: se non ci sono, ometti la voce; in Importo scrivi la parte fissa e quella ribassabile se i documenti le indicano;
               in Servizi svolti: quali ID, quali importi e in quanti anni; in Gruppo di lavoro: le figure minime obbligatorie),
    "attenzione": ["max 3 frasi brevi: cose che fanno escludere o che sorprendono"]},''',
     S.IMPIANTI: '''{"resoconto": {
