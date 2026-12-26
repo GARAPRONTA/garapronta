@@ -1,0 +1,340 @@
+{
+ "cig": "BE57AD8F7C",
+ "pubblicata": "2026-12-21",
+ "anac": {
+  "importo": 503961.6,
+  "scadenza": "2027-01-09"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 503.961,60 € = 503.961,60 € (bando/disciplinare); coincide con il valore ANAC (503.961,60 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 09/01/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 09/01/2027 (sabato) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (4 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "503.961,60 € = 503.961,60 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 503.961,60 oltre contributo integrativo e IVA: confermato da disciplinare e determine. La cifra del DIP (€ 1.040.000,00) ha una base diversa (include prestazioni non affidate e oneri di legge): non è una discordanza."
+   },
+   "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+    "esito": "dubbio",
+    "nota": "L'importo della relazione geologica è leggibile nel disciplinare: € 46.013,09. Le quattro voci (288.624,80 + 40.000,00 + 46.013,09 + 129.323,71) sommano a € 503.961,60. Altri servizi = CSP, studio di prefattibilità ambientale, progetto dell'impianto di monitoraggio. Il documento di calcolo riporta un totale diverso (€ 529.585,74)."
+   },
+   "parte_fissa_e_parte_ribassabile": {
+    "esito": "confermato",
+    "nota": "65% fisso € 327.575,04; 35% ribassabile € 176.386,56."
+   },
+   "prestazioni_richieste": {
+    "esito": "dubbio",
+    "nota": "Elenco incompleto: manca lo studio di prefattibilità ambientale, indicato dal disciplinare tra gli altri servizi. È prevista anche la gestione informativa BIM (compenso con incremento del 10%)."
+   },
+   "prestazioni_opzionali": {
+    "esito": "confermato",
+    "nota": "Nei contesti non risultano prestazioni opzionali; resta la facoltà di legge ex art. 120, c. 9, del Codice."
+   },
+   "id_opere_classi_categorie_importi": {
+    "esito": "confermato",
+    "nota": "S.04, G 0,9, IX/b, € 5.100.000,00. Parametro P: 5,1717% nel disciplinare, 5,0747794106% nel documento corrispettivi."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "200 giorni, a seguito dell'espletamento delle indagini geologiche e geotecniche (da esplicitare), dalla stipula o dall'avvio dell'esecuzione se precedente."
+   },
+   "tempi_di_consegna_per_fase": {
+    "esito": "confermato",
+    "nota": "Disciplinare e capitolato informativo: 100 + 100 giorni. Il capitolato informativo fa partire PE e CSP dall'approvazione del PFTE / avvio della fase successiva. Il DIP indica 60 giorni per fase."
+   },
+   "gruppo_di_lavoro_figure_professionali": {
+    "esito": "confermato",
+    "nota": "Coerente con il disciplinare; il geologo deve avere l'abilitazione ai lavori su fune."
+   },
+   "fatturato_o_copertura_assicurativa": {
+    "esito": "confermato",
+    "nota": "Le due modalità sono alternative, a scelta del concorrente."
+   },
+   "servizi_analoghi": {
+    "esito": "confermato",
+    "nota": "Ultimi 10 anni, 1 volta l'importo per categoria e ID (S.04 € 5.100.000,00), non frazionabili."
+   },
+   "servizi_di_punta": {
+    "esito": "confermato",
+    "nota": "Nessuna categoria distinta; per il criterio A massimo due servizi, svolti nell'intera attività professionale."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV, 90 tecnica e 10 economica."
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "dubbio",
+    "nota": "Confermati A 10, B 70, C 3, D 1, E 6 e discrezionali 84. Il sub-criterio B.4 (20 punti) e i coefficienti 0-1 non compaiono nei contesti. Da aggiungere la soglia di sbarramento di 45/90, calcolata prima della riparametrazione."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Confermati l'obbligo a pena di esclusione e la data del portale per la richiesta (31/12/2026 ore 12:00). Non è dimostrato che sia una rettifica: il bando prevede 10 giorni dalla pubblicazione, compatibili con il 31/12. La frase sulla non sanabilità non è stata ritrovata negli originali."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "09/01/2027 ore 12:00; apertura 18/01/2027 ore 15:30 secondo il portale. Il 09/01/2027 è un sabato."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "La data 02/01/2027 ore 12:00 è corretta, ma non è una rettifica: coincide con i 7 giorni prima della scadenza del 09/01/2027 previsti dal disciplinare. Togliere 'RETTIFICATO' e 'in luogo di'. Il 02/01 è un sabato."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria non dovuta: disciplinare e bando richiamano entrambi l'art. 106, c. 11; la discordanza sul riferimento normativo non esiste. Definitiva ex art. 117 e polizza RC professionale alla stipula. La durata della polizza fino al collaudo non è verificabile nei contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Montelapiano; CUC Unione Montana dei Comuni del Sangro; RUP Ing. Danilo D'Orazio."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Contratto: Foro di Chieti, niente arbitri. Gara: TAR Abruzzo, sezione di Pescara, 30 giorni."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Il bando include anche sondaggi, misurazioni e picchettazioni. La quota PMI del 20% è derogabile con motivazione."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo del corrispettivo professionale",
+    "esito": "falsa",
+    "motivo": "Basi diverse: il valore del DIP comprende oneri di legge e il quadro del DIP include direzione lavori, CSE, collaudo e altre voci non affidate con questa gara.",
+    "perche_conta": "La base di gara resta € 503.961,60.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale dei corrispettivi nel documento di calcolo",
+    "esito": "vera_rilevante",
+    "motivo": "Il documento di calcolo totalizza € 529.585,74 (436.785,74 + 92.800,00), contro € 503.961,60 a base di gara: differenza di € 25.624,14.",
+    "perche_conta": "Incide sulla congruità del compenso a base di gara e sulla verifica dell'equo compenso.",
+    "domanda_alla_stazione_appaltante": "Il documento di calcolo dei corrispettivi totalizza € 529.585,74, mentre la base di gara è € 503.961,60: quale calcolo è corretto e quali voci spiegano la differenza di € 25.624,14?"
+   },
+   {
+    "titolo": "Spesa tecnica PFTE",
+    "esito": "falsa",
+    "motivo": "Aggregazioni diverse: il quadro del DIP espone a parte CSP, prefattibilità e progettazione integrale, che nel documento di calcolo risultano dentro le fasi. PFTE + PE del DIP (180.390,51 + 108.234,29) coincidono con i € 288.624,80 del disciplinare.",
+    "perche_conta": "Non modifica la base di gara.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Spesa tecnica progettazione esecutiva",
+    "esito": "falsa",
+    "motivo": "Stessa ragione del PFTE: le voci sono raggruppate diversamente; il DIP è coerente con il disciplinare.",
+    "perche_conta": "Non modifica la base di gara.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Relazione geologica",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare e DIP: € 46.013,09 (leggibile anche nel disciplinare); documento di calcolo: € 44.539,69.",
+    "perche_conta": "Per l'offerta vale l'importo del disciplinare; la differenza rientra nella discordanza sul totale.",
+    "domanda_alla_stazione_appaltante": "Si conferma per la relazione geologica l'importo di € 46.013,09?"
+   },
+   {
+    "titolo": "Progettazione integrale e coordinata",
+    "esito": "vera_minore",
+    "motivo": "DIP € 19.963,76, documento di calcolo € 21.723,83.",
+    "perche_conta": "È un dettaglio della composizione del compenso; la base di gara del disciplinare non cambia.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Studio di prefattibilità ambientale",
+    "esito": "vera_minore",
+    "motivo": "DIP € 42.014,23, documento di calcolo € 41.561,29.",
+    "perche_conta": "È un dettaglio della composizione del compenso; la base di gara del disciplinare non cambia.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Altri servizi nel disciplinare",
+    "esito": "vera_minore",
+    "motivo": "Differenza di un centesimo da arrotondamento (129.323,71 contro 129.323,72).",
+    "perche_conta": "Non conta per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tempi di consegna del PFTE e del progetto esecutivo",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare: 100 giorni per fase; DIP: 60 giorni dalla comunicazione del RUP per fase.",
+    "perche_conta": "Cambia la durata disponibile, l'organizzazione del gruppo di lavoro e il rischio di ritardo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i termini contrattuali sono di 100 giorni per il PFTE e 100 giorni per il PE e PSC, come da disciplinare, e non i 60 giorni indicati nel DIP?"
+   },
+   {
+    "titolo": "Tempi di consegna del PFTE nel capitolato informativo",
+    "esito": "vera_minore",
+    "motivo": "Doppione della discordanza precedente: il capitolato informativo conferma i 100 giorni del disciplinare. Da accorpare.",
+    "perche_conta": "Non aggiunge informazioni per l'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Decorrenza della durata",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare: dalla stipula o dall'avvio dell'esecuzione; determina 139: dalle comunicazioni di avvio del RUP per ciascuna fase. Prevale il disciplinare come legge di gara.",
+    "perche_conta": "Riguarda il momento da cui si contano i termini; i tempi di approvazione sono comunque esclusi.",
+    "domanda_alla_stazione_appaltante": "Il termine di ciascuna fase decorre dalla specifica comunicazione di avvio del RUP?"
+   },
+   {
+    "titolo": "Garanzia provvisoria: riferimento normativo",
+    "esito": "falsa",
+    "motivo": "Il contesto del disciplinare riporta 'ai sensi dell'art. 106, c. 11', come il bando. La citazione sull'art. 11 non è stata ritrovata.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Denominazione dell'intervento",
+    "esito": "vera_minore",
+    "motivo": "Il DIP aggiunge 'completamento', 'anno 2025' e 'Torre Palazzo'.",
+    "perche_conta": "Non cambia l'oggetto dell'offerta; usare la denominazione del disciplinare.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Metodo di calcolo del corrispettivo",
+    "esito": "falsa",
+    "motivo": "I riferimenti sono compatibili: la determina 139 parla di DM 17/06/2016 come attualizzato dall'Allegato I.13.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Subappalto delle indagini",
+    "esito": "vera_minore",
+    "motivo": "Il bando cita anche sondaggi, misurazioni e picchettazioni, assenti nell'elenco del disciplinare.",
+    "perche_conta": "Sono attività accessorie alle indagini, già subappaltabili.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice CUP",
+    "esito": "vera_minore",
+    "motivo": "La determina CUC n. 46 riporta E78H25001430001 in un passaggio; disciplinare e determina 139 indicano E78H25001420001 (probabile refuso).",
+    "perche_conta": "Il CUP va riportato correttamente su contratto e fatture; non cambia l'offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma il CUP E78H25001420001?"
+   },
+   {
+    "titolo": "Importo del contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Contributi diversi: € 77,00 a carico del concorrente; € 410,00 è il contributo di gara impegnato dall'Amministrazione.",
+    "perche_conta": "Il concorrente paga € 77,00.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capitolo di bilancio",
+    "esito": "vera_minore",
+    "motivo": "Capitolo 3078 nella determina 139, 2053 nella determina CUC.",
+    "perche_conta": "Questione contabile interna; la copertura è indicata in entrambe.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Parametro P per la categoria S.04",
+    "esito": "vera_minore",
+    "motivo": "5,1717% nel disciplinare, 5,0747794106% nel documento di calcolo.",
+    "perche_conta": "Non cambia la base di gara pubblicata; può contribuire alla discordanza sul totale dei corrispettivi.",
+    "domanda_alla_stazione_appaltante": "Quale valore del parametro P per S.04 è stato usato per la base di gara?"
+   },
+   {
+    "titolo": "Punteggio massimo del prezzo",
+    "esito": "falsa",
+    "motivo": "La determina 139 fissa un tetto ('non superiore a 30 punti'); i 10 punti del disciplinare lo rispettano.",
+    "perche_conta": "Il prezzo vale 10 punti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costi della sicurezza non soggetti a ribasso (portale)",
+    "esito": "falsa",
+    "motivo": "Il portale etichetta come costi di sicurezza la quota fissa del 65%; gli oneri da interferenze sono € 0,00.",
+    "perche_conta": "È un'etichetta impropria del portale, non un diverso costo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Identificativo della gara sul portale",
+    "esito": "falsa",
+    "motivo": "Numero di gara e codice dell'URL sono identificativi diversi.",
+    "perche_conta": "Non incide sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del capitolato informativo",
+    "esito": "falsa",
+    "motivo": "Nell'elenco del portale data e dimensione seguono il file: 19/12 11:45 è dei corrispettivi; il capitolato informativo risulta caricato il 21/12 alle 12:11, dopo la firma delle 12:10.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Relazione geologica nel disciplinare",
+    "esito": "scartare",
+    "motivo": "L'importo è leggibile: € 46.013,09."
+   },
+   {
+    "titolo": "Voci del quadro DIP fuori dalle prestazioni del disciplinare",
+    "esito": "scartare",
+    "motivo": "Il quadro economico dell'opera comprende normalmente anche prestazioni non affidate con questa gara."
+   },
+   {
+    "titolo": "CCNL da applicare",
+    "esito": "tenere",
+    "motivo": "La domanda di partecipazione rinvia a un CCNL indicato nel bando, che nei contesti non compare: chiedere quale indicare."
+   },
+   {
+    "titolo": "Interferenze",
+    "esito": "scartare",
+    "motivo": "Clausola ordinaria: la verifica delle interferenze spetta al progettista."
+   },
+   {
+    "titolo": "Firme del documento corrispettivi",
+    "esito": "scartare",
+    "motivo": "Limite dell'estrazione del testo, senza effetto sull'offerta."
+   },
+   {
+    "titolo": "Termini di pagamento",
+    "esito": "tenere",
+    "motivo": "L'art. 10 dello schema prevede pagamenti per stati di avanzamento e anticipazione del 10%, senza termini in giorni nei contesti."
+   },
+   {
+    "titolo": "File caricato sul portale",
+    "esito": "scartare",
+    "motivo": "Il file del 21/12 alle 12:11 (736,56 kB) è il capitolato informativo, il cui nome precede la data nell'elenco."
+   },
+   {
+    "titolo": "Servizi di punta e prestazioni opzionali",
+    "esito": "scartare",
+    "motivo": "L'assenza non richiede un quesito; il criterio A è già definito."
+   },
+   {
+    "titolo": "Penali",
+    "esito": "scartare",
+    "motivo": "L'assenza non è dimostrabile dai contesti parziali; controllare il testo integrale dello schema di contratto prima di segnalarla."
+   }
+  ],
+  "segnalazioni": [
+   "Rimuovere dalla scheda le diciture 'RETTIFICATO' su quesiti e sopralluogo: nessun contesto mostra un avviso di rettifica, e il 02/01/2027 coincide con la regola dei 7 giorni.",
+   "La data del 21/12/2026 attribuita alla pagina del portale risulta solo come data di caricamento del capitolato informativo, non di una rettifica.",
+   "Relazione geologica: € 46.013,09, leggibile nel disciplinare.",
+   "Sul portale 'Importo base € 176.386,56' è la sola quota ribassabile e € 327.575,04 non sono costi di sicurezza: l'importo a base di gara è € 503.961,60.",
+   "Scadenze di sabato: quesiti 02/01/2027 e offerte 09/01/2027. Al 26/12/2026 nessuna scadenza è passata; la più vicina è il sopralluogo (31/12/2026 ore 12:00).",
+   "Il DIP richiama l'art. 15 del DPR 207/2010, disposizione abrogata: riferimento superato."
+  ]
+ }
+}

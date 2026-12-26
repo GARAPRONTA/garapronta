@@ -1,0 +1,319 @@
+{
+ "cig": "BE7100A035",
+ "pubblicata": "2026-12-24",
+ "anac": {
+  "importo": 345730.01,
+  "scadenza": "2027-01-11"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 345.730,01 € = 345.730,01 € (bando/disciplinare); coincide con il valore ANAC (345.730,01 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 11/01/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 11/01/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (4 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "345.730,01 € = 345.730,01 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "€ 345.733,01 (disciplinare, capitolato, prospetto corrispettivi). Bando e portale riportano € 345.730,01 (3 € in meno)."
+   },
+   "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+    "esito": "confermato",
+    "nota": "PFTE € 182.880,18 + PE € 125.452,83 + monitoraggio € 37.400,00 = € 345.733,01. La riga QbI.01 ha uno scarto aritmetico di circa 4 €."
+   },
+   "parte_fissa_e_parte_ribassabile": {
+    "esito": "confermato",
+    "nota": "€ 224.726,46 (65%) e € 121.006,55 (35%). Il portale riporta € 224.724,50 e € 121.005,51, calcolati su € 345.730,01."
+   },
+   "prestazioni_richieste": {
+    "esito": "confermato",
+    "nota": "PFTE, PE, CSP e BIM confermati dal disciplinare, monitoraggio da prospetto e oggetto di gara. La citazione attribuita al capitolato non è stata ritrovata."
+   },
+   "prestazioni_opzionali": {
+    "esito": "dubbio",
+    "nota": "Il disciplinare esclude clausole di modifica ex art. 120 c.1 lett. a) ma richiama la facoltà della stazione appaltante ex art. 120 c.9 (variazioni entro il quinto): 'non indicato' è incompleto."
+   },
+   "id_opere_classi_categorie_importi": {
+    "esito": "confermato",
+    "nota": "S.04, G 0,9, opere € 5.000.000,00. Il P coerente con la formula e con i compensi del prospetto è 5,0913%; il 5,1717 di disciplinare e determina appare errato."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "200 giorni naturali e consecutivi, dalla stipula o dall'avvio se precedente."
+   },
+   "tempi_di_consegna_per_fase": {
+    "esito": "confermato",
+    "nota": "Disciplinare e determina: 100 + 100 giorni. Il DIP indica invece 60 + 60 giorni: da chiarire."
+   },
+   "gruppo_di_lavoro_figure_professionali": {
+    "esito": "confermato",
+    "nota": "Figure elencate nel disciplinare; più ruoli possono coincidere nello stesso professionista se qualificato."
+   },
+   "fatturato_o_copertura_assicurativa": {
+    "esito": "confermato",
+    "nota": "Requisiti alternativi: fatturato pari al valore stimato oppure massimale non inferiore al 10% delle opere (€ 500.000 su € 5.000.000, calcolo)."
+   },
+   "servizi_analoghi": {
+    "esito": "dubbio",
+    "nota": "La tabella degli importi minimi è presente e indica per S.04 € 345.733,01 (importo del servizio), mentre il testo richiede lavori pari a 1 volta l'importo stimato dei lavori della categoria, cioè € 5.000.000,00. Requisito di ammissione contraddittorio: chiedere chiarimento."
+   },
+   "servizi_di_punta": {
+    "esito": "dubbio",
+    "nota": "La citazione sui sub-criteri A.1/A.2 (5+5 punti) non è stata ritrovata negli originali; limite di 10 facciate non verificabile."
+   },
+   "criterio": {
+    "esito": "risolto_dal_codice",
+    "nota": "Confermati OEPV, 90/10 e 65% fisso / 35% ribassabile. L'inversione procedimentale non compare nei contesti.",
+    "valore_codice": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "dubbio",
+    "nota": "Dai contesti è confermato solo il criterio C (3 punti). La somma indicata (10+70+3+1+6 = 90) è coerente, ma sub-punteggi e limiti di facciate vanno verificati sulla tabella originale."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Obbligatorio a pena di esclusione (confermato dal bando). Termine incerto: 10 giorni dalla pubblicazione (circa 02/01/2027) contro 03/01/2027 12:00 del portale. Per prudenza inviare la richiesta entro il 31/12/2026. La non sanabilità e la regola sul delegato non sono nei contesti."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "11/01/2027 ore 12:00 (disciplinare e portale). La riduzione dei termini a 15 giorni è compatibile con questa data. Sul portale risulta un avviso del 24/12/2026 'Modifica termini di gara': leggerlo."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "04/01/2027 ore 12:00, coerente con i 7 giorni prima della scadenza."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Riferimento errato: la garanzia provvisoria non è dovuta ai sensi dell'art. 106, comma 11 (non art. 11). Il bando richiede inoltre all'aggiudicatario la garanzia definitiva (art. 117) e la polizza RC professionale."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "CUC Unione Montana dei Comuni del Sangro per il Comune di Civitella Messer Raimondo; RUP Arch. Fiorangela Di Sebastiano (determina 622). Il portale indica Di Stefano Anna."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Gara: TAR Abruzzo, Pescara. Contratto: Foro di Chieti."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Progettazione non subappaltabile; ammesse le attività accessorie elencate, da indicare in offerta, con almeno il 20% alle PMI."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo a base di gara",
+    "esito": "vera_minore",
+    "motivo": "Bando e delibera riportano € 345.730,01; disciplinare e prospetto € 345.733,01, che è anche la somma delle due quote.",
+    "perche_conta": "Scarto di 3 €: il ribasso si applica in percentuale alla quota del 35%, effetto trascurabile.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'importo a base di gara corretto è € 345.733,01 e non € 345.730,01 come indicato nel bando?"
+   },
+   {
+    "titolo": "Importo a base di gara nel portale",
+    "esito": "vera_minore",
+    "motivo": "Il portale riporta valori calcolati su € 345.730,01.",
+    "perche_conta": "L'offerta si inserisce sulla piattaforma: conviene verificare su quale importo viene applicato il ribasso (€ 121.005,51 o € 121.006,55).",
+    "domanda_alla_stazione_appaltante": "Il ribasso offerto sulla piattaforma si applica a € 121.006,55 come da disciplinare? Si chiede di allineare il portale."
+   },
+   {
+    "titolo": "Quota non soggetta a ribasso (65%)",
+    "esito": "vera_minore",
+    "motivo": "Stessa discordanza di 3 € sull'importo totale: € 224.724,50 sul portale contro € 224.726,46.",
+    "perche_conta": "Scarto di circa 2 € sulla quota fissa.",
+    "domanda_alla_stazione_appaltante": "Si conferma la quota a prezzo fisso di € 224.726,46?"
+   },
+   {
+    "titolo": "Corrispettivo professionale",
+    "esito": "falsa",
+    "motivo": "Il € 1.000.000,00 del DIP è 'compresi gli oneri di legge' e riferito alle prestazioni dell'intero quadro economico (che comprende anche DL e CSE), non alla base di gara.",
+    "perche_conta": "Perimetro e base di calcolo diversi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Parametro P per la categoria S.04",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare e determina indicano 5,1717; il prospetto calcola i compensi con 5,0912791052%, coerente con la formula P = 0,03 + 10/V^0,4.",
+    "perche_conta": "La base di gara resta quella del prospetto: refuso nella tabella, senza effetto sul prezzo.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il parametro P corretto per V = € 5.000.000,00 è 5,0913%?"
+   },
+   {
+    "titolo": "Tempi di consegna PFTE",
+    "esito": "vera_rilevante",
+    "motivo": "Il DIP fissa 60 giorni dalla comunicazione del RUP per il PFTE (e 60 per il progetto esecutivo); il disciplinare 100 + 100.",
+    "perche_conta": "Cambia la durata disponibile, l'organizzazione del gruppo di lavoro e il rischio di penali.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i termini contrattuali sono 100 giorni per il PFTE e 100 per il progetto esecutivo, e che i 60 + 60 giorni del DIP sono superati?"
+   },
+   {
+    "titolo": "Decorrenza dei termini contrattuali",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare fa decorrere i 200 giorni dalla stipula o dall'avvio se precedente; la determina dalle rispettive comunicazioni di avvio del RUP per ciascuna fase.",
+    "perche_conta": "Prevale la disciplina di gara; conviene comunque sapere da quando decorre la fase esecutiva.",
+    "domanda_alla_stazione_appaltante": "I 100 giorni del progetto esecutivo decorrono da una specifica comunicazione di avvio del RUP dopo l'approvazione del PFTE?"
+   },
+   {
+    "titolo": "Garanzia provvisoria: riferimento normativo",
+    "esito": "falsa",
+    "motivo": "Anche il disciplinare cita l'art. 106, c. 11: 'art. 11' è un errore di lettura.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero determinazione a contrarre",
+    "esito": "falsa",
+    "motivo": "Bando e disciplinare riportano gli stessi estremi: n. 283 (R.G. 622) del 17/12/2026 e determinazione n. 53 del 21/12/2026.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo esclusione ex dipendenti",
+    "esito": "falsa",
+    "motivo": "Entrambi citano l'art. 53, comma 16-ter, D.Lgs. 165/2001.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo subappalto",
+    "esito": "falsa",
+    "motivo": "Anche il disciplinare cita l'art. 119, c. 2.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "I € 33,00 sono il contributo del concorrente; i € 250,00 della determina sono quello che l'ente impegna e liquida a proprio carico.",
+    "perche_conta": "Il concorrente paga € 33,00.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero delibera GC di approvazione DIP",
+    "esito": "falsa",
+    "motivo": "La n. 61 allegata ha oggetto e CUP diversi (contenimento del rischio, strade di collegamento); la determina cita la n. 60 per l'intervento La Fonte: sono atti distinti.",
+    "perche_conta": "Non è lo stesso atto; l'allegato risulta però non pertinente (vedi segnalazioni).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CUP del finanziamento",
+    "esito": "falsa",
+    "motivo": "J58H26000120001 appartiene all'intervento della delibera n. 61; la gara ha CUP J58H26000110001 in portale e determina.",
+    "perche_conta": "Interventi diversi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto dell'intervento",
+    "esito": "falsa",
+    "motivo": "Le due diciture identificano interventi diversi, con CUP diversi.",
+    "perche_conta": "L'oggetto della gara è la messa in sicurezza della frazione La Fonte.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capitolo di spesa",
+    "esito": "falsa",
+    "motivo": "890/15 è il capitolo dell'altro intervento (delibera n. 61); 890/14 quello della gara.",
+    "perche_conta": "Capitoli di interventi diversi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP",
+    "esito": "vera_minore",
+    "motivo": "Il portale indica come RUP Di Stefano Anna; determina e delibera nominano l'Arch. Fiorangela Di Sebastiano. La citazione del bando non è stata ritrovata.",
+    "perche_conta": "Non incide sull'offerta; utile per intestare correttamente dichiarazioni e comunicazioni.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il RUP è l'Arch. Fiorangela Di Sebastiano e quale ruolo ha la Dott.ssa Anna Di Stefano?"
+   },
+   {
+    "titolo": "Termine richiesta sopralluogo",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare e bando: 10 giorni dalla pubblicazione (circa 02/01/2027, un sabato, se pubblicato il 23/12/2026); portale: 03/01/2027 12:00, una domenica.",
+    "perche_conta": "Il sopralluogo è obbligatorio a pena di esclusione: inviare la richiesta entro il 31/12/2026.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine ultimo per richiedere il sopralluogo obbligatorio: 10 giorni dalla pubblicazione (da quale data) o il 03/01/2027 ore 12:00?"
+   },
+   {
+    "titolo": "Perimetro DL e CSE",
+    "esito": "falsa",
+    "motivo": "DL e CSE sono voci del quadro economico dell'intera opera, non prestazioni di questa gara; la citazione del capitolato non è stata ritrovata.",
+    "perche_conta": "La gara riguarda progettazione, CSP e monitoraggio.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Calcolo QbI.01 nel prospetto corrispettivi",
+    "esito": "scartare",
+    "motivo": "Scarto di circa 4 € su una riga; non modifica in modo apprezzabile l'offerta."
+   },
+   {
+    "titolo": "Parametri Q desunti da tavola Z-2",
+    "esito": "scartare",
+    "motivo": "La frase 'sola esecuzione delle opere' è un refuso di modello: le righe riguardano prestazioni di progettazione."
+   },
+   {
+    "titolo": "Perimetro geologia e rilievi",
+    "esito": "tenere",
+    "motivo": "Indagine geologica, relazione geologica e rilievi topografici hanno voci separate nel quadro economico (€ 50.000,00, € 43.440,88, € 33.000,00): chiedere chi li fornisce e con quali tempi, perché condizionano il PFTE."
+   },
+   {
+    "titolo": "Importi minimi per servizi analoghi",
+    "esito": "tenere",
+    "motivo": "La tabella riporta per S.04 € 345.733,01, mentre la regola richiede 1 volta l'importo dei lavori (€ 5.000.000,00). Chiedere quale soglia vale per l'ammissione."
+   },
+   {
+    "titolo": "Quota 65% nella delibera GC 61",
+    "esito": "scartare",
+    "motivo": "L'importo € 224.726,46 è presente nel contesto della delibera."
+   },
+   {
+    "titolo": "Termini ridotti per urgenza",
+    "esito": "scartare",
+    "motivo": "La riduzione a 15 giorni è motivata e la scadenza dell'11/01/2027 è coerente."
+   },
+   {
+    "titolo": "Ruolo del Comune e stipula",
+    "esito": "scartare",
+    "motivo": "Ripartizione ordinaria tra CUC ed ente; nessun effetto sull'offerta."
+   },
+   {
+    "titolo": "Importi QE per relazioni sismica e paesaggistica",
+    "esito": "scartare",
+    "motivo": "La relazione sismica è tra le prestazioni computate (QbI.09); il quadro economico non deve dettagliare ogni elaborato."
+   },
+   {
+    "titolo": "Codice Identificativo Gara",
+    "esito": "scartare",
+    "motivo": "Il CIG è assegnato: BE7100A035 (portale)."
+   },
+   {
+    "titolo": "Rettifiche sul portale",
+    "esito": "tenere",
+    "motivo": "Il portale mostra tra gli avvisi del 24/12/2026 una 'Modifica termini di gara' il cui contenuto non è nei contesti: va letta prima di fissare le scadenze."
+   }
+  ],
+  "segnalazioni": [
+   "La delibera GC n. 61 allegata riguarda un altro intervento (CUP J58H26000120001, strade di collegamento capoluogo e frazioni); la determina richiama la n. 60 per La Fonte. Verificare anche il numero di delibera citato nel modello di domanda.",
+   "Tabella dei requisiti: per S.04 è indicato € 345.733,01 al posto di un importo lavori (la regola di 1 volta porta a € 5.000.000,00). Incide sull'ammissione.",
+   "Sul portale la quota a prezzo fisso è etichettata 'Costi di sicurezza non soggetti a ribasso' e la quota ribassabile 'Importo base': gli oneri di sicurezza da interferenze sono € 0,00.",
+   "Portale: avviso del 24/12/2026 'Modifica termini di gara' da aprire.",
+   "Il 02/01/2027 è sabato e il 03/01/2027 domenica: richiedere il sopralluogo entro il 31/12/2026.",
+   "L'e-mail dell'ufficio tecnico nel disciplinare contiene un refuso ('uff.tecnico@;civitellamesserraimondo.net').",
+   "Il telefono del Comune risulta 0877 980162 nel disciplinare e 0872 980162 nella delibera."
+  ]
+ }
+}

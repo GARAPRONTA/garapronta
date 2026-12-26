@@ -94,7 +94,7 @@ def sintesi(cig):
         v = [p.get("v") or "" for p in R.get("punti") or [] if p.get("t") == t]
         if v:
             righe += (f'<div style="font-size:13px;color:{g.INK};line-height:1.5;padding:9px 0;border-top:1px solid #f0f0f3"><b style="color:{g.INK2}">{nome}</b><br>'
-                      + "<br>".join(e(g._breve(x, 330)) for x in v) + "</div>")
+                      + "<br>".join(e(g._breve(x, 620 if t == "Parcella" else 330)) for x in v) + "</div>")
     if R.get("opere"):
         righe += (f'<div style="font-size:13px;color:{g.INK};line-height:1.6;padding:9px 0;border-top:1px solid #f0f0f3"><b style="color:{g.INK2}">Le opere dell\'incarico</b><br>'
                   + "<br>".join(e(f'{x.get("id") or ""} · {x.get("cosa") or ""} · {x.get("importo") or ""}') for x in R["opere"][:6]) + "</div>")
