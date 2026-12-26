@@ -316,7 +316,7 @@ def _scheda(a, it, spec, tipo, lotti=1, tot=0):
 <div style="font-size:12px;color:{g.INK3};margin-bottom:6px">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <div style="font-size:17px;font-weight:650;line-height:1.3;color:{g.INK};letter-spacing:-.01em;margin-bottom:12px"><a href="{e(link)}" style="color:{g.INK};text-decoration:none">{e(g._breve(PL.reso(it.get("cig")).get("titolo") or titolo_di(a, it), 170))}</a></div>
 <div style="font-size:26px;font-weight:700;letter-spacing:-.03em;color:{g.INK}">{importo(tot or it.get("valore"))}{f'<span style="font-size:13px;font-weight:500;letter-spacing:0;color:{g.INK2}"> in {lotti} lotti</span>' if lotti > 1 else ""}</div>
-<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{PL.in_email(it.get("cig"))}{ente}
+<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{PL.in_email(it.get("cig"))}{PL.sintesi(it.get("cig"))}{ente}
 <div style="margin-top:16px"><a href="{e(link)}" style="display:inline-block;background:{g.BLU};border-radius:999px;padding:10px 18px;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none">Apri la scheda</a>
 &nbsp; <a href="{e(a.get("link") or g.SITE)}" style="font-size:12px;color:{g.INK2};text-decoration:none">Documenti ›</a></div></td></tr></table>"""
 
@@ -357,6 +357,11 @@ def email(u, sel, aperte, giorno):
                  _TAB.format("".join(_riga(f'{e(a.get("ente") or "")} · {importo(it.get("valore"))}', g._breve(titolo_di(a, it), 160), f'Serve anche <b style="color:{g.BLU}">{e(", ".join(c.replace(" ", "") for c in it["cat"] if S.SOA_IMPIANTI.get(c) is not None))}</b>', g.url_scheda(it)) for a, it, s, k, v in gruppi(cp)[:6]), ""))
     gia = {it.get("cig") for _, it, _ in sel["bandi"] + sel["indagini"]}
     ap = sorted(gruppi([(a, it, s) for _, a, it, s in aperte if it.get("cig") not in gia]), key=lambda x: str(g.scad_di(x[1], x[0]) or "9999"))
+    lette = [x for x in ap if PL.reso(x[1].get("cig")).get("lavori")]      # aperte e già lette per intero: si mostra che cosa c'è scritto dentro, non solo il titolo
+    if lette:
+        P.append(g.titolo_sezione("Lette per te", "Cosa c'è scritto dentro", "Gare ancora aperte di cui abbiamo letto per intero i documenti di gara.") +
+                 "".join(_scheda(a, it, s, "bando", k, v) for a, it, s, k, v in lette[:5]))
+        ap = [x for x in ap if x not in lette[:5]]
     if ap:
         r = ""
         for a, it, s, k, v in ap[:12]:

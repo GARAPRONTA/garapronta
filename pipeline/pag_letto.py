@@ -74,6 +74,29 @@ def reso(cig):
     return _R.get(cig) or {}
 
 
+SINTESI = (("Requisiti", "Cosa devi avere"), ("Servizi svolti", "Lavori già fatti richiesti"), ("Gruppo di lavoro", "Chi serve in squadra"), ("Criterio", "Come si vince"),
+           ("Durata", "Durata"), ("Pagamenti", "Pagamenti"), ("Penali", "Penali"), ("Chiarimenti", "Domande all'ente"))
+
+
+def sintesi(cig):
+    """Il sunto della gara nell'email: cosa chiedono e i punti che decidono, con le parole della scheda letta dai documenti."""
+    R = reso(cig)
+    if not R.get("lavori"):
+        return ""
+    righe = ""
+    for t, nome in SINTESI:
+        v = [p.get("v") or "" for p in R.get("punti") or [] if p.get("t") == t]
+        if v:
+            righe += (f'<div style="font-size:13px;color:{g.INK};line-height:1.5;padding:9px 0;border-top:1px solid #f0f0f3"><b style="color:{g.INK2}">{nome}</b><br>'
+                      + "<br>".join(e(g._breve(x, 330)) for x in v) + "</div>")
+    if R.get("opere"):
+        righe += (f'<div style="font-size:13px;color:{g.INK};line-height:1.6;padding:9px 0;border-top:1px solid #f0f0f3"><b style="color:{g.INK2}">Le opere dell\'incarico</b><br>'
+                  + "<br>".join(e(f'{x.get("id") or ""} · {x.get("cosa") or ""} · {x.get("importo") or ""}') for x in R["opere"][:6]) + "</div>")
+    att = "".join(f'<div style="margin-top:4px">• {e(x)}</div>' for x in (R.get("attenzione") or [])[:3])
+    return (f'<div style="margin-top:12px">{righe}</div>' if righe else "") + (
+        f'<div style="font-size:13px;color:#c2410c;line-height:1.45;background:#fff8f3;border-radius:14px;padding:12px 14px;margin-top:8px"><b>Attenzione</b>{att}</div>' if att else "")
+
+
 def in_email(cig):
     R = reso(cig)
     if not R.get("lavori"):
