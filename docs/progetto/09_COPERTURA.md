@@ -1,31 +1,31 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 26/12/2026 02:43 · 31 giorni · 915 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 26/12/2026 12:17 · 31 giorni · 915 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 589 su 915 (64%)**
+- **Lette con i documenti: 590 su 915 (64%)**
 - Sulle gare con documenti pubblici (escluse 59 a inviti): **69%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 589 |
-| nessun file trovato | 165 |
+| ok | 590 |
+| nessun file trovato | 161 |
 | documenti riservati agli invitati | 59 |
-| bloccata | 46 |
+| bloccata | 48 |
 | sito non raggiungibile ora | 42 |
 | troppo lenta | 6 |
 | link senza file | 4 |
 | progetto su cloud da scaricare dall'Italia | 2 |
+| errore URLError | 2 |
 | errore TargetClosedError | 1 |
-| errore URLError | 1 |
 
 ## Perché mancano
 
 | Motivo | Gare |
 |---|---|
 | da sistemare (lettore o sito) | 106 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 76 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 75 |
 | gara a inviti (documenti solo agli invitati) | 59 |
 | sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 42 |
 | piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 31 |
@@ -35,12 +35,12 @@ Ultimo aggiornamento: 26/12/2026 02:43 · 31 giorni · 915 gare di lavori (bandi
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 40 | 57 | bloccata 21, nessun file trovato 18, sito non raggiungibile ora 12, documenti riservati agli invitati 4, link senza file 1, errore URLError 1 |
+| Traspare | 40 | 57 | bloccata 21, nessun file trovato 17, sito non raggiungibile ora 12, documenti riservati agli invitati 4, errore URLError 2, link senza file 1 |
 | Maggioli PortaleAppalti | 138 | 29 | sito non raggiungibile ora 18, nessun file trovato 9, progetto su cloud da scaricare dall'Italia 2 |
 | TuttoGare | 50 | 24 | documenti riservati agli invitati 24 |
 | www.acquistinretepa.it | 13 | 22 | documenti riservati agli invitati 10, nessun file trovato 8, troppo lenta 4 |
-| app.albofornitori.it | 0 | 14 | nessun file trovato 14 |
 | piattaforma.asmecomm.it | 43 | 14 | documenti riservati agli invitati 14 |
+| app.albofornitori.it | 1 | 13 | nessun file trovato 13 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 7 | documenti riservati agli invitati 7 |
 | intercenter.regione.emilia-romagna.it | 36 | 7 | nessun file trovato 6, troppo lenta 1 |
 | procurement-gruppoacea.app.jaggaer.com | 4 | 6 | nessun file trovato 5, bloccata 1 |
@@ -78,7 +78,7 @@ Ultimo aggiornamento: 26/12/2026 02:43 · 31 giorni · 915 gare di lavori (bandi
 | 2026/12/24 | BE799CE048 | www.acquistinretepa.it | documenti riservati agli invitati | https://www.acquistinretepa.it/bandi/negoziata/adi/d5da502f64aa7b18 |
 | 2026/12/24 | BE799CDF70 | www.acquistinretepa.it | documenti riservati agli invitati | https://www.acquistinretepa.it/bandi/negoziata/adi/d5da502f64aa7b18 |
 | 2026/12/24 | BE799CCE9D | www.acquistinretepa.it | documenti riservati agli invitati | https://www.acquistinretepa.it/bandi/negoziata/adi/d5da502f64aa7b18 |
-| 2026/12/24 | BE7999406B | Traspare | nessun file trovato | https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/68989 |
+| 2026/12/24 | BE7999406B | Traspare | errore URLError | https://www.comune.roma.it/SUAFF-public/#/trasparenza/repository/68989 |
 | 2026/12/24 | BE7982F9CD | www.empulia.it | nessun file trovato | http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx |
 | 2026/12/24 | BE791FCC2A | www.empulia.it | nessun file trovato | http://www.empulia.it/tno-a/empulia/SitePages/Home.aspx |
 | 2026/12/24 | BE79150E39 | app.albofornitori.it | nessun file trovato | https://app.albofornitori.it/alboeproc/albo_consorziobonificasarno |
@@ -109,12 +109,12 @@ Ultimo aggiornamento: 26/12/2026 02:43 · 31 giorni · 915 gare di lavori (bandi
 | 2026/12/24 | BE49F6571E | comune.varazze.sv.it | nessun file trovato | https://comune.varazze.sv.it |
 | 2026/12/23 | BE71BF9943 | Traspare | bloccata (HTTP 403) | https://suamontidauni.traspare.com/announcements/6945 |
 | 2026/12/23 | BE71AA1D61 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129918 |
-| 2026/12/23 | BE7175119A | place-vda.aflink.it | nessun file trovato | https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1400762 |
+| 2026/12/23 | BE7175119A | place-vda.aflink.it | bloccata (HTTP 403) | https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1400762 |
 | 2026/12/23 | BE70DEAF44 | www.acquistinretepa.it | documenti riservati agli invitati | https://www.acquistinretepa.it/bandi/negoziata/adi/8b35d0617afb87bc |
 | 2026/12/23 | BE6FE03FC5 | www.acquistinretepa.it | documenti riservati agli invitati | https://www.acquistinretepa.it/bandi/negoziata/adi/4d50673431e8659a |
 | 2026/12/23 | BE6FD14A8C | servizi.comune.milano.it | link senza file | https://servizi.comune.milano.it/ricerca-bandi-gara |
 | 2026/12/23 | BE6F9DB1BF | provincia-benevento.acquistitelematici.it | nessun file trovato | https://provincia-benevento.acquistitelematici.it/tender/1362 |
-| 2026/12/23 | BE6F4FCCAD | place-vda.aflink.it | nessun file trovato | https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1397157 |
+| 2026/12/23 | BE6F4FCCAD | place-vda.aflink.it | bloccata (HTTP 403) | https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1397157 |
 | 2026/12/23 | BE6ED0D0A8 | www.ariaspa.it | nessun file trovato | https://www.ariaspa.it/wps/portal/Aria/ |
 | 2026/12/23 | BE6D710B72 | piattaforma.asmecomm.it | documenti riservati agli invitati | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129975 |
 | 2026/12/23 | BE6A57A00A | sal.acquistitelematici.it | nessun file trovato | https://sal.acquistitelematici.it/tender/1376 |
