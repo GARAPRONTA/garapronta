@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Rai Radiotelevisione Italiana S.p.a. · Roma · Lazio</div>
 <h1>Manutenzione ordinaria e straordinaria degli edifici C, D, G2 del Centro di Produzione RAI di Saxa Rubra (Lotto 2, Accordo Quadro) · RAI, Roma</h1>
 <div class="imp">14.063.585 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OS 3 · OS 30 · OS 28 · OG 1</span><span class="pill">Scadenza 18/02/2027 16:00 · tra 55 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OS 3 · OS 30 · OS 28 · OG 1</span><span class="pill">Scadenza 18/02/2027 16:00 · tra 54 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Accordo Quadro con unico operatore, di 48 mesi (prorogabile fino a 12 mesi), per manutenzione ordinaria e straordinaria negli edifici C, D e G2 di Saxa Rubra a Roma. Sono esclusi gli interventi che rinnovano o sostituiscono parti strutturali o impianti. Gli interventi tipologici sono sei: regia, teatro, uffici, bagni, corridoio e pensiline fotovoltaiche. Il teatro ha una centrale UTA da circa 45.000 m3/h e 20 m di carotaggio. Il corridoio misura 50x20 m, alto 3 m. Le pensiline sono 3, con 18 posti auto e 54 kWp. Il centro lavora 24 ore su 24, sette giorni su sette, senza interruzioni: sono possibili lavori notturni e festivi (stimati circa il 10% del valore dell&#x27;Accordo Quadro, secondo il Capitolato). I lavori si ordinano con contratti attuativi, senza obbligo per RAI.</p>
@@ -107,7 +107,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Scadenza dell&#x27;offerta</th><td>18/02/2027 ore 16:00 <span style="color:#86868b">· tra 55 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Scadenza dell&#x27;offerta</th><td>18/02/2027 ore 16:00 <span style="color:#86868b">· tra 54 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Scadenza offerta", "d": "20270218T160000"}],T="Manutenzione ordinaria e straordinaria, ad eccezione di interventi di manutenzio \u00b7 CIG BE4E6C4CD1",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE4E6C4CD1.ics";a.click();}

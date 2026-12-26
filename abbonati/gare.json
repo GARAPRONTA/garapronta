@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T17:14:58.623204+00:00",
+ "aggiornato": "2026-12-26T03:04:08.091876+00:00",
  "gare": {
   "BE5D701D0C": {
    "giorno": "2026/12/22",
@@ -169,14 +169,24 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "errore URLError",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "elenco_prezzi",
+    "modulistica",
+    "progetto",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 23
   },
   "BE723CAC89": {
    "giorno": "2026/12/24",
@@ -1525,14 +1535,21 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "errore URLError",
-   "tipi": [],
-   "computo": false,
+   "documenti": "ok",
+   "tipi": [
+    "altro",
+    "bando",
+    "capitolato",
+    "computo",
+    "disciplinare",
+    "relazione"
+   ],
+   "computo": true,
    "cosa_si_fa": false,
    "scheda": true,
    "parziale": false,
    "mancanti": 0,
-   "elencati": 0
+   "elencati": 9
   },
   "BE7999406B": {
    "giorno": "2026/12/24",
@@ -1542,7 +1559,7 @@
    "abbonati": [
     "00651720666"
    ],
-   "documenti": "errore URLError",
+   "documenti": "nessun file trovato",
    "tipi": [],
    "computo": false,
    "cosa_si_fa": false,

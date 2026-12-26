@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Comune di Andria · Andria · Puglia</div>
 <h1>Deliberazione della giunta regionale 21 maggio 2025, n. 662. d.g.r. 16 giugno 2021 n. 986. programma regionale strada per strada - riprogrammazione delle economie in favore del comune di Andria. a.d. 246 del 30/03/2026 - lavori di manutenzione straordinaria stradale</h1>
 <div class="imp">632.664 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 23/01/2027 12:00 · tra 29 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 3</span><span class="pill">Scadenza 23/01/2027 12:00 · tra 28 giorni</span>
 
 
 
@@ -107,7 +107,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Chiarimenti (5 giorni prima della scadenza)</th><td>18/01/2027 ore 12:00 <span style="color:#86868b">· tra 24 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>23/01/2027 ore 12:00 <span style="color:#86868b">· tra 29 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Chiarimenti (5 giorni prima della scadenza)</th><td>18/01/2027 ore 12:00 <span style="color:#86868b">· tra 23 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>23/01/2027 ore 12:00 <span style="color:#86868b">· tra 28 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Ultimo giorno chiarimenti", "d": "20270118T120000"}, {"t": "Scadenza offerta", "d": "20270123T120000"}],T="Deliberazione della giunta regionale 21 maggio 2025, n. 662. d.g.r. 16 giugno 20 \u00b7 CIG BE7909109F",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE7909109F.ics";a.click();}
