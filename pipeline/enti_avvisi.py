@@ -269,8 +269,12 @@ def blocco_albi(u, n=6):
     regs, mio, oggi = g.regioni_di(u), u.get("settore") or "Lavori edili", dt.date.today()
     L = [a for a, s in albi() if mio in s and (not regs or a["reg"] in regs)]
     nuovi = [a for a in L if a["pub"] and a["pub"] >= (oggi - dt.timedelta(7)).isoformat()]
-    lun = oggi.weekday() == 0 or os.environ.get("MAPPA") == "1"
+    lun = oggi.weekday() == 0 or bool(u.get("professione")) or os.environ.get("MAPPA") == "1"
     M = L if lun else nuovi
+    if u.get("provincia"):      # prima gli elenchi degli enti nella provincia dell'iscritto
+        import tecnici as T
+        com, pv = T._province()[0], T._kp(u["provincia"])
+        M = sorted(M, key=lambda a: not (com.get(T._k(re.sub(r"^(?:comune|citta'?|città|provincia|unione montana|unione|amministrazione comunale|amministrazione provinciale)\s+(?:di|dell'|del|della)?\s*", "", a["ente"], flags=re.I))) == pv or pv in T._k(a["ente"])))
     if not M:
         return ""
     per, uno = {}, []      # un ente con molte sezioni occupa una riga sola

@@ -544,13 +544,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
           <button type="button" class="hint" id="soaAll" style="background:none;border:0;padding:6px 0;color:var(--accent);font:inherit;font-weight:600;cursor:pointer">Mostra tutte le categorie</button>
           <div id="cls" style="display:grid;gap:8px;margin-top:8px"></div>
         </div>
+        <div class="field" id="profField" style="display:none">
+          <label for="prof">La tua professione</label>
+          <select class="inp" id="prof"><option value="">Scegli</option><option>Geometra</option><option>Ingegnere</option><option>Architetto</option><option>Geologo</option><option>Perito industriale</option><option>Studio o società</option></select>
+        </div>
         <div class="field">
           <span class="lbl">Dove lavori <span class="hint">· fino a 3 regioni</span></span>
           <div class="soa" id="regs"></div>
         </div>
+        <div class="field" id="provField" style="display:none">
+          <label for="prov">La tua provincia <span class="hint">· per mostrarti gli incarichi vicini</span></label>
+          <select class="inp" id="prov"><option value="">Scegli prima la regione</option></select>
+        </div>
         <div class="two">
           <div class="field">
-            <label for="mail">Email dell'impresa</label>
+            <label for="mail" id="mailLbl">Email dell'impresa</label>
             <input class="inp" id="mail" type="email" placeholder="ufficio@impresa.it" autocomplete="email">
           </div>
         </div>
@@ -768,11 +776,20 @@ const regBox=document.getElementById('regs');const regPick=new Set();
 REGIONI.forEach(r=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=r;
   b.onclick=()=>{if(r==='Tutta Italia'){regPick.clear();regPick.add(r)}else{regPick.delete('Tutta Italia');
       if(regPick.has(r))regPick.delete(r);else if(regPick.size<3)regPick.add(r)}
-    [...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)))};regBox.append(b)});
+    [...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)));province()};regBox.append(b)});
+const PROVINCE={"Abruzzo":"Chieti|L'Aquila|Pescara|Teramo","Basilicata":"Matera|Potenza","Calabria":"Catanzaro|Cosenza|Crotone|Reggio Calabria|Vibo Valentia","Campania":"Avellino|Benevento|Caserta|Napoli|Salerno","Emilia-Romagna":"Bologna|Ferrara|Forlì-Cesena|Modena|Parma|Piacenza|Ravenna|Reggio Emilia|Rimini","Friuli-Venezia Giulia":"Gorizia|Pordenone|Trieste|Udine","Lazio":"Frosinone|Latina|Rieti|Roma|Viterbo","Liguria":"Genova|Imperia|La Spezia|Savona","Lombardia":"Bergamo|Brescia|Como|Cremona|Lecco|Lodi|Mantova|Milano|Monza e Brianza|Pavia|Sondrio|Varese","Marche":"Ancona|Ascoli Piceno|Fermo|Macerata|Pesaro e Urbino","Molise":"Campobasso|Isernia","Piemonte":"Alessandria|Asti|Biella|Cuneo|Novara|Torino|Verbano-Cusio-Ossola|Vercelli","Puglia":"Bari|Barletta-Andria-Trani|Brindisi|Foggia|Lecce|Taranto","Sardegna":"Cagliari|Nuoro|Oristano|Sassari|Sud Sardegna","Sicilia":"Agrigento|Caltanissetta|Catania|Enna|Messina|Palermo|Ragusa|Siracusa|Trapani","Toscana":"Arezzo|Firenze|Grosseto|Livorno|Lucca|Massa-Carrara|Pisa|Pistoia|Prato|Siena","Trentino-Alto Adige":"Bolzano|Trento","Umbria":"Perugia|Terni","Valle d'Aosta":"Aosta","Veneto":"Belluno|Padova|Rovigo|Treviso|Venezia|Verona|Vicenza"};
+const provSel=document.getElementById('prov');
+window.provinceAgg=()=>province();
+function province(){const v=provSel.value,el=[...regPick].flatMap(r=>(PROVINCE[r]||(r==='Tutta Italia'?Object.values(PROVINCE).join('|'):'')).split('|')).filter(Boolean).sort((a,b)=>a.localeCompare(b,'it'));
+  provSel.innerHTML='';[['',el.length?'Scegli':'Scegli prima la regione'],...el.map(p=>[p,p])].forEach(([x,t])=>{const o=document.createElement('option');o.value=x;o.textContent=t;provSel.append(o)});
+  provSel.value=el.includes(v)?v:''}
 const sSel=document.getElementById('sett'),soaF=document.getElementById('soaField');
 const sBtn=document.querySelector('#form button[type=submit]');
 sSel.addEventListener('change',()=>{const ed=sSel.value==='Lavori edili';soaF.style.display=ed?'':'none';
-  sBtn.textContent=ed?'Attiva la prova gratuita':'Entra in lista d\'attesa'});
+  const tec=sSel.value==='Servizi tecnici',att=ed||tec||sSel.value==='Impianti e manutenzioni';
+  document.getElementById('profField').style.display=document.getElementById('provField').style.display=tec?'':'none';
+  document.getElementById('mailLbl').textContent=tec?'La tua email':'Email dell\'impresa';
+  sBtn.textContent=att?'Attiva la prova gratuita':'Entra in lista d\'attesa'});
 
 /* anteprima con la partita IVA: tutto nel browser, al sito arrivano solo le prime 3 cifre (nome del file) */
 (()=>{
@@ -887,7 +904,7 @@ f.addEventListener('submit',async e=>{
     try{
       picked.clear();if(conSoa)x.soa.forEach(s=>{const c=cat(s[0]);picked.add(c);if(s[1])classe[c]=clRom(s[1])});else sel.forEach(c=>picked.add(cat(c)));
       disegnaSoa(TUTTE.concat(['Altra']));const sa=document.getElementById('soaAll');if(sa)sa.style.display='none';disegnaClassi();
-      if(reg){regPick.clear();regPick.add(reg);[...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)))}
+      if(reg){regPick.clear();regPick.add(reg);if(window.provinceAgg)provinceAgg();[...regBox.children].forEach(c=>c.classList.toggle('on',regPick.has(c.textContent)))}
     }catch(e){}
     document.getElementById('prova').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('mail').focus(),700)};
   }
@@ -933,13 +950,16 @@ document.getElementById('form').addEventListener('submit',e=>{
   const err=document.getElementById('err'),mail=document.getElementById('mail').value.trim();
   const sett=document.getElementById('sett').value, edile=sett==='Lavori edili', attivo=edile||sett==='Impianti e manutenzioni'||sett==='Servizi tecnici';
   if(edile&&!picked.size) return err.textContent='Scegli almeno una categoria SOA.';
+  const tecn=sett==='Servizi tecnici',prof=document.getElementById('prof').value,prov=provSel.value;
+  if(tecn&&!prof) return err.textContent='Scegli la tua professione.';
   if(!regPick.size) return err.textContent='Scegli almeno una regione.';
+  if(tecn&&!prov) return err.textContent='Scegli la tua provincia.';
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) return err.textContent='Controlla l\'indirizzo email.';
   if(!document.getElementById('priv').checked) return err.textContent='Serve il consenso per inviarti le email.';
   err.textContent='';
   const btn=e.target.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Invio…';
   const fd=new FormData();
-  fd.append('EMAIL',mail);fd.append('SOA',edile?[...picked].map(s=>s+(classe[s]?'-'+classe[s]:'')).join(', '):'');fd.append('SETTORE',sett);
+  fd.append('EMAIL',mail);fd.append('SOA',edile?[...picked].map(s=>s+(classe[s]?'-'+classe[s]:'')).join(', '):tecn?'PROF='+prof+'; PROV='+prov:'');fd.append('SETTORE',sett);
   fd.append('REGIONE',[...regPick].join(', '));
   fd.append('email_address_check','');fd.append('locale','it');
   fetch(BREVO_FORM,{method:'POST',body:fd,mode:'no-cors'})

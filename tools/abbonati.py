@@ -52,6 +52,11 @@ def profili():
     for p in json.load(open("pipeline/abbonati.json"))["abbonati"]:
         soa, classi = g.leggi_soa(p["soa"])
         out.append({**p, "soa": soa, "classi": classi, "settore": p.get("settore") or "Lavori edili", "enti": [], "no_enti": []})
+    if os.path.exists("pipeline/zone.json"):      # regioni degli iscritti di impianti e servizi tecnici, messe da tools/zone.py
+        for z in json.load(open("pipeline/zone.json"))["zone"]:
+            if not any(p["settore"] == z["settore"] and z["regione"] in g.regioni_di(p) for p in out):
+                out.append({"nome": f'{z["settore"]} · {z["regione"]}', "piva": f'ZONA {z["settore"]} {z["regione"]}', "email": "", "soa": [], "classi": {}, "regione": z["regione"],
+                            "settore": z["settore"], "enti": [], "no_enti": []})
     return out
 
 

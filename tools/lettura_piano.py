@@ -66,6 +66,10 @@ def pubblica(c):
     for k in ("opere", "impianti", "punteggi"):          # campi dei settori impianti e servizi tecnici
         if k in R:
             R[k] = [x for x in R.get(k) or [] if isinstance(x, dict)]
+    if "chi_puo" in R:
+        cp = R["chi_puo"] if isinstance(R["chi_puo"], dict) else {}
+        R["chi_puo"] = {k: {"esito": v["esito"], "perche": v["perche"].strip().rstrip(".")} for k, v in cp.items()
+                        if isinstance(v, dict) and v.get("esito") in ("solo", "squadra", "no") and isinstance(v.get("perche"), str) and v["perche"].strip()}
     R["lavorazioni"] = [x for x in R.get("lavorazioni") or [] if isinstance(x, dict)]
     if not R.get("titolo") or not R.get("lavori") or not R["punti"]:
         sys.exit(f"{c}: SCHEDA INCOMPLETA, non pubblicata")

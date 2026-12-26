@@ -234,7 +234,9 @@ def iscritti(key, lista):
         for c in cs:
             at = c.get("attributes") or {}
             soa, classi = leggi_soa(at.get("SOA") or "")
-            out.append({"email": c["email"], "soa": soa, "classi": classi, "regione": (at.get("REGIONE") or "Tutta Italia").strip(),
+            import tecnici as _T
+            out.append({**(_T.leggi_profilo(at.get("SOA")) if (at.get("SETTORE") or "").strip() == "Servizi tecnici" else {}),
+                        "email": c["email"], "soa": soa, "classi": classi, "regione": (at.get("REGIONE") or "Tutta Italia").strip(),
                         "settore": (at.get("SETTORE") or "Lavori edili").strip(),
                         "specialita": [x.strip() for x in (at.get("SPECIALITA") or "").split(";") if x.strip()],
                         "enti": [x for x in (at.get("ENTI") or "").split(",") if x.strip()],

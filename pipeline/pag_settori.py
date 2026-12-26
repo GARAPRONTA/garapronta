@@ -3,7 +3,7 @@ Tutti i numeri vengono dagli avvisi ANAC degli ultimi 12 mesi (indici/settori.js
 import glob, gzip, html, json, os, re
 from collections import Counter
 from datetime import date, datetime, timedelta
-import garapronta as g, pag_letto as PL, settori as S
+import garapronta as g, pag_letto as PL, settori as S, tecnici as TT
 
 e = html.escape
 ARIA = "Avvisi ANAC degli ultimi 12 mesi (CC BY 4.0)"
@@ -286,7 +286,10 @@ def senza_progetto(u, n=8):
     L = [x for reg, d in A.regioni().items() if not regs or A.slug(reg) in regs for x in d["lavori"]
          if not x.get("prog") and 150_000 <= (x.get("costo") or 0) <= 20_000_000 and (x.get("p12") or 0) >= 20 and x.get("tente") != "privato"
          and x.get("tip") != "MANUTENZIONE ORDINARIA" and not re.search(r"sfalci|verde|pulizia|sgombero neve|segnaletica|asfaltatur|bitumatur", x["t"], re.I)]
-    return sorted(L, key=lambda x: (x.get("gen") or "", x.get("p12") or 0), reverse=True)[:n], len(L)
+    pv = TT._kp(u.get("provincia"))      # prima le opere nella provincia dell'iscritto
+    com = TT._province()[0] if pv else {}
+    qui = lambda x: bool(pv) and any(com.get(TT._k(c)) == pv for c in x.get("comuni") or [])
+    return sorted(L, key=lambda x: (qui(x), x.get("gen") or "", x.get("p12") or 0), reverse=True)[:n], len(L)
 
 
 def enti_attivi(u, n=8):
@@ -305,7 +308,7 @@ def _riga(sopra, titolo, sotto, link=None):
             f'<div style="font-size:14px;color:{g.INK};margin:3px 0;line-height:1.35">{t}</div><div style="font-size:12px;color:{g.INK2};line-height:1.45">{sotto}</div></td></tr>')
 
 
-def _scheda(a, it, spec, tipo, lotti=1, tot=0):
+def _scheda(a, it, spec, tipo, lotti=1, tot=0, prof=""):
     luogo = " · ".join(dict.fromkeys(x for x in [it.get("istat") and str(it["istat"]).title(), ", ".join(S.regioni_di(a, it)[:3])] if x))
     link = g.url_scheda(it)
     x = indice()["enti"][S.di(a, it)[0]].get(chiave(a))
@@ -316,7 +319,7 @@ def _scheda(a, it, spec, tipo, lotti=1, tot=0):
 <div style="font-size:12px;color:{g.INK3};margin-bottom:6px">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <div style="font-size:17px;font-weight:650;line-height:1.3;color:{g.INK};letter-spacing:-.01em;margin-bottom:12px"><a href="{e(link)}" style="color:{g.INK};text-decoration:none">{e(g._breve(PL.reso(it.get("cig")).get("titolo") or titolo_di(a, it), 170))}</a></div>
 <div style="font-size:26px;font-weight:700;letter-spacing:-.03em;color:{g.INK}">{importo(tot or it.get("valore"))}{f'<span style="font-size:13px;font-weight:500;letter-spacing:0;color:{g.INK2}"> in {lotti} lotti</span>' if lotti > 1 else ""}</div>
-<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{PL.in_email(it.get("cig"))}{PL.sintesi(it.get("cig"))}{ente}
+<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{TT.riga_chi(prof, a, it, PL.reso(it.get("cig")))}{PL.in_email(it.get("cig"))}{PL.sintesi(it.get("cig"))}{ente}
 <div style="margin-top:16px"><a href="{e(link)}" style="display:inline-block;background:{g.BLU};border-radius:999px;padding:10px 18px;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none">Apri la scheda</a>
 &nbsp; <a href="{e(a.get("link") or g.SITE)}" style="font-size:12px;color:{g.INK2};text-decoration:none">Documenti ›</a></div></td></tr></table>"""
 
@@ -328,15 +331,30 @@ def email(u, sel, aperte, giorno):
     n, gg = len(b) + len(i), datetime.strptime(giorno, "%d/%m/%Y")
     mesi = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
     chi = "professionisti" if tec else "imprese"
+    prof = (u.get("professione") or "") if tec else ""
+    vic, vic_enti, vic_gg = TT.vicini(u) if prof else ([], [], 0)
+    dove = f'nella tua provincia ({u["provincia"]})' if u.get("provincia") else "nella tua zona"
     P = [f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-radius:28px;background:#dbe9ff;background-image:linear-gradient(135deg,#cfe6ff 0%,#eef3ff 45%,#f3ecff 100%)"><tr><td style="padding:26px 24px 20px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="font-size:16px;font-weight:650;color:{g.INK}">● GaraPronta</td><td align="right" style="font-size:12px;color:{g.INK2}">{gg.day} {mesi[gg.month - 1]}</td></tr></table>
 <div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{g.INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{g.INK3}">nuove per te.</span></div>
-<div style="font-size:13px;color:{g.INK2};margin-bottom:18px">{e(u["settore"])} · {e(u["regione"])}{(" · " + e(", ".join(u["specialita"]))) if u.get("specialita") else ""}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{g.tile(len(i), "inviti a cui candidarti", g.BLU)}{g.tile(len(b), "gare nuove")}{g.tile(len(sel["diretti"]), "incarichi dati senza gara" if tec else "contratti dati senza gara")}</tr></table></td></tr></table>"""]
+<div style="font-size:13px;color:{g.INK2};margin-bottom:18px">{e(prof or u["settore"])} · {e(u["regione"])}{(" (" + e(u["provincia"]) + ")") if prof and u.get("provincia") else ""}{(" · " + e(", ".join(u["specialita"]))) if u.get("specialita") else ""}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{g.tile(len(i), "inviti a cui candidarti", g.BLU)}{g.tile(len(b), "gare nuove")}{g.tile(len(vic), f"incarichi adatti a te dati in {vic_gg} giorni") if prof else g.tile(len(sel["diretti"]), "incarichi dati senza gara" if tec else "contratti dati senza gara")}</tr></table></td></tr></table>"""]
     if i:
-        P.append(g.titolo_sezione("Fatti invitare", f"Cercano {chi} come te", "Candidati entro la scadenza per essere invitato.") + "".join(_scheda(a, it, s, "indagine", k, v) for a, it, s, k, v in i[:8]))
+        P.append(g.titolo_sezione("Fatti invitare", f"Cercano {chi} come te", "Candidati entro la scadenza per essere invitato.") + "".join(_scheda(a, it, s, "indagine", k, v, prof) for a, it, s, k, v in i[:8]))
     if b:
-        P.append(g.titolo_sezione("Gare nuove", "Uscite ieri nella tua zona", "Ordinate per importo.") + "".join(_scheda(a, it, s, "bando", k, v) for a, it, s, k, v in b[:10]))
+        P.append(g.titolo_sezione("Gare nuove", "Uscite ieri nella tua zona", "Ordinate per importo.") + "".join(_scheda(a, it, s, "bando", k, v, prof) for a, it, s, k, v in b[:10]))
+    if vic:      # la parte che serve di più a un singolo professionista: chi dà incarichi come i suoi, vicino a lui
+        val = sorted(x[2]["valore"] for x in vic)
+        r = ""
+        for v in vic_enti[:6]:
+            a0, st = v[0][1], TT.sito(v[0][1])
+            es = " · ".join(f'{g.euro(it["valore"])}' for _, _, it in v[:3])
+            r += _riga(f'<b style="color:{g.BLU}">{len(v)} {"incarico" if len(v) == 1 else "incarichi"}</b> · gli ultimi: {es}', g.ente_bello(a0.get("ente") or ""),
+                       "Ultimo: " + e(g._breve(titolo_di(v[0][1], v[0][2]), 130)) + (f' · <a href="{e(st)}" style="color:{g.BLU};font-weight:600;text-decoration:none">sito dell\'ente ›</a>' if st else ""))
+        P.append(g.titolo_sezione("Vicino a te", "Chi dà incarichi come i tuoi", f'{len(vic)} incarichi adatti a {"uno studio" if prof.startswith("Studio") else "un " + prof.lower()} dati senza gara negli ultimi {vic_gg} giorni, {e(dove)}. '
+                                  f'Metà vale meno di {g.euro(val[len(val) // 2])}. Presentati a questi enti e iscriviti ai loro elenchi: chi non è conosciuto non viene chiamato.') + _TAB.format(r, ""))
+        r = "".join(_riga(f'{e(g.ente_bello(a.get("ente") or ""))} · {gg_it(gi)}', g._breve(titolo_di(a, it), 150), f'<b>{g.euro(it["valore"])}</b> · affidato a {e(g.pubblico(g.imprese(it)[0]) if g.imprese(it) else "")}') for gi, a, it, _ in vic[:6])
+        P.append(g.titolo_sezione("Vicino a te", "Gli ultimi incarichi di questo tipo", "Che lavori sono, quanto valgono e a chi sono andati.") + _TAB.format(r, f'<div style="font-size:12px;color:{g.INK3};padding-top:10px">Scelti dal titolo in base alla professione. Il ribasso e i requisiti sono nell\'affidamento dell\'ente.</div>'))
     try:   # gare uscite in Gazzetta europea e non ancora su ANAC
         import europa as _EU
         P.append(_EU.blocco(u, giorno))
@@ -360,14 +378,14 @@ def email(u, sel, aperte, giorno):
     lette = [x for x in ap if PL.reso(x[1].get("cig")).get("lavori")]      # aperte e già lette per intero: si mostra che cosa c'è scritto dentro, non solo il titolo
     if lette:
         P.append(g.titolo_sezione("Lette per te", "Cosa c'è scritto dentro", "Gare ancora aperte di cui abbiamo letto per intero i documenti di gara.") +
-                 "".join(_scheda(a, it, s, "bando", k, v) for a, it, s, k, v in lette[:5]))
+                 "".join(_scheda(a, it, s, "bando", k, v, prof) for a, it, s, k, v in lette[:5]))
         ap = [x for x in ap if x not in lette[:5]]
     if ap:
         r = ""
         for a, it, s, k, v in ap[:12]:
             d, q = g.giorni_a(g.scad_di(it, a) or "")
             quando = f'<b style="color:#c2410c">scade {"oggi" if q == 0 else "domani" if q == 1 else f"il {d:%d/%m} · {q} gg"}</b>' if d else "scadenza non indicata"
-            r += _riga(f'{e(a.get("ente") or "")} · {importo(v)}{f" in {k} lotti" if k > 1 else ""} · {quando}', g._breve(titolo_di(a, it), 160), e(" · ".join(s)), g.url_scheda(it))
+            r += _riga(f'{e(a.get("ente") or "")} · {importo(v)}{f" in {k} lotti" if k > 1 else ""} · {quando}', g._breve(titolo_di(a, it), 160), e(" · ".join(s)) + (lambda c: f'<br><b style="color:{TT.NOMI[c[0]][1]}">{(TT.NOMI[c[0]][0] if c[2] else "Di solito serve una squadra")}</b> · {e(c[1])}' if c[0] else "")(TT.chi_puo(prof, a, it, PL.reso(it.get("cig")))), g.url_scheda(it))
         P.append(g.titolo_sezione("Le tue gare", f"Ancora aperte: {len(ap)}", "Uscite nei giorni scorsi, in ordine di scadenza.") +
                  _TAB.format(r, f'<div style="font-size:12px;color:{g.INK3};padding-top:10px">e altre {len(ap) - 12}.</div>' if len(ap) > 12 else ""))
     if tec:

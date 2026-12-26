@@ -49,6 +49,12 @@ def tabelle(res):
     if res.get("impianti"):
         out += ('<div class="card" id="impianti"><h2 style="margin-top:0;color:#007aff">Cosa c\'è da mantenere</h2><table>' +
                 "".join(f'<tr><td>{T(x.get("cosa"))}</td><td style="text-align:right"><b>{T(x.get("quanti"))}</b></td></tr>' for x in res["impianti"]) + "</table></div>")
+    if res.get("chi_puo"):
+        import tecnici as TT
+        out += ('<div class="card" id="chi"><h2 style="margin-top:0;color:#007aff">Chi può partecipare</h2><p class="uff">Per un singolo professionista iscritto al suo albo, dai requisiti scritti nei documenti. '
+                'Decide sempre il disciplinare.</p>' + "".join(
+                    f'<div style="padding:11px 0;border-top:1px solid #f0f0f3;font-size:14px;line-height:1.5"><b>{e(k)}</b> <span style="display:inline-block;background:{TT.NOMI[v["esito"]][2]};color:{TT.NOMI[v["esito"]][1]};'
+                    f'border-radius:99px;padding:3px 10px;font-size:12px;font-weight:600;margin-left:4px">{TT.NOMI[v["esito"]][0]}</span><br>{e(v["perche"])}.</div>' for k, v in res["chi_puo"].items()) + "</div>")
     pt = [x for x in res.get("punteggi") or [] if isinstance(x.get("punti"), (int, float)) and x["punti"] > 0]
     if pt:
         mx = max(x["punti"] for x in pt)

@@ -39,6 +39,10 @@ _FORMATO = {
               quelle opzionali, quanto vale l'opera, i tempi di consegna, le condizioni che pesano sul lavoro",
    "opere": [{"id": "ID opere come nei documenti (es. S.03)", "cosa": "max 8 parole", "importo": "importo dell'opera per quell'ID, come nei documenti"}]  (tutte quelle elencate; se i documenti non le indicano: lista vuota),
    "punteggi": [{"criterio": "max 10 parole", "punti": numero}]  (criteri principali dell'offerta tecnica più la voce "Prezzo" e, se c'è, "Tempo"; la somma deve fare il totale scritto nei documenti; senza offerta tecnica: lista vuota),
+   "chi_puo": {"Geometra": {"esito": "solo|squadra|no", "perche": "max 25 parole, con il requisito scritto nei documenti che lo decide"}, "Ingegnere": {...}, "Architetto": {...}, "Geologo": {...}, "Perito industriale": {...}}
+              (per OGNUNA di queste cinque professioni, un singolo professionista iscritto al suo albo: "solo" se le figure obbligatorie, gli albi richiesti e le prestazioni comprese possono essere
+              coperti da lui; "squadra" se può partecipare solo in raggruppamento o portando altre figure obbligatorie; "no" se nessuna prestazione compresa rientra nella sua professione.
+              Non valutare se ha il fatturato o i servizi svolti: se sono alti dillo in perche. Il geometra non può firmare strutture, opere idrauliche o in zona a rischio idrogeologico, né opere su beni vincolati),
    "punti": [{"t": "Importo|Parcella|Prestazioni|Requisiti|Servizi svolti|Gruppo di lavoro|Offerta tecnica|Criterio|Sopralluogo|Garanzia|Durata|Chiarimenti|Offerta",
               "v": "valore breve e preciso", "fonte": "documento + paragrafo, breve"}]  (in quest'ordine, max 13; in Parcella: quanto vale ogni prestazione o fase nel calcolo dei corrispettivi
               (progetto, relazione geologica, sicurezza, direzione lavori, contabilità, collaudi, spese), solo con gli importi scritti nei documenti: se non ci sono, ometti la voce; in Importo scrivi la parte fissa e quella ribassabile se i documenti le indicano;
@@ -80,7 +84,7 @@ def istruzioni(settore, lettore, bozza, verifica, scheda, revisione, campi):
                                ("importo e sue parti,\nmanodopera, categorie SOA e classifiche, requisiti, subappalto",
                                 "importo e sue parti,\n" + ("parte fissa e ribassabile, prestazioni comprese e opzionali, ID opere con i loro importi, servizi svolti, gruppo di lavoro, requisiti, subappalto" if settore == S.TECNICI else
                                                             "canone ed extra canone, manodopera, impianti e quantità, abilitazioni, reperibilità, ricambi, requisiti, subappalto")),
-                               ("stesse chiavi: titolo, lavori, lavorazioni, punti, attenzione", "stesse chiavi: titolo, lavori, " + ("opere" if settore == S.TECNICI else "impianti") + ", punteggi, punti, attenzione"),
+                               ("stesse chiavi: titolo, lavori, lavorazioni, punti, attenzione", "stesse chiavi: titolo, lavori, " + ("opere" if settore == S.TECNICI else "impianti") + ", punteggi, " + ("chi_puo, " if settore == S.TECNICI else "") + "punti, attenzione"),
                                ("descrizione dei lavori, lavorazioni,", "descrizione dell'incarico, punteggi uno per uno (la somma deve tornare),")),
     }
 
