@@ -163,3 +163,114 @@ def _siti():
 
 def sito(a):
     return _siti().get(a.get("cf_ente") or "") or ""
+
+
+# ================================================================ scheda completa per gli studi (come "Puoi partecipare", ribassi e partner delle gare di lavori)
+def _num(t):
+    return [float(x.replace(".", "").replace(",", ".")) for x in re.findall(r"€?\s*(\d{1,3}(?:\.\d{3})*,\d\d)", t or "")]
+
+
+def quote(it, res, docs=None):
+    """(fisso, ribassabile) dalla scheda letta: due importi scritti nella voce Importo che sommati danno la base di gara. Niente percentuali presunte."""
+    import pag_settori as P
+    v = it.get("valore") or 0
+    f, r = P.quota_ribassabile(docs or [])
+    if f and r and v and abs(f + r - v) <= max(5, .0001 * v):
+        return f, r
+    t = " ".join(p.get("v") or "" for p in (res or {}).get("punti") or [] if p.get("t") == "Importo")
+    N = list(dict.fromkeys(_num(t)))
+    for r in N:
+        for f in N:
+            if v and r < f and abs(f + r - v) <= max(5, .0001 * v) and re.search(r"ribass", t, re.I):
+                return f, r
+    return None, None
+
+
+def blocco_conto(it, res, docs=None):
+    f, r = quote(it, res, docs)
+    if not f:
+        return ""
+    tot = f + r
+    righe = "".join(f'<tr><td>{p}%</td><td style="text-align:right;white-space:nowrap"><b>{g.euro(tot - r * p / 100)}</b></td><td style="text-align:right;white-space:nowrap">− {g.euro(r * p / 100)}</td></tr>' for p in (0, 10, 20, 30, 40, 50, 75, 100))
+    return (f'<div class="card" id="conto"><h2 style="margin-top:0;color:#007aff">Il compenso a ogni ribasso</h2><p>Il ribasso si fa solo su <b>{g.euro(r)}</b> ({g.virgola(round(r / tot * 100, 1))}% dell\'importo). '
+            f'Gli altri <b>{g.euro(f)}</b> sono fissi.</p><div style="overflow-x:auto"><table class="u" style="margin-top:10px"><tr><th>Ribasso offerto</th><th style="text-align:right">Compenso</th><th style="text-align:right">Rinunci a</th></tr>{righe}</table></div>'
+            '<p class="f" style="text-align:left;margin-top:12px">Solo il conto, non un consiglio d\'offerta. Prima di contributi, IVA e dei tuoi costi. Importi scritti nei documenti di gara.</p></div>')
+
+
+def blocco_ribassi(a, it, spec):
+    """Quanto hanno ribassato nelle gare più simili: fatti passati, con la metà centrale e quante volte è stata offerta tutta la quota ribassabile."""
+    import pag_settori as P, statistics as st
+    L = P.simili(a, it, S.TECNICI, spec, 12)
+    if len(L) < 6:
+        return ""
+    R = sorted(x["rb"] for x in L)
+    q = st.quantiles(R, n=4, method="inclusive")
+    grandi = [x for x in P.indice()["esiti"][S.TECNICI] if x["rb"] is not None and (x["v"] or 0) >= 140_000]
+    pieni = sum(abs(x["rb"] - 35) < .06 for x in grandi)
+    m = max(60, R[-1])
+    punti = "".join(f'<i style="position:absolute;left:{x / m * 100:.1f}%;top:9px;width:9px;height:9px;margin-left:-4px;border-radius:9px;background:#007aff;opacity:.75"></i>' for x in R)
+    barra = (f'<div style="position:relative;height:28px;margin:16px 6px 4px"><i style="position:absolute;left:0;right:0;top:12px;height:3px;border-radius:3px;background:#e5e5ea"></i>'
+             f'<i style="position:absolute;left:{q[0] / m * 100:.1f}%;width:{max(1, (q[2] - q[0]) / m * 100):.1f}%;top:7px;height:13px;border-radius:9px;background:#cfe4ff"></i>{punti}</div>'
+             f'<div style="display:flex;justify-content:space-between;font-size:12px;color:#86868b"><span>0%</span><span>{g.virgola(round(m))}%</span></div>')
+    pieno = (f'<p class="uff" style="margin-top:10px">Un dato utile: negli ultimi 12 mesi, in {pieni} gare tecniche su {len(grandi)} da 140.000 € in su, in tutta Italia, il ribasso sul totale è stato proprio del 35%. '
+             'Dove si ribassa solo il 35% dell\'importo, vuol dire che chi ha vinto ha offerto tutta la quota ribassabile.</p>') if (it.get("valore") or 0) >= 140_000 and pieni else ""
+    return (f'<div class="card" id="ribassi"><h2 style="margin-top:0;color:#007aff">Ribasso nelle {len(R)} gare più simili</h2><p>Metà delle gare è stata vinta con un ribasso tra <b>{g.virgola(round(q[0], 1))}%</b> e '
+            f'<b>{g.virgola(round(q[2], 1))}%</b>; il più basso {g.virgola(round(R[0], 1))}%, il più alto {g.virgola(round(R[-1], 1))}%.</p>{barra}{pieno}'
+            '<p class="f" style="text-align:left;margin-top:12px">Calcolato sull\'importo totale (base meno offerta vincente), non sulla sola quota ribassabile. Sono gare passate, non un consiglio d\'offerta. Avvisi ANAC degli ultimi 12 mesi (CC BY 4.0).</p></div>')
+
+
+# (figura, come la chiedono i documenti, come si riconosce la prestazione nel titolo dell'incarico, nomi da escludere).
+# Conta la prestazione affidata, non l'oggetto dei lavori: "consolidamento strutturale del viadotto" non dice che chi l'ha avuto è uno strutturista.
+_CSP = r"coordina\w*[^.;]{0,40}sicurezza|\bc\.?s\.?[pe]\b"
+_PROG = r"(?:progett\w+|calcol\w+|verific\w+|relazion\w+|direzion\w+)(?: \w+){0,2} "
+RUOLI = (("Geologo", r"\bgeolog", r"\bgeologic[aoh]\w*|\bgeologo\b|\bgeologia\b|indagini geo\w+", None),
+         ("Coordinatore della sicurezza", r"coordinator\w* (?:della |per la )?sicurezza|\bcs[pe]\b", _CSP, r"\bgeol\b"),
+         ("Strutturista", r"struttur", _PROG + r"(?:delle )?struttur\w+|vulnerabilit\w+ sismic|verific\w+ sismic|collaudo static", r"\bgeol\b|\bgeo\b"),
+         ("Impiantista", r"impiant", r"progett\w+(?: \w+){0,2} (?:(?:degli|di) )?impiant\w+", r"\bgeol\b"),
+         ("Antincendio", r"antincendi", r"(?:progett\w+|scia|cpi|pratic\w+|c\.p\.i\.?)[^.;]{0,50}(?:antincendi|prevenzione incendi)|prevenzione incendi", r"\bgeol\b"),
+         ("Archeologo", r"archeolog", r"(?:assistenza|sorveglianza|verific\w+|indagin\w+|relazion\w+)[^.;]{0,30}archeologic", None),
+         ("Acustica", r"acustic", r"(?:progett\w+|valutazion\w+|relazion\w+|clima|impatto)[^.;]{0,30}acustic", r"\bgeol\b"))
+_GENERICO = re.compile(r"^(?:societa'? tra professionisti|studio tecnico|raggruppamento.*|rtp?|ati|n\.?d\.?|-+)$", re.I)
+
+
+def squadra(a, it, res, n=3):
+    """Per ogni figura richiesta dai documenti: chi, nella stessa zona, ha avuto incarichi con quella prestazione negli ultimi 12 mesi."""
+    import pag_settori as P
+    t = " ".join(p.get("v") or "" for p in (res or {}).get("punti") or [] if p.get("t") == "Gruppo di lavoro")
+    regs, prov, enti = set(S.regioni_di(a, it)), provincia(a, it), _province()[1]
+    if not t or not regs:
+        return []
+    I, righe = P.indice(), []
+    for cf, x in I["enti"][S.TECNICI].items():
+        if x.get("reg") in regs:
+            righe += [(r[0], x["nome"], cf, r[1], r[2]) for r in x["ult"]]
+    righe += [(x["g"], x["ente"], x["cf"], x["t"], " + ".join(x["chi"])) for x in I["esiti"][S.TECNICI] if regs & set(x["reg"])]
+    righe.sort(key=lambda r: (bool(prov) and enti.get(r[2]) == prov, r[0]), reverse=True)
+    out = []
+    for nome, serve, cerca, no in RUOLI:
+        if not re.search(serve, t, re.I):
+            continue
+        V = {}
+        for r in righe:
+            chi = (r[4] or "").strip()
+            if (not chi or "+" in chi or chi.upper() in g.RIMOZIONI or _GENERICO.match(chi) or (no and re.search(no, chi, re.I))
+                    or not re.search(cerca, r[3] or "", re.I)):
+                continue
+            V.setdefault(_k(chi), r)
+        if V:
+            out.append((nome, list(V.values())[:n]))
+    return out
+
+
+def blocco_squadra(a, it, res):
+    import pag_settori as P
+    L = squadra(a, it, res)
+    if not L:
+        return ""
+    corpo = ""
+    for nome, V in L:
+        corpo += (f'<h2>{nome}</h2><table class="u">' + "".join(
+            f'<tr><td><b style="color:#1d1d1f">{g.html.escape(g.pubblico(chi))}</b><small style="font-size:12px">{g.html.escape(g._breve(P.succo(g.pulito(tit)), 130))} · {g.html.escape(g.ente_bello(ente or ""))} · {gg[8:10]}/{gg[5:7]}/{gg[:4]}</small></td></tr>'
+            for gg, ente, cf, tit, chi in V) + "</table>")
+    return ('<div class="card" id="squadra"><h2 style="margin-top:0;color:#007aff">Trova chi ti manca in squadra</h2><p class="uff">Le figure chieste dai documenti e chi, nella stessa zona, ha avuto da poco incarichi con quella prestazione '
+            f'(prima la stessa provincia).</p>{corpo}<p class="f" style="text-align:left;margin-top:12px">Dagli avvisi ANAC degli ultimi 12 mesi (CC BY 4.0), scelti dal titolo dell\'incarico: verifica sempre titoli e disponibilità. Non è una nostra raccomandazione.</p></div>')

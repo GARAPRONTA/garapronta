@@ -15,7 +15,11 @@ def chiarire(cig, rq):
     """Contraddizioni trovate leggendo tutti i documenti: solo quelle con le frasi ritrovate parola per parola."""
     coe = g.coerenza_documenti(cig)
     if not coe or not coe.get("chiarire"):
-        return ""
+        f2 = g._fase2(cig)
+        if f2 is None or f2.get("chiarire"):      # non letta, oppure differenze non verificate: non si afferma niente
+            return ""
+        return ('<div class="card" id="chiarire"><h2 style="margin-top:0;color:#007aff">I documenti dicono tutti la stessa cosa?</h2><p style="color:#1f7a3f;font-weight:600">Nessuna contraddizione trovata nei documenti che abbiamo letto.</p>'
+                '<p class="uff" style="margin-top:8px">Fa sempre fede il disciplinare.</p></div>')
     t = ((rq or {}).get("chiarimenti") or {}).get("termine")
     t = t.strftime("%d/%m/%Y") if hasattr(t, "strftime") else t
     dc = ""
@@ -29,7 +33,32 @@ def chiarire(cig, rq):
             f'<p class="uff">Punti in cui i documenti si contraddicono o non sono chiari. La domanda per l\'ente è già scritta: mandala {entro}.</p>{dc}</div>')
 
 
-def breve(res):
+STUDIO = (("Requisiti", "Albo, fatturato o polizza"), ("Servizi svolti", "Servizi già svolti"), ("Gruppo di lavoro", "Le persone"), ("Garanzia", "Garanzie"), ("Sopralluogo", "Sopralluogo"), ("Subappalto", "Subappalto"))
+CONTRATTO = ("Durata", "Pagamenti", "Penali")
+
+
+def studio(res):
+    """"Il tuo studio può partecipare?": le condizioni da controllare una per una, con le parole della scheda letta."""
+    if not res.get("lavori"):
+        return ""
+    P = {p.get("t"): p for p in res.get("punti") or []}
+    r = "".join(f'<div style="display:flex;gap:12px;padding:13px 0;border-top:1px solid #f0f0f3"><span style="flex:none;width:20px;height:20px;border:2px solid #007aff;border-radius:7px;margin-top:1px;box-sizing:border-box"></span>'
+                f'<div style="font-size:14px;line-height:1.5;min-width:0"><b>{nome}</b><br>{e(P[t]["v"])}{("<small>" + e(P[t]["fonte"]) + "</small>") if P[t].get("fonte") else ""}</div></div>' for t, nome in STUDIO if (P.get(t) or {}).get("v"))
+    return ('<div class="card" id="studio"><h2 style="margin-top:0;color:#007aff">Il tuo studio può partecipare?</h2><p class="uff" style="margin-bottom:10px">Controlla queste condizioni una per una. Quello che ti manca di solito si copre con un raggruppamento: '
+            f'decide sempre il disciplinare.</p>{r}</div>') if r else ""
+
+
+def contratto(res, luogo):
+    """Luogo e tempi dell'incarico (come "Il cantiere" nelle gare di lavori)."""
+    righe = [("Luogo", e(luogo))] if luogo else []
+    righe += [(p["t"], e(p.get("v") or "")) for p in res.get("punti") or [] if p.get("t") in CONTRATTO and p.get("v")]
+    return "".join(f"<tr><th>{t}</th><td>{v}</td></tr>" for t, v in righe)
+
+
+def breve(res, tecnica=False):
+    if tecnica and res.get("lavori"):      # le voci con una scheda loro non si ripetono
+        gia = {t for t, _ in STUDIO} | set(CONTRATTO)
+        res = dict(res, punti=[p for p in res.get("punti") or [] if p.get("t") not in gia])
     if not res.get("punti"):
         return ""
     righe = "".join(f'<tr><th>{e(p.get("t", ""))}</th><td>{e(p.get("v", ""))}{("<small>" + e(p["fonte"]) + "</small>") if p.get("fonte") else ""}</td></tr>' for p in res["punti"])
@@ -45,13 +74,13 @@ def tabelle(res):
     if res.get("opere"):
         out += ('<div class="card" id="opere"><h2 style="margin-top:0;color:#007aff">Le opere dell\'incarico</h2><p class="uff">ID opere e importi scritti nei documenti: '
                 'controlla di avere servizi svolti in questi ID.</p><table class="u" style="margin-top:8px"><tr><th>ID</th><th>Opera</th><th style="text-align:right">Importo</th></tr>' +
-                "".join(f'<tr><td><b>{T(x.get("id"))}</b></td><td>{T(x.get("cosa"))}</td><td style="text-align:right;white-space:nowrap">{T(x.get("importo"))}</td></tr>' for x in res["opere"]) + "</table></div>")
+                "".join(f'<tr><td><b>{T(x.get("id"))}</b></td><td>{T(x.get("cosa"))}</td><td style="text-align:right{";white-space:nowrap" if len(T(x.get("importo"))) < 22 else ""}">{T(x.get("importo"))}</td></tr>' for x in res["opere"]) + "</table></div>")
     if res.get("impianti"):
         out += ('<div class="card" id="impianti"><h2 style="margin-top:0;color:#007aff">Cosa c\'è da mantenere</h2><table>' +
                 "".join(f'<tr><td>{T(x.get("cosa"))}</td><td style="text-align:right"><b>{T(x.get("quanti"))}</b></td></tr>' for x in res["impianti"]) + "</table></div>")
     if res.get("chi_puo"):
         import tecnici as TT
-        out += ('<div class="card" id="chi"><h2 style="margin-top:0;color:#007aff">Chi può partecipare</h2><p class="uff">Per un singolo professionista iscritto al suo albo, dai requisiti scritti nei documenti. '
+        out += ('<div class="card" id="chi"><h2 style="margin-top:0;color:#007aff">E un professionista da solo?</h2><p class="uff">Per chi non ha uno studio con più figure: il singolo professionista iscritto al suo albo, dai requisiti scritti nei documenti. '
                 'Decide sempre il disciplinare.</p>' + "".join(
                     f'<div style="padding:11px 0;border-top:1px solid #f0f0f3;font-size:14px;line-height:1.5"><b>{e(k)}</b> <span style="display:inline-block;background:{TT.NOMI[v["esito"]][2]};color:{TT.NOMI[v["esito"]][1]};'
                     f'border-radius:99px;padding:3px 10px;font-size:12px;font-weight:600;margin-left:4px">{TT.NOMI[v["esito"]][0]}</span><br>{e(v["perche"])}.</div>' for k, v in res["chi_puo"].items()) + "</div>")

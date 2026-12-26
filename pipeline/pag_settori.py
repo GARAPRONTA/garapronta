@@ -98,7 +98,7 @@ def blocco_ente(a, settore, spec):
         return (f'<div class="card" id="ente"><h2 style="margin-top:0;color:#007aff">Questo ente</h2><p class="uff">Negli ultimi 12 mesi su ANAC non risultano '
                 f'almeno 2 {cosa} affidati da {e(a.get("ente") or "questo ente")}: non c\'è uno storico da mostrare.</p></div>')
     ult = sorted(x["ult"], key=lambda r: (not set(r[4]) & set(spec), ), )[:5]
-    righe = "".join(f'<tr><td>{e(g._breve(g.pulito(r[1]), 110))}<small style="font-size:12px"><b style="color:#1d1d1f">{e(g.pubblico(r[2]))}</b> · {gg_it(r[0])} · {"dopo gara" if r[5] == "R" else "senza gara"}</small></td>'
+    righe = "".join(f'<tr><td>{e(g._breve(succo(g.pulito(r[1])), 130))}<small style="font-size:12px"><b style="color:#1d1d1f">{e(g.pubblico(r[2]))}</b> · {gg_it(r[0])} · {"dopo gara" if r[5] == "R" else "senza gara"}</small></td>'
                     f'<td style="text-align:right;white-space:nowrap">{importo(r[3])}</td></tr>' for r in ult)
     top = x["chi"][0] if x["chi"] else None
     frase = ""
@@ -117,7 +117,7 @@ def blocco_simili(a, it, settore, spec):
     if len(L) < 3:
         return ('<div class="card" id="simili"><h2 style="margin-top:0;color:#007aff">Gare simili già concluse</h2><p class="uff">Negli ultimi 12 mesi non ce ne sono '
                 'almeno 3 abbastanza vicine a questa: meglio nessun numero che un numero generico.</p></div>')
-    righe = "".join(f'<tr><td>{e(g._breve(g.pulito(x["t"]), 110))}<small style="font-size:12px">{e(x["ente"] or "")} · {gg_it(x["g"])}<br>Vinta da <b style="color:#1d1d1f">{e(g.pubblico(x["chi"][0]))}{" + altri" if len(x["chi"]) > 1 else ""}</b></small></td>'
+    righe = "".join(f'<tr><td>{e(g._breve(succo(g.pulito(x["t"])), 130))}<small style="font-size:12px">{e(x["ente"] or "")} · {gg_it(x["g"])}<br>Vinta da <b style="color:#1d1d1f">{e(g.pubblico(x["chi"][0]))}{" + altri" if len(x["chi"]) > 1 else ""}</b></small></td>'
                     f'<td style="text-align:right;white-space:nowrap"><b style="font-size:15px">{g.virgola(x["rb"])}%</b><small style="font-size:12px">su {g.euro(x["v"])}</small></td></tr>' for x in L)
     nota = (" Nei servizi tecnici il ribasso è calcolato da noi come differenza tra importo e offerta vincente: può riguardare anche solo la parte ribassabile."
             if settore == S.TECNICI else "")
@@ -199,10 +199,16 @@ def pagina(a, it, tipo):
     date_ = g.blocco_date(a, it, rq)
     dur = S.durata(docs)
     date_ = re.sub(r'<h2>Il cantiere</h2>.*?(?=<p class="f")', f'<h2>Il contratto</h2><table><tr><th>Durata</th><td>{e(dur)}</td></tr></table>' if dur else "", date_, flags=re.S)
+    tecn = settore == S.TECNICI
+    if tecn and res.get("lavori"):
+        con = PL.contratto(res, luogo)
+        date_ = re.sub(r'<h2>Il contratto</h2><table>.*?</table>', "", date_, flags=re.S)
+        date_ = re.sub(r'(?=<p class="f")', lambda m: f"<h2>L'incarico</h2><table>{con}</table>", date_, count=1) if con and '<p class="f"' in date_ else date_
     crit = {"prezzo": "Prezzo più basso", "oepv": "Qualità e prezzo (offerta economicamente più vantaggiosa)"}.get(g.criterio(it))
     r = g._RAPPORTI.get(cig) or {}
     n_doc = f'{len(docs)} documenti scaricati e letti dal programma' if docs else "Non ancora scaricati: aprili dal portale"
     elenco = "".join(f"<li>{e(x)}</li>" for x in dict.fromkeys(re.sub(r"^.*/", "", x.get("nome") or "") for x in docs[:60]) if x and "PAGINA DELLA GARA" not in x)
+    conto = TT.blocco_conto(it, res, docs) if tecn else ""
     corpo = f"""<div class="card"><div class="ente">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <h1>{e(res.get("titolo") or g._breve(tit, 190))}</h1><div class="imp">{importo(it.get("valore"))}</div>
 <span class="pill b">{"Indagine di mercato · candidati per essere invitato" if tipo == "indagine" else "Gara aperta"}</span>{"".join(f'<span class="pill">{e(x)}</span>' for x in spec)}<span class="pill">Scadenza {e(scad)}</span>
@@ -212,14 +218,17 @@ def pagina(a, it, tipo):
 <h2>Oggetto ufficiale</h2><p class="uff">{e(uff)}</p>
 <div style="margin-top:22px"><a class="btn" style="margin-right:8px" href="{e(a.get("link") or g.SITE)}">Apri i documenti di gara</a>
 {f'<a class="btn" style="background:#f0f0f3;color:#1d1d1f;margin-right:8px" href="{e(g.url_anac(a))}">Avviso ufficiale ANAC</a>' if g.url_anac(a) else ''}</div></div>
-{PL.breve(res)}
+{PL.studio(res) if tecn else ""}
+{PL.breve(res, tecn)}
 {date_}
 {PL.tabelle(res)}
+{TT.blocco_squadra(a, it, res) if tecn else ""}
 {PL.chiarire(cig, rq) if res else ""}
 {lotti}
 {blocco_opere(docs) if settore == S.TECNICI and not res.get("opere") else ""}
-{blocco_compenso(it, docs) if settore == S.TECNICI and not re.search("concorso di (?:progettazione|idee)", uff, re.I) else ""}
+{conto or (blocco_compenso(it, docs)) if tecn and not re.search("concorso di (?:progettazione|idee)", uff, re.I) else ""}
 {blocco_ente(a, settore, spec)}
+{TT.blocco_ribassi(a, it, spec) if tecn else ""}
 {blocco_simili(a, it, settore, spec)}
 <div class="card"><table><tr><th>Ente</th><td>{e(a.get("ente") or "")}</td></tr><tr><th>CIG</th><td>{e(cig)}</td></tr>
 <tr><th>Settore</th><td>{e(settore)}</td></tr>{f'<tr><th>Categoria CPV</th><td>{e(str(it.get("cpv")))}</td></tr>' if it.get("cpv") else ""}
