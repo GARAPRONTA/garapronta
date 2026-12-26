@@ -1,5 +1,9 @@
 name: Albi e gare sulle piattaforme pubbliche
 on:
+  workflow_run:      # GitHub fa partire gli orari anche con 6 ore di ritardo (26/12/2026): si parte anche subito dopo il giro giornaliero
+    workflows: ["GaraPronta giornaliera"]
+    branches: [main]
+    types: [completed]
   schedule:
     - cron: '35 1 * * *'
   push: { paths: ['.github/workflows/piattaforme.yml'] }
@@ -13,13 +17,21 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Già fatto da poco?
+        id: g
+        run: |
+          U=$(cat diag/ultimo_piattaforme 2>/dev/null || echo 0)
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ $(( $(date +%s) - U )) -lt 50400 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Già fatto nelle ultime 14 ore"; fi
+      - if: steps.g.outputs.salta != '1'
+        uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - env: { MINUTI: '70' }
+      - if: steps.g.outputs.salta != '1'
+        env: { MINUTI: '70' }
         run: pip install -q certifi && (python -u tools/piattaforme.py ${{ github.event.inputs.quanti }} > diag/piattaforme.txt 2>&1 || echo "NON RIUSCITO" >> diag/piattaforme.txt)
-      - run: |
+      - if: steps.g.outputs.salta != '1'
+        run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
           python pipeline/enti_avvisi.py >> diag/piattaforme.txt 2>&1 || true
-          git add diag/piattaforme.txt; git add g/elenchi 2>/dev/null || true; git add indici/piattaforme.json.gz 2>/dev/null || true
+          mkdir -p diag; date +%s > diag/ultimo_piattaforme; git add diag/ultimo_piattaforme; git add diag/piattaforme.txt; git add g/elenchi 2>/dev/null || true; git add indici/piattaforme.json.gz 2>/dev/null || true
           git commit -m "Albi e gare dalle piattaforme $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

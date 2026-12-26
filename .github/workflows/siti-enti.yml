@@ -1,5 +1,9 @@
 name: Avvisi sui siti degli enti
 on:
+  workflow_run:      # GitHub fa partire gli orari anche con 6 ore di ritardo (26/12/2026): si parte anche subito dopo il giro giornaliero
+    workflows: ["GaraPronta giornaliera"]
+    branches: [main]
+    types: [completed]
   schedule:
     - cron: '25 1 * * *'
   push:
@@ -16,14 +20,23 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Già fatto da poco?
+        id: g
+        run: |
+          U=$(cat diag/ultimo_siti-enti 2>/dev/null || echo 0)
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ $(( $(date +%s) - U )) -lt 50400 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Già fatto nelle ultime 14 ore"; fi
+      - if: steps.g.outputs.salta != '1'
+        uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: Pagine pubbliche degli enti
+      - if: steps.g.outputs.salta != '1'
+        name: Pagine pubbliche degli enti
         env: { SOLO_DETTAGLI: "${{ github.event_name == 'push' && '1' || '' }}" }
         run: pip install -q certifi pypdf cryptography && mkdir -p diag && (timeout 3000 python -u tools/siti_enti.py ${{ github.event.inputs.quanti }} > diag/siti_enti.txt 2>&1 || echo "NON RIUSCITO" >> diag/siti_enti.txt)
-      - name: Salva
+      - if: steps.g.outputs.salta != '1'
+        name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p diag; date +%s > diag/ultimo_siti-enti; git add diag/ultimo_siti-enti
           git add indici/siti_enti.json.gz diag/siti_enti.txt 2>/dev/null || git add diag/siti_enti.txt
           git commit -m "Avvisi sui siti degli enti $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
