@@ -21,7 +21,7 @@ jobs:
         id: g
         run: |
           U=$(cat diag/ultimo_piattaforme 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ $(( $(date +%s) - U )) -lt 50400 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Già fatto nelle ultime 14 ore"; fi
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ $(( $(date +%s) - U )) -lt 36000 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Già fatto nelle ultime 10 ore"; fi
       - if: steps.g.outputs.salta != '1'
         uses: actions/setup-python@v5
         with: { python-version: '3.12' }

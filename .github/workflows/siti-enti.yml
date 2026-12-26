@@ -24,7 +24,7 @@ jobs:
         id: g
         run: |
           U=$(cat diag/ultimo_siti-enti 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ $(( $(date +%s) - U )) -lt 50400 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Già fatto nelle ultime 14 ore"; fi
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ $(( $(date +%s) - U )) -lt 36000 ]; then echo "salta=1" >> $GITHUB_OUTPUT; echo "Già fatto nelle ultime 10 ore"; fi
       - if: steps.g.outputs.salta != '1'
         uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -36,7 +36,7 @@ jobs:
         name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          mkdir -p diag; date +%s > diag/ultimo_siti-enti; git add diag/ultimo_siti-enti
+          [ "${{ github.event_name }}" = "push" ] || { date +%s > diag/ultimo_siti-enti; git add diag/ultimo_siti-enti; }   # il push rilegge solo i dettagli: non vale come giro completo
           git add indici/siti_enti.json.gz diag/siti_enti.txt 2>/dev/null || git add diag/siti_enti.txt
           git commit -m "Avvisi sui siti degli enti $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
