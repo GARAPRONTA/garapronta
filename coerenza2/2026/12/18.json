@@ -663,5 +663,116 @@
    }
   ],
   "fonte": "catena"
+ },
+ "BE4F9451ED": {
+  "ok": [],
+  "chiarire": [
+   {
+    "titolo": "Il calcolo dei corrispettivi non torna con la base di gara",
+    "dettaglio": "Il file dei corrispettivi totalizza € 529.585,74, la base di gara è € 516.134,37. La differenza di € 13.451,37 impedisce di ricostruire il compenso e verificare l'equo compenso. Anche il parametro P differisce: 5,177% nel disciplinare, 5,0747794106% nel file dei corrispettivi.",
+    "domanda": "Come si passa dal totale di € 529.585,74 del calcolo dei corrispettivi alla base di gara di € 516.134,37? Si chiede di pubblicare il calcolo aggiornato e coerente.",
+    "citazioni": [
+     {
+      "doc": "corrispettivi.unione.monteb.pdf",
+      "dove": "Calcolo dei corrispettivi, riepilogo",
+      "testo": "Totale Corrispettivi 529.585,74 €"
+     },
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare §3",
+      "testo": "L'importo complessivo a base di gara è pari a €.516.134,37, oltre contributo previdenziale integrativo ed IVA,"
+     }
+    ]
+   },
+   {
+    "titolo": "Tempi di consegna: 100 o 60 giorni per fase, e da quando?",
+    "dettaglio": "Il disciplinare assegna 100 giorni al PFTE e 100 all'esecutivo, il DIP indica 60 giorni per ciascuna fase dalla comunicazione del RUP. Il capitolato informativo fa partire i 100 giorni dell'esecutivo dall'approvazione del PFTE o dall'avvio della fase successiva. Cambiano organico e rischio di ritardo.",
+    "domanda": "Per il PFTE e per il progetto esecutivo con piano di sicurezza valgono i 100 giorni del disciplinare o i 60 giorni del DIP? Si conferma che il termine dell'esecutivo decorre dall'approvazione del PFTE?",
+    "citazioni": [
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare §4",
+      "testo": "Progetto di Fattibilità Tecnica ed Economica (PFTE) 100 giorni"
+     },
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare §4",
+      "testo": "Progetto Esecutivo e Piano di Sicurezza 100 giorni"
+     },
+     {
+      "doc": "dip.montebello.ss.signed.pdf",
+      "dove": "DIP, Tempi di consegna degli elaborati",
+      "testo": "progetto di fattibilità tecnico economica Entro 60 gg. dalla data di comunicazione del RUP"
+     },
+     {
+      "doc": "dip.montebello.ss.signed.pdf",
+      "dove": "DIP, Tempi di consegna degli elaborati",
+      "testo": "Progetto esecutivo Entro 60 gg. dalla data di comunicazione del RUP"
+     },
+     {
+      "doc": "capitolato.inf..bim.montebello.ss.signed.pdf",
+      "dove": "Capitolato informativo, consegne",
+      "testo": "Consegna PE e CSP: entro 100 giorni naturali e consecutivi dall'approvazione del PFTE / avvio fase successiva"
+     }
+    ]
+   },
+   {
+    "titolo": "Sub-criterio B.4 (20 punti): conta solo il personale o anche il piano di monitoraggio?",
+    "dettaglio": "La tabella e il §21.1 chiedono anche una proposta sul piano di monitoraggio (sensori, sistemi, allerta), ma la descrizione di B.4 valuta esperienza e qualificazione del personale. Non è detto in quale sub-criterio e con quanti punti si valuta la proposta.",
+    "domanda": "La proposta di piano di monitoraggio (sensori, sistemi di monitoraggio, early warning) è valutata nei 20 punti di B.4, insieme a esperienza e qualificazione del personale, oppure in un altro sub-criterio?",
+    "citazioni": [
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare §21.1, tabella",
+      "testo": "Proposta metodologica e qualificazione del gruppo di lavoro per il Piano di Monitoraggio Geotecnico e Idrogeologico"
+     },
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare §21.1, descrizione",
+      "testo": "B.4) Adeguatezza dell'esperienza e della qualificazione del personale effettivamente impiegato nella redazione di un Piano di Monitoraggio Geotecnico e Idrogeologico (massimo 20 punti)."
+     },
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare §21.1, parte finale del criterio B",
+      "testo": "Sarà infine valutata la proposta relativa al piano di monitoraggio geotecnico, da eseguire durante la fase dei lavori"
+     }
+    ]
+   },
+   {
+    "titolo": "Importo dei lavori: € 4.550.000,00 o € 5.100.000,00?",
+    "dettaglio": "La determina a contrarre n. 163 indica € 4.550.000,00; disciplinare, DIP e determina della CUC usano € 5.100.000,00, su cui si misura il requisito dei servizi.",
+    "domanda": "Si conferma che l'importo dei lavori, anche ai fini del requisito sui servizi analoghi e del corrispettivo, è di € 5.100.000,00 e che l'importo di € 4.550.000,00 della determina n. 163 è un refuso?",
+    "citazioni": [
+     {
+      "doc": "determina.n..163.settore.tecnico.signed.pdf",
+      "dove": "Determina a contrarre n. 163",
+      "testo": "l’importo presunto dei lavori oggetto di progettazione ammonta a € 4.550.000,00"
+     },
+     {
+      "doc": "determina.n..44.cuc.signed.pdf",
+      "dove": "Determina CUC n. 44",
+      "testo": "l’importo presunto dei lavori oggetto di progettazione ammonta a € 5.100.000,00"
+     }
+    ]
+   },
+   {
+    "titolo": "Massimale della polizza RC professionale non indicato",
+    "dettaglio": "Il disciplinare rinvia al capitolato e il capitolato rinvia al contratto e agli atti di gara: il massimale non compare. Serve per quotare la polizza e il suo costo.",
+    "domanda": "Quale massimale e quali condizioni deve avere la polizza di responsabilità civile professionale richiesta all'aggiudicatario?",
+    "citazioni": [
+     {
+      "doc": "disciplinare.montebello.ss.signed.pdf",
+      "dove": "Disciplinare, polizza RC professionale",
+      "testo": "secondo i massimali e le condizioni stabiliti nel Capitolato."
+     },
+     {
+      "doc": "capitolato.descr..e.schema.contr..montebello.ss.signed.pdf",
+      "dove": "Capitolato e schema di contratto, Art. 15",
+      "testo": "secondo i massimali e le condizioni stabiliti nel presente contratto e negli atti di gara."
+     }
+    ]
+   }
+  ],
+  "fonte": "catena"
  }
 }
