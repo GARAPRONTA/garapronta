@@ -1554,6 +1554,19 @@ def espandi(files, livello=0):
     return out
 
 
+def _originali(files, cig):
+    """Moduli da compilare nel loro formato originale (Word, XML del DGUE): solo per i CIG scritti in richieste/originali.txt."""
+    try:
+        if cig not in open("richieste/originali.txt", encoding="utf-8").read().split():
+            return
+        for nome, data in files:
+            if nome.lower().endswith((".doc", ".docx", ".odt", ".rtf", ".xml")) or re.search(r"dgue", nome, re.I):
+                os.makedirs(f"originali/{cig}", exist_ok=True)
+                open(f"originali/{cig}/" + re.sub(r"[^\w.() -]+", "_", nome)[-120:], "wb").write(data)
+    except Exception as e:
+        print(f"[originali] {cig}: {e!r}"[:160], file=sys.stderr)
+
+
 def salva_gara(files, cart):
     """Estrae i testi e salva testi.json.gz nella cartella della gara. Restituisce l'elenco dei documenti."""
     os.makedirs(cart, exist_ok=True)
@@ -1566,6 +1579,7 @@ def salva_gara(files, cart):
             pass
     docs = []
     files = espandi(files)
+    _originali(files, os.path.basename(cart.rstrip("/")))
     for nome, data in files:
         try:
             formato, testo = testo_da(nome, data)
