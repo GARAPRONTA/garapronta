@@ -14,6 +14,10 @@ for r in open("richieste/originali.txt", encoding="utf-8"):
     try:
         st, hd, b, fin = D._get(u)
         nome = re.sub(r"[^\w.() -]+", "_", urllib.parse.unquote(u.split("?")[0].split("/")[-1]))[-120:]
+        nm = re.search(r"[?&]filename=([A-Za-z0-9+/=%]+)", u)          # TuttoGare/ASMECOMM: il nome sta nell'indirizzo, in base64
+        if nm:
+            import base64
+            nome = re.sub(r"[^\w.() -]+", "_", base64.b64decode(urllib.parse.unquote(nm[1])).decode("utf-8", "ignore"))[-120:]
         buono = st == 200 and b and b"<html" not in b[:600].lower()
         if buono:
             open(f"{d}/{nome}", "wb").write(b)
