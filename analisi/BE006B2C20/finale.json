@@ -1,0 +1,278 @@
+{
+ "cig": "BE006B2C20",
+ "pubblicata": "2026-11-30",
+ "anac": {
+  "importo": 12600000.0,
+  "scadenza": "2027-01-12"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 12.600.000,00 €."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 12/01/2027 (martedì) uguale a quella ANAC."
+  }
+ ],
+ "correzioni": {},
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Base d'asta Lotto 4 10.000.000 € e totale 53.000.000 € confermati. I 12.600.000 € non compaiono nei contesti per il lotto: coincidono con l'importo ANAC del lotto e sono coerenti con il rapporto globale/base della gara (66.780.000/53.000.000 = 1,26)."
+   },
+   "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+    "esito": "dubbio",
+    "nota": "Ribassi R.1 sul 35% e R.2 sul 100% confermati. Errata l'attribuzione dei 52.046.000 € al solo PFTE: nella Tabella 4 è la cella delle prestazioni di ingegneria e architettura da 1 a 5 (vulnerabilità, diagnosi, PFTE, rilievo, CSP), mentre 954.000 € sono le indagini; importi riferiti a tutti i 9 lotti, non al Lotto 4."
+   },
+   "parte_fissa_e_parte_ribassabile": {
+    "esito": "dubbio",
+    "nota": "Manodopera 60.000 € (quota 60%) e 40.000 € (quota 40%) e regola di non ribassabilità confermate. Manca il dato principale: il restante 65% dei corrispettivi di ingegneria e architettura è a prezzo fisso (ribasso R.1 solo sul 35%). I costi da interferenza pari a 0,00 € non risultano dai contesti."
+   },
+   "prestazioni_richieste": {
+    "esito": "confermato",
+    "nota": "Servizi base a), b), f), obbligo di acquistarne almeno uno e servizi opzionali confermati dal Capitolato Tecnico."
+   },
+   "prestazioni_opzionali": {
+    "esito": "confermato",
+    "nota": "Carattere opzionale di c), d), e), g) confermato. I 500.000 € sono il calcolo del 5% su 10.000.000 €, non un importo riportato nei contesti."
+   },
+   "id_opere_classi_categorie_importi": {
+    "esito": "confermato",
+    "nota": "Importo 10.000.000 €, quote 60%/40% (6.000.000 e 4.000.000 €) e categorie E.20, S.03, IA.02, IA.04 confermati. I codici NUTS non compaiono nei contesti."
+   },
+   "durata": {
+    "esito": "dubbio",
+    "nota": "24 mesi più 4 di extra time, tranche di 14 e 10 mesi e massimo 12 mesi per ODA confermati. La durata della proroga (fino a 12 mesi) non compare nei contesti."
+   },
+   "tempi_di_consegna_per_fase": {
+    "esito": "dubbio",
+    "nota": "Avvio entro 10 giorni, verbale entro 30 giorni e tempi per mq di vulnerabilità, diagnosi e PFTE/CSP confermati. I termini della verifica di conformità (30 e 60 giorni) non compaiono nei contesti. Manca la riga rilievo e/o indagini: da 12 a 65 giorni."
+   },
+   "gruppo_di_lavoro_figure_professionali": {
+    "esito": "dubbio",
+    "nota": "Minimo 3 professionisti (ruoli cumulabili) e soglia lavori 1.360.000 € confermati. Ruoli specifici, anni di esperienza e titoli (laurea magistrale 5 anni, EGE, BIM 3 o 2 anni) non compaiono nei contesti."
+   },
+   "fatturato_o_copertura_assicurativa": {
+    "esito": "confermato",
+    "nota": "4.000.000 € di fatturato o 2.500.000 € di massimale confermati, con regola del lotto di valore superiore e della somma per più aggiudicazioni."
+   },
+   "servizi_analoghi": {
+    "esito": "dubbio",
+    "nota": "Confermata l'ammissibilità solo se riconducibili a categorie e ID richiesti; il complesso GBTS in aeroporto militare non è nominato nel contesto. La citazione sull'art. 66 c. 2 (Direttore tecnico) non è stata ritrovata negli originali."
+   },
+   "servizi_di_punta": {
+    "esito": "confermato",
+    "nota": "Due servizi per categoria/ID negli ultimi dieci anni (o uno unico) e minimi 250.240, 598.400, 108.800, 130.560 € confermati (0,8 volte il valore delle opere)."
+   },
+   "criterio": {
+    "esito": "dubbio",
+    "nota": "Procedura aperta, OEPV qualità/prezzo, più operatori per lotto e inversione procedimentale confermati. L'assenza di riparametrazione non risulta dai contesti."
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "dubbio",
+    "nota": "Confermati 90 tecnica + 10 economica, area A 34 punti, A.1 8 e A.2 6. I valori di B (38), C (18), A.4 e B.5 non compaiono nei contesti."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Nessun contesto parla di sopralluogo: il 'non indicato' non è verificabile dal testo fornito."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "12/01/2027 ore 16:00 e validità 300 giorni confermati dal bando e dal capitolato. Apertura: 13/01 nel bando, prima seduta 14/01 nel capitolato."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti almeno 15 giorni prima della scadenza, quindi entro il 28/12/2026 (domani); risposte almeno 6 giorni prima."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria 37.000 € e definitiva 10% del contratto attuativo confermate. Validità 300 giorni della garanzia, maggiorazione per ribasso, 2% a Consip e RC 3.000.000 € per sinistro non compaiono nei contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Consip per conto del MEF, determina 26/11/2026 e Responsabile della fase di affidamento confermati. Il contesto indica anche il Responsabile unico del progetto: Ing. Simona Petetta."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio - Roma entro 30 giorni e Foro di Roma per le controversie sull'Accordo Quadro confermati."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Indicazione in offerta a pena di divieto, divieto di subappalto integrale e dichiarazione in DGUE e domanda (per il professionista delle indagini e prove) confermati. L'autorizzazione Consip prima del verbale di avvio non compare nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo a base d'asta del Lotto 4 (BE006B2C20)",
+    "esito": "falsa",
+    "motivo": "Basi di calcolo diverse: 10.000.000 € è la base d'asta, 12.600.000 € il valore globale stimato con opzioni (stesso rapporto 1,26 di 66.780.000 su 53.000.000 € del bando). La citazione del bando sul Lotto 4 non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della prima seduta / apertura pubblica delle offerte",
+    "esito": "vera_minore",
+    "motivo": "Il bando indica l'apertura il 13/01/2027 alle 15:00, il capitolato d'oneri la prima seduta il 14/01/2027 alle 15:00. La scadenza per le offerte (12/01/2027 ore 16:00) non cambia.",
+    "perche_conta": "Riguarda solo la data in cui seguire la seduta di gara; non incide sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Si chiede di confermare se la prima seduta pubblica si terrà il 13/01/2027 (bando) o il 14/01/2027 (Capitolato d'Oneri, par. 19), alle ore 15:00."
+   },
+   {
+    "titolo": "Quote di aggiudicazione (tabella 22 del capitolato)",
+    "esito": "falsa",
+    "motivo": "Nessuna delle due citazioni della tabella 22 è stata ritrovata negli originali: il contesto non conferma la discordanza. Le quote 60%/40% del Lotto 4 sono confermate.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata della tranche e dell'extra time (lotti 1-6, incluso il Lotto 4)",
+    "esito": "falsa",
+    "motivo": "La tabella del capitolato d'oneri è estratta scomposta: 6 e 4 sono le durate dell'extra time, 14 e 10 quelle delle tranche, come nel Capitolato Tecnico (figura 1 e Tabella 5: oltre 13 mesi 6, da 8 a 11 mesi 4).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Extra time dell'Accordo Quadro",
+    "esito": "falsa",
+    "motivo": "Lo Schema di AQ prevede 4 mesi dopo la fine dell'Accordo Quadro (come il par. 3.2 del capitolato d'oneri); il Capitolato Tecnico disciplina l'extra time all'interno delle tranche dei singoli aggiudicatari. La figura delle tranche (14 + 10 mesi, poi extra time max 4) è compatibile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Avvio dei servizi e termine del verbale di avvio",
+    "esito": "vera_minore",
+    "motivo": "Il Capitolato Tecnico chiede di avviare almeno un servizio entro 10 giorni dall'accettazione dell'ODA, ma indica la firma del Verbale di Avvio, ammessa entro 30 giorni, come data di inizio di erogazione dei servizi: i due termini non sono coordinati.",
+    "perche_conta": "Incide sulla pianificazione dell'avvio di ogni ODA; la verifica ispettiva (Appendice 4) misura i 30 giorni del verbale.",
+    "domanda_alla_stazione_appaltante": "Si chiede di chiarire se l'avvio del primo servizio entro 10 giorni dall'accettazione dell'ODA richieda la sottoscrizione del Verbale di Avvio entro lo stesso termine, ferma la scadenza di 30 giorni per il Verbale."
+   },
+   {
+    "titolo": "Termine del verbale di avvio: giorni solari o giorni",
+    "esito": "falsa",
+    "motivo": "Stesso termine di 30 giorni dall'accettazione: l'Appendice 4 precisa che sono solari, il Capitolato Tecnico non lo specifica. Nessuna discordanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento della tabella 9 (requisito economico)",
+    "esito": "falsa",
+    "motivo": "Il contesto dell'Allegato 5 riporta 'tabella n. 9 al par. 6. 2', come il chiarimento: il riferimento al par. 2 nella citazione non è confermato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quota di riferimento della manodopera (Allegato 6)",
+    "esito": "falsa",
+    "motivo": "Il contesto del modulo .docx inizia dopo il punto in cui starebbe la frase sul 40%: l'assenza non è dimostrata e nulla la contraddice. Il PDF richiama il par. 16 del capitolato d'oneri.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dichiarazione privacy/trasferimenti in forma associata (Allegato 1)",
+    "esito": "falsa",
+    "motivo": "Le due note si riferiscono a dichiarazioni diverse: la prima alla dichiarazione privacy che precede (tutti i membri), la seconda alle dichiarazioni sui trasferimenti di dati (mandataria o consorzi).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo del PFTE (Allegato 13)",
+    "esito": "falsa",
+    "motivo": "La citazione del modulo .docx non è stata ritrovata. Il PDF cita il D.Lgs. 36/2023 per il PFTE e il D.Lgs. 50/2016 per i livelli di progettazione precedenti, come alternative.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Sopralluogo",
+    "esito": "scartare",
+    "motivo": "Gli edifici saranno individuati solo con gli Ordini di Acquisto e nessun contesto prevede un sopralluogo per l'offerta: punto non utile, il dato resta 'non indicato'."
+   },
+   {
+    "titolo": "Soglia di sbarramento sul punteggio tecnico",
+    "esito": "tenere",
+    "motivo": "Nei contesti non compare una soglia di sbarramento tecnica; è da verificare perché incide sulla strategia di offerta."
+   },
+   {
+    "titolo": "Scadenza offerte nel blocco del Lotto 4",
+    "esito": "scartare",
+    "motivo": "Il termine del bando è 12/01/2027 ore 16:00 e il capitolato d'oneri conferma ore e giorno indicati nel bando; nessun elemento di un termine diverso per il Lotto 4."
+   },
+   {
+    "titolo": "Importo del contributo ANAC",
+    "esito": "tenere",
+    "motivo": "Il contributo è dovuto per lotto e il suo importo non è riportato: va ricavato dal portale ANAC prima dell'invio."
+   },
+   {
+    "titolo": "Garanzia provvisoria del Lotto 4 (37.000 €)",
+    "esito": "scartare",
+    "motivo": "L'importo di 37.000 € per il Lotto 4 è chiaramente indicato nella Tabella n. 11; il foglio di calcolo non serve a confermarlo."
+   },
+   {
+    "titolo": "Versioni ufficiali firmate (.p7m) senza testo",
+    "esito": "scartare",
+    "motivo": "Questione di lettura dei file firmati, non di contenuto della gara: le versioni PDF non firmate sono leggibili."
+   },
+   {
+    "titolo": "Penali non numerate nel capitolato tecnico",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta il numero: penale n. 6 della Tabella n. 1.2 dell'Appendice 2."
+   },
+   {
+    "titolo": "Punteggi discrezionali: livelli senza valore numerico",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta i coefficienti: 1; 0,8; 0,6; 0,4; 0,2; 0."
+   },
+   {
+    "titolo": "Condizioni di anomalia",
+    "esito": "scartare",
+    "motivo": "Le condizioni sono leggibili: con almeno 5 offerte, punteggio tecnico pari o superiore al 90% del massimo e ribasso Ri superiore alla media dei ribassi incrementata di 20 punti."
+   },
+   {
+    "titolo": "Percentuali di ribasso 28% e 35%",
+    "esito": "scartare",
+    "motivo": "Chiarito dai testi: R.1 si applica al 35% dei corrispettivi di ingegneria; 28% e 20% sono i pesi di R.1 e R.2 nella formula di Ri per l'anomalia."
+   },
+   {
+    "titolo": "Massimale e garanzia Consip nello schema di AQ",
+    "esito": "scartare",
+    "motivo": "È lo schema di contratto da compilare dopo l'aggiudicazione; il valore del lotto risulta dal capitolato d'oneri."
+   },
+   {
+    "titolo": "CCNL di riferimento per la manodopera",
+    "esito": "tenere",
+    "motivo": "Il CCNL usato da Consip per stimare la manodopera non è nominato nei contesti (quello edile citato in Appendice 3 riguarda altro calcolo) e serve per giustificare l'eventuale ribasso."
+   },
+   {
+    "titolo": "Chiarimenti: data del documento",
+    "esito": "scartare",
+    "motivo": "La data del documento dei chiarimenti non cambia nulla per l'offerta."
+   },
+   {
+    "titolo": "Pagina della gara sul portale",
+    "esito": "tenere",
+    "motivo": "Nessuna rettifica leggibile nella pagina letta il 26/12/2026: controllare il portale prima di inviare l'offerta."
+   },
+   {
+    "titolo": "Allegati non leggibili: titolari effettivi e DGUE",
+    "esito": "scartare",
+    "motivo": "Limite di lettura di modulistica, da compilare sul portale; non è un dubbio sul contenuto della gara."
+   },
+   {
+    "titolo": "Mappa tabelle 18/20 per il numero di lotto",
+    "esito": "scartare",
+    "motivo": "Il Lotto 4 rientra fra i lotti 1-6 (edifici non vincolati), quindi vale la Tabella n. 18."
+   }
+  ],
+  "segnalazioni": [
+   "URGENTE: il termine per i quesiti (almeno 15 giorni prima del 12/01/2027) cade il 28/12/2026, cioè domani rispetto al 27/12/2026.",
+   "Limiti sui lotti (testo nel contesto della pagina portale): offerta per massimo 3 lotti, di cui 2 fra i lotti 1-6 e 1 fra i lotti 7-9; il numero massimo di lotti aggiudicabili è da riportare dal testo originale (contesto troncato).",
+   "In caso di anomalia nei lotti 1-6 va dimostrata la congruità della sola quota più piccola (40%) del lotto.",
+   "Nei dati chiave i 52.046.000 € non vanno presentati come importo del solo PFTE.",
+   "Citazioni non ritrovate negli originali, da non usare: importo del Lotto 4 nel bando, chiarimento sull'art. 66 c. 2, tabella 22 (60/40 e 70/30), Allegato 13 .docx.",
+   "Refuso nel Capitolato Tecnico: '10 (dicei) giorni' invece di '10 (dieci)'."
+  ]
+ }
+}
