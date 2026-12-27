@@ -338,12 +338,14 @@
   "scadenza_portale": null,
   "stato_portale": null,
   "esito": "ok",
-  "metodo": "server-IT/diretto",
+  "metodo": "diretto",
   "file": 10,
   "elencati": 9,
   "scaricati": 9,
-  "mancanti": 0,
-  "non_scesi": [],
+  "mancanti": 1,
+  "non_scesi": [
+   "progetto indicato con un link nei documenti di gara: non scaricato"
+  ],
   "verifica_manuale": [],
   "non_letti": [],
   "traccia": []
