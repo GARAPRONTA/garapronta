@@ -1,0 +1,366 @@
+{
+ "cig": "BE5D5BB00A",
+ "pubblicata": "2026-12-22",
+ "anac": {
+  "importo": 1200000.0,
+  "scadenza": "2027-02-08"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 1.200.000,00 € = 200.000,00 € + 1.000.000,00 € (bando/disciplinare); coincide con il valore ANAC (1.200.000,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/02/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (3 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "1.200.000,00 € = 200.000,00 € + 1.000.000,00 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Lotto 6: € 1.000.000,00 oltre IVA e INARCASSA 4%, minimo garantito € 50.000,00, opzione € 200.000,00; a+b € 1.200.000,00 (tabella dello schema AQ)."
+   },
+   "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+    "esito": "dubbio",
+    "nota": "Confermati Corrispettivo = Compenso + Spese e CP = somma di V×G×Q×P. La maggiorazione BIM +10% non compare in alcun contesto: verificarla sull'originale o toglierla."
+   },
+   "parte_fissa_e_parte_ribassabile": {
+    "esito": "dubbio",
+    "nota": "Confermati 65% senza ribasso e 35% con il ribasso offerto. Il contesto applica il ribasso al 35% del corrispettivo; la frase 'applicato ai parametri Q della Tavola Z-2' non è confermata: toglierla."
+   },
+   "prestazioni_richieste": {
+    "esito": "confermato",
+    "nota": "PFTE e/o PE secondo NTC 2018, BIM se richiesto; prestazione principale V.03."
+   },
+   "prestazioni_opzionali": {
+    "esito": "dubbio",
+    "nota": "Opzione € 200.000,00 oltre IVA e INARCASSA (€ 8.000,00) confermata. Togliere il rinvio alla contraddizione: € 208.000,00 è la stessa opzione comprensiva di INARCASSA."
+   },
+   "id_opere_classi_categorie_importi": {
+    "esito": "dubbio",
+    "nota": "Nei contesti si leggono solo V.03 (G 0,75, € 1.000.000,00) e S.04 (G 0,9, € 400.000,00). S.03, S.05, IA.03, D.02 e P.1 vanno ricontrollati sulla Tabella 3.1 del disciplinare."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "1095 giorni dalla sottoscrizione dell'AQ (o dall'avvio in via d'urgenza), opzioni escluse; tetto di spesa invalicabile."
+   },
+   "tempi_di_consegna_per_fase": {
+    "esito": "dubbio",
+    "nota": "Confermati il termine fissato nel singolo contratto applicativo dal verbale di consegna e il PED entro 5 giorni (clausola indicata come [EVENTUALE]). I 5+5 giorni per accertamenti e certificato e l'andamento stagionale sfavorevole non compaiono nei contesti."
+   },
+   "gruppo_di_lavoro_figure_professionali": {
+    "esito": "dubbio",
+    "nota": "Confermati la struttura offerta in B.2 e le 10 unità (media annua dicembre 2023 - dicembre 2026). La sostituzione entro 7 giorni non compare nel contesto, che si interrompe prima."
+   },
+   "fatturato_o_copertura_assicurativa": {
+    "esito": "dubbio",
+    "nota": "Confermati fatturato € 1.200.000,00 (migliori 3 esercizi 2021-2025) e decorrenza/durata della RCP. Il massimale RCP di € 1.000.000,00 non compare in alcun contesto: verificarlo."
+   },
+   "servizi_analoghi": {
+    "esito": "confermato",
+    "nota": "Ultimi 10 anni (dicembre 2016 - dicembre 2026), per ogni categoria e ID almeno 1 volta l'importo dei lavori di un contratto attuativo tipo."
+   },
+   "servizi_di_punta": {
+    "esito": "dubbio",
+    "nota": "Confermati i 2 servizi di progettazione esecutiva del criterio B.1 e il contenuto di B.1.1. 'Dissesti franosi' per B.1.2 e i 13 punti non sono leggibili nei contesti."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV qualità/prezzo, 70 tecnica e 30 economica. 'Un solo operatore per lotto' non compare nei contesti."
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "dubbio",
+    "nota": "La somma 13+22+5+16+12+2 = 70 è coerente, ma la ripartizione dei punti non compare in alcun contesto: verificarla sulla tabella del par. 18.1. Confermati solo la certificazione UNI/PdR 125 (B.6) e il minimo di 2 servizi contemporanei (B.4)."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non previsto."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "08/02/2027 ore 12:00; registrazione al Portale entro 7 giorni prima, oltre i quali l'abilitazione non è garantita."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "20/01/2027 ore 23:59; risposte almeno 6 giorni prima della scadenza offerte."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermati provvisoria non dovuta, 2% sull'AQ e 10% per ogni contratto attuativo. Togliere '(contraddizione)' sul CSA NG: il suo 10% non contrasta. Massimale RCP non leggibile nei contesti; sul momento di consegna della polizza lo schema AQ è discordante."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "ANAS S.p.A. (C.F. 80208450587) confermata. La frase 'Responsabile del procedimento: Giuseppe Giampietro' non è stata ritrovata; l'eNotice lo indica come 'Referente: ing. Giuseppe Giampietro'."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Esecuzione: Tribunale delle Imprese; atti di gara del lotto 6: TAR Lazio."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati divieto se non indicato, no cascata né necessario, 20% a PMI. Manca un punto essenziale: per la progettazione il subappalto non è ammesso salvo specifiche attività elencate nel disciplinare (par. 8). Il deposito 20 giorni prima non compare nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo lotto: 1.200.000 o 1.000.000",
+    "esito": "falsa",
+    "motivo": "Basi diverse: € 1.000.000,00 è l'importo massimo dell'AQ, € 1.200.000,00 è lo stesso importo con l'opzione di € 200.000,00 ed è usato come soglia di fatturato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Stima del lotto: 1.248.000 o 1.200.000",
+    "esito": "falsa",
+    "motivo": "€ 1.248.000,00 comprende l'INARCASSA (€ 40.000,00 sull'importo base più € 8.000,00 sull'opzione); € 1.200.000,00 è al netto di INARCASSA.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Opzione di aumento: 200.000 o 208.000",
+    "esito": "falsa",
+    "motivo": "€ 208.000,00 è l'opzione di € 200.000,00 più € 8.000,00 di INARCASSA, come dice lo stesso passo.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia definitiva: 2% e 10% oppure 10%",
+    "esito": "falsa",
+    "motivo": "Il 2% riguarda l'AQ e il 10% ogni contratto attuativo; il 10% dell'importo contrattuale del CSA Norme Generali è coerente con la garanzia del singolo contratto, prevista anche dallo schema AQ.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Validità offerta: 9 mesi o 270 giorni",
+    "esito": "vera_minore",
+    "motivo": "Stessa durata espressa in modi diversi: 9 mesi nel bando, almeno 270 giorni nel disciplinare, con scarto di pochi giorni.",
+    "perche_conta": "Conviene far valere la garanzia di validità sul termine più lungo (9 mesi).",
+    "domanda_alla_stazione_appaltante": "La validità dell'offerta è di 270 giorni o di 9 mesi dalla scadenza del termine di presentazione?"
+   },
+   {
+    "titolo": "Anticipazione: prestazioni intellettuali",
+    "esito": "vera_minore",
+    "motivo": "Il testo generale del CSA NG richiama l'esclusione per le prestazioni intellettuali; disciplinare e schema AQ riconoscono in modo specifico il 10% su ogni contratto attuativo (art. 33, comma 1-bis, All. II.14) e sono coerenti tra loro.",
+    "perche_conta": "Incide sul flusso di cassa iniziale, ma la regola specifica di gara è chiara.",
+    "domanda_alla_stazione_appaltante": "Si conferma che l'anticipazione del 10% si applica a ogni contratto attuativo, nonostante il passo del CSA Norme Generali sulle prestazioni intellettuali?"
+   },
+   {
+    "titolo": "Anticipazione: 10% o percentuale da compilare",
+    "esito": "falsa",
+    "motivo": "Lo schema del contratto applicativo è un modello con campi da compilare: la percentuale in bianco non è un valore diverso dal 10%.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Polizza RCP: momento di consegna",
+    "esito": "vera_minore",
+    "motivo": "Lo schema AQ indica sia la consegna del singolo contratto applicativo sia almeno 10 giorni prima della stipula di ogni contratto attuativo.",
+    "perche_conta": "Cambia la data entro cui la polizza RCP deve essere pronta; conviene rispettare il termine più anticipato.",
+    "domanda_alla_stazione_appaltante": "La polizza RCP va consegnata almeno 10 giorni prima della stipula di ogni contratto attuativo o all'atto della consegna?"
+   },
+   {
+    "titolo": "Canale delle comunicazioni all'appaltatore",
+    "esito": "vera_minore",
+    "motivo": "I due passi indicano PEC e funzione Messaggi del Portale come canali validi; il secondo sembra riferito anche alle comunicazioni di gara.",
+    "perche_conta": "Riguarda la gestione delle comunicazioni, non prezzo né requisiti.",
+    "domanda_alla_stazione_appaltante": "Nella fase esecutiva le comunicazioni sono valide via PEC o solo tramite la funzione Messaggi del Portale?"
+   },
+   {
+    "titolo": "PEC di riferimento",
+    "esito": "falsa",
+    "motivo": "Usi diversi: l'indirizzo del bando è il contatto del referente per la procedura, quello del contratto applicativo serve per le comunicazioni in esecuzione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termini di pagamento: data di riferimento",
+    "esito": "vera_minore",
+    "motivo": "Acquisizione sul Sistema di Interscambio e ricezione da parte di ANAS sono formulazioni quasi equivalenti dello stesso termine di 30 giorni.",
+    "perche_conta": "Può spostare di poco la decorrenza del pagamento.",
+    "domanda_alla_stazione_appaltante": "I 30 giorni decorrono dall'acquisizione della fattura sul SdI o dalla ricezione da parte di ANAS?"
+   },
+   {
+    "titolo": "Decreto tipo di garanzia: data diversa",
+    "esito": "vera_minore",
+    "motivo": "Date diverse per lo stesso DM n. 193; il disciplinare riporta il 16 settembre 2022, quindi il 19 appare un refuso.",
+    "perche_conta": "Nessun effetto su offerta o importi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che lo schema tipo è quello del DM n. 193 del 16 settembre 2022?"
+   },
+   {
+    "titolo": "Svincolo garanzia saldo: verifica o collaudo",
+    "esito": "vera_minore",
+    "motivo": "Le due formulazioni sono confermate da altri contesti (schema AQ: verifica di conformità; schema applicativo: certificato di collaudo); per un servizio è pertinente la verifica di conformità, 'collaudo' è un residuo di modello.",
+    "perche_conta": "Riguarda solo il riferimento per la garanzia sulla rata di saldo.",
+    "domanda_alla_stazione_appaltante": "Per la rata di saldo si fa riferimento al certificato di verifica di conformità?"
+   },
+   {
+    "titolo": "Oneri di sicurezza: soggetti o non soggetti a ribasso",
+    "esito": "vera_minore",
+    "motivo": "Passo sulle regole di redazione di PSC e costi della sicurezza dei lavori da progettare; non incide sul ribasso del servizio.",
+    "perche_conta": "Dettaglio da tenere presente nella redazione del PSC.",
+    "domanda_alla_stazione_appaltante": "Nei PSC gli oneri aziendali della sicurezza restano inclusi nelle spese generali, distinti dai costi della sicurezza non ribassabili?"
+   },
+   {
+    "titolo": "Norma di riferimento per il progetto esecutivo",
+    "esito": "vera_minore",
+    "motivo": "Richiami superati al D.Lgs. 50/2016 in testi tecnici di modello; la gara è regolata dal D.Lgs. 36/2023.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i richiami al D.Lgs. 50/2016 nel capitolato vanno intesi riferiti al D.Lgs. 36/2023?"
+   },
+   {
+    "titolo": "CAM applicabili: DM 05/08/2024 o DM 23/06/2022",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare richiama espressamente i CAM Strade del 05/08/2024; il DM 23/06/2022 compare in un passo del capitolato sull'analisi delle esigenze ed è verosimilmente un richiamo non aggiornato.",
+    "perche_conta": "La progettazione va impostata sui CAM Strade indicati dal disciplinare.",
+    "domanda_alla_stazione_appaltante": "Si conferma che alla progettazione si applicano i CAM Strade del DM 05/08/2024?"
+   },
+   {
+    "titolo": "Relazione geomorfologica PAI: obbligo o assenso",
+    "esito": "vera_minore",
+    "motivo": "Due paragrafi del capitolato d'oneri danno condizioni diverse per la stessa relazione geologica.",
+    "perche_conta": "Dettaglio degli elaborati da definire nel singolo contratto applicativo.",
+    "domanda_alla_stazione_appaltante": "La relazione di compatibilità geomorfologica è dovuta in caso di interferenza con aree PAI o solo se l'Autorità di Bacino richiede l'assenso?"
+   },
+   {
+    "titolo": "Revisione del CSA indagini geognostiche",
+    "esito": "falsa",
+    "motivo": "La citazione del Manuale (Rev. 2.0) non è stata ritrovata: discordanza non confermata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Formato IFC: IFC4X3 o IFC4 e IFC4.3 ADD2",
+    "esito": "falsa",
+    "motivo": "IFC4X3 è la sigla dello schema IFC 4.3, richiesto dal capitolato insieme a IFC4: non c'è contrasto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lunghezza del codice IOP",
+    "esito": "vera_minore",
+    "motivo": "Il modello dati AINOP indica un campo Char(38), il capitolato un codice IOP di 18 caratteri; può essere la sola ampiezza del campo.",
+    "perche_conta": "Dettaglio di compilazione dei modelli informativi.",
+    "domanda_alla_stazione_appaltante": "Il codice IOP da inserire è di 18 caratteri, anche se il campo è definito Char(38)?"
+   },
+   {
+    "titolo": "Caricamento Allegato E (AINOP) in ACDat",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato dice 'in concomitanza della consegna', l'Allegato I precisa la consegna dei rapporti di verifica LC3.",
+    "perche_conta": "Dettaglio di consegna BIM senza effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": "L'Allegato E va caricato con la consegna del progetto o con i rapporti di verifica LC3?"
+   },
+   {
+    "titolo": "Riferimento normativo del contenuto informativo",
+    "esito": "falsa",
+    "motivo": "Il richiamo al DPR 207/2010 è riferito espressamente ai progetti normati dal D.Lgs. 50/2016; il secondo passo tratta un altro tema (prevalenza dei contenuti informativi).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lettera di invio offerta con lotto errato",
+    "esito": "falsa",
+    "motivo": "La lettera non è precompilata sul Lotto 16: è l'ultima voce dell'elenco dei 16 lotti, seguita dal campo '[Specificare il lotto di partecipazione]'.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Nome della busta per il contratto di avvalimento",
+    "esito": "vera_minore",
+    "motivo": "La dichiarazione integrativa usa due nomi per la sezione dell'offerta tecnica in cui allegare il contratto di avvalimento premiale.",
+    "perche_conta": "In caso di avvalimento premiale, l'allegato fuori posto può far perdere il punteggio: caricarlo nella sezione Offerta Tecnica della RDO.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il contratto di avvalimento premiale va caricato nella Risposta Tecnica della RDO?"
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Base del 22,5% per spese e oneri accessori",
+    "esito": "scartare",
+    "motivo": "La citazione della Tabella 2 non è stata ritrovata, quindi il presunto scarto tra 225.000 e base 775.000 non è confermato; da ricontrollare a mano sul PDF."
+   },
+   {
+    "titolo": "Soglia di sbarramento sul punteggio tecnico",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione: l'assenza di una soglia di sbarramento non dimostra una lacuna."
+   },
+   {
+    "titolo": "Livello di progettazione del singolo contratto",
+    "esito": "scartare",
+    "motivo": "Campo di modello: il livello di progettazione si sceglie nel singolo contratto applicativo."
+   },
+   {
+    "titolo": "Garanzia definitiva dell'AQ da compilare",
+    "esito": "scartare",
+    "motivo": "Campi dello schema da compilare dopo l'aggiudicazione."
+   },
+   {
+    "titolo": "Penale per servizi contemporanei non compilata",
+    "esito": "scartare",
+    "motivo": "Il campo si compila con il numero di servizi offerto e riconosciuto; la tabella delle percentuali è presente."
+   },
+   {
+    "titolo": "Penale per migliorie non offerte: unità di misura",
+    "esito": "scartare",
+    "motivo": "Il contesto indica l'unità: '% (per cento) per ... ogni giorno di ritardo', applicata alla penale giornaliera."
+   },
+   {
+    "titolo": "Soglia di interruzione dell'esecuzione",
+    "esito": "scartare",
+    "motivo": "Campo di modello del contratto applicativo."
+   },
+   {
+    "titolo": "Maggiorazioni di garanzia per ribasso >10%: articolo mancante",
+    "esito": "scartare",
+    "motivo": "Il contesto indica l'articolo: 'art. 117, comma 2, del Codice'."
+   },
+   {
+    "titolo": "Rinvio a 'Allegato tecnico DG strade' non fornito",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata."
+   },
+   {
+    "titolo": "Allegato L (elenco modelli) vuoto",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata; il file vuoto può essere un problema di estrazione."
+   },
+   {
+    "titolo": "Codice CPV del bando e del lotto",
+    "esito": "scartare",
+    "motivo": "Il CPV del lotto non è confermato dai contesti e non incide sull'offerta."
+   },
+   {
+    "titolo": "Rilievi e indagini: tempi di progettazione",
+    "esito": "scartare",
+    "motivo": "È normale in un accordo quadro: i tempi si fissano nel contratto applicativo."
+   },
+   {
+    "titolo": "Certificazione Envision per i professionisti",
+    "esito": "scartare",
+    "motivo": "Il contesto descrive i servizi dell'ente ICMQ: non è un requisito per il professionista."
+   },
+   {
+    "titolo": "Versioni del Manuale di Progettazione",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione a sostegno."
+   }
+  ],
+  "segnalazioni": [
+   "Subappalto: la scheda deve dire che per la progettazione è vietato salvo le attività specificamente elencate al par. 8 del disciplinare.",
+   "Da ricontrollare a mano prima della pubblicazione: punteggi B.1-B.6, importi per ID diversi da V.03 e S.04, massimale RCP, maggiorazione BIM +10%.",
+   "Tabella 2 del disciplinare (spese al 22,5%): la citazione non è stata ritrovata; controllare sul PDF la coerenza tra compenso, spese e totale.",
+   "La discordanza sui termini di pagamento cita il CSA Norme Tecniche Parte I, non il CSA Norme Generali come scritto nel dettaglio.",
+   "Le date di gara risultano future rispetto al 27/12/2026: quesiti 20/01/2027, offerte 08/02/2027 ore 12:00; per la registrazione al Portale muoversi entro il 01/02/2027."
+  ]
+ }
+}
