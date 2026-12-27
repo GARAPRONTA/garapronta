@@ -1,0 +1,283 @@
+{
+ "cig": "BE006B6F6C",
+ "pubblicata": "2026-11-30",
+ "anac": {
+  "importo": 4662000.0,
+  "scadenza": "2027-01-12"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 4.662.000,00 €."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 12/01/2027 (martedì) uguale a quella ANAC."
+  }
+ ],
+ "correzioni": {},
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Lotto 8: base 3.700.000 € e ordine minimo 80.000 € confermati; 4.662.000 € è il valore stimato del blocco del lotto 8 nel bando. La scomposizione 185.000 € (5%) + 777.000 € (quinto) torna aritmeticamente, ma i contesti non citano le clausole su opzione e quinto."
+   },
+   "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+    "esito": "confermato",
+    "nota": "Confermati Allegato I.13, Appendice 3, R.1 sul 35%, R.2 sul 100% e corrispettivi a corpo. Il richiamo al DM 17/06/2016 non compare nei contesti."
+   },
+   "parte_fissa_e_parte_ribassabile": {
+    "esito": "dubbio",
+    "nota": "Manodopera non ribassabile salvo maggiore efficienza organizzativa o condizioni fiscali e contributive di maggior favore; sicurezza da interferenza 0,00 € per i servizi professionali. La stima di 37.000 € di manodopera del lotto 8 non ha citazione: non usarla senza verifica."
+   },
+   "prestazioni_richieste": {
+    "esito": "confermato",
+    "nota": "Lotto 8 (regola comune): servizi base a), b), f); il coordinamento della sicurezza si acquista solo con il PFTE."
+   },
+   "prestazioni_opzionali": {
+    "esito": "confermato",
+    "nota": "Servizi opzionali acquistabili solo con almeno un servizio base: confermato. L'importo dell'opzione 5% (185.000 €) non compare nei contesti."
+   },
+   "id_opere_classi_categorie_importi": {
+    "esito": "confermato",
+    "nota": "Lotto 8: 3.700.000 €, regioni, quota 100% e categorie E.22, S.03, IA.02, IA.04 (lotti 7-9) confermati."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "24 mesi più 4 di extra time, proroga fino a 12 mesi se il valore non è esaurito, procedimento di 9 mesi: confermati. La durata massima di 12 mesi del singolo Ordine non è verificabile nei contesti."
+   },
+   "tempi_di_consegna_per_fase": {
+    "esito": "dubbio",
+    "nota": "Confermati verbale entro 30 giorni e avvio di almeno un servizio entro 10 giorni dall'accettazione dell'ODA. I termini della verifica di conformità (30/60 giorni) e gli intervalli per rilievo, vulnerabilità, diagnosi e PFTE non hanno citazione."
+   },
+   "gruppo_di_lavoro_figure_professionali": {
+    "esito": "dubbio",
+    "nota": "Lotto 8: confermati il minimo di 4 professionisti (lotti 7-9, ruoli cumulabili) e i 5 anni del Responsabile dell'integrazione. EGE, restauratore e archeologo non compaiono nei contesti."
+   },
+   "fatturato_o_copertura_assicurativa": {
+    "esito": "confermato",
+    "nota": "Lotto 8: fatturato 3.700.000 € oppure massimale 2.300.000 €; per più lotti vale il lotto maggiore per partecipare e la somma per aggiudicarseli."
+   },
+   "servizi_analoghi": {
+    "esito": "confermato",
+    "nota": "Verifiche strutturali e sismiche senza progettazione ammesse; l'intervento del quesito sul complesso militare vale solo se riconducibile alle categorie e ID, con complessità almeno pari."
+   },
+   "servizi_di_punta": {
+    "esito": "confermato",
+    "nota": "Lotto 8: ultimi 10 anni, due servizi per categoria/ID; minimi complessivi E.22 355.120 €, S.03 849.200 €, IA.02 154.400 €, IA.04 185.280 €. La possibilità di un unico servizio non compare nei contesti."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "Offerta economicamente più vantaggiosa (qualità/prezzo, art. 108) con inversione procedimentale: confermato. La quota unica del 100% per il lotto 8 è confermata dalla tabella dei lotti."
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "dubbio",
+    "nota": "Confermati tecnica 90, economica 10, A = 36 e componente indagini max 2. B = 38, C = 16 e C.6 non compaiono nei contesti. Non è esatto che i sub-criteri dei lotti 7-9 siano illeggibili: si leggono A.1 = 8 (quattro voci da 2), A.2 = 6, A.3.5 patrimonio vincolato fino a 2 e A.4 = 12 punti."
+   },
+   "sopralluogo": {
+    "esito": "dubbio",
+    "nota": "Nessuna citazione: l'assenza del sopralluogo non è verificabile dai contesti."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "12/01/2027 ore 16:00 e validità 300 giorni confermati sul bando; la citazione è nella parte iniziale (blocco del Lotto 1), da ricontrollare sul Sistema per il lotto 8. Prima seduta: 13/01 nel bando, 14/01 nel capitolato."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "15 giorni prima del 12/01/2027 = 28/12/2026, cioè domani (calcolo); risposte entro il 06/01/2027."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Confermate la provvisoria del lotto 8 di 13.690 € e la definitiva Consip al 2% della quota. Validità di 300 giorni della provvisoria, percentuali di riduzione e 10% per ogni Ordine non compaiono nei contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Consip S.p.A. per conto del MEF, determina del 26/11/2026; RdP per l'affidamento Dott.ssa Abbondanza."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio - Roma entro 30 giorni dalla pubblicazione in BDNCP; Foro di Roma per le controversie sull'Accordo Quadro."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Indicazione in offerta, divieto di subappalto integrale e invio dei documenti 20 giorni prima confermati. La regola sul ribasso dei costi dei subappaltatori non compare nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo del lotto 8: bando 4.662.000 €, capitolato 3.700.000 €",
+    "esito": "falsa",
+    "motivo": "Basi diverse: 3.700.000 € è la base d'asta, 4.662.000 € il valore stimato con opzione e quinto (3.700.000 + 185.000 + 777.000).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della prima seduta / apertura pubblica delle offerte",
+    "esito": "vera_minore",
+    "motivo": "Bando: apertura 13/01/2027 ore 15:00 (blocco iniziale, Lotto 1); capitolato: prima seduta 14/01/2027 ore 15:00. Non cambia il termine di presentazione né il contenuto dell'offerta.",
+    "perche_conta": "Serve solo a chi vuole seguire la prima seduta sul Sistema.",
+    "domanda_alla_stazione_appaltante": "Si chiede di confermare la data e l'ora della prima seduta per il lotto 8: il bando indica il 13/01/2027, il Capitolato d'Oneri il 14/01/2027."
+   },
+   {
+    "titolo": "Extra time dell'accordo quadro",
+    "esito": "falsa",
+    "motivo": "Cose diverse: lo Schema di AQ dà i 4 mesi di extra time dopo la fine dell'Accordo Quadro; il passo del Capitolato Tecnico riguarda l'extra time delle Tranche, con Tabella 5 riferita ai lotti 1-6. Il lotto 8 è a quota unica.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Avvio dei servizi e verbale di avvio nell'ODA",
+    "esito": "vera_rilevante",
+    "motivo": "Almeno un servizio va avviato entro 10 giorni dall'accettazione dell'ODA, ma l'erogazione dei servizi inizia con il Verbale di Avvio, che può essere sottoscritto fino a 30 giorni dall'accettazione.",
+    "perche_conta": "Incide sui tempi di mobilitazione del gruppo di lavoro e sul rischio di contestazioni sui termini di avvio.",
+    "domanda_alla_stazione_appaltante": "Si chiede di chiarire se il termine di 10 giorni per l'avvio di almeno un servizio decorra dall'accettazione dell'ODA anche quando il Verbale di Avvio delle Attività è sottoscritto dopo tale termine (entro i 30 giorni consentiti)."
+   },
+   {
+    "titolo": "Giorni solari o lavorativi per verbale e comunicazioni",
+    "esito": "falsa",
+    "motivo": "Il termine è lo stesso (30 giorni dall'accettazione dell'ODA): l'Appendice 4 precisa \"solari\", il Capitolato Tecnico non specifica. Nessun valore discordante.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento normativo del divieto di avvalimento per i lotti 7-9",
+    "esito": "falsa",
+    "motivo": "La conclusione è identica (avvalimento non ammesso nel lotto 8) e la citazione sull'art. 2 non è stata ritrovata negli originali; il contesto ritrovato richiama l'art. 132, comma 2.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Firma delle dichiarazioni privacy in RTI/consorzi (Allegato 1)",
+    "esito": "vera_minore",
+    "motivo": "Una nota dell'Allegato 1 chiede che la dichiarazione sia resa da tutti i membri; la nota finale dice che per le \"dichiarazioni di cui sopra\" basta la mandataria o il consorzio. L'ambito della seconda nota non è chiaro; facendo firmare tutti si elimina il rischio.",
+    "perche_conta": "Riguarda solo la compilazione della documentazione in caso di RTI o consorzio.",
+    "domanda_alla_stazione_appaltante": "Si chiede di confermare se le dichiarazioni sul trattamento dei dati dell'Allegato 1 debbano essere rese da tutti i componenti del RTI/Consorzio o soltanto dalla mandataria."
+   },
+   {
+    "titolo": "Requisito di fatturato: riferimento alla tabella 9",
+    "esito": "falsa",
+    "motivo": "Il contesto originale dell'Allegato 5 rimanda alla tabella n. 9 al par. 6.2, come il chiarimento: il \"par. 2\" è un errore di lettura.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Costi della manodopera: quota di riferimento nell'Allegato 6",
+    "esito": "falsa",
+    "motivo": "Il passo sul 40% è riferito ai lotti 1-6, con più aggiudicatari; il lotto 8 è a quota unica. La mancanza nel docx non crea un valore diverso per questo lotto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Norma di riferimento del PFTE nell'Allegato 13",
+    "esito": "falsa",
+    "motivo": "Nel PDF il richiamo al D.Lgs. 50/2016 riguarda l'alternativa (Progetto preliminare e definitivo), mentre il PFTE è riferito al D.Lgs. 36/2023. La citazione attribuita al docx non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quote di aggiudicazione in tabella 22",
+    "esito": "falsa",
+    "motivo": "Nessuna delle due citazioni (60%/40% e 70%/30%) è stata ritrovata negli originali; per il lotto 8 i contesti indicano la quota unica del 100%.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Termine dei quesiti quasi scaduto",
+    "esito": "tenere",
+    "motivo": "Il termine per i quesiti è il 28/12/2026, domani: informazione urgente."
+   },
+   {
+    "titolo": "Scadenza offerte riportata solo nel blocco del Lotto 1",
+    "esito": "tenere",
+    "motivo": "La citazione del termine sta nella parte iniziale del bando (Lotto 1); conviene confermare sul Sistema che valga per il lotto 8."
+   },
+   {
+    "titolo": "Documenti ufficiali firmati senza testo leggibile",
+    "esito": "scartare",
+    "motivo": "Problema interno di estrazione del testo, non un dubbio sulla gara; base d'asta e valore stimato del lotto 8 sono coerenti tra bando e capitolato."
+   },
+   {
+    "titolo": "Tabella dei punteggi per i lotti 7-9",
+    "esito": "tenere",
+    "motivo": "Mancano nei contesti soglie, parte dei sub-criteri e colonne Dmax/Tmax. Il capitolato intitola \"Tabella n. 19\" quella dei lotti 7-9, i chiarimenti citano la n. 20; A.1 (8 punti) e A.2 (6 punti) si leggono."
+   },
+   {
+    "titolo": "Sub-criterio A.3.5 (patrimonio vincolato)",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta entrambe le voci: edificio non tutelato coefficiente 0, edificio tutelato ai sensi del D.Lgs. 42/2004 coefficiente 1,0, fino a 2 punti."
+   },
+   {
+    "titolo": "Gruppo di lavoro minimo per i lotti 7-9",
+    "esito": "scartare",
+    "motivo": "Il capitolato dice espressamente: minimo 4 (quattro) professionisti per i lotti da 7 a 9. La soglia BIM è un dato distinto, non verificato."
+   },
+   {
+    "titolo": "Manodopera del lotto 8",
+    "esito": "tenere",
+    "motivo": "I 37.000 € non hanno citazione: vanno verificati nel capitolato prima di usarli."
+   },
+   {
+    "titolo": "Garanzia definitiva per quota unica",
+    "esito": "scartare",
+    "motivo": "La regola è chiara: 2% della quota di massimale aggiudicata; con quota unica su 3.700.000 € sono 74.000 € prima delle riduzioni (calcolo)."
+   },
+   {
+    "titolo": "Penali senza numero e numerazione duplicata",
+    "esito": "scartare",
+    "motivo": "Il contesto indica la penale n. 6 per il rilievo carente, quindi l'affermazione è almeno in parte errata; le altre mancanze non sono verificabili e non richiedono un quesito."
+   },
+   {
+    "titolo": "Capacità produttiva minima del lotto 8",
+    "esito": "scartare",
+    "motivo": "La Tabella 4 del Capitolato Tecnico riporta chiaramente per il lotto 8 una capacità produttiva minima di 20 edifici (lotti 7 e 9: 10)."
+   },
+   {
+    "titolo": "Contributo ANAC non quantificato",
+    "esito": "tenere",
+    "motivo": "L'importo del contributo ANAC non compare e il pagamento è condizione di ammissibilità."
+   },
+   {
+    "titolo": "Allegato 3 (foglio garanzie) non leggibile",
+    "esito": "scartare",
+    "motivo": "Il foglio di calcolo è solo uno strumento; la provvisoria del lotto 8 (13.690 €) e la percentuale della definitiva sono nel capitolato."
+   },
+   {
+    "titolo": "Sopralluogo, soglia di sbarramento, anticipazione",
+    "esito": "tenere",
+    "motivo": "L'assenza di sopralluogo, soglia di sbarramento e anticipazione non è verificabile dai contesti: da controllare sul capitolato completo."
+   },
+   {
+    "titolo": "Metodo di calcolo del punteggio economico",
+    "esito": "scartare",
+    "motivo": "Non è un dubbio da porre: la formula è nel capitolato; 28% e 35% sono parametri diversi. Il valore di α non è verificato e non va riportato."
+   },
+   {
+    "titolo": "Pagina della gara sul portale",
+    "esito": "tenere",
+    "motivo": "Promemoria utile: ricontrollare rettifiche sul portale prima dell'invio (pagina letta il 26/12/2026)."
+   },
+   {
+    "titolo": "Data dei chiarimenti",
+    "esito": "scartare",
+    "motivo": "La mancanza della data dei chiarimenti non incide sull'offerta."
+   },
+   {
+    "titolo": "Soprintendenza per indagini invasive (lotto 8, vincolato)",
+    "esito": "tenere",
+    "motivo": "Autorizzazione preventiva della Soprintendenza per le indagini invasive: incide sui tempi nel lotto 8, edifici vincolati."
+   }
+  ],
+  "segnalazioni": [
+   "Urgente: oggi è il 27/12/2026 e il termine per i quesiti è il 28/12/2026 (15 giorni prima del 12/01/2027). Le domande alla stazione appaltante vanno inviate subito dal Sistema.",
+   "I chiarimenti richiamano la \"Tabella n. 20 per i Lotti da 7 a 9\", ma nel capitolato la tabella dei lotti 7-9 è la n. 19: probabile refuso di numerazione.",
+   "Lotto 8, criterio A.3.5: entrambe le voci sono leggibili (non tutelato 0; tutelato D.Lgs. 42/2004 1,0; fino a 2 punti). La scheda non deve dire che la voce per i vincolati manca.",
+   "Lotto 8: capacità produttiva minima di 20 edifici confermata dalla Tabella 4 del Capitolato Tecnico, incrementabile in offerta.",
+   "Lotto 8: gruppo di lavoro minimo di 4 professionisti confermato dal capitolato; va riportato nella scheda.",
+   "Refuso nel Capitolato Tecnico: \"entro 10 (dicei) giorni\" invece di \"dieci\"."
+  ]
+ }
+}
