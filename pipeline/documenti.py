@@ -256,7 +256,8 @@ def testo_da(nome, data):
             f.write(data)
         r = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", f.name, "-"], capture_output=True, timeout=120)
         testo = r.stdout.decode("utf-8", "ignore")
-        if len(testo.strip()) < 300 and tipo_doc(nome) not in ("progetto", "modulistica") and not _grafico(nome):
+        righe = {x.strip() for x in testo.splitlines() if x.strip()}      # senza ripetizioni: il timbro del protocollo su ogni pagina di una scansione non è testo
+        if sum(map(len, righe)) < 300 and tipo_doc(nome) not in ("progetto", "modulistica") and not _grafico(nome):
             testo = ocr_pdf(f.name) or testo      # PDF scansionato: lo leggo con l'OCR
         os.unlink(f.name)
         return "pdf", testo
