@@ -1,0 +1,399 @@
+{
+ "cig": "BE6C69737A",
+ "pubblicata": "2026-12-24",
+ "anac": {
+  "importo": 13442414,
+  "scadenza": "2027-01-27"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 13.442.413,79 € = 13.442.413,79 € (bando/disciplinare); coincide con il valore ANAC (13.442.414,00 €)."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 27/01/2027 (mercoledì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (5 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "13.442.413,79 € = 13.442.413,79 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "12.990.389,83 + 452.023,96 = 13.442.413,79 (disciplinare); quadro economico 17.000.000,00 nella determina."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "Confermato dal disciplinare, manodopera compresa."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "Confermato dal disciplinare: 1.787.270,64 compresi nell'importo lavori."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "452.023,96 non ribassabili."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "La tabella degli importi riporta solo lavori a misura."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "715 giorni naturali e consecutivi (disciplinare e CSA). Il riferimento del PSC ai giorni lavorativi non modifica il termine contrattuale."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Importi e percentuali tornano, ma la classifica di OS28 è indicata nella tabella del disciplinare: \"I oppure i requisiti di cui all'art. 28 dell'All. II.12 del Codice\". Sostituire \"classifica non indicata\". OG1 è subappaltabile nel limite del 49,99%."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV con inversione procedimentale, 80 punti tecnica e 20 economica; aggiudicazione anche con una sola offerta valida."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Nessuna visita obbligatoria."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "27/01/2027 ore 12:00; prima seduta pubblica 28/01/2027 ore 10:00 (bando)."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Almeno 10 giorni prima della scadenza, quindi per calcolo entro il 17/01/2027, che è domenica: conviene inviare i quesiti prima. Risposte almeno 6 giorni prima."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria 268.848,28 (2%) e validità di 180 giorni confermate. La percentuale del 10% della garanzia definitiva non compare in alcun contesto fornito."
+   },
+   "committente": {
+    "esito": "dubbio",
+    "nota": "Stazione appaltante Roma Capitale, Dipartimento Infrastrutture e Lavori Pubblici; il RUP della gara è l'Ing. Andrea Proietti (bando). Il nome Cipollone compare negli elaborati di progetto: non presentare il RUP come incerto."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "Foro di Roma, arbitrato escluso; prima sono previsti accordo bonario e Collegio consultivo tecnico."
+   },
+   "subappalto": {
+    "esito": "dubbio",
+    "nota": "Confermati il divieto di prevalente esecuzione di OG1 e il divieto di subappalto a cascata. Quota 20% a PMI, indicazione in offerta e penale 5% (min. 2.600 euro) non sono supportate dai contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Durata lavori: giorni naturali o lavorativi",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare e CSA fissano 715 giorni naturali consecutivi. Il PSC usa \"giorni lavorativi\" nelle interferenze tra lavorazioni: dettaglio del PSC che non cambia il termine contrattuale.",
+    "perche_conta": "Il termine vincolante resta di 715 giorni naturali; nel programma lavori non va inteso come giorni lavorativi.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il termine è di 715 giorni naturali consecutivi e che i giorni del cronoprogramma del PSC non vanno intesi come lavorativi?"
+   },
+   {
+    "titolo": "Subappalto OG1 prevalente",
+    "esito": "falsa",
+    "motivo": "Non c'è contrasto: il limite del 49,99% nella tabella è coerente con il divieto di affidare in subappalto la prevalente esecuzione di OG1.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "CUP della gara",
+    "esito": "vera_minore",
+    "motivo": "Bando e domanda di partecipazione riportano J81B21001180004; gli elaborati di progetto riportano J89D20000020004. Per l'offerta vale il CUP degli atti di gara.",
+    "perche_conta": "Usare il CUP degli atti di gara in domanda e documenti.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il CUP dell'intervento è J81B21001180004 e che quello sugli elaborati di progetto è superato?"
+   },
+   {
+    "titolo": "CIG nelle tavole",
+    "esito": "vera_minore",
+    "motivo": "Il codice 83440174A7 negli elaborati differisce dal CIG di gara. È però errato dire che il bando lascia il campo vuoto: il bando riporta BE6C69737A.",
+    "perche_conta": "Per contributo ANAC e offerta va usato solo BE6C69737A.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP",
+    "esito": "vera_minore",
+    "motivo": "Il bando nomina l'Ing. Andrea Proietti; l'Ing. Flavia Cipollone compare nella relazione generale di progetto. Per la gara prevale il bando.",
+    "perche_conta": "Non cambia l'offerta: il riferimento di gara è l'Ing. Proietti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Struttura proponente",
+    "esito": "vera_minore",
+    "motivo": "La gara è del Dipartimento Infrastrutture e Lavori Pubblici; gli elaborati di progetto indicano il Dipartimento Programmazione Attuazione Urbanistica. Il committente resta Roma Capitale.",
+    "perche_conta": "Non cambia offerta né cantiere: valgono gli atti di gara.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di repertorio del decreto a contrarre",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare scrive QL/2063, la determina di indizione QN/2063, stessa data: probabile refuso nel disciplinare.",
+    "perche_conta": "Refuso formale senza effetti sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Dati diversi: 220 euro è il contributo dovuto dall'operatore economico, 880 euro è la voce del quadro economico a carico della stazione appaltante.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipologia travi di fondazione",
+    "esito": "falsa",
+    "motivo": "I valori vengono da elaborati di calcolo distinti, ciascuno con la propria numerazione: i contesti non dimostrano che si tratti delle stesse travi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capacità portante delle travi di fondazione",
+    "esito": "falsa",
+    "motivo": "S.1.21 e S.1.24 riguardano modelli con aste critiche diverse; nessun contesto mostra che S.1.24 sia un riepilogo di S.1.21.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dimensione B della fondazione",
+    "esito": "falsa",
+    "motivo": "692 cm e 513 cm appartengono ad allegati di strutture diverse; il valore di 667 cm non ha alcuna citazione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sforzo normale in testa al pilastro HEA 180",
+    "esito": "falsa",
+    "motivo": "Sono due metodi di calcolo (software e aree di influenza) confrontati nello stesso elaborato, che usa il valore maggiore del software.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Zona sismica",
+    "esito": "vera_minore",
+    "motivo": "La relazione geologica indica Zona 3A, il calcolo delle opere di sostegno Zona 2. Il calcolo usa però l'accelerazione ricavata dalle coordinate del sito.",
+    "perche_conta": "Incongruenza documentale che non modifica quantità né prezzo.",
+    "domanda_alla_stazione_appaltante": "Si conferma la zona sismica di riferimento e che i calcoli delle opere di sostegno restano validi?"
+   },
+   {
+    "titolo": "Falda acquifera",
+    "esito": "vera_rilevante",
+    "motivo": "La stessa relazione geologica conclude che nei terreni superficiali non è stata rilevata falda, ma riporta una falda stabilizzata a 4,40 m dal p.c. misurata nel piezometro S2. La citazione dei 4,40 m viene dalla parte geologica, non dal calcolo della paratia.",
+    "perche_conta": "La falda a 4,40 m può interessare scavi, opere di sostegno e fondazioni, con possibili oneri di aggottamento e rischi in corso d'opera.",
+    "domanda_alla_stazione_appaltante": "Qual è il livello di falda di progetto? Gli scavi e le opere di sostegno prevedono aggottamento o drenaggi, e dove sono compensati?"
+   },
+   {
+    "titolo": "Quota di riferimento del sito",
+    "esito": "falsa",
+    "motivo": "Dati diversi: 63 m s.l.m. è la quota media approssimativa dell'area, 67,90 è la quota dello 0,00 di progetto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quota di imposta delle fondazioni del muro",
+    "esito": "falsa",
+    "motivo": "325 cm è l'ipotesi dell'analisi sismica del geologo; 390 cm è la quota dello strato di riempimento nel calcolo del muro, non l'imposta delle fondazioni.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Amax sismica del muro",
+    "esito": "falsa",
+    "motivo": "La tabella riporta Ag per TR 475 anni, mentre il calcolo è in Classe d'uso III: la base di calcolo è diversa e il prodotto con 0,118 non è un confronto valido.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Solaio sopra l'autorimessa",
+    "esito": "falsa",
+    "motivo": "Un solaio sopra l'autorimessa e un mercato non carrabile non sono in contrasto; la seconda citazione inoltre non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Legno lamellare per copertura e strutture",
+    "esito": "vera_rilevante",
+    "motivo": "La scheda di calcolo usa GL30h (riportato anche nella tavola S.2.4/a), la relazione sui materiali prescrive GL32h.",
+    "perche_conta": "La classe del legno lamellare incide su prezzo, fornitura e accettazione in cantiere.",
+    "domanda_alla_stazione_appaltante": "Quale classe di legno lamellare va fornita, GL30h o GL32h, e a quale fa riferimento il prezzo di elenco?"
+   },
+   {
+    "titolo": "Acciaio per piastre della copertura",
+    "esito": "falsa",
+    "motivo": "S275 e S355 sono indicati su elementi diversi della stessa tavola: non è lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Classe dei tirafondi",
+    "esito": "falsa",
+    "motivo": "S.2.8 riguarda i tirafondi in fondazione (zattera), S.2.4/a le unioni della struttura in legno e acciaio: i contesti non dimostrano che siano gli stessi elementi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Lamiera zincata di copertura",
+    "esito": "falsa",
+    "motivo": "Le indicazioni s=5 mm e s=7 mm si riferiscono a particolari diversi (il secondo è associato a un piatto 50x40x7).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Bulloni di copertura HR 8.8",
+    "esito": "falsa",
+    "motivo": "M12x40 e M12x50 compaiono in tavole e collegamenti diversi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Copriferro dei pilastri",
+    "esito": "vera_minore",
+    "motivo": "Nella stessa tavola S.2.6 le armature riportano 3,5 cm e le note 4 cm.",
+    "perche_conta": "Dettaglio esecutivo da definire con la direzione lavori, senza effetti apprezzabili sull'offerta.",
+    "domanda_alla_stazione_appaltante": "Quale copriferro va adottato per i pilastri, 3,5 o 4 cm?"
+   },
+   {
+    "titolo": "Altezza pilastri",
+    "esito": "falsa",
+    "motivo": "325 cm e 315 cm si riferiscono a elementi diversi (pilastri in c.a. e colonne in acciaio).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Larghezza rampa pedonale",
+    "esito": "vera_minore",
+    "motivo": "La tavola IN.01 indica 1,65 m, la relazione R.03 1,58 m per la stessa rampa.",
+    "perche_conta": "Differenza di pochi centimetri, da definire in esecuzione.",
+    "domanda_alla_stazione_appaltante": "Quale larghezza va realizzata per la rampa pedonale, 1,65 o 1,58 m?"
+   },
+   {
+    "titolo": "Motori celle frigo",
+    "esito": "vera_minore",
+    "motivo": "Il totale di 61 motori coincide; differisce solo la ripartizione indicata (12+49 contro 31+30).",
+    "perche_conta": "Non cambia il numero totale dei motori.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Taglia bollitore ACS",
+    "esito": "falsa",
+    "motivo": "La citazione sul bollitore da 200 litri non è stata ritrovata negli originali: discordanza non confermata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Temperatura interna spogliatoi",
+    "esito": "vera_minore",
+    "motivo": "Nella relazione energetica le zone sono a 18,0 °C e la riga totale a 20,0 °C.",
+    "perche_conta": "Refuso di calcolo energetico senza effetti su forniture o prezzo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Produzione fotovoltaica",
+    "esito": "falsa",
+    "motivo": "La produzione è la stessa; le altre grandezze energetiche dipendono dai consumi della parte analizzata e i contesti non mostrano due valori di energia esportata per lo stesso dato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Rettifiche dalla pagina di gara sul portale",
+    "esito": "tenere",
+    "motivo": "Il materiale fornito non contiene la pagina del portale: le rettifiche vanno controllate prima di presentare l'offerta."
+   },
+   {
+    "titolo": "Garanzia definitiva: durata",
+    "esito": "tenere",
+    "motivo": "Il CSA lega la cessazione al collaudo provvisorio in un punto e aggiunge il limite dei 12 mesi dall'ultimazione in un altro: incide sul costo della polizza."
+   },
+   {
+    "titolo": "Demolizione del mercato esistente",
+    "esito": "tenere",
+    "motivo": "La relazione generale esclude dal progetto la rimozione delle strutture in elevazione, a carico di operatori o stazione appaltante: tempi di liberazione dell'area da chiarire perché condizionano l'avvio dei lavori."
+   },
+   {
+    "titolo": "Durata presunta nel PSC",
+    "esito": "scartare",
+    "motivo": "Falso: il PSC riporta \"Durata in giorni (presunta): 715\"."
+   },
+   {
+    "titolo": "Importo accordo quadro e spostamento mercato",
+    "esito": "scartare",
+    "motivo": "Importi di cose diverse ed esterne all'appalto: 1.195.215,61 comprende 900.000,00 per la demolizione e 295.215,61 per lo spostamento."
+   },
+   {
+    "titolo": "Imprevisti del QTE",
+    "esito": "scartare",
+    "motivo": "Refuso di 0,30 euro nelle somme a disposizione, irrilevante per l'offerta."
+   },
+   {
+    "titolo": "Protocollo della determina",
+    "esito": "scartare",
+    "motivo": "Sono protocolli di documenti diversi (disciplinare e determina di indizione)."
+   },
+   {
+    "titolo": "Regolarità strutturale in altezza",
+    "esito": "scartare",
+    "motivo": "Esiti di calcolo del progettista, non un dato da chiarire per l'offerta."
+   },
+   {
+    "titolo": "Paratia: lunghezza palificata",
+    "esito": "scartare",
+    "motivo": "6000 cm è verosimilmente lo sviluppo in pianta della paratia, non la profondità: nessuna incoerenza dimostrata."
+   },
+   {
+    "titolo": "Paratia: coefficiente di carico limite",
+    "esito": "scartare",
+    "motivo": "Nessun contrasto: 5,05 ottenuto supera il minimo richiesto di 2,30."
+   },
+   {
+    "titolo": "Barriera acustica celle frigo",
+    "esito": "tenere",
+    "motivo": "La relazione acustica prescrive una barriera di circa 50 m per 2,5 m: va verificato che sia compresa nel computo e compensata."
+   },
+   {
+    "titolo": "Relazione acustica da completare",
+    "esito": "tenere",
+    "motivo": "La relazione pone a carico della ditta esecutrice l'integrazione con gli elaborati per i permessi."
+   },
+   {
+    "titolo": "Modello offerta: stringhe anomale",
+    "esito": "scartare",
+    "motivo": "Sono residui dell'estrazione del testo dal file Word, non contenuti del modello."
+   },
+   {
+    "titolo": "Riferimento al codice dei contratti",
+    "esito": "scartare",
+    "motivo": "Riferimento normativo superato in un piano di manutenzione, senza effetti."
+   },
+   {
+    "titolo": "Ribasso e CCNL nello schema di contratto",
+    "esito": "scartare",
+    "motivo": "Campi che si compilano con l'offerta dell'aggiudicatario; nessuna citazione."
+   },
+   {
+    "titolo": "Garanzia provvisoria: riduzione per alternativa",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione a supporto."
+   },
+   {
+    "titolo": "Elaborati con campi vuoti e segnaposto",
+    "esito": "scartare",
+    "motivo": "Nessuna citazione a supporto e nessun effetto dimostrato sull'offerta."
+   }
+  ],
+  "segnalazioni": [
+   "SOA: la classifica di OS28 risulta dal disciplinare (\"I oppure i requisiti di cui all'art. 28 dell'All. II.12\"), non è mancante.",
+   "Il bando riporta il CIG BE6C69737A: l'affermazione che il campo sia vuoto è errata.",
+   "Refusi negli atti: repertorio QL/2063 nel disciplinare contro QN/2063 nella determina di indizione; imprevisti 468.240,99 contro 468.240,69 nella determina a contrarre.",
+   "Il termine dei quesiti calcolato (17/01/2027) cade di domenica.",
+   "Alcune attribuzioni delle citazioni ai documenti non corrispondono al contesto (ad esempio il CUP attribuito alla determina compare nella domanda di partecipazione): controllare la fonte mostrata nella scheda."
+  ]
+ }
+}
