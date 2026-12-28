@@ -96,3 +96,10 @@
 - Senza la regola prudente (un dato una volta sola, mai nelle sezioni di avvalimento, RTI, titolari effettivi) scriveva dati sbagliati: la ditta al posto dell'ausiliaria, chi firma ripetuto in sei riquadri.
 - Conclusione: un modulo mai visto non si può promettere compilato in automatico. Strada: regole scritte una volta per i modelli ricorrenti (la domanda del modello nazionale è in 9 gare su 35 con moduli Word) e controllo di una persona per gli altri.
 - Iscrizione con la partita IVA: server/archivio.py da_pubblico() riempie nome, SOA (categorie, classifiche e, dal prossimo giro di banca_vps.py, numero, organismo, rilascio e scadenza) e lavori vinti; restano da scrivere 13 campi (7 dell'impresa, 6 di chi firma).
+
+## Domanda del modello nazionale e iscrizione con la partita IVA (28/12/2026, pomeriggio)
+- tools/modello_nazionale.py compila la domanda di partecipazione del bando tipo per l'impresa che partecipa da sola. Ogni punto è cercato dal testo, così vale per le varianti degli enti. `python3 tools/modello_nazionale.py prova` rifà i due moduli veri in prova-busta/moduli/nazionale (Fondi, Castilenti) e si ferma se uno spazio resta senza spiegazione.
+- Esito sui due moduli, ditta inventata: Fondi 13 dati + 14 scelte, Castilenti 12 + 14; restano al titolare la data (o il lotto) e i punti "dipende dal disciplinare" (6 e 10), evidenziati in giallo per il controllo di una persona. Le sezioni di raggruppamenti, consorzi, reti, avvalimento, concordato non si toccano.
+- Regole fissate: 30% e 50% di riduzione della garanzia non si sommano (nota del modello); IBAN e conti mai scritti da noi; la fascia dei dipendenti segue il numero in archivio; le alternative non scelte si barrano.
+- prova-iscrizione/ è la pagina di iscrizione con la sola partita IVA: legge g/imp, mostra SOA e lavori vinti, chiede i 13 dati che non sono pubblici (più i 4 dell'attestazione finché "att" non è nei profili). I dati restano nel browser.
+- Da fare: portare queste regole nella pagina (oggi girano sul computer), collegare iscrizione e busta all'archivio del server.

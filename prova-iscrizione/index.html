@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Iscrizione con la partita IVA · prova</title>
+<style>
+*,*::before{box-sizing:border-box}body{margin:0;background:#f5f5f7;color:#1d1d1f;font:16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.w{max-width:600px;margin:0 auto;padding:14px 16px calc(120px + env(safe-area-inset-bottom))}
+.es{background:#fff3f2;color:#b3261e;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;text-align:center}
+.top{display:flex;align-items:center;justify-content:space-between;margin:14px 0 10px;font-weight:650}.top span{font-size:13px;color:#6e6e73;font-weight:500}
+.bar{height:5px;border-radius:9px;background:#e5e5ea;margin-bottom:16px;overflow:hidden}.bar i{display:block;height:100%;background:#007aff;border-radius:9px;transition:width .25s}
+.c{background:#fff;border:1px solid #e5e5ea;border-radius:24px;padding:22px 20px;margin-bottom:14px}
+h1{font-size:26px;line-height:1.18;letter-spacing:-.025em;margin:0 0 8px}h1:focus{outline:0}h2{font-size:18px;letter-spacing:-.01em;margin:0 0 8px}p{margin:0 0 10px}.m{color:#6e6e73;font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin-top:14px}label small{font-weight:400;color:#6e6e73}
+input,select{display:block;width:100%;font:inherit;color:inherit;background:#fff;border:1.5px solid #d2d2d7;border-radius:12px;padding:12px;margin-top:5px;min-height:48px;-webkit-appearance:none;appearance:none}
+input:focus,select:focus,button:focus-visible{outline:3px solid #9cccff;outline-offset:1px}input.no{border-color:#d93025}
+.nota{border-radius:14px;padding:12px 14px;font-size:14.5px;margin-top:14px}.nota.g{background:#fff4e0;color:#6b4200}.nota.v{background:#e8f7ee;color:#14602f}.nota.x{background:#fdecea;color:#a02412}
+.r{display:flex;justify-content:space-between;gap:14px;border-top:1px solid #ececf0;padding:11px 0;font-size:15px}.r:first-of-type{border:0}.r span:first-child{color:#6e6e73;flex:none}.r span:last-child{text-align:right;font-weight:500}
+.cat{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cat span{background:#eef4ff;color:#0b4fb3;border-radius:99px;padding:5px 11px;font-size:14px;font-weight:600}
+.lav{border-top:1px solid #ececf0;padding:11px 0;font-size:14.5px}.lav:first-of-type{border:0}.lav b{display:block;font-weight:600}.lav span{color:#6e6e73}
+.giu{position:fixed;left:0;right:0;bottom:0;background:#f5f5f7f2;border-top:1px solid #e0e0e5;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}.giu div{max-width:568px;margin:0 auto;display:flex;gap:10px}
+.b{font-family:inherit;font-weight:650;font-size:16px;line-height:1.4;border:0;border-radius:99px;padding:14px 20px;cursor:pointer;background:#007aff;color:#fff;flex:1;text-align:center}.b.s{background:#e5e5ea;color:#1d1d1f;flex:none}
+.err{color:#b3261e;font-size:14px;font-weight:600;margin-top:10px}.num{font-size:34px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+</style></head><body><div class="w">
+<div class="es">PROVA · i dati che scrivi restano su questo telefono, non vengono inviati</div>
+<div class="top">GaraPronta<span id="passo"></span></div><div class="bar"><i id="bar"></i></div>
+<div id="app"></div></div><div class="giu"><div id="giu"></div></div>
+<script>
+const CH="gp_iscrizione_prova1", $=s=>document.querySelector(s), E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let S={passo:0,piva:"",pub:null,d:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem(CH)||"{}"))}catch(e){}
+const salva=()=>{try{localStorage.setItem(CH,JSON.stringify(S))}catch(e){}};
+const giorno=s=>s?s.split("-").reverse().join("/"):"", euro=n=>Math.round(n).toLocaleString("it-IT")+" €";
+// partita IVA: 11 cifre e cifra di controllo giusta
+function pivaOk(p){if(!/^\d{11}$/.test(p)||/^0+$/.test(p))return false;let s=0;for(let i=0;i<11;i++){let n=+p[i];if(i%2){n*=2;if(n>9)n-=9}s+=n}return s%10===0}
+const AZ=[["forma","Forma giuridica","es. Società a responsabilità limitata"],["sede","Sede legale","Via, numero, CAP, Comune (provincia)"],["pec","PEC",""],["email","Email",""],["telefono","Telefono",""],["cciaa","Camera di commercio",""],["rea","Numero REA","es. AQ-123456"]];
+const PE=[["nome","Nome e cognome",""],["ruolo","Ruolo","es. legale rappresentante"],["nato_a","Nato a","Comune (provincia)"],["nato_il","Nato il",""],["cf","Codice fiscale",""],["residenza","Residenza","Via, numero, CAP, Comune (provincia)"]];
+const ATT=[["numero","Numero dell'attestazione",""],["organismo","Organismo che l'ha rilasciata",""],["rilasciata","Rilasciata il",""],["scade","Scade il",""]];
+const dataCampo=k=>["nato_il","rilasciata","scade"].includes(k);
+function campi(L,pre){return L.map(([k,t,es])=>`<label>${t}${es?` <small>${es}</small>`:""}<input data-i="${pre}.${k}" ${dataCampo(k)?'type="date"':k==="email"||k==="pec"?'type="email" autocapitalize="none"':k==="telefono"?'type="tel"':""} value="${E(S.d[pre+"."+k]||"")}" autocomplete="off"></label>`).join("")}
+function soa(){const p=S.pub;if(!p||!(p.soa||[]).length)return null;const a=p.att||{};const oggi=new Date().toISOString().slice(0,10);
+  const scad=[a.s3,a.s5].filter(x=>x&&x>=oggi).sort()[0]||a.s5||"";return {cat:p.soa,numero:a.n||"",organismo:a.org||"",rilasciata:a.ril||"",scade:scad}}
+function mancaAtt(){const s=soa();return s?ATT.filter(([k])=>!s[k]):[]}
+async function cerca(){const p=S.piva.replace(/\D/g,"");S.piva=p;if(!pivaOk(p)){S.err="Controlla la partita IVA: servono 11 cifre giuste.";return disegna()}
+  S.err="";S.attesa=true;disegna();
+  try{const r=await fetch("../g/imp/"+p.slice(0,3)+".json",{cache:"no-cache"});S.pub=r.ok?((await r.json()).imprese||{})[p]||null:null;S.rete=false}catch(e){S.pub=null;S.rete=true}
+  S.attesa=false;S.passo=1;salva();disegna()}
+function disegna(){const a=$("#app"),g=$("#giu");$("#bar").style.width=[8,40,75,100][S.passo]+"%";$("#passo").textContent="Passo "+(S.passo+1)+" di 4";
+  if(S.passo===0){a.innerHTML=`<div class="c"><h1 tabindex="-1">Scrivi solo la partita IVA</h1><p>Il resto lo cerchiamo noi negli archivi pubblici dell'ANAC: nome, attestazione SOA e lavori vinti.</p>
+    <label>Partita IVA<input id="piva" inputmode="numeric" maxlength="11" value="${E(S.piva)}" autocomplete="off"></label>${S.err?`<div class="err">${S.err}</div>`:""}${S.attesa?`<p class="m" style="margin-top:12px">Cerco…</p>`:""}</div>`;
+    g.innerHTML=`<button class="b" data-a="cerca">Cerca la mia impresa</button>`;$("#piva").oninput=e=>{S.piva=e.target.value};$("#piva").onkeydown=e=>{if(e.key==="Enter")cerca()}}
+  else if(S.passo===1){const p=S.pub,s=soa();
+    if(!p){a.innerHTML=`<div class="c"><h1 tabindex="-1">${S.rete?"Non riesco a leggere l'archivio":"Nessun dato pubblico trovato"}</h1><p>${S.rete?"Controlla la connessione e riprova.":"Con questa partita IVA non troviamo un'attestazione SOA né gare vinte. Succede alle imprese nuove o che lavorano sotto i 150.000 €."}</p><p>Puoi andare avanti: scriverai tu anche il nome dell'impresa.</p></div>`}
+    else{const u=((p.vinte||{}).ultime||[]).filter(l=>l.i&&l.d&&l.t!=="aq").slice(0,5);
+      a.innerHTML=`<div class="c"><h1 tabindex="-1">Abbiamo trovato la tua impresa</h1><p class="m">Dati pubblici ANAC. Controlla che siano giusti.</p>
+      <div class="r"><span>Impresa</span><span>${E(p.nome)}</span></div><div class="r"><span>Partita IVA</span><span>${E(S.piva)}</span></div></div>
+      ${s?`<div class="c"><h2>Attestazione SOA</h2><div class="cat">${s.cat.map(([c,k])=>`<span>${E(c)} · ${E(k)}</span>`).join("")}</div>
+        ${s.numero?`<div class="r" style="margin-top:12px"><span>Numero</span><span>${E(s.numero)}</span></div>`:""}${s.organismo?`<div class="r"><span>Organismo</span><span>${E(s.organismo)}</span></div>`:""}${s.rilasciata?`<div class="r"><span>Rilasciata il</span><span>${giorno(s.rilasciata)}</span></div>`:""}${s.scade?`<div class="r"><span>Prossima scadenza</span><span>${giorno(s.scade)}</span></div>`:""}
+        ${mancaAtt().length?`<div class="nota g">Numero e date dell'attestazione non sono ancora nel nostro archivio: te li chiediamo al passo dopo.</div>`:""}</div>`:`<div class="c"><h2>Attestazione SOA</h2><p>Non risulta un'attestazione valida. Se ne hai una nuova, la aggiungi dopo.</p></div>`}
+      ${u.length?`<div class="c"><h2>Ultimi lavori vinti</h2>${u.map(l=>`<div class="lav"><b>${E((l.o||"").slice(0,110))}</b><span>${E(l.e||"")} · ${euro(l.i)} · ${giorno(l.d)}</span></div>`).join("")}<p class="m" style="margin-top:8px">Servono per i moduli che chiedono i lavori già fatti.</p></div>`:""}`}
+    g.innerHTML=`<button class="b s" data-a="indietro">Indietro</button><button class="b" data-a="avanti">${p?"Sono giusti, avanti":"Avanti"}</button>`}
+  else if(S.passo===2){const ma=mancaAtt();
+    a.innerHTML=`<div class="c"><h1 tabindex="-1">Mancano solo questi dati</h1><p class="m">Non sono negli archivi pubblici. Li scrivi una volta sola: poi finiscono da soli in ogni modulo.</p>
+      <h2 style="margin-top:16px">L'impresa</h2>${S.pub?"":campi([["nome","Nome dell'impresa",""]],"azienda")}${campi(AZ,"azienda")}</div>
+      <div class="c"><h2>Chi firma le gare</h2>${campi(PE,"persona")}</div>${ma.length?`<div class="c"><h2>Attestazione SOA</h2><p class="m">Li trovi nella prima pagina dell'attestazione.</p>${campi(ma,"soa")}</div>`:""}${S.err?`<div class="c"><div class="err" style="margin:0">${S.err}</div></div>`:""}`;
+    g.innerHTML=`<button class="b s" data-a="indietro">Indietro</button><button class="b" data-a="fine">Salva la scheda</button>`;
+    document.querySelectorAll("[data-i]").forEach(i=>i.oninput=()=>{S.d[i.dataset.i]=i.value;i.classList.remove("no");salva()})}
+  else{const p=S.pub,s=soa(),trov=(p?2:1)+(s?s.cat.length+ATT.filter(([k])=>s[k]).length:0),scr=Object.values(S.d).filter(v=>String(v).trim()).length,lav=p?((p.vinte||{}).ultime||[]).filter(l=>l.i&&l.d&&l.t!=="aq").length:0;
+    a.innerHTML=`<div class="c"><h1 tabindex="-1">Scheda pronta</h1><p>${E(p?p.nome:S.d["azienda.nome"]||"")}</p>
+      <div class="r"><span>Trovati da soli</span><span class="num">${trov}</span></div><div class="r"><span>Scritti da te</span><span class="num">${scr}</span></div>${lav?`<div class="r"><span>Lavori vinti già in scheda</span><span>${lav}</span></div>`:""}
+      <div class="nota v">Da adesso ogni busta parte già con questi dati.</div><div class="nota g">Da aggiungere quando servono, solo se la gara li chiede: certificazioni (ISO), fatturato degli ultimi anni, numero di dipendenti e contratto di lavoro.</div></div>`;
+    g.innerHTML=`<button class="b s" data-a="indietro">Correggi</button><button class="b" data-a="nuovo">Ricomincia</button>`}
+  const h=a.querySelector("h1");if(h&&S._foc){h.focus();window.scrollTo(0,0)}S._foc=false}
+function controlla(){const L=[...(S.pub?[]:[["nome"]]).map(x=>["azienda."+x[0]]),...AZ.map(x=>["azienda."+x[0]]),...PE.map(x=>["persona."+x[0]]),...mancaAtt().map(x=>["soa."+x[0]])].map(x=>x[0]);
+  const vuoti=L.filter(k=>!String(S.d[k]||"").trim());let err="";
+  if(vuoti.length)err=vuoti.length===1?"Manca ancora un dato.":"Mancano ancora "+vuoti.length+" dati.";
+  else if(!/^[A-Za-z0-9]{16}$/.test(S.d["persona.cf"].trim()))err="Il codice fiscale di chi firma ha 16 caratteri.",vuoti.push("persona.cf");
+  else if(!/^\S+@\S+\.\S+$/.test(S.d["azienda.pec"].trim()))err="Controlla la PEC.",vuoti.push("azienda.pec");
+  S.err=err;if(err){disegna();vuoti.forEach(k=>{const i=document.querySelector(`[data-i="${k}"]`);i&&i.classList.add("no")});const p=document.querySelector("input.no");p&&p.focus()}return !err}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;S._foc=true;
+  if(a==="cerca")return cerca();if(a==="indietro"){S.passo=Math.max(0,S.passo-1);S.err=""}
+  if(a==="avanti"){S.passo=2;S.err=""}if(a==="fine"){if(!controlla())return;S.passo=3}
+  if(a==="nuovo"){if(!confirm("Cancello i dati scritti su questo telefono e ricomincio?"))return;S={passo:0,piva:"",pub:null,d:{}}}
+  salva();disegna()});
+disegna();
+</script></body></html>
