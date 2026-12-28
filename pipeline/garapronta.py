@@ -1289,15 +1289,18 @@ def scheda(a, it, soa, tipo):
         badge = pill("✉︎ Candidati per essere invitato", BLU, "#e8f1ff")
         accento = BLU
     else:
-        manca = [c for c in it["cat"] if c not in soa] if soa and "ALTRA" not in soa else []
-        cl = (PER_ISCRITTO_EXTRA.get("classi") or {}).get(prevalente(it) or "")
-        if not manca and cl and (it.get("valore") or 0) > CLASSI.get(cl, 10**12) * 1.2:
-            badge, accento = pill(f"Supera la tua classifica {cl}: serve un raggruppamento", "#c2410c", "#fdeee6"), "#ff9f0a"
-        elif not manca:
-            badge, accento = pill("✓ Puoi partecipare", "#1f9d55", "#e7f6ee"), "#34c759"
-        else:
-            badge = pill(f"Ti serve un partner {', '.join(manca[:3])}{' +' if len(manca) > 3 else ''}", "#c2410c", "#fdeee6")
-            accento = "#ff9f0a"
+        rq_ = requisiti_gara(it)
+        D = dati_verdetto(a, it, rq_, categorie_partecipa(it, rq_)[0])
+        cl_ = {k.replace(" ", ""): v for k, v in (PER_ISCRITTO_EXTRA.get("classi") or {}).items()}
+        S = {c.replace(" ", ""): cl_.get(c.replace(" ", "")) for c in soa or []}
+        if D["cats"] and S and "ALTRA" not in soa:
+            col, tit, deboli = verdetto(D, S, date.today().isoformat())
+            manca = [c for c in it["cat"] if c.replace(" ", "") in {x["c"] for x in deboli} or (c.replace(" ", "") not in S)]
+        else:                                            # senza categorie lette o senza SOA non si promette niente
+            col, tit, manca = "n", "Controlla i requisiti nella scheda", []
+        tinta, sfondo, accento = {"g": ("#1f9d55", "#e7f6ee", "#34c759"), "y": ("#b45309", "#fff6e5", "#ff9f0a"), "r": ("#c2410c", "#fdecea", "#ff3b30"), "n": (INK2, "#f0f0f3", "#c7c7cc")}[col]
+        badge = pill(("● " if col != "n" else "") + tit + (f" ({', '.join(c.replace(' ', '') for c in manca[:3])})" if col == "y" and manca else ""), tinta, sfondo)
+        if col in "yr" and manca:
             nomi = []
             for c in manca[:2]:
                 ps, _ = partner_per(a, c, 3)
@@ -2100,16 +2103,27 @@ function leggi(t){var o={};(t||'').toUpperCase().split(/[,;\/]+/).forEach(functi
 function lim(cl){return cl&&CL[cl]?CL[cl]*1.2:null;}
 function eur(x){return Math.round(x).toLocaleString('it-IT')+' €';}
 window.gpSoa=function(t){try{localStorage.setItem('gp_soa',t)}catch(e){};mostra(leggi(t),t);};
-function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null;
+function nomi(L){return L.map(function(x){return x.c+(x.v?' ('+eur(x.v)+')':'')}).join(', ')}
+function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null,manca=[],P=null;
  D.cats.forEach(function(x){var h=(x.c in S),l=h?lim(S[x.c]):null,ok=h&&(!x.imp||l===null||l>=x.imp);
-  if(x.r==='prevalente'){
+  if(x.r==='prevalente'){P=x;
    if(D.tot&&D.tot<150000&&!ok){note.push('Prevalente '+x.c+': sotto i 150.000 € la SOA non serve, bastano i requisiti dell\'art. 28 (lavori analoghi, personale, attrezzatura).');}
    else if(!h){col='r';note.push('Non hai la categoria prevalente '+x.c+': puoi partecipare solo in raggruppamento (RTI) o con avvalimento.');}
-   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner (RTI o avvalimento)';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
-   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
-  else if(!ok){if(col==='g'){col='y';tit=tit||'Sì, ma controlla le scorporabili';}note.push('Scorporabile '+x.c+(x.imp?' ('+eur(x.imp)+')':'')+': '+(h?'classifica non sufficiente':'non ce l\'hai')+'. Se è a qualificazione obbligatoria va subappaltata a un\'impresa qualificata, oppure RTI o avvalimento.');}
+   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
+   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(S[x.c]==='VIII'?', senza limite di importo':l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
+  else if(!ok)manca.push(x);
  });
- var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no']}[col];
+ if(manca.length){var lp=P&&(P.c in S)?lim(S[P.c]):null,som=0,noti=!!(P&&P.v&&lp);manca.forEach(function(x){if(!x.v)noti=false;else som+=x.v;});
+  var part=D.nosub||(noti&&lp<P.v+som),n=nomi(manca);
+  if(col==='g'){col='y';tit=part?'Sì, con un partner':noti?'Sì, con un subappalto':'Sì, ma controlla le scorporabili';}
+  if(D.nosub)note.push('Non copri '+n+' e qui il subappalto non è ammesso: serve un raggruppamento o l\'avvalimento.');
+  else if(part)note.push('Non copri '+n+' e la tua '+P.c+' non basta per coprire anche questi importi: serve un raggruppamento o l\'avvalimento.');
+  else if(noti)note.push('Non copri '+n+', ma la tua '+P.c+' basta anche per questi importi: puoi affidarli a un\'impresa qualificata in subappalto. Se il disciplinare lo prevede, dichiaralo nella domanda: spesso chi non lo scrive è escluso.');
+  else note.push('Non copri '+n+'. Se la qualificazione è obbligatoria, serve un subappaltatore qualificato, un raggruppamento o l\'avvalimento: controlla il disciplinare.');}
+ if(D.sopr){var o=new Date(),g=o.getFullYear()+'-'+('0'+(o.getMonth()+1)).slice(-2)+'-'+('0'+o.getDate()).slice(-2),d=D.sopr.split('-').reverse().join('/');
+  if(D.sopr<g){note.push('Il termine per il sopralluogo obbligatorio era il '+d+'. Se non l\'hai fatto, controlla nei documenti se puoi ancora partecipare.');if(col==='g'){col='y';tit='Controlla il sopralluogo: termine passato';}}
+  else note.push('Sopralluogo obbligatorio entro il '+d+'.');}
+ var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no'+(P?': ti manca '+P.c:'')]}[col];
  box.style.display='block';box.style.background=st[0];
  var safe=function(s){return String(s).replace(/[<>&"]/g,'')};
  box.innerHTML='<div style="font-size:18px;font-weight:700;color:'+st[1]+'">● '+st[2]+'</div><div style="font-size:12px;color:#6e6e73;margin:2px 0 6px">Con le tue SOA: '+safe(t)+' · <a href="#" onclick="document.getElementById(\'sem-form\').style.display=\'block\';return false" style="color:#007aff">cambia</a></div>'+note.map(function(n){return '<div style="font-size:14px;margin-top:3px">'+safe(n)+'</div>'}).join('');
@@ -2188,9 +2202,8 @@ def prevalente_scritta(it):
     return trovate.pop() if len(trovate) == 1 else None
 
 
-def blocco_partecipa(a, it, rq):
-    """Card 'Puoi partecipare?': requisiti dai documenti + semaforo calcolato nel browser con le SOA dell'impresa (?soa=OG3-II,...)."""
-    e = html.escape
+def categorie_partecipa(it, rq):
+    """Categorie con importi e classifiche, gli stessi per la scheda e per l'email. Ritorna (categorie, da dove vengono)."""
     v = it.get("valore") or 0
     cats = (rq or {}).get("categorie") or []
     da_doc = bool(cats)
@@ -2199,7 +2212,7 @@ def blocco_partecipa(a, it, rq):
         lista = [c for c in (it.get("cat") or []) if re.match(r"^O[GS]", c.replace(" ", ""))]
         cats = [{"cat": c, "importo": (v if len(lista) == 1 else None), "ruolo": "prevalente" if c == pv else "scorporabile"} for c in lista]
     if not cats:
-        return ""
+        return [], False
     # le classifiche scritte nei documenti valgono più di quelle calcolate dall'importo (negli accordi quadro l'ente ne chiede spesso una
     # più bassa) e riempiono le righe rimaste senza importo
     scala, letti, cats = list(CLASSI), classi_analisi(it), [dict(x) for x in cats]
@@ -2214,6 +2227,43 @@ def blocco_partecipa(a, it, rq):
         if not calc or scala.index(cl) - scala.index(calc) not in (0, 1):
             x["cl"] = cl
         da_doc = da_doc or None
+    return cats, da_doc
+
+
+def dati_verdetto(a, it, rq, cats):
+    so = (rq or {}).get("sopralluogo") or {}
+    return {"tot": it.get("valore") or 0, "cats": [{"c": x["cat"].replace(" ", ""), "imp": {**CLASSI, "VIII": 18_600_000}.get(x.get("cl")) or x.get("importo"), "v": x.get("importo"), "r": x["ruolo"]} for x in cats],
+            "sopr": f"{so['termine']:%Y-%m-%d}" if so.get("obbligatorio") and so.get("termine") else None, "nosub": ((rq or {}).get("subappalto") or {}).get("ammesso") is False}
+
+
+def verdetto(D, S, oggi):
+    """g = da solo, y = con subappalto, partner o un controllo, r = manca la prevalente. S = {categoria: classifica o None}.
+    Stessa logica di SEMAFORO_JS: tools/prova_verdetto.py controlla che diano sempre lo stesso esito."""
+    lim = lambda c: CLASSI[S[c]] * 1.2 if S.get(c) in CLASSI else None
+    basta = lambda x: x["c"] in S and (not x["imp"] or lim(x["c"]) is None or lim(x["c"]) >= x["imp"])
+    prev = next((x for x in D["cats"] if x["r"] == "prevalente"), None)
+    piccola = 0 < (D["tot"] or 0) < 150_000
+    manca = [x for x in D["cats"] if x["r"] != "prevalente" and not basta(x)]
+    if prev and not basta(prev) and not piccola:
+        return ("r", "Da solo no: ti manca " + prev["c"], [prev] + manca) if prev["c"] not in S else ("y", "Sì, con un partner", [prev] + manca)
+    if manca:
+        lp = lim(prev["c"]) if prev and prev["c"] in S else None
+        noti = prev and prev["v"] and all(x["v"] for x in manca) and lp
+        if D["nosub"] or (noti and lp < prev["v"] + sum(x["v"] for x in manca)):
+            return "y", "Sì, con un partner", manca
+        return ("y", "Sì, con un subappalto", manca) if noti else ("y", "Sì, ma controlla le scorporabili", manca)
+    if D["sopr"] and D["sopr"] < oggi:
+        return "y", "Controlla il sopralluogo: termine passato", manca
+    return "g", "Sì, puoi partecipare da solo", manca
+
+
+def blocco_partecipa(a, it, rq):
+    """Card 'Puoi partecipare?': requisiti dai documenti + semaforo calcolato nel browser con le SOA dell'impresa (?soa=OG3-II,...)."""
+    e = html.escape
+    v = it.get("valore") or 0
+    cats, da_doc = categorie_partecipa(it, rq)
+    if not cats:
+        return ""
     righe = "".join(f'<tr><td><b>{e(x["cat"])}</b>{" · prevalente" if x["ruolo"] == "prevalente" else (" · scorporabile" if x["ruolo"] == "scorporabile" else "")}</td>'
                     f'<td style="text-align:right">{euro(x["importo"]) if x.get("importo") else "—"}</td>'
                     f'<td style="text-align:right">{e(x.get("cl") or _cl_min(x.get("importo")) or "—")}</td></tr>' for x in cats)
@@ -2230,7 +2280,7 @@ def blocco_partecipa(a, it, rq):
     if ga:
         extra.append(("Garanzia provvisoria", "non richiesta" if not ga["perc"] else f"{virgola(ga['perc'])}% dell'importo (circa {euro(v * ga['perc'] / 100)})"))
     tab_extra = "".join(f"<tr><th>{t}</th><td>{h}</td></tr>" for t, h in extra)
-    dati = json.dumps({"tot": v, "cats": [{"c": x["cat"].replace(" ", ""), "imp": {**CLASSI, "VIII": 18_600_000}.get(x.get("cl")) or x.get("importo"), "r": x["ruolo"]} for x in cats]})
+    dati = json.dumps(dati_verdetto(a, it, rq, cats))
     sotto = ("Sotto i 150.000 € la SOA non è obbligatoria: bastano i requisiti semplificati dell'art. 28 dell'allegato II.12 "
              "(lavori analoghi negli ultimi 5 anni, costo del personale, attrezzatura)." if v and v < 150_000 else
              "Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.")
