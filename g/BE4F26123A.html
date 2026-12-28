@@ -80,23 +80,38 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <table style="margin-top:10px"><tr><th>Avvalimento</th><td><b style='color:#c2410c'>limitato</b>: leggi il disciplinare, spesso vale solo per alcune categorie</td></tr><tr><th>Garanzia provvisoria</th><td>2% dell'importo (circa 22.109 €)</td></tr></table>
 <script>
 (function(){
-var D={"tot": 1105448.51, "cats": [{"c": "OG2", "imp": 690482.17, "r": "prevalente"}, {"c": "OS30", "imp": 109903.03, "r": "scorporabile"}, {"c": "OS3", "imp": 92962.24, "r": "scorporabile"}, {"c": "OS28", "imp": 51949.11, "r": "scorporabile"}, {"c": "OS4", "imp": 51949.11, "r": "scorporabile"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
+var D={"tot": 1105448.51, "cats": [{"c": "OG2", "imp": 690482.17, "v": 690482.17, "r": "prevalente"}, {"c": "OS30", "imp": 109903.03, "v": 109903.03, "r": "scorporabile"}, {"c": "OS3", "imp": 92962.24, "v": 92962.24, "r": "scorporabile"}, {"c": "OS28", "imp": 51949.11, "v": 51949.11, "r": "scorporabile"}, {"c": "OS4", "imp": 51949.11, "v": 51949.11, "r": "scorporabile"}], "sopr": null, "nosub": false, "nosoa": false}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
 function leggi(t){var o={};(t||'').toUpperCase().split(/[,;\/]+/).forEach(function(p){p=p.replace(/\s+/g,'');
  var m=p.match(/^(OG|OS)(\d{1,2})(-?[AB])?(?:-?(VIII|VII|VI|V|IV-?BIS|IV|III-?BIS|III|II|I))?$/);
  if(m){var c=m[1]+parseInt(m[2],10)+(m[3]?'-'+m[3].replace('-',''):'');o[c]=m[4]?m[4].replace('BIS','-BIS').replace('--','-'):null;}});return o;}
 function lim(cl){return cl&&CL[cl]?CL[cl]*1.2:null;}
 function eur(x){return Math.round(x).toLocaleString('it-IT')+' €';}
 window.gpSoa=function(t){try{localStorage.setItem('gp_soa',t)}catch(e){};mostra(leggi(t),t);};
-function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null;
+function nomi(L){return L.map(function(x){return x.c+(x.v?' ('+eur(x.v)+')':'')}).join(', ')}
+function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null,manca=[],P=null,copre=false;
+ if(D.nosoa){col='y';tit='SOA non indicata: guarda i requisiti';note.push('I documenti letti non chiedono una classifica SOA per questa fase. Contano i requisiti scritti più sotto, alla voce «In breve».');}
+ else{
  D.cats.forEach(function(x){var h=(x.c in S),l=h?lim(S[x.c]):null,ok=h&&(!x.imp||l===null||l>=x.imp);
-  if(x.r==='prevalente'){
+  if(x.r==='prevalente'){P=x;
    if(D.tot&&D.tot<150000&&!ok){note.push('Prevalente '+x.c+': sotto i 150.000 € la SOA non serve, bastano i requisiti dell\'art. 28 (lavori analoghi, personale, attrezzatura).');}
    else if(!h){col='r';note.push('Non hai la categoria prevalente '+x.c+': puoi partecipare solo in raggruppamento (RTI) o con avvalimento.');}
-   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner (RTI o avvalimento)';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
-   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
-  else if(!ok){if(col==='g'){col='y';tit=tit||'Sì, ma controlla le scorporabili';}note.push('Scorporabile '+x.c+(x.imp?' ('+eur(x.imp)+')':'')+': '+(h?'classifica non sufficiente':'non ce l\'hai')+'. Se è a qualificazione obbligatoria va subappaltata a un\'impresa qualificata, oppure RTI o avvalimento.');}
+   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
+   else if(!x.imp&&l&&D.tot&&l<D.tot&&D.tot>=150000){col='y';tit='Da verificare: mancano gli importi';note.push('Hai '+x.c+' classifica '+S[x.c]+', fino a '+eur(l)+'. La gara vale '+eur(D.tot)+' in tutto e non sappiamo quanti sono di '+x.c+': controlla nel disciplinare.');}
+   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(S[x.c]==='VIII'?', senza limite di importo':l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
+  else if(!ok)manca.push(x);
  });
- var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no']}[col];
+ if(manca.length){var lp=P&&(P.c in S)?lim(S[P.c]):null,som=0,noti=!!(P&&P.v&&lp);copre=!!(lp&&D.tot&&lp>=D.tot);manca.forEach(function(x){if(!x.v)noti=false;else som+=x.v;});noti=noti||copre;
+  var part=D.nosub||(noti&&!copre&&lp<P.v+som),n=nomi(manca);
+  if(col==='g'){col='y';tit=part?'Sì, con un partner':noti?'Sì, con un subappalto':'Sì, ma controlla le scorporabili';}
+  if(D.nosub)note.push('Non copri '+n+' e qui il subappalto non è ammesso: serve un raggruppamento o l\'avvalimento.');
+  else if(part)note.push('Non copri '+n+' e la tua '+P.c+' non basta per coprire anche questi importi: serve un raggruppamento o l\'avvalimento.');
+  else if(noti)note.push('Non copri '+n+', ma la tua '+P.c+(copre?' basta per l\'importo di tutta la gara':' basta anche per questi importi')+': puoi affidare quei lavori a un\'impresa qualificata in subappalto. Se il disciplinare lo prevede, dichiaralo nella domanda: spesso chi non lo scrive è escluso.');
+  else note.push('Non copri '+n+'. Se la qualificazione è obbligatoria, serve un subappaltatore qualificato, un raggruppamento o l\'avvalimento: controlla il disciplinare.');}
+ }
+ if(D.sopr){var o=new Date(),g=o.getFullYear()+'-'+('0'+(o.getMonth()+1)).slice(-2)+'-'+('0'+o.getDate()).slice(-2),d=D.sopr.split('-').reverse().join('/');
+  if(D.sopr<g){note.push('Il termine per il sopralluogo obbligatorio era il '+d+'. Se non l\'hai fatto, controlla nei documenti se puoi ancora partecipare.');if(col==='g'){col='y';tit='Controlla il sopralluogo: termine passato';}}
+  else note.push('Sopralluogo obbligatorio entro il '+d+'.');}
+ var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no'+(P?': ti manca '+P.c:'')]}[col];
  box.style.display='block';box.style.background=st[0];
  var safe=function(s){return String(s).replace(/[<>&"]/g,'')};
  box.innerHTML='<div style="font-size:18px;font-weight:700;color:'+st[1]+'">● '+st[2]+'</div><div style="font-size:12px;color:#6e6e73;margin:2px 0 6px">Con le tue SOA: '+safe(t)+' · <a href="#" onclick="document.getElementById(\'sem-form\').style.display=\'block\';return false" style="color:#007aff">cambia</a></div>'+note.map(function(n){return '<div style="font-size:14px;margin-top:3px">'+safe(n)+'</div>'}).join('');

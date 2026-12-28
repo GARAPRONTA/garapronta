@@ -1283,7 +1283,15 @@ def barra_ribasso(r):
 <tr><td colspan="2"><div style="height:8px;background:#ececf0;border-radius:99px"><div style="height:8px;width:{w}%;background:{BLU};border-radius:99px"></div></div></td></tr></table>"""
 
 
+# Gmail taglia le email oltre 102 KB: quando serve, i dettagli che stanno già nella scheda si accorciano (email_html sceglie il livello)
+TETTO_EMAIL = 99_000
+CORTA = {"livello": 0, "mini": 0, "n": 0}
+PUNTI_CHIAVE = ("Requisiti", "Subappalto", "Sopralluogo", "Offerta")
+
+
 def scheda(a, it, soa, tipo):
+    CORTA["n"] += 1
+    mini = CORTA["n"] > CORTA["mini"] > 0               # dalla gara n in poi solo l'essenziale
     cats = " · ".join(completa_categorie(it)["cat"] or []) or "categoria n.d."
     if tipo == "indagine":
         badge = pill("✉︎ Candidati per essere invitato", BLU, "#e8f1ff")
@@ -1386,12 +1394,16 @@ def scheda(a, it, soa, tipo):
         righe = "".join(
             f'<tr><td valign="top" style="font-size:13px;color:{INK2};padding:5px 10px 5px 0;white-space:nowrap">{html.escape(p.get("t", ""))}</td>'
             f'<td style="font-size:13px;color:{INK};padding:5px 0">{html.escape(p.get("v", ""))}'
-            f'{(" <span style=\"color:" + INK3 + ";font-size:11px\">· " + html.escape(p["fonte"]) + "</span>") if p.get("fonte") else ""}</td></tr>'
-            for p in res["punti"][:9])
+            f'{(" <span style=\"color:" + INK3 + ";font-size:11px\">· " + html.escape(p["fonte"]) + "</span>") if p.get("fonte") and CORTA["livello"] < 1 else ""}</td></tr>'
+            for p in res["punti"][:9] if CORTA["livello"] < 2 or p.get("t") in PUNTI_CHIAVE)
         att = "".join(f'<div style="font-size:13px;color:#c2410c;margin-top:6px">⚠︎ {html.escape(x)}</div>' for x in (res.get("attenzione") or [])[:3])
         breve = (f'<div style="margin-top:16px;background:#f5f5f7;border-radius:16px;padding:14px 16px">'
                  f'<div style="font-size:12px;font-weight:700;color:{BLU};margin-bottom:6px">IN BREVE · letto dai documenti di gara</div>'
-                 f'<table role="presentation" cellpadding="0" cellspacing="0" width="100%">{righe}</table>{att}</div>')
+                 f'<table role="presentation" cellpadding="0" cellspacing="0" width="100%">{righe}</table>{att}'
+                 + (f'<div style="font-size:12px;margin-top:8px"><a href="{html.escape(url_scheda(it))}" style="color:{BLU};font-weight:600;text-decoration:none">Tutti i punti con l\'articolo del disciplinare ›</a></div>' if CORTA["livello"] else "") + '</div>')
+    if mini:
+        rib = rib_comp = breve = ""
+        cosa = f'<div style="font-size:14px;color:{INK};line-height:1.5;margin:0 0 10px">{html.escape(_breve(res["lavori"]))}</div>' if res and res.get("lavori") else ""
     com = it.get("istat") and str(it["istat"]).title()
     if com and com.lower() in (a.get("ente") or "").lower():
         com = None
@@ -2104,22 +2116,26 @@ function lim(cl){return cl&&CL[cl]?CL[cl]*1.2:null;}
 function eur(x){return Math.round(x).toLocaleString('it-IT')+' €';}
 window.gpSoa=function(t){try{localStorage.setItem('gp_soa',t)}catch(e){};mostra(leggi(t),t);};
 function nomi(L){return L.map(function(x){return x.c+(x.v?' ('+eur(x.v)+')':'')}).join(', ')}
-function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null,manca=[],P=null;
+function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null,manca=[],P=null,copre=false;
+ if(D.nosoa){col='y';tit='SOA non indicata: guarda i requisiti';note.push('I documenti letti non chiedono una classifica SOA per questa fase. Contano i requisiti scritti più sotto, alla voce «In breve».');}
+ else{
  D.cats.forEach(function(x){var h=(x.c in S),l=h?lim(S[x.c]):null,ok=h&&(!x.imp||l===null||l>=x.imp);
   if(x.r==='prevalente'){P=x;
    if(D.tot&&D.tot<150000&&!ok){note.push('Prevalente '+x.c+': sotto i 150.000 € la SOA non serve, bastano i requisiti dell\'art. 28 (lavori analoghi, personale, attrezzatura).');}
    else if(!h){col='r';note.push('Non hai la categoria prevalente '+x.c+': puoi partecipare solo in raggruppamento (RTI) o con avvalimento.');}
    else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
+   else if(!x.imp&&l&&D.tot&&l<D.tot&&D.tot>=150000){col='y';tit='Da verificare: mancano gli importi';note.push('Hai '+x.c+' classifica '+S[x.c]+', fino a '+eur(l)+'. La gara vale '+eur(D.tot)+' in tutto e non sappiamo quanti sono di '+x.c+': controlla nel disciplinare.');}
    else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(S[x.c]==='VIII'?', senza limite di importo':l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
   else if(!ok)manca.push(x);
  });
- if(manca.length){var lp=P&&(P.c in S)?lim(S[P.c]):null,som=0,noti=!!(P&&P.v&&lp);manca.forEach(function(x){if(!x.v)noti=false;else som+=x.v;});
-  var part=D.nosub||(noti&&lp<P.v+som),n=nomi(manca);
+ if(manca.length){var lp=P&&(P.c in S)?lim(S[P.c]):null,som=0,noti=!!(P&&P.v&&lp);copre=!!(lp&&D.tot&&lp>=D.tot);manca.forEach(function(x){if(!x.v)noti=false;else som+=x.v;});noti=noti||copre;
+  var part=D.nosub||(noti&&!copre&&lp<P.v+som),n=nomi(manca);
   if(col==='g'){col='y';tit=part?'Sì, con un partner':noti?'Sì, con un subappalto':'Sì, ma controlla le scorporabili';}
   if(D.nosub)note.push('Non copri '+n+' e qui il subappalto non è ammesso: serve un raggruppamento o l\'avvalimento.');
   else if(part)note.push('Non copri '+n+' e la tua '+P.c+' non basta per coprire anche questi importi: serve un raggruppamento o l\'avvalimento.');
-  else if(noti)note.push('Non copri '+n+', ma la tua '+P.c+' basta anche per questi importi: puoi affidarli a un\'impresa qualificata in subappalto. Se il disciplinare lo prevede, dichiaralo nella domanda: spesso chi non lo scrive è escluso.');
+  else if(noti)note.push('Non copri '+n+', ma la tua '+P.c+(copre?' basta per l\'importo di tutta la gara':' basta anche per questi importi')+': puoi affidare quei lavori a un\'impresa qualificata in subappalto. Se il disciplinare lo prevede, dichiaralo nella domanda: spesso chi non lo scrive è escluso.');
   else note.push('Non copri '+n+'. Se la qualificazione è obbligatoria, serve un subappaltatore qualificato, un raggruppamento o l\'avvalimento: controlla il disciplinare.');}
+ }
  if(D.sopr){var o=new Date(),g=o.getFullYear()+'-'+('0'+(o.getMonth()+1)).slice(-2)+'-'+('0'+o.getDate()).slice(-2),d=D.sopr.split('-').reverse().join('/');
   if(D.sopr<g){note.push('Il termine per il sopralluogo obbligatorio era il '+d+'. Se non l\'hai fatto, controlla nei documenti se puoi ancora partecipare.');if(col==='g'){col='y';tit='Controlla il sopralluogo: termine passato';}}
   else note.push('Sopralluogo obbligatorio entro il '+d+'.');}
@@ -2177,6 +2193,9 @@ def completa_categorie(it):
     sono tutte le categorie dell'appalto e non un'alternativa."""
     it_cat = [c.replace(" ", "") for c in it.get("cat") or []]
     cl, val = classi_analisi(it), it.get("valore") or 0
+    if not it_cat and it.get("natura") == "Lavori" and len(cl) == 1:       # avviso senza categorie: vale l'unica scritta nei documenti
+        it["cat"] = [re.sub(r"(O[GS])", r"\1 ", c) for c in cl]
+        return it
     if val and len(cl) > 1 and set(it_cat) < set(cl) and all(x[1] for x in cl.values()) and abs(sum(x[1] for x in cl.values()) - val) <= 0.005 * val:
         modello = (it.get("cat") or ["OG 1"])[0]
         it["cat"] = list(it.get("cat") or []) + [re.sub(r"(O[GS])", r"\1 ", c) if " " in modello else c for c in cl if c not in it_cat]
@@ -2233,7 +2252,9 @@ def categorie_partecipa(it, rq):
 def dati_verdetto(a, it, rq, cats):
     so = (rq or {}).get("sopralluogo") or {}
     return {"tot": it.get("valore") or 0, "cats": [{"c": x["cat"].replace(" ", ""), "imp": {**CLASSI, "VIII": 18_600_000}.get(x.get("cl")) or x.get("importo"), "v": x.get("importo"), "r": x["ruolo"]} for x in cats],
-            "sopr": f"{so['termine']:%Y-%m-%d}" if so.get("obbligatorio") and so.get("termine") else None, "nosub": ((rq or {}).get("subappalto") or {}).get("ammesso") is False}
+            "sopr": f"{so['termine']:%Y-%m-%d}" if so.get("obbligatorio") and so.get("termine") else None, "nosub": ((rq or {}).get("subappalto") or {}).get("ammesso") is False,
+            # avvisi di partenariato con importo simbolico (0,01 €): i documenti letti non chiedono una classifica SOA per proporsi
+            "nosoa": bool(0 < (it.get("valore") or 0) < 1000 and (RESOCONTI.get(it.get("cig") or "") or {}).get("punti"))}
 
 
 def verdetto(D, S, oggi):
@@ -2243,13 +2264,18 @@ def verdetto(D, S, oggi):
     basta = lambda x: x["c"] in S and (not x["imp"] or lim(x["c"]) is None or lim(x["c"]) >= x["imp"])
     prev = next((x for x in D["cats"] if x["r"] == "prevalente"), None)
     piccola = 0 < (D["tot"] or 0) < 150_000
+    if D.get("nosoa"):
+        return "y", "SOA non indicata: guarda i requisiti", []
     manca = [x for x in D["cats"] if x["r"] != "prevalente" and not basta(x)]
     if prev and not basta(prev) and not piccola:
         return ("r", "Da solo no: ti manca " + prev["c"], [prev] + manca) if prev["c"] not in S else ("y", "Sì, con un partner", [prev] + manca)
+    lp = lim(prev["c"]) if prev and prev["c"] in S else None
+    copre = bool(lp and D["tot"] and lp >= D["tot"])          # la prevalente basta per l'intera gara: gli importi delle altre non contano
+    if prev and lp and not prev["imp"] and not copre and not piccola:
+        return "y", "Da verificare: mancano gli importi", [prev] + manca
     if manca:
-        lp = lim(prev["c"]) if prev and prev["c"] in S else None
-        noti = prev and prev["v"] and all(x["v"] for x in manca) and lp
-        if D["nosub"] or (noti and lp < prev["v"] + sum(x["v"] for x in manca)):
+        noti = bool(prev and lp and (copre or prev["v"] and all(x["v"] for x in manca)))
+        if D["nosub"] or (noti and not copre and lp < prev["v"] + sum(x["v"] for x in manca)):
             return "y", "Sì, con un partner", manca
         return ("y", "Sì, con un subappalto", manca) if noti else ("y", "Sì, ma controlla le scorporabili", manca)
     if D["sopr"] and D["sopr"] < oggi:
@@ -2282,7 +2308,8 @@ def blocco_partecipa(a, it, rq):
     tab_extra = "".join(f"<tr><th>{t}</th><td>{h}</td></tr>" for t, h in extra)
     dati = json.dumps(dati_verdetto(a, it, rq, cats))
     sotto = ("Sotto i 150.000 € la SOA non è obbligatoria: bastano i requisiti semplificati dell'art. 28 dell'allegato II.12 "
-             "(lavori analoghi negli ultimi 5 anni, costo del personale, attrezzatura)." if v and v < 150_000 else
+             "(lavori analoghi negli ultimi 5 anni, costo del personale, attrezzatura)." if 1000 <= v < 150_000 else
+             "L'importo nell'avviso è solo simbolico: le classifiche SOA saranno scritte nel bando che seguirà." if 0 < v < 1000 else
              "Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.")
     fonte = "dalla tabella delle lavorazioni del disciplinare" if da_doc else "dall'avviso ANAC, classifiche dai documenti di gara" if da_doc is None else "dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti"
     js = SEMAFORO_JS.replace("__DATI__", dati).replace("__CLASSI__", CLASSI_JS)
@@ -2931,6 +2958,18 @@ def sezione_vincitori(titolo_e, titolo, sotto, righe, con_ribasso, nota=""):
 
 
 def email_html(u, bandi, indagini, elenchi, diretti, giorno):
+    """L'email intera; se supera il tetto di Gmail si accorcia un passo alla volta finché ci sta. Esito, importo, scadenza e link restano sempre."""
+    quante = min(len(indagini), 8) + min(len(bandi), 10)
+    for livello, mini in [(0, 0), (1, 0), (2, 0)] + [(2, k) for k in range(quante - 1, 0, -1)]:
+        CORTA.update(livello=livello, mini=mini, n=0)
+        corpo, n = _email_html(u, bandi, indagini, elenchi, diretti, giorno)
+        if len(corpo.encode()) <= TETTO_EMAIL:
+            break
+    CORTA.update(livello=0, mini=0, n=0)
+    return corpo, n
+
+
+def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
     soa = set(u["soa"])
     n = len(bandi) + len(indagini)
     profilo = f'{" · ".join(u["soa"]) or "Tutte le categorie"} · {u["regione"]}'

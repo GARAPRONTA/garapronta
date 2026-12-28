@@ -97,7 +97,50 @@ def categorie(docs, valore=None, anac=None):
             for j, x in enumerate(out):
                 x["ruolo"] = "prevalente" if j == 0 else "scorporabile"
             return out
-    return []
+    return _tabella_giusta(docs, valore, ammessi)
+
+
+_NUM = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+,\d{2})(?!\d)")
+
+
+def _tabella_giusta(docs, valore, ammessi):
+    """Quando la prima tabella non torna: bandi a lotti (ogni lotto ha la sua) e concessioni (l'importo della gara è il valore della
+    concessione, non quello dei lavori). Si scorrono tutte le tabelle e se ne accetta una SOLO se le categorie ci sono tutte e la somma è
+    l'importo della gara (97-101%), oppure è un totale scritto cifra per cifra negli stessi documenti (non se è
+    una cifra tonda: potrebbe comparire per caso). Se due tabelle diverse tornano, nessuna."""
+    if len(ammessi) < 2:
+        return []
+    numeri = {x for _, t in docs for x in _NUM.findall(t)}
+    buone = {}
+    for _, t in docs:
+        t = re.sub(r"(O[GS]\s?\d{1,2})\s-\s?([AB])\b", r"\1-\2", t)
+        ms, riga = list(_CAT.finditer(t)), []
+        for i, m in enumerate(ms):
+            fine = min(ms[i + 1].start() if i + 1 < len(ms) else len(t), m.end() + 260)
+            e = _NUM.search(t[m.end():fine])
+            riga.append((_k(_cod(m)), _euro(e.group(1)) if e else None, m.start()))
+        for i in range(len(riga)):
+            tav = {}
+            for c, imp, pos in riga[i:i + 40]:
+                if pos - riga[i][2] > 9000 or c in tav:
+                    break
+                if imp and c in ammessi:
+                    tav[c] = imp
+                if len(tav) == len(ammessi):
+                    break
+            if len(tav) != len(ammessi):
+                continue
+            s = sum(tav.values())
+            scritta = f"{s:,.2f}".replace(",", "_").replace(".", ",").replace("_", ".")
+            if s <= valore * 1.01 and (s >= valore * .97 or (s >= valore * .5 and round(s) % 5000 and scritta in numeri)):
+                buone[tuple(sorted(tav.items()))] = tav
+    if len(buone) != 1:
+        return []
+    tav = next(iter(buone.values()))
+    out = sorted(({"cat": ammessi[c], "importo": round(v, 2)} for c, v in tav.items()), key=lambda x: -x["importo"])
+    for j, x in enumerate(out):
+        x["ruolo"] = "prevalente" if j == 0 else "scorporabile"
+    return out
 
 
 # ---------------------------------------------------------------- frasi con parole chiave

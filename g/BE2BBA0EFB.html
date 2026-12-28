@@ -74,29 +74,44 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div id="sem-form" style="margin:4px 0 14px;font-size:14px">Scrivi le tue SOA per vedere subito se puoi partecipare:<br>
 <input id="sem-in" placeholder="es. OG3-III, OS21-I" style="font:inherit;padding:8px 12px;border:1px solid #d2d2d7;border-radius:10px;width:220px;margin:6px 6px 0 0">
 <button onclick="gpSoa(document.getElementById('sem-in').value)" style="font:inherit;font-weight:600;background:#007aff;color:#fff;border:0;border-radius:10px;padding:8px 14px">Controlla</button></div>
-<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OS 30</b> · scorporabile</td><td style="text-align:right">—</td><td style="text-align:right">—</td></tr><tr><td><b>OS 28</b> · scorporabile</td><td style="text-align:right">—</td><td style="text-align:right">—</td></tr><tr><td><b>OG 2</b> · prevalente</td><td style="text-align:right">—</td><td style="text-align:right">—</td></tr><tr><td><b>OS 6</b> · scorporabile</td><td style="text-align:right">—</td><td style="text-align:right">—</td></tr></table>
-<p class="uff" style="margin-top:8px;font-size:12px">Categorie dall'avviso ANAC: gli importi delle singole categorie non sono stati letti dai documenti. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
+<table class="u"><tr><th>Categoria richiesta</th><th style="text-align:right">Importo</th><th style="text-align:right">Classifica minima</th></tr><tr><td><b>OG 2</b> · prevalente</td><td style="text-align:right">329.135 €</td><td style="text-align:right">II</td></tr><tr><td><b>OS 28</b> · scorporabile</td><td style="text-align:right">327.450 €</td><td style="text-align:right">II</td></tr><tr><td><b>OS 30</b> · scorporabile</td><td style="text-align:right">209.064 €</td><td style="text-align:right">I</td></tr><tr><td><b>OS 6</b> · scorporabile</td><td style="text-align:right">128.291 €</td><td style="text-align:right">I</td></tr></table>
+<p class="uff" style="margin-top:8px;font-size:12px">Categorie dalla tabella delle lavorazioni del disciplinare. Con la SOA si partecipa fino alla propria classifica aumentata di un quinto (allegato II.12): la classifica minima tiene già conto di questo aumento.</p>
 
 
 <script>
 (function(){
-var D={"tot": 993940.8, "cats": [{"c": "OS30", "imp": null, "r": "scorporabile"}, {"c": "OS28", "imp": null, "r": "scorporabile"}, {"c": "OG2", "imp": null, "r": "prevalente"}, {"c": "OS6", "imp": null, "r": "scorporabile"}]}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
+var D={"tot": 993940.8, "cats": [{"c": "OG2", "imp": 329134.86, "v": 329134.86, "r": "prevalente"}, {"c": "OS28", "imp": 327450.34, "v": 327450.34, "r": "scorporabile"}, {"c": "OS30", "imp": 209064.33, "v": 209064.33, "r": "scorporabile"}, {"c": "OS6", "imp": 128291.27, "v": 128291.27, "r": "scorporabile"}], "sopr": null, "nosub": false, "nosoa": false}, CL={"I": 258000, "II": 516000, "III": 1033000, "III-BIS": 1500000, "IV": 2582000, "IV-BIS": 3500000, "V": 5165000, "VI": 10329000, "VII": 15494000, "VIII": 1000000000000};
 function leggi(t){var o={};(t||'').toUpperCase().split(/[,;\/]+/).forEach(function(p){p=p.replace(/\s+/g,'');
  var m=p.match(/^(OG|OS)(\d{1,2})(-?[AB])?(?:-?(VIII|VII|VI|V|IV-?BIS|IV|III-?BIS|III|II|I))?$/);
  if(m){var c=m[1]+parseInt(m[2],10)+(m[3]?'-'+m[3].replace('-',''):'');o[c]=m[4]?m[4].replace('BIS','-BIS').replace('--','-'):null;}});return o;}
 function lim(cl){return cl&&CL[cl]?CL[cl]*1.2:null;}
 function eur(x){return Math.round(x).toLocaleString('it-IT')+' €';}
 window.gpSoa=function(t){try{localStorage.setItem('gp_soa',t)}catch(e){};mostra(leggi(t),t);};
-function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null;
+function nomi(L){return L.map(function(x){return x.c+(x.v?' ('+eur(x.v)+')':'')}).join(', ')}
+function mostra(S,t){if(!Object.keys(S).length)return;var box=document.getElementById('sem'),note=[],col='g',tit=null,manca=[],P=null,copre=false;
+ if(D.nosoa){col='y';tit='SOA non indicata: guarda i requisiti';note.push('I documenti letti non chiedono una classifica SOA per questa fase. Contano i requisiti scritti più sotto, alla voce «In breve».');}
+ else{
  D.cats.forEach(function(x){var h=(x.c in S),l=h?lim(S[x.c]):null,ok=h&&(!x.imp||l===null||l>=x.imp);
-  if(x.r==='prevalente'){
+  if(x.r==='prevalente'){P=x;
    if(D.tot&&D.tot<150000&&!ok){note.push('Prevalente '+x.c+': sotto i 150.000 € la SOA non serve, bastano i requisiti dell\'art. 28 (lavori analoghi, personale, attrezzatura).');}
    else if(!h){col='r';note.push('Non hai la categoria prevalente '+x.c+': puoi partecipare solo in raggruppamento (RTI) o con avvalimento.');}
-   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner (RTI o avvalimento)';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
-   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
-  else if(!ok){if(col==='g'){col='y';tit=tit||'Sì, ma controlla le scorporabili';}note.push('Scorporabile '+x.c+(x.imp?' ('+eur(x.imp)+')':'')+': '+(h?'classifica non sufficiente':'non ce l\'hai')+'. Se è a qualificazione obbligatoria va subappaltata a un\'impresa qualificata, oppure RTI o avvalimento.');}
+   else if(!ok){if(col!=='r')col='y';tit='Sì, con un partner';note.push('Hai '+x.c+' ma la classifica '+S[x.c]+' non basta per '+eur(x.imp)+': serve un RTI o l\'avvalimento.');}
+   else if(!x.imp&&l&&D.tot&&l<D.tot&&D.tot>=150000){col='y';tit='Da verificare: mancano gli importi';note.push('Hai '+x.c+' classifica '+S[x.c]+', fino a '+eur(l)+'. La gara vale '+eur(D.tot)+' in tutto e non sappiamo quanti sono di '+x.c+': controlla nel disciplinare.');}
+   else note.push('Categoria prevalente '+x.c+': '+(S[x.c]?'coperta (classifica '+S[x.c]+(S[x.c]==='VIII'?', senza limite di importo':l?', fino a '+eur(l):'')+').':(x.imp?'ce l\'hai: controlla che la tua classifica, aumentata di un quinto, arrivi a '+eur(x.imp)+'.':'ce l\'hai.')));}
+  else if(!ok)manca.push(x);
  });
- var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no']}[col];
+ if(manca.length){var lp=P&&(P.c in S)?lim(S[P.c]):null,som=0,noti=!!(P&&P.v&&lp);copre=!!(lp&&D.tot&&lp>=D.tot);manca.forEach(function(x){if(!x.v)noti=false;else som+=x.v;});noti=noti||copre;
+  var part=D.nosub||(noti&&!copre&&lp<P.v+som),n=nomi(manca);
+  if(col==='g'){col='y';tit=part?'Sì, con un partner':noti?'Sì, con un subappalto':'Sì, ma controlla le scorporabili';}
+  if(D.nosub)note.push('Non copri '+n+' e qui il subappalto non è ammesso: serve un raggruppamento o l\'avvalimento.');
+  else if(part)note.push('Non copri '+n+' e la tua '+P.c+' non basta per coprire anche questi importi: serve un raggruppamento o l\'avvalimento.');
+  else if(noti)note.push('Non copri '+n+', ma la tua '+P.c+(copre?' basta per l\'importo di tutta la gara':' basta anche per questi importi')+': puoi affidare quei lavori a un\'impresa qualificata in subappalto. Se il disciplinare lo prevede, dichiaralo nella domanda: spesso chi non lo scrive è escluso.');
+  else note.push('Non copri '+n+'. Se la qualificazione è obbligatoria, serve un subappaltatore qualificato, un raggruppamento o l\'avvalimento: controlla il disciplinare.');}
+ }
+ if(D.sopr){var o=new Date(),g=o.getFullYear()+'-'+('0'+(o.getMonth()+1)).slice(-2)+'-'+('0'+o.getDate()).slice(-2),d=D.sopr.split('-').reverse().join('/');
+  if(D.sopr<g){note.push('Il termine per il sopralluogo obbligatorio era il '+d+'. Se non l\'hai fatto, controlla nei documenti se puoi ancora partecipare.');if(col==='g'){col='y';tit='Controlla il sopralluogo: termine passato';}}
+  else note.push('Sopralluogo obbligatorio entro il '+d+'.');}
+ var st={g:['#e9f8ef','#1f9d55','Sì, puoi partecipare da solo'],y:['#fff6e5','#b45309',tit||'Sì, con un partner o un subappalto'],r:['#fdecea','#c2410c','Da solo no'+(P?': ti manca '+P.c:'')]}[col];
  box.style.display='block';box.style.background=st[0];
  var safe=function(s){return String(s).replace(/[<>&"]/g,'')};
  box.innerHTML='<div style="font-size:18px;font-weight:700;color:'+st[1]+'">● '+st[2]+'</div><div style="font-size:12px;color:#6e6e73;margin:2px 0 6px">Con le tue SOA: '+safe(t)+' · <a href="#" onclick="document.getElementById(\'sem-form\').style.display=\'block\';return false" style="color:#007aff">cambia</a></div>'+note.map(function(n){return '<div style="font-size:14px;margin-top:3px">'+safe(n)+'</div>'}).join('');
