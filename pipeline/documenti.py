@@ -1214,6 +1214,9 @@ def salto(url):
     return None
 
 
+DPA_RIFIUTO = [False]
+
+
 def digitalpa_pubblicazioni(url):
     """DigitalPA / acquistitelematici: bando, disciplinare e progetto non stanno nella pagina della gara ma nella scheda
     "Pubblicazioni" (/tender/publications/<id>), dentro l'elenco <dms-tender-fe-list docs="..."> in base64.
@@ -1223,6 +1226,9 @@ def digitalpa_pubblicazioni(url):
         return []
     radice, ide = m.group(1), m.group(2)
     st, hd, body, fin = _get(f"{radice}/tender/publications/{ide}")
+    # 28/12/2026: ai programmi questi siti rispondono, per ogni indirizzo (anche robots.txt), con una paginetta finta "200 OK" di 674 caratteri.
+    # È un rifiuto: non si aggira e non ci si traveste. Lo segno, così la gara risulta "bloccata" e si passa al sito dell'ente.
+    DPA_RIFIUTO[0] = len(body) < 1500 and b"<title>OK</title>" in body and b"200 OK" in body
     mm = re.search(rb'<dms-tender-fe-list[^>]*?\bdocs=["\']([A-Za-z0-9+/=]+)', body)
     print(f"[digitalpa] pubblicazioni {ide}: http {st}, {len(body)} byte, elenco {'sì' if mm else 'no'} ({fin[:80]})", file=sys.stderr)
     if not mm:
@@ -1300,6 +1306,8 @@ def gara(cig, url, titolo="", _profondo=0):
                 esito, metodo = "ok", metodo + "+pubblicazioni"
         except Exception as e:
             print(f"[digitalpa] pubblicazioni non lette: {e!r}"[:160], file=sys.stderr)
+        if esito != "ok" and DPA_RIFIUTO[0]:
+            esito = "bloccata (la piattaforma non risponde ai programmi)"
     if esito != "ok" and not _profondo and not esito.startswith("documenti riservati"):
         u = salto(url)
         if u:

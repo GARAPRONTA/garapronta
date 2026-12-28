@@ -111,3 +111,8 @@
 ## Modello nazionale dentro la pagina (28/12/2026, sera)
 - prova-busta/nazionale.html: 10 passi di domande, poi scarica la domanda Word compilata (Fondi o Castilenti, ditta inventata). Tutto nel browser.
 - prova-busta/nazionale.js è la copia in JavaScript di tools/modello_nazionale.py. `python3 tools/prova_nazionale_pagina.py` confronta i due risultati paragrafo per paragrafo (testi, blu, giallo, barrato) su 2 moduli × 3 serie di risposte: devono essere identici e senza spazi "resta". Ogni regola nuova va scritta in tutti e due i file e poi si rilancia la prova.
+
+## Acquisti Telematici (DigitalPA), 28/12/2026
+- Diagnosi (tools/diag_dpa.py, esito in docs/diag/dpa.txt): dai server GitHub, presentandoci come GaraPronta, ogni indirizzo (gara, pubblicazioni, documentazione, robots.txt) risponde con una paginetta finta "200 OK" di 674 caratteri. È un rifiuto dei programmi: non si aggira.
+- pipeline/documenti.py ora lo riconosce e segna la gara "bloccata (la piattaforma non risponde ai programmi)" invece di "nessun file trovato"; la strada resta il sito dell'ente.
+- Non verificato dal server italiano: la prova è stata fermata dal controllo di sicurezza della sessione, serve il sì dell'utente.
