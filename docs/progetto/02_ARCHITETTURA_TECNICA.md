@@ -115,4 +115,4 @@
 ## Acquisti Telematici (DigitalPA), 28/12/2026
 - Diagnosi (tools/diag_dpa.py, esito in docs/diag/dpa.txt): dai server GitHub, presentandoci come GaraPronta, ogni indirizzo (gara, pubblicazioni, documentazione, robots.txt) risponde con una paginetta finta "200 OK" di 674 caratteri. È un rifiuto dei programmi: non si aggira.
 - pipeline/documenti.py ora lo riconosce e segna la gara "bloccata (la piattaforma non risponde ai programmi)" invece di "nessun file trovato"; la strada resta il sito dell'ente.
-- Non verificato dal server italiano: la prova è stata fermata dal controllo di sicurezza della sessione, serve il sì dell'utente.
+- Stessa risposta anche dal server italiano (docs/diag/dpa_vps.txt, prova approvata dall'utente): non dipende dal paese, la piattaforma scarta i programmi. Serve il permesso scritto di DigitalPA (indirizzo del server 212.237.8.30, nome GaraPronta/1.0).
