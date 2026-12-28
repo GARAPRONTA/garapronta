@@ -1289,9 +1289,13 @@ CORTA = {"livello": 0, "mini": 0, "n": 0}
 PUNTI_CHIAVE = ("Requisiti", "Subappalto", "Sopralluogo", "Offerta")
 
 
+def _quante(n):
+    return n if CORTA["livello"] < 3 else max(4, n // 2)
+
+
 def scheda(a, it, soa, tipo):
     CORTA["n"] += 1
-    mini = CORTA["n"] > CORTA["mini"] > 0               # dalla gara n in poi solo l'essenziale
+    mini = CORTA["mini"] != 0 and CORTA["n"] > max(CORTA["mini"], 0)      # dalla gara n in poi solo l'essenziale; -1 = tutte
     cats = " · ".join(completa_categorie(it)["cat"] or []) or "categoria n.d."
     if tipo == "indagine":
         badge = pill("✉︎ Candidati per essere invitato", BLU, "#e8f1ff")
@@ -2842,7 +2846,7 @@ def _breve(t, n=200):
 def sezione_ancora_aperte(u, gia):
     """Le gare aperte dell'abbonato uscite nei giorni scorsi: ogni mattina restano davanti, con scadenza e scheda."""
     gare, mappa = _abbonati()
-    piva = mappa.get((u.get("email") or "").lower())
+    piva = u.get("piva_prova") or mappa.get((u.get("email") or "").lower())
     if not piva:
         return ""
     oggi = datetime.now(timezone.utc).date()
@@ -2860,11 +2864,57 @@ def sezione_ancora_aperte(u, gia):
     corpo = "".join(f"""<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3">
 <div style="font-size:12px;color:{INK3}">{html.escape(g.get('ente') or '')}{(' · ' + euro(_valore(cig, g.get('giorno')))) if _valore(cig, g.get('giorno')) else ''}{(' · <b style="color:#c2410c">' + ('scade OGGI' if sc == oggi else 'scade domani' if (sc - oggi).days == 1 else 'scade il ' + sc.strftime('%d/%m') + ' · ' + str((sc - oggi).days) + ' gg') + '</b>') if sc.year < 2100 else ''}</div>
 <div style="font-size:14px;color:{INK};margin:3px 0"><a href="{SITE}g/{cig}.html" style="color:{INK};text-decoration:none">{html.escape(_titolo_lotto(cig, g))}</a></div>
-<div style="font-size:12px">{riga_stato(cig) if g.get('documenti') == 'ok' else '<span style="color:' + INK3 + '">Documenti sul portale dell\'ente</span> · <a href="' + SITE + 'g/' + cig + '.html" style="color:' + BLU + ';font-weight:600;text-decoration:none">Apri la scheda →</a>'}</div></td></tr>""" for sc, cig, g in righe[:20])
-    altre = f'<div style="font-size:12px;color:{INK3};padding-top:10px">e altre {len(righe) - 20} sul sito.</div>' if len(righe) > 20 else ""
+<div style="font-size:12px">{riga_stato(cig) if g.get('documenti') == 'ok' else '<span style="color:' + INK3 + '">Documenti sul portale dell\'ente</span> · <a href="' + SITE + 'g/' + cig + '.html" style="color:' + BLU + ';font-weight:600;text-decoration:none">Apri la scheda →</a>'}</div></td></tr>""" for sc, cig, g in righe[:_quante(20)])
+    altre = f'<div style="font-size:12px;color:{INK3};padding-top:10px">e altre {len(righe) - _quante(20)} sul sito.</div>' if len(righe) > _quante(20) else ""
     return (titolo_sezione("Le tue gare", f"Ancora aperte per te: {len(righe)}",
                            "Uscite nei giorni scorsi, in ordine di scadenza. Ogni scheda ha cosa si fa, computo e domande da fare all'ente.")
             + f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{corpo}</table>{altre}</td></tr></table>')
+
+
+def riassunto(u, bandi):
+    """In cima all'email, in poche righe: le gare nuove per esito, quelle che scadono entro 7 giorni e i termini intermedi
+    (ultime domande all'ente, sopralluogo) della settimana. Solo date lette dai dati ANAC o dai documenti."""
+    from zoneinfo import ZoneInfo
+    oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
+    quando = lambda d: "oggi" if d == oggi else "domani" if (d - oggi).days == 1 else f"{d:%d/%m}"
+    blocchi = []
+    cl_ = {k.replace(" ", ""): v for k, v in (PER_ISCRITTO_EXTRA.get("classi") or u.get("classi") or {}).items()}
+    S = {c.replace(" ", ""): cl_.get(c.replace(" ", "")) for c in u.get("soa") or []}
+    if bandi and S and "ALTRA" not in S:
+        n = Counter()
+        for a, it in bandi[:10]:
+            rq = requisiti_gara(it)
+            D = dati_verdetto(a, it, rq, categorie_partecipa(it, rq)[0])
+            v = verdetto(D, S, oggi.isoformat()) if D["cats"] else ("n", "", [])
+            n["da solo" if v[0] == "g" else "da solo no" if v[0] == "r" else "da controllare" if v[0] == "n" or "verificare" in v[1] or "controlla" in v[1].lower() or "SOA non" in v[1]
+              else "con subappalto o partner"] += 1
+        ordine = ["da solo", "con subappalto o partner", "da controllare", "da solo no"]
+        blocchi.append(("Gare nuove", [" · ".join(f"<b>{n[k]}</b> {k}" for k in ordine if n[k])]))
+    gare, mappa = _abbonati()
+    piva = u.get("piva_prova") or mappa.get((u.get("email") or "").lower())
+    mie = [(cig, g, _scadenza(cig, g.get("giorno"))) for cig, g in gare.items() if piva and piva in (g.get("abbonati") or [])]
+    riga = lambda d, cig, g, extra="": (f'<b style="color:#c2410c">{quando(d)}</b> · {extra}<a href="{SITE}g/{cig}.html" style="color:{INK};text-decoration:none">'
+                                        f'{html.escape(_breve(_titolo_lotto(cig, g), 70))}</a> <span style="color:{INK3}">· {html.escape(_breve(titolo_ente(g.get("ente") or ""), 34))}</span>')
+    sett = sorted((x for x in mie if x[2] and 0 <= (x[2] - oggi).days <= 7), key=lambda x: x[2])
+    if sett:
+        blocchi.append((f"Scadono entro 7 giorni: {len(sett)}", [riga(sc, cig, g) for cig, g, sc in sett[:6]] + ([f'<span style="color:{INK3}">e altre {len(sett) - 6}, più sotto</span>'] if len(sett) > 6 else [])))
+    term = []
+    for cig, g, sc in mie:
+        if not sc or not 0 <= (sc - oggi).days <= 35 or g.get("documenti") != "ok" or set(campi_in_verifica(cig)) & {"date", "scadenza"}:
+            continue
+        rq = requisiti_gara({"cig": cig, "valore": _valore(cig, g.get("giorno"))})
+        for nome, x in (("ultime domande all'ente", (rq.get("chiarimenti") or {}).get("termine")), ("sopralluogo obbligatorio", (rq.get("sopralluogo") or {}).get("obbligatorio") and (rq.get("sopralluogo") or {}).get("termine"))):
+            d = x.date() if isinstance(x, datetime) else x
+            if d and 0 <= (d - oggi).days <= 7 and d <= sc:
+                term.append((d, riga(d, cig, g, nome + " · ")))
+    if term:
+        blocchi.append(("Da fare questa settimana", [x[1] for x in sorted(term, key=lambda x: x[0])[:5]]))
+    if not blocchi:
+        return ""
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px;background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:16px 22px">'
+            f'<div style="font-size:12px;font-weight:700;color:{BLU}">IN BREVE</div>'
+            + "".join(f'<div style="font-size:14px;font-weight:650;color:{INK};margin-top:10px">{t}</div>' + "".join(f'<div style="font-size:13px;color:{INK};line-height:1.45;margin-top:4px">{x}</div>' for x in L) for t, L in blocchi)
+            + '</td></tr></table>')
 
 
 _SCAD = {}
@@ -2960,7 +3010,7 @@ def sezione_vincitori(titolo_e, titolo, sotto, righe, con_ribasso, nota=""):
 def email_html(u, bandi, indagini, elenchi, diretti, giorno):
     """L'email intera; se supera il tetto di Gmail si accorcia un passo alla volta finché ci sta. Esito, importo, scadenza e link restano sempre."""
     quante = min(len(indagini), 8) + min(len(bandi), 10)
-    for livello, mini in [(0, 0), (1, 0), (2, 0)] + [(2, k) for k in range(quante - 1, 0, -1)]:
+    for livello, mini in [(0, 0), (1, 0), (2, 0), (3, 0)] + [(3, k) for k in range(quante - 1, 0, -1)] + [(3, -1), (4, -1)]:      # dal livello 3 anche gli elenchi in fondo si accorciano
         CORTA.update(livello=livello, mini=mini, n=0)
         corpo, n = _email_html(u, bandi, indagini, elenchi, diretti, giorno)
         if len(corpo.encode()) <= TETTO_EMAIL:
@@ -2987,6 +3037,10 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
 {tile(len(indagini), "invito a cui candidarti" if len(indagini) == 1 else "inviti a cui candidarti", BLU)}{tile(len(bandi), "gara aperta per te" if len(bandi) == 1 else "gare aperte per te")}{tile(len(diretti), "lavoro affidato senza gara" if len(diretti) == 1 else "lavori affidati senza gara")}
 </tr></table></td></tr></table>"""
     blocchi = [head]
+    try:
+        blocchi.append(riassunto(u, bandi))
+    except Exception as ex:
+        print("  riassunto non inserito:", repr(ex)[:200])
     if indagini:
         blocchi.append(titolo_sezione("Fatti invitare", "Cercano imprese come la tua",
                                       "Candidati entro la scadenza per essere invitato alla gara.") +
@@ -3033,7 +3087,7 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
         blocchi.append(sezione_vincitori(
             "Esiti di gara", "Chi ha vinto ieri",
             f"{len(esiti)} gare aggiudicate nelle tue categorie" + (f" · ribasso mediano {str(med).replace('.', ',')}%" if med is not None else ""),
-            esiti[:8], True, "Importo di aggiudicazione e ribasso rispetto alla base d'asta, dai dati ANAC."))
+            esiti[:_quante(8)], True, "Importo di aggiudicazione e ribasso rispetto alla base d'asta, dai dati ANAC."))
     if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("MAPPA") == "1":
         blocchi.append(sezione_enti(u))
     if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("ARRIVO") == "1":
@@ -3054,10 +3108,16 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
     if top:
         blocchi.append(sezione_vincitori(
             "Affidamenti diretti", "A chi sono andati i lavori",
-            "I più rilevanti per te, con l'impresa scelta dall'ente.", top[:8], False,
+            "I più rilevanti per te, con l'impresa scelta dall'ente.", top[:_quante(8)], False,
             "Sotto i 150.000 € l'ente sceglie l'impresa e deve ruotare gli inviti: chi è iscritto ai suoi elenchi ha più occasioni di essere chiamato."))
     if not (indagini or bandi or elenchi):
         blocchi.insert(1, f'<div style="background:#fff;border-radius:22px;border:1px solid #ececf0;padding:18px 22px;margin-top:20px;font-size:14px;color:{INK}">Ieri nessuna gara nuova per le tue categorie nella tua zona. Ti scriviamo appena esce.</div>')
+    if CORTA["livello"] >= 4:           # ultima risorsa: le sezioni in fondo restano sul sito
+        blocchi, tolte = [x for x in blocchi if x], 0
+        while len(blocchi) > 5 and sum(len(x.encode()) for x in blocchi) > TETTO_EMAIL - 7000:
+            blocchi.pop(); tolte += 1
+        if tolte:
+            blocchi.append(f'<div style="font-size:13px;color:{INK2};margin-top:24px;text-align:center">Oggi le occasioni sono tante: esiti, enti e affidamenti diretti li trovi sul sito.</div>')
     corpo = f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
 <body style="margin:0;padding:0;background:#f5f5f7;font-family:{FONT};color:{INK};overflow-wrap:anywhere;word-break:break-word;-webkit-font-smoothing:antialiased">
 <div style="display:none;max-height:0;overflow:hidden">{len(indagini)} {"invito" if len(indagini) == 1 else "inviti"}, {len(bandi)} {"gara aperta" if len(bandi) == 1 else "gare aperte"} e {len(diretti)} {"lavoro diretto" if len(diretti) == 1 else "lavori diretti"} nella tua zona.</div>
@@ -3155,7 +3215,7 @@ def main():
             for u in utenti:
                 if "+test" in u["email"]:
                     u.update({"soa": soa_p, "classi": classi_p, "regione": prova.get("regione") or "",
-                              "settore": "Lavori edili", "nome_prova": prova.get("nome")})
+                              "settore": "Lavori edili", "nome_prova": prova.get("nome"), "piva_prova": prova.get("piva")})
                     print(f"  {u['email']}: profilo dell'abbonato di prova {prova.get('nome')} ({u['regione']})")
         except Exception as e:
             print(f"  profilo dell'abbonato di prova non letto: {e!r}")
