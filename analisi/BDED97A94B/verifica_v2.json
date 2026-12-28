@@ -1,170 +1,44 @@
 {
  "dati_chiave": {
-  "importo_totale": {
-   "esito": "confermato",
-   "nota": "€ 1.737.051,54 iva esclusa confermato. È la somma di progettazione esecutiva (€ 37.976,54) e lavori (€ 1.699.075,00): 37.976,54 + 1.699.075,00 = 1.737.051,54. Gli oneri di sicurezza risultano quindi compresi nei lavori e non si sommano a parte."
-  },
-  "lavori_a_ribasso": {
-   "esito": "dubbio",
-   "nota": "€ 1.699.075,00 è l'importo dei lavori FASE 1 comprensivo degli oneri di sicurezza, non l'importo soggetto a ribasso, che per i soli lavori è € 1.672.756,17 (1.699.075,00 meno 26.318,83; calcolo, non scritto nel testo). Va tolta la frase 'La somma non coincide con il totale': il totale torna sommando progettazione e lavori."
-  },
-  "manodopera": {
-   "esito": "confermato",
-   "nota": "€ 657.953,02 compresa nei lavori FASE 1."
-  },
-  "oneri_sicurezza": {
-   "esito": "confermato",
-   "nota": "€ 26.318,83 iva esclusa, non soggetti a ribasso, riferiti alla FASE 1."
-  },
-  "corpo_misura": {
-   "esito": "confermato",
-   "nota": "Nessun contesto fornito lo indica."
-  },
-  "durata": {
-   "esito": "confermato",
-   "nota": "Nessun contesto fornito la indica."
-  },
-  "soa_categorie_classifiche": {
-   "esito": "dubbio",
-   "nota": "Le categorie e la classifica IV sono nel testo, ma la tabella presentata come FASE 1 somma € 2.106.231,77 contro lavori FASE 1 di € 1.699.075,00. La differenza (€ 407.156,77) è esattamente la somma delle categorie FASE 2 (209.817,31 + 197.339,46): la tabella sembra riferirsi a FASE 1 più FASE 2. Gli importi OG1 e OG11 non vanno presentati come certamente di FASE 1."
-  },
-  "criterio": {
-   "esito": "confermato",
-   "nota": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, art. 108. Pesi non indicati; l'avviso non indice la gara."
-  },
-  "sopralluogo": {
-   "esito": "confermato",
-   "nota": "Nessun contesto fornito lo indica."
-  },
-  "scadenza_offerte": {
-   "esito": "confermato",
-   "nota": "Nessuna data nei contesti. L'avviso è del 09/04/2026 e oggi è il 27/12/2026: il termine per la manifestazione di interesse è molto probabilmente già scaduto, da verificare prima di ogni altra attività. Si tratta del termine di iscrizione e manifestazione, non di presentazione dell'offerta."
-  },
-  "scadenza_quesiti": {
-   "esito": "confermato",
-   "nota": "Nessun contesto fornito la indica."
-  },
-  "garanzie_polizze": {
-   "esito": "dubbio",
-   "nota": "La polizza RC professionale (10% del costo di costruzione, limite € 1.000.000,00) è confermata. La polizza RC per le attività di campo è condizionata: il testo dice 'Qualora nell'esecuzione fossero necessarie delle attività di rilievo e indagini'. Va indicata la condizione."
-  },
-  "foro_controversie": {
-   "esito": "confermato",
-   "nota": "Nessun contesto fornito lo indica."
-  },
-  "committente": {
-   "esito": "confermato",
-   "nota": "Provincia di Rieti; finanziamento con mutuo dell'Istituto per il Credito Sportivo e Culturale."
-  },
-  "subappalto": {
-   "esito": "confermato",
-   "nota": "Rinvio all'art. 119 D.Lgs. 36/2023; presenti lavorazioni dell'art. 1 c. 53 L. 190/2012."
-  }
+  "importo_totale": {"esito": "confermato", "nota": "€ 1.737.051,54 IVA esclusa (fase 1). Comprende la progettazione esecutiva (€ 37.976,54) oltre ai lavori (€ 1.699.075,00): la somma torna esattamente. L'avviso riferisce la progettazione esecutiva alla fase 1 e alla fase 2."},
+  "lavori_a_ribasso": {"esito": "dubbio", "nota": "€ 1.699.075,00 è l'importo dei lavori fase 1 comprensivo degli oneri di sicurezza non soggetti a ribasso (€ 26.318,83): non va presentato come base di ribasso. Al netto degli oneri risultano € 1.672.756,17 (calcolo nostro, non scritto nell'avviso). La base di ribasso e il trattamento della manodopera non sono esplicitati."},
+  "manodopera": {"esito": "confermato", "nota": "€ 657.953,02, 'di cui' dei lavori fase 1."},
+  "oneri_sicurezza": {"esito": "confermato", "nota": "€ 26.318,83, non soggetti a ribasso, IVA esclusa, fase 1."},
+  "corpo_misura": {"esito": "confermato", "nota": "Non indicato nei contesti disponibili."},
+  "durata": {"esito": "confermato", "nota": "Nessuna durata nei contesti: l'avviso dice solo che l'Amministrazione vuole fornire l'opera 'nel più breve tempo possibile'."},
+  "soa_categorie_classifiche": {"esito": "dubbio", "nota": "Categoria prevalente OG1, classifica IV (fino a € 2.582.000,00). Gli importi sono trascritti correttamente: OG1 € 1.285.449,87, OS18-A € 444.677,80, OG11 € 250.000,00, OS6 € 126.104,10. La tabella 'fase 1' somma però € 2.106.231,77 contro lavori fase 1 di € 1.699.075,00. La differenza, € 407.156,77, è esattamente il totale delle categorie di fase 2 (OG1 € 209.817,31 e OG11 € 197.339,46). Le classifiche delle scorporabili non risultano indicate."},
+  "criterio": {"esito": "confermato", "nota": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, art. 108 D.Lgs. 36/2023, con verifica di anomalia ex art. 110. Pesi e formula non indicati."},
+  "sopralluogo": {"esito": "confermato", "nota": "Non indicato nei contesti disponibili."},
+  "scadenza_offerte": {"esito": "confermato", "nota": "Non indicata. Il documento è un avviso di manifestazione di interesse: le offerte si presentano solo su successivo invito. Nei contesti manca anche la data di scadenza della manifestazione di interesse."},
+  "scadenza_quesiti": {"esito": "confermato", "nota": "Non indicata nei contesti disponibili."},
+  "garanzie_polizze": {"esito": "confermato", "nota": "RC professionale dell'operatore indicato per la progettazione: 10% del costo di costruzione dell'opera da progettare, con limite di € 1.000.000,00. La polizza RC per rilievi, indagini e attività di campo è dovuta alla sottoscrizione del contratto solo se tali attività risultano necessarie. Garanzie provvisoria e definitiva non risultano indicate."},
+  "committente": {"esito": "confermato", "nota": "Provincia di Rieti, Via Salaria 3, 02100 Rieti; Settore IV Edilizia Scolastica."},
+  "foro_controversie": {"esito": "confermato", "nota": "Non indicato nei contesti disponibili."},
+  "subappalto": {"esito": "confermato", "nota": "Condizioni di subappalto non indicate nei contesti disponibili."}
  },
  "contraddizioni": [
-  {
-   "titolo": "Totale FASE 1 non riconciliato con lavori e oneri",
-   "esito": "falsa",
-   "motivo": "Il totale FASE 1 comprende la progettazione: 1.699.075,00 + 37.976,54 = 1.737.051,54. Gli oneri di sicurezza sono compresi nell'importo dei lavori: sono cose diverse sommate in modo errato.",
-   "perche_conta": "",
-   "domanda_alla_stazione_appaltante": ""
-  },
-  {
-   "titolo": "Ripartizione per categorie FASE 1 non coerente con gli importi",
-   "esito": "vera_rilevante",
-   "motivo": "Le quattro categorie sommano € 2.106.231,77 (percentuali totali 100%), mentre i lavori FASE 1 sono € 1.699.075,00. La differenza di € 407.156,77 coincide con la somma delle categorie FASE 2: la tabella sembra comprendere entrambe le fasi.",
-   "perche_conta": "Cambia gli importi per categoria su cui si verificano qualificazione SOA, subappalto, raggruppamenti e avvalimento, oltre alla quantità di lavorazioni da offrire.",
-   "domanda_alla_stazione_appaltante": "La tabella delle categorie con totale € 2.106.231,77 si riferisce alla sola FASE 1 o a FASE 1 più FASE 2? Si chiede la ripartizione per categoria, con classifiche, dei lavori FASE 1 di € 1.699.075,00."
-  },
-  {
-   "titolo": "Importi FASE 2 per categoria incerti",
-   "esito": "falsa",
-   "motivo": "209.817,31 + 197.339,46 = 407.156,77 e le quote sono 51,53% e 48,47%, totale 100%. Il '5, 53' è un errore di lettura OCR di 51,53: importi e percentuali sono coerenti.",
-   "perche_conta": "",
-   "domanda_alla_stazione_appaltante": ""
-  },
-  {
-   "titolo": "Ente che autorizza la modifica delle quote dei raggruppamenti",
-   "esito": "vera_minore",
-   "motivo": "Il contesto conferma 'previa autorizzazione del Comune' in un appalto della Provincia di Rieti: è un refuso da modello.",
-   "perche_conta": "Non cambia prezzo né requisiti; rileva solo se dopo l'aggiudicazione si vogliono modificare le quote del raggruppamento.",
-   "domanda_alla_stazione_appaltante": "L'autorizzazione alla modifica delle quote di esecuzione compete alla Provincia di Rieti e non al Comune?"
-  },
-  {
-   "titolo": "Link di iscrizione alla piattaforma",
-   "esito": "falsa",
-   "motivo": "La seconda citazione, con il suffisso 'admin123/fornitori/dashboard', non è stata ritrovata negli originali. L'unico link confermato è https://provincia-rieti.acquistitelematici.it.",
-   "perche_conta": "",
-   "domanda_alla_stazione_appaltante": ""
-  }
+  {"titolo": "Importo lavori fase 1 e categorie SOA non coerenti", "esito": "vera_rilevante", "motivo": "L'avviso indica lavori fase 1 per € 1.699.075,00, ma le categorie dichiarate di fase 1 (OG1, OS18-A, OG11, OS6) sommano € 2.106.231,77, e le percentuali (es. OG1 61,03%) sono calcolate su questa somma. Lo scarto di € 407.156,77 coincide al centesimo con il totale delle categorie di fase 2: la tabella di fase 1 sembra includere anche la fase 2.", "perche_conta": "Cambiano gli importi per categoria su cui verificare la qualificazione SOA, formare il raggruppamento o prevedere il subappalto delle scorporabili, e non è certo quali lavorazioni e importi appartengano alla fase 1.", "domanda_alla_stazione_appaltante": "La tabella delle categorie di fase 1 somma € 2.106.231,77, mentre i lavori di fase 1 sono indicati in € 1.699.075,00; la differenza coincide con il totale delle categorie di fase 2 (€ 407.156,77). Si chiede di confermare l'importo dei lavori di fase 1 e di fornire la tabella corretta di categorie, importi e classifiche."},
+  {"titolo": "Percentuali fase 2 categorie non coerenti con gli importi", "esito": "falsa", "motivo": "Gli importi di fase 2 (€ 209.817,31 e € 197.339,46, totale € 407.156,77) danno 51,53% e 48,47%. Il '5, 53' è con ogni evidenza un errore di lettura del testo per 51,53 (il contesto è molto degradato): le percentuali sommano a 100.", "perche_conta": "Non incide sull'offerta.", "domanda_alla_stazione_appaltante": ""}
  ],
  "da_chiarire": [
-  {
-   "titolo": "Scadenza della manifestazione non indicata",
-   "esito": "tenere",
-   "motivo": "Punto decisivo: nessuna data nei contesti e avviso di aprile 2026; il termine è probabilmente già scaduto."
-  },
-  {
-   "titolo": "Rettifiche e comunicazioni del portale",
-   "esito": "scartare",
-   "motivo": "I contesti mostrano solo titoli generici di consultazioni, senza CIG né collegamento a questa gara."
-  },
-  {
-   "titolo": "Sopralluogo, scadenza quesiti e numero di operatori da invitare",
-   "esito": "tenere",
-   "motivo": "Informazioni assenti dai contesti e utili per decidere; attese nella lettera di invito."
-  },
-  {
-   "titolo": "CUP non indicato",
-   "esito": "scartare",
-   "motivo": "Errato: il contesto originale riporta 'CUP: D55E23000250003'."
-  },
-  {
-   "titolo": "Finanziatore del mutuo",
-   "esito": "scartare",
-   "motivo": "Il testo indica chiaramente l'Istituto per il Credito Sportivo e Culturale; la nota sul mutuo CDP non ha riscontro."
-  },
-  {
-   "titolo": "Base di calcolo del requisito di importo del progettista",
-   "esito": "tenere",
-   "motivo": "Richiesti € 1.750.000,00 di opere OG1, più di tutti i lavori FASE 1 (€ 1.699.075,00) e della quota OG1 in tabella (€ 1.285.449,87): la base di calcolo va chiarita."
-  },
-  {
-   "titolo": "Articoli normativi per i requisiti di progettazione da verificare",
-   "esito": "scartare",
-   "motivo": "'11.12' è un evidente errore di lettura di 'II.12' (Allegato del D.Lgs. 36/2023): nessun dubbio sostanziale per l'offerta."
-  },
-  {
-   "titolo": "Ambito dell'offerta: FASE 2 non finanziata",
-   "esito": "tenere",
-   "motivo": "La FASE 2 non è finanziata, la progettazione copre entrambe le fasi e la tabella categorie sembra includerla: va chiarito il perimetro dell'offerta."
-  },
-  {
-   "titolo": "Criteri e pesi di valutazione dell'offerta",
-   "esito": "tenere",
-   "motivo": "Criteri e pesi non sono noti; vanno verificati nella lettera di invito."
-  },
-  {
-   "titolo": "Subappalto: percentuale non indicata",
-   "esito": "scartare",
-   "motivo": "Il rinvio all'art. 119 D.Lgs. 36/2023 è sufficiente; l'assenza di una percentuale non è di per sé una lacuna."
-  },
-  {
-   "titolo": "Garanzie di partecipazione e definitiva non indicate",
-   "esito": "tenere",
-   "motivo": "Garanzia provvisoria e definitiva, penali e pagamenti non compaiono nei contesti; attesi nella lettera di invito."
-  },
-  {
-   "titolo": "Attestazioni richieste non elencate",
-   "esito": "scartare",
-   "motivo": "Il contesto originale elenca le attestazioni: 'a) ISO 9001, b) ISO 14001'."
-  }
+  {"titolo": "Base giuridica della consultazione: due comunicazioni di portale", "esito": "scartare", "motivo": "Le due voci sono notizie del riquadro 'In evidenza' del sito della Provincia, accanto ad aste immobiliari ed elezioni. Nei contesti nulla le collega a questa gara."},
+  {"titolo": "Importo totale e base di ribasso", "esito": "tenere", "motivo": "Che il totale includa la progettazione è certo (1.699.075,00 + 37.976,54 = 1.737.051,54). Resta da chiarire la base di ribasso: gli oneri di sicurezza (€ 26.318,83) ne sono esclusi, ma non è esplicitato come si trattino manodopera e corrispettivo di progettazione."},
+  {"titolo": "Scadenze e sopralluogo non indicati", "esito": "tenere", "motivo": "Nei contesti mancano la data di scadenza della manifestazione di interesse e ogni indicazione su offerte, quesiti e sopralluogo. L'avviso è protocollato il 09/04/2026: va verificato sul portale se la fase è già chiusa e se l'invito è già stato inviato."},
+  {"titolo": "Durata e tempi di esecuzione", "esito": "tenere", "motivo": "Nessun termine per progettazione ed esecuzione nei contesti: incide su costi e organizzazione del cantiere."},
+  {"titolo": "Pesi e formula di valutazione non indicati", "esito": "tenere", "motivo": "L'avviso rinvia alla lettera di invito e alla documentazione di gara; senza pesi e formula non si può impostare l'offerta."},
+  {"titolo": "Fase 2 non finanziata", "esito": "tenere", "motivo": "L'avviso dice che la fase 2 richiede nuovi finanziamenti, mentre la progettazione esecutiva è riferita a entrambe le fasi. Non è chiaro se e come l'eventuale fase 2 sarà affidata."},
+  {"titolo": "CUP mancante", "esito": "scartare", "motivo": "Il CUP è presente nell'avviso: D55E23000250003. La citazione del CUP vuoto non è stata ritrovata."},
+  {"titolo": "Link della piattaforma con stringa anomala", "esito": "scartare", "motivo": "La citazione non è stata ritrovata negli originali; negli altri contesti l'indirizzo è https://provincia-rieti.acquistitelematici.it."},
+  {"titolo": "Possibile invito con una sola manifestazione", "esito": "scartare", "motivo": "È una clausola chiara e usuale degli avvisi esplorativi: non c'è nulla da chiarire."},
+  {"titolo": "CCNL alternativo e tutele equivalenti", "esito": "scartare", "motivo": "Applicazione ordinaria dell'art. 11 del D.Lgs. 36/2023: il CCNL di riferimento è indicato (Edilizia) e la condizione per un contratto diverso è chiara."},
+  {"titolo": "Lavorazioni a rischio di infiltrazione", "esito": "tenere", "motivo": "L'avviso richiede 'necessariamente' a chi partecipa l'iscrizione nell'elenco dei fornitori ed esecutori non soggetti a tentativi di infiltrazione mafiosa (lavorazioni ex art. 1, c. 53, L. 190/2012: calcestruzzo e bitume, noli a freddo e a caldo, ferro lavorato). Va messa in evidenza come requisito di partecipazione."},
+  {"titolo": "Garanzie, pagamenti e penali non indicati", "esito": "tenere", "motivo": "Nei contesti risultano solo le polizze legate a progettazione e attività di campo; garanzie provvisoria e definitiva, anticipazione, pagamenti e penali vanno cercati nella lettera di invito."}
  ],
  "segnalazioni": [
-  "Avviso prot. 0011210 del 09/04/2026 e oggi è il 27/12/2026: la manifestazione di interesse è probabilmente chiusa. La scheda deve dirlo in apertura e invitare a verificare sul sistema telematico.",
-  "La scheda deve riportare i requisiti speciali presenti nel contesto: 'esperienza pregressa di realizzazione di edifici simili negli ultimi 3 anni e di un importo medio pari al valore dell'opera', 'un fatturato medio negli ultimi 3 anni pari almeno al doppio dell'importo dell'opera', attestazioni ISO 9001 e ISO 14001, oltre alla qualificazione dei dipendenti interni.",
-  "L'importo di FASE 2 per categorie (€ 407.156,77 in totale) non è parte dell'importo lavori FASE 1 di € 1.699.075,00.",
-  "Nella tabella FASE 2 la percentuale OG1 letta '5, 53' è da intendere 51,53 (209.817,31 su 407.156,77).",
-  "L'indirizzo internet dell'ente nel testo ha un refuso: 'www.provincia..rieti.it' (doppio punto)."
+  "L'avviso di manifestazione di interesse è protocollato il 09/04/2026 e oggi è il 28/12/2026: la finestra per manifestare interesse è con ogni probabilità chiusa (la data di scadenza non compare nei contesti). La scheda non deve presentare la gara come ancora aperta senza una verifica sul portale.",
+  "Trattandosi di avviso esplorativo, l'offerta si presenta solo se invitati: va detto chiaramente nella scheda.",
+  "La tabella delle categorie di fase 1 ha un totale (€ 2.106.231,77) pari a fase 1 più fase 2: non riportare in scheda quegli importi come certi per la sola fase 1.",
+  "Nell'avviso l'indirizzo internet della Provincia è scritto 'www.provincia..rieti.it' (doppio punto): refuso da non copiare.",
+  "Nella scheda non riportare il '5,53%' di OG1 fase 2: dagli importi la quota è 51,53%."
  ]
 }
