@@ -235,10 +235,10 @@ def pagina(a, it, tipo):
 <tr><th>Procedura</th><td>{e(a.get("procedura") or ("Indagine di mercato" if tipo == "indagine" else "Bando"))}</td></tr>{f"<tr><th>Criterio</th><td>{e(crit)}</td></tr>" if crit else ""}
 <tr><th>Pubblicata</th><td>{gg_it(a.get("pubblicato"))}</td></tr><tr><th>Documenti</th><td>{n_doc}{f'<details style="margin-top:6px"><summary style="cursor:pointer;color:#007aff">Elenco</summary><ul style="padding-left:18px;font-size:13px">{elenco}</ul></details>' if elenco else ""}</td></tr></table></div>
 <p class="f">Fonte: Piattaforma di pubblicità legale ANAC (CC BY 4.0). Controlla sempre i documenti ufficiali prima di partecipare. · <a href="{g.SITE}privacy.html" style="color:#86868b">Privacy</a></p>"""
-    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">{g.ICONE}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(g._breve(res.get("titolo") or tit, 90))} · GaraPronta</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet"><style>{CSS}{PL.CSS}</style></head><body><div class="w">
-<header><a href="{g.SITE}">● GaraPronta</a></header>
+<header><a href="{g.SITE}">{g.LOGO}GaraPronta</a></header>
 {corpo}
 </div></body></html>"""
 
@@ -344,7 +344,7 @@ def email(u, sel, aperte, giorno):
     vic, vic_enti, vic_gg = TT.vicini(u) if prof else ([], [], 0)
     dove = f'nella tua provincia ({u["provincia"]})' if u.get("provincia") else "nella tua zona"
     P = [f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-radius:28px;background:#dbe9ff;background-image:linear-gradient(135deg,#cfe6ff 0%,#eef3ff 45%,#f3ecff 100%)"><tr><td style="padding:26px 24px 20px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="font-size:16px;font-weight:650;color:{g.INK}">● GaraPronta</td><td align="right" style="font-size:12px;color:{g.INK2}">{gg.day} {mesi[gg.month - 1]}</td></tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="font-size:16px;font-weight:650;color:{g.INK}">{g.LOGO_EMAIL}GaraPronta</td><td align="right" style="font-size:12px;color:{g.INK2}">{gg.day} {mesi[gg.month - 1]}</td></tr></table>
 <div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{g.INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{g.INK3}">{"nuova" if n == 1 else "nuove"} per te.</span></div>
 <div style="font-size:13px;color:{g.INK2};margin-bottom:18px">{e(prof or u["settore"])} · {e(u["regione"])}{(" (" + e(u["provincia"]) + ")") if prof and u.get("provincia") else ""}{(" · " + e(", ".join(u["specialita"]))) if u.get("specialita") else ""}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{g.tile(len(i), "invito a cui candidarti" if len(i) == 1 else "inviti a cui candidarti", g.BLU)}{g.tile(len(b), "gara nuova" if len(b) == 1 else "gare nuove")}{g.tile(len(vic), f"incarichi adatti a te dati in {vic_gg} giorni") if prof else g.tile(len(sel["diretti"]), "incarichi dati senza gara" if tec else "contratti dati senza gara")}</tr></table></td></tr></table>"""]

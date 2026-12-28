@@ -13,6 +13,8 @@ import unicodedata
 from datetime import date, datetime
 
 SITE = "https://garapronta.github.io/garapronta/"
+LOGO = '<svg viewBox="8 8 48 48" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:7px"><path d="M46.14 17.86A20 20 0 1 0 52 32" fill="none" stroke="currentColor" stroke-width="8"/><circle cx="32" cy="32" r="8" fill="#007aff"/></svg>'
+ICONE = '<link rel="icon" href="https://garapronta.github.io/garapronta/logo/favicon.svg" type="image/svg+xml"><link rel="icon" href="https://garapronta.github.io/garapronta/logo/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="https://garapronta.github.io/garapronta/logo/apple-touch-icon.png">'
 _D = {}
 QUI = os.path.dirname(os.path.abspath(__file__))
 RADICE = os.path.join(QUI, "..")
@@ -217,9 +219,9 @@ document.querySelectorAll('tr[data-p]').forEach(function(r){var ok=(!p||r.datase
 
 
 def _pagina(tit, corpo, fonte):
-    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">{ICONE}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(tit)} · GaraPronta</title><link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet"><style>{CSS}</style></head>
-<body><div class="w"><header><a href="{SITE}">● GaraPronta</a> · <a href="{SITE}g/inviti/" style="font-weight:500">Gare a inviti</a> · <a href="{SITE}g/programmi/" style="font-weight:500">Lavori in programma</a> · <a href="{SITE}g/arrivo/" style="font-weight:500">Lavori in arrivo</a></header>
+<body><div class="w"><header><a href="{SITE}">{LOGO}GaraPronta</a> · <a href="{SITE}g/inviti/" style="font-weight:500">Gare a inviti</a> · <a href="{SITE}g/programmi/" style="font-weight:500">Lavori in programma</a> · <a href="{SITE}g/arrivo/" style="font-weight:500">Lavori in arrivo</a></header>
 {corpo}<p class="f">{fonte} · <a href="{SITE}privacy.html" style="color:#86868b;font-weight:400">Privacy</a></p></div></body></html>"""
 
 

@@ -374,6 +374,10 @@ RESOCONTI = {}
 # ---------------------------------------------------------------- 4. email
 # Stile del sito: sfondo #f5f5f7, accento blu iPhone #007aff, schede bianche arrotondate.
 BLU, INK, INK2, INK3 = "#007aff", "#1d1d1f", "#6e6e73", "#86868b"
+# logo (28/12/2026): G ad anello con il punto blu. Nelle pagine è un disegno dentro la pagina, nelle email un'immagine (le email non mostrano i disegni SVG)
+LOGO = '<svg viewBox="8 8 48 48" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:7px"><path d="M46.14 17.86A20 20 0 1 0 52 32" fill="none" stroke="currentColor" stroke-width="8"/><circle cx="32" cy="32" r="8" fill="#007aff"/></svg>'
+ICONE = '<link rel="icon" href="https://garapronta.github.io/garapronta/logo/favicon.svg" type="image/svg+xml"><link rel="icon" href="https://garapronta.github.io/garapronta/logo/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="https://garapronta.github.io/garapronta/logo/apple-touch-icon.png">'
+LOGO_EMAIL = '<img src="https://garapronta.github.io/garapronta/logo/simbolo-88.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:8px;border:0">'
 FONT = "-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Helvetica,Arial,sans-serif"
 
 
@@ -817,7 +821,7 @@ def pagina_mappa(reg, cats):
 <td style="text-align:right">{euro(x['val']) if x.get('val') else '—'}</td>
 <td>{e(frase_rotazione(x))}{('<small>più attivo a ' + MESI_IT[int(x['mese']) - 1] + '</small>') if x.get('mese') else ''}</td>
 <td>{('<a href="' + e(x['elenchi'][0]['link'] or SITE) + '">Elenco imprese</a><br>') if x['elenchi'] else ''}{('<a href="' + e(x['piatt']) + '">Piattaforma gare</a>') if x['piatt'] else ''}</td></tr>""" for x in enti)
-    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">{ICONE}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Enti che affidano lavori {e(cs)} in {e(reg)} · GaraPronta</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>body{{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1d1d1f;background:#f5f5f7;line-height:1.5}}
@@ -826,7 +830,7 @@ def pagina_mappa(reg, cats):
 p{{color:#6e6e73;margin:0 0 6px}} table{{width:100%;border-collapse:collapse;min-width:720px}} th{{text-align:left;font-size:12px;color:#86868b;font-weight:500;padding:8px 10px 8px 0}}
 td{{font-size:14px;padding:11px 10px 11px 0;border-top:1px solid #f0f0f3;vertical-align:top}} small{{display:block;color:#86868b;font-size:12px}} a{{color:#007aff;font-weight:600;text-decoration:none}}
 .f{{font-size:12px;color:#86868b;text-align:center}}</style></head><body><div class="w">
-<header><a href="{SITE}">● GaraPronta</a></header>
+<header><a href="{SITE}">{LOGO}GaraPronta</a></header>
 <div class="card"><h1>Chi affida lavori {e(cs)} senza bando in {e(reg)}</h1>
 <p>Gli enti che negli ultimi 3 anni hanno affidato più lavori di queste categorie con affidamento diretto o con procedura negoziata su invito. Sotto i 150.000 € l'ente sceglie l'impresa e deve ruotare gli inviti: iscriversi ai loro elenchi e alle loro piattaforme è il modo per essere chiamati.</p></div>
 <div class="card"><table><tr><th>Ente</th><th style="text-align:right">Lavori senza bando</th><th style="text-align:right">Valore</th><th>Rotazione</th><th>Dove iscriversi</th></tr>{righe}</table></div>
@@ -2700,7 +2704,7 @@ In rosso le voci pagate meno di oggi, in verde quelle pagate di più.{f' <a href
                       + (f'<p class="f" style="text-align:left;margin-top:12px">Controllo automatico sui documenti di gara: segnaliamo solo differenze nette, mai "errori"'
                          + ('; ogni frase citata è stata ritrovata parola per parola nel documento indicato' if coe.get("fase2") else '')
                          + '. Verifica sempre sugli originali.</p></div>'))
-    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">{ICONE}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(titolo[:90])} · GaraPronta</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>
@@ -2722,7 +2726,7 @@ ul.okl li::before{{content:"✓";position:absolute;left:0;top:0;width:18px;heigh
 .cit{{font-size:13px;color:#3a3a3c;margin-top:8px;padding-left:10px;border-left:3px solid #fdba8c}} .cit span{{display:block;font-size:11px;color:#86868b;text-transform:uppercase;letter-spacing:.03em}}
 .cp{{margin-top:10px;border:0;border-radius:99px;background:#1d1d1f;color:#fff;font:600 13px Inter,sans-serif;padding:9px 16px;cursor:pointer}}
 table.u th{{width:auto;font-size:11px;padding:6px 8px 6px 0}} table.u td{{font-size:12px;padding:7px 8px 7px 0;vertical-align:top}}{_PR.CSS}</style></head><body><div class="w">
-<header><a href="{SITE}">● GaraPronta</a></header>
+<header><a href="{SITE}">{LOGO}GaraPronta</a></header>
 <div class="card">
 <div class="ente">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <h1>{e(titolo)}</h1>{badge_arrivo(it, False)}
@@ -3029,7 +3033,7 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
     head = f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-radius:28px;background:#dbe9ff;background-image:linear-gradient(135deg,#cfe6ff 0%,#eef3ff 45%,#f3ecff 100%)">
 <tr><td style="padding:26px 24px 20px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-<td style="font-size:16px;font-weight:650;color:{INK}"><span style="display:inline-block;width:20px;height:20px;border-radius:6px;background:{INK};vertical-align:-4px;margin-right:8px;text-align:center"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:{BLU};margin-top:6.5px"></span></span>GaraPronta</td>
+<td style="font-size:16px;font-weight:650;color:{INK}">{LOGO_EMAIL}GaraPronta</td>
 <td align="right" style="font-size:12px;color:{INK2}">{data_txt}</td></tr></table>
 <div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{INK3}">per te oggi.</span></div>
 <div style="font-size:13px;color:{INK2};margin-bottom:18px">{html.escape(profilo)}</div>

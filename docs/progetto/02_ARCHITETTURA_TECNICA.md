@@ -103,3 +103,7 @@
 - Regole fissate: 30% e 50% di riduzione della garanzia non si sommano (nota del modello); IBAN e conti mai scritti da noi; la fascia dei dipendenti segue il numero in archivio; le alternative non scelte si barrano.
 - prova-iscrizione/ è la pagina di iscrizione con la sola partita IVA: legge g/imp, mostra SOA e lavori vinti, chiede i 13 dati che non sono pubblici (più i 4 dell'attestazione finché "att" non è nei profili). I dati restano nel browser.
 - Da fare: portare queste regole nella pagina (oggi girano sul computer), collegare iscrizione e busta all'archivio del server.
+
+## Logo (28/12/2026)
+- Simbolo: G ad anello (raggio 20, spessore 8, apertura di 45°) con il punto blu #007aff al centro (raggio 8); nome in Inter 650. File in logo/ (SVG, PNG, icone del sito).
+- Pagine: costanti LOGO e ICONE in pipeline/garapronta.py (ripetute in arrivo.py e inviti.py); email: LOGO_EMAIL, immagine logo/simbolo-88.png perché le email non mostrano gli SVG.

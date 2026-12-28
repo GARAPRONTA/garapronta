@@ -14,6 +14,8 @@ import re
 from datetime import date
 
 SITE = "https://garapronta.github.io/garapronta/"
+LOGO = '<svg viewBox="8 8 48 48" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:7px"><path d="M46.14 17.86A20 20 0 1 0 52 32" fill="none" stroke="currentColor" stroke-width="8"/><circle cx="32" cy="32" r="8" fill="#007aff"/></svg>'
+ICONE = '<link rel="icon" href="https://garapronta.github.io/garapronta/logo/favicon.svg" type="image/svg+xml"><link rel="icon" href="https://garapronta.github.io/garapronta/logo/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="https://garapronta.github.io/garapronta/logo/apple-touch-icon.png">'
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 _DATI = {}
 
@@ -141,11 +143,11 @@ r.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nv').textCont
 
 
 def _pagina(titolo_p, corpo):
-    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">{ICONE}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(titolo_p)} · GaraPronta</title>
 <meta name="description" content="Lavori pubblici già finanziati che non sono ancora andati in gara: dove, quanto valgono e quanto è probabile che la gara esca nei prossimi 12 mesi.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet"><style>{CSS}</style></head><body><div class="w">
-<header><a href="{SITE}">● GaraPronta</a> · <a href="{SITE}g/arrivo/" style="font-weight:500">Lavori in arrivo</a></header>
+<header><a href="{SITE}">{LOGO}GaraPronta</a> · <a href="{SITE}g/arrivo/" style="font-weight:500">Lavori in arrivo</a></header>
 {corpo}
 <p class="f">Fonti: OpenCUP – Dipartimento per la programmazione e il coordinamento della politica economica (CC-BY), dati al {html.escape(storico().get('opencup_al') or '')};
 Banca dati nazionale dei contratti pubblici – ANAC (CC BY-SA 4.0), gare fino al {html.escape(storico().get('cig_fino_al') or '')}. Categoria SOA dedotta dalla classificazione del CUP: è un'indicazione, la categoria vera la decide il progetto.
