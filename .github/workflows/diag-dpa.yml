@@ -1,7 +1,7 @@
 name: Diagnosi Acquisti Telematici
 on:
   push:
-    paths: ['tools/diag_dpa.py']
+    paths: ['tools/diag_dpa_vps.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,11 +14,17 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q -r requirements.txt 2>/dev/null || pip install -q pdfminer.six python-docx openpyxl 2>/dev/null || true
-      - run: mkdir -p docs/diag && python3 tools/diag_dpa.py
+      - env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass >/dev/null
+          mkdir -p docs/diag
+          sshpass -e scp -o StrictHostKeyChecking=no tools/diag_dpa_vps.py root@$H:/opt/garapronta/
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 200 ./venv/bin/python diag_dpa_vps.py; true"
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/diag_dpa.txt docs/diag/dpa_vps.txt
       - name: Salva
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          cp docs/diag/dpa.txt /tmp/f.txt
-          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag && cp /tmp/f.txt docs/diag/dpa.txt
+          cp docs/diag/dpa_vps.txt /tmp/f.txt
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag && cp /tmp/f.txt docs/diag/dpa_vps.txt
             git add docs/diag; git diff --cached --quiet && exit 0
             git commit -q -m "Diagnosi Acquisti Telematici [skip ci]" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
