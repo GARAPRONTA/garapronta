@@ -12,6 +12,16 @@ def q(t, sql):
         out.append(f"== {t}\n" + "\n".join(" | ".join(str(c) for c in row) for row in r))
     except Exception as ex:
         out.append(f"== {t} ERRORE {ex}")
+# attestazione SOA: quali colonne pubblica ANAC e cosa c'è per questa impresa (serve all'iscrizione con la sola partita IVA)
+for _f in glob.glob(f"{D}/**/attestato_CKAN.csv", recursive=True)[:1]:
+    O2 = "delim=';', header=true, all_varchar=true, ignore_errors=true"
+    q("SOA: colonne attestato", f"SELECT column_name FROM (DESCRIBE SELECT * FROM read_csv('{_f}', {O2}))")
+    con.execute(f"CREATE TABLE _att AS SELECT * FROM read_csv('{_f}', {O2}) WHERE ATA_impresa_codiceFiscale = '{CF}'")
+    for _r in con.execute("SELECT * FROM _att").fetchall():
+        out.append("== SOA: riga dell'impresa\n" + "\n".join(f"{c[0]} = {v}" for c, v in zip(con.description, _r)))
+    q("SOA: quante attestazioni pubbliche valide hanno ogni colonna piena", f"""SELECT count(*), count(ATA_impresa_denominazione), count(ATA_provincia_nome) FROM read_csv('{_f}', {O2}) WHERE ATA_attestato_stato = 'PUBBLICO'""")
+for _f in glob.glob(f"{D}/**/categorie_rilasciate_CKAN.csv", recursive=True)[:1]:
+    q("SOA: colonne categorie", f"SELECT column_name FROM (DESCRIBE SELECT * FROM read_csv('{_f}', delim=';', header=true, all_varchar=true, ignore_errors=true))")
 agg, aggi, part = f"{D}/csv/aggiudicazioni_csv.csv", f"{D}/csv/aggiudicatari_csv.csv", f"{D}/csv/partecipanti_csv.csv"
 cig = ", ".join(f"'{x}'" for x in sorted(glob.glob(f"{D}/csv/cig_csv_*.csv")))
 q("colonne aggiudicazioni", f"SELECT column_name FROM (DESCRIBE SELECT * FROM read_csv('{agg}', {OPZ}))")
