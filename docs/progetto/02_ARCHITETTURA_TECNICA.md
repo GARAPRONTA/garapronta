@@ -83,3 +83,10 @@
 - pipeline/arrivo.py: scrivi_pagine() (MODE=arrivo → g/arrivo/index.html, g/arrivo/<regione>.html con i 600 più grandi, g/arrivo/p/<SIGLA>.html fino a 800), blocco_email(u) (lunedì, o ARRIVO=1), segnalato(cups) per l'avviso sulle gare.
 - garapronta.py: estrai() salva anche "cup" dagli avvisi PVL; badge_arrivo() in email e scheda.
 - .github/workflows/arrivo.yml: il 18 di ogni mese e a ogni modifica degli script.
+
+## Archivio privato delle ditte (28/12/2026)
+- server/archivio.py + server/installa.sh, installati sul VPS da .github/workflows/archivio.yml (parte a ogni modifica dei due file). Esito in server/esito.json: solo conteggi e ok/non ok.
+- Dati in /var/lib/gparchivio (un file cifrato per ditta, nome casuale), chiave in /etc/gparchivio/chiave, utente di sistema gparchivio. Copia ogni notte alle 02:20 (timer systemd gparchivio-copia), se ne tengono 14, sullo STESSO server.
+- Mai nel repository, nei log delle Actions o negli artifact (sono pubblici): dati delle ditte, chiave, copie.
+- Non si conservano condanne, tasse, contributi, conflitti di interesse, prezzi: il programma rifiuta quei campi.
+- Prima dei clienti veri: copia anche fuori dal server, chiave salvata dal titolare in un posto sicuro, accesso al server con chiave al posto della password, informativa privacy e contratto col fornitore del server.
