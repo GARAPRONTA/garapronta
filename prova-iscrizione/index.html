@@ -78,4 +78,6 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b
   if(a==="nuovo"){if(!confirm("Cancello i dati scritti su questo telefono e ricomincio?"))return;S={passo:0,piva:"",pub:null,d:{}}}
   salva();disegna()});
 disegna();
+// i dati pubblici salvati nel telefono possono essere vecchi: alla riapertura si rileggono dall'archivio
+if(S.passo>0&&pivaOk(S.piva))fetch("../g/imp/"+S.piva.slice(0,3)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{const n=j&&(j.imprese||{})[S.piva];if(n&&JSON.stringify(n)!==JSON.stringify(S.pub)){S.pub=n;salva();disegna()}}).catch(()=>{});
 </script></body></html>
