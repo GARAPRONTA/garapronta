@@ -303,6 +303,20 @@ try:
     for cf_imp, nome, prov, cat, classe in con.execute("SELECT cf_imp, nome, prov, cat, classe FROM imp ORDER BY cf_imp, cat").fetchall():
         x = imprese.setdefault(cf_imp, {"nome": nome, "prov": prov, "reg": prov_reg.get((prov or "").upper().strip()), "soa": []})
         x["soa"].append([cat, classe])
+    # estremi dell'attestazione in corso (numero, organismo, rilascio, scadenze): servono all'iscrizione con la sola partita IVA,
+    # così l'impresa non deve ricopiarli a mano. Sono dati pubblici ANAC.
+    try:
+        for cf_imp, num, cod, org, ril, s3, s5 in con.execute(f"""
+          SELECT ATA_impresa_codiceFiscale, ATA_attestato_numero, ATA_attestato_codiceSoa, ATA_soa_denominazione,
+                 ATA_attestato_dataRilascioAttestazioneInCorso, ATA_attestato_dataScadenzaValiditaTriennale, ATA_attestato_dataScadenzaValiditaQuinquennale
+          FROM read_csv('{att}', {OPZ2})
+          WHERE ATA_attestato_stato = 'PUBBLICO' AND try_strptime(ATA_attestato_dataScadenzaValiditaQuinquennale, '%Y-%m-%d') >= current_date
+          QUALIFY row_number() OVER (PARTITION BY ATA_impresa_codiceFiscale ORDER BY ATA_attestato_dataRilascioAttestazioneInCorso DESC NULLS LAST) = 1""").fetchall():
+            if cf_imp in imprese:
+                imprese[cf_imp]["att"] = {"n": "/".join(x for x in (num, cod) if x), "org": org, "ril": ril, "s3": s3, "s5": s5}
+        print("  attestazioni con estremi:", sum(1 for x in imprese.values() if "att" in x), flush=True)
+    except Exception as ex:
+        print("  estremi delle attestazioni non letti:", repr(ex)[:200], flush=True)
     # imprese senza SOA (lavori sotto i 150.000 €): stessi dati, la zona è quella dove hanno lavorato di più
     for cf_imp, nome, prov, cats in con.execute("""
       WITH w AS (SELECT v.cf_imp, any_value(v.denominazione) nome, upper(trim(l.provincia)) p, c.cat, count(*) n

@@ -90,3 +90,9 @@
 - Mai nel repository, nei log delle Actions o negli artifact (sono pubblici): dati delle ditte, chiave, copie.
 - Non si conservano condanne, tasse, contributi, conflitti di interesse, prezzi: il programma rifiuta quei campi.
 - Prima dei clienti veri: copia anche fuori dal server, chiave salvata dal titolare in un posto sicuro, accesso al server con chiave al posto della password, informativa privacy e contratto col fornitore del server.
+
+## Busta: cosa si compila da solo (prova del 28/12/2026 su tre gare)
+- tools/busta_auto.py riconosce i campi dei moduli Word dall'etichetta. Su 11 moduli di Fondi, ATER Frosinone e Castilenti: 75 campi scritti, circa 230 lasciati, 31 in sezioni di casi particolari.
+- Senza la regola prudente (un dato una volta sola, mai nelle sezioni di avvalimento, RTI, titolari effettivi) scriveva dati sbagliati: la ditta al posto dell'ausiliaria, chi firma ripetuto in sei riquadri.
+- Conclusione: un modulo mai visto non si può promettere compilato in automatico. Strada: regole scritte una volta per i modelli ricorrenti (la domanda del modello nazionale è in 9 gare su 35 con moduli Word) e controllo di una persona per gli altri.
+- Iscrizione con la partita IVA: server/archivio.py da_pubblico() riempie nome, SOA (categorie, classifiche e, dal prossimo giro di banca_vps.py, numero, organismo, rilascio e scadenza) e lavori vinti; restano da scrivere 13 campi (7 dell'impresa, 6 di chi firma).

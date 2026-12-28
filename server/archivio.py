@@ -273,6 +273,27 @@ def per_busta(d):
                       "qualifica": next(r for r in p["ruoli"] if r != "direttore tecnico")}}
 
 
+CHIEDERE = {"azienda": ["forma", "sede", "pec", "email", "telefono", "cciaa", "rea"], "persone": ["nome", "ruoli", "nato_a", "nato_il", "cf", "residenza"]}
+
+
+def da_pubblico(piva, x):
+    """Iscrizione con la sola partita IVA: quello che è già pubblico negli archivi ANAC (voce di g/imp/NNN.json) diventa una scheda
+    già riempita. Ritorna (scheda parziale, campi che l'impresa deve ancora scrivere). Niente è inventato: quello che manca resta vuoto."""
+    cl = lambda c: re.sub(r"[\s-]?BIS", "-BIS", (c or "").upper().strip())
+    d = {"azienda": {"nome": (x.get("nome") or "").strip(), "piva": piva, "cf": piva}, "persone": [], "lavori": []}
+    a, cat = x.get("att") or {}, {re.sub(r"\s", "", c): cl(k) for c, k in x.get("soa") or [] if cl(k) in CLASSI}
+    if cat:
+        # la scadenza che conta è la più vicina tra verifica triennale e validità di cinque anni
+        scad = min([s for s in (a.get("s3"), a.get("s5")) if s and s >= str(dt.date.today())] or [a.get("s5") or ""])
+        d["soa"] = {"numero": a.get("n") or "", "organismo": a.get("org") or "", "rilasciata": a.get("ril") or "", "scade": scad, "categorie": cat}
+    for l in ((x.get("vinte") or {}).get("ultime") or []):
+        if l.get("i") and l.get("d") and l.get("t") != "aq":
+            d["lavori"].append({"oggetto": (l.get("o") or "")[:300], "committente": (l.get("e") or "")[:300], "importo": l["i"], "al": l["d"], "in_raggruppamento": l.get("t") == "rti"})
+    manca = [f"azienda.{k}" for k in CHIEDERE["azienda"]] + [f"chi firma: {k}" for k in CHIEDERE["persone"]]
+    manca += [f"soa.{k}" for k in ("numero", "organismo", "rilasciata", "scade") if "soa" in d and not d["soa"][k]]
+    return d, manca
+
+
 ESEMPIO = {"prova": True,
     "azienda": {"nome": "Costruzioni Esempio S.r.l.", "forma": "Società a responsabilità limitata", "piva": "00000000000", "cf": "00000000000", "sede": "Via dell’Esempio n. 1, 67051 Avezzano (AQ)",
                 "pec": "costruzioni.esempio@pec.example", "email": "info@costruzioniesempio.example", "telefono": "0863 000000", "cciaa": "Gran Sasso d’Italia", "rea": "AQ-000000",
