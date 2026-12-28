@@ -5,8 +5,14 @@ import base64, json, re, sys, time
 sys.path.insert(0, "pipeline")
 import documenti as D
 
-GARE = ["https://portidiroma.acquistitelematici.it/tender/1122", "https://provincia-enna.acquistitelematici.it/tender/524", "https://parma-airport.acquistitelematici.it/tender/92"]
+GARE = ["https://portidiroma.acquistitelematici.it/tender/1122"]
 out = [f"Si presenta come: {D.UA}", ""]
+try:
+    import urllib.request
+    rb = urllib.request.urlopen(urllib.request.Request("https://portidiroma.acquistitelematici.it/robots.txt", headers={"User-Agent": D.UA}), timeout=30).read().decode("utf-8", "ignore")
+    out += ["robots.txt:", rb[:1200], ""]
+except Exception as e:
+    out += [f"robots.txt: {e!r}", ""]
 for u in GARE:
     radice, ide = re.match(r"(https?://[^/]+)/tender/(\d+)", u).groups()
     for nome, url in (("pagina della gara", u), ("pubblicazioni", f"{radice}/tender/publications/{ide}"), ("documentazione di gara", f"{radice}/tender-docs/{ide}")):
@@ -19,6 +25,9 @@ for u in GARE:
             ndocs = len(json.loads(base64.b64decode(mm.group(1)))) if mm else 0
             out.append(f"{nome}: {url}\n   stato {st} · {len(t)} caratteri · arrivo {fin[:90]}\n   titolo: {(titolo.group(1).strip()[:90] if titolo else '-')}\n   verifica anti-robot: {'SÌ' if verifica else 'no'} · elenco pubblicazioni: {ndocs} documenti · moduli nella pagina: {len(set(re.findall(r'/tender/moduli/[^\"]+', t)))}"
                        f" · altri file: {len(set(re.findall(r'/tender/documenti/[^\"]+|/file/download/[^\"]+|/tender-docs/[^\"]+download[^\"]*', t)))}")
+            if len(t) < 3000:
+                out.append("   risposta intera: " + re.sub(r"\s+", " ", t)[:1500])
+                out.append("   intestazioni: " + "; ".join(f"{k}={str(v)[:70]}" for k, v in (hd.items() if hasattr(hd, "items") else []) if k.lower() in ("server", "content-type", "set-cookie", "x-robots-tag", "via", "cf-ray", "x-cache", "location"))[:500])
             if verifica or st != 200:
                 out.append("   inizio della risposta: " + re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t))[:300])
             if nome == "documentazione di gara" and not verifica:
