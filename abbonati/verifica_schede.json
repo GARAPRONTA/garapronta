@@ -1,15 +1,16 @@
 {
- "gare": 39,
- "complete": 22,
+ "gare": 53,
+ "complete": 37,
  "dettaglio": {
   "BA32C117F7": {
    "ente": "Roma Capitale",
-   "manca": [
-    "partecipa",
-    "ribassi",
-    "concorrenti"
-   ],
+   "manca": [],
    "computo": true
+  },
+  "BC9F6F206E": {
+   "ente": "Roma Capitale",
+   "manca": [],
+   "computo": false
   },
   "BC9F6F3141": {
    "ente": "Roma Capitale",
@@ -31,15 +32,21 @@
    "manca": [],
    "computo": false
   },
-  "BDDD562671": {
-   "ente": "Amministrazione Provinciale di Viterbo",
-   "manca": [],
+  "BDDC99489B": {
+   "ente": "Ministero Infrastrutture e Trasporti-alle Oopp Lazio Abruzzo Sardegna Sede di Roma",
+   "manca": [
+    "DOCUMENTI INCOMPLETI",
+    "lavorazioni",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
+   ],
    "computo": true
   },
-  "BDEB9D9F6E": {
-   "ente": "Provincia di Teramo",
+  "BDED97A94B": {
+   "ente": "Provincia di Rieti",
    "manca": [],
-   "computo": true
+   "computo": false
   },
   "BDE9F6AF20": {
    "ente": "Azienda Sanitaria Locale N. 2 Lanciano - Vasto - Chieti",
@@ -59,7 +66,10 @@
   "BE0A810639": {
    "ente": "Comune di Pescara",
    "manca": [
-    "concorrenti"
+    "concorrenti",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
    ],
    "computo": true
   },
@@ -78,6 +88,14 @@
    "manca": [],
    "computo": true
   },
+  "BE14794927": {
+   "ente": "Consorzio di Bonifica Nord Bacino del Tronto-tordino e Vomano",
+   "manca": [
+    "cosa_si_fa",
+    "in_breve"
+   ],
+   "computo": true
+  },
   "BE22974F05": {
    "ente": "Comune di Pescara",
    "manca": [],
@@ -90,10 +108,7 @@
   },
   "BE2A3050E6": {
    "ente": "Comune di Tarquinia",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": true
   },
   "BE3AA993DA": {
@@ -113,10 +128,7 @@
   },
   "BE411BBF75": {
    "ente": "Cuc-ix Comunita' Montana del Lazio",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": false
   },
   "BE3B78D44D": {
@@ -163,59 +175,48 @@
   "BE48C59F4E": {
    "ente": "Risorse per Roma S.p.a.",
    "manca": [
-    "DOCUMENTI INCOMPLETI",
-    "cosa_si_fa",
     "concorrenti",
-    "in_breve"
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
    ],
    "computo": true
   },
   "BE4E6C6E77": {
    "ente": "Rai Radiotelevisione Italiana S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": true
   },
   "BE4E6C5DA4": {
    "ente": "Rai Radiotelevisione Italiana S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": true
   },
   "BE4E6C3BFE": {
    "ente": "Rai Radiotelevisione Italiana S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": true
   },
   "BE4E6C4CD1": {
    "ente": "Rai Radiotelevisione Italiana S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": true
   },
   "BE4E6C7F4A": {
    "ente": "Rai Radiotelevisione Italiana S.p.a.",
-   "manca": [
-    "cosa_si_fa",
-    "in_breve"
-   ],
+   "manca": [],
    "computo": true
   },
   "BE4A853596": {
    "ente": "Anas - Societa' per Azioni",
    "manca": [
-    "concorrenti"
+    "lavorazioni",
+    "concorrenti",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
    ],
-   "computo": false
+   "computo": true
   },
   "BE51C27B2F": {
    "ente": "Comune di Pescara",
@@ -226,13 +227,30 @@
   },
   "BE4FD6AD7A": {
    "ente": "Anas - Societa' per Azioni",
-   "manca": [],
+   "manca": [
+    "lavorazioni",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
+   ],
    "computo": true
   },
   "BE4FD6DFF3": {
    "ente": "Anas - Societa' per Azioni",
-   "manca": [],
+   "manca": [
+    "lavorazioni",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
+   ],
    "computo": true
+  },
+  "BE5605E61D": {
+   "ente": "Agenzia del Demanio",
+   "manca": [
+    "concorrenti"
+   ],
+   "computo": false
   },
   "BE59600877": {
    "ente": "Agenzia Nazionale per L'attrazione Degli Investimenti e lo Sviluppo D'impresa S.p.a.",
@@ -246,12 +264,75 @@
   },
   "BE65386EC7": {
    "ente": "Comune di Casoli",
+   "manca": [],
+   "computo": true
+  },
+  "BE63FE6CD8": {
+   "ente": "Anas - Societa' per Azioni",
+   "manca": [],
+   "computo": true
+  },
+  "BE5F64AE48": {
+   "ente": "Azienda Territoriale per L'edilizia Resid.-prov.pescara",
+   "manca": [],
+   "computo": true
+  },
+  "BE5D701D0C": {
+   "ente": "Anas - Societa' per Azioni",
    "manca": [
-    "DOCUMENTI INCOMPLETI",
-    "cosa_si_fa",
-    "in_breve"
+    "lavorazioni",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
+   ],
+   "computo": true
+  },
+  "BE5D702DDF": {
+   "ente": "Anas - Societa' per Azioni",
+   "manca": [
+    "lavorazioni",
+    "conti",
+    "voci_peso",
+    "lavoro_sicurezza"
+   ],
+   "computo": true
+  },
+  "BE56E1CD40": {
+   "ente": "Rete Ferroviaria Italiana - Societa' per Azioni",
+   "manca": [],
+   "computo": false
+  },
+  "BE56E1DE13": {
+   "ente": "Rete Ferroviaria Italiana - Societa' per Azioni",
+   "manca": [],
+   "computo": false
+  },
+  "BE5E13046C": {
+   "ente": "Infrastrutture e Telecomunicazioni per L'italia Spa",
+   "manca": [
+    "concorrenti"
    ],
    "computo": false
+  },
+  "BE70D28F2C": {
+   "ente": "Comune di Fondi",
+   "manca": [],
+   "computo": true
+  },
+  "BE6C69737A": {
+   "ente": "Roma Capitale",
+   "manca": [],
+   "computo": true
+  },
+  "BE6C67AB89": {
+   "ente": "Comune di Castilenti",
+   "manca": [],
+   "computo": true
+  },
+  "BE76424751": {
+   "ente": "Roma Capitale",
+   "manca": [],
+   "computo": true
   }
  }
 }

@@ -24,7 +24,7 @@ DAL_COMPUTO = {"lavorazioni", "conti", "computo", "voci_peso", "lavoro_sicurezza
 gare = json.load(open("abbonati/gare.json"))["gare"]
 out, tot, piene = {}, 0, 0
 for cig, g in sorted(gare.items(), key=lambda x: x[1]["giorno"]):
-    if g["documenti"] != "ok":
+    if g["documenti"] != "ok" or g.get("settore"):      # impianti e servizi tecnici hanno una scheda diversa (pag_settori): non si misurano con queste sezioni
         continue
     tot += 1
     f = f"g/{cig}.html"
@@ -39,6 +39,8 @@ for cig, g in sorted(gare.items(), key=lambda x: x[1]["giorno"]):
         # computo assente o illeggibile: va bene solo se la scheda lo spiega (card "Analisi del computo metrico" con il motivo)
         spiegato = "Analisi del computo metrico" in titoli
         manca = [k for k in manca if k not in DAL_COMPUTO] + ([] if spiegato else ["COMPUTO (senza spiegazione)"])
+    if "concorrenti" in manca and "Chi vince" in html:      # la sezione c'è, dentro "Da sapere prima di offrire"
+        manca.remove("concorrenti")
     out[cig] = {"ente": g["ente"], "manca": manca, "computo": g["computo"]}
     piene += not manca
     print(f"{cig}  {g['ente'][:34]:34}  {'COMPLETA' if not manca else 'manca: ' + ', '.join(manca)}")
