@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="icon" href="../logo/favicon.svg" type="image/svg+xml"><link rel="icon" href="../logo/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../logo/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Prepara la domanda · modello nazionale · prova</title>
+<style>
+*,*::before{box-sizing:border-box}body{margin:0;background:#f5f5f7;color:#1d1d1f;font:16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.w{max-width:600px;margin:0 auto;padding:14px 16px calc(120px + env(safe-area-inset-bottom))}
+.es{background:#fff3f2;color:#b3261e;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;text-align:center}
+.top{display:flex;align-items:center;justify-content:space-between;margin:14px 0 10px;font-weight:650}.top span{font-size:13px;color:#6e6e73;font-weight:500}
+.bar{height:5px;border-radius:9px;background:#e5e5ea;margin-bottom:16px;overflow:hidden}.bar i{display:block;height:100%;background:#007aff;border-radius:9px;transition:width .25s}
+.c{background:#fff;border:1px solid #e5e5ea;border-radius:24px;padding:22px 20px;margin-bottom:14px}
+h1{font-size:26px;line-height:1.18;letter-spacing:-.025em;margin:0 0 8px}h1:focus{outline:0}h2{font-size:18px;letter-spacing:-.01em;margin:0 0 8px}p{margin:0 0 10px}.m{color:#6e6e73;font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin-top:14px}label small{font-weight:400;color:#6e6e73}
+input,select{display:block;width:100%;font:inherit;color:inherit;background:#fff;border:1.5px solid #d2d2d7;border-radius:12px;padding:12px;margin-top:5px;min-height:48px;-webkit-appearance:none;appearance:none}
+input:focus,select:focus,button:focus-visible{outline:3px solid #9cccff;outline-offset:1px}input.no{border-color:#d93025}
+.nota{border-radius:14px;padding:12px 14px;font-size:14.5px;margin-top:14px}.nota.g{background:#fff4e0;color:#6b4200}.nota.v{background:#e8f7ee;color:#14602f}.nota.x{background:#fdecea;color:#a02412}
+.r{display:flex;justify-content:space-between;gap:14px;border-top:1px solid #ececf0;padding:11px 0;font-size:15px}.r:first-of-type{border:0}.r span:first-child{color:#6e6e73;flex:none}.r span:last-child{text-align:right;font-weight:500}
+.cat{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cat span{background:#eef4ff;color:#0b4fb3;border-radius:99px;padding:5px 11px;font-size:14px;font-weight:600}
+.lav{border-top:1px solid #ececf0;padding:11px 0;font-size:14.5px}.lav:first-of-type{border:0}.lav b{display:block;font-weight:600}.lav span{color:#6e6e73}
+.giu{position:fixed;left:0;right:0;bottom:0;background:#f5f5f7f2;border-top:1px solid #e0e0e5;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}.giu div{max-width:568px;margin:0 auto;display:flex;gap:10px}
+.b{font-family:inherit;font-weight:650;font-size:16px;line-height:1.4;border:0;border-radius:99px;padding:14px 20px;cursor:pointer;background:#007aff;color:#fff;flex:1;text-align:center}.b.s{background:#e5e5ea;color:#1d1d1f;flex:none}
+.err{color:#b3261e;font-size:14px;font-weight:600;margin-top:10px}.num{font-size:34px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+
+.o{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:1.5px solid #d2d2d7;border-radius:16px;padding:14px;margin-top:10px;cursor:pointer}.o b{display:block;font-weight:600}.o small{display:block;color:#6e6e73;font-size:14px;margin-top:2px}
+.o::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #c7c7cc;margin-top:2px}.o[aria-checked=true]{border-color:#007aff;background:#f2f8ff}.o[aria-checked=true]::before{border:6px solid #007aff}
+.o.q::before{border-radius:6px}.dom{font-weight:650;font-size:17px;margin:22px 0 2px}.dom:first-of-type{margin-top:6px}.el{margin:8px 0 0;padding-left:20px;font-size:14.5px}.el li{margin-top:6px}
+a.b{text-decoration:none;display:block}
+</style></head><body><div class="w">
+<div class="es">PROVA · gara vera, ditta inventata. Niente viene inviato.</div>
+<div class="top"><div><svg viewBox="8 8 48 48" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:7px"><path d="M46.14 17.86A20 20 0 1 0 52 32" fill="none" stroke="currentColor" stroke-width="8"/><circle cx="32" cy="32" r="8" fill="#007aff"/></svg>GaraPronta</div><span id="passo"></span></div><div class="bar"><i id="bar"></i></div>
+<div id="app"></div></div><div class="giu"><div id="giu"></div></div>
+<script src="jszip.min.js"></script><script src="nazionale.js"></script>
+<script>
+const D={"prova": true, "azienda": {"nome": "Costruzioni Esempio S.r.l.", "forma": "Società a responsabilità limitata", "piva": "00000000000", "cf": "00000000000", "sede": "Via dell’Esempio n. 1, 67051 Avezzano (AQ)", "pec": "costruzioni.esempio@pec.example", "email": "info@costruzioniesempio.example", "telefono": "0863 000000", "cciaa": "Gran Sasso d’Italia", "rea": "AQ-000000", "ccnl": "Edilizia industria", "dipendenti": 24, "dimensione": "piccola"}, "persone": [{"nome": "Mario Esempio", "ruoli": ["legale rappresentante", "direttore tecnico"], "nato_a": "Avezzano (AQ)", "nato_il": "1970-01-01", "cf": "XXXXXX00X00X000X", "residenza": "Via dell’Esempio n. 2, 67051 Avezzano (AQ)"}], "soa": {"numero": "00000/00/00", "organismo": "SOA Esempio S.p.A.", "rilasciata": "2025-03-10", "scade": "2030-03-09", "categorie": {"OG1": "IV", "OG3": "II"}}, "documenti": [{"tipo": "ISO 9001", "numero": "0000", "ente": "Ente Esempio", "scade": "2027-05-31"}], "white_list": {"tipo": "White list", "ente": "Prefettura dell’Aquila", "scade": "2027-09-30"}, "fatturato": {"2021": 1900000, "2022": 2300000, "2023": 2750000, "2024": 2600000, "2025": 3100000}, "lavori": [{"oggetto": "Ristrutturazione di una scuola (esempio)", "committente": "Comune di Esempio", "categoria": "OG1", "importo": 850000, "dal": "2023-04-01", "al": "2024-06-30"}]};
+const GARE={fondi:{ente:"Comune di Fondi (LT)",titolo:"Domanda di partecipazione · Mod. 1",wl:false,te:true},castilenti:{ente:"Comune di Castilenti (TE) · CUC Valfino",titolo:"Allegato A · Domanda di partecipazione",wl:true,te:false}};
+const CH="gp_nazionale_prova1",$=s=>document.querySelector(s),E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const it=s=>s?s.split("-").reverse().join("/"):"";
+const iso=(D.documenti||[]).some(d=>/9001/.test(d.tipo)),pmi=["micro","piccola","media"].includes(D.azienda.dimensione),dip=D.azienda.dipendenti;
+let S={passo:-1,g:"fondi",r:{rid:[...(pmi?["50"]:[]),...(iso&&!pmi?["30"]:[])]}};try{const v=JSON.parse(localStorage.getItem(CH)||"null");if(v&&v.r)S=v}catch(e){}
+const salva=()=>{try{localStorage.setItem(CH,JSON.stringify(S))}catch(e){}};
+const DOPO=["dopo","Decido dopo","resta evidenziato in giallo nel modulo"];
+// ogni passo: domande con le risposte possibili; c = campi da scrivere quando si sceglie quella risposta
+const PASSI=()=>[
+ {t:"Come partecipi",d:[{k:"solo",q:"Partecipi da solo?",o:[["si","Sì, la mia impresa da sola"],["no","No, con altre imprese","raggruppamento, consorzio o avvalimento"]]}]},
+ {t:"Due conferme",d:[{k:"forme",q:"A questa gara partecipi in un solo modo?",o:[["si","Sì, solo così"],["no","No, anche in un’altra forma"],DOPO]},
+   {k:"aus",q:"Hai prestato i tuoi requisiti a un’altra impresa che partecipa a questa gara?",o:[["no","No"],["si","Sì"],DOPO]}]},
+ {t:"Subappalto",d:[{k:"sub",q:"Pensi di dare lavori in subappalto?",o:[["no","No, faccio tutto io"],["20","Sì, e almeno il 20% va a piccole e medie imprese"],["meno","Sì, ma meno del 20% a piccole e medie imprese"],DOPO],
+   c:{meno:[["subPerc","Quale percentuale? (solo il numero)","number"],["subMotivo","Per quale motivo? (puoi scriverlo dopo)","text",1]]}}]},
+ {t:"Sopralluogo",d:[{k:"sop",q:"Hai fatto il sopralluogo?",o:[["si","Sì, ho il certificato"],["no","Non è richiesto"],DOPO],c:{si:[["sopDa","Chi ha rilasciato il certificato","text"],["sopIl","In che data","date"]]}}]},
+ {t:"Garanzia provvisoria",d:[{k:"gar",q:"Come hai fatto la garanzia?",o:[["fid","Fideiussione","polizza di banca o assicurazione"],["cau","Cauzione","versamento o bonifico"],DOPO],c:{fid:[["garVer","Sito o PEC dove si verifica la polizza (se lo sai)","text",1]]}},
+   {k:"rid",q:"Quali riduzioni della garanzia usi?",multi:[["50","50%: sono una micro, piccola o media impresa"],["30","30%: ho la certificazione di qualità ISO 9001"],["10","10%: la fideiussione è digitale, su piattaforma"]],nota:"Il 50% e il 30% non si sommano: se li scegli tutti e due, nel modulo resta il 50%. Abbiamo già spuntato quello che risulta dalla tua scheda."}]},
+ {t:"Imposta di bollo",d:[{k:"bollo",q:"Come hai pagato il bollo?",o:[["ric","Online: allego la ricevuta"],["marca","Con una marca da bollo"],DOPO],c:{marca:[["bolloN","Numero seriale della marca (14 cifre)","text"]]}}]},
+ {t:"Lavoro",d:[{k:"ccnl",q:"Quale contratto di lavoro applichi in questo appalto?",o:[["disc","Quello indicato nel disciplinare"],["mio","Il mio: "+D.azienda.ccnl,"con le stesse tutele"],DOPO],c:{mio:[["ccnlCod","Codice CNEL del contratto (se lo sai)","text",1]]}},
+   ...(dip>=15?[{k:"l68",q:"Hai "+dip+" dipendenti. Sei in regola con le assunzioni delle persone con disabilità (legge 68/1999)?",o:[["si","Sì, sono in regola"],DOPO]}]:[])]},
+ {t:"Intelligenza artificiale",d:[{k:"iaO",q:"Hai usato l’intelligenza artificiale per scrivere l’offerta?",o:[["no","No"],["si","Sì"],DOPO]},{k:"iaE",q:"La userai durante i lavori?",o:[["no","No"],["si","Sì"],DOPO]}]},
+ ...(GARE[S.g].wl?[{t:"Elenco della Prefettura",d:[{k:"wl",q:"Sei iscritto alla white list della Prefettura?",o:[["iscritto","Sì, sono iscritto"],["domanda","Ho presentato la domanda"],["no","No"],DOPO]}]}]:[]),
+ ...(GARE[S.g].te?[{t:"Titolare effettivo",d:[{k:"te",q:"Chi firma ("+D.persone[0].nome+") è l’unico titolare effettivo dell’impresa?",o:[["unico","Sì, è l’unico"],["altri","No, ci sono altre persone","i loro dati li aggiungi tu nel modulo"],DOPO]}]}]:[]),
+ {t:"Luogo e data",d:[{k:"firma",q:"Vuoi che scriviamo luogo e data della firma?",o:[["si","Sì"],DOPO],c:{si:[["luogo","Luogo","text"],["data","Data","date"]]}}]}];
+function scelte(){const r=S.r,tre=(v,si,no)=>v===si?true:v===no?false:null;
+ return {forma:"singolo",lotto:null,piu_forme:r.forme==="si"?false:r.forme==="no"?true:null,ausiliaria_di_altri:tre(r.aus,"si","no"),
+  subappalto_pmi:r.sub==="no"?"no":r.sub==="20"?"20":r.sub==="meno"?String(r.subPerc):null,subappalto_motivo:r.subMotivo||null,
+  sopralluogo:r.sop==="si"?{da:r.sopDa,il:it(r.sopIl)}:r.sop==="no"?false:null,riduzioni:r.rid==="dopo"?null:r.rid||[],
+  garanzia:r.gar==="fid"?{forma:"fideiussione",verifica:r.garVer||null}:r.gar==="cau"?{forma:"cauzione"}:null,bollo:r.bollo==="ric"?"ricevuta":r.bollo==="marca"?r.bolloN:null,
+  ccnl:r.ccnl==="disc"?"disciplinare":r.ccnl==="mio"?"proprio":null,ccnl_codice:r.ccnlCod||null,l68:r.l68==="si"?true:null,ia_offerta:tre(r.iaO,"si","no"),ia_esecuzione:tre(r.iaE,"si","no"),
+  white_list:["iscritto","domanda","no"].includes(r.wl)?r.wl:null,titolare_effettivo:r.te==="unico"?1:null,luogo:r.firma==="si"?r.luogo:null,data:r.firma==="si"?it(r.data):null}}
+function domanda(d){const r=S.r;let h=`<div class="dom">${E(d.q)}</div>`;
+ if(d.multi){const dopo=r[d.k]==="dopo",v=dopo?[]:r[d.k]||[];h+=d.multi.map(([x,t])=>`<button type="button" class="o q" role="checkbox" aria-checked="${v.includes(x)}" data-m="${d.k}" data-v="${x}"><span><b>${E(t)}</b></span></button>`).join("")
+   +`<button type="button" class="o q" role="checkbox" aria-checked="${dopo}" data-m="${d.k}" data-v="dopo"><span><b>Decido dopo</b><small>restano evidenziate in giallo nel modulo</small></span></button>`+(d.nota?`<div class="nota g">${E(d.nota)}</div>`:"");return h}
+ h+=`<div role="radiogroup">`+d.o.map(([x,t,sub])=>`<button type="button" class="o" role="radio" aria-checked="${r[d.k]===x}" data-k="${d.k}" data-v="${x}"><span><b>${E(t)}</b>${sub?`<small>${E(sub)}</small>`:""}</span></button>`).join("")+`</div>`;
+ const c=d.c&&d.c[r[d.k]];if(c)h+=c.map(([k,t,tipo])=>`<label>${E(t)}<input data-i="${k}" type="${tipo==="date"?"date":"text"}" ${tipo==="number"?'inputmode="numeric"':""} value="${E(r[k]||"")}" autocomplete="off"></label>`).join("");return h}
+function manca(p){const r=S.r,out=[];p.d.forEach(d=>{if(d.multi)return;if(!r[d.k])out.push(d.k);const c=d.c&&d.c[r[d.k]];if(c)c.forEach(([k,,,fac])=>{if(!fac&&!String(r[k]||"").trim())out.push(k)})});
+ if(r.sub==="meno"&&!/^\d{1,2}$/.test(String(r.subPerc||"").trim())&&!out.includes("subPerc"))out.push("subPerc");return out}
+async function prepara(){S.attesa=true;disegna();try{const r=await bustaNazionale("moduli/nazionale/"+S.g+".docx",D,scelte());window._r=r;S.err=""}catch(e){S.err="Non sono riuscito a preparare il modulo: "+e.message}S.attesa=false;disegna()}
+function disegna(){const a=$("#app"),g=$("#giu"),P=PASSI(),n=P.length;$("#bar").style.width=(S.passo<0?4:Math.min(100,(S.passo+1)/(n+1)*100))+"%";$("#passo").textContent=S.passo<0?"Prova":S.passo<n?`Passo ${S.passo+1} di ${n}`:"Fatto";
+ if(S.passo<0){a.innerHTML=`<div class="c"><p class="m">Modello nazionale di domanda</p><h1 tabindex="-1">Prepariamo la domanda di partecipazione</h1><p>Molti enti usano lo stesso modulo. Rispondi a poche domande: il modulo Word originale esce già compilato con i dati della ditta e con le tue risposte.</p>
+   <div class="dom">Su quale gara vuoi provare?</div>${Object.entries(GARE).map(([k,v])=>`<button type="button" class="o" role="radio" aria-checked="${S.g===k}" data-g="${k}"><span><b>${E(v.ente)}</b><small>${E(v.titolo)}</small></span></button>`).join("")}
+   <div class="nota g">Ditta di esempio: ${E(D.azienda.nome)}, ${dip} dipendenti. I dati sono inventati.</div></div>`;g.innerHTML=`<button class="b" data-a="via">Inizia</button>`}
+ else if(S.passo<n){const p=P[S.passo];
+  if(S.passo>0&&S.r.solo==="no"){a.innerHTML=`<div class="c"><h1 tabindex="-1">Questa la prepara una persona</h1><p>Per raggruppamenti, consorzi e avvalimento il modulo cambia molto da gara a gara. Per ora la pagina compila solo la domanda di chi partecipa da solo.</p></div>`;g.innerHTML=`<button class="b s" data-a="indietro">Indietro</button>`;return}
+  a.innerHTML=`<div class="c"><h1 tabindex="-1">${E(p.t)}</h1>${p.d.map(domanda).join("")}${S.err?`<div class="err">${E(S.err)}</div>`:""}</div>`;
+  g.innerHTML=`<button class="b s" data-a="indietro">Indietro</button><button class="b" data-a="avanti">${S.passo===n-1?"Prepara il modulo":"Avanti"}</button>`;
+  document.querySelectorAll("[data-i]").forEach(i=>i.oninput=()=>{S.r[i.dataset.i]=i.value;salva()})}
+ else{const r=window._r;
+  if(S.attesa||!r){a.innerHTML=`<div class="c"><h1 tabindex="-1">${S.err?"Qualcosa non va":"Preparo il modulo…"}</h1>${S.err?`<div class="err">${E(S.err)}</div>`:""}</div>`;g.innerHTML=`<button class="b s" data-a="indietro">Indietro</button>`;if(!S.attesa&&!r&&!S.err)prepara();return}
+  const c=k=>r.rap.filter(x=>x[0]===k),tuoi=c("giallo"),disc=c("disciplinare"),url=URL.createObjectURL(r.blob),nome="Domanda di partecipazione - "+GARE[S.g].ente.split(" (")[0]+".docx";
+  a.innerHTML=`<div class="c"><h1 tabindex="-1">Il modulo è pronto</h1><p class="m">${E(GARE[S.g].ente)}</p>
+    <div class="r"><span>Dati scritti da noi</span><span class="num">${c("blu").length}</span></div><div class="r"><span>Tue risposte riportate</span><span class="num">${c("scelta").length}</span></div>
+    <div class="r"><span>Da completare (in giallo)</span><span class="num">${tuoi.length+disc.length}</span></div>
+    <a class="b" style="margin-top:16px" href="${url}" download="${E(nome)}">Scarica il modulo Word</a>
+    <p class="m" style="margin-top:12px">Blu = scritto da noi. Giallo = tocca a te. Barrato = l’alternativa che non hai scelto. Rileggi tutto prima di firmare: la firma digitale la metti tu.</p></div>
+   ${tuoi.length?`<div class="c"><h2>Tocca a te</h2><ul class="el">${tuoi.map(x=>`<li><b>${E(x[1])}</b>: ${E(x[2])}</li>`).join("")}</ul></div>`:""}
+   ${disc.length?`<div class="c"><h2>Da guardare sul disciplinare</h2><p class="m">Questi punti dipendono da cosa chiede la gara. Li controlla una persona.</p><ul class="el">${disc.map(x=>`<li>${E(x[1].replace(/^▪ ?/,"").slice(0,80))}…</li>`).join("")}</ul></div>`:""}
+   <div class="c"><h2>Non toccati</h2><p class="m" style="margin:0">Raggruppamenti, consorzi, avvalimento, concordato e conti correnti: non riguardano chi partecipa da solo, o li scrive solo il titolare.</p></div>`;
+  g.innerHTML=`<button class="b s" data-a="indietro">Correggi</button><button class="b" data-a="nuovo">Ricomincia</button>`}
+ const h=a.querySelector("h1");if(h&&S._foc){h.focus();window.scrollTo(0,0)}S._foc=false}
+document.addEventListener("click",e=>{const P=PASSI(),b=e.target.closest("button,[data-a]");if(!b)return;const d=b.dataset;
+ if(d.g){S.g=d.g;salva();return disegna()}
+ if(d.k){S.r[d.k]=d.v;S.err="";salva();return disegna()}
+ if(d.m){let v=S.r[d.m];if(d.v==="dopo")v=v==="dopo"?[]:"dopo";else{v=v==="dopo"?[]:(v||[]).slice();v=v.includes(d.v)?v.filter(x=>x!==d.v):[...v,d.v]}S.r[d.m]=v;salva();return disegna()}
+ if(!d.a)return;S._foc=true;
+ if(d.a==="via")S.passo=0;
+ if(d.a==="indietro"){S.passo=Math.max(-1,S.passo-1);S.err="";window._r=null}
+ if(d.a==="avanti"){const m=manca(P[S.passo]);if(m.length){S.err=m.length===1?"Manca ancora una risposta.":"Mancano ancora "+m.length+" risposte.";S._foc=false;return disegna()}S.err="";window._r=null;S.passo++}
+ if(d.a==="nuovo"){if(!confirm("Cancello le risposte e ricomincio?"))return;S={passo:-1,g:S.g,r:{rid:[...(pmi?["50"]:[]),...(iso&&!pmi?["30"]:[])]}};window._r=null}
+ salva();disegna()});
+if(S.passo>=PASSI().length)S.passo=PASSI().length-1;disegna();
+</script></body></html>

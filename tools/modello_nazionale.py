@@ -217,6 +217,7 @@ def compila(sorgente, uscita, D, S):
                              r"SI IMPEGNA in caso di ricorso al subappalto, a subappaltare alle piccole e medie imprese", r"DICHIARA, in caso di ricorso al subappalto, di subappaltare alle piccole e medie imprese")
         if s not in (None, "20") and y is not None:
             m.spazio(y, str(s), "Quota di subappalto alle piccole e medie imprese")
+            m.spazio(y, S.get("subappalto_motivo"), "Subappalto: perché meno del 20% alle piccole e medie imprese", "il motivo lo scrive il titolare")
 
     # 4. elenco della Prefettura (white list), quando il modulo lo chiede
     wl = [x for x in m.P if re.match(r"[□☐]\s*DICHIARA di (?:essere iscritto|aver presentato la domanda|non essere iscritto) ", N(T(x)))]
@@ -228,21 +229,25 @@ def compila(sorgente, uscita, D, S):
         else:
             m.segna(wl[k], "Elenco della Prefettura (white list)"); m.salta(*[x for x in wl if x is not wl[k]])
             w = D.get("white_list") or {}
-            if k == 0 and w.get("ente") and VUOTO.search(T(wl[0])):
-                m.spazio(wl[0], w["ente"], "Prefettura della white list")
+            if k in (0, 1) and VUOTO.search(T(wl[k])):
+                m.spazio(wl[k], w.get("ente"), "Prefettura della white list")
 
     # 5. sopralluogo, garanzia, bollo
     sop, x = S.get("sopralluogo", False), m.trova(r"DICHIARA di aver preso visione dei luoghi come da certificato", punto="Sopralluogo")
     if sop is not False and x is not None:
         m.spazio(x, sop and sop.get("da"), "Sopralluogo: chi ha rilasciato il certificato")
         m.spazio(x, sop and sop.get("il"), "Sopralluogo: data")
+    elif x is not None:
+        m.salta(x)                                       # sopralluogo non richiesto o non fatto: la frase resta com'è
     rid = S.get("riduzioni")
     if rid and {"30", "50"} <= set(rid):
         # nota del modello: la riduzione del 50% (piccole e medie imprese) non si somma a quella del 30% (qualità). Vale la più alta.
         rid = [x for x in rid if x != "30"]
         m.rap.append(("scelta", "Riduzione della garanzia", "30% e 50% non si sommano: resta segnata solo quella del 50%"))
+    riga10 = None
     for perc, rx in (("30", r"^30% per il possesso della certificazione del sistema di qualit"), ("50", r"^50% ?in quanto qualificabile come micro"), ("10", r"^10% per aver presentato una fideiussione")):
         x = m.trova(rx, punto=f"Riduzione della garanzia del {perc}%")
+        riga10 = x if perc == "10" else riga10
         if rid is None:
             m.giallo(x, f"Riduzione della garanzia del {perc}%")
         elif perc in rid:
@@ -261,9 +266,10 @@ def compila(sorgente, uscita, D, S):
         m.salta(x)
     else:
         m.giallo(x, "Conto per la restituzione della garanzia", "il conto corrente lo scrive solo il titolare")
-    x = m.trova(r"^10% per aver presentato una fideiussione", punto="")
     if rid is not None and "10" not in rid:
-        m.salta(x)
+        m.salta(riga10)
+    elif rid is not None and riga10 is not None and VUOTO.search(T(riga10)):
+        m.spazio(riga10, gar and gar.get("verifica"), "Indirizzo dove si verifica la fideiussione digitale")
     x = m.trova(r"^(?:▪ )?ALLEGA la ricevuta di pagamento elettronico dell'imposta di bollo", punto="Imposta di bollo")
     if S.get("bollo") is None:
         m.giallo(x, "Imposta di bollo", "ricevuta del pagamento o numero della marca: lo dice il titolare")
@@ -279,7 +285,7 @@ def compila(sorgente, uscita, D, S):
                          r"^(?:▪ )?applicare al personale impiegato nell'esecuzione del contratto per tutta la sua durata il seguente CCNL")
     if cc == "proprio" and y is not None:
         m.spazio(y, a.get("ccnl"), "Contratto di lavoro dell'impresa")
-        m.rap.append(("giallo", "Codice del contratto di lavoro", "il codice alfanumerico CNEL lo scrive il titolare"))
+        m.spazio(y, S.get("ccnl_codice"), "Codice del contratto di lavoro", "il codice alfanumerico CNEL lo scrive il titolare")
     n = a.get("dipendenti")
     m.spazio(m.trova(r"DICHIARA di avere, alla data di presentazione della domanda, un numero di dipendenti", punto="Numero di dipendenti"), str(n) if n is not None else None, "Numero di dipendenti")
     o1, o2, o3 = (m.trova(r"Opzione %d:" % k, punto=f"Fascia dei dipendenti, opzione {k}") for k in (1, 2, 3))

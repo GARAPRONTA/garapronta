@@ -107,3 +107,7 @@
 ## Logo (28/12/2026)
 - Simbolo: G ad anello (raggio 20, spessore 8, apertura di 45°) con il punto blu #007aff al centro (raggio 8); nome in Inter 650. File in logo/ (SVG, PNG, icone del sito).
 - Pagine: costanti LOGO e ICONE in pipeline/garapronta.py (ripetute in arrivo.py e inviti.py); email: LOGO_EMAIL, immagine logo/simbolo-88.png perché le email non mostrano gli SVG.
+
+## Modello nazionale dentro la pagina (28/12/2026, sera)
+- prova-busta/nazionale.html: 10 passi di domande, poi scarica la domanda Word compilata (Fondi o Castilenti, ditta inventata). Tutto nel browser.
+- prova-busta/nazionale.js è la copia in JavaScript di tools/modello_nazionale.py. `python3 tools/prova_nazionale_pagina.py` confronta i due risultati paragrafo per paragrafo (testi, blu, giallo, barrato) su 2 moduli × 3 serie di risposte: devono essere identici e senza spazi "resta". Ogni regola nuova va scritta in tutti e due i file e poi si rilancia la prova.
