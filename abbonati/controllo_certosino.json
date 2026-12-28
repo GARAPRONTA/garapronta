@@ -80,9 +80,8 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (sito non raggiungibile ora (riprovo))"
   ],
-  "senza_documenti": "dopo 53 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://portalegare.cittametropolitanaroma.it/portalegare/index.php/bandi). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BDDC99489B": {
@@ -96,14 +95,6 @@
   ],
   "computi": []
  },
- "BDED97A94B": {
-  "ente": "Provincia di Rieti",
-  "giorno": "2026/11/24",
-  "regione": "",
-  "certa": true,
-  "problemi": [],
-  "computi": []
- },
  "BDE9F6AF20": {
   "ente": "Azienda Sanitaria Locale N. 2 Lanciano - Vasto - Chieti",
   "giorno": "2026/11/25",
@@ -111,30 +102,6 @@
   "certa": true,
   "problemi": [],
   "computi": []
- },
- "BDF5AB80BC": {
-  "ente": "Provincia di Teramo",
-  "giorno": "2026/11/25",
-  "regione": "",
-  "certa": true,
-  "problemi": [],
-  "computi": [
-   {
-    "file": "D.02 Computo metrico estimativo.PDF.p7m",
-    "voci": 33,
-    "somma": 451512.25,
-    "totale_scritto": 451512.25,
-    "torna": true
-   },
-   {
-    "file": "S.04 Computo metrico costi sicurezza speciali.PDF.p7m",
-    "voci": 19,
-    "somma": 8414.0,
-    "totale_scritto": 8414.0,
-    "torna": true
-   }
-  ],
-  "valore_gara": 451512.25
  },
  "BDEA04A7FC": {
   "ente": "Roma Capitale",
@@ -337,14 +304,6 @@
   ],
   "valore_gara": 229344.2
  },
- "BE1A512020": {
-  "ente": "Comune Dell'aquila",
-  "giorno": "2026/12/07",
-  "regione": "",
-  "certa": true,
-  "problemi": [],
-  "computi": []
- },
  "BE2A3050E6": {
   "ente": "Comune di Tarquinia",
   "giorno": "2026/12/09",
@@ -368,16 +327,6 @@
    }
   ],
   "valore_gara": 406488.21
- },
- "BE322987F3": {
-  "ente": "Comune di Ceccano",
-  "giorno": "2026/12/10",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (documenti riservati agli invitati)"
-  ],
-  "computi": []
  },
  "BE381D609F": {
   "ente": "Comune di Navelli",
@@ -1113,16 +1062,6 @@
    "il computo (927.528,99 €) è lontano dal valore di gara (7.045.491,52 €)"
   ]
  },
- "BE50C19B81": {
-  "ente": "Cuc Valfino",
-  "giorno": "2026/12/17",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (documenti riservati agli invitati)"
-  ],
-  "computi": []
- },
  "BE4A853596": {
   "ente": "Anas - Societa' per Azioni",
   "giorno": "2026/12/17",
@@ -1271,16 +1210,6 @@
     "nota": "solo quantità, senza prezzi"
    }
   ]
- },
- "BE635EE2E1": {
-  "ente": "Comune di Cappelle Sul Tavo",
-  "giorno": "2026/12/21",
-  "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (documenti riservati agli invitati)"
-  ],
-  "computi": []
  },
  "BE5F64AE48": {
   "ente": "Azienda Territoriale per L'edilizia Resid.-prov.pescara",
@@ -1488,11 +1417,45 @@
   "ente": "Comune di Tornareccio",
   "giorno": "2026/12/24",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (documenti riservati agli invitati)"
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "02 - COMPUTO METRICO ESTIMATIVO.pdf",
+    "voci": 73,
+    "somma": 229669.12,
+    "totale_scritto": 229669.12,
+    "torna": true
+   },
+   {
+    "file": "04 - CALCOLO COMPETENZE TECNICHE.pdf",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": 60799.97,
+    "torna": false
+   },
+   {
+    "file": "07 - REPORT QUANTITATIVO E SCHEDA DI AMMISSIBILITA' CT 3.0.pdf",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   },
+   {
+    "file": "08 - QUADRO ECONOMICO.pdf",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   }
   ],
-  "computi": []
+  "valore_gara": 380161.75,
+  "avvisi_computo": [
+   "computo 04 - CALCOLO COMPETENZE TECNICHE.pdf: le voci lette sommano 0,00 €, il documento scrive 60.799,97 €",
+   "computo 04 - CALCOLO COMPETENZE TECNICHE.pdf: ha prezzi ma nessuna voce è stata letta"
+  ]
  },
  "BE7999406B": {
   "ente": "Roma Capitale",
