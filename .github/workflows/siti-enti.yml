@@ -13,9 +13,10 @@ on:
       quanti: { description: 'solo una prova su N enti', required: false }
 permissions:
   contents: write
-concurrency: siti-enti
+concurrency: "${{ github.event.workflow_run.conclusion == 'cancelled' && 'siti-enti-saltato' || 'siti-enti' }}"
 jobs:
   run:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'      # scarico doppio annullato: non si riparte
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

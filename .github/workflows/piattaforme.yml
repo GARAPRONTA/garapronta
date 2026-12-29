@@ -10,9 +10,10 @@ on:
   workflow_dispatch:
     inputs: { quanti: { description: 'prova su N', required: false } }
 permissions: { contents: write }
-concurrency: piattaforme
+concurrency: "${{ github.event.workflow_run.conclusion == 'cancelled' && 'piattaforme-saltato' || 'piattaforme' }}"
 jobs:
   p:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'      # scarico doppio annullato: non si riparte
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

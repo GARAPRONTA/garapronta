@@ -14,9 +14,10 @@ on:
       a: { description: 'al (AAAAMMGG)', required: false }
 permissions:
   contents: write
-concurrency: ted
+concurrency: "${{ github.event.workflow_run.conclusion == 'cancelled' && 'ted-saltato' || 'ted' }}"
 jobs:
   run:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'      # scarico doppio annullato: non si riparte
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:

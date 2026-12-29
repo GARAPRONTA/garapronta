@@ -14,9 +14,10 @@ on:
         required: false
 permissions:
   contents: write
-concurrency: documenti
+concurrency: "${{ github.event.workflow_run.conclusion == 'cancelled' && 'documenti-saltato' || 'documenti' }}"      # un giro saltato non deve togliere il posto a uno in coda
 jobs:
   scarica:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'      # scarico doppio annullato: non si riparte
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:

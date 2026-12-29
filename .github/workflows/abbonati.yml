@@ -11,9 +11,10 @@ on:
       tutte: { description: "1 = riscarica e ricontrolla TUTTE le gare degli abbonati", required: false, default: "" }
 permissions:
   contents: write
-concurrency: { group: "${{ github.event.inputs.tutte == '1' && 'abbonati-tutte' || 'documenti' }}", cancel-in-progress: false }
+concurrency: { group: "${{ github.event.inputs.tutte == '1' && 'abbonati-tutte' || github.event.workflow_run.conclusion == 'skipped' && 'abbonati-saltato' || 'documenti' }}", cancel-in-progress: false }
 jobs:
   completa:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'skipped'      # scarico doppio annullato: non si riparte
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:

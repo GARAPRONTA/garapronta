@@ -12,6 +12,7 @@ on:
         required: false
 permissions:
   contents: write
+  actions: write      # per annullare lo scarico doppio
 concurrency: giornaliera
 jobs:
   run:
@@ -19,6 +20,12 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Avvisi di ieri già scaricati? (il giro in ritardo si annulla, 29/12/2026)
+        if: github.event_name == 'schedule'
+        env: { GITHUB_TOKEN: "${{ github.token }}", GH_TOKEN: "${{ github.token }}" }
+        run: |      # annullato e non "riuscito": pronta_email.py aspetterebbe un altro giro dei documenti
+          E=$(python3 tools/gia_scaricato.py || echo NO); echo "$E"
+          if [ "$E" = "SI" ]; then gh api -X POST "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/cancel" && sleep 180 || true; fi
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q pandas scikit-learn==1.9.1 || true   # modello dei ribassi (senza: si usano le gemelle)
