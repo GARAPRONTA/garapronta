@@ -1,0 +1,639 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "Importi confermati, ma hanno basi diverse: 229.669,12 = lavori (210.354,06 + 19.315,06); 286.488,58 = totale quadro economico IVA esclusa; 380.161,75 = canone 20 anni (110.000) + incentivo (270.161,75). Il 360.846,69 del portale coincide con 380.161,75 - 19.315,06: non sono lavori a base di gara. Nella scheda spiegare le basi e non presentarle come divergenze."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "210.354,06 - 68.756,21 = 141.597,85: i due valori sono coerenti. Attenzione: secondo il disciplinare l'offerta economica è un ribasso percentuale sul CANONE, non sui lavori, mentre il capitolato speciale applica il ribasso d'asta a 141.597,85. Va scritto in scheda."
+  },
+  "manodopera": {
+   "esito": "dubbio",
+   "nota": "68.756,21 confermato. Il totale 70.236,79 'includendo i costi sicurezza' è aritmeticamente errato: 68.756,21 + 6.137,94 = 74.894,15 (totale dell'elaborato 05). Non riportare 70.236,79 come dato."
+  },
+  "oneri_sicurezza": {
+   "esito": "confermato",
+   "nota": "19.315,06 = 13.363,32 + 5.951,74. L'incidenza 9,15% del PSC è errata (19.315,06/229.669,12 = 8,41%): non riportarla. Il dettaglio per SpCat 2-7 somma solo 5.267,07."
+  },
+  "corpo_misura": {
+   "esito": "confermato",
+   "nota": "Lavori a misura: il capitolato speciale indica 141.597,85 a misura e 0,00 a corpo; il computo totalizza 229.669,12 a misura. Il corrispettivo del concessionario è però il canone fisso più l'incentivo: chiarire in scheda che la contabilità a misura non garantisce maggiori ricavi."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "Contrasto reale tra 270 giorni (disciplinare) e 120 giorni (capitolato speciale). Cautelativamente pianificare su 120 giorni con fine entro 30/09/2027 (capitolato speciale e tecnico). La gestione è di 20 anni."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "dubbio",
+   "nota": "Importi per categoria confermati (somma 229.669,12). Requisito di qualificazione incerto: OG1 I + OS28/OS30 nella sezione lavori contro OG1 III o II + OG6 I nella sezione sui soggetti (ESCo). Da chiarire con quesito prima di partecipare."
+  },
+  "criterio": {
+   "esito": "dubbio",
+   "nota": "Confermati OEPV, 80 tecnica (A2 max 30), 20 economica e soglia tecnica 40. La 'soglia economica 16' e la validità dell'offerta di 180 giorni non compaiono nei contesti: verificare o togliere."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Obbligatorio a pena di esclusione e richiesta entro 11/01/2027 14:00 confermati. I giorni e orari di prenotazione (lun-mar 9:00-12:30) non sono nei contesti. Se corretti, restano utili solo 4-5/01 e 11/01/2027 (e il 29/12/2026, oggi)."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "13/01/2027 ore 14:00 concorde tra disciplinare, bando e portale; apertura ore 16:00. Il termine ridotto a 15 giorni per urgenza non è riportato nei contesti."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "09/01/2027 ore 14:00 (bando e portale), coerente con i 4 giorni del disciplinare. Il 09/01/2027 è un sabato: inviare i quesiti entro venerdì 08/01."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Disciplinare: 2% di 229.669,12 = 4.593,39 (il calcolo esatto dà 4.593,38). La bozza di convenzione (All. 14) indica invece il 2% del valore della concessione (su 380.161,75 sarebbe 7.603,24). Definitiva 10% presente nella bozza; 5% per l'appalto, 180 giorni e polizze CAR non verificabili nei contesti. Chiedere conferma della base."
+  },
+  "committente": {
+   "esito": "dubbio",
+   "nota": "Comune, RUP e PEC confermati. New Energy S.r.l. è il promotore/proponente, ma NON è il 'futuro concessionario' certo: la concessione è messa a gara e il disciplinare prevede il rimborso delle spese al proponente da parte di un diverso aggiudicatario. Correggere."
+  },
+  "foro_controversie": {
+   "esito": "dubbio",
+   "nota": "TAR Campobasso, foro in bianco nella bozza e arbitrato facoltativo confermati. Il 'ricorso entro 10 giorni' non è nei contesti ed è sospetto (il termine ordinario dell'art. 120 c.p.a. è di 30 giorni): verificare o togliere. Anche il Collegio consultivo tecnico non compare."
+  },
+  "subappalto": {
+   "esito": "dubbio",
+   "nota": "Confermati: subappalto solo se indicato in offerta, divieto sulla prevalente esecuzione, autorizzazione entro 30 giorni. Quota PMI 20% e deposito del contratto 20 giorni prima non leggibili nei contesti. La soglia 2% / 100.000 euro nel contesto riguarda i subappalti di importo INFERIORE (termini della procedura), non 'noli e posa oltre' soglia: riformulare."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Requisiti SOA OG1 e categoria OG6",
+   "esito": "vera_rilevante",
+   "motivo": "Due requisiti diversi nello stesso disciplinare: OG1 I (+OS28/OS30) e, per le ESCo, OG1 III o II + OG6 I.",
+   "perche_conta": "Decide chi può partecipare; rischio di esclusione. OG6 non corrisponde ad alcuna lavorazione prevista.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare categorie e classifiche SOA richieste (OG1 I con OS28/OS30, oppure OG1 II/III con OG6 I) e, se del caso, di rettificare il disciplinare."
+  },
+  {
+   "titolo": "Termine di sostituzione dell'impresa ausiliaria",
+   "esito": "falsa",
+   "motivo": "Sono due casi distinti: 7 giorni per la sostituzione richiesta dalla stazione appaltante; 10 giorni nel periodo relativo alla falsa dichiarazione dell'ausiliaria.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Data del bando successiva alle scadenze",
+   "esito": "vera_minore",
+   "motivo": "La data 28/01/2027 è successiva alle scadenze e a oggi; il bando è stato caricato il 28/12/2026: evidente refuso.",
+   "perche_conta": "Non cambia le scadenze, concordi con disciplinare e portale, ma è un difetto formale dell'atto.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che la data corretta del bando è 28/12/2026 e che i termini restano invariati."
+  },
+  {
+   "titolo": "Piattaforma per accesso agli atti",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare cita Maggioli per la disponibilità dei documenti di gara dopo l'aggiudicazione, mentre la procedura è su ASMECOMM.",
+   "perche_conta": "Riguarda solo l'accesso agli atti; l'offerta si presenta su ASMECOMM.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che l'accesso agli atti avviene tramite la piattaforma ASMECOMM."
+  },
+  {
+   "titolo": "Garanzia provvisoria della gara lavori: 2% o 1%",
+   "esito": "falsa",
+   "motivo": "La citazione dell'1% nel capitolato speciale non è stata ritrovata negli originali.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Garanzia provvisoria della concessione: 2% o 2,5%",
+   "esito": "falsa",
+   "motivo": "Cose diverse: il 2% è la garanzia provvisoria di gara; il 2,5% dell'investimento (7.162,21) è l'impegno cauzionale firmato dal proponente New Energy.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo dell'investimento",
+   "esito": "vera_rilevante",
+   "motivo": "Il disciplinare chiama 'valore dell'investimento' i soli lavori (229.669,12); il capitolato indica un investimento di 286.488,58, che nel PEF è tutto a carico del proponente.",
+   "perche_conta": "L'impresa che finanzia l'intervento deve coprire anche circa 56.819 euro di somme a disposizione, IVA esclusa: incide su PEF, canone e garanzie.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che l'investimento a carico del concessionario è di 286.488,58 euro IVA esclusa, comprese le somme a disposizione, e quale importo vale per garanzie e requisiti."
+  },
+  {
+   "titolo": "Termine di esecuzione dei lavori",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare: 270 giorni dalla consegna (rinviando al capitolato); capitolato speciale: 120 giorni.",
+   "perche_conta": "Cambia durata, penali e organizzazione; con consegna a giugno 2027, 270 giorni supererebbero il 30/09/2027 indicato come termine per l'incentivo.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il termine contrattuale di ultimazione dei lavori (120 o 270 giorni) e se il 30/09/2027 è inderogabile."
+  },
+  {
+   "titolo": "Decorrenza della gestione ventennale",
+   "esito": "vera_minore",
+   "motivo": "Disciplinare: dal CRE/collaudo; capitolato tecnico: dalla presa in consegna degli interventi collaudati. Momenti quasi coincidenti.",
+   "perche_conta": "Può spostare di poco l'inizio del canone.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare da quale atto decorrono i 20 anni di gestione."
+  },
+  {
+   "titolo": "Riferimento ai CAM edilizia",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare cita il DM 23/6/2022 'e s.m.i.', mentre il capitolato speciale applica il DM 24/11/2025 che lo sostituisce (la citazione della relazione 192 non è stata ritrovata).",
+   "perche_conta": "Il progetto già applica i CAM 2025; va usato il decreto vigente per materiali e progettazione esecutiva.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che si applicano i CAM edilizia del DM 24/11/2025."
+  },
+  {
+   "titolo": "Riferimento ai CAM edilizia nel capitolato",
+   "esito": "falsa",
+   "motivo": "Il contesto dell'art. 6.2 riporta 'DM 24/11/2025, che ha sostituito il DM 23/06/2022': non c'è contrasto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo CAM edilizia nel piano di manutenzione",
+   "esito": "falsa",
+   "motivo": "La prima citazione non è stata ritrovata; la seconda indica il DM 24/11/2025.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Elenco degli interventi oggetto della concessione",
+   "esito": "vera_rilevante",
+   "motivo": "Capitolato speciale e computo includono isolamento del solaio (SpCat 9) e VMC; la bozza di convenzione elenca solo II.A, II.E, II.F e III.D (l'elenco del capitolato tecnico è troncato nel contesto).",
+   "perche_conta": "Incide sulle lavorazioni obbligatorie, sul prezzo e sul requisito nZEB da cui dipende l'incentivo.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che VMC e isolamento del solaio P0 fanno parte dell'oggetto della concessione e di allineare convenzione e capitolato tecnico."
+  },
+  {
+   "titolo": "Autorità per la rimozione dell'amianto",
+   "esito": "falsa",
+   "motivo": "Entrambi i testi rinviano all'art. 256 del D.Lgs. 81/2008; l'organo di vigilanza è l'ASL.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ventilazione meccanica controllata (VMC)",
+   "esito": "vera_rilevante",
+   "motivo": "Il capitolato tecnico indica 'VMC non prevista'; capitolato speciale, computo (21.597,50) e PEF la prevedono.",
+   "perche_conta": "Cambia lavorazioni, prezzo, manutenzione ventennale, consumi e requisito nZEB.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare se la VMC con recupero di calore è compresa nei lavori e nel servizio di gestione."
+  },
+  {
+   "titolo": "Intestazione dei contratti di fornitura energia e gas",
+   "esito": "vera_rilevante",
+   "motivo": "Lo stesso capitolato tecnico prevede contratti intestati all'Ente e non volturati, e poi obbliga l'operatore alla voltura a proprio nome.",
+   "perche_conta": "Cambia chi paga le forniture, il rischio prezzo dell'energia e gli oneri fiscali per 20 anni.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare se i contratti di energia elettrica e gas restano intestati al Comune o vanno volturati al concessionario."
+  },
+  {
+   "titolo": "Pendenza minima del massetto del tetto rovescio",
+   "esito": "vera_minore",
+   "motivo": "1,5% nel capitolato speciale contro 2% nel computo.",
+   "perche_conta": "Dettaglio esecutivo; prudente adottare il 2%.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare la pendenza minima del massetto."
+  },
+  {
+   "titolo": "Efficienza minima degli apparecchi LED a pannello",
+   "esito": "vera_minore",
+   "motivo": "Capitolato: 150 lm/W per i pannelli; computo: 145 lm/W.",
+   "perche_conta": "Differenza piccola nella scelta del prodotto; prudente offrire almeno 150 lm/W.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare l'efficienza minima dei pannelli LED."
+  },
+  {
+   "titolo": "Filtri dei recuperatori VMC",
+   "esito": "falsa",
+   "motivo": "La citazione dei filtri G4 nel computo non è stata ritrovata.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numero di serramenti per il cappotto dei risvolti",
+   "esito": "falsa",
+   "motivo": "Basi diverse: 45 serramenti per i perimetri delle spallette, 43 finestre per i sovradavanzali (68 m); le lunghezze non sono le stesse (265,2 m e 68 m).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Apparecchi del relamping",
+   "esito": "vera_minore",
+   "motivo": "Il capitolato parla di 84 apparecchi 'interni', ma nel computo gli 84 comprendono 6 proiettori esterni (50+18+10+6).",
+   "perche_conta": "La quantità totale coincide; cambia solo la classificazione.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che gli 84 apparecchi comprendono i 6 proiettori esterni."
+  },
+  {
+   "titolo": "Spessore isolante del tetto rovescio (da verificare)",
+   "esito": "falsa",
+   "motivo": "Non provata: il sovrapprezzo di 8,80 corrisponde a 8 cm in più con sfrido 10%, compatibile con uno strato da 110 mm sopra una base di 30 mm; l'altro strato può stare in altra voce.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Oneri della sicurezza nel computo e nel quadro economico",
+   "esito": "falsa",
+   "motivo": "Basi diverse: 13.363,32 è la sola SpCat 1; 19.315,06 aggiunge 5.951,74 di oneri intrinseci.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Collocazione della manodopera nel quadro economico",
+   "esito": "vera_minore",
+   "motivo": "Stesso importo, indicato 'compreso in A.1' nel QE e come 'A.3' in altri elaborati.",
+   "perche_conta": "Non cambia il prezzo: la manodopera resta 68.756,21.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che la manodopera di 68.756,21 è compresa nei 210.354,06."
+  },
+  {
+   "titolo": "Flusso minimo LED a pannello 600x600",
+   "esito": "vera_minore",
+   "motivo": "Il valore 4.000 lm è nell'elaborato 05 (incidenza manodopera); analisi prezzi e computo indicano 2.500 lm. Con 17 W e 145 lm/W, 4.000 lm non sono raggiungibili.",
+   "perche_conta": "Rischio di quotare il prodotto sbagliato.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il flusso minimo del pannello LED 600x600 (2.500 lm)."
+  },
+  {
+   "titolo": "Flusso minimo plafoniera stagna LED IP65",
+   "esito": "vera_minore",
+   "motivo": "Analisi prezzi 2.700 lm; elaborato 05: 5.000 lm, non raggiungibili con 18 W e 150 lm/W.",
+   "perche_conta": "Rischio di quotare il prodotto sbagliato.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il flusso minimo della plafoniera stagna (2.700 lm)."
+  },
+  {
+   "titolo": "Quota di energia da fonti rinnovabili",
+   "esito": "falsa",
+   "motivo": "Basi diverse: 77,6% su riscaldamento e ACS; 86,7% è la quota FER complessiva dell'APE.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Esito del requisito edificio a energia quasi zero (II.D)",
+   "esito": "vera_rilevante",
+   "motivo": "La diagnosi dichiara sia che il requisito nZEB non è soddisfatto (74,2 contro 66,0) sia che è verificato (29,92 contro 64,42).",
+   "perche_conta": "L'incentivo di 270.161,75 euro (94% dell'investimento) dipende dal requisito nZEB.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare, con la relazione di calcolo, che il progetto a base di gara soddisfa il requisito nZEB per l'intervento II.D e di correggere la diagnosi."
+  },
+  {
+   "titolo": "Consumo di gas in uso reale",
+   "esito": "vera_rilevante",
+   "motivo": "La stessa diagnosi indica 98 e 744 Sm3/anno di gas residuo.",
+   "perche_conta": "Il costo dell'energia residua è dentro il canone fisso: con 744 Sm3 il margine del concessionario si riduce molto.",
+   "domanda_alla_stazione_appaltante": "Si chiede quale consumo di gas post intervento (98 o 744 Sm3/anno) è assunto per canone, PEF e risparmio garantito."
+  },
+  {
+   "titolo": "Foglio catastale",
+   "esito": "falsa",
+   "motivo": "'1286-1288' è la forma abbreviata di 1286-1287-1288.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ambito degli interventi del Conto Termico",
+   "esito": "vera_rilevante",
+   "motivo": "La bozza di convenzione elenca II.A, II.E, II.F e III.D come interventi distinti; il report CT 3.0 li fa confluire nell'unico II.D, non cumulabile.",
+   "perche_conta": "Qualificazione dell'intervento e importo dell'incentivo cambiano; un errore nella richiesta al GSE mette a rischio le entrate.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che l'istanza al GSE è per il solo intervento II.D e di allineare la convenzione."
+  },
+  {
+   "titolo": "Costo della manodopera",
+   "esito": "vera_minore",
+   "motivo": "68.756,21 + 6.137,94 = 74.894,15 (elaborato 05), non 70.236,79 come nell'Allegato 3-bis.",
+   "perche_conta": "La quota non ribassabile di 68.756,21 non cambia.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare la manodopera complessiva (74.894,15 o 70.236,79)."
+  },
+  {
+   "titolo": "Spese ammissibili per il Conto Termico 3.0",
+   "esito": "falsa",
+   "motivo": "Cose diverse: 269.177,11 sono lavori più spese tecniche incentivate; 49.401,00 sono le sole prestazioni professionali con cassa e IVA.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo non coperto dall'incentivo",
+   "esito": "vera_minore",
+   "motivo": "Differenza di 1 centesimo da arrotondamento.",
+   "perche_conta": "Irrilevante.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare l'importo di 16.326,83."
+  },
+  {
+   "titolo": "Totale costi della sicurezza nella bozza",
+   "esito": "vera_minore",
+   "motivo": "Le voci SpCat 1-7 elencate sommano circa 18.630 euro; mancano 684,67 euro, verosimilmente SpCat 8 e 9 non riportate.",
+   "perche_conta": "Dettaglio di sicurezza; il totale non ribassabile resta 19.315,06.",
+   "domanda_alla_stazione_appaltante": "Si chiede di riportare gli oneri intrinseci delle SpCat 8 e 9 e confermare il totale di 19.315,06."
+  },
+  {
+   "titolo": "Oneri intrinseci della sicurezza nel PSC",
+   "esito": "vera_minore",
+   "motivo": "Le voci SpCat 2-7 del PSC sommano 5.267,07 contro 5.951,74 dichiarati.",
+   "perche_conta": "Dettaglio del PSC; il totale della sicurezza non cambia.",
+   "domanda_alla_stazione_appaltante": "Si chiede di integrare nel PSC le voci mancanti (684,67 euro)."
+  },
+  {
+   "titolo": "Quota di remunerazione dell'investimento nel canone",
+   "esito": "vera_minore",
+   "motivo": "4.454,88/5.500 = 81,0%, non 75,8%; anche gli altri pesi non rispecchiano la composizione del PEF.",
+   "perche_conta": "Incide, in misura contenuta, sulla revisione del canone per 20 anni.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare i pesi della formula di revisione del canone."
+  },
+  {
+   "titolo": "Quota di gestione del canone",
+   "esito": "vera_minore",
+   "motivo": "774+108+131+33 = 1.046 contro 1.045,12: arrotondamento.",
+   "perche_conta": "Irrilevante.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare la quota di gestione di 1.045,12."
+  },
+  {
+   "titolo": "Rimozione dell'amianto: oneri",
+   "esito": "falsa",
+   "motivo": "I due testi concordano: la bonifica non è compresa nel computo e va trattata come variante; l'incertezza è gestita nei punti da chiarire.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Decurtazione massima del canone mensile",
+   "esito": "falsa",
+   "motivo": "La citazione con la base di 750 euro al mese non è stata ritrovata.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riduzione dell'energia primaria non rinnovabile",
+   "esito": "falsa",
+   "motivo": "Basi diverse: 83,3% in uso reale senza credito fotovoltaico; 96% sull'indice EPgl,nren dell'APE in condizioni standard.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Costo dell'energia residua post intervento",
+   "esito": "vera_rilevante",
+   "motivo": "La matrice dei rischi indica 881,85 euro/anno e, nella stessa riga, 1.029 (elettricità) + 818 (gas) = 1.847 euro.",
+   "perche_conta": "L'energia residua è a carico del concessionario nel canone fisso: circa 965 euro/anno in più, quasi 19.000 euro in 20 anni, più del cofinanziamento di 16.327 euro.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il costo annuo dell'energia residua post intervento e i consumi elettrici e di gas su cui è calcolato."
+  },
+  {
+   "titolo": "Costi di gestione e manutenzione annui",
+   "esito": "vera_minore",
+   "motivo": "Il testo del PEF indica 334,09 euro/anno, il conto economico 163; il 20% di 16.326,83 diviso 20 anni dà 163,27.",
+   "perche_conta": "Errore nel PEF del proponente; il concorrente deve stimare da sé la manutenzione, che appare molto bassa in entrambi i casi.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il costo annuo di gestione e manutenzione assunto nel PEF."
+  },
+  {
+   "titolo": "Quota annua del contributo Conto Termico",
+   "esito": "vera_minore",
+   "motivo": "Testo: 10.996,56; conto economico: 13.508 (270.161,75/20).",
+   "perche_conta": "Errore contabile del PEF di proposta; il concorrente presenta un proprio PEF.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare la quota annua di contributo corretta."
+  },
+  {
+   "titolo": "IVA sull'investimento",
+   "esito": "falsa",
+   "motivo": "31.875,29 = 10% sui lavori (22.966,91) + 22% sulle prestazioni (8.908,38); le altre somme a disposizione non sono soggette a IVA.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Somme a disposizione e spese sostenute",
+   "esito": "falsa",
+   "motivo": "Cose diverse: 56.819,46 = 286.488,58 - 229.669,12; 302.037,03 sono le spese sostenute IVA inclusa.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riduzione della potenza installata del relamping",
+   "esito": "falsa",
+   "motivo": "Non c'è contrasto rilevante: 50% è il requisito minimo, 52% il valore di progetto che lo rispetta.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Incentivo e spese ammesse: arrotondamento",
+   "esito": "vera_minore",
+   "motivo": "Differenze di 1 centesimo da arrotondamento.",
+   "perche_conta": "Irrilevante.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare gli importi arrotondati."
+  },
+  {
+   "titolo": "Ambito delle opere: VMC e isolamento del solaio P0",
+   "esito": "vera_minore",
+   "motivo": "Il PSC calcola gli oneri intrinseci solo per le SpCat 2-7, escludendo VMC (8) e solaio (9); l'assenza dall'elenco opere non è verificabile per intero nel contesto troncato.",
+   "perche_conta": "PSC e cronoprogramma andranno integrati nel progetto esecutivo.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare che PSC e cronoprogramma comprendono VMC e isolamento del solaio P0."
+  },
+  {
+   "titolo": "Cronoprogramma: chiusura lavori al 30/09/2027",
+   "esito": "falsa",
+   "motivo": "Le fasi 3.1-3.3 sono indicate tutte nella stessa 'fase finale di 20 giorni' di settembre; il capitolato tecnico conferma un unico blocco di 20 giorni.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo della concessione",
+   "esito": "falsa",
+   "motivo": "Il contesto riporta 'ex art. 193', non art. 36; il richiamo al D.Lgs. 102/2014 per il contratto EPC è complementare.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Sede legale di New Energy S.r.l.",
+   "esito": "vera_minore",
+   "motivo": "Il modello di dichiarazione indica come sede legale San Giovanni Teatino; gli altri documenti indicano Milano (San Giovanni Teatino è la sede commerciale).",
+   "perche_conta": "Il modello va firmato dal concorrente e individua il beneficiario del rimborso spese.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare la sede legale di New Energy da indicare nel modello di impegno al rimborso."
+  },
+  {
+   "titolo": "Importo base di gara sul portale",
+   "esito": "falsa",
+   "motivo": "Basi diverse: 360.846,69 = 380.161,75 (valore concessione) - 19.315,06 (sicurezza); 229.669,12 sono i soli lavori.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Valore complessivo della concessione",
+   "esito": "falsa",
+   "motivo": "Cose diverse: 380.161,75 = canone 20 anni + incentivo; 286.488,58 è l'investimento del quadro economico.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Risparmio di energia primaria (SPEC)",
+   "esito": "vera_minore",
+   "motivo": "96.655 - 16.134 = 80.521 kWh (83,3%), non 67.852.",
+   "perche_conta": "Errore descrittivo sul risparmio e sui tep; la soglia garantita è almeno il 30%.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il risparmio annuo di progetto in kWh."
+  },
+  {
+   "titolo": "CO2 evitata",
+   "esito": "vera_minore",
+   "motivo": "27,21 kg/m2 x 553,73 m2 = circa 15,07 t, non 13,45.",
+   "perche_conta": "Dato ambientale descrittivo.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare le tonnellate di CO2 evitate."
+  },
+  {
+   "titolo": "Riduzione energia primaria e CO2 nelle conclusioni",
+   "esito": "vera_minore",
+   "motivo": "Le conclusioni (70%, 85,8%) riprendono uno scenario diverso da quello del corpo del testo (83,3%, 96,1%).",
+   "perche_conta": "Conferma l'esistenza di due serie di risultati energetici nei documenti; l'effetto economico è nelle voci su gas ed energia residua.",
+   "domanda_alla_stazione_appaltante": "Si chiede quali risultati energetici sono quelli di progetto."
+  },
+  {
+   "titolo": "Spesa energetica post intervento e canone",
+   "esito": "falsa",
+   "motivo": "Non è una contraddizione: 881,85 è la spesa energetica, il canone è una voce distinta.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Differenza tra spesa energetica ante e canone",
+   "esito": "vera_minore",
+   "motivo": "9.359,55 - 5.500 = 3.859,55; 359,55 nella specifica è un refuso.",
+   "perche_conta": "Il canone di 5.500 è concorde.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il canone di 5.500 euro e la differenza di 3.859,55."
+  },
+  {
+   "titolo": "Incidenza percentuale degli oneri di sicurezza",
+   "esito": "vera_minore",
+   "motivo": "19.315,06/229.669,12 = 8,41%, non 9,15%.",
+   "perche_conta": "Percentuale errata; l'importo resta invariato.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare l'importo degli oneri di 19.315,06."
+  },
+  {
+   "titolo": "Categoria catastale dell'immobile",
+   "esito": "falsa",
+   "motivo": "Cose diverse: E.7 è la destinazione d'uso energetica, A/4 la categoria catastale.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Materiale dei risvolti sulle spallette",
+   "esito": "vera_minore",
+   "motivo": "La relazione CAM (e il capitolato speciale) prevedono risvolti in EPS 30 mm; il PSC li descrive insieme ai pannelli in lana di roccia.",
+   "perche_conta": "Dettaglio di materiale su circa 66 m2; rileva per la reazione al fuoco.",
+   "domanda_alla_stazione_appaltante": "Si chiede di confermare il materiale dei risvolti sulle spallette (EPS o lana di roccia)."
+  },
+  {
+   "titolo": "Superficie dei risvolti",
+   "esito": "falsa",
+   "motivo": "76,25 = 66,30 netti + 15% di sfrido: stessa superficie.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ambiguità sulla ventilazione meccanica nel capitolato tecnico",
+   "esito": "falsa",
+   "motivo": "Duplicato della voce 'Ventilazione meccanica controllata (VMC)', già valutata vera_rilevante.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Percentuale di ribasso sui lavori",
+   "esito": "tenere",
+   "motivo": "Il disciplinare chiede il ribasso sul canone, il capitolato speciale applica un ribasso d'asta ai lavori: chiarire."
+  },
+  {
+   "titolo": "CUP e CIG nel capitolato",
+   "esito": "scartare",
+   "motivo": "CUP e CIG sono noti da disciplinare e portale; campo vuoto senza effetti."
+  },
+  {
+   "titolo": "Campi da compilare nella bozza di convenzione",
+   "esito": "tenere",
+   "motivo": "Penali (coefficiente k), SAL, prezzo dell'energia per il M&V e foro in bianco incidono sul rischio."
+  },
+  {
+   "titolo": "Baseline energetica non verificata",
+   "esito": "tenere",
+   "motivo": "Baseline senza bollette del gas: rischio diretto sul risparmio garantito e sul canone."
+  },
+  {
+   "titolo": "Potenza contrattuale del gas",
+   "esito": "tenere",
+   "motivo": "Tenere correggendo il titolo: i 6 kW sono potenza contrattuale ELETTRICA, non del gas; la punta stimata è 13-15 kW."
+  },
+  {
+   "titolo": "Prezziario di riferimento",
+   "esito": "scartare",
+   "motivo": "Il capitolato consente l'uso transitorio dei prezzari fino al 30 giugno successivo; nessun effetto concreto sull'offerta."
+  },
+  {
+   "titolo": "Amianto sulle guaine del terrazzo",
+   "esito": "tenere",
+   "motivo": "Bonifica non prezzata e possibile slittamento del terrazzo all'estate successiva."
+  },
+  {
+   "titolo": "Condizioni di consegna dei lavori",
+   "esito": "tenere",
+   "motivo": "Consegna subordinata a progetto esecutivo e istanza GSE: rischio sulla finestra estiva e sull'incentivo."
+  },
+  {
+   "titolo": "Requisito ESCo, lettera a)",
+   "esito": "tenere",
+   "motivo": "Nota redazionale rimasta nel disciplinare sul requisito di fatturato ESCo: rischio di esclusione."
+  },
+  {
+   "titolo": "Antimafia: procura competente",
+   "esito": "scartare",
+   "motivo": "Riguarda la dichiarazione del proponente; nessun effetto sull'offerta, e Pescara non compare nel contesto."
+  },
+  {
+   "titolo": "Relazione tecnica art. 8 citata nella relazione CAM",
+   "esito": "scartare",
+   "motivo": "Il testo cita D.Lgs. 192/2005 e DM 28/10/2025 correttamente: nessuna anomalia."
+  },
+  {
+   "titolo": "Rating delle compagnie e massimali RC",
+   "esito": "scartare",
+   "motivo": "Duplicato dei campi in bianco della bozza; si compila prima della stipula."
+  },
+  {
+   "titolo": "Requisito giovane professionista",
+   "esito": "tenere",
+   "motivo": "Condizione di partecipazione; il testo chiede almeno un giovane professionista tra i progettisti, non uno per operatore."
+  },
+  {
+   "titolo": "Versione dei documenti sul portale",
+   "esito": "scartare",
+   "motivo": "Controllo interno, non un punto della gara; nessuna rettifica risulta."
+  },
+  {
+   "titolo": "Conflitto di interessi nella diagnosi energetica",
+   "esito": "scartare",
+   "motivo": "Avvertenza già coperta dalla baseline non verificata."
+  },
+  {
+   "titolo": "Rischio di mancato riconoscimento del II.D",
+   "esito": "tenere",
+   "motivo": "Se il GSE non riconosce II.D l'incentivo si riduce; verificare chi sopporta la differenza."
+  },
+  {
+   "titolo": "Sensibilità del VAN al canone",
+   "esito": "tenere",
+   "motivo": "VAN circa zero a 5.500 euro: ogni ribasso sul canone porta il VAN del proponente in negativo."
+  },
+  {
+   "titolo": "Rimborso IVA e fiscalità del PEF",
+   "esito": "scartare",
+   "motivo": "Ipotesi di tesoreria del PEF di proposta; ogni concorrente redige il proprio."
+  },
+  {
+   "titolo": "Rimborso spese al proponente",
+   "esito": "tenere",
+   "motivo": "Costo certo per l'aggiudicatario diverso dal proponente: 7.162,21 oltre IVA entro 15 giorni."
+  },
+  {
+   "titolo": "Copertura solare e risparmio con falda",
+   "esito": "scartare",
+   "motivo": "Dettaglio progettuale; la soluzione prevista (terrazzo piano) rispetta la soglia."
+  },
+  {
+   "titolo": "Base grafica dello stato di fatto",
+   "esito": "scartare",
+   "motivo": "Il contesto non dice che il rilievo è non verificato; il sopralluogo è comunque obbligatorio."
+  },
+  {
+   "titolo": "Limite di mandata delle pompe di calore",
+   "esito": "scartare",
+   "motivo": "Dopo l'isolamento la mandata scende a circa 43 °C: il limite di 60 °C non incide."
+  }
+ ],
+ "segnalazioni": [
+  "Oggi è il 29/12/2026: restano 15 giorni alle offerte (13/01/2027). Sopralluogo da richiedere subito; il termine quesiti 09/01/2027 cade di sabato.",
+  "Il bando è datato 28/01/2027: refuso, verosimilmente 28/12/2026.",
+  "2% di 229.669,12 = 4.593,38, il disciplinare scrive 4.593,39.",
+  "Base della garanzia provvisoria: disciplinare 229.669,12, bozza di convenzione All. 14 valore della concessione. È una discordanza non presente tra le candidate: da inserire nei quesiti.",
+  "Il portale indica 'importo base' 360.846,69 (= 380.161,75 - 19.315,06): non confonderlo con i lavori; chiedere conferma della base d'asta, dato che le offerte superiori sono inammissibili.",
+  "68.756,21 + 6.137,94 = 74.894,15 e non 70.236,79 (capitolato speciale, PSC, bozza).",
+  "I documenti contengono due scenari energetici (98 Sm3 e 881,85 euro contro 744 Sm3 e circa 1.847 euro): conviene un unico quesito e una verifica tecnica indipendente prima di offrire.",
+  "Il dettaglio 'Costi di gestione' del PEF (334,09) non torna con la formula dichiarata (163,27).",
+  "Il disciplinare contiene una nota redazionale non rimossa ('verificare e valutare') e rinvia per i 270 giorni all'art. 2.6 del capitolato, mentre il termine di 120 giorni è indicato all'art. 2.8.",
+  "Il punto da chiarire sulla 'potenza contrattuale del gas' riguarda in realtà l'energia elettrica.",
+  "Foro: il termine di ricorso di 10 giorni indicato nel dato chiave va verificato (ordinariamente 30 giorni, fonte normativa esterna ai contesti)."
+ ]
+}
