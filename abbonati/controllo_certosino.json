@@ -1381,9 +1381,8 @@
   "regione": "",
   "certa": false,
   "problemi": [
-   "documenti non scaricati (nessun file trovato)"
+   "documenti non scaricati (bloccata (la piattaforma non risponde ai programmi))"
   ],
-  "senza_documenti": "dopo 5 giorni di tentativi automatici, i documenti di gara non sono pubblicati in forma pubblica alla pagina indicata dall'ente (https://portidiroma.acquistitelematici.it/tender/1122). Li ricontrolliamo ogni giorno e la scheda completa arriva appena sono pubblici.",
   "computi": []
  },
  "BE76424751": {
@@ -1490,34 +1489,53 @@
   "problemi": [],
   "computi": []
  },
+ "BE7D891B2D": {
+  "ente": "Comune di Tornareccio",
+  "giorno": "2026/12/28",
+  "regione": "",
+  "certa": true,
+  "problemi": [],
+  "computi": [
+   {
+    "file": "02 - COMPUTO METRICO ESTIMATIVO.pdf",
+    "voci": 72,
+    "somma": 328169.86,
+    "totale_scritto": 328169.86,
+    "torna": true
+   },
+   {
+    "file": "04 - CALCOLO COMPETENZE TECNICHE.pdf",
+    "voci": 0,
+    "somma": 0,
+    "totale_scritto": null,
+    "torna": null,
+    "nota": "solo quantità, senza prezzi"
+   }
+  ],
+  "valore_gara": 606742.13
+ },
  "BE7458B752": {
   "ente": "Unione Montana dei Comuni del Sangro",
   "giorno": "2026/12/28",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (mai provati)"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BE73DEABA6": {
   "ente": "Unione Montana dei Comuni del Sangro",
   "giorno": "2026/12/28",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (mai provati)"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  },
  "BE73915ED7": {
   "ente": "Unione Montana dei Comuni del Sangro",
   "giorno": "2026/12/28",
   "regione": "",
-  "certa": false,
-  "problemi": [
-   "documenti non scaricati (mai provati)"
-  ],
+  "certa": true,
+  "problemi": [],
   "computi": []
  }
 }
