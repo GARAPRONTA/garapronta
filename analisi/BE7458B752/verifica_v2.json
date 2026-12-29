@@ -1,0 +1,330 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "Disciplinare e bando concordano; 323.361,08 + 189.213,49 = 512.574,57. Attenzione: il calcolo dei corrispettivi ottiene lo stesso totale su un valore opere di € 7.525.000,00, mentre il disciplinare indica € 9.700.000,00."
+  },
+  "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+   "esito": "dubbio",
+   "nota": "Confermati PFTE € 323.361,08, PE € 189.213,49 e totale parcella € 512.574,57 (su V = € 7.525.000,00). Gli importi 'CP' € 234.011,43 e € 143.931,68 non compaiono nei contesti: non riportarli senza controllo."
+  },
+  "parte_fissa_e_parte_ribassabile": {
+   "esito": "confermato",
+   "nota": "Fissa 65% € 333.173,47, ribassabile 35% € 179.401,10. Sul portale le stesse cifre compaiono come 'Costi di sicurezza non soggetti a ribasso' e 'Importo base': sono etichette della piattaforma, il ribasso si applica a € 179.401,10."
+  },
+  "prestazioni_richieste": {
+   "esito": "confermato",
+   "nota": "PFTE, PE e CSP confermati. Il DIP cita rilievi, studio idrologico-idraulico, progetto del monitoraggio e BIM; 'indagini' e 'supporto al RUP' non compaiono nei contesti."
+  },
+  "prestazioni_opzionali": {
+   "esito": "confermato",
+   "nota": "Nei contesti non risultano prestazioni opzionali; il disciplinare esclude clausole di modifica (art. 5), mentre il bando richiama modifiche ai sensi dell'art. 120 del Codice."
+  },
+  "id_opere_classi_categorie_importi": {
+   "esito": "dubbio",
+   "nota": "S.04, G 0,90, P 4,60% e € 9.700.000,00 risultano da disciplinare, capitolato informativo e determina 54. Il calcolo dei corrispettivi (che determina il compenso) usa invece V = € 7.525.000,00, cioè i soli lavori del Lotto 1 del DIP."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "200 giorni (100 PFTE + 100 PE e CSP) secondo disciplinare e bando. Il DIP indica tempi diversi per il Lotto 1; il capitolato (art. 2) fa prevalere il disciplinare sul DIP."
+  },
+  "tempi_di_consegna_per_fase": {
+   "esito": "dubbio",
+   "nota": "Disciplinare: 100 + 100 giorni. Il DIP è incoerente anche al suo interno: il prospetto 9.4 indica PFTE 120 gg e PE 180 gg (Lotto 1), il par. 12.2 indagini e PFTE 180 gg e PE 120 gg; lotti 2-4: 90 + 90 gg."
+  },
+  "gruppo_di_lavoro_figure_professionali": {
+   "esito": "confermato",
+   "nota": "Figure confermate da disciplinare e capitolato informativo; per le figure BIM è richiesta certificazione UNI 11337-7."
+  },
+  "fatturato_o_copertura_assicurativa": {
+   "esito": "confermato",
+   "nota": "Le due modalità alternative sono confermate dal disciplinare, par. 9.3."
+  },
+  "servizi_analoghi": {
+   "esito": "dubbio",
+   "nota": "Il disciplinare fissa 1 volta l'importo lavori con € 9.700.000,00 per S.04: è il valore da usare. Il riferimento a € 7.525.000,00 nella determina 320 non è verificato (la citazione non è stata ritrovata); il dato trova riscontro solo come valore V del calcolo dei corrispettivi. La non frazionabilità non compare nei contesti."
+  },
+  "servizi_di_punta": {
+   "esito": "confermato",
+   "nota": "Il termine non è usato; il criterio A (max 10 punti) valuta due servizi analoghi."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "OEPV: 90 punti tecnica e 10 economica; ribasso sulla sola quota del 35%."
+  },
+  "criteri_offerta_tecnica_punteggi": {
+   "esito": "confermato",
+   "nota": "A 10, B 70 (25+20+25), C 3, D 1, E 6 = 90. La determina 54 indica anche una soglia di sbarramento di 45/90 punti, calcolata prima della riparametrazione: va riportata nella scheda."
+  },
+  "sopralluogo": {
+   "esito": "dubbio",
+   "nota": "Obbligatorio a pena di esclusione. Bando: prenotazione entro 10 giorni dalla pubblicazione (se 24/12/2026, scade domenica 03/01/2027); portale: 07/01/2027 12:00. Prenotare subito, comunque entro il 03/01."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "11/01/2027 ore 12:00, apertura 21/01/2027 ore 16:00. Sul portale c'è un avviso 'Modifica termini di gara' del 28/12/2026 di contenuto non letto: controllarlo prima di pianificare."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "Portale: 04/01/2027 ore 12:00, coerente con i 7 giorni del disciplinare. Le risposte sono garantite almeno 6 giorni prima della scadenza (circa 05/01/2027)."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Confermato: provvisoria non dovuta (bando, art. 106 c.11); definitiva e RC professionale alla stipula. Il riferimento all'art. 11 nel disciplinare non è stato ritrovato; validità della polizza fino a collaudo ed estensione agli errori del progetto esecutivo non risultano dai contesti."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "Comune di Sant'Eusanio del Sangro; stazione appaltante C.U.C. Unione Montana. RUP Dott. Daniel Urbisci (determina 54, DIP, calcolo corrispettivi), supporto Ing. Luigi Iezzi; il portale indica come RUP D'Orazio, che negli atti è il responsabile della fase di affidamento."
+  },
+  "foro_controversie": {
+   "esito": "confermato",
+   "nota": "TAR Abruzzo - Pescara per la gara, Foro di Chieti per il contratto."
+  },
+  "subappalto": {
+   "esito": "confermato",
+   "nota": "Progettazione non subappaltabile; ammesse le attività elencate; quota PMI almeno 20% delle prestazioni subappaltate, salvo motivazione."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Termine di ricezione delle offerte",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare parla di termine non inferiore a 30 giorni (art. 84), bando e determina 54 di termini ridotti a non meno di 15 giorni per urgenza (art. 71 c.3). La data di scadenza è però la stessa: 11/01/2027 ore 12:00. Dalla pubblicazione del 24/12 i giorni sono circa 18, quindi la frase del disciplinare è un refuso.",
+   "perche_conta": "La scadenza non cambia; il tempo effettivo per preparare l'offerta è breve e include le festività.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il termine è ridotto ai sensi dell'art. 71, comma 3, e che la scadenza resta l'11/01/2027 ore 12:00?"
+  },
+  {
+   "titolo": "Struttura dell'appalto: lotto unico o quattro lotti",
+   "esito": "vera_rilevante",
+   "motivo": "La determina 54 dichiara lotto unico (unico corpo d'opera); il DIP rev. 8 del 18/12/2026 divide l'intervento in quattro progetti funzionalmente indipendenti, con il Lotto 1 ulteriormente in sub-lotti. Il titolo sul portale dice 'lotto 1'. La frase del disciplinare sul lotto unico non è stata ritrovata, ma il contrasto risulta comunque da determina e DIP.",
+   "perche_conta": "Decide quanti progetti, quadri economici ed elaborati sono compresi nel compenso: solo il Lotto 1 (€ 7.525.000,00 di lavori) o tutti e quattro (€ 9.700.000,00).",
+   "domanda_alla_stazione_appaltante": "L'incarico comprende solo il Lotto 1 (C.da Tori) o anche i lotti 2, 3 e 4 previsti dal DIP? Quali elaborati e quadri economici separati sono compresi nel corrispettivo di € 512.574,57?"
+  },
+  {
+   "titolo": "Tempo PFTE Lotto 1",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare: PFTE 100 giorni. DIP prospetto 9.4: 120 giorni per il Lotto 1; DIP par. 12.2: 180 giorni per indagini e PFTE. Il capitolato fa prevalere il disciplinare sul DIP.",
+   "perche_conta": "Cambia il cronoprogramma, il rischio di penali e l'organizzazione di indagini e rilievi.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il termine vincolante per il PFTE è di 100 giorni e non i 120 o 180 giorni indicati nel DIP? Indagini e rilievi sono compresi nei 100 giorni?"
+  },
+  {
+   "titolo": "Tempo PE Lotto 1",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare: PE e PSC 100 giorni. DIP prospetto 9.4: 180 giorni per il Lotto 1; DIP par. 12.2: 120 giorni.",
+   "perche_conta": "Cambia il cronoprogramma e il rischio di penali.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il termine vincolante per PE e PSC è di 100 giorni e da quale evento decorre?"
+  },
+  {
+   "titolo": "Tempi complessivi PFTE e PE (DIP vs CI)",
+   "esito": "vera_minore",
+   "motivo": "Stesso tema delle due voci sui tempi di PFTE e PE: il DIP par. 12.2 (180 e 120 giorni) è diverso anche dal prospetto 9.4 dello stesso DIP (120 e 180). Assorbita nelle voci precedenti.",
+   "perche_conta": "Conferma che i tempi del DIP non sono affidabili; nessun effetto ulteriore rispetto alle voci precedenti.",
+   "domanda_alla_stazione_appaltante": "Quali tempi del DIP (par. 9.4 o 12.2) si intendono superati dal disciplinare?"
+  },
+  {
+   "titolo": "Ripartizione PFTE del Lotto 1",
+   "esito": "falsa",
+   "motivo": "Perimetri diversi: € 323.361,08 comprende rilievi, PFTE, studio ambientale, quota di integrazione e CSP, monitoraggio e BIM; la voce I1 del DIP (€ 188.838,76) è la sola progettazione PFTE.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ripartizione PE del Lotto 1",
+   "esito": "falsa",
+   "motivo": "Perimetri diversi: € 189.213,49 comprende progetto esecutivo, quota di integrazione e CSP e BIM; la voce I2 del DIP (€ 123.198,40) è la sola progettazione esecutiva.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo dei lavori S.04",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare, capitolato informativo e determina 54 indicano € 9.700.000,00 per S.04; il calcolo dei corrispettivi del 18/12/2026, riferito al Lotto 1, usa V = € 7.525.000,00 e arriva esattamente al compenso a base di gara di € 512.574,57. La citazione della determina 320 non è stata ritrovata.",
+   "perche_conta": "O il compenso è calcolato su un valore opere inferiore di € 2.175.000,00 a quello da progettare (tema di equo compenso), o l'incarico riguarda solo il Lotto 1 e il requisito sui servizi analoghi è sovradimensionato.",
+   "domanda_alla_stazione_appaltante": "Il valore delle opere da progettare è € 9.700.000,00 o € 7.525.000,00? Se è € 9.700.000,00, perché il corrispettivo è calcolato su € 7.525.000,00 e si intende adeguarlo? Se è € 7.525.000,00, il requisito dei servizi analoghi viene rettificato?"
+  },
+  {
+   "titolo": "Parametro P (specificità della prestazione)",
+   "esito": "falsa",
+   "motivo": "Il valore 4,77581368% (determina 320) non è stato ritrovato nei contesti. L'eventuale differenza dipenderebbe comunque dal valore opere (P = 0,03 + 10/V^0,4), già trattato nella voce sull'importo dei lavori.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Importo di riferimento per il requisito di servizi S.04",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare fissa espressamente il requisito su € 9.700.000,00; il modello di dichiarazione non ripete la cifra, senza contraddirla. L'importo di € 7.525.000,00 è il V del calcolo corrispettivi, non un requisito: la questione è assorbita dalla voce sull'importo dei lavori.",
+   "perche_conta": "Il concorrente deve dimostrare € 9.700.000,00 in S.04 salvo rettifica.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il requisito minimo dei servizi analoghi in S.04 è di € 9.700.000,00?"
+  },
+  {
+   "titolo": "Denominazione delle quote 65% e 35%",
+   "esito": "vera_minore",
+   "motivo": "Importi identici; cambia solo il nome delle quote tra determina 320 ('equo compenso' e 'spese e oneri accessori') e determina 54 ('prezzo fisso' e 'soggetta a ribasso').",
+   "perche_conta": "Nessun effetto sull'offerta: il ribasso si applica a € 179.401,10.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il ribasso si applica solo alla quota di € 179.401,10?"
+  },
+  {
+   "titolo": "Importi sul portale",
+   "esito": "vera_minore",
+   "motivo": "Sono le stesse cifre inserite in campi standard della piattaforma: 'Importo base' è la quota ribassabile 35% e 'Costi di sicurezza non soggetti a ribasso' è la quota fissa 65%.",
+   "perche_conta": "Non cambia il prezzo, ma le etichette possono indurre in errore nella compilazione dell'offerta economica sulla piattaforma.",
+   "domanda_alla_stazione_appaltante": "Si conferma che € 333.173,47 è la quota fissa del compenso (non costi di sicurezza) e che il ribasso va indicato su € 179.401,10?"
+  },
+  {
+   "titolo": "Nome e ruolo del RUP",
+   "esito": "vera_minore",
+   "motivo": "Il portale indica 'RUP D'Orazio Danilo', mentre determina 54, DIP e calcolo corrispettivi indicano RUP il Dott. Daniel Urbisci (D'Orazio è responsabile della fase di affidamento). Non è confermato che il calcolo corrispettivi indichi Iezzi come RUP: è il supporto al RUP. 'Urbusci' nel capitolato informativo è un refuso.",
+   "perche_conta": "Rileva solo per intestazioni e corrispondenza.",
+   "domanda_alla_stazione_appaltante": "Si conferma che il RUP è il Dott. Daniel Urbisci?"
+  },
+  {
+   "titolo": "Decisione a contrarre del Comune",
+   "esito": "vera_minore",
+   "motivo": "Il capitolato informativo cita la decisione a contrarre n. 161 del 14/12/2026, bando e determina 54 la n. 320 del 22/12/2026.",
+   "perche_conta": "Solo riferimento amministrativo, senza effetti sull'offerta.",
+   "domanda_alla_stazione_appaltante": "Qual è la decisione a contrarre del Comune da citare: n. 320 del 22/12/2026?"
+  },
+  {
+   "titolo": "Ordine di prevalenza dei documenti",
+   "esito": "falsa",
+   "motivo": "La citazione del capitolato informativo sull'ordine di prevalenza non è stata ritrovata: il contrasto non è verificabile.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo dell'incremento BIM 10%",
+   "esito": "falsa",
+   "motivo": "Il contesto del disciplinare riporta 'art. 2, c. 5, Allegato I.13', come il bando: il riferimento all'art. 5 non è confermato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo della garanzia provvisoria",
+   "esito": "falsa",
+   "motivo": "La citazione del disciplinare (art. 11) non è stata ritrovata; in ogni caso la garanzia provvisoria non è dovuta.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Riferimento normativo dell'anticipazione 10%",
+   "esito": "falsa",
+   "motivo": "La citazione del disciplinare non è stata ritrovata; l'anticipazione del 10% non è in discussione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Decorrenza dei termini per PE e PSC",
+   "esito": "vera_minore",
+   "motivo": "La determina 320 fa decorrere PFTE e PE dalle rispettive comunicazioni del RUP; disciplinare e capitolato informativo dalla stipula o dall'avvio, con la fase PE dopo l'approvazione del PFTE. I tempi di approvazione non sono comunque computati. Per la gara vale il disciplinare.",
+   "perche_conta": "Riguarda il solo modo di contare le fasi; la durata di 100 + 100 giorni non cambia.",
+   "domanda_alla_stazione_appaltante": "Si conferma che i 100 giorni del PE decorrono dalla comunicazione di avvio della fase dopo l'approvazione del PFTE?"
+  },
+  {
+   "titolo": "Termine per richiedere il sopralluogo",
+   "esito": "vera_rilevante",
+   "motivo": "Bando: prenotazione entro 10 giorni dalla pubblicazione (se 24/12/2026, domenica 03/01/2027); portale: richiesta entro 07/01/2027 12:00. Sul portale risulta una 'Modifica termini di gara' del 28/12 di contenuto non letto, che potrebbe spiegare la differenza.",
+   "perche_conta": "Il sopralluogo è obbligatorio a pena di esclusione: chi conta sul 07/01 rischia se vale il termine dei 10 giorni.",
+   "domanda_alla_stazione_appaltante": "Si conferma che la richiesta di sopralluogo può essere presentata fino al 07/01/2027 ore 12:00?"
+  },
+  {
+   "titolo": "Sub-criteri citati per il sopralluogo",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare richiama i criteri B.3 e B.4, ma il criterio B ha solo B.1, B.2 e B.3 (25+20+25 = 70): B.4 è un refuso.",
+   "perche_conta": "I punteggi non cambiano.",
+   "domanda_alla_stazione_appaltante": "Si conferma che non esiste un sub-criterio B.4?"
+  },
+  {
+   "titolo": "Contributo ANAC",
+   "esito": "falsa",
+   "motivo": "Dati diversi: € 410,00 è il contributo ANAC che il Comune (stazione appaltante) liquida; € 77,00 è quello a carico dell'operatore economico.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Codice gara sul portale",
+   "esito": "falsa",
+   "motivo": "Numero scheda e parametro dell'indirizzo web sono identificativi interni della piattaforma, non lo stesso dato; nessun effetto sulla gara.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG",
+   "esito": "falsa",
+   "motivo": "I modelli sono stati redatti prima dell'acquisizione del CIG; il portale riporta il CIG BE7458B752, che non contraddice i modelli.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Foro competente",
+   "esito": "falsa",
+   "motivo": "Ambiti diversi e coerenti: TAR Pescara per la procedura di gara, Foro di Chieti per il contratto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Avviso 'Modifica termini di gara' del 28/12/2026",
+   "esito": "tenere",
+   "motivo": "Il contenuto non è leggibile dai contesti: scaricarlo dal portale perché può cambiare scadenze (anche sopralluogo)."
+  },
+  {
+   "titolo": "Scadenza chiarimenti 04/01/2027 ore 12:00",
+   "esito": "scartare",
+   "motivo": "Coerente con il disciplinare (7 giorni prima della scadenza); è un dato, non un dubbio."
+  },
+  {
+   "titolo": "Lotto 1 da articolare in sub-lotti funzionali fin dal PFTE",
+   "esito": "tenere",
+   "motivo": "Il DIP chiede sub-lotti da circa € 1.000.000 di lavori, finanziabili e appaltabili separatamente: incide sul carico di lavoro a parità di compenso."
+  },
+  {
+   "titolo": "Punteggio prezzo e formula non lineare nella determina 54",
+   "esito": "scartare",
+   "motivo": "'Non superiore a 30 punti' è il limite richiamato; il punteggio effettivo è 10 con a = 0,2, coerente con il resto."
+  },
+  {
+   "titolo": "Criterio C (oGI BIM) nella determina 54",
+   "esito": "scartare",
+   "motivo": "Coerente con la ripartizione dei punteggi; la soglia di sbarramento di 45/90 è segnalata a parte."
+  },
+  {
+   "titolo": "Criterio di aggiudicazione dei lavori nel DIP",
+   "esito": "scartare",
+   "motivo": "Riguarda il futuro appalto dei lavori, non questa gara di servizi."
+  },
+  {
+   "titolo": "Riferimento a 'D.Lgs. 36/2026' nel DIP",
+   "esito": "scartare",
+   "motivo": "Refuso per D.Lgs. 36/2023, senza effetti sull'offerta."
+  },
+  {
+   "titolo": "Beni culturali e altre interferenze non compilati nel DIP",
+   "esito": "tenere",
+   "motivo": "La tabella riporta segnaposto per tutti i lotti: vincoli culturali da accertare a cura del progettista, con possibile effetto su pareri, tempi e offerta tecnica (B.3)."
+  },
+  {
+   "titolo": "Riduzione dei termini a 15 giorni",
+   "esito": "scartare",
+   "motivo": "Già trattata nella voce sul termine di ricezione delle offerte."
+  },
+  {
+   "titolo": "Voce priva di contenuto",
+   "esito": "scartare",
+   "motivo": "Nessun titolo, dettaglio o citazione."
+  },
+  {
+   "titolo": "Data di pubblicazione 24/12/2026",
+   "esito": "scartare",
+   "motivo": "È un dato di riferimento, usato per calcolare il termine del sopralluogo."
+  }
+ ],
+ "segnalazioni": [
+  "Urgente (oggi 29/12/2026): prenotare il sopralluogo entro il 03/01/2027 (domenica), inviare i quesiti entro il 04/01/2027 ore 12:00; offerta entro l'11/01/2027 ore 12:00.",
+  "Aprire l'avviso 'Modifica termini di gara' del 28/12/2026 sul portale prima di diffondere la scheda: le date potrebbero essere cambiate.",
+  "La determina 54 indica una soglia di sbarramento di 45/90 punti sull'offerta tecnica, prima della riparametrazione: riportarla nella scheda.",
+  "Il disciplinare afferma che il termine di ricezione è di almeno 30 giorni, ma dalla pubblicazione del 24/12/2026 alla scadenza corrono circa 18 giorni.",
+  "Nei modelli di gara il CIG è indicato 'da individuare': usare BE7458B752.",
+  "Refusi nei documenti: criterio 'B.4' inesistente (disciplinare), 'D.Lgs 36/2026' (DIP), 'Urbusci' (capitolato informativo)."
+ ]
+}
