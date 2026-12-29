@@ -1,19 +1,19 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 29/12/2026 05:31 · 31 giorni · 947 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 29/12/2026 08:06 · 31 giorni · 955 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 650 su 947 (69%)**
+- **Lette con i documenti: 660 su 955 (69%)**
 - Sulle gare con documenti pubblici (escluse 53 a inviti): **73%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 650 |
-| nessun file trovato | 126 |
-| bloccata | 69 |
+| ok | 660 |
+| nessun file trovato | 124 |
+| bloccata | 73 |
 | documenti riservati agli invitati | 53 |
-| sito non raggiungibile ora | 38 |
+| sito non raggiungibile ora | 34 |
 | troppo lenta | 6 |
 | link senza file | 3 |
 | progetto su cloud da scaricare dall'Italia | 2 |
@@ -22,36 +22,36 @@ Ultimo aggiornamento: 29/12/2026 05:31 · 31 giorni · 947 gare di lavori (bandi
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 98 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 57 |
+| da sistemare (lettore o sito) | 97 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 58 |
 | gara a inviti (documenti solo agli invitati) | 53 |
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 41 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 38 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 43 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 34 |
 | gara già chiusa: l'ente ha tolto i documenti | 10 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 35 | 58 | bloccata 22, nessun file trovato 17, sito non raggiungibile ora 15, documenti riservati agli invitati 4 |
-| Maggioli PortaleAppalti | 135 | 22 | sito non raggiungibile ora 12, nessun file trovato 8, progetto su cloud da scaricare dall'Italia 2 |
+| Traspare | 35 | 60 | bloccata 24, nessun file trovato 17, sito non raggiungibile ora 15, documenti riservati agli invitati 4 |
+| Maggioli PortaleAppalti | 137 | 22 | sito non raggiungibile ora 12, nessun file trovato 8, progetto su cloud da scaricare dall'Italia 2 |
 | www.acquistinretepa.it | 22 | 22 | documenti riservati agli invitati 11, nessun file trovato 7, troppo lenta 4 |
 | TuttoGare | 47 | 21 | documenti riservati agli invitati 21 |
 | piattaforma.asmecomm.it | 50 | 11 | documenti riservati agli invitati 11 |
-| app.albofornitori.it | 4 | 8 | nessun file trovato 8 |
 | eprocurement.gruppofs.it | 16 | 8 | bloccata 8 |
-| intercenter.regione.emilia-romagna.it | 36 | 7 | nessun file trovato 6, troppo lenta 1 |
+| intercenter.regione.emilia-romagna.it | 37 | 7 | nessun file trovato 6, troppo lenta 1 |
+| app.albofornitori.it | 5 | 7 | nessun file trovato 7 |
 | appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 6 | documenti riservati agli invitati 6 |
 | provincia-enna.acquistitelematici.it | 1 | 6 | nessun file trovato 3, bloccata 3 |
-| cloudanac.cittametropolitana.na.it:9191 | 6 | 6 | sito non raggiungibile ora 6 |
 | plures.acquistitelematici.it | 0 | 6 | nessun file trovato 6 |
 | www.cittametropolitana.torino.it | 5 | 5 | bloccata 5 |
-| www.sintel.regione.lombardia.it | 14 | 4 | nessun file trovato 4 |
+| www.sintel.regione.lombardia.it | 15 | 4 | nessun file trovato 4 |
 | sardegnacat.regione.sardegna.it | 25 | 3 | nessun file trovato 3 |
 | acquisti.stradeanas.it | 54 | 3 | nessun file trovato 3 |
 | servizi.comune.seregno.mb.it | 0 | 3 | bloccata 3 |
 | sua-mbcmm.acquistitelematici.it | 1 | 3 | bloccata 2, nessun file trovato 1 |
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
+| cloudanac.cittametropolitana.na.it:9191 | 9 | 3 | sito non raggiungibile ora 3 |
 | publicasaspa.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | www.comune.verona.it | 1 | 3 | bloccata 2, nessun file trovato 1 |
 | mm.pro-q.it | 1 | 3 | nessun file trovato 3 |
