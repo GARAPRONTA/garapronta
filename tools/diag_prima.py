@@ -73,7 +73,7 @@ FC = con.execute("SELECT max(data) FROM tec WHERE cup IS NOT NULL AND data <= cu
 log("ultimo incarico con CUP collegato:", FC)
 
 # primo incarico tecnico per ogni opera
-con.execute("CREATE OR REPLACE TABLE primo AS SELECT cup, min(data) d1, count(DISTINCT cig) n FROM tec WHERE cup IS NOT NULL GROUP BY 1")
+con.execute("CREATE OR REPLACE TABLE primo AS SELECT cup, min(data) d1, count(DISTINCT cig) n, arg_min(proc, data) proc1, arg_min(importo, data) imp1 FROM tec WHERE cup IS NOT NULL GROUP BY 1")
 # una riga per incarico: l'opera collegata più vecchia presente in OpenCUP
 con.execute("""
 CREATE OR REPLACE TABLE inc AS
@@ -82,8 +82,8 @@ SELECT t.cig, any_value(t.data) data, any_value(t.importo) importo, any_value(t.
        bool_or(p.d1 = t.data) primo
 FROM tec t LEFT JOIN cup c USING (cup) LEFT JOIN primo p USING (cup) GROUP BY 1""")
 DIR = "proc ILIKE '%AFFIDAMENTO DIRETTO%'"
-ZONE = {"ITALIA": "true", "ABRUZZO": "(regione ILIKE 'ABRUZZO' OR sez ILIKE '%ABRUZZO%' OR prov_cig ILIKE ANY ('%AQUILA%','CHIETI','PESCARA','TERAMO'))",
-        "L'AQUILA": "(list_contains(prov_oc, 'AQ') OR prov_cig ILIKE '%AQUILA%')"}
+ZONE = {"ITALIA": "true", "ABRUZZO": "(regione ILIKE 'ABRUZZO' OR sez ILIKE '%ABRUZZO%' OR regexp_matches(upper(coalesce(prov_cig, '')), 'AQUILA|CHIETI|PESCARA|TERAMO'))",
+        "L'AQUILA": "(coalesce(list_contains(prov_oc, 'AQ'), false) OR coalesce(prov_cig, '') ILIKE '%AQUILA%')"}
 log("valori provincia nei CIG (esempi):", con.execute("SELECT prov_cig, count(*) FROM inc GROUP BY 1 ORDER BY 2 DESC LIMIT 6").fetchall())
 
 
@@ -101,6 +101,9 @@ for per, d0, d1 in (("2025 intero", "2025-01-01", "2025-12-31"), ("2024 intero",
         n, ncup, noc, n150 = q(f"SELECT count(*), count(*) FILTER (WHERE n_cup > 0), count(*) FILTER (WHERE n_oc > 0), count(*) FILTER (WHERE n_oc > 0 AND costo >= 150000) FROM inc WHERE {base}")
         log(f"\n=== {per} · {zona} · incarichi tecnici dati senza gara sotto 140 mila: {n}")
         log(f"  A. con un codice opera (CUP): {ncup} ({pc(ncup, n)}) · opera di lavori presente in OpenCUP: {noc} ({pc(noc, n)}) · opera da 150 mila in su: {n150} ({pc(n150, n)})")
+        v = q(f"""SELECT count(DISTINCT t.cig) FILTER (WHERE TRY_CAST(substr(t.cup, 5, 2) AS INT) BETWEEN 10 AND 21), count(DISTINCT t.cig)
+                  FROM tec t JOIN inc i USING (cig) WHERE i.n_cup > 0 AND i.n_oc = 0 AND {' AND '.join('i.' + x if x.startswith(('data', 'importo')) else x for x in [f"data BETWEEN DATE '{d0}' AND DATE '{d1}'", "importo < 140000"])} AND i.proc ILIKE '%AFFIDAMENTO DIRETTO%' AND {wz.replace('regione', 'i.regione').replace('sez', 'i.sez').replace('prov_cig', 'i.prov_cig').replace('prov_oc', 'i.prov_oc')}""")
+        log(f"     codice opera non trovato tra i lavori dal 2022: {v[1]}, di cui con codice di anni precedenti (2010-2021): {v[0]}")
         for nome, extra in (("tutti gli incarichi legati a un'opera", "true"), ("solo il PRIMO incarico tecnico dell'opera", "primo"),
                             ("solo il primo, opere da 150 mila in su", "primo AND costo >= 150000")):
             w = f"{base} AND n_oc > 0 AND gen >= DATE '2023-01-01' AND {extra}"
@@ -129,6 +132,9 @@ for zona, wz in (("ITALIA", "true"), ("ABRUZZO", "regione ILIKE 'ABRUZZO'"), ("L
         ancora = n - r[1] - r[2]          # opere ancora "senza progettista" 60 giorni dopo il codice: è quando noi potremmo segnalarle
         log(f"  {zona} · opere con codice del {anno}: {n} · incarico già prima del codice {r[1]} ({pc(r[1], n)}) · nei primi 60 gg {r[2]} ({pc(r[2], n)}) · "
             f"tra 60 gg e 1 anno {r[3]} ({pc(r[3], n)}) · dopo 1 anno {r[4]} ({pc(r[4], n)}) · nessun incarico registrato {r[5]} ({pc(r[5], n)})")
+        d = q(f"""SELECT count(*) FILTER (WHERE p.proc1 ILIKE '%AFFIDAMENTO DIRETTO%' AND p.imp1 < 140000), count(*) FROM cup c JOIN primo p USING (cup)
+                  WHERE c.costo BETWEEN 150000 AND 20000000 AND year(c.gen) = {anno} AND c.gen + 365 <= {oss} AND {wz} AND p.d1 >= c.gen + 60 AND p.d1 < c.gen + 365""")
+        log(f"     di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: {d[0]} su {d[1]} ({pc(d[0], d[1])})")
         log(f"     di quelle che avremmo segnalato (senza incarico dopo 60 gg: {ancora}), hanno avuto un incarico entro l'anno: {r[3]} = {pc(r[3], ancora)}")
 log("\nprocedure degli incarichi sotto 140 mila nel 2025:", con.execute("SELECT proc, count(*) FROM inc WHERE year(data) = 2025 AND importo < 140000 GROUP BY 1 ORDER BY 2 DESC LIMIT 8").fetchall())
 log("fine")
