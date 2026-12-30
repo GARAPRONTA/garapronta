@@ -116,3 +116,13 @@
 - Diagnosi (tools/diag_dpa.py, esito in docs/diag/dpa.txt): dai server GitHub, presentandoci come GaraPronta, ogni indirizzo (gara, pubblicazioni, documentazione, robots.txt) risponde con una paginetta finta "200 OK" di 674 caratteri. È un rifiuto dei programmi: non si aggira.
 - pipeline/documenti.py ora lo riconosce e segna la gara "bloccata (la piattaforma non risponde ai programmi)" invece di "nessun file trovato"; la strada resta il sito dell'ente.
 - Stessa risposta anche dal server italiano (docs/diag/dpa_vps.txt, prova approvata dall'utente): non dipende dal paese, la piattaforma scarta i programmi. Serve il permesso scritto di DigitalPA (indirizzo del server 212.237.8.30, nome GaraPronta/1.0).
+
+## Email del mattino corta (30/12/2026, richiesta di Pierfranco: "troppo lunga e troppe informazioni")
+- Schede gara compatte (COMPATTA = True in pipeline/garapronta.py): ente, titolo, due righe di "cosa si fa", importo, esito "puoi partecipare", scadenza, una riga di ribasso (pag_ribasso.riga, stessi numeri della scheda), numero dei punti da chiarire, pulsante "Apri la scheda". Tutto il resto è nella scheda sul sito.
+- Sezioni apribili: ancora aperte, i tuoi enti, chi ha vinto ieri, gare a inviti (e il lunedì programmi, mappa, lavori in arrivo) nell'email sono una riga con la freccia (apribile() + righe_apribili()). La freccia apre la "pagina di oggi" dell'iscritto, g/oggi/<codice>.html, dove ogni sezione è un riquadro che si apre. Nelle email una finestra che si apre sul posto non funziona in tutti i programmi di posta.
+- Tolti dall'email i lavori affidati senza gara (riepilogo e "a chi sono andati"): restano in fondo alla pagina di oggi.
+- Le scadenze della settimana stanno dopo le gare nuove, tre righe per gruppo.
+- invio.yml: prima dell'invio un passo con DRY=1 scrive e pubblica le pagine di oggi, poi aspetta 90 secondi.
+- Misure sull'abbonato di prova: 22/12 da 23,7 a 6,2 schermate di telefono (122 KB → 34 KB); 29/12 da 16,4 a 3,3 (76 KB → 18 KB).
+- La pagina di oggi non contiene nome, email o partita IVA; il codice nell'indirizzo deriva dall'email. Il repository è pubblico: chi lo sfoglia vede le pagine, che contengono solo dati pubblici scelti per categorie e zona.
+- Non ancora accorciate: le email dei settori impianti e servizi tecnici (pipeline/pag_settori.py).

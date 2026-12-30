@@ -416,6 +416,16 @@ def _barra_email(valori):
             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td {sc}>0%</td><td align="center" {sc}>{fine // 2}%</td><td align="right" {sc}>{fine}%</td></tr></table>')
 
 
+def riga(st):
+    """Il ribasso delle gare simili in una riga, per l'email corta: stessi numeri del riquadro della scheda."""
+    if not st:
+        return ""
+    gm = st.get("gemelle")
+    if gm:
+        return f"Ribasso nelle {len(gm['simili'])} gare più simili: dal {uno(gm['min'])}% al {uno(gm['max'])}%"
+    return f"Ribasso nelle gare simili: metà tra {uno(st['p25'])}% e {uno(st['p75'])}%"
+
+
 def email(st, rq, resta, crit, contesa, aiuti, url):
     """Riquadro ribasso dell'email: numero (o forchetta), etichetta, barra, tre gare vere, i fatti da sapere. Stessi numeri della scheda."""
     if not st:

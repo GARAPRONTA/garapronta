@@ -1290,6 +1290,7 @@ def barra_ribasso(r):
 # Gmail taglia le email oltre 102 KB: quando serve, i dettagli che stanno già nella scheda si accorciano (email_html sceglie il livello)
 TETTO_EMAIL = 99_000
 CORTA = {"livello": 0, "mini": 0, "n": 0}
+COMPATTA = True      # schede corte nell'email (30/12/2026); False rimette quelle lunghe
 PUNTI_CHIAVE = ("Requisiti", "Subappalto", "Sopralluogo", "Offerta")
 
 
@@ -1316,7 +1317,7 @@ def scheda(a, it, soa, tipo):
             col, tit, manca = "n", "Controlla i requisiti nella scheda", []
         tinta, sfondo, accento = {"g": ("#1f9d55", "#e7f6ee", "#34c759"), "y": ("#b45309", "#fff6e5", "#ff9f0a"), "r": ("#c2410c", "#fdecea", "#ff3b30"), "n": (INK2, "#f0f0f3", "#c7c7cc")}[col]
         badge = pill(("● " if col != "n" else "") + tit + (f" ({', '.join(c.replace(' ', '') for c in manca[:3])})" if col == "y" and manca else ""), tinta, sfondo)
-        if col in "yr" and manca:
+        if col in "yr" and manca and not COMPATTA:
             nomi = []
             for c in manca[:2]:
                 ps, _ = partner_per(a, c, 3)
@@ -1412,6 +1413,38 @@ def scheda(a, it, soa, tipo):
     if mini:
         rib = rib_comp = breve = ""
         cosa = f'<div style="font-size:14px;color:{INK};line-height:1.5;margin:0 0 10px">{html.escape(_breve(res["lavori"]))}</div>' if res and res.get("lavori") else ""
+    if COMPATTA:
+        # 30/12/2026 (Pierfranco: "troppo lunga e troppe informazioni"): nell'email resta quello che serve per decidere se aprire la gara.
+        # Tutto il resto (in breve, ribassi, computo, partner, domande all'ente) è nella scheda sul sito, a un tocco.
+        us = html.escape(url_scheda(it))
+        cosa = (f'<div style="font-size:14px;color:{INK2};line-height:1.5;margin:0 0 14px">{html.escape(_breve(res["lavori"], 170))}</div>' if res and res.get("lavori") else
+                f'<div style="font-size:13px;color:#b45309;line-height:1.5;margin:0 0 14px">⏳ {html.escape(_breve(avviso_doc, 150))}</div>' if avviso_doc else "")
+        note = []
+        if tipo == "bando" and not mini:
+            import pag_ribasso as _PR2
+            r1 = _PR2.riga(storico(a, it))
+            if r1:
+                note.append(f'<a href="{us}#ribasso" style="color:{INK2};text-decoration:none">{r1} <span style="color:{BLU};font-weight:600">›</span></a>')
+        n_ch = len((coe or {}).get("chiarire") or [])
+        if n_ch and not mini:
+            note.append(f'<a href="{us}#chiarire" style="color:#c2410c;text-decoration:none">{n_ch} {"punto" if n_ch == 1 else "punti"} da chiarire prima dell\'offerta <span style="font-weight:600">›</span></a>')
+        com = it.get("istat") and str(it["istat"]).title()
+        if com and com.lower() in (a.get("ente") or "").lower():
+            com = None
+        luogo = " · ".join(x for x in [com, regione(it)] if x)
+        return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 12px;background:#ffffff;border-radius:22px;border:1px solid #ececf0">
+<tr><td style="padding:20px 22px;border-left:4px solid {accento};border-radius:22px">
+<div style="font-size:12px;color:{INK3};margin-bottom:6px">{html.escape((a['ente'] or '')[:70])}{(' · ' + html.escape(luogo)) if luogo else ''}{link_segui(a)}</div>
+<div style="font-size:17px;font-weight:650;line-height:1.3;color:{INK};letter-spacing:-.01em;margin-bottom:8px"><a href="{us}" style="color:{INK};text-decoration:none">{titolo}</a></div>
+{cosa}<table role="presentation" cellpadding="0" cellspacing="0"><tr>
+<td style="font-size:24px;font-weight:700;letter-spacing:-.03em;color:{INK};padding-right:12px;white-space:nowrap">{euro(it.get('valore'))}</td>
+<td style="font-size:12px;color:{INK2}">{html.escape(_breve(cats, 60))}</td></tr></table>
+<div style="margin-top:12px">{badge} &nbsp;{scad_pill(scad_di(it, a), it.get('cig'))}{(' &nbsp;' + pill('Regione vicina · ' + html.escape(regione(it) or ''), INK2, '#f0f0f3')) if it.get('_zona') == 'vicina' else ''}</div>
+{''.join(f'<div style="font-size:13px;line-height:1.4;margin-top:{12 if i == 0 else 6}px">{x}</div>' for i, x in enumerate(note))}
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px"><tr>
+<td style="background:{BLU};border-radius:999px"><a href="{us}" style="display:inline-block;padding:10px 18px;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none">Apri la scheda</a></td>
+<td style="padding-left:14px;font-size:13px"><a href="{link}" style="color:{INK2};text-decoration:none">Documenti ›</a></td></tr></table>
+</td></tr></table>"""
     com = it.get("istat") and str(it["istat"]).title()
     if com and com.lower() in (a.get("ente") or "").lower():
         com = None
@@ -2868,8 +2901,8 @@ def sezione_ancora_aperte(u, gia):
     corpo = "".join(f"""<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3">
 <div style="font-size:12px;color:{INK3}">{html.escape(g.get('ente') or '')}{(' · ' + euro(_valore(cig, g.get('giorno')))) if _valore(cig, g.get('giorno')) else ''}{(' · <b style="color:#c2410c">' + ('scade OGGI' if sc == oggi else 'scade domani' if (sc - oggi).days == 1 else 'scade il ' + sc.strftime('%d/%m') + ' · ' + str((sc - oggi).days) + ' gg') + '</b>') if sc.year < 2100 else ''}</div>
 <div style="font-size:14px;color:{INK};margin:3px 0"><a href="{SITE}g/{cig}.html" style="color:{INK};text-decoration:none">{html.escape(_titolo_lotto(cig, g))}</a></div>
-<div style="font-size:12px">{riga_stato(cig) if g.get('documenti') == 'ok' else '<span style="color:' + INK3 + '">Documenti sul portale dell\'ente</span> · <a href="' + SITE + 'g/' + cig + '.html" style="color:' + BLU + ';font-weight:600;text-decoration:none">Apri la scheda →</a>'}</div></td></tr>""" for sc, cig, g in righe[:_quante(20)])
-    altre = f'<div style="font-size:12px;color:{INK3};padding-top:10px">e altre {len(righe) - _quante(20)} sul sito.</div>' if len(righe) > _quante(20) else ""
+<div style="font-size:12px">{riga_stato(cig) if g.get('documenti') == 'ok' else '<span style="color:' + INK3 + '">Documenti sul portale dell\'ente</span> · <a href="' + SITE + 'g/' + cig + '.html" style="color:' + BLU + ';font-weight:600;text-decoration:none">Apri la scheda →</a>'}</div></td></tr>""" for sc, cig, g in righe)
+    altre = ""
     return (titolo_sezione("Le tue gare", f"Ancora aperte per te: {len(righe)}",
                            "Uscite nei giorni scorsi, in ordine di scadenza. Ogni scheda ha cosa si fa, computo e domande da fare all'ente.")
             + f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{corpo}</table>{altre}</td></tr></table>')
@@ -2893,7 +2926,8 @@ def riassunto(u, bandi):
             n["da solo" if v[0] == "g" else "da solo no" if v[0] == "r" else "da controllare" if v[0] == "n" or "verificare" in v[1] or "controlla" in v[1].lower() or "SOA non" in v[1]
               else "con subappalto o partner"] += 1
         ordine = ["da solo", "con subappalto o partner", "da controllare", "da solo no"]
-        blocchi.append(("Gare nuove", [" · ".join(f"<b>{n[k]}</b> {k}" for k in ordine if n[k])]))
+        if not COMPATTA:      # con le schede corte le gare nuove si leggono a colpo d'occhio: la riga non serve
+            blocchi.append(("Gare nuove", [" · ".join(f"<b>{n[k]}</b> {k}" for k in ordine if n[k])]))
     gare, mappa = _abbonati()
     piva = u.get("piva_prova") or mappa.get((u.get("email") or "").lower())
     mie = [(cig, g, _scadenza(cig, g.get("giorno"))) for cig, g in gare.items() if piva and piva in (g.get("abbonati") or [])]
@@ -2901,7 +2935,7 @@ def riassunto(u, bandi):
                                         f'{html.escape(_breve(_titolo_lotto(cig, g), 70))}</a> <span style="color:{INK3}">· {html.escape(_breve(titolo_ente(g.get("ente") or ""), 34))}</span>')
     sett = sorted((x for x in mie if x[2] and 0 <= (x[2] - oggi).days <= 7), key=lambda x: x[2])
     if sett:
-        blocchi.append((f"Scadono entro 7 giorni: {len(sett)}", [riga(sc, cig, g) for cig, g, sc in sett[:6]] + ([f'<span style="color:{INK3}">e altre {len(sett) - 6}, più sotto</span>'] if len(sett) > 6 else [])))
+        blocchi.append((f"Scadono entro 7 giorni: {len(sett)}", [riga(sc, cig, g) for cig, g, sc in sett[:3]] + ([f'<a href="{url_oggi(u)}#aperte" style="color:{BLU};font-weight:600;text-decoration:none">e altre {len(sett) - 3} ›</a>'] if len(sett) > 3 else [])))
     term = []
     for cig, g, sc in mie:
         if not sc or not 0 <= (sc - oggi).days <= 35 or g.get("documenti") != "ok" or set(campi_in_verifica(cig)) & {"date", "scadenza"}:
@@ -2912,11 +2946,11 @@ def riassunto(u, bandi):
             if d and 0 <= (d - oggi).days <= 7 and d <= sc:
                 term.append((d, riga(d, cig, g, nome + " · ")))
     if term:
-        blocchi.append(("Da fare questa settimana", [x[1] for x in sorted(term, key=lambda x: x[0])[:5]]))
+        blocchi.append(("Da fare questa settimana", [x[1] for x in sorted(term, key=lambda x: x[0])[:3]]))
     if not blocchi:
         return ""
     return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px;background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:16px 22px">'
-            f'<div style="font-size:12px;font-weight:700;color:{BLU}">IN BREVE</div>'
+            f'<div style="font-size:12px;font-weight:700;color:{BLU}">LE TUE SCADENZE</div>'
             + "".join(f'<div style="font-size:14px;font-weight:650;color:{INK};margin-top:10px">{t}</div>' + "".join(f'<div style="font-size:13px;color:{INK};line-height:1.45;margin-top:4px">{x}</div>' for x in L) for t, L in blocchi)
             + '</td></tr></table>')
 
@@ -2966,7 +3000,7 @@ def titolo_sezione(eyebrow, titolo, sotto):
 
 
 def tile(numero, etichetta, colore=INK):
-    return f"""<td width="33%" valign="top" style="padding:4px"><div style="background:rgba(255,255,255,.75);border-radius:18px;padding:16px 14px;border:1px solid rgba(255,255,255,.9)">
+    return f"""<td width="50%" valign="top" style="padding:4px"><div style="background:rgba(255,255,255,.75);border-radius:18px;padding:16px 14px;border:1px solid rgba(255,255,255,.9)">
 <div style="font-size:30px;font-weight:700;letter-spacing:-.04em;color:{colore};line-height:1">{numero}</div>
 <div style="font-size:12px;color:{INK2};margin-top:6px;line-height:1.3">{etichetta}</div></div></td>"""
 
@@ -3011,6 +3045,78 @@ def sezione_vincitori(titolo_e, titolo, sotto, righe, con_ribasso, nota=""):
 {f'<div style="font-size:12px;color:{INK2};margin-top:8px;line-height:1.45">{nota}</div>' if nota else ''}</td></tr></table>"""
 
 
+PAGINA = []          # sezioni complete della "pagina di oggi" dell'iscritto: [ancora, titolo, sotto, corpo, riga nell'email?]
+_TESTA = re.compile(r'^\s*<div style="margin:34px 0 14px">\s*<div[^>]*>(.*?)</div>\s*<div[^>]*>(.*?)</div>\s*<div[^>]*>(.*?)</div>\s*</div>', re.S)
+
+
+def apribile(ancora, blocco, in_email=True):
+    """Una sezione lunga non sta più nell'email: lì resta una riga con la freccia, il contenuto intero va nella pagina di oggi.
+    (Nelle email una finestra che si apre sul posto non funziona in tutti i programmi di posta: la freccia apre la pagina, già su quella sezione.)"""
+    m = _TESTA.match(blocco or "")
+    if not m:
+        return
+    senza = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    sotto = re.split(r"(?<=[.!?])\s", senza(m.group(3)))[0]
+    PAGINA.append([ancora, senza(m.group(2)), _breve(sotto, 110), blocco[m.end():], in_email])
+
+
+def token_oggi(u):
+    import hashlib
+    return hashlib.sha256(("oggi|" + (u.get("email") or "").lower()).encode()).hexdigest()[:16]
+
+
+def url_oggi(u):
+    return f"{SITE}g/oggi/{token_oggi(u)}.html"
+
+
+def righe_apribili(u):
+    R = [x for x in PAGINA if x[4]]
+    if not R:
+        return ""
+    base = url_oggi(u)
+    bordo = lambda i: "border-top:1px solid #f0f0f3" if i else ""
+    righe = "".join(f"""<tr><td style="padding:15px 0;{bordo(i)}"><a href="{base}#{a}" style="text-decoration:none;color:{INK}">
+<span style="display:block;font-size:16px;font-weight:650;color:{INK};line-height:1.3">{html.escape(t)}</span>
+<span style="display:block;font-size:13px;color:{INK2};line-height:1.4;margin-top:2px">{html.escape(s)}</span></a></td>
+<td width="44" align="right" valign="middle" style="padding:15px 0;{bordo(i)}"><a href="{base}#{a}" style="display:inline-block;width:34px;height:34px;line-height:32px;border-radius:17px;background:#e8f1ff;color:{BLU};font-size:22px;font-weight:600;text-align:center;text-decoration:none">›</a></td></tr>""" for i, (a, t, s, _, _) in enumerate(R))
+    return (titolo_sezione("Tocca la freccia per aprire", "Il resto di oggi", "") +
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{righe}</table></td></tr></table>')
+
+
+def con_soa(u, corpo):
+    """Le schede aperte dall'email o dalla pagina mostrano il semaforo "puoi partecipare" con le SOA dell'impresa."""
+    sp = ",".join(c.replace(" ", "") + (("-" + u["classi"][c]) if (u.get("classi") or {}).get(c) else "") for c in u.get("soa") or [] if c != "ALTRA")
+    return re.sub(r'(' + re.escape(SITE) + r'g/[A-Z0-9]+\.html)(?=[#"])', lambda m: m.group(1) + "?soa=" + urllib.parse.quote(sp), corpo) if sp else corpo
+
+
+def scrivi_pagina_oggi(u, giorno):
+    """La pagina di oggi dell'iscritto: le sezioni che nell'email sono una riga, ognuna in un riquadro che si apre con la freccia.
+    Non contiene nome, email o partita IVA: solo dati pubblici scelti per le sue categorie e la sua zona."""
+    if not PAGINA:
+        return None
+    gg = datetime.strptime(giorno, "%d/%m/%Y") + timedelta(days=1)
+    mesi = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+    sez = "".join(f'<details id="{a}"><summary><span><b>{html.escape(t)}</b><small>{html.escape(s)}</small></span></summary><div class="c">{corpo}</div></details>' for a, t, s, corpo, _ in PAGINA)
+    pag = f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">{ICONE}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light"><title>Il resto di oggi · GaraPronta</title>
+<style>body{{margin:0;background:#f5f5f7;font-family:{FONT};color:{INK};overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}}.w{{max-width:600px;margin:0 auto;padding:18px 12px 70px}}
+.t{{display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:650}}.t a{{color:{INK};text-decoration:none}}.t span{{font-size:12px;color:{INK2};font-weight:400}}
+h1{{font-size:32px;letter-spacing:-.04em;line-height:1.08;margin:26px 0 6px}}p.s{{color:{INK2};font-size:14px;margin:0 0 18px}}
+details{{margin-top:12px;scroll-margin-top:12px}}summary{{list-style:none;cursor:pointer;background:#fff;border:1px solid #ececf0;border-radius:22px;padding:16px 20px;display:flex;align-items:center;gap:14px}}
+summary::-webkit-details-marker{{display:none}}summary b{{display:block;font-size:17px;font-weight:650;line-height:1.3}}summary small{{display:block;color:{INK2};font-size:13px;line-height:1.4;margin-top:2px}}
+summary::after{{content:"›";flex:none;margin-left:auto;width:34px;height:34px;line-height:31px;border-radius:17px;background:#e8f1ff;color:{BLU};font-size:22px;font-weight:600;text-align:center;transition:transform .2s}}
+details[open]>summary::after{{transform:rotate(90deg)}}summary:focus-visible{{outline:3px solid #9cccff;outline-offset:2px}}.c{{margin-top:10px}}
+@media (prefers-reduced-motion:reduce){{summary::after{{transition:none}}}}</style></head><body><div class="w">
+<div class="t"><a href="{SITE}">{LOGO}GaraPronta</a><span>{gg.day} {mesi[gg.month - 1]}</span></div>
+<h1>Il resto di oggi</h1><p class="s">Tocca una freccia per aprire. Le gare nuove sono nell'email di stamattina.</p>
+{sez}
+<p class="s" style="margin-top:26px;font-size:12px;text-align:center">Fonte: Piattaforma di pubblicità legale ANAC (dati CC BY 4.0). Controlla sempre i requisiti sui documenti ufficiali.</p></div>
+<script>function apri(){{var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){{d.open=true;d.scrollIntoView()}}}}apri();addEventListener("hashchange",apri);</script></body></html>"""
+    os.makedirs("g/oggi", exist_ok=True)
+    f = f"g/oggi/{token_oggi(u)}.html"
+    open(f, "w").write(con_soa(u, pag))
+    return f
+
+
 def email_html(u, bandi, indagini, elenchi, diretti, giorno):
     """L'email intera; se supera il tetto di Gmail si accorcia un passo alla volta finché ci sta. Esito, importo, scadenza e link restano sempre."""
     quante = min(len(indagini), 8) + min(len(bandi), 10)
@@ -3020,6 +3126,10 @@ def email_html(u, bandi, indagini, elenchi, diretti, giorno):
         if len(corpo.encode()) <= TETTO_EMAIL:
             break
     CORTA.update(livello=0, mini=0, n=0)
+    try:
+        scrivi_pagina_oggi(u, giorno)
+    except Exception as ex:
+        print("  pagina di oggi non scritta:", repr(ex)[:200])
     return corpo, n
 
 
@@ -3038,13 +3148,10 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
 <div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{INK3}">per te oggi.</span></div>
 <div style="font-size:13px;color:{INK2};margin-bottom:18px">{html.escape(profilo)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-{tile(len(indagini), "invito a cui candidarti" if len(indagini) == 1 else "inviti a cui candidarti", BLU)}{tile(len(bandi), "gara aperta per te" if len(bandi) == 1 else "gare aperte per te")}{tile(len(diretti), "lavoro affidato senza gara" if len(diretti) == 1 else "lavori affidati senza gara")}
+{tile(len(indagini), "invito a cui candidarti" if len(indagini) == 1 else "inviti a cui candidarti", BLU) if indagini else ""}{tile(len(bandi), "gara nuova per te" if len(bandi) == 1 else "gare nuove per te") if bandi else ""}
 </tr></table></td></tr></table>"""
     blocchi = [head]
-    try:
-        blocchi.append(riassunto(u, bandi))
-    except Exception as ex:
-        print("  riassunto non inserito:", repr(ex)[:200])
+    PAGINA.clear()
     if indagini:
         blocchi.append(titolo_sezione("Fatti invitare", "Cercano imprese come la tua",
                                       "Candidati entro la scadenza per essere invitato alla gara.") +
@@ -3053,6 +3160,10 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
         blocchi.append(titolo_sezione("Gare aperte", "Le gare per le tue categorie",
                                       "Ordinate per importo. Il verde vuol dire che hai già tutto.") +
                        "".join(scheda(a, it, soa, "bando") for a, it in bandi[:10]))
+    try:   # scadenze della settimana: dopo le gare nuove, che sono il motivo dell'email
+        blocchi.append(riassunto(u, bandi))
+    except Exception as ex:
+        print("  riassunto non inserito:", repr(ex)[:200])
     try:   # gare uscite in Gazzetta europea e non ancora su ANAC
         import europa as _EU
         blocchi.append(_EU.blocco(u, giorno))
@@ -3060,7 +3171,9 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
         print("  Gazzetta europea non inserita:", repr(ex)[:200])
     try:   # avvisi piccoli ed elenchi letti sui siti e sulle piattaforme degli enti
         import enti_avvisi as _EA
-        blocchi.append(_EA.blocco(u))
+        if len(_EA.per_utente(u)) > 3:
+            apribile("avvisi", _EA.blocco(u, 40), False)
+        blocchi.append(re.sub(r">e altri (\d+)\.</div>", lambda m: f'><a href="{url_oggi(u)}#avvisi" style="color:{BLU};font-size:13px;font-weight:600;text-decoration:none">e altri {m.group(1)} ›</a></div>', _EA.blocco(u, 3)))
         blocchi.append(_EA.blocco_albi(u))
     except Exception as ex:
         print("  avvisi degli enti non inseriti:", repr(ex)[:200])
@@ -3082,38 +3195,41 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
                                       "La tua categoria è richiesta come secondaria: le imprese che partecipano devono avere un partner come te (raggruppamento o subappalto qualificato).") +
                        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{righe_c}</table></td></tr></table>')
     gia = {it.get("cig") for _, it in bandi + indagini + cerc}
-    blocchi.append(sezione_ancora_aperte(u, gia))
-    blocchi.append(sezione_miei_enti(PER_ISCRITTO_EXTRA.get("mov") or []))
+    # 30/12/2026: queste sezioni nell'email sono una riga con la freccia; il contenuto intero è nella pagina di oggi
+    apribile("aperte", sezione_ancora_aperte(u, gia))
+    apribile("enti", sezione_miei_enti(PER_ISCRITTO_EXTRA.get("mov") or []))
     esiti = PER_ISCRITTO_EXTRA.get("esiti") or []
     if esiti:
         rbs = [ribasso(it) for _, it in esiti if ribasso(it) is not None]
         med = sorted(rbs)[len(rbs) // 2] if rbs else None
-        blocchi.append(sezione_vincitori(
+        apribile("esiti", sezione_vincitori(
             "Esiti di gara", "Chi ha vinto ieri",
             f"{len(esiti)} gare aggiudicate nelle tue categorie" + (f" · ribasso mediano {str(med).replace('.', ',')}%" if med is not None else ""),
-            esiti[:_quante(8)], True, "Importo di aggiudicazione e ribasso rispetto alla base d'asta, dai dati ANAC."))
-    if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("MAPPA") == "1":
-        blocchi.append(sezione_enti(u))
-    if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("ARRIVO") == "1":
-        try:
-            blocchi.append(_arrivo().blocco_email(u, INK, INK2, INK3, BLU))
-        except Exception as ex:
-            print("  lavori in arrivo non inseriti:", ex)
+            esiti[:40], True, "Importo di aggiudicazione e ribasso rispetto alla base d'asta, dai dati ANAC."))
     try:   # gare a inviti partite (piattaforme degli enti) ogni giorno; lavori nei programmi triennali il lunedì
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import inviti as _INV
-        blocchi.append(_INV.blocco_email_inviti(u, INK, INK2, INK3, BLU))
+        apribile("inviti", _INV.blocco_email_inviti(u, INK, INK2, INK3, BLU, 20))
         if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("ARRIVO") == "1":
-            blocchi.append(_INV.blocco_email_programmi(u, INK, INK2, INK3, BLU))
+            apribile("programmi", _INV.blocco_email_programmi(u, INK, INK2, INK3, BLU))
     except Exception as ex:
         print("  gare a inviti / programmi non inseriti:", ex)
-    blocchi.append(riepilogo_diretti(diretti, u))
+    if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("MAPPA") == "1":
+        apribile("mappa", sezione_enti(u))
+    if datetime.now(timezone.utc).weekday() == 0 or os.environ.get("ARRIVO") == "1":
+        try:
+            apribile("arrivo", _arrivo().blocco_email(u, INK, INK2, INK3, BLU))
+        except Exception as ex:
+            print("  lavori in arrivo non inseriti:", ex)
+    # i lavori affidati senza gara non stanno più nell'email (Pierfranco, 30/12/2026): restano in fondo alla pagina di oggi
+    apribile("diretti", riepilogo_diretti(diretti, u), False)
     top = PER_ISCRITTO_EXTRA.get("diretti_top") or []
     if top:
-        blocchi.append(sezione_vincitori(
+        apribile("affidati", sezione_vincitori(
             "Affidamenti diretti", "A chi sono andati i lavori",
-            "I più rilevanti per te, con l'impresa scelta dall'ente.", top[:_quante(8)], False,
-            "Sotto i 150.000 € l'ente sceglie l'impresa e deve ruotare gli inviti: chi è iscritto ai suoi elenchi ha più occasioni di essere chiamato."))
+            "I più rilevanti per te, con l'impresa scelta dall'ente.", top[:20], False,
+            "Sotto i 150.000 € l'ente sceglie l'impresa e deve ruotare gli inviti: chi è iscritto ai suoi elenchi ha più occasioni di essere chiamato."), False)
+    blocchi.append(righe_apribili(u))
     if not (indagini or bandi or elenchi):
         blocchi.insert(1, f'<div style="background:#fff;border-radius:22px;border:1px solid #ececf0;padding:18px 22px;margin-top:20px;font-size:14px;color:{INK}">Ieri nessuna gara nuova per le tue categorie nella tua zona. Ti scriviamo appena esce.</div>')
     if CORTA["livello"] >= 4:           # ultima risorsa: le sezioni in fondo restano sul sito
@@ -3121,10 +3237,10 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
         while len(blocchi) > 5 and sum(len(x.encode()) for x in blocchi) > TETTO_EMAIL - 7000:
             blocchi.pop(); tolte += 1
         if tolte:
-            blocchi.append(f'<div style="font-size:13px;color:{INK2};margin-top:24px;text-align:center">Oggi le occasioni sono tante: esiti, enti e affidamenti diretti li trovi sul sito.</div>')
+            blocchi.append(f'<div style="font-size:13px;color:{INK2};margin-top:24px;text-align:center">Oggi le occasioni sono tante: <a href="{url_oggi(u)}" style="color:{BLU}">il resto è nella pagina di oggi</a>.</div>')
     corpo = f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
 <body style="margin:0;padding:0;background:#f5f5f7;font-family:{FONT};color:{INK};overflow-wrap:anywhere;word-break:break-word;-webkit-font-smoothing:antialiased">
-<div style="display:none;max-height:0;overflow:hidden">{len(indagini)} {"invito" if len(indagini) == 1 else "inviti"}, {len(bandi)} {"gara aperta" if len(bandi) == 1 else "gare aperte"} e {len(diretti)} {"lavoro diretto" if len(diretti) == 1 else "lavori diretti"} nella tua zona.</div>
+<div style="display:none;max-height:0;overflow:hidden">{len(indagini)} {"invito" if len(indagini) == 1 else "inviti"} e {len(bandi)} {"gara nuova" if len(bandi) == 1 else "gare nuove"} nella tua zona.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f7"><tr><td align="center" style="padding:20px 12px 40px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px"><tr><td>
 {''.join(blocchi)}
@@ -3134,9 +3250,7 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
 Ribassi: mediana delle gare vinte {anni_txt()}, dalla Banca dati nazionale dei contratti pubblici (ANAC, CC BY-SA 4.0). È un dato di mercato, non un consiglio d'offerta.<br>
 Ricevi questa email perché ti sei iscritto a GaraPronta · <a href="mailto:garapronta@gmail.com?subject=Disiscrivimi" style="color:{INK3}">Disiscriviti</a> · <a href="{SITE}privacy.html" style="color:{INK3}">Privacy</a></div>
 </td></tr></table></td></tr></table></body></html>"""
-    sp = ",".join(c.replace(" ", "") + (("-" + u["classi"][c]) if (u.get("classi") or {}).get(c) else "") for c in u.get("soa") or [] if c != "ALTRA")
-    if sp:   # le schede mostrano il semaforo "puoi partecipare" con le SOA dell'impresa
-        corpo = re.sub(r'(' + re.escape(SITE) + r'g/[A-Z0-9]+\.html)(?=[#"])', lambda m: m.group(1) + "?soa=" + urllib.parse.quote(sp), corpo)
+    corpo = con_soa(u, corpo)
     return corpo, n
 
 
