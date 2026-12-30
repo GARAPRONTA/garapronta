@@ -1,7 +1,7 @@
-piattaforme 856 da leggere 856
-lette 833 errori [("JSONDecodeError('Expecting value: line 1 column 1 (char 0)')", 22), ('URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERI', 1)]
-gare aperte 397 [(('Aperta', 'Gara'), 268), (('Affidamento diretto / RDO', 'Richiesta di offerta'), 40), (('Negoziata', 'Indagine'), 24), (('Negoziata', 'Gara'), 23), (('Affidamento con indagine di mercato', 'Indagine'), 19), (('Consultazione preliminare', 'Consultazione'), 11), (('Richiesta di preventivo aperta', 'Richiesta di offerta'), 9), (('Ristretta', 'Gara'), 2), (('Affidamento con indagine di mercato', 'Gara'), 1)]
-Counter({'Servizi': 223, 'Lavori': 111, 'Forniture': 39, 'Servizi Tecnici': 24}) Counter({'Pubblicato': 397})
+piattaforme 858 da leggere 858
+lette 833 errori [("JSONDecodeError('Expecting value: line 1 column 1 (char 0)')", 23), ('URLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERI', 2)]
+gare aperte 414 [(('Aperta', 'Gara'), 279), (('Affidamento diretto / RDO', 'Richiesta di offerta'), 47), (('Negoziata', 'Gara'), 22), (('Negoziata', 'Indagine'), 22), (('Affidamento con indagine di mercato', 'Indagine'), 21), (('Consultazione preliminare', 'Consultazione'), 11), (('Richiesta di preventivo aperta', 'Richiesta di offerta'), 7), (("RDO / Affidamento nell'ambito di un accordo quadro/convenzione/strumento esterno", 'Richiesta di offerta'), 2), (('Ristretta', 'Gara'), 2), (('Affidamento con indagine di mercato', 'Gara'), 1)]
+Counter({'Servizi': 236, 'Lavori': 112, 'Forniture': 41, 'Servizi Tecnici': 25}) Counter({'Pubblicato': 414})
 albi 1994 [(('F', 'Pubblicato'), 853), (('F', 'Scaduto'), 531), (('P', 'Pubblicato'), 377), (('P', 'Scaduto'), 186), (('F', 'Sospeso'), 36), (('P', 'Sospeso'), 10), (('F', 'Elaborazione'), 1)]
-filtri [('{"Tutti": "", "Pubblicato": "20", "Scaduto": "21", "In valutazione": "25", "Proposta di aggiudicazione": "30", "Verifica anomalie": "31", "Aggiudicazione definitiva": "35", "Inviato esito": "50", "Sospesa": "80", "Annullato": "90", "Deserto": "95", "Non aggiudicato": "99", "Completo": "100"}', 830), ('{}', 25), ('null', 1)]
+filtri [('{"Tutti": "", "Pubblicato": "20", "Scaduto": "21", "In valutazione": "25", "Proposta di aggiudicazione": "30", "Verifica anomalie": "31", "Aggiudicazione definitiva": "35", "Inviato esito": "50", "Sospesa": "80", "Annullato": "90", "Deserto": "95", "Non aggiudicato": "99", "Completo": "100"}', 831), ('{}', 26), ('null', 1)]
 pagine elenchi 15 albi 692
