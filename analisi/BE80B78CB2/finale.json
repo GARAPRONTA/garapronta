@@ -1,0 +1,793 @@
+{
+ "cig": "BE80B78CB2",
+ "pubblicata": "2026-12-29",
+ "anac": {
+  "importo": 984945,
+  "scadenza": "2027-01-27"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "ok",
+   "testo": "Importo complessivo 984.945,32 € = 984.945,32 € (bando/disciplinare); coincide con il valore ANAC (984.945,00 €)."
+  },
+  {
+   "tipo": "computi",
+   "esito": "info",
+   "testo": "Totali dei computi: EC.04_Computo_Metrico_Estimativo_rev4_signed_signed_Marcato.pdf.p7m 984.945,32 €"
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (6 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "importo_totale": "984.945,32 € = 984.945,32 €",
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "984.945,32 = 930.216,06 + 54.729,26; quadro economico 1.337.747,76 confermato da disciplinare e schema di contratto."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "74.370,75 a corpo + 855.845,31 a misura = 930.216,06."
+   },
+   "manodopera": {
+    "esito": "dubbio",
+    "nota": "Confermati 200.932,91 (20,400% di 984.945,32). Nei contesti non risulta che sia 'non ribassabile' (i 930.216,06 soggetti a ribasso la comprendono) né l'obbligo di indicarla a pena di esclusione. Il CCNL è invece indicato dal disciplinare: codice CNEL F012 (imprese artigiane e PMI industriali dell'edilizia e affini) o altro con tutele equivalenti: non è 'da indicare'."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "54.729,26 non ribassabili; oneri aziendali compresi nei prezzi e soggetti a ribasso."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "Capitolato e importi coerenti: a corpo e a misura. 'Minor prezzo' del capitolato è superato dal criterio OEPV del disciplinare e del bando."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "228 giorni dal verbale di consegna; consegna entro 45 giorni dalla stipula. Da affiancare l'avvertenza del cronoprogramma: l'avvio è subordinato alla verifica statica e agli eventuali interventi strutturali del Comune."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "dubbio",
+    "nota": "Importi OG1/OS28/OS30 confermati (somma 984.945,32). La frase su OG11 è testo generico del disciplinare sulla qualificazione, non un requisito di questa gara: togliere il rinvio alla contraddizione. 'Patente a crediti / SOA III o superiore' non è nei contesti: da verificare sul disciplinare."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "OEPV 90 tecnica + 10 economica confermato; A.1 = 35 punti. Gli altri sub-punteggi (25, 20, 2, 8; totale coerente a 90) non compaiono nei contesti."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Disciplinare chiaro: non previsto, ma va dichiarata la presa visione. La domanda chiede di dichiarare di essersi recati sul posto: conviene andarci."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "30 giorni dalla pubblicazione sulla piattaforma CUC. La data assoluta va letta sul portale. La validità di 180 giorni non è nei contesti."
+   },
+   "scadenza_quesiti": {
+    "esito": "dubbio",
+    "nota": "Il testo dice letteralmente 'entro 5 giorni dalla scadenza', verosimile refuso per 'prima della scadenza': inviare i quesiti almeno 5 giorni prima. La collocazione 'dopo la scadenza' e il termine di risposta a 3 giorni non sono confermati dai contesti."
+   },
+   "garanzie_polizze": {
+    "esito": "dubbio",
+    "nota": "Provvisoria 2% confermata nel disciplinare, in contrasto col capitolato (2% esatto = 19.698,91; il disciplinare scrive 19.698,90). Definitiva 5%, svincolo 80% e RC terzi 500.000 non sono nei contesti."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Formia, stazione unica appaltante, RUP Ing. Emanuele D'Avino."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio 30 giorni (bando); Foro di Cassino (schema di contratto, che è una bozza con parti da compilare)."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Confermati il divieto se non dichiarato e il 20% a PMI (derogabile motivando in offerta). Deposito 20 giorni prima e divieto sulla prevalente non compaiono nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Termine per la sostituzione dell'ausiliario",
+    "esito": "vera_minore",
+    "motivo": "Campo del bando tipo non compilato; subito dopo il disciplinare indica dieci giorni.",
+    "perche_conta": "Riguarda solo chi ricorre all'avvalimento: tenere pronto un ausiliario sostitutivo entro 10 giorni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Criterio di aggiudicazione",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare (e bando) prevedono l'OEPV 90/10; il capitolato parla di minor prezzo con unico ribasso.",
+    "perche_conta": "Cambia del tutto l'offerta: con l'OEPV servono relazioni tecniche e migliorie a carico del concorrente.",
+    "domanda_alla_stazione_appaltante": "Si conferma che il criterio è l'OEPV (90 tecnica, 10 economica) del disciplinare e che il riferimento al minor prezzo nel capitolato è un refuso?"
+   },
+   {
+    "titolo": "Soglia di sbarramento dell'offerta tecnica",
+    "esito": "vera_minore",
+    "motivo": "La clausola specifica esclude la soglia; il richiamo alla soglia sta nell'elenco generico delle cause di esclusione.",
+    "perche_conta": "Non c'è un valore di soglia, quindi in pratica non può operare.",
+    "domanda_alla_stazione_appaltante": "Si conferma che non è prevista alcuna soglia di sbarramento?"
+   },
+   {
+    "titolo": "Decorrenza della durata contrattuale",
+    "esito": "vera_minore",
+    "motivo": "Il bando dice 'inizio lavori', il disciplinare 'verbale di consegna' (come lo schema di contratto).",
+    "perche_conta": "Di norma le due date coincidono; fare riferimento al verbale di consegna.",
+    "domanda_alla_stazione_appaltante": "Si conferma che i 228 giorni decorrono dal verbale di consegna?"
+   },
+   {
+    "titolo": "Fonte di finanziamento",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare: spesa di 1.337.747,76 finanziata dalla Regione Lazio (FESR); bando: mutuo Cassa Depositi e Prestiti.",
+    "perche_conta": "La fonte incide su tempi di pagamento, controlli e obblighi di rendicontazione (CAM, DNSH).",
+    "domanda_alla_stazione_appaltante": "L'appalto è finanziato dal PR FESR Lazio 2021-2027 o da mutuo CDP? Con quali effetti sui tempi di pagamento?"
+   },
+   {
+    "titolo": "Garanzia provvisoria",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare: 2% (19.698,90); capitolato: non richiesta o al massimo 1%.",
+    "perche_conta": "Cambia il costo e la validità della cauzione, causa di ammissione.",
+    "domanda_alla_stazione_appaltante": "Si conferma la garanzia provvisoria del 2% (19.698,90 euro) prevista dal disciplinare?"
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "Dati diversi: 90 euro è il contributo dell'operatore; 435 euro è la voce del quadro economico a carico della stazione appaltante.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sopralluogo",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare esclude il sopralluogo e chiede la presa visione; il modello di domanda fa dichiarare di essersi recati sul luogo.",
+    "perche_conta": "Firmare il modello senza essere andati sul posto espone a una dichiarazione non veritiera.",
+    "domanda_alla_stazione_appaltante": "Il sopralluogo non è previsto: la frase 'di essersi recati sul luogo' va intesa come presa visione dei luoghi?"
+   },
+   {
+    "titolo": "Categoria prevalente (OG1 o OG11)",
+    "esito": "falsa",
+    "motivo": "Il passo su OG 11 è testo generico sulla qualificazione (elenco a, b, c), non richiede OG 11 per questa gara; categorie: OG1, OS28, OS30.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Appalto a misura o a corpo e a misura",
+    "esito": "vera_minore",
+    "motivo": "La domanda dice 'a misura'; capitolato e schema di contratto dicono a corpo e a misura (74.370,75 a corpo).",
+    "perche_conta": "Prevale la disciplina contrattuale: la parte a corpo è a rischio quantità dell'impresa.",
+    "domanda_alla_stazione_appaltante": "La dichiarazione 'appalto a misura' nella domanda va intesa come appalto a corpo e a misura?"
+   },
+   {
+    "titolo": "Superficie dell'edificio",
+    "esito": "falsa",
+    "motivo": "Grandezze diverse: circa 800 m2 di superficie coperta; 811 m2 è una superficie ridotta col fattore 0,9 per il calcolo aeraulico.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di termostati Modbus e unità interne dei multisplit",
+    "esito": "vera_rilevante",
+    "motivo": "La R.04 indica sei unità interne dei multisplit ma nove termostati, uno per unità; l'allegato BMS parla di 9 unità, il computo (voce citata, taglia 2,5 kW) di 6.",
+    "perche_conta": "Cambiano le quantità di termostati, interfacce e punti BMS (e il numero di unità se il computo è completo).",
+    "domanda_alla_stazione_appaltante": "Quante sono le unità interne dei multisplit (6 o 9) e quante interfacce Modbus e termostati vanno forniti?"
+   },
+   {
+    "titolo": "Settore del committente",
+    "esito": "vera_minore",
+    "motivo": "Settore 6 e Settore 5 si alternano tra gli elaborati; il committente resta il Comune di Formia.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Capacità dell'accumulo fotovoltaico",
+    "esito": "vera_minore",
+    "motivo": "Refuso di unità di misura: 115 kW al posto di 115 kWh.",
+    "perche_conta": "La capacità corretta è 115 kWh.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Protezione generale lato rete (DGL)",
+    "esito": "vera_minore",
+    "motivo": "Protezione generale 200 A nella relazione FV, 250 A nel calcolo elettrico.",
+    "perche_conta": "Differenza di costo trascurabile; taratura da definire con la DL prima dell'ordine del quadro.",
+    "domanda_alla_stazione_appaltante": "La protezione generale dopo il parallelo inverter è 4x200 A o 4x250 A?"
+   },
+   {
+    "titolo": "Anno di costruzione dell'edificio",
+    "esito": "vera_minore",
+    "motivo": "1978 (concessione del 1977) contro 1980: datazione dell'esistente.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo e provincia del sito",
+    "esito": "vera_minore",
+    "motivo": "'Formia (NA)' è un refuso per Formia (LT) nella relazione di calcolo; il civico 16 non cambia il sito.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quota s.l.m. del sito",
+    "esito": "falsa",
+    "motivo": "Valori indicativi ('circa 15 m' contro 13 m), senza rilevanza.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Latitudine del sito",
+    "esito": "falsa",
+    "motivo": "41,261 e 41,2622 sono arrotondamenti o punti diversi dello stesso sito; la seconda citazione non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di tamponatura esterna",
+    "esito": "vera_minore",
+    "motivo": "Blocchi cavi di calcestruzzo contro blocchi di argilla espansa nella descrizione dell'esistente.",
+    "perche_conta": "Effetto limitato sui tagli per i nuovi infissi; verificare il supporto in sito.",
+    "domanda_alla_stazione_appaltante": "Di che materiale sono le tamponature esterne da tagliare e isolare?"
+   },
+   {
+    "titolo": "Resistenza media a compressione del calcestruzzo",
+    "esito": "falsa",
+    "motivo": "Basi diverse: 30,9 è la media Rck delle carote in tabella; 29,50 è la resistenza Rc assunta considerando anche le prove indirette.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Taglio V22 sul collegamento trave reticolare-colonna",
+    "esito": "vera_minore",
+    "motivo": "67,40 kN nel testo e 66,40 kN in tabella: refuso nella verifica dell'esistente.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Taglio sull'arcareccio nel collegamento con i controventi",
+    "esito": "falsa",
+    "motivo": "Condizioni di carico diverse: 24,23 kN è lo SLU, 11,50 kN lo SLV.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Coefficiente minimo di portanza dei plinti",
+    "esito": "vera_minore",
+    "motivo": "Il testo indica minimo 0,67 ma la tabella riporta 0,629 per il plinto G2: errore nella verifica dell'esistente.",
+    "perche_conta": "I plinti risultano comunque non adeguati; il loro rinforzo non è tra le lavorazioni di questo appalto (vedi da chiarire).",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tirafondi di ancoraggio colonna-fondazione",
+    "esito": "vera_minore",
+    "motivo": "Relazione di calcolo: 2 tirafondi M16; rilievo del laboratorio: 'tirante F24'.",
+    "perche_conta": "Riguarda la struttura esistente e la sua verifica, non le lavorazioni da offrire.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo del cantiere (civico)",
+    "esito": "vera_minore",
+    "motivo": "Stesso cantiere indicato con 'snc' e 'n. 16'.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Indirizzo di cantiere negli allegati PSC",
+    "esito": "vera_minore",
+    "motivo": "Stessa differenza di civico (snc / n. 16) tra allegati del PSC.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Gestione BMS: accesso remoto e server web",
+    "esito": "falsa",
+    "motivo": "Un controllore con server web integrato è compatibile con la gestione solo in locale.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di unità interne dei multisplit Daikin",
+    "esito": "vera_minore",
+    "motivo": "Stesso problema del punto 'Numero di termostati Modbus e unità interne': non ripeterlo nella scheda. Il contesto del computo mostra la sola taglia 2,5 kW.",
+    "perche_conta": "Già trattato nel punto sui termostati.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codici NP.IM.012 e NP.IM.013",
+    "esito": "falsa",
+    "motivo": "Il contesto dell'elenco prezzi attribuisce l'interfaccia Daikin al codice NP.IM.009, come l'allegato BMS: non risulta lo scambio di codici.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Maggiorazione per discendenti lato ovest",
+    "esito": "vera_minore",
+    "motivo": "Discendenti ovest: descrizione +30%, coefficiente applicato 0,50. Rispetto al 30% sono circa 6,4 m equivalenti in più (circa 636 euro).",
+    "perche_conta": "Importo marginale, a misura.",
+    "domanda_alla_stazione_appaltante": "La maggiorazione per i discendenti ovest è del 30% o del 50%?"
+   },
+   {
+    "titolo": "Voce 58 infissi vasistas/fissi",
+    "esito": "falsa",
+    "motivo": "Dai contesti non si vedono tutte le righe della voce (quelle visibili fanno 9,00 m2): la somma di 13,50 m2 non è confermabile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Settore del committente nel fascicolo e nei disegni",
+    "esito": "vera_minore",
+    "motivo": "Stessa discordanza Settore 5 / Settore 6 (duplicato).",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Interventi strutturali",
+    "esito": "falsa",
+    "motivo": "Tagliare tamponature per ampliare gli infissi non contraddice l'assenza di interventi sulla struttura; la citazione sul cordolo non è stata ritrovata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Interventi strutturali nell'elenco elaborati",
+    "esito": "vera_minore",
+    "motivo": "La relazione generale dice che il calcolo strutturale non è tra gli elaborati; l'elenco rev5a riporta 'Relazione di Calcolo Strutturale e Verifica Carichi' (R.06).",
+    "perche_conta": "Il nodo vero è la verifica statica dell'esistente, trattata tra i punti da chiarire.",
+    "domanda_alla_stazione_appaltante": "La relazione R.06 di verifica della carpenteria con i nuovi carichi esiste ed è disponibile?"
+   },
+   {
+    "titolo": "Elaborato R.07 (prevenzione incendi)",
+    "esito": "vera_minore",
+    "motivo": "L'elenco segna R.07 'Assente' ma la relazione R.07 esiste ed è tra i documenti.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Noleggio della piattaforma aerea NP.ED.014",
+    "esito": "vera_minore",
+    "motivo": "Analisi prezzo: 7 giorni per una 'settimana di 5 giorni lavorativi'.",
+    "perche_conta": "Incide solo sulla formazione di un prezzo di noleggio di modesta entità.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Canale di gronda NP.ED.017",
+    "esito": "vera_rilevante",
+    "motivo": "La descrizione chiede rame o ferro zincato; l'analisi prezzo valorizza lamiera di acciaio verniciata.",
+    "perche_conta": "Se la DL pretende il rame il prezzo (99,35 euro/m nel computo) rischia di non coprire il costo.",
+    "domanda_alla_stazione_appaltante": "Per il canale di gronda NP.ED.017 quale materiale va fornito: rame, ferro zincato o acciaio verniciato? Il prezzo è coerente?"
+   },
+   {
+    "titolo": "Isolante della copertura esistente (NP.ED.015)",
+    "esito": "vera_minore",
+    "motivo": "Poliuretano 6 cm (analisi) contro PIR 5 cm (tavola) per il manto da rimuovere.",
+    "perche_conta": "Rimozione pagata a m2: effetto trascurabile sui rifiuti.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Zincatura della recinzione della piazzola (NP.ED.010)",
+    "esito": "vera_minore",
+    "motivo": "Finitura della rete: zinco alluminata contro zincata e verniciata (15 m2).",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": "La recinzione NP.ED.010 va anche verniciata?"
+   },
+   {
+    "titolo": "Portata dell'UTA",
+    "esito": "falsa",
+    "motivo": "'Fino a 14.000 m3/h' è la classe della voce; 11.500 m3/h è la portata di progetto, compresa nel limite.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza della pompa di calore Aermec",
+    "esito": "falsa",
+    "motivo": "124 e 123,4 kW sono lo stesso valore arrotondato; i 131,6 kW termici non compaiono nei contesti.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Refrigerante delle pompe di calore",
+    "esito": "vera_rilevante",
+    "motivo": "Voce di computo E03.211.h con R410A; fascicolo e analisi con R32.",
+    "perche_conta": "La macchina da ordinare e il suo costo dipendono dal gas; il modello di calcolo e la voce generica potrebbero non coincidere.",
+    "domanda_alla_stazione_appaltante": "La pompa di calore da fornire è a R32 (come da fascicolo) o a R410A (come da voce E03.211.h)? Il prezzo resta invariato?"
+   },
+   {
+    "titolo": "Numero di pozzetti",
+    "esito": "vera_minore",
+    "motivo": "6 pozzetti nella stima manodopera, 1 nella voce di computo citata allo stesso prezzo (169,04).",
+    "perche_conta": "Differenza di circa 845 euro; per le quantità fa fede il computo.",
+    "domanda_alla_stazione_appaltante": "Quanti pozzetti 60x60 B02.05.002.a sono previsti?"
+   },
+   {
+    "titolo": "Isolante della nuova copertura",
+    "esito": "vera_rilevante",
+    "motivo": "Schema di contratto e calcoli: poliuretano 10 cm; analisi prezzo NP.ED.016: EPS 100 mm con la stessa trasmittanza 0,22.",
+    "perche_conta": "È la fornitura principale della copertura: materiale, prestazione termica e prezzo cambiano; con EPS da 100 mm la trasmittanza 0,22 non appare raggiungibile.",
+    "domanda_alla_stazione_appaltante": "Il pannello di copertura deve avere isolante in poliuretano o in EPS? Si conferma la trasmittanza massima 0,22 W/m2K con 10 cm?"
+   },
+   {
+    "titolo": "Volume dell'edificio",
+    "esito": "falsa",
+    "motivo": "Volume lordo geometrico e volume riscaldato sono grandezze diverse.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Ubicazione del sistema di accumulo e inverter",
+    "esito": "vera_minore",
+    "motivo": "La relazione fulminazione colloca accumulo e inverter nel locale tecnico esistente; la tavola IE.01 riporta un nuovo locale tecnico per dispositivi elettrici.",
+    "perche_conta": "Può cambiare percorsi cavi e verifica antincendio: da definire con la DL.",
+    "domanda_alla_stazione_appaltante": "Accumulo e inverter vanno installati nel locale tecnico esistente o nel nuovo?"
+   },
+   {
+    "titolo": "Spessore dell'isolante del manto esistente da rimuovere",
+    "esito": "falsa",
+    "motivo": "La citazione sui 6 cm nella R.13 non è stata ritrovata; il tema è già coperto dall'isolante della copertura esistente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Numero di quadri di campo DC",
+    "esito": "falsa",
+    "motivo": "Il piano di manutenzione conta 14 quadri, 7 in quota e 7 al piano campagna; la tavola copertura ne etichetta 7: coerente.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Volume del vaso di espansione del circuito primario PdC",
+    "esito": "vera_minore",
+    "motivo": "Vaso di espansione da 100 litri e da 35 litri nello stesso R.08.",
+    "perche_conta": "Componente di costo modesto.",
+    "domanda_alla_stazione_appaltante": "Il vaso di espansione del circuito primario è da 35 o da 100 litri?"
+   },
+   {
+    "titolo": "Tempo di montaggio del ponteggio",
+    "esito": "vera_minore",
+    "motivo": "Finestra di fase nel PSC (giorni 15-29) contro 11 giorni nel Gantt: programmazione indicativa.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fase di smobilizzo del cantiere",
+    "esito": "vera_minore",
+    "motivo": "Smobilizzo dal giorno 224 contro 223: un giorno.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Distanza dai limiti del campo di gioco",
+    "esito": "falsa",
+    "motivo": "28 m e 15 m sono i due lati del campo (lunghezza e larghezza).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Volume e superficie climatizzati",
+    "esito": "falsa",
+    "motivo": "Blocchi diversi della relazione (unità immobiliare e climatizzazione estiva), con ambienti serviti che possono differire.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Locale tecnico chiuso o no",
+    "esito": "falsa",
+    "motivo": "Un locale con rete grigliata e pensilina non costituisce volume chiuso: nessuna contraddizione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Area del campo da gioco nel calcolo energetico",
+    "esito": "falsa",
+    "motivo": "Basi diverse: area del pavimento per lo scambio col terreno e area usata per la capacità termica.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di serbatoio solare",
+    "esito": "vera_minore",
+    "motivo": "Serbatoio monovalente nella relazione ACS, bivalente nel calcolo solare (volume solare 1.000 litri in entrambi).",
+    "perche_conta": "Può cambiare il modello di accumulo da ordinare, con differenza contenuta.",
+    "domanda_alla_stazione_appaltante": "L'accumulo solare da 1.000 litri è monovalente o bivalente?"
+   },
+   {
+    "titolo": "Superficie disperdente e volume della centrale termica",
+    "esito": "falsa",
+    "motivo": "Calcoli per regimi diversi: la differenza corrisponde alla zona pubblico, presente nel calcolo estivo e non tra le zone del calcolo ACS.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Potenza di picco del fotovoltaico",
+    "esito": "vera_rilevante",
+    "motivo": "186 moduli / 102,30 kWp nel calcolo FV contro 178 / 97,9 kWp in BACS, antincendio e riepilogo DNSH.",
+    "perche_conta": "Otto moduli in più o in meno: cambiano fornitura, strutture e prestazione energetica da garantire.",
+    "domanda_alla_stazione_appaltante": "Quanti moduli da 550 Wp vanno forniti: 178 (97,9 kWp) o 186 (102,3 kWp)?"
+   },
+   {
+    "titolo": "Numero di moduli fotovoltaici",
+    "esito": "vera_minore",
+    "motivo": "Stesso problema della potenza di picco (178 contro 186 moduli): non ripeterlo nella scheda.",
+    "perche_conta": "Già trattato nel punto sulla potenza di picco.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Peso dei componenti edilizi (CAM 2.3.17)",
+    "esito": "vera_minore",
+    "motivo": "Tabella e testo della relazione CAM differiscono di 0,09 t.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Materiali non strutturali (CAM 2.3.17)",
+    "esito": "vera_minore",
+    "motivo": "Stessa differenza di 0,088 t tra R.09.A e R.09.B.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Isolante della copertura esistente (piano di decostruzione)",
+    "esito": "vera_minore",
+    "motivo": "Isolante esistente: poliuretano 5 cm contro EPS 50 mm.",
+    "perche_conta": "Può incidere al più sulla classificazione del rifiuto, da verificare in rimozione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Superficie utile dell'edificio (CAM)",
+    "esito": "vera_minore",
+    "motivo": "Superficie utile 1.663,53 contro 1.056,31 m2 tra due relazioni CAM.",
+    "perche_conta": "Errore documentale senza effetto sulle quantità d'appalto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "PMV estivo del campo da gioco",
+    "esito": "vera_minore",
+    "motivo": "PMV estivo -2,24 nella tabella del programma contro 2,55 citato nel testo integrativo.",
+    "perche_conta": "Riguarda la relazione di comfort, non le lavorazioni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Comune di riferimento della zonizzazione acustica",
+    "esito": "vera_minore",
+    "motivo": "'Comune di Perugià è un refuso nella relazione acustica.",
+    "perche_conta": "Refuso; eventuali verifiche acustiche vanno riferite a Formia.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Produzione di ACS prima dell'intervento",
+    "esito": "falsa",
+    "motivo": "Non si escludono: oggi ACS da bollitori elettrici; i generatori a gas sono dismessi e lasciati in sito.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Generatore a gas e rimozione",
+    "esito": "falsa",
+    "motivo": "Il generatore rimosso è quello del riscaldamento; quelli ACS sono apparecchi già dismessi, cosa diversa.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Infissi esistenti da rimuovere",
+    "esito": "falsa",
+    "motivo": "Gli 86 m2 di serramenti metallici sono compatibili con 81 m2 di infissi più la porta metallica di 4,72 m2.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale del computo nella relazione DNSH",
+    "esito": "falsa",
+    "motivo": "I contesti non riportano tutte le righe della tabella: la somma 982.592,85 non è verificabile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Reazione al fuoco dei moduli fotovoltaici",
+    "esito": "vera_minore",
+    "motivo": "Classe di reazione al fuoco A (R.10, DNSH) contro E (R.07, con modello e certificazioni).",
+    "perche_conta": "La R.07 è il riferimento specifico antincendio; verificare prima dell'ordine dei moduli.",
+    "domanda_alla_stazione_appaltante": "I moduli devono avere la classe E (UNI EN 13501-1) indicata in R.07 o la classe A citata in R.10?"
+   },
+   {
+    "titolo": "Prodotti in legno nel campo da gioco",
+    "esito": "vera_rilevante",
+    "motivo": "La relazione DNSH esclude prodotti in legno; la relazione CAM prevede il parquet sul campo da gioco.",
+    "perche_conta": "Un parquet sul campo sarebbe una lavorazione di grande importo: va chiarito se è nell'appalto.",
+    "domanda_alla_stazione_appaltante": "La pavimentazione in parquet del campo da gioco fa parte dell'appalto? Se sì, in quale voce di computo?"
+   },
+   {
+    "titolo": "Illuminamento naturale del campo da gioco",
+    "esito": "vera_minore",
+    "motivo": "Valori 2,34 e 1,08 scambiati tra locali nelle due tabelle CAM.",
+    "perche_conta": "Errore documentale senza effetto sulle lavorazioni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Specific Fan Power dell'UTA",
+    "esito": "vera_minore",
+    "motivo": "SFP 0,001 contro 1,409 tra due versioni del calcolo CAM, entrambi sotto il limite 1,5.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Acque meteoriche",
+    "esito": "vera_minore",
+    "motivo": "La relazione interferenze dice che non esiste rete meteorica; la CAM prevede l'immissione in una rete esistente.",
+    "perche_conta": "Verificare il recapito finale dello scarico: un allaccio non previsto sarebbe lavoro aggiuntivo.",
+    "domanda_alla_stazione_appaltante": "Dove vanno recapitate le acque dei nuovi discendenti: rete esistente o soli pozzetti?"
+   },
+   {
+    "titolo": "Vita nominale VN dell'edificio",
+    "esito": "vera_minore",
+    "motivo": "Vita nominale 50 anni contro 100 negli studi di risposta sismica.",
+    "perche_conta": "Riguarda la caratterizzazione sismica, non le lavorazioni di efficientamento.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Opera e CUP negli allegati sismici",
+    "esito": "vera_minore",
+    "motivo": "Gli studi geologici allegati sono riferiti a interventi sulla scuola vicina.",
+    "perche_conta": "Nessun effetto sulle lavorazioni di questo appalto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Località nelle schede di risposta sismica",
+    "esito": "vera_minore",
+    "motivo": "'Casagiove (CE)' è un refuso in una scheda dati: le coordinate sono di Formia.",
+    "perche_conta": "Nessun effetto apprezzabile su offerta o cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto delle prove geognostiche 2025",
+    "esito": "falsa",
+    "motivo": "Indagini di campagne e oggetti diversi (scuola De Amicis e scala della palestra): non si contraddicono.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipologia della muratura nella relazione materiali",
+    "esito": "falsa",
+    "motivo": "Materiali di elementi diversi (tufo in fondazione, argilla espansa in un corpo posteriore).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Accumulo acqua tecnica da 500 litri",
+    "esito": "falsa",
+    "motivo": "Testi di tavola sovrapposti: il basamento esistente e il serbatoio o basamento da realizzare possono riferirsi a elementi diversi (unità 1 e 2).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pressione o portata della pompa idronica",
+    "esito": "falsa",
+    "motivo": "26,6 m c.a. arrotondato a 27.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Termine per le risposte ai quesiti",
+    "esito": "tenere",
+    "motivo": "Termine formulato in modo ambiguo: unirlo all'avvertenza sui quesiti (inviarli in anticipo)."
+   },
+   {
+    "titolo": "Categoria lavori e contratto applicato nel bando",
+    "esito": "scartare",
+    "motivo": "Il contratto applicato è compilato; la categoria è indicata negli altri documenti."
+   },
+   {
+    "titolo": "CIG non compilato",
+    "esito": "scartare",
+    "motivo": "Il CIG è noto (BE80B78CB2); il campo vuoto nel capitolato non ha effetti."
+   },
+   {
+    "titolo": "CCNL da applicare",
+    "esito": "scartare",
+    "motivo": "Il disciplinare indica il CCNL (codice CNEL F012), con possibilità di contratto equivalente."
+   },
+   {
+    "titolo": "Inizio lavori subordinato alla verifica statica",
+    "esito": "tenere",
+    "motivo": "Punto decisivo: l'avvio dipende da verifica statica e interventi di un altro affidamento, con tempi ignoti (rischio di consegna rinviata)."
+   },
+   {
+    "titolo": "Rinforzi indicati dal verificatore",
+    "esito": "tenere",
+    "motivo": "Rinforzi di plinti, maschi murari e collegamenti da chiarire insieme al punto sull'avvio dei lavori."
+   },
+   {
+    "titolo": "Potenza di fornitura elettrica",
+    "esito": "tenere",
+    "motivo": "Aumento di potenza a carico dell'Amministrazione: incide su collaudi e messa in esercizio."
+   },
+   {
+    "titolo": "Capacità dell'accumulo da quotare",
+    "esito": "scartare",
+    "motivo": "115 kWh nominali e circa 99,7 utilizzabili sono coerenti."
+   },
+   {
+    "titolo": "Anno di produzione dei moduli fotovoltaici",
+    "esito": "tenere",
+    "motivo": "Requisito di fornitura vincolante: moduli costruiti dal 2025, con dichiarazione e matricole."
+   },
+   {
+    "titolo": "Dichiarazione sull'uso dell'intelligenza artificiale",
+    "esito": "tenere",
+    "motivo": "Dichiarazione presente nel modello di domanda: va resa in modo veritiero."
+   },
+   {
+    "titolo": "Quantità del marciapiede sotto la CTA",
+    "esito": "scartare",
+    "motivo": "Calcoli corretti: 55 m2 x 0,15 = 8,25 m3 e 55 m2 x 0,20 = 11,00 m3."
+   },
+   {
+    "titolo": "Versioni del computo e documento EC.06",
+    "esito": "scartare",
+    "motivo": "Nomi di file e revisioni interne senza effetto; il resto non è confermato dai contesti."
+   },
+   {
+    "titolo": "Elenco elaborati e versione firmata",
+    "esito": "scartare",
+    "motivo": "Non confermato che R.12-R.15 manchino dalla versione firmata."
+   },
+   {
+    "titolo": "Prezzo della linea vita NP.S.003",
+    "esito": "scartare",
+    "motivo": "Differenza di 0,25 euro, irrilevante."
+   },
+   {
+    "titolo": "Date dei documenti",
+    "esito": "scartare",
+    "motivo": "Date di redazione e di firma diverse, senza effetto."
+   },
+   {
+    "titolo": "Fondazioni e prove di laboratorio",
+    "esito": "scartare",
+    "motivo": "Riguarda le indagini sull'esistente, non l'offerta."
+   },
+   {
+    "titolo": "Campo solare: numero di pannelli e superficie",
+    "esito": "scartare",
+    "motivo": "4 pannelli; 9,04 m2 netti (4 x 2,26) e 10,04 lordi sono coerenti."
+   },
+   {
+    "titolo": "Fulminazione: componenti del rischio",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata."
+   },
+   {
+    "titolo": "Impresa affidataria e accessi di cantiere",
+    "esito": "scartare",
+    "motivo": "'Da selezionare' è normale in fase di gara; l'accesso da via 28 Maggio non contraddice l'indirizzo."
+   },
+   {
+    "titolo": "Scheda di protezione civile",
+    "esito": "scartare",
+    "motivo": "Scheda della verifica sismica, non serve all'offerta."
+   },
+   {
+    "titolo": "Dati di sito e canale di distribuzione dell'impianto fotovoltaico",
+    "esito": "scartare",
+    "motivo": "Nessun effetto."
+   },
+   {
+    "titolo": "Sopralluogo e presa visione per l'offerta",
+    "esito": "scartare",
+    "motivo": "Duplicato della contraddizione sul sopralluogo."
+   }
+  ],
+  "segnalazioni": [
+   "Scadenza offerte: la data non è nei documenti letti. Il progetto è stato approvato il 10.12.2026, quindi il termine di 30 giorni non può scadere prima del 09.01.2027: leggere subito data e ora esatte sul portale CUC.",
+   "Disciplinare, chiarimenti: 'entro 5 giorni dalla scadenza' è verosimilmente un refuso per 'prima della scadenza'; non attendere.",
+   "Garanzia provvisoria: il 2% di 984.945,32 è 19.698,91 euro, il disciplinare scrive 19.698,90.",
+   "CCNL: il disciplinare indica il codice CNEL F012; correggere il dato 'manodopera' che lo dà come da indicare.",
+   "Contributo ANAC: il disciplinare richiama la delibera 598/2024 'per l'anno 2025' per una gara di fine 2026; verificare l'importo richiesto dal sistema al momento del pagamento.",
+   "Domanda di partecipazione: la frase 'di aver utilizzano sistemi di intelligenza artificiale' è sgrammaticata e dà per avvenuto l'uso dell'IA per l'offerta tecnica; adattarla al caso reale.",
+   "Lo schema di contratto è una bozza con campi vuoti e alternative tra parentesi (CCNL, clausola compromissoria, estremi del finanziamento).",
+   "Da controllare a mano sul computo: voce 58 infissi (SOMMANO 16,50 m2 a 945,95 euro; secondo la candidata le righe fanno 13,50, differenza possibile di circa 2.838 euro). I contesti non bastano per confermarlo.",
+   "Da controllare a mano: somma delle categorie nella tabella della relazione DNSH (R.10) rispetto a 984.945,32.",
+   "Candidata 'Maggiorazione per discendenti': '16 mq/m in più' è errato; il coefficiente aggiunge 16 m equivalenti, circa 6,4 m oltre il 30% dichiarato."
+  ]
+ }
+}
