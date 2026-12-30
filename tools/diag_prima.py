@@ -59,41 +59,10 @@ COLS = """CUP, DESCRIZIONE_SINTETICA_CUP, DESCRIZIONE_INTERVENTO, STRUTTURA_INFR
 COSTO_PROGETTO, FINANZIAMENTO_PROGETTO, REGIONE, SIGLA_PROVINCIA, PROVINCIA, COMUNE, SOGGETTO_TITOLARE,
 PIVA_CODFISCALE_SOG_TITOLARE, SOTTOCATEGORIA_SOGGETTO, TIPOLOGIA_INTERVENTO, SETTORE_INTERVENTO, SOTTOSETTORE_INTERVENTO,
 CATEGORIA_INTERVENTO, DATA_GENERAZIONE_CUP, CUP_MASTER, COPERTURA_FINANZIARIA, TIPOLOGIA_CUP, DATA_CHIUSURA_REVOCA"""
-if os.path.exists(PQ):
-    log("OpenCUP: uso i dati in cache, aggiornati al", open(PQ + ".data").read().strip() if os.path.exists(PQ + ".data") else "?")
-else:
-    con.execute(f"CREATE OR REPLACE TABLE oc AS SELECT {COLS} FROM (SELECT NULL::VARCHAR {COLS.replace(',', ', NULL::VARCHAR')}) WHERE false")
-    agg = None
-    for ar in AREE:
-        base = f"https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-{ar}"
-        t = get(base)
-        m = re.search(r"Dati aggiornati al:?\s*([\d-]{10})", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)))
-        agg = agg or (m.group(1) if m else None)
-        zu = [l for l in re.findall(r'''href=["']([^"']+\.zip[^"']*)["']''', t) if "Csv" in l][0]
-        zu = urllib.parse.urljoin(base, zu.replace("&amp;", "&"))
-        zp = f"{W}/{ar}.zip"
-        scarica(zu, zp)
-        z = zipfile.ZipFile(zp)
-        for n in sorted(x for x in z.namelist() if x.lower().endswith(".csv")):
-            z.extract(n, W)
-            f = f"{W}/{n}"
-            have = {d[0] for d in con.execute(f"SELECT * FROM read_csv('{f}', delim=';', header=true, all_varchar=true, ignore_errors=true, quote='\"', strict_mode=false) LIMIT 0").description}
-            sel = ", ".join(c.strip() if c.strip() in have else f"NULL AS {c.strip()}" for c in COLS.split(","))
-            con.execute(f"""INSERT INTO oc SELECT {sel} FROM read_csv('{f}', delim=';', header=true, all_varchar=true,
-                            ignore_errors=true, quote='"', strict_mode=false)
-                            WHERE CODICE_NATURA_INTERVENTO = '03' AND right(DATA_GENERAZIONE_CUP, 4) >= '2022'""")
-            os.remove(f)
-        os.remove(zp)
-        print("fatto", ar, flush=True)
-    con.execute(f"COPY oc TO '{PQ}' (FORMAT parquet, COMPRESSION zstd)")
-    open(PQ + ".data", "w").write(str(agg))
-    log("OpenCUP scaricato, aggiornato al", agg)
-con.execute(f"""
-CREATE OR REPLACE TABLE cup AS
-SELECT CUP cup, max(TRY_CAST(COSTO_PROGETTO AS DOUBLE)) costo, any_value(REGIONE) regione, list(DISTINCT SIGLA_PROVINCIA) prov,
-       any_value(SOTTOCATEGORIA_SOGGETTO) tipo_ente, any_value(TIPOLOGIA_INTERVENTO) tip,
-       min(TRY_STRPTIME(DATA_GENERAZIONE_CUP, '%d-%b-%Y'))::DATE gen
-FROM '{PQ}' GROUP BY CUP""")
+if not os.path.exists("/tmp/opencup_min.parquet"):
+    log("Mancano i dati delle opere finanziate (OpenCUP): verifica non eseguita")
+    raise SystemExit(0)
+con.execute("CREATE OR REPLACE TABLE cup AS SELECT * FROM '/tmp/opencup_min.parquet' WHERE gen IS NOT NULL")
 log("opere (CUP di lavori dal 2022):", con.execute("SELECT count(*), min(gen), max(gen) FROM cup").fetchone())
 con.execute("CREATE OR REPLACE TABLE tec AS SELECT * FROM '/tmp/prima_tec.parquet' WHERE data IS NOT NULL")
 FINE = con.execute("SELECT max(data) FROM tec WHERE data <= current_date").fetchone()[0]

@@ -19,15 +19,10 @@ jobs:
           sudo apt-get install -y -qq sshpass >/dev/null
           mkdir -p docs/diag
           sshpass -e scp -o StrictHostKeyChecking=no tools/diag_prima_vps.py root@$H:/opt/garapronta/
-          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 2400 ./venv/bin/python -u diag_prima_vps.py; true"
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 5400 ./venv/bin/python -u diag_prima_vps.py; true"
           sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/diag_prima_vps.txt docs/diag/prima_vps.txt || true
           sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/prima_tec.parquet /tmp/prima_tec.parquet || true
-      - name: Cache dei dati OpenCUP filtrati
-        uses: actions/cache@v4
-        with:
-          path: /tmp/oc/opencup_lavori.parquet*
-          key: opencup-${{ github.run_id }}
-          restore-keys: opencup-
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/opencup_min.parquet /tmp/opencup_min.parquet || true
       - name: Confronto con le opere finanziate
         run: |
           pip install -q duckdb

@@ -61,3 +61,56 @@ log("con cup", con.execute("SELECT count(DISTINCT cig) FROM t JOIN cc USING (cig
     con.execute("SELECT year(data), count(DISTINCT cig) FROM t JOIN cc USING (cig) GROUP BY 1 ORDER BY 1").fetchall())
 log("procedure", con.execute("SELECT proc, count(*) FROM t GROUP BY 1 ORDER BY 2 DESC LIMIT 12").fetchall())
 log("fatto", f"{time.time() - t0:.0f}s", os.path.getsize("/opt/garapronta/indici/prima_tec.parquet"))
+
+# ---- Opere finanziate (OpenCUP, open data CC-BY): dai server di GitHub il sito non risponde, dal server italiano sì.
+# Teniamo solo: CUP di lavori dal 2022 con costo, regione, province, tipo di ente e data del codice.
+import re
+import shutil
+import urllib.parse
+import urllib.request
+import zipfile
+
+OC = "/opt/garapronta/indici/opencup_min.parquet"
+UA = {"User-Agent": "GaraPronta/1.0 (garapronta@gmail.com) open data OpenCUP"}
+T = "/opt/garapronta/anac/tmp/oc"
+if os.path.exists(OC) and time.time() - os.path.getmtime(OC) < 20 * 86400:
+    log("OpenCUP: già sul server", os.path.getsize(OC))
+else:
+    libero = shutil.disk_usage("/opt/garapronta").free / 1e9
+    log(f"disco libero {libero:.1f} GB")
+    if libero < 6:
+        log("OpenCUP: poco spazio, non scarico")
+    else:
+        os.makedirs(T, exist_ok=True)
+        con.execute("CREATE TABLE oc (cup VARCHAR, costo VARCHAR, regione VARCHAR, prov VARCHAR, tipo_ente VARCHAR, gen VARCHAR)")
+        agg = None
+        try:
+            for ar in ["isole", "nord-est", "nord-ovest", "centro", "sud"]:
+                base = f"https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-{ar}"
+                with urllib.request.urlopen(urllib.request.Request(base, headers=UA), timeout=120) as r:
+                    t = r.read().decode("utf-8", "replace")
+                m = re.search(r"Dati aggiornati al:?\s*([\d-]{10})", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)))
+                agg = agg or (m.group(1) if m else None)
+                zu = [l for l in re.findall(r'''href=["\']([^"\']+\.zip[^"\']*)["\']''', t) if "Csv" in l][0]
+                zu = urllib.parse.urljoin(base, zu.replace("&amp;", "&"))
+                zp = f"{T}/{ar}.zip"
+                with urllib.request.urlopen(urllib.request.Request(zu, headers=UA), timeout=1800) as r, open(zp, "wb") as f:
+                    shutil.copyfileobj(r, f, 1 << 22)
+                z = zipfile.ZipFile(zp)
+                for n in sorted(x for x in z.namelist() if x.lower().endswith(".csv")):
+                    z.extract(n, T)
+                    f = f"{T}/{n}"
+                    con.execute(f"""INSERT INTO oc SELECT CUP, COSTO_PROGETTO, REGIONE, SIGLA_PROVINCIA, SOTTOCATEGORIA_SOGGETTO, DATA_GENERAZIONE_CUP
+                                    FROM read_csv('{f}', delim=';', header=true, all_varchar=true, ignore_errors=true, quote='"', strict_mode=false)
+                                    WHERE CODICE_NATURA_INTERVENTO = '03' AND right(DATA_GENERAZIONE_CUP, 4) >= '2022'""")
+                    os.remove(f)
+                os.remove(zp)
+                log("OpenCUP", ar, con.execute("SELECT count(*) FROM oc").fetchone(), f"{time.time() - t0:.0f}s")
+                time.sleep(5)
+            con.execute(f"""COPY (SELECT cup, max(TRY_CAST(costo AS DOUBLE)) costo, any_value(regione) regione, list(DISTINCT prov) prov,
+                            any_value(tipo_ente) tipo_ente, min(TRY_STRPTIME(gen, '%d-%b-%Y'))::DATE gen FROM oc GROUP BY 1)
+                            TO '{OC}' (FORMAT parquet, COMPRESSION zstd)""")
+            log("OpenCUP aggiornato al", agg, "opere", con.execute(f"SELECT count(*), min(gen), max(gen) FROM '{OC}'").fetchone())
+        except Exception as ex:
+            log("OpenCUP: errore", repr(ex)[:300])
+        shutil.rmtree(T, ignore_errors=True)
