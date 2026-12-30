@@ -1,5 +1,26 @@
-riprovo https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-isole <urlopen error timed out>
-riprovo https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-isole <urlopen error timed out>
-riprovo https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-isole <urlopen error timed out>
-riprovo https://www.opencup.gov.it/portale/web/opencup/dettaglio-opendata-isole <urlopen error timed out>
-OpenCUP non risponde
+[    0s] opere (CUP di lavori dal 2022): (515559, datetime.date(2022, 1, 3), datetime.date(2026, 12, 15))
+[    1s] incarichi tecnici ANAC (CPV 71) fino al 2025-12-31 righe 244754
+[    1s] con CUP per anno (cig totali, cig con cup): [(2023, 76994, 68120), (2024, 67402, 38094), (2025, 100358, 50452)]
+[    1s] ultimo incarico con CUP collegato: 2025-12-31
+[    1s] valori provincia nei CIG (esempi): [('ROMA', 15020), (None, 14782), ('TORINO', 7016), ('BOLZANO', 6389), ('NAPOLI', 6115), ('MILANO', 5473)]
+[    1s] 
+=== 2025 intero · ITALIA · incarichi tecnici dati senza gara sotto 140 mila: 92603
+[    1s]   A. con un codice opera (CUP): 46615 (50%) · opera di lavori presente in OpenCUP: 30946 (33%) · opera da 150 mila in su: 27229 (29%)
+[    1s]   B. tutti gli incarichi legati a un'opera: 23938 · incarico PRIMA del codice 164 (1%) · entro 30 gg 3681 (15%) · 30-59 gg 1407 (6%) · 60-179 gg 4814 (20%) · 180-364 gg 5666 (24%) · oltre un anno 8206 (34%) · mediana 238.0 gg
+[    1s]      segnale visibile almeno 60 giorni prima: 18686 su 23938 legati a un'opera = 20% di TUTTI gli incarichi della zona
+[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 17531 · incarico PRIMA del codice 147 (1%) · entro 30 gg 3540 (20%) · 30-59 gg 1281 (7%) · 60-179 gg 3995 (23%) · 180-364 gg 3894 (22%) · oltre un anno 4674 (27%) · mediana 172.0 gg
+[    1s]      segnale visibile almeno 60 giorni prima: 12563 su 17531 legati a un'opera = 14% di TUTTI gli incarichi della zona
+[    1s]   B. solo il primo, opere da 150 mila in su: 14195 · incarico PRIMA del codice 112 (1%) · entro 30 gg 2413 (17%) · 30-59 gg 973 (7%) · 60-179 gg 3263 (23%) · 180-364 gg 3310 (23%) · oltre un anno 4124 (29%) · mediana 195.0 gg
+[    1s]      segnale visibile almeno 60 giorni prima: 10697 su 14195 legati a un'opera = 12% di TUTTI gli incarichi della zona
+[    1s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 5151, 31.0, 26.0), ('2) 5-20k', 49018, 32.0, 26.0), ('3) 20-40k', 20012, 34.0, 29.0), ('4) 40-140k', 18422, 37.0, 33.0)]
+Traceback (most recent call last):
+  File "/home/runner/work/garapronta/garapronta/tools/diag_prima.py", line 101, in <module>
+    n, ncup, noc, n150 = q(f"SELECT count(*), count(*) FILTER (WHERE n_cup > 0), count(*) FILTER (WHERE n_oc > 0), count(*) FILTER (WHERE n_oc > 0 AND costo >= 150000) FROM inc WHERE {base}")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/garapronta/garapronta/tools/diag_prima.py", line 91, in q
+    return con.execute(sql).fetchone()
+           ^^^^^^^^^^^^^^^^
+_duckdb.ParserException: Parser Error: syntax error at or near "ANY"
+
+LINE 1: ... ILIKE 'ABRUZZO' OR sez ILIKE '%ABRUZZO%' OR prov_cig ILIKE ANY ('%AQUILA%','CHIETI','PESCARA','TERAMO'))
+                                                                       ^^^
