@@ -3148,7 +3148,7 @@ def _email_html(u, bandi, indagini, elenchi, diretti, giorno):
 <div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{INK3}">per te oggi.</span></div>
 <div style="font-size:13px;color:{INK2};margin-bottom:18px">{html.escape(profilo)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-{tile(len(indagini), "invito a cui candidarti" if len(indagini) == 1 else "inviti a cui candidarti", BLU) if indagini else ""}{tile(len(bandi), "gara nuova per te" if len(bandi) == 1 else "gare nuove per te") if bandi else ""}
+{(tile(len(indagini), "invito a cui candidarti" if len(indagini) == 1 else "inviti a cui candidarti", BLU) + tile(len(bandi), "gara nuova per te" if len(bandi) == 1 else "gare nuove per te")) if indagini and bandi else ""}
 </tr></table></td></tr></table>"""
     blocchi = [head]
     PAGINA.clear()
