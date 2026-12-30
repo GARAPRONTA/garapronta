@@ -1,15 +1,9 @@
 file CIG 36 cig_csv_2023_01.csv cig_csv_2025_12.csv
 colonne ['CF_SA_DELEGANTE', 'CF_SA_DELEGATA', 'CIG_COLLEGAMENTO', 'COD_ESITO', 'COD_IPOTESI_COLLEGAMENTO', 'COD_MODALITA_INDIZIONE_SERVIZI', 'COD_MODALITA_INDIZIONE_SPECIALI', 'COD_MOTIVO_CANCELLAZIONE', 'COD_MOTIVO_URGENZA', 'COD_STRUMENTO_SVOLGIMENTO', 'CUI_PROGRAMMA', 'DATA_CANCELLAZIONE', 'DATA_COMUNICAZIONE_ESITO', 'DATA_ULTIMO_PERFEZIONAMENTO', 'DENOMINAZIONE_SA_DELEGANTE', 'DENOMINAZIONE_SA_DELEGATA', 'DURATA_PREVISTA', 'ESITO', 'FLAG_DELEGA', 'FLAG_PNRR_PNC', 'FLAG_PREV_RIPETIZIONI', 'FLAG_URGENZA', 'FUNZIONI_DELEGATE', 'IMPORTO_SICUREZZA', 'IPOTESI_COLLEGAMENTO', 'MODALITA_INDIZIONE_SERVIZI', 'MODALITA_INDIZIONE_SPECIALI', 'MOTIVO_CANCELLAZIONE', 'MOTIVO_URGENZA', 'STRUMENTO_SVOLGIMENTO', 'TIPO_APPALTO_RISERVATO', 'anno_pubblicazione', 'cf_amministrazione_appaltante', 'cig', 'cig_accordo_quadro', 'cod_cpv', 'cod_modalita_realizzazione', 'cod_tipo_scelta_contraente', 'codice_ausa', 'data_pubblicazione', 'data_scadenza_offerta', 'denominazione_amministrazione_appaltante', 'denominazione_centro_costo', 'descrizione_cpv', 'flag_prevalente', 'id_centro_costo', 'importo_complessivo_gara', 'importo_lotto', 'luogo_istat', 'mese_pubblicazione', 'modalita_realizzazione', 'n_lotti_componenti', 'numero_gara', 'oggetto_gara', 'oggetto_lotto', 'oggetto_principale_contratto', 'provincia', 'settore', 'sezione_regionale', 'stato', 'tipo_scelta_contraente']
-cig di servizi tecnici (244754, datetime.date(2023, 1, 1), datetime.date(2025, 12, 31)) 39s
+cig di servizi tecnici (244754, datetime.date(2023, 1, 1), datetime.date(2025, 12, 31)) 40s
 per anno [(2023, 76994), (2024, 67402), (2025, 100358)]
 coppie cig-cup (5284554,)
 con cup (156666,) per anno [(2023, 68120), (2024, 38094), (2025, 50452)]
 procedure [('AFFIDAMENTO DIRETTO', 207175), ('AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE', 16986), ('PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE', 5431), ('PROCEDURA APERTA', 5362), ('PROCEDURA NEGOZIATA PER AFFIDAMENTI SOTTO SOGLIA', 2784), ('ALTRA PROCEDURA A FASE UNICA', 1796), ("AFFIDAMENTO DIRETTO A SOCIETA' IN HOUSE", 1787), ('PROCEDURA RISTRETTA', 956), ('PROCEDURA NEGOZIATA CON PREVIA INDIZIONE DI GARA (SETTORI SPECIALI)', 622), ('PROCEDURA DI GARA', 565), ('CONFRONTO COMPETITIVO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE', 501), ("ALTRA PROCEDURA A PIU' FASI", 393)]
-fatto 44s 14330456
-disco libero 23.5 GB
-OpenCUP isole (80734,) 127s
-OpenCUP nord-est (235126,) 298s
-OpenCUP nord-ovest (419274,) 477s
-OpenCUP centro (544203,) 608s
-OpenCUP sud (700154,) 753s
-OpenCUP aggiornato al 2026-12-01 opere (515559, datetime.date(2022, 1, 3), datetime.date(2026, 12, 15))
+fatto 45s 14333537
+OpenCUP: già sul server 5806552
