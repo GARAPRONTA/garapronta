@@ -1,0 +1,42 @@
+name: Verifica prima dell'incarico
+on:
+  push:
+    paths: ['tools/diag_prima.py', 'tools/diag_prima_vps.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Incarichi tecnici (server italiano, dati ANAC, sola lettura)
+        env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass >/dev/null
+          mkdir -p docs/diag
+          sshpass -e scp -o StrictHostKeyChecking=no tools/diag_prima_vps.py root@$H:/opt/garapronta/
+          sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 2400 ./venv/bin/python -u diag_prima_vps.py; true"
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/diag_prima_vps.txt docs/diag/prima_vps.txt || true
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/prima_tec.parquet /tmp/prima_tec.parquet || true
+      - name: Cache dei dati OpenCUP filtrati
+        uses: actions/cache@v4
+        with:
+          path: /tmp/oc/opencup_lavori.parquet*
+          key: opencup-${{ github.run_id }}
+          restore-keys: opencup-
+      - name: Confronto con le opere finanziate
+        run: |
+          pip install -q duckdb
+          python -u tools/diag_prima.py 2>&1 | tail -150 > /tmp/prima.log; cat /tmp/prima.log
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s; cp docs/diag/prima*.txt /tmp/s/ 2>/dev/null; cp /tmp/prima.log /tmp/s/prima_log.txt 2>/dev/null; true
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag && cp /tmp/s/* docs/diag/
+            git add docs/diag; git diff --cached --quiet && exit 0
+            git commit -q -m "Verifica prima dell'incarico [skip ci]" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
