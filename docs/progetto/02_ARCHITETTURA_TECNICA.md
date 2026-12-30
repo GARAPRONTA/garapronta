@@ -125,4 +125,5 @@
 - invio.yml: prima dell'invio un passo con DRY=1 scrive e pubblica le pagine di oggi, poi aspetta 90 secondi.
 - Misure sull'abbonato di prova: 22/12 da 23,7 a 6,2 schermate di telefono (122 KB → 34 KB); 29/12 da 16,4 a 3,3 (76 KB → 18 KB).
 - La pagina di oggi non contiene nome, email o partita IVA; il codice nell'indirizzo deriva dall'email. Il repository è pubblico: chi lo sfoglia vede le pagine, che contengono solo dati pubblici scelti per categorie e zona.
-- Non ancora accorciate: le email dei settori impianti e servizi tecnici (pipeline/pag_settori.py).
+- Stesso lavoro sulle email di impianti e servizi tecnici (pipeline/pag_settori.py): schede corte (il sunto resta, in due righe), nell'email le prime 2 gare lette e i primi 3 enti vicini; il resto è una riga con la freccia. Sul profilo di prova del 29/12: studio tecnico da 19,9 a 3,5 schermate, impianti da 15,5 a 4,1. Nella pagina di oggi le gare lette restano per esteso, con sunto e analisi.
+- Anteprime: g/oggi/anteprima.html (edili), anteprima-tecnici.html, anteprima-impianti.html.

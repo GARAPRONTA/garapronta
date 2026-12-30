@@ -311,6 +311,10 @@ def enti_attivi(u, n=8):
 _TAB = '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:22px;border:1px solid #ececf0"><tr><td style="padding:4px 22px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{}</table>{}</td></tr></table>'
 
 
+def _tile(*a):
+    return g.tile(*a, larg="33%")
+
+
 def _riga(sopra, titolo, sotto, link=None):
     t = f'<a href="{e(link)}" style="color:{g.INK};text-decoration:none">{e(titolo)}</a>' if link else e(titolo)
     return (f'<tr><td style="padding:12px 0;border-top:1px solid #f0f0f3"><div style="font-size:12px;color:{g.INK3}">{sopra}</div>'
@@ -323,12 +327,18 @@ def _scheda(a, it, spec, tipo, lotti=1, tot=0, prof="", corta=False):
     x = indice()["enti"][S.di(a, it)[0]].get(chiave(a))
     ente = (f'<div style="font-size:12px;color:{g.INK2};margin-top:10px">🏛️ Quest\'ente ha affidato <b>{x["n"]}</b> {"incarichi tecnici" if S.di(a, it)[0] == S.TECNICI else "contratti di impianti"} '
             f'in 12 mesi a <b>{x["diversi"]}</b> {"studi e professionisti diversi" if S.di(a, it)[0] == S.TECNICI else "imprese diverse"}. <a href="{e(link)}#ente" style="color:{g.BLU};text-decoration:none;font-weight:600">Vedi a chi ›</a></div>') if x and x["n"] >= 3 else ""
-    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;background:#ffffff;border-radius:22px;border:1px solid #ececf0">
+    letto = PL.in_email(it.get("cig"))
+    if corta:      # 30/12/2026: email corta. Il sunto resta, in due righe; l'analisi intera è nella scheda
+        R_, nch = PL.reso(it.get("cig")), len((g._fase2(it.get("cig")) or {}).get("chiarire") or [])
+        letto = ((f'<div style="font-size:14px;color:{g.INK2};line-height:1.5;margin:12px 0 0">{e(g._breve(R_["lavori"], 170))}</div>' if R_.get("lavori") else "") +
+                 (f'<div style="font-size:13px;margin-top:8px"><a href="{e(link)}#chiarire" style="color:#c2410c;text-decoration:none">{nch} {"punto" if nch == 1 else "punti"} da chiarire prima dell\'offerta ›</a></div>' if nch else ""))
+        ente = ""
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 12px;background:#ffffff;border-radius:22px;border:1px solid #ececf0">
 <tr><td style="padding:20px 22px;border-left:4px solid {g.BLU if tipo == "indagine" else "#34c759"};border-radius:22px">
 <div style="font-size:12px;color:{g.INK3};margin-bottom:6px">{e(a.get("ente") or "")}{(" · " + e(luogo)) if luogo else ""}</div>
 <div style="font-size:17px;font-weight:650;line-height:1.3;color:{g.INK};letter-spacing:-.01em;margin-bottom:12px"><a href="{e(link)}" style="color:{g.INK};text-decoration:none">{e(g._breve(PL.reso(it.get("cig")).get("titolo") or titolo_di(a, it), 170))}</a></div>
 <div style="font-size:26px;font-weight:700;letter-spacing:-.03em;color:{g.INK}">{importo(tot or it.get("valore"))}{f'<span style="font-size:13px;font-weight:500;letter-spacing:0;color:{g.INK2}"> in {lotti} lotti</span>' if lotti > 1 else ""}</div>
-<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{TT.riga_chi(prof, a, it, PL.reso(it.get("cig")))}{PL.in_email(it.get("cig"))}{"" if corta else PL.sintesi(it.get("cig"))}{ente}
+<div style="margin-top:10px;line-height:2.2">{"".join(g.pill(e(s), g.INK2, "#f0f0f3") + " " for s in spec)}{g.scad_pill(g.scad_di(it, a), it.get("cig"))}</div>{TT.riga_chi(prof, a, it, PL.reso(it.get("cig")))}{letto}{"" if corta else PL.sintesi(it.get("cig"))}{ente}
 <div style="margin-top:16px"><a href="{e(link)}" style="display:inline-block;background:{g.BLU};border-radius:999px;padding:10px 18px;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none">Apri la scheda</a>
 &nbsp; <a href="{e(a.get("link") or g.SITE)}" style="font-size:12px;color:{g.INK2};text-decoration:none">Documenti ›</a></div></td></tr></table>"""
 
@@ -343,19 +353,20 @@ def email(u, sel, aperte, giorno):
     prof = (u.get("professione") or "") if tec else ""
     vic, vic_enti, vic_gg = TT.vicini(u) if prof else ([], [], 0)
     dove = f'nella tua provincia ({u["provincia"]})' if u.get("provincia") else "nella tua zona"
+    g.PAGINA.clear()      # 30/12/2026: email corta. Le sezioni lunghe sono una riga con la freccia e stanno nella pagina di oggi (g.apribile)
     P = [f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-radius:28px;background:#dbe9ff;background-image:linear-gradient(135deg,#cfe6ff 0%,#eef3ff 45%,#f3ecff 100%)"><tr><td style="padding:26px 24px 20px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="font-size:16px;font-weight:650;color:{g.INK}">{g.LOGO_EMAIL}GaraPronta</td><td align="right" style="font-size:12px;color:{g.INK2}">{gg.day} {mesi[gg.month - 1]}</td></tr></table>
 <div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1.02;color:{g.INK};margin:26px 0 8px">{n} {"occasione" if n == 1 else "occasioni"}<br><span style="color:{g.INK3}">{"nuova" if n == 1 else "nuove"} per te.</span></div>
 <div style="font-size:13px;color:{g.INK2};margin-bottom:18px">{e(prof or u["settore"])} · {e(u["regione"])}{(" (" + e(u["provincia"]) + ")") if prof and u.get("provincia") else ""}{(" · " + e(", ".join(u["specialita"]))) if u.get("specialita") else ""}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{g.tile(len(i), "invito a cui candidarti" if len(i) == 1 else "inviti a cui candidarti", g.BLU)}{g.tile(len(b), "gara nuova" if len(b) == 1 else "gare nuove")}{g.tile(len(vic), f"incarichi adatti a te dati in {vic_gg} giorni") if prof else g.tile(len(sel["diretti"]), "incarichi dati senza gara" if tec else "contratti dati senza gara")}</tr></table></td></tr></table>"""]
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{_tile(len(i), "invito a cui candidarti" if len(i) == 1 else "inviti a cui candidarti", g.BLU) if i else ""}{_tile(len(b), "gara nuova" if len(b) == 1 else "gare nuove") if b else ""}{_tile(len(vic), f"incarichi adatti a te dati in {vic_gg} giorni") if prof else _tile(len(sel["diretti"]), "incarichi dati senza gara" if tec else "contratti dati senza gara")}</tr></table></td></tr></table>"""]
     if i:
-        P.append(g.titolo_sezione("Fatti invitare", f"Cercano {chi} come te", "Candidati entro la scadenza per essere invitato.") + "".join(_scheda(a, it, s, "indagine", k, v, prof) for a, it, s, k, v in i[:8]))
+        P.append(g.titolo_sezione("Fatti invitare", f"Cercano {chi} come te", "Candidati entro la scadenza per essere invitato.") + "".join(_scheda(a, it, s, "indagine", k, v, prof, True) for a, it, s, k, v in i[:8]))
     if b:
-        P.append(g.titolo_sezione("Gare nuove", "Uscite ieri nella tua zona", "Ordinate per importo.") + "".join(_scheda(a, it, s, "bando", k, v, prof) for a, it, s, k, v in b[:10]))
+        P.append(g.titolo_sezione("Gare nuove", "Uscite ieri nella tua zona", "Ordinate per importo.") + "".join(_scheda(a, it, s, "bando", k, v, prof, True) for a, it, s, k, v in b[:10]))
     if vic:      # la parte che serve di più a un singolo professionista: chi dà incarichi come i suoi, vicino a lui
         val = sorted(x[2]["valore"] for x in vic)
         r = ""
-        for v in vic_enti[:6]:
+        for v in vic_enti[:3]:
             a0, st = v[0][1], TT.sito(v[0][1])
             es = " · ".join(f'{g.euro(it["valore"])}' for _, _, it in v[:3])
             r += _riga(f'<b style="color:{g.BLU}">{len(v)} {"incarico" if len(v) == 1 else "incarichi"}</b> · gli ultimi: {es}', g.ente_bello(a0.get("ente") or ""),
@@ -363,7 +374,7 @@ def email(u, sel, aperte, giorno):
         P.append(g.titolo_sezione("Vicino a te", "Chi dà incarichi come i tuoi", f'{len(vic)} incarichi adatti a {"uno studio" if prof.startswith("Studio") else "un " + prof.lower()} dati senza gara negli ultimi {vic_gg} giorni, {e(dove)}. '
                                   f'Metà vale meno di {g.euro(val[len(val) // 2])}. Presentati a questi enti e iscriviti ai loro elenchi: chi non è conosciuto non viene chiamato.') + _TAB.format(r, ""))
         r = "".join(_riga(f'{e(g.ente_bello(a.get("ente") or ""))} · {gg_it(gi)}', g._breve(titolo_di(a, it), 150), f'<b>{g.euro(it["valore"])}</b> · affidato a {e(g.pubblico(g.imprese(it)[0]) if g.imprese(it) else "")}') for gi, a, it, _ in vic[:6])
-        P.append(g.titolo_sezione("Vicino a te", "Gli ultimi incarichi di questo tipo", "Che lavori sono, quanto valgono e a chi sono andati.") + _TAB.format(r, f'<div style="font-size:12px;color:{g.INK3};padding-top:10px">Scelti dal titolo in base alla professione. Il ribasso e i requisiti sono nell\'affidamento dell\'ente.</div>'))
+        g.apribile("incarichi", g.titolo_sezione("Vicino a te", "Gli ultimi incarichi di questo tipo", "Che lavori sono, quanto valgono e a chi sono andati.") + _TAB.format(r, f'<div style="font-size:12px;color:{g.INK3};padding-top:10px">Scelti dal titolo in base alla professione. Il ribasso e i requisiti sono nell\'affidamento dell\'ente.</div>'))
     try:   # gare uscite in Gazzetta europea e non ancora su ANAC
         import europa as _EU
         P.append(_EU.blocco(u, giorno))
@@ -371,8 +382,10 @@ def email(u, sel, aperte, giorno):
         print("  Gazzetta europea non inserita:", repr(ex)[:200])
     try:   # avvisi piccoli ed elenchi letti sui siti e sulle piattaforme degli enti
         import enti_avvisi as _EA
-        P.append(_EA.blocco(u))
-        P.append(_EA.blocco_albi(u))
+        if len(_EA.per_utente(u)) > 3:
+            g.apribile("avvisi", _EA.blocco(u, 40), False)
+        P.append(re.sub(r">e altri (\d+)\.</div>", lambda m: f'><a href="{g.url_oggi(u)}#avvisi" style="color:{g.BLU};font-size:13px;font-weight:600;text-decoration:none">e altri {m.group(1)} ›</a></div>', _EA.blocco(u, 3)))
+        g.apribile("albi", _EA.blocco_albi(u))
     except Exception as ex:
         print("  avvisi degli enti non inseriti:", repr(ex)[:200])
     if el:
@@ -389,52 +402,61 @@ def email(u, sel, aperte, giorno):
         lette.sort(key=lambda x: TT.provincia(x[0], x[1]) != TT._kp(u["provincia"]))
     if lette:
         P.append(g.titolo_sezione("Lette per te", "Cosa c'è scritto dentro", "Gare ancora aperte di cui abbiamo letto per intero i documenti di gara.") +
-                 "".join(_scheda(a, it, s, "bando", k, v, prof, n >= 2) for n, (a, it, s, k, v) in enumerate(lette[:8])))      # le prime due per esteso, le altre in breve: il resto è nella scheda
+                 "".join(_scheda(a, it, s, "bando", k, v, prof, True) for a, it, s, k, v in lette[:2]))
+        if len(lette) > 2:      # le altre, con il sunto e l'analisi per esteso, nella pagina di oggi
+            g.apribile("lette", g.titolo_sezione("Lette per te", f"Gare aperte lette per intero: {len(lette[:8])}", "Che cosa chiedono, compenso, requisiti e scadenze, dai documenti di gara.") +
+                       "".join(_scheda(a, it, s, "bando", k, v, prof) for a, it, s, k, v in lette[:8]))      # le prime due per esteso, le altre in breve: il resto è nella scheda
         ap = [x for x in ap if x not in lette[:8]]
     if ap:
         r = ""
-        for a, it, s, k, v in ap[:12]:
+        for a, it, s, k, v in ap[:60]:
             d, q = g.giorni_a(g.scad_di(it, a) or "")
             quando = f'<b style="color:#c2410c">scade {"oggi" if q == 0 else "domani" if q == 1 else f"il {d:%d/%m} · {q} gg"}</b>' if d else "scadenza non indicata"
             r += _riga(f'{e(a.get("ente") or "")} · {importo(v)}{f" in {k} lotti" if k > 1 else ""} · {quando}', g._breve(titolo_di(a, it), 160), e(" · ".join(s)) + (lambda c: f'<br><b style="color:{TT.NOMI[c[0]][1]}">{(TT.NOMI[c[0]][0] if c[2] else "Di solito serve una squadra")}</b> · {e(c[1])}' if c[0] else "")(TT.chi_puo(prof, a, it, PL.reso(it.get("cig")))), g.url_scheda(it))
-        P.append(g.titolo_sezione("Le tue gare", f"Ancora aperte: {len(ap)}", "Uscite nei giorni scorsi, in ordine di scadenza.") +
-                 _TAB.format(r, f'<div style="font-size:12px;color:{g.INK3};padding-top:10px">e altre {len(ap) - 12}.</div>' if len(ap) > 12 else ""))
+        g.apribile("aperte", g.titolo_sezione("Le tue gare", f"Ancora aperte: {len(ap)}", "Uscite nei giorni scorsi, in ordine di scadenza.") +
+                 _TAB.format(r, f'<div style="font-size:12px;color:{g.INK3};padding-top:10px">e altre {len(ap) - 60}.</div>' if len(ap) > 60 else ""))
     if tec:
         L, tot = senza_progetto(u)
         if L:
             import arrivo as A
             r = "".join(_riga(f'{e(A.ente_bello(x["ente"]))}{(" · " + e(", ".join(A.titolo(c) for c in x.get("comuni") or [])[:60])) if x.get("comuni") else ""}', g._breve(A.titolo(x["t"].split(" · ")[0]), 160),
                               f'Opera da <b>{A.euro(x["costo"])}</b> · finanziamento registrato a {A.mese_it(x["gen"])}') for x in L)
-            P.append(g.titolo_sezione("Prima della gara", "Opere finanziate senza un incarico di progettazione",
+            g.apribile("prima", g.titolo_sezione("Prima della gara", "Opere finanziate senza un incarico di progettazione",
                                       f"Per queste opere ANAC non registra ancora né il progettista né la gara ({tot} nella tua zona): è il momento di farsi conoscere dall'ente. L'ente può anche progettare con i suoi uffici.") + _TAB.format(r, ""))
     else:
         L, tot = in_scadenza(u)
         if L:
             r = "".join(_riga(f'{e(x["ente"] or "")} · {g.euro(x["v"])} · <b style="color:#c2410c">finisce il {gg_it(x["fine"])[:5]}</b>', g._breve(g.pulito(x["t"]), 160),
                               f'Oggi ce l\'ha <b>{e(g.pubblico(x["chi"][0]))}</b> · {e(" · ".join(x["sp"]))}') for x in L)
-            P.append(g.titolo_sezione("Prima della gara", "Manutenzioni che stanno per finire",
+            g.apribile("prima", g.titolo_sezione("Prima della gara", "Manutenzioni che stanno per finire",
                                       f"Contratti con la fine scritta dall'ente e nessun nuovo affidamento su ANAC ({tot} nella tua zona). Scrivi adesso all'ufficio tecnico: con la rotazione, di norma l'ente non può riaffidare subito alla stessa impresa.") + _TAB.format(r, ""))
     d = sel["diretti"]
     if d:
-        r = "".join(_riga(e(a.get("ente") or "") + (" · " + e(", ".join(S.regioni_di(a, it)[:2]))), g._breve(titolo_di(a, it), 150), f'<b style="color:{g.BLU}">{e(", ".join(g.imprese(it))[:90])}</b> · {g.euro(it.get("valore"))}') for a, it, s in d[:8])
-        P.append(g.titolo_sezione("Senza gara", "Chi ha preso cosa ieri", f'{len(d)} affidamenti diretti nella tua zona, per {g.euro(sum(it.get("valore") or 0 for _, it, _ in d))}. Ecco i più grandi.') + _TAB.format(r, ""))
+        r = "".join(_riga(e(a.get("ente") or "") + (" · " + e(", ".join(S.regioni_di(a, it)[:2]))), g._breve(titolo_di(a, it), 150), f'<b style="color:{g.BLU}">{e(", ".join(g.imprese(it))[:90])}</b> · {g.euro(it.get("valore"))}') for a, it, s in d[:20])
+        g.apribile("diretti", g.titolo_sezione("Senza gara", "Chi ha preso cosa ieri", f'{len(d)} affidamenti diretti nella tua zona, per {g.euro(sum(it.get("valore") or 0 for _, it, _ in d))}. Ecco i più grandi.') + _TAB.format(r, ""), False)
     if sel["esiti"]:
         r = "".join(_riga(e(a.get("ente") or ""), g._breve(titolo_di(a, it), 150), f'<b style="color:{g.BLU}">🏆 {e(", ".join(g.imprese(it))[:90])}</b> · {g.euro(it.get("valore"))}' +
-                          (f' · ribasso <b>{g.virgola(g.ribasso(it))}%</b>' if g.ribasso(it) is not None else "")) for a, it, s in sel["esiti"][:6])
-        P.append(g.titolo_sezione("Esiti", "Chi ha vinto ieri", "Importo e ribasso dai dati ANAC.") + _TAB.format(r, ""))
+                          (f' · ribasso <b>{g.virgola(g.ribasso(it))}%</b>' if g.ribasso(it) is not None else "")) for a, it, s in sel["esiti"][:30])
+        g.apribile("esiti", g.titolo_sezione("Esiti", "Chi ha vinto ieri", "Importo e ribasso dai dati ANAC.") + _TAB.format(r, ""))
     en = enti_attivi(u)
     if en:
         mx = en[0]["m"]
         r = "".join(f'<tr><td style="font-size:13px;color:{g.INK};padding:8px 0;width:58%">{e(x["nome"] or "")}<div style="font-size:11px;color:{g.INK3}">{x["diversi"]} {"professionisti e studi diversi" if tec else "imprese diverse"} · {g.euro(x["val"])}</div></td>'
                     f'<td style="padding:8px 10px"><div style="height:8px;background:#ececf0;border-radius:99px"><div style="height:8px;width:{max(8, round(x["m"] / mx * 100))}%;background:{g.BLU};border-radius:99px"></div></div></td>'
                     f'<td align="right" style="font-size:13px;font-weight:700;color:{g.INK}">{x["m"]}</td></tr>' for x in en)
-        P.append(g.titolo_sezione("Da chi farsi conoscere", "Gli enti che affidano di più", f'{"Incarichi tecnici" if tec else "Contratti di impianti e manutenzioni"} affidati negli ultimi 12 mesi nella tua zona.') + _TAB.format(r, ""))
+        g.apribile("attivi", g.titolo_sezione("Da chi farsi conoscere", "Gli enti che affidano di più", f'{"Incarichi tecnici" if tec else "Contratti di impianti e manutenzioni"} affidati negli ultimi 12 mesi nella tua zona.') + _TAB.format(r, ""))
+    P.append(g.righe_apribili(u))
     if not (b or i or el):
         P.insert(1, f'<div style="background:#fff;border-radius:22px;border:1px solid #ececf0;padding:18px 22px;margin-top:20px;font-size:14px;color:{g.INK}">Ieri nessuna gara nuova per te nella tua zona. Qui sotto trovi quelle ancora aperte e le occasioni prima della gara.</div>')
-    return f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
+    corpo = f"""<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head>
 <body style="margin:0;padding:0;background:#f5f5f7;font-family:{g.FONT};color:{g.INK};overflow-wrap:anywhere;word-break:break-word">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f7"><tr><td align="center" style="padding:20px 12px 40px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px"><tr><td>
 {''.join(P)}
 <div style="font-size:11px;color:{g.INK3};margin-top:26px;line-height:1.55;text-align:center">Fonte: Piattaforma di pubblicità legale ANAC (CC BY 4.0){" e OpenCUP" if tec else ""}. Controlla sempre i requisiti sui documenti ufficiali.<br>
 Ricevi questa email perché ti sei iscritto a GaraPronta · <a href="mailto:garapronta@gmail.com?subject=Disiscrivimi" style="color:{g.INK3}">Disiscriviti</a> · <a href="{g.SITE}privacy.html" style="color:{g.INK3}">Privacy</a></div>
-</td></tr></table></td></tr></table></body></html>""", n
+</td></tr></table></td></tr></table></body></html>"""
+    try:
+        g.scrivi_pagina_oggi(u, giorno)
+    except Exception as ex:
+        print("  pagina di oggi non scritta:", repr(ex)[:200])
+    return corpo, n

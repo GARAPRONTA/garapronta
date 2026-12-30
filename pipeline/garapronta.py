@@ -2999,8 +2999,8 @@ def titolo_sezione(eyebrow, titolo, sotto):
 <div style="font-size:14px;color:{INK2};margin-top:4px">{sotto}</div></div>"""
 
 
-def tile(numero, etichetta, colore=INK):
-    return f"""<td width="50%" valign="top" style="padding:4px"><div style="background:rgba(255,255,255,.75);border-radius:18px;padding:16px 14px;border:1px solid rgba(255,255,255,.9)">
+def tile(numero, etichetta, colore=INK, larg="50%"):
+    return f"""<td width="{larg}" valign="top" style="padding:4px"><div style="background:rgba(255,255,255,.75);border-radius:18px;padding:16px 14px;border:1px solid rgba(255,255,255,.9)">
 <div style="font-size:30px;font-weight:700;letter-spacing:-.04em;color:{colore};line-height:1">{numero}</div>
 <div style="font-size:12px;color:{INK2};margin-top:6px;line-height:1.3">{etichetta}</div></div></td>"""
 
