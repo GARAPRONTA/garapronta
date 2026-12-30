@@ -1,0 +1,493 @@
+{
+ "cig": "BE6A2F6C94",
+ "pubblicata": "2026-12-23",
+ "anac": {
+  "importo": 489535.54,
+  "scadenza": "2027-02-08"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 489.535,54 €."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/02/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 08/02/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "data",
+   "esito": "IMPOSSIBILE",
+   "testo": "scadenza_quesiti: 29/01/2026 è già passata (refuso? pubblicata il 23/12/2026)."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (6 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "confermato",
+    "nota": "Somma delle voci rettificate = 328.615,25 base + 160.920,29 opzioni = 489.535,54. Il disciplinare riporta ancora base 328.615,11 e valore stimato 489.535,40 (rilievi non aggiornati, 14 centesimi)."
+   },
+   "corrispettivo_calcolo_parcella_per_ogni_prestazione_o_fase": {
+    "esito": "confermato",
+    "nota": "Le voci rettificate tornano. L'allegato F accorpa i rilievi nel PFTE (187.283,91) e indica 12.697,21 per i rilievi."
+   },
+   "parte_fissa_e_parte_ribassabile": {
+    "esito": "dubbio",
+    "nota": "318.198,10 / 171.337,44 sono il 65/35 sul totale con opzioni (489.535,54). Quelli del disciplinare (213.599,82 / 115.015,29) sono il 65/35 sulla sola base 328.615,11: non sono valori 'originari' superati, ma il disciplinare vigente, già allineato salvo i centesimi dei rilievi. Presentare le due basi distinte."
+   },
+   "prestazioni_richieste": {
+    "esito": "confermato",
+    "nota": "Coerente con disciplinare e allegato F. Il capitolato speciale elenca ancora una 'Progettazione Definitiva' (refuso)."
+   },
+   "prestazioni_opzionali": {
+    "esito": "confermato",
+    "nota": "Opzione e condizioni confermate. Il riferimento 'QcI.01, Q 0,38' non compare nei contesti: non riportarlo senza verifica sull'allegato F."
+   },
+   "id_opere_classi_categorie_importi": {
+    "esito": "confermato",
+    "nota": "S.04, grado 0,90, € 3.130.000,00 in disciplinare e allegato F."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "210 giorni (30+120+60) confermati da disciplinare e bando. Capitolato speciale e DIP indicano 60 giorni (vedi contraddizioni). I +15 giorni e il premio di accelerazione non sono nei contesti."
+   },
+   "tempi_di_consegna_per_fase": {
+    "esito": "confermato",
+    "nota": "30, 120 e 60 giorni con le rispettive decorrenze."
+   },
+   "gruppo_di_lavoro_figure_professionali": {
+    "esito": "confermato",
+    "nota": "Figure minime confermate (disciplinare e capitolato informativo). Cumulo dei ruoli, CDE manager facoltativo e CSE diverso dal DL non sono verificabili dai contesti."
+   },
+   "fatturato_o_copertura_assicurativa": {
+    "esito": "confermato",
+    "nota": "Alternativa: polizza con massimale € 313.000,00 oppure fatturato nei migliori tre esercizi degli ultimi cinque almeno € 489.535,54."
+   },
+   "servizi_analoghi": {
+    "esito": "dubbio",
+    "nota": "Le '3 commesse BIM' sono facoltative (l'OE 'potrà elencare' nell'OGI, che non dà punteggio): non presentarle come requisito di qualificazione."
+   },
+   "servizi_di_punta": {
+    "esito": "confermato",
+    "nota": "0,5 x 3.130.000 = 1.565.000 per S.04, ultimi dieci anni. La non frazionabilità non è nel contesto. Il disciplinare richiama anche la 'data di ricevimento della lettera di invito', refuso in una procedura aperta."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "80 tecnica e 20 economica confermati dalla rettifica. L'inversione procedimentale non è nei contesti."
+   },
+   "criteri_offerta_tecnica_punteggi": {
+    "esito": "dubbio",
+    "nota": "Totali 65 + 15 + 20 confermati e criteri A.1/A.2 presenti; i singoli sub-punteggi (40, 15, 7, 3, 6, 4, 3, 2) non compaiono nei contesti: verificare sulla tabella 27.1."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Non obbligatorio."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "08/02/2027 ore 12:00 e apertura 09/02/2027 ore 10:00 confermati. La validità di 180 giorni nel contesto è riferita alla garanzia provvisoria: verificare quella dell'offerta."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Termine prudenziale: 25/01/2027 (10 giorni lavorativi, bando); il disciplinare porta al 29/01/2027. Il '29/01/2026' del portale è un refuso sull'anno."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Provvisoria 2.160,30 = 2% di 108.015,22 (sola DL). Definitiva 10% contro 5%. La polizza 'per l'intero importo' nel capitolato è RC verso terzi; il disciplinare chiede la RC professionale: non fonderle."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "Comune di Chieti, USRC stazione appaltante delegata, RUP Ing. Colella. Ing. Calocero è responsabile della fase di gara (il portale la etichetta come RUP)."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Abruzzo L'Aquila e Foro di Chieti confermati. Il termine di 30 giorni non è nei contesti. Lo schema DL/CSE colloca la stipula presso la Provincia di Reggio Emilia anche ai fini del foro: refuso da far correggere."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Ammesso, geologo escluso, dichiarazione obbligatoria. Quota 20% PMI e divieto di ulteriore subappalto non sono nei contesti."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Importo stimato dell'appalto: 489.535,40 vs 489.535,54",
+    "esito": "vera_minore",
+    "motivo": "Scarto di 0,14 euro dovuto ai rilievi non aggiornati nella tabella del disciplinare (12.697,09 invece di 12.697,23).",
+    "perche_conta": "Non incide su requisiti o offerta in modo apprezzabile.",
+    "domanda_alla_stazione_appaltante": "Confermare che il valore stimato è € 489.535,54."
+   },
+   {
+    "titolo": "Valore stimato: disciplinare vs bando",
+    "esito": "falsa",
+    "motivo": "Il bando citato riporta la sola quota ribassabile (115.015,29), coerente con il disciplinare: non è il valore stimato.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Oggetto dell'intervento",
+    "esito": "vera_rilevante",
+    "motivo": "Il bando intitola l'appalto 'Nuovo Polo Scolastico' con gli stessi CUP e CIG della regimazione idraulica.",
+    "perche_conta": "Denominazione errata nel bando: incertezza sull'oggetto, sui servizi analoghi pertinenti e possibile rettifica con proroga.",
+    "domanda_alla_stazione_appaltante": "Confermare che l'oggetto è la regimazione idraulica e mitigazione del rischio loc. S. Maria e rettificare la denominazione nel bando."
+   },
+   {
+    "titolo": "CPV",
+    "esito": "falsa",
+    "motivo": "La citazione 'CPV: ITF14' non è ritrovata; il bando riporta CPV 71200000-0 e codice NUTS ITF14.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine per i quesiti",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare: 10 giorni (naturali); bando: 10 giorni lavorativi.",
+    "perche_conta": "Cambia il termine ultimo per i quesiti: 29/01/2027 o 25/01/2027.",
+    "domanda_alla_stazione_appaltante": "Qual è il termine ultimo per i quesiti? Confermare data e ora e correggere il 29/01/2026 del portale."
+   },
+   {
+    "titolo": "Titolare del trattamento dei dati",
+    "esito": "vera_minore",
+    "motivo": "Titolare del trattamento indicato nel Comune di Tornimparte: refuso da altro modello.",
+    "perche_conta": "Non incide su offerta o esecuzione.",
+    "domanda_alla_stazione_appaltante": "Confermare il titolare del trattamento dei dati."
+   },
+   {
+    "titolo": "Durata del PFTE",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare: 120 giorni per il PFTE; DIP: durata massima di 60 giorni nella sezione sul PFTE.",
+    "perche_conta": "Il tempo per il PFTE si dimezzerebbe, con effetto su organizzazione e penali.",
+    "domanda_alla_stazione_appaltante": "Confermare che per il PFTE valgono 120 giorni dalla trasmissione degli esiti delle indagini."
+   },
+   {
+    "titolo": "Durata complessiva dei servizi",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare e bando: 210 giorni per fasi; capitolato speciale: 60 giorni dalla stipula per le attività progettuali.",
+    "perche_conta": "Il capitolato forma parte del contratto: rischio di penali su un termine molto più breve.",
+    "domanda_alla_stazione_appaltante": "Confermare i 210 giorni (30+120+60) e correggere l'art. C.5 del capitolato."
+   },
+   {
+    "titolo": "Costi della manodopera e della sicurezza",
+    "esito": "falsa",
+    "motivo": "Il disciplinare parla dei costi del servizio di progettazione (non stimati); il quadro economico DIP quantifica quelli dei lavori.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Rilievi topografici: disciplinare/DIP",
+    "esito": "vera_minore",
+    "motivo": "Differenza di 0,14 euro: disciplinare non aggiornato sui rilievi.",
+    "perche_conta": "Effetto trascurabile.",
+    "domanda_alla_stazione_appaltante": "Confermare rilievi topografici € 12.697,23."
+   },
+   {
+    "titolo": "Rilievi topografici: rettifica vs allegato F",
+    "esito": "vera_minore",
+    "motivo": "Scarto di 0,02 euro tra rettifica e allegato F, per arrotondamento.",
+    "perche_conta": "Nessun effetto pratico.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Totale corrispettivo servizi di progettazione",
+    "esito": "vera_minore",
+    "motivo": "328.615,11 contro 328.615,25: stessi 0,14 euro dei rilievi.",
+    "perche_conta": "Effetto trascurabile; indicare la base rettificata.",
+    "domanda_alla_stazione_appaltante": "Confermare base di gara € 328.615,25."
+   },
+   {
+    "titolo": "Base di calcolo della garanzia provvisoria DL",
+    "esito": "falsa",
+    "motivo": "108.015,22 è la sola direzione lavori, misura e contabilità; 160.920,29 comprende anche il CSE. La garanzia è dovuta solo per la DL.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Garanzia provvisoria per il professionista",
+    "esito": "vera_rilevante",
+    "motivo": "Il disciplinare chiede la provvisoria per la DL; il capitolato dice che non è richiesta al professionista.",
+    "perche_conta": "Ometterla in base al capitolato può compromettere l'ammissione.",
+    "domanda_alla_stazione_appaltante": "Confermare che la provvisoria di € 2.160,30 è dovuta, come da disciplinare e determina."
+   },
+   {
+    "titolo": "Garanzia definitiva",
+    "esito": "vera_rilevante",
+    "motivo": "Definitiva al 10% nel disciplinare e al 5% nel capitolato.",
+    "perche_conta": "Raddoppia costo e impegno della garanzia.",
+    "domanda_alla_stazione_appaltante": "La garanzia definitiva è del 10% o del 5% (art. 53 c. 4)?"
+   },
+   {
+    "titolo": "Tipo di procedura",
+    "esito": "vera_minore",
+    "motivo": "Il DIP ipotizzava una procedura negoziata; bando e disciplinare indicano chiaramente la procedura aperta, scelta successivamente.",
+    "perche_conta": "La gara si svolge come procedura aperta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Procedura indicata nel capitolato",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato richiama una 'procedura negoziata': residuo di modello.",
+    "perche_conta": "Non cambia la procedura, che è aperta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tipo di servizi: PFTE o progetto definitivo",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato elenca 'Progettazione Definitiva' al posto del PFTE; disciplinare e calcolo dei corrispettivi indicano PFTE ed esecutivo.",
+    "perche_conta": "Refuso: prestazioni e compensi sono definiti su PFTE ed esecutivo.",
+    "domanda_alla_stazione_appaltante": "Confermare che il capitolato va letto con PFTE al posto di 'Progettazione Definitiva'."
+   },
+   {
+    "titolo": "Revisione e aggiornamento dei corrispettivi",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato esclude rivalutazioni e revisioni dei corrispettivi; il disciplinare prevede la revisione prezzi (80% oltre il 5%).",
+    "perche_conta": "Incide sul rischio economico del contratto.",
+    "domanda_alla_stazione_appaltante": "Confermare che si applica la clausola di revisione prezzi del disciplinare (art. 60)."
+   },
+   {
+    "titolo": "Tipo di PAI interessato",
+    "esito": "falsa",
+    "motivo": "La casella 'PAI regionale o interregionale' è una voce del modulo; il PAI distrettuale dell'Autorità di bacino ne è la specificazione, non un dato incompatibile.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Anticipazione del prezzo per i servizi",
+    "esito": "vera_rilevante",
+    "motivo": "Il capitolato A.3 consente l'anticipazione del 10%; l'art. C.12 la esclude per i servizi intellettuali.",
+    "perche_conta": "Incide sulla liquidità e sulla programmazione finanziaria dell'incarico.",
+    "domanda_alla_stazione_appaltante": "È riconosciuta l'anticipazione del 10%?"
+   },
+   {
+    "titolo": "Termine dilatorio per la stipula",
+    "esito": "vera_minore",
+    "motivo": "Il capitolato prevede la facoltà di derogare al termine dilatorio (ordinanza speciale 50/2023): è una deroga, non un termine diverso.",
+    "perche_conta": "Può solo anticipare la stipula.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Foro competente",
+    "esito": "falsa",
+    "motivo": "Cose diverse: TAR per le controversie di gara, Foro di Chieti per quelle contrattuali.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Patto di integrità: conseguenza della mancata accettazione",
+    "esito": "falsa",
+    "motivo": "Mancata accettazione delle clausole e mancata trasmissione del documento firmato sono ipotesi diverse (la seconda sanabile).",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Certificazione BIM",
+    "esito": "vera_rilevante",
+    "motivo": "Il par. 13.1.2 chiede la certificazione UNI 11337-7; il par. 13.4 UNI 11337-7 e UNI/PdR 78.",
+    "perche_conta": "Cambia il requisito delle figure BIM: rischio di non avere la certificazione richiesta.",
+    "domanda_alla_stazione_appaltante": "Per BIM manager, coordinator e specialist basta la certificazione UNI 11337-7 o serve anche quella riferita alla UNI/PdR 78?"
+   },
+   {
+    "titolo": "Peso del ribasso economico",
+    "esito": "falsa",
+    "motivo": "La frase sui 10 punti al prezzo non è ritrovata; la determina riporta coerentemente 20/100, confermato dalla rettifica.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Importo dell'intervento vs costo dell'opera",
+    "esito": "falsa",
+    "motivo": "5.500.000 è il quadro economico complessivo dell'intervento; 3.130.000 l'importo dei lavori usato per i corrispettivi.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Somma delle prenotazioni",
+    "esito": "vera_minore",
+    "motivo": "355.187,59 + 204.179,60 = 559.367,19 e non 559.361,20; dato contabile della determina originaria, superato dalla rettifica.",
+    "perche_conta": "Nessun effetto sull'offerta.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data della determina a contrarre 1335",
+    "esito": "falsa",
+    "motivo": "Il '2 SET. 2026' è la data del protocollo di settore (n. D 43), non quella della determinazione.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice ReNDiS (determina)",
+    "esito": "falsa",
+    "motivo": "'131R113' è con ogni probabilità un errore di lettura della scansione (I e 1 invertiti); il codice è 13IR113/MT.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codice ReNDiS (portale vs rettifica)",
+    "esito": "falsa",
+    "motivo": "Stesso probabile errore di lettura della scansione nella rettifica; portale, bando e disciplinare riportano 13IR113/MT.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Data del Decreto Direttoriale n. 251",
+    "esito": "vera_minore",
+    "motivo": "'211/12/2024' è un refuso per 11/12/2024.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "RUP",
+    "esito": "vera_minore",
+    "motivo": "Il portale indica Calocero come RUP; disciplinare e bando: RUP Colella, Calocero responsabile della fase di gara.",
+    "perche_conta": "Solo etichetta sul portale: il RUP da indicare è l'Ing. Colella.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Contributo ANAC",
+    "esito": "falsa",
+    "motivo": "660,00 euro è il contributo a carico della stazione appaltante nel quadro economico; 33,00 euro quello dell'operatore economico.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Quantità e componenti (QTO)",
+    "esito": "vera_minore",
+    "motivo": "Capitolato informativo: componenti strutturali; template OGI: impiantistici. L'intervento riguarda strutture (S.04).",
+    "perche_conta": "Dettaglio del template da adattare nell'OGI.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Fase di progetto nella nomenclatura",
+    "esito": "falsa",
+    "motivo": "Nell'OGI 'progetto definitivo' è citato per valutare le progettazioni pregresse svolte col D.Lgs. 50/2016, non come fase di questo appalto.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Codici disciplina",
+    "esito": "falsa",
+    "motivo": "Il contesto dell'OGI non mostra le sigle AR/ST: discordanza non confermata.",
+    "perche_conta": "",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Formula del punteggio prezzo incompleta",
+    "esito": "scartare",
+    "motivo": "La formula è nel testo (impaginazione spezzata): punteggio pieno se il ribasso supera la media, altrimenti X moltiplicato per (Ri/Rmed) elevato ad alfa = 0,2."
+   },
+   {
+    "titolo": "Data della richiesta chiarimenti sul portale",
+    "esito": "tenere",
+    "motivo": "29/01/2026 precede la pubblicazione: è impossibile; va inteso presumibilmente 29/01/2027."
+   },
+   {
+    "titolo": "Composizione della commissione",
+    "esito": "scartare",
+    "motivo": "Campo non compilato senza effetti sull'offerta."
+   },
+   {
+    "titolo": "oGI e punteggio tecnico",
+    "esito": "scartare",
+    "motivo": "Il capitolato informativo dice chiaramente che OGI e migliorie non danno punteggio: non c'è nulla da chiarire."
+   },
+   {
+    "titolo": "LOD e tolleranze clash non leggibili",
+    "esito": "scartare",
+    "motivo": "La tabella LOD è leggibile (B/C, D/E, F) e la citazione sulle tolleranze non è ritrovata."
+   },
+   {
+    "titolo": "Classificazione della tipologia di intervento",
+    "esito": "scartare",
+    "motivo": "Caselle multiple di un modulo DIP; la categoria d'opera per l'offerta è definita (S.04)."
+   },
+   {
+    "titolo": "CUP mancante nel DIP",
+    "esito": "scartare",
+    "motivo": "Citazione non ritrovata; la relazione riporta il CUP E72F24000160001."
+   },
+   {
+    "titolo": "Date della relazione illustrativa",
+    "esito": "scartare",
+    "motivo": "Data di redazione 2025 e data di protocollo in arrivo 2026 sono compatibili."
+   },
+   {
+    "titolo": "Prezzario di riferimento",
+    "esito": "tenere",
+    "motivo": "Pubblicazione sul BURAT (15/01/2024) anteriore alla delibera (30/12/2024): impossibile; chiedere il prezzario da usare."
+   },
+   {
+    "titolo": "Atti di gara da allineare alla rettifica",
+    "esito": "scartare",
+    "motivo": "Il disciplinare è allineato alla rettifica salvo i centesimi, già trattati nelle contraddizioni."
+   },
+   {
+    "titolo": "Procedura per i lavori",
+    "esito": "scartare",
+    "motivo": "Riguarda il futuro appalto dei lavori, non questa gara."
+   },
+   {
+    "titolo": "Fonte di finanziamento",
+    "esito": "scartare",
+    "motivo": "Le fonti indicate sono compatibili."
+   },
+   {
+    "titolo": "Ripartizione PFTE nell'allegato F",
+    "esito": "scartare",
+    "motivo": "187.283,91 = PFTE 174.586,68 + rilievi 12.697,23: la ripartizione è spiegata."
+   },
+   {
+    "titolo": "Schema di contratto progettazione incompleto",
+    "esito": "tenere",
+    "motivo": "Lo schema indica consegna entro 60 giorni (contro 210) e richiama la 'Provincia': da far allineare prima della firma."
+   },
+   {
+    "titolo": "Committente nel capitolato informativo",
+    "esito": "scartare",
+    "motivo": "Il contesto riporta 'Luogo di esecuzione: Chieti (CH)': la citazione con Enrico Bianchi non è confermata."
+   },
+   {
+    "titolo": "Schema DL/CSE con residui di altro modello",
+    "esito": "tenere",
+    "motivo": "Lo schema DL/CSE richiama la sede della Provincia di Reggio Emilia anche ai fini del foro."
+   },
+   {
+    "titolo": "Sezione Chiarimenti sulla piattaforma",
+    "esito": "scartare",
+    "motivo": "Testo generico del manuale della piattaforma; il termine per i quesiti è fissato dagli atti di gara."
+   },
+   {
+    "titolo": "Codice UNI/PdR 78 nella tabella 9 dell'OGI",
+    "esito": "scartare",
+    "motivo": "Già coperto dalla discordanza sulla certificazione BIM."
+   },
+   {
+    "titolo": "Espropri nel cronoprogramma",
+    "esito": "tenere",
+    "motivo": "Chiedere se piano particellare e attività espropriative, ove necessari, sono compresi nel corrispettivo e nei tempi."
+   }
+  ],
+  "segnalazioni": [
+   "Portale: richiesta chiarimenti 29/01/2026, data già passata e anteriore alla pubblicazione (29/12/2026). Termine prudenziale per i quesiti: 25/01/2027.",
+   "Bando: denominazione 'Nuovo Polo Scolastico' incompatibile con CUP e CIG della regimazione idraulica.",
+   "Prezzario: BURAT del 15/01/2024 anteriore alla D.G.R. del 30/12/2024 (probabile 15/01/2025).",
+   "Disciplinare: per i servizi di punta richiama la 'lettera di invito', inesistente in una procedura aperta.",
+   "Disciplinare: contributo ANAC con delibera in vigore dal 01/01/2026 ma indicata in GU del 16/05/2026; verificare l'importo vigente al momento dell'offerta (2027).",
+   "Schema DL/CSE: residuo 'Provincia di Reggio Emilia'; disciplinare: residuo 'Comune di Tornimparte'.",
+   "Formula prezzo: con ribasso pari o superiore alla media si ottiene il punteggio pieno (20); rilevante per la strategia di ribasso, da verificare sul PDF."
+  ]
+ }
+}
