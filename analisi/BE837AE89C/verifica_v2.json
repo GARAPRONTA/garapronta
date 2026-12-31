@@ -1,0 +1,914 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "999.599,91 + 312.172,13 = 1.311.772,04, coerente fra disciplinare e determina 1871. 'Invariati da rettifica 493' non è verificabile dai contesti: meglio ometterlo."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "Confermato. Formulare: la percentuale si applica a € 979.999,91 comprensivi della manodopera (ANAC 528/2023), non ai € 19.600,00; non è una contraddizione."
+  },
+  "manodopera": {
+   "esito": "confermato",
+   "nota": "Importi confermati. Il 17,724% dello schema è calcolato su € 999.599,91, il 17,678% su € 979.999,91: percentuali non confrontabili. Disciplinare: non ribassabile, con ribasso applicato all'importo che la comprende e possibilità di giustificazione."
+  },
+  "oneri_sicurezza": {
+   "esito": "confermato",
+   "nota": "€ 19.600,00 base e € 6.121,02 opzione, non ribassabili."
+  },
+  "corpo_misura": {
+   "esito": "dubbio",
+   "nota": "Appalto a misura confermato. 'Senza nuovi prezzi' è fuorviante: il CSA dice solo che le norme di misurazione non introducono nuovi prezzi (e l'elenco elaborati ha un'analisi nuovi prezzi)."
+  },
+  "durata": {
+   "esito": "confermato",
+   "nota": "Confermato. I 180 giorni sono il termine per comunicare l'opzione via PEC (e comunque prima dell'ultimazione), non per l''esercizio' dei lavori: scriverlo così."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "confermato",
+   "nota": "OG11 III-bis da disciplinare e determina; III in verbale e schema. Il contesto dice 'posseduto direttamente dal concorrente' (o dagli esecutori in forma plurisoggettiva); la parola avvalimento non compare nei contesti: verificarla prima di citarla. Segnalare la prescrizione OG2/OS2 della Soprintendenza."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "90/10, qualità/prezzo e inversione confermati; in un passo la verifica amministrativa riguarda primo e secondo graduato. La facoltà di non aggiudicare non è nei contesti."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Non obbligatorio, con dichiarazione sostitutiva in offerta."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "04/02/2027 ore 12:00; apertura 18/02/2027 ore 10:00."
+  },
+  "scadenza_quesiti": {
+   "esito": "confermato",
+   "nota": "15/01/2027 ore 12:00, confermato da disciplinare e bando."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Confermati provvisoria € 9.996,00 (1%), 180 giorni dalla presentazione, DM 193/2022 e definitiva 5%. Rinnovo, escussione in 15 giorni, assenza di riduzioni e polizze CAR/RCT non compaiono nei contesti."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "ASP Istituti Riuniti del Lazio; CUC del Comune di Fondi. Le diciture 'Comune di Gaeta'/'CM GAETA' non sono una contraddizione: togliere il rinvio."
+  },
+  "foro_controversie": {
+   "esito": "dubbio",
+   "nota": "TAR Lazio Latina e Foro di Latina senza arbitri confermati; il termine di 10 giorni sull'oscuramento non è nei contesti."
+  },
+  "subappalto": {
+   "esito": "dubbio",
+   "nota": "Confermati obbligo di indicazione, limite 50% e divieto di ulteriore subappalto. Responsabilità solidale, 20% PMI e revisione prezzi non compaiono nei contesti."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Importo opzione: oneri sicurezza nella tabella vs nel testo",
+   "esito": "falsa",
+   "motivo": "Non è una discordanza: nella riga della tabella l'importo di colonna € 312.172,13 (totale opzione) si è intercalato nel testo nell'estrazione, come nella riga del Lotto Base. Oneri € 6.121,02 e totale € 312.172,13 coincidono con testo e determina 1871.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Manodopera: ribassabilità",
+   "esito": "falsa",
+   "motivo": "Il disciplinare spiega la regola: manodopera scorporata e dichiarata non ribassabile, ma la percentuale si applica all'intero importo comprensivo della manodopera (delibera ANAC 528/2023), con possibilità di giustificare il minor costo. Nella scheda va detta la regola così, senza presentarla come contraddizione né scrivere solo 'non ribassabile'.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Manodopera Lotto Base: 173.246,61 vs 177.166,61",
+   "esito": "vera_rilevante",
+   "motivo": "Schema di contratto: € 177.166,61 (tabella per macrocategorie, Totale CME 979.999,91). Disciplinare, determina 1871, CSA e quadro di incidenza: € 173.246,61.",
+   "perche_conta": "Il costo della manodopera guida la stima in offerta, la verifica di congruità e il testo del contratto da firmare (differenza € 3.920,00).",
+   "domanda_alla_stazione_appaltante": "Si conferma che il costo della manodopera del Lotto Base è € 173.246,61 e che la tabella dello schema di contratto (€ 177.166,61) sarà corretta?"
+  },
+  {
+   "titolo": "Validità garanzia provvisoria vs validità offerta",
+   "esito": "vera_minore",
+   "motivo": "La garanzia vale 180 giorni dalla presentazione, l'offerta vincola 180 giorni dalla scadenza del termine: chi presenta in anticipo avrebbe una garanzia che scade prima del vincolo.",
+   "perche_conta": "Basta emettere la fideiussione con validità di almeno 180 giorni dal 04/02/2027.",
+   "domanda_alla_stazione_appaltante": "La validità di 180 giorni della garanzia provvisoria decorre dalla presentazione o dalla scadenza del termine (04/02/2027)?"
+  },
+  {
+   "titolo": "Verifica documentazione amministrativa: primo o primi due graduati",
+   "esito": "vera_minore",
+   "motivo": "In un punto si verificano i documenti amministrativi di primo e secondo graduato, in un altro solo del primo classificato.",
+   "perche_conta": "Riguarda la procedura di gara: i documenti vanno comunque presentati da tutti.",
+   "domanda_alla_stazione_appaltante": "La verifica amministrativa riguarda solo il primo classificato o anche il secondo?"
+  },
+  {
+   "titolo": "Lotti: bando vs disciplinare",
+   "esito": "falsa",
+   "motivo": "Coerenti: procedura unica con un solo aggiudicatario; i due lotti (base e opzionale) non sono aggiudicabili autonomamente.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numero di lotti: portale vs elaborati e rettifica 493",
+   "esito": "falsa",
+   "motivo": "Un solo CIG e un solo lotto di gara sul portale, con Lotto Base e Lotto Opzionale interni e unico aggiudicatario: stessa cosa della rettifica 493.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "RUP ASP: Pannozzo vs Gallinaro (verbale)",
+   "esito": "falsa",
+   "motivo": "Fasi diverse: la determina 490 nomina Pannozzo in sostituzione di Gallinaro, che era RUP per progettazione e validazione; il verbale riguarda la validazione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "RUP per affidamento: determina 490 vs determina 1871",
+   "esito": "vera_minore",
+   "motivo": "La 490 lo nomina per affidamento ed esecuzione, la 1871 riferisce la stessa nomina a progettazione ed esecuzione: stessa persona, formula diversa.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "RUP nello schema di contratto",
+   "esito": "vera_minore",
+   "motivo": "Lo schema di contratto indica ancora Gallinaro come RUP, mentre la determina 490 l'ha sostituita con Pannozzo.",
+   "perche_conta": "Refuso nello schema di contratto, da correggere alla stipula.",
+   "domanda_alla_stazione_appaltante": "Lo schema di contratto sarà aggiornato indicando come RUP l'ing. Pannozzo?"
+  },
+  {
+   "titolo": "RUP della procedura: tavole vs pagina di gara",
+   "esito": "falsa",
+   "motivo": "Ruoli diversi: il cartiglio delle tavole si riferisce alla progettazione, il portale al RUP/responsabile della procedura per la CUC (Fusco).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG della procedura: BE837AE89C vs BA21DD1387 (interferenze)",
+   "esito": "falsa",
+   "motivo": "BA21DD1387 è il CIG della progettazione (lo dice il CSA), BE837AE89C quello dei lavori. Il disciplinare non ha il CIG vuoto: il contesto mostra 'CIG: BE837AE89C'.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: intestazione parte vs relazione impianti meccanici",
+   "esito": "falsa",
+   "motivo": "L'intestazione della parte non è un documento di gara; BA21DD1387 è il CIG della progettazione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: intestazione parte vs piede quadri CDZ",
+   "esito": "falsa",
+   "motivo": "L'intestazione della parte non è un documento di gara; BA21DD1387 è il CIG della progettazione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: intestazione parte vs relazione generale",
+   "esito": "falsa",
+   "motivo": "L'intestazione della parte non è un documento di gara; BA21DD1387 è il CIG della progettazione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: capitolato vs intestazione parte 11",
+   "esito": "falsa",
+   "motivo": "Il CSA distingue correttamente il CIG della progettazione da quello dei lavori, da acquisire: nessun contrasto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: autorizzazione Soprintendenza",
+   "esito": "falsa",
+   "motivo": "L'autorizzazione del 2026 cita CIG di affidamenti precedenti, non il CIG di questa gara; non è lo stesso dato. Per la gara vale BE837AE89C.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: fascicolo dell'opera",
+   "esito": "falsa",
+   "motivo": "Il fascicolo riporta il CIG della progettazione; l'altra citazione è un'intestazione interna, non un documento.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "CIG: pagina di gara vs tavole e fascicolo",
+   "esito": "falsa",
+   "motivo": "CIG di cose diverse: lavori (BE837AE89C, portale) e progettazione (BA21DD1387, cartigli degli elaborati).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Finanziamento: riferimento normativo regionale",
+   "esito": "falsa",
+   "motivo": "Due citazioni su tre non ritrovate negli originali; il contesto della determina 1871 riporta art. 55 c.1 L.R. 20/2024 e art. 5 L.R. 2/2025, come il verbale. In ogni caso irrilevante per l'offerta.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Committente: ASP vs Comune di Gaeta / CM GAETA",
+   "esito": "falsa",
+   "motivo": "'Comune di Gaeta' indica il luogo dell'intervento nell'oggetto; 'CM GAETA' è il nome di un file di computo. Il committente è ASP-IRL.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Committente / responsabile dell'attività (PIN e Soprintendenza)",
+   "esito": "vera_minore",
+   "motivo": "Nella relazione rivelazione incendi il campo 'Responsabile' dell'attività riporta 'MIBACT', mentre il committente è l'ASP: residuo di modello.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Denominazione del museo oggetto dell'adeguamento",
+   "esito": "vera_minore",
+   "motivo": "'Museo TAGS' e 'Museo storico Gaeta' indicano lo stesso edificio di via Annunziata: differenza solo di denominazione.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Catasto: particelle",
+   "esito": "falsa",
+   "motivo": "Entrambi i punti della relazione generale riportano particelle 127, 866 e 2299.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Requisiti di qualificazione per beni tutelati",
+   "esito": "vera_rilevante",
+   "motivo": "L'autorizzazione della Soprintendenza (art. 21 D.Lgs. 42/2004) chiede impresa in possesso di OG2 e OS2; disciplinare e determina chiedono solo OG11 III-bis. L'autorizzazione riguarda l'insieme delle opere edilizie, museali e impiantistiche.",
+   "perche_conta": "Incide sui requisiti di partecipazione e di esecuzione su bene tutelato: rischio di contestazioni in corso di lavori.",
+   "domanda_alla_stazione_appaltante": "Per questo appalto è sufficiente la sola OG11, o la prescrizione della Soprintendenza su OG2 e OS2 si applica anche alle lavorazioni impiantistiche?"
+  },
+  {
+   "titolo": "Classifica SOA: III-bis vs III per il Lotto Base",
+   "esito": "vera_rilevante",
+   "motivo": "Disciplinare e determina 1871 chiedono III-bis sul valore con opzione; verbale di validazione e schema di contratto indicano III per il Lotto Base. Per partecipare vale il disciplinare (III-bis).",
+   "perche_conta": "Un'impresa con sola III potrebbe ritenersi ammessa sulla base di verbale e schema e non esserlo.",
+   "domanda_alla_stazione_appaltante": "Si conferma che per partecipare è richiesta la OG11 classifica III-bis e che il riferimento alla III in schema di contratto e verbale è superato?"
+  },
+  {
+   "titolo": "Ambito del lotto: 'lotto opere museali' vs solo impiantistico",
+   "esito": "falsa",
+   "motivo": "Il titolo 'opere museali – impianti' è lo stesso in tutti gli atti e la determina 489 precisa che l'appalto è limitato alle opere impiantistiche: non è un contrasto. Il perimetro delle opere tecnologiche museali è trattato a parte.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Numerazione elaborati: ECO_08_0",
+   "esito": "vera_rilevante",
+   "motivo": "Schema di contratto e CSA chiamano ECO_08_0 il computo delle opere a stralcio (escluse); l'elenco elaborati attribuisce ECO 8 0 al quadro economico del lotto opzionale.",
+   "perche_conta": "Il documento che dice quali opere sono escluse potrebbe non essere fra gli elaborati: perimetro non verificabile.",
+   "domanda_alla_stazione_appaltante": "Quale elaborato contiene le opere a stralcio escluse dall'appalto (ECO_08_0) e può essere pubblicato?"
+  },
+  {
+   "titolo": "Ambito appalto: ascensore e scala metallica",
+   "esito": "falsa",
+   "motivo": "La seconda citazione (installazione di ascensore e scala) non è stata ritrovata; il contesto ritrovato dice solo che il nuovo collegamento verticale è di separato appalto. Il dubbio sull'ascensore è tenuto in 'Fondazioni ascensore'.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Scavi nel PSC",
+   "esito": "vera_rilevante",
+   "motivo": "Il PSC dichiara che l'appalto non comporta scavi, ma ha una scheda per posa di collettori fognari con accesso al fondo dello scavo; la relazione elettrica prevede inoltre corda di terra interrata perimetralmente.",
+   "perche_conta": "Scavi in un complesso tutelato cambiano lavorazioni, costi, sicurezza e tempi.",
+   "domanda_alla_stazione_appaltante": "Sono a carico dell'appalto scavi (rete di terra perimetrale, collettori fognari)? Se sì, dove sono computati e come è aggiornato il PSC?"
+  },
+  {
+   "titolo": "Fasce orarie dei mezzi pesanti (PSC)",
+   "esito": "vera_minore",
+   "motivo": "Il PSC indica due coppie di fasce 'indicative' per i mezzi (7:00-8:30/13:00-14:30 e 7:00-9:00/14:00-16:00), da definire con la Polizia Municipale.",
+   "perche_conta": "Gli orari effettivi saranno fissati con la Polizia Municipale.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Amianto: rimozione nel perimetro dell'appalto",
+   "esito": "vera_rilevante",
+   "motivo": "Il PSC prevede MCA nelle coperture da rimuovere (e 35 m² da incapsulare), con interdizione del terzo piano e bonifica preliminare, mentre altrove dichiara che l'appalto non comporta demolizioni e le coperture risultano di separato appalto. Non è chiaro chi esegue la bonifica.",
+   "perche_conta": "Incide su sicurezza, abilitazioni, costi e sulla possibilità di iniziare i lavori al terzo piano e in copertura.",
+   "domanda_alla_stazione_appaltante": "La bonifica dell'amianto è compresa in questo appalto? Se no, chi la esegue ed entro quando sarà rilasciata la restituibilità delle aree interessate?"
+  },
+  {
+   "titolo": "Impianto fotovoltaico",
+   "esito": "vera_minore",
+   "motivo": "La relazione antincendio esclude il fotovoltaico in copertura; la legenda dei quadri elettrici riporta un pulsante di sgancio fotovoltaico.",
+   "perche_conta": "Probabile residuo di modello: nei contesti non risulta un impianto fotovoltaico progettato.",
+   "domanda_alla_stazione_appaltante": "È previsto un impianto fotovoltaico o il relativo pulsante di sgancio è un refuso?"
+  },
+  {
+   "titolo": "Tipologia di intervento",
+   "esito": "falsa",
+   "motivo": "Cose diverse: 'Nuovo impianto' qualifica l'impianto elettrico, 'Riqualificazione: impianto' è il tipo di intervento nella verifica energetica.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tensione di fornitura",
+   "esito": "vera_minore",
+   "motivo": "Nella stessa relazione elettrica: 400/230 V e, in tabella, 220 V fase-neutro.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Cavi per linee ordinarie",
+   "esito": "vera_minore",
+   "motivo": "Per le linee ordinarie un paragrafo indica FG7(O)M1, la tabella cavi indica cavo CPR LSZH (FG16OM16).",
+   "perche_conta": "Va ordinato il cavo conforme a voci di computo e tabella CPR; incoerenza di testo.",
+   "domanda_alla_stazione_appaltante": "Si conferma che per le linee ordinarie si usa cavo CPR FG16OM16 e non FG7(O)M1?"
+  },
+  {
+   "titolo": "Cavi per circuiti resistenti al fuoco",
+   "esito": "vera_rilevante",
+   "motivo": "Per i circuiti di sicurezza la relazione elettrica indica FTG18(O)M16, la relazione interferenze FTG10OHM1 PH90 e FG16OM16 come 'cavo di emergenza', che nella relazione elettrica è un cavo ordinario.",
+   "perche_conta": "Cambia il tipo di cavo da acquistare e la conformità antincendio al collaudo.",
+   "domanda_alla_stazione_appaltante": "Quale cavo è richiesto per i circuiti che devono funzionare in caso di incendio (FTG18(O)M16 o FTG10OHM1 PH90) e FG16OM16 è ammesso per l'emergenza?"
+  },
+  {
+   "titolo": "Cablaggio dati: Cat.6 vs Cat.6A",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione elettrica indica Cat.6 in un paragrafo e Cat.6A end-to-end nella tabella cavi (da unire alla discordanza sulle prese dati).",
+   "perche_conta": "Cambia il prezzo di cavi e componenti e la certificazione del cablaggio.",
+   "domanda_alla_stazione_appaltante": "Il cablaggio strutturato deve essere in Cat.6 o Cat.6A? La voce di computo corrisponde?"
+  },
+  {
+   "titolo": "Prese dati: Cat.6A vs Cat.5e",
+   "esito": "vera_rilevante",
+   "motivo": "Le tavole chiedono prese RJ45 Cat.6A; il piano di manutenzione, sulle voci CME, riporta 55 prese Cat.5e e cavo UTP Cat.6; anche la relazione CAM indica prese cat. 5e.",
+   "perche_conta": "Le voci computate sono di categoria inferiore a quella richiesta dalle tavole: rischio di dover fornire Cat.6A pagata come Cat.5e/6.",
+   "domanda_alla_stazione_appaltante": "Quale categoria va fornita per prese e cavi dati e, se Cat.6A, come sarà remunerata rispetto alle voci Cat.5e/Cat.6?"
+  },
+  {
+   "titolo": "Ambito della relazione elettrica e quadri di piano",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione elettrica limita l'ambito a piano terra e primo, ma descrive quadri di piano per primo, secondo e terzo.",
+   "perche_conta": "Non è chiaro quali lavori elettrici al secondo e terzo piano siano nel Lotto Base, considerato che il Lotto Opzionale riguarda piano terzo ovest e parte del secondo.",
+   "domanda_alla_stazione_appaltante": "Gli impianti elettrici ordinari del piano secondo e terzo (quadri QEP2 e QEP3 compresi) sono nel Lotto Base, nell'opzione o esclusi?"
+  },
+  {
+   "titolo": "Impianto di terra: sezione della corda",
+   "esito": "vera_rilevante",
+   "motivo": "Relazione elettrica: corda di rame nuda 50 mm². Relazione CAM e piano di manutenzione (voci CME): 25 mm² (150 m).",
+   "perche_conta": "La voce computata ha sezione dimezzata rispetto a quella descritta: cambia costo e conformità.",
+   "domanda_alla_stazione_appaltante": "La corda di terra deve essere da 50 mm² o da 25 mm² come computata?"
+  },
+  {
+   "titolo": "Resistenza di terra",
+   "esito": "vera_minore",
+   "motivo": "Obiettivo non superiore a 5 Ω, ma il calcolo del collettore CT1 dà 6 Ω.",
+   "perche_conta": "A misura l'eventuale integrazione dei dispersori pesa poco; va verificata in opera.",
+   "domanda_alla_stazione_appaltante": "Se la resistenza misurata supera 5 Ω, i dispersori aggiuntivi saranno contabilizzati?"
+  },
+  {
+   "titolo": "Corrente differenziale e valore di resistenza",
+   "esito": "vera_minore",
+   "motivo": "Con differenziale massimo 0,5 A il testo calcola '50 V : 1 A = 50 Ω': formula incoerente (refuso); il limite di progetto richiesto altrove è più severo (5 Ω).",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Corrente di cortocircuito e potere d'interruzione QEG",
+   "esito": "vera_minore",
+   "motivo": "La denominazione del magnetotermico del QEG riporta 20 kA, la riga 'potere d'interruzione' della tabella 10 kA.",
+   "perche_conta": "Dettaglio di schema: da chiarire in fase di ordine dei quadri.",
+   "domanda_alla_stazione_appaltante": "Il generale del QEG deve avere potere di interruzione 10 kA o 20 kA?"
+  },
+  {
+   "titolo": "Tensione di ingresso del gruppo di continuità 8 kVA",
+   "esito": "vera_minore",
+   "motivo": "Voce 55 (espansione batterie) riporta ingresso 4000 V, voce 54 400 V: refuso evidente.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Autonomia UPS vs riserva 24 h del sistema di rivelazione",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione rivelazione incendi richiede riserva di almeno 24 h per il sistema; la relazione elettrica alimenta IRAI ed EVAC con un UPS dedicato e la relazione CAM indica UPS da 8 kVA con 10 minuti, estendibili a 25-30.",
+   "perche_conta": "Se l'autonomia di 24 h non è garantita da batterie proprie delle centrali, l'impianto non è collaudabile con quanto computato.",
+   "domanda_alla_stazione_appaltante": "Le 24 ore di riserva sono assicurate dalle batterie delle centrali IRAI/EVAC (comprese nelle voci) o serve un UPS di maggiore autonomia?"
+  },
+  {
+   "titolo": "Scheda apparecchio illuminazione: flusso",
+   "esito": "vera_minore",
+   "motivo": "La stessa scheda indica '213 Lumen 1250lm' (l'altro valore di 3318 lm è di un apparecchio diverso).",
+   "perche_conta": "Refuso di scheda.",
+   "domanda_alla_stazione_appaltante": "Qual è il flusso richiesto per l'apparecchio a binario da 12 W?"
+  },
+  {
+   "titolo": "Rumore unità interne split vs requisito per sale espositive",
+   "esito": "vera_minore",
+   "motivo": "Le unità interne sono date a 29-36 dB(A) alla minima velocità, con requisito inferiore a 35 dB(A) per le sale.",
+   "perche_conta": "Basta scegliere modelli che rispettino il requisito.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tipo di unità interne di climatizzazione",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione generale prevede unità VRF a scomparsa in contropareti o controsoffitto; la relazione CAM e il computo prevedono unità a parete (38 secondo CAM, 53 secondo il piano di manutenzione sulle voci CME) più canalizzabili.",
+   "perche_conta": "Cambia fornitura, opere accessorie e compatibilità con la tutela degli ambienti.",
+   "domanda_alla_stazione_appaltante": "Le unità interne sono a parete come computate o a scomparsa come descritte nella relazione generale, e in quale numero?"
+  },
+  {
+   "titolo": "Numero di unità esterne VRF",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione CAM indica 5 unità esterne; il computo ha 6 gruppi CDZ (9,80 è una quantità tariffaria equivalente, non il numero di macchine); la tabella delle cariche della relazione meccanica elenca circuiti numerati fino a 08.",
+   "perche_conta": "Numero e taglie delle macchine determinano costo e spazi sui terrazzi.",
+   "domanda_alla_stazione_appaltante": "Quante unità esterne VRF, e di quale taglia, vanno fornite nel Lotto Base?"
+  },
+  {
+   "titolo": "Refrigerante R410A: GWP",
+   "esito": "falsa",
+   "motivo": "2087,5 e 2088 sono lo stesso valore arrotondato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Recupero di calore della VMC",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione generale indica recupero entalpico, il computo scambiatori statici; il CSA stesso rileva la divergenza e la rinvia a prima dell'approvvigionamento.",
+   "perche_conta": "Macchine con recupero entalpico costano diversamente da quelle computate.",
+   "domanda_alla_stazione_appaltante": "I recuperatori devono essere entalpici o statici come da computo, e con quale prezzo?"
+  },
+  {
+   "titolo": "Sistema di produzione ACS",
+   "esito": "vera_rilevante",
+   "motivo": "Relazione generale: pompa di calore monoblocco centralizzata; computo: scaldacqua elettrici. Il CSA rileva la divergenza.",
+   "perche_conta": "Cambia l'intero sistema di produzione di acqua calda sanitaria.",
+   "domanda_alla_stazione_appaltante": "Va realizzato il sistema a pompa di calore con accumuli o gli scaldacqua elettrici del computo?"
+  },
+  {
+   "titolo": "Produzione ACS: PSC vs progetto idrico",
+   "esito": "falsa",
+   "motivo": "Ripete la discordanza sul sistema ACS già considerata e la citazione del PSC non è stata ritrovata.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "ACS ristorante",
+   "esito": "falsa",
+   "motivo": "Il fabbisogno ACS nullo è in una scheda di zona della relazione energetica che nel contesto non è riferita al ristorante.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Capacità degli scaldacqua ACS",
+   "esito": "falsa",
+   "motivo": "30, 50 e 100 litri sono taglie di apparecchi diversi; il punto sui 300 litri è nella discordanza sullo scaldacqua della cucina.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Scaldacqua da 100 litri vs etichetta 300 L cucina (CME)",
+   "esito": "vera_rilevante",
+   "motivo": "Il computo prezza uno scaldacqua da 100 litri (€ 308,06) con righe di misura '300 L cucina' (3 pz); la tavola idrica prevede anche un ACS-300 da 300 litri a basamento.",
+   "perche_conta": "Rischio di dover fornire apparecchi da 300 litri pagati come 100 litri.",
+   "domanda_alla_stazione_appaltante": "Per la cucina servono scaldacqua da 300 o da 100 litri, quanti, e con quale voce di prezzo?"
+  },
+  {
+   "titolo": "Ventilazione: estintori e idranti",
+   "esito": "vera_rilevante",
+   "motivo": "Relazione CAM: 18 idranti UNI 45; computo: 37 cassette su cinque livelli.",
+   "perche_conta": "La quantità è più che doppia: incide su importo, rete idrica e progetto antincendio.",
+   "domanda_alla_stazione_appaltante": "Gli idranti UNI 45 da fornire sono 18 o 37?"
+  },
+  {
+   "titolo": "Estintori a polvere 6 kg",
+   "esito": "vera_rilevante",
+   "motivo": "Il computo ha 80 estintori da 6 kg ma 42 posizionamenti a parete (42 anche nella relazione CAM).",
+   "perche_conta": "Quantità quasi doppia fra fornitura e posa.",
+   "domanda_alla_stazione_appaltante": "Gli estintori a polvere da 6 kg sono 80 o 42?"
+  },
+  {
+   "titolo": "Estintori CO2 5 kg",
+   "esito": "vera_rilevante",
+   "motivo": "Il computo ha 20 estintori CO2 ma 10 posizionamenti a parete (10 anche nella relazione CAM).",
+   "perche_conta": "Quantità doppia fra fornitura e posa.",
+   "domanda_alla_stazione_appaltante": "Gli estintori a CO2 da 5 kg sono 20 o 10?"
+  },
+  {
+   "titolo": "Requisiti idranti: pressione e portata",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione antincendio chiede alimentazione a non meno di 4 bar e 20 mc/h, altrimenti centrale di pompaggio con riserva; il verbale attesta 3,3 bar e 155 l/min all'idrante più sfavorito sull'impianto esistente; la relazione CAM parla di rete derivata da serbatoio dedicato. Le misure sono in punti diversi, ma la fonte di alimentazione resta incerta.",
+   "perche_conta": "Una centrale di pompaggio con serbatoio cambierebbe lavorazioni e importo.",
+   "domanda_alla_stazione_appaltante": "La rete idranti è alimentata dall'acquedotto o da serbatoio e gruppo di pompaggio? Questi ultimi sono compresi nell'appalto?"
+  },
+  {
+   "titolo": "Rivelatori di fumo: numero",
+   "esito": "vera_rilevante",
+   "motivo": "Relazione CAM: 111 rivelatori; piano di manutenzione (voci CME): 142 più 71 'equivalenti di maggiorazione'.",
+   "perche_conta": "La quantità da fornire e contabilizzare è molto diversa.",
+   "domanda_alla_stazione_appaltante": "Quanti rivelatori di fumo vanno installati e cosa rappresentano i 71 equivalenti di maggiorazione?"
+  },
+  {
+   "titolo": "Compartimentazione porte di esodo verso l'esterno",
+   "esito": "vera_minore",
+   "motivo": "Per il piano terra un passo indica 4 uscite dirette, la verifica di esodo 6.",
+   "perche_conta": "Incoerenza interna alla relazione antincendio, senza voci di appalto collegate nei contesti.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Affollamento piano primo",
+   "esito": "vera_minore",
+   "motivo": "Piano primo: 90 persone in tabella, 50 più 50 su scala comune nella verifica di esodo.",
+   "perche_conta": "Incoerenza interna alla relazione antincendio.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Affollamento piano terzo",
+   "esito": "falsa",
+   "motivo": "Il contesto della seconda citazione riguarda le verifiche dei piani primo e secondo, non il terzo: discordanza non confermata.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Superficie del piano quarto",
+   "esito": "vera_minore",
+   "motivo": "Piano quarto: 500 mq nel testo, 136 mq in tabella.",
+   "perche_conta": "Incoerenza interna alla relazione antincendio.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Classe di resistenza al fuoco delle strutture",
+   "esito": "falsa",
+   "motivo": "Non è lo stesso dato: R-EI 30 è il minimo richiesto, REI 90 la classificazione delle murature esistenti.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Altezza di riferimento del compartimento multipiano",
+   "esito": "vera_minore",
+   "motivo": "La relazione antincendio cita per il compartimento multipiano sia un'altezza massima di 18 m sia il limite di 8.000 mq per quote inferiori a 24 m.",
+   "perche_conta": "Parametri di verifica interni, edificio di circa 18 m.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Compartimento unico piani terra-terzo: superficie",
+   "esito": "falsa",
+   "motivo": "Le citazioni riportano solo 6.000 mq; il valore di 6.100 mq non è documentato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Verifica VVF: stato del parere",
+   "esito": "falsa",
+   "motivo": "Sequenza coerente: preavviso di parere contrario, relazione integrativa e sostitutiva, parere favorevole in elenco elaborati e prescrizioni richiamate nel verbale.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Schede: bonifiche e interferenze con le cavità",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione interferenze assume le opere edili già completate; disciplinare, PSC e fascicolo indicano un appalto edile separato da coordinare, eseguito in contemporanea.",
+   "perche_conta": "Interferenze non analizzate con i 365 giorni: rischio di ritardi, penali e costi di coordinamento.",
+   "domanda_alla_stazione_appaltante": "Le opere edili saranno concluse prima della consegna? Se no, come si coordinano le lavorazioni e si tutela il termine contrattuale?"
+  },
+  {
+   "titolo": "Controsoffitti: completati o da chiudere dopo le prove",
+   "esito": "vera_minore",
+   "motivo": "La relazione interferenze dà i controsoffitti per già completati e chiede anche le prove prima della loro chiusura (stesso tema del coordinamento con le opere edili).",
+   "perche_conta": "Da gestire nel programma lavori.",
+   "domanda_alla_stazione_appaltante": "Chi esegue la chiusura dei controsoffitti dopo le prove impiantistiche?"
+  },
+  {
+   "titolo": "Opere tecnologiche museali: incluse o escluse dal lotto",
+   "esito": "vera_rilevante",
+   "motivo": "La relazione sulla gestione dei materiali mette le opere tecnologiche museali (SpCat 4: varchi, touch, audio, teche) nei € 979.999,91; il CSA esclude allestimenti multimediali e forniture museografiche. Le macrocategorie di computo (meccanici, elettrici, antincendio) sommano già da sole € 979.999,91.",
+   "perche_conta": "Cambia il perimetro delle forniture e l'interpretazione di PSC e relazioni.",
+   "domanda_alla_stazione_appaltante": "Si conferma che le opere tecnologiche museali (SpCat 4) sono escluse dal Lotto Base e non comprese nei € 979.999,91?"
+  },
+  {
+   "titolo": "Rifiuti pericolosi RAEE con R410A",
+   "esito": "vera_minore",
+   "motivo": "Per le unità VRF con R410A la tabella indica recupero R4, il testo le mette fra le frazioni a smaltimento.",
+   "perche_conta": "Quantità di circa 0,05 t.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Rifiuti non pericolosi: totale",
+   "esito": "falsa",
+   "motivo": "Basi diverse: 0,17 t di smaltimento comprende anche rifiuti pericolosi, quindi non va sommato al totale dei non pericolosi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Quadro economico: manodopera non nelle somme a disposizione",
+   "esito": "falsa",
+   "motivo": "La manodopera è una quota dei lavori, riportata a titolo informativo: correttamente non rientra nelle somme a disposizione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Prezzo autogrù (30 t) nei costi della sicurezza",
+   "esito": "vera_minore",
+   "motivo": "Autogrù € 1.080,16 nei costi della sicurezza principali e € 1.080,12 nel lotto opzionale: scarto di 4 centesimi.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Manodopera per macrocategoria",
+   "esito": "vera_minore",
+   "motivo": "Antincendio ed elettrici hanno manodopera diversa fra schema di contratto e quadro di incidenza: è il dettaglio della discordanza sul totale € 177.166,61 / € 173.246,61, da unire a quella.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Prezzo pulsante manuale a rottura di vetro",
+   "esito": "vera_minore",
+   "motivo": "Pulsante a rottura vetro: € 43,00 in elenco prezzi, € 43,18 nel computo per 1 pezzo.",
+   "perche_conta": "Non cambia offerta né cantiere in modo apprezzabile.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Interferenze: scavi e tracce - colonne",
+   "esito": "falsa",
+   "motivo": "Coerenti: il computo ha la colonna a quantità zero e il CSA dice che ciò non autorizza nuove colonne.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Reti idriche: PE-X vs PP-R",
+   "esito": "falsa",
+   "motivo": "Il piano di manutenzione prevede sia PP-R per le reti bagni sia multistrato: usi complementari, contrasto non confermato.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Perimetro: opere tecnologiche museali nell'appalto",
+   "esito": "falsa",
+   "motivo": "Le due citazioni sono la stessa frase del fascicolo, senza contrasto; cronoprogramma e computo a stralcio non sono citati. Il perimetro museale è nella discordanza specifica.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Gestione del refrigerante (dato VRF) - unità interne e refrigerante",
+   "esito": "falsa",
+   "motivo": "Le due citazioni trattano cose diverse (legenda del refrigerante e numero di unità): nessun dato in contrasto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Impianto di terra: resistenza e dispersori",
+   "esito": "falsa",
+   "motivo": "La prima citazione non è stata ritrovata; 'almeno 4 dispersori' è compatibile con 12.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "VRF unità interne: massimo collegabile e numero",
+   "esito": "falsa",
+   "motivo": "26 è il massimo di unità collegabili a un singolo sistema, 53 il totale su più sistemi.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Recuperatori VMC: tre (CAM) vs cinque (piano manutenzione)",
+   "esito": "vera_rilevante",
+   "motivo": "Relazione CAM: 3 recuperatori da 620 a 3.920 m³/h; piano di manutenzione (voci CME): 1 da 1.580 m³/h e 5 da 4.000 m³/h.",
+   "perche_conta": "Raddoppia il numero di macchine: incide su importo, spazi e canalizzazioni.",
+   "domanda_alla_stazione_appaltante": "Quanti recuperatori/UTA vanno forniti nel Lotto Base e con quali portate?"
+  },
+  {
+   "titolo": "Verbale: classificazione della relazione antincendio (data)",
+   "esito": "falsa",
+   "motivo": "Una relazione integrativa datata dopo la nota VVF è la normale risposta: nessun contrasto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Elementi di distribuzione idrica e tipologia di prodotti",
+   "esito": "falsa",
+   "motivo": "Non contiene alcun dato in contrasto; ripete il tema delle tubazioni.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Recupero calore: tipo di scambiatore",
+   "esito": "falsa",
+   "motivo": "Duplicato della discordanza sul recupero di calore della VMC.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Lotto Opzionale: quantità unità interne alta prevalenza",
+   "esito": "falsa",
+   "motivo": "Il computo del lotto opzionale riporta il prezzo (€ 6.465,89 x 2); la citazione dell'elenco prezzi riguarda una colonna di scarico e non prova l'assenza della voce.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Lavori a corpo e quantità: NP.IM.002",
+   "esito": "falsa",
+   "motivo": "Il computo ha 2 a corpo di accessori; la regola del CSA vieta solo di ripagare componenti già pagati: nessun contrasto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Cartellonistica a corpo",
+   "esito": "vera_minore",
+   "motivo": "La voce vale 'fino a 80 cartelli a piano' a corpo, ma il computo ne prevede 2 per un edificio con più livelli: ambiguità su cosa copra il corpo.",
+   "perche_conta": "Valore di € 5.000,00 complessivi.",
+   "domanda_alla_stazione_appaltante": "La voce a corpo NP_CART va intesa per piano (e quindi perché 2) o per l'intero edificio?"
+  },
+  {
+   "titolo": "Lotto opzionale: totale lavori e opzione",
+   "esito": "falsa",
+   "motivo": "Basi diverse: € 306.051,11 lavori senza sicurezza, € 312.172,13 con oneri € 6.121,02.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Quantità: idranti e cassette UNI 45 (lotto base)",
+   "esito": "falsa",
+   "motivo": "Duplicato della discordanza sul numero di idranti (18 contro 37).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ricarica e quantità di estintori: sigle e numeri",
+   "esito": "vera_minore",
+   "motivo": "Per 6 kg e CO2 è un duplicato; resta solo il numero di carrellati: 10 nel piano di manutenzione, 7 nella relazione CAM.",
+   "perche_conta": "Pochi pezzi, contabilizzati a misura.",
+   "domanda_alla_stazione_appaltante": "Gli estintori carrellati da 30 kg sono 7 o 10?"
+  },
+  {
+   "titolo": "Attività e ubicazione dell'impianto (tavole)",
+   "esito": "falsa",
+   "motivo": "Il complesso ha fronti su via Annunziata, lungomare Caboto e piazza Risorgimento: nessun contrasto.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ascensore: fondazioni",
+   "esito": "falsa",
+   "motivo": "Il nuovo collegamento verticale è di separato appalto e il PSC esclude fondazioni per il presente appalto: la frase sulle fondazioni dell'ascensore non le attribuisce a questo appalto. Il dubbio è tenuto in 'da chiarire'.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Impianto idrico: pressione e quota di alimentazione",
+   "esito": "falsa",
+   "motivo": "Entrambe le citazioni riportano 5 bar: nessun contrasto (e non sono state ritrovate).",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Rete di terra e RSA: perimetro",
+   "esito": "falsa",
+   "motivo": "RSA attigua in esercizio e RSA presente in tavole e calcolo energetico dell'edificio non si escludono; il perimetro è tenuto in 'da chiarire'.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Compartimento unico: elementi di quota",
+   "esito": "falsa",
+   "motivo": "Duplicato della discordanza 18 m / 24 m.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Infiltrazioni e prove idrauliche antincendio (pressioni)",
+   "esito": "falsa",
+   "motivo": "Cose diverse: 12 bar è la pressione di collaudo della rete, 4 bar la pressione richiesta all'alimentazione.",
+   "perche_conta": "",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "NP.IM.001 non prezzato nel computo",
+   "esito": "scartare",
+   "motivo": "La voce è prezzata nel computo opzionale (€ 6.465,89); la citazione dell'elenco prezzi è estranea."
+  },
+  {
+   "titolo": "Imprevisti: importo e percentuale",
+   "esito": "scartare",
+   "motivo": "Il 5% non è stato ritrovato; voce delle somme a disposizione, irrilevante per l'offerta."
+  },
+  {
+   "titolo": "IVA lavori nel quadro economico",
+   "esito": "scartare",
+   "motivo": "Somme a disposizione: non incide sul corrispettivo (l'errore di calcolo è in segnalazioni)."
+  },
+  {
+   "titolo": "Direttore dei Lavori non individuato",
+   "esito": "scartare",
+   "motivo": "Normale prima dell'affidamento, non incide sull'offerta."
+  },
+  {
+   "titolo": "Fondazioni ascensore",
+   "esito": "tenere",
+   "motivo": "Il PSC descrive l'ascensore esterno con fondazioni da definire, ma dichiara il collegamento verticale di separato appalto e nessuna fondazione in questo: chiedere conferma che ascensore e scala antincendio siano esclusi e quali allacci restano a carico (i quadri ascensore sono alimentati dal quadro generale)."
+  },
+  {
+   "titolo": "Trasmittanza parete MR1",
+   "esito": "scartare",
+   "motivo": "Citazioni non ritrovate."
+  },
+  {
+   "titolo": "Serramenti: limiti di trasmittanza",
+   "esito": "scartare",
+   "motivo": "Il contesto parla di norme su porte e serramenti antincendio, non di trasmittanze."
+  },
+  {
+   "titolo": "RSA attigua nel perimetro",
+   "esito": "tenere",
+   "motivo": "Il calcolo energetico include un impianto clima 'rsa' e la tavola elettrica del piano terzo mostra locali RSA: chiedere se impianti a servizio della RSA rientrano nell'appalto."
+  },
+  {
+   "titolo": "Ubicazione del museo",
+   "esito": "scartare",
+   "motivo": "Sono i fronti dello stesso complesso."
+  },
+  {
+   "titolo": "Ruolo del Direttore Generale nella relazione fulmini",
+   "esito": "scartare",
+   "motivo": "Il ruolo di Direttore coincide con gli altri atti; irrilevante."
+  },
+  {
+   "titolo": "Elaborati non letti",
+   "esito": "scartare",
+   "motivo": "Nota interna di lavorazione, non è un dubbio per l'impresa."
+  },
+  {
+   "titolo": "Rettifica 493: contenuto",
+   "esito": "scartare",
+   "motivo": "Il contenuto della rettifica è presente (suddivisione in Lotto 1 Base e Lotto 2 Opzionale)."
+  },
+  {
+   "titolo": "Amianto",
+   "esito": "scartare",
+   "motivo": "Duplicato della discordanza sull'amianto, già tenuta."
+  },
+  {
+   "titolo": "Fascicolo: schede III-1, III-2, III-3",
+   "esito": "scartare",
+   "motivo": "Citazione non ritrovata."
+  },
+  {
+   "titolo": "Trabattelli: nolo",
+   "esito": "scartare",
+   "motivo": "I contesti non mostrano due voci con durate diverse."
+  },
+  {
+   "titolo": "Colonne a quantità zero",
+   "esito": "scartare",
+   "motivo": "Il CSA chiarisce già che non autorizzano nuove colonne."
+  },
+  {
+   "titolo": "NP.IM.002 a corpo",
+   "esito": "scartare",
+   "motivo": "Nessun contrasto sulla quantità documentato."
+  },
+  {
+   "titolo": "Refrigerante R32 / R454B",
+   "esito": "scartare",
+   "motivo": "Riferimento a R32/R454B non ritrovato."
+  },
+  {
+   "titolo": "Opzione senza automatismo",
+   "esito": "scartare",
+   "motivo": "Il disciplinare fissa già condizioni e termine (PEC entro 180 giorni dalla consegna e prima dell'ultimazione)."
+  },
+  {
+   "titolo": "Quote sociali e penali",
+   "esito": "scartare",
+   "motivo": "Citazione non ritrovata, contenuto generico."
+  },
+  {
+   "titolo": "Unità VRF: numero",
+   "esito": "scartare",
+   "motivo": "26 è il massimo collegabile per sistema, non il numero di unità."
+  },
+  {
+   "titolo": "Quantità tariffarie da verificare",
+   "esito": "scartare",
+   "motivo": "Generico, citazione non ritrovata."
+  },
+  {
+   "titolo": "TVCC non censiti",
+   "esito": "scartare",
+   "motivo": "Citazione non ritrovata."
+  },
+  {
+   "titolo": "Predisposizioni del lotto opzionale",
+   "esito": "scartare",
+   "motivo": "Il contesto è un criterio tecnico sulle predisposizioni con opere edili e allestimenti, non con il lotto opzionale."
+  },
+  {
+   "titolo": "Ristorante non attivato",
+   "esito": "scartare",
+   "motivo": "Il progetto prevede quadro e utenze del ristorante; nessun documento citato ne mette in dubbio la realizzazione."
+  },
+  {
+   "titolo": "Rettifica 493 e lotto unico nel portale",
+   "esito": "scartare",
+   "motivo": "Un solo CIG con lotto base e opzionale a unico aggiudicatario: nessun dubbio."
+  }
+ ],
+ "segnalazioni": [
+  "Nessuna scadenza di gara risulta passata al 31/12/2026 (quesiti 15/01/2027, offerte 04/02/2027, apertura 18/02/2027).",
+  "Quadro economico: il 10% di a3+b3 (999.599,91 + 47.200,13) è € 104.680,00, non € 106.720,01. Riguarda le somme a disposizione, non l'offerta.",
+  "Calcolo della rete di terra: assume 'terreno paludoso' con resistività 30 Ω·m, mentre il PSC dice che l'edificio è fondato su roccia calcarea; la resistenza prevista potrebbe non essere attendibile. Inoltre il calcolo usa picchetti da 50 cm, piano di manutenzione ed elenco prezzi dispersori da 1.500 mm.",
+  "Elettromagneti per porte tagliafuoco: 7 nella relazione CAM, 18 nel computo (riga 'Per porte tagliafuoco ai vari piani 18,00'). Discordanza di quantità non fra le candidate.",
+  "La relazione CAM riporta quantità frazionarie impossibili: 37,5 pulsanti di allarme e 37,5 segnalatori; il piano di manutenzione indica 62 pulsanti più 31 equivalenti.",
+  "Elenco prezzi/computo voce 55: ingresso UPS '4000 V' invece di 400 V (refuso).",
+  "Alcune citazioni attribuite a elaborati ('COMUNE DI GAETA' in MEC_02, 'VIA ANNUNZIATA' in MEC_04, 'struttura residenziale attigua' nel PSC, 'CIG BA21DD1387' nella determina 490) hanno un contesto che viene da un altro documento: non usarle come fonte nella scheda senza ricontrollo."
+ ]
+}
