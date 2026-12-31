@@ -1,0 +1,363 @@
+{
+ "dati_chiave": {
+  "importo_totale": {
+   "esito": "confermato",
+   "nota": "503.805,82 € (493.851,38 + 9.954,44 oneri) oltre IVA, come da disciplinare e bando. Il QE torna a 650.000,00 € (500.000 Regione + 150.000 Comune). Nel capitolato 'escluso di oneri' è un refuso: la stessa frase prosegue indicando gli oneri come compresi."
+  },
+  "lavori_a_ribasso": {
+   "esito": "confermato",
+   "nota": "493.851,38 € lavori esclusi oneri. La manodopera (147.154,14 €) è dichiarata non ribassabile pur essendo componente dell'importo: non presentare 493.851,38 € come interamente comprimibile. In offerta vanno indicati costi di sicurezza aziendali e manodopera, pena esclusione; ribasso con massimo 3 decimali."
+  },
+  "manodopera": {
+   "esito": "confermato",
+   "nota": "147.154,14 € da disciplinare, bando e computo (29,797% di 493.851,38 €). Campo in bianco nel capitolato."
+  },
+  "oneri_sicurezza": {
+   "esito": "confermato",
+   "nota": "9.954,44 € da disciplinare, bando e computo Tav.Co.04. Il capitolato (testo sul PSC) riporta 52.879,44 €, con addendi che sommano invece a 52.880,14 €. Nel computo oneri almeno un nolo è calcolato su 8 mesi, non sui 500 giorni."
+  },
+  "corpo_misura": {
+   "esito": "confermato",
+   "nota": "A misura secondo la domanda di partecipazione e il computo ('lavori a misura'). Il capitolato scrive 'Corpo con offerta a Misura': chiedere conferma."
+  },
+  "durata": {
+   "esito": "dubbio",
+   "nota": "500 giorni in disciplinare e bando (dalla consegna per il disciplinare, dall'inizio lavori per il bando); il capitolato dice 245. La riduzione del termine in base all'offerta si legge solo in una frase troncata del capitolato ('riduzione percentuale dell'offerta di...'): non darla per certa. Il termine di 15 giorni per l'inizio lavori non compare nei contesti."
+  },
+  "soa_categorie_classifiche": {
+   "esito": "dubbio",
+   "nota": "OG1 al 100% risulta solo dal capitolato (tabella 'al netto degli oneri' che però riporta 503.805,82 €, comprensivi di oneri). Classifica non indicata e campo categoria del bando vuoto. Per questo importo la classifica II sarebbe in linea di principio sufficiente (deduzione, non scritta nei documenti). La richiesta di SOA nel disciplinare non compare nei contesti."
+  },
+  "criterio": {
+   "esito": "confermato",
+   "nota": "OEPV, miglior rapporto qualità/prezzo; offerte in aumento inammissibili. Prezzo 10 punti. Il bando cita però anche l'esclusione automatica delle offerte anomale (vedi segnalazioni)."
+  },
+  "sopralluogo": {
+   "esito": "confermato",
+   "nota": "Non previsto; resta da dichiarare la presa visione dei luoghi e la realizzabilità delle opere."
+  },
+  "scadenza_offerte": {
+   "esito": "confermato",
+   "nota": "30 giorni dalla pubblicazione sulla piattaforma CUC. Data assoluta non indicata: verificarla sul portale. Essendo il progetto approvato il 10/12/2026, non può cadere prima del 9/1/2027 (deduzione)."
+  },
+  "scadenza_quesiti": {
+   "esito": "dubbio",
+   "nota": "Il testo 'entro 5 giorni dalla scadenza della presentazione delle offerte' è ambiguo (verosimilmente prima della scadenza). Le risposte entro 3 giorni non compaiono nel contesto. Inviare i quesiti con largo anticipo."
+  },
+  "garanzie_polizze": {
+   "esito": "dubbio",
+   "nota": "Confermate provvisoria 2% = 10.076,12 € e definitiva aumentata di un punto per ogni punto di ribasso oltre il 10%; va aggiunto che oltre il 20% l'aumento è di 2 punti per ogni punto. Massimali CAR (5%, min 500.000, max 5.000.000 €) e percentuali di riduzione oltre il 30% non verificabili dai contesti."
+  },
+  "committente": {
+   "esito": "confermato",
+   "nota": "Gara sulla piattaforma CUC Riviera di Ulisse; Comune di Formia amministrazione aggiudicatrice (il bando dice che agisce da Stazione unica appaltante). RUP ing. D'Avino, DL ing. Pisciotta."
+  },
+  "foro_controversie": {
+   "esito": "dubbio",
+   "nota": "TAR Lazio per la gara (30 giorni) confermato. L'arbitrato è solo nel capitolato, che richiama autorizzazione e clausola compromissoria nel bando, non presenti nei contesti di bando e disciplinare: non darlo per applicabile. Ricusazione entro 20 giorni e divieto di compromesso non verificabili."
+  },
+  "subappalto": {
+   "esito": "dubbio",
+   "nota": "Confermati: vietato se non indicato in offerta; riserva di almeno il 20% a PMI (domanda). Autorizzazione, costi di sicurezza e manodopera dei subappaltatori e pagamento diretto non compaiono nei contesti."
+  }
+ },
+ "contraddizioni": [
+  {
+   "titolo": "Contributo ANAC lotto unico",
+   "esito": "vera_rilevante",
+   "motivo": "Il disciplinare riporta 90,00 € nel testo e 77,00 € in tabella.",
+   "perche_conta": "Il contributo ANAC è condizione di ammissibilità: pagare l'importo risultante dal sistema ANAC/FVOE per il CIG.",
+   "domanda_alla_stazione_appaltante": "Qual è l'importo corretto del contributo ANAC a carico del concorrente per il CIG BE83559BF2?"
+  },
+  {
+   "titolo": "Soglia di sbarramento dell'offerta tecnica",
+   "esito": "vera_minore",
+   "motivo": "Il disciplinare afferma espressamente che la soglia non è prevista; la causa di esclusione è una formula standard.",
+   "perche_conta": "Non cambia l'offerta, salvo diversa indicazione della stazione appaltante.",
+   "domanda_alla_stazione_appaltante": "Si conferma che non è prevista alcuna soglia di sbarramento per l'offerta tecnica?"
+  },
+  {
+   "titolo": "Decorrenza dei 500 giorni di durata",
+   "esito": "vera_minore",
+   "motivo": "Disciplinare: dal verbale di consegna; bando: dalla data di inizio lavori. Il capitolato concorda con il disciplinare.",
+   "perche_conta": "Sposta di pochi giorni la decorrenza del termine; prudente calcolare dalla consegna.",
+   "domanda_alla_stazione_appaltante": "Il termine di esecuzione decorre dal verbale di consegna?"
+  },
+  {
+   "titolo": "Durata contrattuale: 500 o 245 giorni",
+   "esito": "vera_rilevante",
+   "motivo": "500 giorni in disciplinare e bando contro 245 nel capitolato, per lo stesso termine di ultimazione.",
+   "perche_conta": "Cambia programma lavori, costi fissi di cantiere, penali e offerta.",
+   "domanda_alla_stazione_appaltante": "Il termine a base di gara è di 500 o di 245 giorni? Si chiede la rettifica del documento errato."
+  },
+  {
+   "titolo": "Luogo dell'intervento",
+   "esito": "vera_minore",
+   "motivo": "Stesso istituto scolastico, con vie diverse (Divisione Julia, Rialto Ferrovia/Ferroviario); l'edificio confina anche con via Virgilio.",
+   "perche_conta": "L'immobile è identificato senza equivoci; utile per accessi e logistica.",
+   "domanda_alla_stazione_appaltante": "Da quale via è previsto l'accesso al cantiere?"
+  },
+  {
+   "titolo": "Importo a base di gara e oneri di sicurezza",
+   "esito": "vera_minore",
+   "motivo": "'Escluso di oneri' è smentito dalla stessa frase del capitolato, che include 9.954,44 € di oneri nei 503.805,82 €.",
+   "perche_conta": "Refuso: l'importo a base di gara non cambia.",
+   "domanda_alla_stazione_appaltante": "Si conferma che i 503.805,82 € comprendono 9.954,44 € di oneri della sicurezza?"
+  },
+  {
+   "titolo": "Suddivisione in lotti",
+   "esito": "falsa",
+   "motivo": "Il capitolato usa una formula standard ma descrive il solo Lotto n. 1: coerente con il lotto unico.",
+   "perche_conta": "Nessun effetto.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Normativa di riferimento",
+   "esito": "vera_minore",
+   "motivo": "Il capitolato richiama il D.Lgs. 50/2016 abrogato, mentre la gara è soggetta al D.Lgs. 36/2023.",
+   "perche_conta": "Gli effetti concreti (penali, revisione prezzi, controversie) vanno letti secondo il D.Lgs. 36/2023.",
+   "domanda_alla_stazione_appaltante": "Si conferma che i richiami del capitolato al D.Lgs. 50/2016 si intendono riferiti al D.Lgs. 36/2023?"
+  },
+  {
+   "titolo": "Oneri per la sicurezza non soggetti a ribasso",
+   "esito": "vera_rilevante",
+   "motivo": "9.954,44 € in disciplinare, bando e computo contro 52.879,44 € nel capitolato; inoltre 8.348,92 + 44.531,22 = 52.880,14.",
+   "perche_conta": "Incide sulla quota non ribassabile e sulla stima dei costi di sicurezza da sostenere.",
+   "domanda_alla_stazione_appaltante": "Si conferma che gli oneri non soggetti a ribasso sono 9.954,44 € e che il valore di 52.879,44 € è un refuso?"
+  },
+  {
+   "titolo": "Forma dell'appalto (a misura o a corpo)",
+   "esito": "vera_rilevante",
+   "motivo": "Il capitolato indica 'Corpo con offerta a Misura' e descrive il corrispettivo a corpo come fisso e invariabile; domanda e computo indicano lavori a misura.",
+   "perche_conta": "Cambia chi sopporta il rischio delle quantità.",
+   "domanda_alla_stazione_appaltante": "Si conferma che l'appalto è interamente a misura?"
+  },
+  {
+   "titolo": "Ubicazione della struttura di calcolo",
+   "esito": "vera_minore",
+   "motivo": "La relazione colloca la struttura in via Virgilio, strada confinante con la palestra secondo il PSC.",
+   "perche_conta": "Non cambia l'offerta.",
+   "domanda_alla_stazione_appaltante": "Si conferma che la relazione Tav.St.13 si riferisce alla palestra oggetto di appalto?"
+  },
+  {
+   "titolo": "Altezza del fabbricato",
+   "esito": "falsa",
+   "motivo": "Sono grandezze diverse: altezza totale strutturale (9,00 m) e altezza del manufatto usata per il vento (8,00 m).",
+   "perche_conta": "Nessun effetto per l'offerta.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Categoria del cablaggio dati",
+   "esito": "vera_minore",
+   "motivo": "Il testo passa da categoria 6 a categoria 5 nella stessa relazione.",
+   "perche_conta": "Dettaglio di descrizione tecnica; vale la voce di computo, se presente.",
+   "domanda_alla_stazione_appaltante": "Per il cablaggio dati è richiesta la categoria 6?"
+  },
+  {
+   "titolo": "Taglio ultimo del solaio di copertura",
+   "esito": "vera_minore",
+   "motivo": "La tabella dà 2.859,05 e il testo 3656,88; il coefficiente usa 2.859,05. La verifica non è soddisfatta in entrambi i casi.",
+   "perche_conta": "Non cambia la demolizione e ricostruzione del solaio.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Autonomia delle batterie di emergenza antincendio",
+   "esito": "falsa",
+   "motivo": "Le due frasi descrivono apparecchiature o voci diverse di capitolato; non risulta che si tratti della stessa centrale.",
+   "perche_conta": "Nessuna discordanza dimostrata.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Penali per ritardo",
+   "esito": "falsa",
+   "motivo": "La penale fissa dell'1 per mille rientra nell'intervallo 0,6-1 per mille.",
+   "perche_conta": "Non è una contraddizione; resta da verificare il tetto del 20% (vedi segnalazioni).",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tipo di cemento per i pali prefabbricati",
+   "esito": "vera_minore",
+   "motivo": "Nello stesso paragrafo standard si indica prima il solo pozzolanico e poi tre tipi di cemento.",
+   "perche_conta": "Testo ripetuto di norme tecniche, senza effetti sull'offerta.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Sezione delle travi principali in legno lamellare",
+   "esito": "vera_rilevante",
+   "motivo": "Il cronoprogramma del PSC indica travi 24x100 cm, la tavola architettonica 20x90 cm, per lo stesso elemento principale.",
+   "perche_conta": "Differenza di circa un terzo sul volume di legno lamellare: incide su costo, fornitura e peso.",
+   "domanda_alla_stazione_appaltante": "Qual è la sezione esecutiva delle travi principali in legno lamellare: 20x90 o 24x100 cm?"
+  },
+  {
+   "titolo": "Natura dell'intervento sulla palestra",
+   "esito": "falsa",
+   "motivo": "Nella tavola 'abbattimento e ricostruzione' si riferisce al lastrico/solaio di copertura (testo grafico spezzato), non all'intera palestra.",
+   "perche_conta": "Coerente con la sostituzione del solaio.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Codice CUP del progetto",
+   "esito": "vera_minore",
+   "motivo": "Nel computo oneri manca uno zero: H86F2500080006 invece di H86F25000080006.",
+   "perche_conta": "Refuso: usare H86F25000080006 in tutti gli atti.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Ubicazione del cantiere nel PSC",
+   "esito": "vera_minore",
+   "motivo": "Il PSC indica via Rialto Ferrovia e via Virgilio; la seconda è anche strada confinante.",
+   "perche_conta": "Dettaglio di PSC.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Tipo di opera indicato nel PSC",
+   "esito": "vera_minore",
+   "motivo": "'Scuola materna' è un residuo di altro testo: il resto del PSC parla della scuola media.",
+   "perche_conta": "Dettaglio di PSC; il POS va riferito alla scuola media.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Esito della verifica sismica della palestra (progetto 2)",
+   "esito": "vera_minore",
+   "motivo": "Il testo dichiara la verifica soddisfatta ma la tabella dà ζE 0,458-0,534, non soddisfatta. Verosimilmente è lo stato di fatto (il progetto 3 dà 0,804), ma i contesti non lo dicono.",
+   "perche_conta": "Non cambia le lavorazioni da offrire; incoerenza da segnalare al progettista.",
+   "domanda_alla_stazione_appaltante": "La Tav.St.04 riguarda lo stato di fatto? La frase sulla verifica soddisfatta è un refuso?"
+  },
+  {
+   "titolo": "Resistenza caratteristica del calcestruzzo esistente",
+   "esito": "vera_minore",
+   "motivo": "117,53 e 127,35 daN/cmq compaiono in elaborati diversi relativi a elementi dell'esistente.",
+   "perche_conta": "Riguarda le verifiche di progetto, non quantità né prezzo.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Fattore di confidenza del calcestruzzo esistente",
+   "esito": "vera_minore",
+   "motivo": "FC 1,2 nella tabella dei materiali e 1,00 nel tabulato del solaio.",
+   "perche_conta": "Incoerenza di calcolo sul solaio da demolire; nessun effetto sull'offerta.",
+   "domanda_alla_stazione_appaltante": ""
+  },
+  {
+   "titolo": "Quota del piano di posa delle fondazioni (progetto 3)",
+   "esito": "vera_minore",
+   "motivo": "-3,00 m e -1,20 m per il piano di posa nella stessa relazione geotecnica.",
+   "perche_conta": "Rileva solo se il computo prevede lavori in fondazione, cosa che dai contesti non risulta.",
+   "domanda_alla_stazione_appaltante": "Qual è la quota reale del piano di posa e sono previsti lavori o scavi in fondazione?"
+  },
+  {
+   "titolo": "Dimensioni della fondazione diretta a trave (progetto 3)",
+   "esito": "falsa",
+   "motivo": "B=0,80 m è la larghezza della fondazione rettangolare equivalente usata per il carico limite, non la sezione geometrica 100x40.",
+   "perche_conta": "Basi di calcolo diverse.",
+   "domanda_alla_stazione_appaltante": ""
+  }
+ ],
+ "da_chiarire": [
+  {
+   "titolo": "Data assoluta di scadenza offerte e quesiti",
+   "esito": "tenere",
+   "motivo": "La data assoluta non è nei testi: va letta sulla piattaforma CUC."
+  },
+  {
+   "titolo": "Categoria e classifica SOA",
+   "esito": "tenere",
+   "motivo": "Campo categoria del bando vuoto e classifica mai indicata: requisito di partecipazione."
+  },
+  {
+   "titolo": "Importo della manodopera nel capitolato",
+   "esito": "scartare",
+   "motivo": "Il disciplinare fissa 147.154,14 €, confermato da bando e computo."
+  },
+  {
+   "titolo": "CIG non compilato",
+   "esito": "scartare",
+   "motivo": "Il CIG è noto (BE83559BF2); il campo vuoto del capitolato non ha effetti."
+  },
+  {
+   "titolo": "Revisione prezzi: due meccanismi",
+   "esito": "tenere",
+   "motivo": "Il disciplinare prevede 5% e 80%, il capitolato clausole 2022 non risolte: chiedere quale regime vale (vedi segnalazioni)."
+  },
+  {
+   "titolo": "Natura dell'intervento e verifiche del solaio",
+   "esito": "tenere",
+   "motivo": "Il PSC elenca anche ringrosso dei pilastri, intonaco armato e pareti di contenimento: chiedere conferma del perimetro delle opere strutturali rispetto al computo."
+  },
+  {
+   "titolo": "Categoria d'uso e carico variabile del solaio",
+   "esito": "scartare",
+   "motivo": "50 kg/mq corrisponde al carico di una copertura non praticabile; 'Abitazione' è solo un'etichetta impropria nella verifica del solaio da demolire."
+  },
+  {
+   "titolo": "Voce laterizi nell'analisi dei carichi",
+   "esito": "scartare",
+   "motivo": "Il valore c'è: laterizi 160,0 kg/mq (125+125+160 = 410)."
+  },
+  {
+   "titolo": "Coefficiente di forma per il carico neve (progetto 3)",
+   "esito": "scartare",
+   "motivo": "Il coefficiente è riportato nel testo (0,80, qs = 48 kg/mq)."
+  },
+  {
+   "titolo": "Relazione di calcolo St.13 con campi non compilati",
+   "esito": "tenere",
+   "motivo": "Confermati i segnaposto {descrizione fondazioni}, {geologo} e tipo_terreno; la parte su sigla e licenza del codice non è stata ritrovata e non va citata."
+  },
+  {
+   "titolo": "Impianto ascensore",
+   "esito": "tenere",
+   "motivo": "L'ascensore compare nel PSC; il capitolato riporta solo norme generali. Chiedere se è compreso nell'appalto."
+  },
+  {
+   "titolo": "Stazione appaltante e committente",
+   "esito": "tenere",
+   "motivo": "Utile sapere chi stipula il contratto e a chi intestare le garanzie."
+  },
+  {
+   "titolo": "Riferimento normativo del patto di integrità",
+   "esito": "scartare",
+   "motivo": "Richiamo formale superato; il patto va comunque sottoscritto e allegato."
+  },
+  {
+   "titolo": "Punteggi premianti ambientali non compilati",
+   "esito": "scartare",
+   "motivo": "Testo standard sui criteri ambientali: i punteggi di gara sono quelli del disciplinare."
+  },
+  {
+   "titolo": "Sanzioni CAM e valori non compilati",
+   "esito": "scartare",
+   "motivo": "Segnaposto del capitolato standard; nessun dato utile per l'offerta."
+  },
+  {
+   "titolo": "Elementi in acciaio COR-TEN non elencati",
+   "esito": "scartare",
+   "motivo": "Segnaposto di norme tecniche generiche; non risulta che il COR-TEN sia previsto."
+  },
+  {
+   "titolo": "Quantità del solaio demolito con unità anomala",
+   "esito": "scartare",
+   "motivo": "mq/mm è l'unità corretta (superficie per millimetro di spessore) e le somme tornano: 88.488."
+  },
+  {
+   "titolo": "Margine della verifica sismica del progetto 3",
+   "esito": "scartare",
+   "motivo": "Verifica soddisfatta: il margine ridotto non richiede chiarimenti per l'offerta."
+  },
+  {
+   "titolo": "Dichiarazione sull'uso dell'intelligenza artificiale",
+   "esito": "tenere",
+   "motivo": "È un adempimento della domanda da predisporre con l'offerta; non richiede quesito."
+  }
+ ],
+ "segnalazioni": [
+  "Bando: cita l'esclusione automatica delle offerte anomale, incompatibile con l'aggiudicazione OEPV e con la verifica di anomalia del disciplinare (art. 23). Chiedere chiarimento.",
+  "Revisione prezzi: il disciplinare indica soglia 5% e 80%; dopo il D.Lgs. 209/2024 l'art. 60 per i lavori prevede soglia 3% e 90% dell'eccedenza. Indica inoltre l'indice delle retribuzioni orarie, non quello di costo di costruzione previsto per i lavori (verifica sulla norma vigente consigliata).",
+  "Penali: il tetto del 20% del capitolato (impianto del D.Lgs. 50/2016) non è coerente con il limite del 10% dell'art. 126 D.Lgs. 36/2023.",
+  "Oneri sicurezza nel capitolato: la somma 8.348,92 + 44.531,22 dà 52.880,14 e non 52.879,44 €.",
+  "Computo oneri Tav.Co.04: almeno un nolo è quantificato su 8 mesi (circa 245 giorni) e non sui 500 giorni del disciplinare.",
+  "ANAC: il disciplinare richiama la delibera n. 598/2024 per l'anno 2025, mentre la gara è di fine 2026: verificare l'importo vigente.",
+  "Capitolato: restano clausole del 2022 sul prezzario regionale con alternativa 'Oppure(1)' non risolta, riferite a periodi ormai passati.",
+  "PSC: contiene residui di altri testi (scuola materna, ascensore, lavorazioni non richiamate altrove); controllare il perimetro sul computo.",
+  "Controllo interno: per le citazioni attribuite a Tav.Ar.01 (titolo e CUP) il contesto fornito è quello del disciplinare; non usare Tav.Ar.01 come fonte senza verifica."
+ ]
+}
