@@ -1,0 +1,347 @@
+{
+ "cig": "BE8235B2F7",
+ "pubblicata": "2026-12-31",
+ "anac": {
+  "importo": 14233333,
+  "scadenza": "2027-02-15"
+ },
+ "controlli": [
+  {
+   "tipo": "importo",
+   "esito": "da verificare",
+   "testo": "Nessuna somma degli importi del bando/disciplinare torna con il valore ANAC 14.233.333,00 €."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 15/02/2027 uguale a quella scritta oggi sulla pagina della gara."
+  },
+  {
+   "tipo": "scadenza",
+   "esito": "ok",
+   "testo": "Scadenza 15/02/2027 (lunedì) uguale a quella ANAC."
+  },
+  {
+   "tipo": "criterio",
+   "esito": "ok",
+   "testo": "Bando e disciplinare indicano solo l'offerta economicamente più vantaggiosa (4 volte, minor prezzo 0)."
+  }
+ ],
+ "correzioni": {
+  "criterio": "Offerta economicamente più vantaggiosa (unico criterio nei documenti di gara)"
+ },
+ "verifica": {
+  "dati_chiave": {
+   "importo_totale": {
+    "esito": "dubbio",
+    "nota": "Confermati base di gara lotto 4 7.000.000,00 €, di cui 250.000,00 € di sicurezza, e totale di 34.200.000,00 € per i 5 lotti. Errato che il valore globale stimato del lotto 4 non sia esplicito: la Tabella 4 del disciplinare ha la riga del lotto 4: 14.233.333,33 € = 7.000.000,00 base + 2.333.333,33 proroga 12 mesi + 1.400.000,00 quinto + 3.500.000,00 lavori analoghi (IVA esclusa). Riportarlo come dato certo (coerente con la provvisoria di 284.667,00 €)."
+   },
+   "lavori_a_ribasso": {
+    "esito": "confermato",
+    "nota": "Ribasso unico percentuale, calcolato sulla base di gara comprensiva della manodopera stimata."
+   },
+   "manodopera": {
+    "esito": "confermato",
+    "nota": "7.862.500,00 € riferiti all'appalto nel suo insieme; nessuna quota per il lotto 4. Non presentarla come dato del lotto."
+   },
+   "oneri_sicurezza": {
+    "esito": "confermato",
+    "nota": "250.000,00 € per il lotto 4 (DUVRI e Tabella 4). Correggere la frase sulla 'riga globale dei lotti 1-4': l'incoerenza è solo nella colonna valore globale della riga di ciascun lotto (425.000,00 € contro 508.333,33 € di somma delle componenti); non tocca i 250.000,00 € della base di gara."
+   },
+   "corpo_misura": {
+    "esito": "confermato",
+    "nota": "A misura, ribasso sul Prezzario Regione Lazio vigente alla data del contratto attuativo; in subordine prezzari DEI o nuovi prezzi."
+   },
+   "durata": {
+    "esito": "confermato",
+    "nota": "36 mesi più proroga fino a 12 mesi. La differenza di decorrenza con lo schema (anche dal verbale di avvio) è minore. Le 48 ore valgono per urgenze/pronto intervento, salvo tempi migliorativi offerti."
+   },
+   "soa_categorie_classifiche": {
+    "esito": "confermato",
+    "nota": "OG1 VI prevalente; OG11 IV scorporabile. 12.394.800,00 € e 3.098.400,00 € sono i massimali di classifica con l'incremento di un quinto, NON gli importi delle lavorazioni: correggere '(importo max 3.098.400,00 €)'. Senza OG11 in IV serve OG1 a copertura dell'intero valore più subappalto qualificante, da dichiarare in offerta a pena di esclusione."
+   },
+   "criterio": {
+    "esito": "confermato",
+    "nota": "70 tecnica (37 D + 33 Q/T, sbarramento 25) e 30 economica. DATO MANCANTE da inserire con evidenza: limite di aggiudicazione di UN SOLO LOTTO per concorrente (stessa forma giuridica), assegnato in ordine numerico 1, 2, 3, 4, 5. Chi è primo sul lotto 1, 2 o 3 non ottiene il lotto 4; il limite cade se il lotto resterebbe senza altre offerte aggiudicabili e l'operatore ha i requisiti cumulati."
+   },
+   "sopralluogo": {
+    "esito": "confermato",
+    "nota": "Obbligatorio; richiesta entro il 18/01/2027 a andrea.cernigliaro@amaroma.it e emiliano.luciani@amaroma.it. Indirizzo corretto: Via di Rocca Cencia 301 (disciplinare e capitolato); 'Roccia' nel facsimile del verbale è un refuso."
+   },
+   "scadenza_offerte": {
+    "esito": "confermato",
+    "nota": "15/02/2027 ore 13:00 (pagina del portale)."
+   },
+   "scadenza_quesiti": {
+    "esito": "confermato",
+    "nota": "Quesiti entro 01/02/2027, risposte entro 09/02/2027 (portale)."
+   },
+   "garanzie_polizze": {
+    "esito": "confermato",
+    "nota": "Provvisoria 284.667,00 €, 240 giorni. Completare: oltre alla definitiva del 2% sull'AQ, il capitolato chiede una definitiva per ogni contratto attuativo e una polizza postuma biennale di 1.500.000,00 € dal collaudo/CRE. Il 5.000.000,00 € è la polizza per danni a impianti e opere, anche preesistenti, durante i lavori. I circa 140.000 € sono un calcolo su 7.000.000,00 €: indicarlo come stima."
+   },
+   "committente": {
+    "esito": "confermato",
+    "nota": "AMA S.p.A., RUP Emiliano Luciani, procedura 26/000447, municipi IV, V, VI, VII."
+   },
+   "foro_controversie": {
+    "esito": "confermato",
+    "nota": "TAR Lazio Roma per la gara; Foro di Roma per il contratto, no arbitrato; Collegio consultivo tecnico di 3 membri."
+   },
+   "subappalto": {
+    "esito": "confermato",
+    "nota": "Limite 49,99% sulla prevalente, scorporabile subappaltabile al 100%, 20% a PMI salvo motivazione, no subappalto a cascata."
+   }
+  },
+  "contraddizioni": [
+   {
+    "titolo": "Costi sicurezza lotti 1-4: totale del disciplinare",
+    "esito": "vera_minore",
+    "motivo": "L'impostazione va corretta: 425.000,00 € non è il totale dei lotti 1-4 ma, nella riga di ciascun lotto della Tabella 4, la sicurezza del valore globale stimato. La somma delle componenti (250.000,00 + 83.333,33 + 50.000,00 + 125.000,00) è 508.333,33 €: 425.000,00 € omette la quota di proroga. Non va confrontato con 1.000.000 €. Il dato a base di gara del lotto 4 (250.000,00 €) è coerente ovunque.",
+    "perche_conta": "Tocca solo la quota sicurezza del valore globale con le opzioni, non il prezzo a base di gara.",
+    "domanda_alla_stazione_appaltante": "Nella Tabella 4, riga lotto 4, la sicurezza del valore globale è 425.000,00 € o 508.333,33 € (proroga compresa)?"
+   },
+   {
+    "titolo": "Polizza RCT: massimale",
+    "esito": "vera_rilevante",
+    "motivo": "Disciplinare (documento per la stipula): RCT 7.000.000,00 € per la durata dell'appalto. Capitolato: RCT 500.000,00 € per sinistro, dalla consegna lavori al collaudo. Stessa copertura, massimali molto diversi.",
+    "perche_conta": "Cambia il premio assicurativo e un adempimento necessario alla stipula.",
+    "domanda_alla_stazione_appaltante": "Per il lotto 4 il massimale RCT è 7.000.000,00 € o 500.000,00 € per sinistro? I 7.000.000,00 € sono per sinistro o aggregati?"
+   },
+   {
+    "titolo": "Decorrenza della durata dell'Accordo Quadro",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare: 36 mesi dalla sottoscrizione; schema: dalla sottoscrizione o dal verbale di avvio. Rileva solo in caso di avvio anticipato; l'AQ resta limitato anche dall'importo.",
+    "perche_conta": "Può spostare di poco la data finale dell'AQ.",
+    "domanda_alla_stazione_appaltante": "I 36 mesi decorrono dalla sottoscrizione anche in caso di avvio anticipato dei lavori?"
+   },
+   {
+    "titolo": "Soglia di revisione prezzi del 3%: base di calcolo",
+    "esito": "falsa",
+    "motivo": "Anche il disciplinare colloca la soglia 'nel corso di esecuzione di ciascun Contratto Attuativo' e lo schema dice 'importo complessivo di ciascun Contratto Attuativo': stessa base del capitolato.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Revisione prezzi: 90% o 80% dell'eccedenza",
+    "esito": "vera_rilevante",
+    "motivo": "Lo schema scrive '90% (ottanta per cento)'. Disciplinare e capitolato indicano 90%, ma lo schema è il testo da firmare.",
+    "perche_conta": "Incide sul compenso della revisione prezzi; il refuso va corretto prima della firma.",
+    "domanda_alla_stazione_appaltante": "Confermate che la revisione è pari al 90% (novanta per cento) dell'eccedenza e che lo schema sarà corretto?"
+   },
+   {
+    "titolo": "Riferimento normativo: D.Lgs. 36/2026 o 36/2023",
+    "esito": "vera_minore",
+    "motivo": "Il 'D.Lgs. 36/2026' compare solo nella pagina del portale ed è un evidente refuso per D.Lgs. 36/2023, richiamato da disciplinare e capitolato.",
+    "perche_conta": "Non cambia offerta né cantiere.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Sede del sopralluogo per il lotto 4",
+    "esito": "vera_minore",
+    "motivo": "Disciplinare e capitolato: Via di Rocca Cencia 301; il facsimile di verbale scrive 'Roccia Cencia'. Refuso.",
+    "perche_conta": "La sede è identificabile senza dubbi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Allegato 10: DUVRI o verbale di sopralluogo",
+    "esito": "vera_minore",
+    "motivo": "Il disciplinare usa il numero 10 sia per il DUVRI sia per il verbale di sopralluogo.",
+    "perche_conta": "Solo numerazione: nella busta va il verbale di sopralluogo.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Patto di integrità: Allegato 6 o Allegato 7",
+    "esito": "vera_minore",
+    "motivo": "Nel disciplinare il patto è Allegato 6 in alcuni punti e Allegato 7 nella tabella dei documenti (e nella domanda di partecipazione).",
+    "perche_conta": "Solo numerazione: va comunque firmato e allegato, pena esclusione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Patto di integrità: Allegato 5 o Allegato 6",
+    "esito": "falsa",
+    "motivo": "'ALLEGATO 5' è la numerazione interna del PIAO 2025-2027 di cui il patto fa parte ('Allegato n. 5 alla sottosezione 2.3'), non quella degli allegati di gara.",
+    "perche_conta": "Numerazioni di documenti diversi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Dichiarazione familiari conviventi: Allegato 9 o 10",
+    "esito": "vera_minore",
+    "motivo": "Allegato 9 nell'elenco e nella tabella, Allegato 10 nella parte sui documenti per la stipula.",
+    "perche_conta": "Solo numerazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Allegato tecnico: allegato II o Allegato 1",
+    "esito": "vera_minore",
+    "motivo": "Il DUVRI lo chiama 'allegato II', il capitolato 'Allegato 1'.",
+    "perche_conta": "Solo numerazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Tetto massimo dell'Accordo Quadro: art. 6 o art. 2",
+    "esito": "falsa",
+    "motivo": "Sono articoli di documenti diversi: il DUVRI richiama l'art. 6 del Capitolato (importo), lo schema indica il valore al proprio art. 2.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Svincolo della garanzia definitiva",
+    "esito": "vera_rilevante",
+    "motivo": "Capitolato: svincolo progressivo con la stipula dei contratti specifici. Schema: garanzia di durata pari all'AQ, svincolo dopo piena esecuzione (art. 117 commi 8 e 9).",
+    "perche_conta": "Cambia per quanto tempo resta immobilizzata la garanzia e quindi il suo costo.",
+    "domanda_alla_stazione_appaltante": "La definitiva sull'AQ è svincolata progressivamente con i contratti attuativi o resta per tutta la durata dell'AQ?"
+   },
+   {
+    "titolo": "Svincolo della ritenuta dello 0,50%",
+    "esito": "vera_minore",
+    "motivo": "Capitolato: svincolo al conto finale dopo il collaudo. Schema: ritenuta liquidata solo al termine dell'Accordo Quadro, dopo verifica di conformità e DURC. Il momento può differire.",
+    "perche_conta": "Incide solo sui tempi di incasso dello 0,50%.",
+    "domanda_alla_stazione_appaltante": "La ritenuta dello 0,50% è svincolata al collaudo di ogni contratto attuativo o solo alla fine dell'AQ?"
+   },
+   {
+    "titolo": "Base del 10% per la risoluzione da penali",
+    "esito": "vera_rilevante",
+    "motivo": "Confermata sugli originali anche la frase del capitolato (penali oltre il 10% del valore dell'intero appalto); lo schema dice 10% dell'importo affidato. Basi diverse.",
+    "perche_conta": "Cambia la soglia di risoluzione dell'Accordo Quadro.",
+    "domanda_alla_stazione_appaltante": "Il 10% di penali per la risoluzione si calcola sull'importo del lotto 4, sull'importo affidato con i contratti attuativi o sull'intero appalto?"
+   },
+   {
+    "titolo": "Comunicazione delle variazioni societarie",
+    "esito": "vera_minore",
+    "motivo": "Schema: comunicare ogni modifica entro 10 giorni, a pena di risoluzione; capitolato: penale per variazioni societarie oltre il 2% non comunicate. Soglie non allineate.",
+    "perche_conta": "Adempimento amministrativo; per prudenza comunicare ogni variazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Termine di ultimazione: art. 8 o art. 10",
+    "esito": "vera_minore",
+    "motivo": "L'art. 8 è 'Modalità di esecuzione'; il termine di ultimazione è all'art. 10. Rinvio errato.",
+    "perche_conta": "Il termine è comunque quello degli Ordini di Servizio.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Riferimento all'art. 10 nello schema",
+    "esito": "vera_minore",
+    "motivo": "L'art. 10 dello schema riguarda corrispettivi e revisione prezzi; le penali sono all'art. 12. Rinvio errato.",
+    "perche_conta": "Rende poco chiara la clausola risolutiva su ritardi e più di 3 penali.",
+    "domanda_alla_stazione_appaltante": "Nella clausola di risoluzione il rinvio all'art. 10 va inteso all'art. 12 (Penali)?"
+   },
+   {
+    "titolo": "Trigger della rata di saldo",
+    "esito": "vera_minore",
+    "motivo": "'Collaudo finale' in un punto, 'collaudo o Regolare Esecuzione' nell'altro; il capitolato ammette la regolare esecuzione in alternativa al collaudo.",
+    "perche_conta": "Terminologia; il termine resta 30 giorni.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Destinatario del rapporto di incidente",
+    "esito": "vera_minore",
+    "motivo": "Direttore dei Lavori in un passo, Direttore dell'Esecuzione nell'altro.",
+    "perche_conta": "Dettaglio di sicurezza: inviare a entrambi.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Pratiche tecnico-amministrative per conto della stazione appaltante",
+    "esito": "vera_rilevante",
+    "motivo": "Un punto limita il supporto alle pratiche ai casi previsti nel contratto attuativo, con corrispettivo separato; negli oneri del Fornitore c'è l'obbligo di istruirle 'senza limitazioni di sorta'.",
+    "perche_conta": "Può trasferire sull'impresa attività tecniche non compensate.",
+    "domanda_alla_stazione_appaltante": "L'istruzione di pratiche, titoli e nulla osta è compresa nei prezzi o è una prestazione accessoria pagata a parte se prevista nel contratto attuativo?"
+   },
+   {
+    "titolo": "Bolli e spese contrattuali",
+    "esito": "falsa",
+    "motivo": "Oggetti diversi: tasse e bolli per autorizzazioni a carico di AMA; bollo, registrazione e spese del contratto a carico del Fornitore.",
+    "perche_conta": "Nessuna discordanza.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Durata degli interventi: Contratto attuativo o Ordine di Servizio",
+    "esito": "falsa",
+    "motivo": "Il capitolato usa i due atti insieme: Contratti Attuativi e Ordini di Servizio della DL successivi. La frase ripetuta è un difetto redazionale.",
+    "perche_conta": "Nessun effetto.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Allegato atto costitutivo RTI: G o F",
+    "esito": "vera_minore",
+    "motivo": "Allegato G in un articolo dello schema, F nelle definizioni.",
+    "perche_conta": "Solo numerazione.",
+    "domanda_alla_stazione_appaltante": ""
+   },
+   {
+    "titolo": "Allegato contratti continuativi di cooperazione: H, G o F",
+    "esito": "vera_minore",
+    "motivo": "Richiamato come H, G e F.",
+    "perche_conta": "Solo numerazione.",
+    "domanda_alla_stazione_appaltante": ""
+   }
+  ],
+  "da_chiarire": [
+   {
+    "titolo": "Quantità e prestazioni del lotto 4 non leggibili",
+    "esito": "tenere",
+    "motivo": "Le Tabelle 2 e 3 del disciplinare non risultano nel testo. Le lavorazioni tipo sono però descritte nel capitolato (artt. 5 e 8) e nell'Allegato tecnico, e l'AQ è a misura senza quantità predeterminate: consigliare di controllare le tabelle nel PDF, non dire che le lavorazioni sono ignote."
+   },
+   {
+    "titolo": "Elenco delle sedi del lotto 4",
+    "esito": "scartare",
+    "motivo": "Errato: l'art. 5 del capitolato riporta l'elenco del Lotto IV (31 indirizzi, da via Tiburtina 1163 a via Ettore Gabrici 51), oltre a eventuali ulteriori sedi nei municipi IV, V, VI, VII."
+   },
+   {
+    "titolo": "Valore globale stimato e importi di opzioni del lotto 4",
+    "esito": "scartare",
+    "motivo": "La Tabella 4 riporta tutti i lotti: lotto 4 = base 7.000.000,00, proroga 2.333.333,33, quinto 1.400.000,00, lavori analoghi 3.500.000,00, totale 14.233.333,33 €."
+   },
+   {
+    "titolo": "Importo di classifica VI per il lotto 4",
+    "esito": "scartare",
+    "motivo": "La Tabella 5 vale per i lotti 1-4: OG1 VI 12.394.800,00 € e OG11 IV 3.098.400,00 €, massimali con l'incremento del 20%."
+   },
+   {
+    "titolo": "Manodopera e costo della sicurezza per il lotto 4",
+    "esito": "tenere",
+    "motivo": "La quota manodopera del lotto 4 non è indicata (solo 7.862.500,00 € complessivi). La sicurezza del lotto 4 invece è nota (250.000,00 €): chiedere solo la manodopera."
+   },
+   {
+    "titolo": "Contributo ANAC per il lotto 4",
+    "esito": "tenere",
+    "motivo": "Importo non indicato: si calcola sul valore stimato con opzioni (14.233.333,33 € per il lotto 4) secondo la delibera ANAC 524/2025. Il pagamento è condizione di ammissibilità."
+   },
+   {
+    "titolo": "Schema di accordo quadro non compilato",
+    "esito": "scartare",
+    "motivo": "È normale che lo schema abbia campi in bianco da compilare alla stipula; valore, garanzie e RCT si ricavano da disciplinare e capitolato."
+   },
+   {
+    "titolo": "Documenti di gara illeggibili o incoerenti",
+    "esito": "scartare",
+    "motivo": "Nota sulla lettura interna dei file, non un chiarimento di gara: gli allegati al capitolato risultano letti. Restano non leggibili solo il protocollo di legalità (PDF) e l'XML eDGUE, da aprire direttamente."
+   },
+   {
+    "titolo": "Interventi edili con rimozione amianto nel lotto 4",
+    "esito": "scartare",
+    "motivo": "Il capitolato è chiaro: bonifica e ripristini strettamente necessari sono del Lotto V (anche il piano di lavoro ASL); ai lotti I-IV restano gli interventi non strettamente connessi alla bonifica."
+   },
+   {
+    "titolo": "Lavorazioni fuori categoria di qualificazione",
+    "esito": "scartare",
+    "motivo": "Clausola contrattuale ordinaria, non un punto oscuro."
+   },
+   {
+    "titolo": "Articolo 20 (penali) non estratto",
+    "esito": "scartare",
+    "motivo": "Errato: l'art. 20 è presente nel capitolato. Penali 0,5‰ (inizio, ultimazione, controllo personale, offerta tecnica), con risoluzione in caso di reiterazione e oltre il 10%."
+   }
+  ],
+  "segnalazioni": [
+   "Limite di un solo lotto aggiudicabile per concorrente, assegnato in ordine 1-5 (disciplinare): decisivo per chi punta al lotto 4 e assente dai dati chiave. Riportare anche le eccezioni (forme giuridiche diverse; lotto senza altre offerte).",
+   "Richiesta di sopralluogo entro il 18/01/2027 (17 giorni dal 01/01/2027) e sopralluogo obbligatorio a pena di inammissibilità: metterlo tra le prime scadenze.",
+   "Penali (art. 20 capitolato): dopo 3 sanzioni sugli impegni dell'offerta tecnica (Capo Cantiere, lavori festivi/notturni, ecosostenibilità) è prevista la risoluzione; la sostituzione non autorizzata del Direttore Tecnico di Cantiere comporta direttamente la risoluzione.",
+   "Polizza postuma biennale di 1.500.000,00 € dopo il collaudo/CRE (art. 17.2 capitolato): onere non riportato nei dati chiave.",
+   "Pagamenti (capitolato): anticipazione del 20% con garanzia; SAL di importo non inferiore a 100.000,00 €, con SAL apposito possibile per contratti attuativi sotto tale soglia.",
+   "Nella discordanza 'Riferimento normativo' la citazione del capitolato 'art. 36/2023' non corrisponde al testo, che dice 'art. 60 del D.Lgs. n. 36/2023': non riportarla così.",
+   "La pagina del portale indica 'D.Lgs 36/2026': refuso per 36/2023."
+  ]
+ }
+}
