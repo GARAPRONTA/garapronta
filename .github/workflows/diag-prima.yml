@@ -1,7 +1,7 @@
 name: Verifica prima dell'incarico
 on:
   push:
-    paths: ['tools/diag_prima.py', 'tools/diag_prima_vps.py']
+    paths: ['tools/diag_prima_filtri.py', 'tools/diag_prima_vps.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,11 +22,12 @@ jobs:
           sshpass -e ssh -o StrictHostKeyChecking=no root@$H "cd /opt/garapronta && timeout 5400 ./venv/bin/python -u diag_prima_vps.py; true"
           sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/diag_prima_vps.txt docs/diag/prima_vps.txt || true
           sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/prima_tec.parquet /tmp/prima_tec.parquet || true
-          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/opencup_min.parquet /tmp/opencup_min.parquet || true
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/opencup_prima.parquet /tmp/opencup_prima.parquet || true
+          sshpass -e scp -o StrictHostKeyChecking=no root@$H:/opt/garapronta/indici/cupcig.parquet /tmp/cupcig.parquet || true
       - name: Confronto con le opere finanziate
         run: |
-          pip install -q duckdb
-          python -u tools/diag_prima.py 2>&1 | tail -150 > /tmp/prima.log; cat /tmp/prima.log
+          pip install -q duckdb pandas scikit-learn
+          python -u tools/diag_prima_filtri.py 2>&1 | tail -150 > /tmp/prima.log; cat /tmp/prima.log
       - name: Salva
         if: always()
         run: |

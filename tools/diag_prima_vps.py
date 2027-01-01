@@ -70,7 +70,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 
-OC = "/opt/garapronta/indici/opencup_min.parquet"
+OC = "/opt/garapronta/indici/opencup_prima.parquet"
 UA = {"User-Agent": "GaraPronta/1.0 (garapronta@gmail.com) open data OpenCUP"}
 T = "/opt/garapronta/anac/tmp/oc"
 if os.path.exists(OC) and time.time() - os.path.getmtime(OC) < 20 * 86400:
@@ -82,7 +82,7 @@ else:
         log("OpenCUP: poco spazio, non scarico")
     else:
         os.makedirs(T, exist_ok=True)
-        con.execute("CREATE TABLE oc (cup VARCHAR, costo VARCHAR, regione VARCHAR, prov VARCHAR, tipo_ente VARCHAR, gen VARCHAR)")
+        con.execute("CREATE TABLE oc (cup VARCHAR, costo VARCHAR, regione VARCHAR, prov VARCHAR, tipo_ente VARCHAR, gen VARCHAR, cf VARCHAR, tip VARCHAR, sett VARCHAR, sotto VARCHAR, cop VARCHAR, fin VARCHAR, descr VARCHAR, chiusa VARCHAR)")
         agg = None
         try:
             for ar in ["isole", "nord-est", "nord-ovest", "centro", "sud"]:
@@ -100,7 +100,9 @@ else:
                 for n in sorted(x for x in z.namelist() if x.lower().endswith(".csv")):
                     z.extract(n, T)
                     f = f"{T}/{n}"
-                    con.execute(f"""INSERT INTO oc SELECT CUP, COSTO_PROGETTO, REGIONE, SIGLA_PROVINCIA, SOTTOCATEGORIA_SOGGETTO, DATA_GENERAZIONE_CUP
+                    con.execute(f"""INSERT INTO oc SELECT CUP, COSTO_PROGETTO, REGIONE, SIGLA_PROVINCIA, SOTTOCATEGORIA_SOGGETTO, DATA_GENERAZIONE_CUP,
+                                    PIVA_CODFISCALE_SOG_TITOLARE, TIPOLOGIA_INTERVENTO, SETTORE_INTERVENTO, SOTTOSETTORE_INTERVENTO, COPERTURA_FINANZIARIA,
+                                    FINANZIAMENTO_PROGETTO, left(DESCRIZIONE_SINTETICA_CUP, 200), DATA_CHIUSURA_REVOCA
                                     FROM read_csv('{f}', delim=';', header=true, all_varchar=true, ignore_errors=true, quote='"', strict_mode=false)
                                     WHERE CODICE_NATURA_INTERVENTO = '03' AND right(DATA_GENERAZIONE_CUP, 4) >= '2022'""")
                     os.remove(f)
@@ -108,7 +110,8 @@ else:
                 log("OpenCUP", ar, con.execute("SELECT count(*) FROM oc").fetchone(), f"{time.time() - t0:.0f}s")
                 time.sleep(5)
             con.execute(f"""COPY (SELECT cup, max(TRY_CAST(costo AS DOUBLE)) costo, any_value(regione) regione, list(DISTINCT prov) prov,
-                            any_value(tipo_ente) tipo_ente, min(TRY_STRPTIME(gen, '%d-%b-%Y'))::DATE gen FROM oc GROUP BY 1)
+                            any_value(tipo_ente) tipo_ente, min(TRY_STRPTIME(gen, '%d-%b-%Y'))::DATE gen, any_value(cf) cf, any_value(tip) tip,
+                            any_value(sett) sett, any_value(sotto) sotto, any_value(cop) cop, max(TRY_CAST(fin AS DOUBLE)) fin, any_value(descr) descr, any_value(chiusa) chiusa FROM oc GROUP BY 1)
                             TO '{OC}' (FORMAT parquet, COMPRESSION zstd)""")
             log("OpenCUP aggiornato al", agg, "opere", con.execute(f"SELECT count(*), min(gen), max(gen) FROM '{OC}'").fetchone())
         except Exception as ex:
