@@ -1,94 +1,34 @@
-[    0s] opere (CUP di lavori dal 2022): (515559, datetime.date(2022, 1, 3), datetime.date(2026, 12, 15))
-[    1s] incarichi tecnici ANAC (CPV 71) fino al 2025-12-31 righe 244754
-[    1s] con CUP per anno (cig totali, cig con cup): [(2023, 76994, 68120), (2024, 67402, 38094), (2025, 100358, 50452)]
-[    1s] ultimo incarico con CUP collegato: 2025-12-31
-[    1s] valori provincia nei CIG (esempi): [('ROMA', 15020), (None, 14782), ('TORINO', 7016), ('BOLZANO', 6389), ('NAPOLI', 6115), ('MILANO', 5473)]
-[    1s] 
-=== 2025 intero · ITALIA · incarichi tecnici dati senza gara sotto 140 mila: 92603
-[    1s]   A. con un codice opera (CUP): 46615 (50%) · opera di lavori presente in OpenCUP: 30946 (33%) · opera da 150 mila in su: 27229 (29%)
-[    1s]      codice opera non trovato tra i lavori dal 2022: 15669, di cui con codice di anni precedenti (2010-2021): 9269
-[    1s]   B. tutti gli incarichi legati a un'opera: 23938 · incarico PRIMA del codice 164 (1%) · entro 30 gg 3681 (15%) · 30-59 gg 1407 (6%) · 60-179 gg 4814 (20%) · 180-364 gg 5666 (24%) · oltre un anno 8206 (34%) · mediana 238.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 18686 su 23938 legati a un'opera = 20% di TUTTI gli incarichi della zona
-[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 17531 · incarico PRIMA del codice 147 (1%) · entro 30 gg 3540 (20%) · 30-59 gg 1281 (7%) · 60-179 gg 3995 (23%) · 180-364 gg 3894 (22%) · oltre un anno 4674 (27%) · mediana 172.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 12563 su 17531 legati a un'opera = 14% di TUTTI gli incarichi della zona
-[    1s]   B. solo il primo, opere da 150 mila in su: 14195 · incarico PRIMA del codice 112 (1%) · entro 30 gg 2413 (17%) · 30-59 gg 973 (7%) · 60-179 gg 3263 (23%) · 180-364 gg 3310 (23%) · oltre un anno 4124 (29%) · mediana 195.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 10697 su 14195 legati a un'opera = 12% di TUTTI gli incarichi della zona
-[    1s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 5151, 31.0, 26.0), ('2) 5-20k', 49018, 32.0, 26.0), ('3) 20-40k', 20012, 34.0, 29.0), ('4) 40-140k', 18422, 37.0, 33.0)]
-[    1s] 
-=== 2025 intero · ABRUZZO · incarichi tecnici dati senza gara sotto 140 mila: 3588
-[    1s]   A. con un codice opera (CUP): 2429 (68%) · opera di lavori presente in OpenCUP: 1500 (42%) · opera da 150 mila in su: 1338 (37%)
-[    1s]      codice opera non trovato tra i lavori dal 2022: 929, di cui con codice di anni precedenti (2010-2021): 451
-[    1s]   B. tutti gli incarichi legati a un'opera: 1249 · incarico PRIMA del codice 1 (0%) · entro 30 gg 142 (11%) · 30-59 gg 49 (4%) · 60-179 gg 180 (14%) · 180-364 gg 377 (30%) · oltre un anno 500 (40%) · mediana 321.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 1057 su 1249 legati a un'opera = 29% di TUTTI gli incarichi della zona
-[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 912 · incarico PRIMA del codice 0 (0%) · entro 30 gg 138 (15%) · 30-59 gg 48 (5%) · 60-179 gg 153 (17%) · 180-364 gg 274 (30%) · oltre un anno 299 (33%) · mediana 277.5 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 726 su 912 legati a un'opera = 20% di TUTTI gli incarichi della zona
-[    1s]   B. solo il primo, opere da 150 mila in su: 765 · incarico PRIMA del codice 0 (0%) · entro 30 gg 80 (10%) · 30-59 gg 39 (5%) · 60-179 gg 138 (18%) · 180-364 gg 255 (33%) · oltre un anno 253 (33%) · mediana 285.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 646 su 765 legati a un'opera = 18% di TUTTI gli incarichi della zona
-[    1s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 193, 40.0, 35.0), ('2) 5-20k', 1764, 41.0, 35.0), ('3) 20-40k', 770, 41.0, 36.0), ('4) 40-140k', 861, 43.0, 40.0)]
-[    1s] 
-=== 2025 intero · L'AQUILA · incarichi tecnici dati senza gara sotto 140 mila: 1133
-[    1s]   A. con un codice opera (CUP): 782 (69%) · opera di lavori presente in OpenCUP: 420 (37%) · opera da 150 mila in su: 389 (34%)
-[    1s]      codice opera non trovato tra i lavori dal 2022: 362, di cui con codice di anni precedenti (2010-2021): 163
-[    1s]   B. tutti gli incarichi legati a un'opera: 329 · incarico PRIMA del codice 0 (0%) · entro 30 gg 31 (9%) · 30-59 gg 17 (5%) · 60-179 gg 43 (13%) · 180-364 gg 73 (22%) · oltre un anno 165 (50%) · mediana 368.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 281 su 329 legati a un'opera = 25% di TUTTI gli incarichi della zona
-[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 231 · incarico PRIMA del codice 0 (0%) · entro 30 gg 30 (13%) · 30-59 gg 17 (7%) · 60-179 gg 39 (17%) · 180-364 gg 59 (26%) · oltre un anno 86 (37%) · mediana 245.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 184 su 231 legati a un'opera = 16% di TUTTI gli incarichi della zona
-[    1s]   B. solo il primo, opere da 150 mila in su: 204 · incarico PRIMA del codice 0 (0%) · entro 30 gg 19 (9%) · 30-59 gg 12 (6%) · 60-179 gg 37 (18%) · 180-364 gg 54 (26%) · oltre un anno 82 (40%) · mediana 275.5 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 173 su 204 legati a un'opera = 15% di TUTTI gli incarichi della zona
-[    1s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 53, 32.0, 30.0), ('2) 5-20k', 507, 38.0, 32.0), ('3) 20-40k', 261, 31.0, 27.0), ('4) 40-140k', 312, 42.0, 40.0)]
-[    1s] 
-=== 2024 intero · ITALIA · incarichi tecnici dati senza gara sotto 140 mila: 60134
-[    1s]   A. con un codice opera (CUP): 34074 (57%) · opera di lavori presente in OpenCUP: 19383 (32%) · opera da 150 mila in su: 15998 (27%)
-[    1s]      codice opera non trovato tra i lavori dal 2022: 14691, di cui con codice di anni precedenti (2010-2021): 8850
-[    1s]   B. tutti gli incarichi legati a un'opera: 12274 · incarico PRIMA del codice 116 (1%) · entro 30 gg 2506 (20%) · 30-59 gg 967 (8%) · 60-179 gg 3199 (26%) · 180-364 gg 3100 (25%) · oltre un anno 2386 (19%) · mediana 146.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 8685 su 12274 legati a un'opera = 14% di TUTTI gli incarichi della zona
-[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 9901 · incarico PRIMA del codice 107 (1%) · entro 30 gg 2406 (24%) · 30-59 gg 866 (9%) · 60-179 gg 2694 (27%) · 180-364 gg 2297 (23%) · oltre un anno 1531 (15%) · mediana 119.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 6522 su 9901 legati a un'opera = 11% di TUTTI gli incarichi della zona
-[    1s]   B. solo il primo, opere da 150 mila in su: 7376 · incarico PRIMA del codice 82 (1%) · entro 30 gg 1497 (20%) · 30-59 gg 647 (9%) · 60-179 gg 2129 (29%) · 180-364 gg 1942 (26%) · oltre un anno 1079 (15%) · mediana 131.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 5150 su 7376 legati a un'opera = 9% di TUTTI gli incarichi della zona
-[    1s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 4142, 26.0, 21.0), ('2) 5-20k', 31342, 32.0, 25.0), ('3) 20-40k', 12527, 32.0, 26.0), ('4) 40-140k', 12123, 36.0, 31.0)]
-[    1s] 
-=== 2024 intero · ABRUZZO · incarichi tecnici dati senza gara sotto 140 mila: 2716
-[    1s]   A. con un codice opera (CUP): 2044 (75%) · opera di lavori presente in OpenCUP: 911 (34%) · opera da 150 mila in su: 746 (27%)
-[    1s]      codice opera non trovato tra i lavori dal 2022: 1133, di cui con codice di anni precedenti (2010-2021): 451
-[    1s]   B. tutti gli incarichi legati a un'opera: 621 · incarico PRIMA del codice 2 (0%) · entro 30 gg 89 (14%) · 30-59 gg 47 (8%) · 60-179 gg 135 (22%) · 180-364 gg 274 (44%) · oltre un anno 74 (12%) · mediana 213.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 483 su 621 legati a un'opera = 18% di TUTTI gli incarichi della zona
-[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 489 · incarico PRIMA del codice 2 (0%) · entro 30 gg 86 (18%) · 30-59 gg 42 (9%) · 60-179 gg 113 (23%) · 180-364 gg 190 (39%) · oltre un anno 56 (11%) · mediana 183.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 359 su 489 legati a un'opera = 13% di TUTTI gli incarichi della zona
-[    1s]   B. solo il primo, opere da 150 mila in su: 365 · incarico PRIMA del codice 2 (1%) · entro 30 gg 46 (13%) · 30-59 gg 21 (6%) · 60-179 gg 90 (25%) · 180-364 gg 169 (46%) · oltre un anno 37 (10%) · mediana 215.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 296 su 365 legati a un'opera = 11% di TUTTI gli incarichi della zona
-[    1s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 161, 40.0, 35.0), ('2) 5-20k', 1318, 36.0, 29.0), ('3) 20-40k', 602, 29.0, 26.0), ('4) 40-140k', 635, 31.0, 28.0)]
-[    1s] 
-=== 2024 intero · L'AQUILA · incarichi tecnici dati senza gara sotto 140 mila: 861
-[    1s]   A. con un codice opera (CUP): 654 (76%) · opera di lavori presente in OpenCUP: 281 (33%) · opera da 150 mila in su: 233 (27%)
-[    1s]      codice opera non trovato tra i lavori dal 2022: 373, di cui con codice di anni precedenti (2010-2021): 137
-[    1s]   B. tutti gli incarichi legati a un'opera: 196 · incarico PRIMA del codice 0 (0%) · entro 30 gg 35 (18%) · 30-59 gg 15 (8%) · 60-179 gg 41 (21%) · 180-364 gg 82 (42%) · oltre un anno 23 (12%) · mediana 210.5 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 146 su 196 legati a un'opera = 17% di TUTTI gli incarichi della zona
-[    1s]   B. solo il PRIMO incarico tecnico dell'opera: 167 · incarico PRIMA del codice 0 (0%) · entro 30 gg 32 (19%) · 30-59 gg 14 (8%) · 60-179 gg 34 (20%) · 180-364 gg 67 (40%) · oltre un anno 20 (12%) · mediana 193.0 gg
-[    1s]      segnale visibile almeno 60 giorni prima: 121 su 167 legati a un'opera = 14% di TUTTI gli incarichi della zona
-[    2s]   B. solo il primo, opere da 150 mila in su: 128 · incarico PRIMA del codice 0 (0%) · entro 30 gg 20 (16%) · 30-59 gg 7 (5%) · 60-179 gg 29 (23%) · 180-364 gg 59 (46%) · oltre un anno 13 (10%) · mediana 216.0 gg
-[    2s]      segnale visibile almeno 60 giorni prima: 101 su 128 legati a un'opera = 12% di TUTTI gli incarichi della zona
-[    2s]   per fascia di importo (quota con opera in OpenCUP): [('1) <5k', 44, 39.0, 36.0), ('2) 5-20k', 407, 38.0, 30.0), ('3) 20-40k', 192, 27.0, 21.0), ('4) 40-140k', 218, 27.0, 23.0)]
-[    2s] 
-=== C. Opere finanziate da 150 mila a 20 milioni: quante ricevono un incarico tecnico registrato su ANAC
-[    2s]   ITALIA · opere con codice del 2023: 44020 · incarico già prima del codice 298 (1%) · nei primi 60 gg 1575 (4%) · tra 60 gg e 1 anno 3000 (7%) · dopo 1 anno 3201 (7%) · nessun incarico registrato 35946 (82%)
-[    2s]      di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: 2685 su 3000 (90%)
-[    2s]      di quelle che avremmo segnalato (senza incarico dopo 60 gg: 42147), hanno avuto un incarico entro l'anno: 3000 = 7%
-[    2s]   ITALIA · opere con codice del 2024: 47162 · incarico già prima del codice 107 (0%) · nei primi 60 gg 2346 (5%) · tra 60 gg e 1 anno 6127 (13%) · dopo 1 anno 2011 (4%) · nessun incarico registrato 36571 (78%)
-[    2s]      di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: 5698 su 6127 (93%)
-[    2s]      di quelle che avremmo segnalato (senza incarico dopo 60 gg: 44709), hanno avuto un incarico entro l'anno: 6127 = 14%
-[    2s]   ABRUZZO · opere con codice del 2023: 1648 · incarico già prima del codice 14 (1%) · nei primi 60 gg 47 (3%) · tra 60 gg e 1 anno 131 (8%) · dopo 1 anno 127 (8%) · nessun incarico registrato 1329 (81%)
-[    2s]      di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: 117 su 131 (89%)
-[    2s]      di quelle che avremmo segnalato (senza incarico dopo 60 gg: 1587), hanno avuto un incarico entro l'anno: 131 = 8%
-[    2s]   ABRUZZO · opere con codice del 2024: 1651 · incarico già prima del codice 1 (0%) · nei primi 60 gg 70 (4%) · tra 60 gg e 1 anno 287 (17%) · dopo 1 anno 138 (8%) · nessun incarico registrato 1155 (70%)
-[    2s]      di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: 278 su 287 (97%)
-[    2s]      di quelle che avremmo segnalato (senza incarico dopo 60 gg: 1580), hanno avuto un incarico entro l'anno: 287 = 18%
-[    2s]   L'AQUILA · opere con codice del 2023: 587 · incarico già prima del codice 4 (1%) · nei primi 60 gg 12 (2%) · tra 60 gg e 1 anno 43 (7%) · dopo 1 anno 52 (9%) · nessun incarico registrato 476 (81%)
-[    2s]      di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: 41 su 43 (95%)
-[    2s]      di quelle che avremmo segnalato (senza incarico dopo 60 gg: 571), hanno avuto un incarico entro l'anno: 43 = 8%
-[    2s]   L'AQUILA · opere con codice del 2024: 523 · incarico già prima del codice 1 (0%) · nei primi 60 gg 29 (6%) · tra 60 gg e 1 anno 84 (16%) · dopo 1 anno 45 (9%) · nessun incarico registrato 364 (70%)
-[    2s]      di questi incarichi arrivati tra 60 gg e 1 anno, dati senza gara sotto 140 mila: 80 su 84 (95%)
-[    2s]      di quelle che avremmo segnalato (senza incarico dopo 60 gg: 493), hanno avuto un incarico entro l'anno: 84 = 17%
-[    2s] 
-procedure degli incarichi sotto 140 mila nel 2025: [('AFFIDAMENTO DIRETTO', 90955), ('PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE', 1834), ("AFFIDAMENTO DIRETTO A SOCIETA' IN HOUSE", 950), ('ALTRA PROCEDURA A FASE UNICA', 876), ('AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE', 698), ('PROCEDURA APERTA', 308), ('PROCEDURA RISTRETTA', 187), ("ALTRA PROCEDURA A PIU' FASI", 184)]
-[    2s] fine
+elenco al 1/1/2024: opere 86823 · incarico entro 6 mesi 2% · entro 12 mesi 5% · gara di lavori entro 12 mesi senza incarico visto 5%
+elenco al 1/1/2025: opere 60909 · incarico entro 6 mesi 6% · entro 12 mesi 11% · gara di lavori entro 12 mesi senza incarico visto 8%
+
+--- un filtro alla volta, elenco al 1/1/2025 (numero opere, incarico entro 12 mesi)
+età in giorni: (-1, 30]: 4531 → 14% · (30, 60]: 4153 → 19% · (60, 120]: 6930 → 18% · (120, 180]: 3107 → 21% · (180, 365]: 16148 → 10% · (365, 800]: 26040 → 6%
+costo: (100000.0, 300000.0]: 20490 → 9% · (300000.0, 600000.0]: 14369 → 13% · (600000.0, 1000000.0]: 10181 → 11% · (1000000.0, 2000000.0]: 7850 → 12% · (2000000.0, 5400000.0]: 5791 → 11% · (5400000.0, 20000000.0]: 2228 → 12%
+incarichi dell'ente negli ultimi 12 mesi: (-1.0, 0.0]: 9078 → 10% · (0.0, 2.0]: 9966 → 10% · (2.0, 5.0]: 9925 → 11% · (5.0, 10.0]: 10912 → 11% · (10.0, 20.0]: 6959 → 12% · (20.0, 50.0]: 6742 → 13% · (50.0, 1000000.0]: 7327 → 10%
+quota di opere dell'ente che hanno avuto un incarico: (-0.01, 0.0]: 10233 → 8% · (0.0, 0.1]: 18936 → 8% · (0.1, 0.2]: 18911 → 12% · (0.2, 0.3]: 8532 → 16% · (0.3, 0.5]: 3857 → 16% · (0.5, 1.0]: 440 → 16%
+tipo_ente: AMMINISTRAZIONI COMUNALI: 38682 → 12% · AMMINISTRAZIONI PROVINCIALI: 4584 → 9% · PRESIDENZA DEL CONSIGLIO DEI MINISTRI: 2397 → 1% · MINISTERI: 2368 → 16% · AMMINISTRAZIONI REGIONALI: 2044 → 6% · GESTIONE STRADE ED AUTOSTRADE: 1135 → 7% · GESTIONE DISTRIBUZIONE E DEPURAZIONE ACQUE: 1087 → 6% · A.S.L.: 1004 → 7% · AMMINISTRAZIONI CITTA' METROPOLITANE: 745 → 10% · CONSORZI DI BONIFICA: 692 → 14%
+tip: MANUTENZIONE STRAORDINARIA: 22266 → 9% · NUOVA REALIZZAZIONE: 9626 → 12% · MANUTENZIONE STRAORDINARIA PER DISSESTO IDROGEOLOGICO: 5296 → 15% · ALTRO: 3927 → 7% · MANUTENZIONE STRAORDINARIA PER MESSA IN SICUREZZA (ESCLUSO DISSESTO IDROGEOLOGICO): 3924 → 8% · MANUTENZIONE STRAORDINARIA CON EFFICIENTAMENTO ENERGETICO: 3837 → 10% · RECUPERO: 2350 → 16% · RESTAURO: 1683 → 13% · RISTRUTTURAZIONE CON EFFICIENTAMENTO ENERGETICO: 1507 → 13% · MANUTENZIONE STRAORDINARIA DI ADEGUAMENTO IMPIANTISTICA E O ANTINCENDIO: 1477 → 10%
+sett: INFRASTRUTTURE SOCIALI: 26951 → 12% · INFRASTRUTTURE DI TRASPORTO: 19828 → 10% · INFRASTRUTTURE AMBIENTALI E RISORSE IDRICHE: 10791 → 10% · INFRASTRUTTURE DEL SETTORE ENERGETICO: 1297 → 9% · OPERE, IMPIANTI ED ATTREZZATURE PER ATTIVITA' PRODUTTIVE, E LA RICERCA E L'IMPRESA SOCIALE: 949 → 12% · INFRASTRUTTURE PER TELECOMUNICAZIONI E TECNOLOGIE INFORMATICHE: 357 → 6% · ISTRUZIONE, FORMAZIONE E SOSTEGNI PER IL MERCATO DEL LAVORO: 349 → 10% · INFRASTRUTTURE PER L'ATTREZZATURA DI AREE PRODUTTIVE: 317 → 5% · RICERCA SVILUPPO TECNOLOGICO ED INNOVAZIONE: 70 → 9%
+cop: STATALE: 22400 → 8% · REGIONALE: 13305 → 13% · COMUNALE: 12701 → 10% · ALTRA PUBBLICA: 5826 → 8% · COMUNITARIA: 3806 → 27% · PROVINCIALE: 2028 → 14% · PRIVATA: 843 → 7%
+
+=== Punteggio imparato sul 2024 e provato sul 2025 · incarico entro 6 mesi · capacità di ordinare (AUC) 0.650
+  ITALIA opere 60909, incarichi 3485: prime 2% (1218): 14% a segno, prende 5% degli incarichi | prime 5% (3045): 13% a segno, prende 11% degli incarichi | prime 10% (6090): 11% a segno, prende 20% degli incarichi | prime 20% (12181): 10% a segno, prende 36% degli incarichi | prime 30% (18272): 9% a segno, prende 50% degli incarichi | prime 100% (60909): 6% a segno, prende 100% degli incarichi
+     conteggio: prime 10: 3 · prime 20: 6 · prime 30: 7 · prime 50: 11 · massimo 3 per ente: prime 10: 3 · prime 20: 6 · prime 30: 7
+  ABRUZZO opere 2320, incarichi 172: prime 2% (46): 7% a segno, prende 2% degli incarichi | prime 5% (116): 9% a segno, prende 6% degli incarichi | prime 10% (232): 14% a segno, prende 19% degli incarichi | prime 20% (464): 13% a segno, prende 35% degli incarichi | prime 30% (696): 12% a segno, prende 48% degli incarichi | prime 100% (2320): 7% a segno, prende 100% degli incarichi
+     conteggio: prime 10: 0 · prime 20: 0 · prime 30: 2 · prime 50: 3 · massimo 3 per ente: prime 10: 0 · prime 20: 0 · prime 30: 2
+  L'AQUILA opere 795, incarichi 82: prime 2% (15): 27% a segno, prende 5% degli incarichi | prime 5% (39): 28% a segno, prende 13% degli incarichi | prime 10% (79): 20% a segno, prende 20% degli incarichi | prime 20% (159): 19% a segno, prende 37% degli incarichi | prime 30% (238): 17% a segno, prende 49% degli incarichi | prime 100% (795): 10% a segno, prende 100% degli incarichi
+     conteggio: prime 10: 3 · prime 20: 4 · prime 30: 6 · prime 50: 13 · massimo 3 per ente: prime 10: 3 · prime 20: 4 · prime 30: 5
+
+=== Punteggio imparato sul 2024 e provato sul 2025 · incarico entro 12 mesi · capacità di ordinare (AUC) 0.669
+  ITALIA opere 60909, incarichi 6612: prime 2% (1218): 25% a segno, prende 5% degli incarichi | prime 5% (3045): 26% a segno, prende 12% degli incarichi | prime 10% (6090): 23% a segno, prende 22% degli incarichi | prime 20% (12181): 21% a segno, prende 39% degli incarichi | prime 30% (18272): 19% a segno, prende 52% degli incarichi | prime 100% (60909): 11% a segno, prende 100% degli incarichi
+     conteggio: prime 10: 2 · prime 20: 8 · prime 30: 13 · prime 50: 21 · massimo 3 per ente: prime 10: 2 · prime 20: 7 · prime 30: 10
+  ABRUZZO opere 2320, incarichi 358: prime 2% (46): 24% a segno, prende 3% degli incarichi | prime 5% (116): 28% a segno, prende 9% degli incarichi | prime 10% (232): 31% a segno, prende 20% degli incarichi | prime 20% (464): 30% a segno, prende 39% degli incarichi | prime 30% (696): 28% a segno, prende 54% degli incarichi | prime 100% (2320): 15% a segno, prende 100% degli incarichi
+     conteggio: prime 10: 3 · prime 20: 6 · prime 30: 7 · prime 50: 13 · massimo 3 per ente: prime 10: 3 · prime 20: 6 · prime 30: 7
+  L'AQUILA opere 795, incarichi 124: prime 2% (15): 40% a segno, prende 5% degli incarichi | prime 5% (39): 36% a segno, prende 11% degli incarichi | prime 10% (79): 33% a segno, prende 21% degli incarichi | prime 20% (159): 32% a segno, prende 41% degli incarichi | prime 30% (238): 29% a segno, prende 55% degli incarichi | prime 100% (795): 16% a segno, prende 100% degli incarichi
+     conteggio: prime 10: 3 · prime 20: 8 · prime 30: 11 · prime 50: 17 · massimo 3 per ente: prime 10: 3 · prime 20: 7 · prime 30: 9
+
+=== ENTI: incarichi tecnici sotto 140 mila nei 12 mesi prima del 1/10/2025 → almeno uno nei 90 giorni dopo
+  ITALIA: 0-0 incarichi: 741 enti, 100% ne dà altri, 4% degli incarichi | 1-2 incarichi: 3807 enti, 36% ne dà altri, 9% degli incarichi | 3-5 incarichi: 2701 enti, 63% ne dà altri, 13% degli incarichi | 6-12 incarichi: 2519 enti, 78% ne dà altri, 21% degli incarichi | 13-30 incarichi: 1297 enti, 93% ne dà altri, 23% degli incarichi | 31-oltre incarichi: 445 enti, 98% ne dà altri, 29% degli incarichi
+  ABRUZZO: 0-0 incarichi: 21 enti, 100% ne dà altri, 3% degli incarichi | 1-2 incarichi: 95 enti, 52% ne dà altri, 9% degli incarichi | 3-5 incarichi: 105 enti, 64% ne dà altri, 17% degli incarichi | 6-12 incarichi: 106 enti, 75% ne dà altri, 24% degli incarichi | 13-30 incarichi: 67 enti, 93% ne dà altri, 28% degli incarichi | 31-oltre incarichi: 14 enti, 100% ne dà altri, 18% degli incarichi
+  L'AQUILA: 0-0 incarichi: 12 enti, 100% ne dà altri, 5% degli incarichi | 1-2 incarichi: 31 enti, 52% ne dà altri, 12% degli incarichi | 3-5 incarichi: 40 enti, 55% ne dà altri, 18% degli incarichi | 6-12 incarichi: 39 enti, 67% ne dà altri, 25% degli incarichi | 13-30 incarichi: 17 enti, 88% ne dà altri, 16% degli incarichi | 31-oltre incarichi: 3 enti, 100% ne dà altri, 23% degli incarichi
+fine
