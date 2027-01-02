@@ -58,7 +58,7 @@ prova = [(k, cf) for k in ENTI for cf in ENTI[k] if cf not in SENZA]
 print("albi: enti da interrogare", len(prova))
 na = 0
 for i, (k, cf) in enumerate(prova):
-    if time.time() - T0 > 4200:
+    if time.time() - T0 > 2400:
         print("albi: tempo finito a", i); break
     try:
         _, b = scarica(f"https://albo.tinnvision.cloud/export/csv?wich=all&da={DA}&a={OGGI}&ente={cf}", 40)

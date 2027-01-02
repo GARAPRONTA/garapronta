@@ -248,7 +248,7 @@ def regione_di(c):
 
 def scheda(c):
     d, o = OC.get(c) or {}, OPERE.get(c) or {"fonti": [], "righe": {}}
-    inc = sorted({(x[0], x[3] or x[2][:40]): x for x in TEC.get(c, [])}.values())
+    inc = sorted({(x[0], x[3] or x[2][:40]): x for x in TEC.get(c, [])}.values(), key=lambda x: (x[0] or "", str(x[3])))
     fatti = sorted({t for x in inc for t in tipi(x[2])})
     riga = next(iter(o["righe"].values()), "")
     return {"cup": c, "ente": NOMI.get(d.get("cf") or "", "") or "", "cf": d.get("cf"), "prov": [p for p in (d.get("prov") or []) if p], "titolo": re.sub(r"\s+", " ", (d.get("descr") or riga or "")).strip()[:260],
@@ -261,11 +261,13 @@ def principale():
     global OUT
     OUT = {}
     for k in REG:
-        S1 = [scheda(c) for c in OPERE if regione_di(c) == k]
+        solo_rich = lambda c: all(FN[f]["tipo"] == "richiesta" for f in OPERE[c]["fonti"])
+        S1 = [scheda(c) for c in OPERE if regione_di(c) == k and not solo_rich(c)]
+        S3 = [scheda(c) for c in OPERE if regione_di(c) == k and solo_rich(c)]
         # opere con codice recente, senza alcun incarico tecnico e senza gara di lavori, non già negli elenchi
         S2 = []
         for c, d in OC.items():
-            if c in OPERE or (d.get("regione") or "").strip().lower() != k:
+            if (c in OPERE and not solo_rich(c)) or (d.get("regione") or "").strip().lower() != k:
                 continue
             if str(d.get("gen") or "") < (OGGI - timedelta(days=540)).isoformat() or (d.get("costo") or 0) < 100000 or (d.get("costo") or 0) > 20000000:
                 continue
@@ -278,7 +280,7 @@ def principale():
                 per[c].append(a)
         for s in S1 + S2:
             s["albo"] = per.get(s["cup"], [])
-        OUT[k] = {"aggiornato": datetime.now().isoformat(timespec="minutes"), "contributi": S1, "codice": sorted(S2, key=lambda s: s["codice_dal"], reverse=True),
+        OUT[k] = {"aggiornato": datetime.now().isoformat(timespec="minutes"), "contributi": S1, "richieste": [s for s in S3 if not s["incarichi"] and not s["lavori"]], "codice": sorted(S2, key=lambda s: s["codice_dal"], reverse=True),
                   "albo": sorted(ALBO[k], key=lambda a: a["pub"], reverse=True), "aperte": sorted(APERTE[k], key=lambda x: datetime.strptime(x["scad"][:16], "%d/%m/%Y %H:%M"))}
         json.dump(OUT[k], gzip.open(f"indici/prima/{k}.json.gz", "wt"), ensure_ascii=False, default=str)
         senza = [s for s in S1 if not s["incarichi"]]
@@ -338,9 +340,10 @@ def principale():
         H += f'<h2>4 · Opere finanziate: incarichi ancora da dare</h2><details><summary>Senza nessun incarico tecnico ({len(altri)})</summary>' + "".join(carta(s) for s in sorted(altri, key=lambda s: s["ente"])[:300]) + "</details>"
         H += f'<details><summary>Con incarichi solo in parte ({len(parz)})</summary>' + "".join(carta(s) for s in sorted(parz, key=lambda s: s["ente"])[:300]) + "</details>"
         H += f'<h2>5 · Opere con codice nuovo</h2><p class="s">Opere registrate negli ultimi 18 mesi (da 100 mila euro in su) senza incarico tecnico né gara di lavori. Segnale più debole: in passato circa 1 su 6 è diventata incarico entro un anno.</p><details><summary>Elenco ({len(o["codice"])})</summary>' + "".join(carta(s, False) for s in o["codice"][:400]) + "</details>"
+        H += f'<h2>6 · Contributi chiesti e non ancora assegnati</h2><p class="s">Opere per cui il comune ha chiesto il contributo statale per la messa in sicurezza 2026-2028 e non risulta tra i finanziati: se arrivano i fondi (anche per scorrimento) servirà il progetto.</p><details><summary>Elenco ({len(o["richieste"])})</summary>' + "".join(carta(s, False) for s in sorted(o["richieste"], key=lambda s: s["ente"])[:400]) + "</details>"
         H += '<h2>Da dove vengono i dati</h2><div class="c">' + "".join(f'<div class="r">{"✓" if n else "✗"} {e(f["nome"])}: {n} opere lette in tutta Italia{"" if nf else " (documento non raggiunto)"}</div>' for f, nf, n, _ in STATO_FONTI) + '<div class="r">✓ OpenCUP (opere con codice), ANAC (incarichi già dati), albi pretori Tinn, piattaforme TuttoGare/ASMECOMM</div></div></main></html>'
         open(f"g/prima/{k}.html", "w").write(H)
-        log(f"pagina {k}: con scadenza {len(urg)} · aperte {len(o['aperte'])} · albo {len(alb)} · senza incarico {len(altri)} · in parte {len(parz)} · codice nuovo {len(o['codice'])}")
+        log(f"pagina {k}: con scadenza {len(urg)} · aperte {len(o['aperte'])} · albo {len(alb)} · senza incarico {len(altri)} · in parte {len(parz)} · codice nuovo {len(o['codice'])} · richieste {len(o['richieste'])}")
     log("fine")
 
 

@@ -26,7 +26,8 @@ try:
     import re
     with urllib.request.urlopen(urllib.request.Request("https://www.halleyweb.com/c066065/mc/mc_p_ricerca.php", headers=UA), timeout=40) as r:
         t = r.read().decode("utf-8", "replace")
-    log.write("HALLEY campione " + str(len(t)) + "\n" + t[t.find("<table"):][:6000] + "\n")
+    i = max(t.find("mc_p_dettaglio"), 0)
+    log.write("HALLEY campione " + str(len(t)) + " dettagli " + str(t.count("mc_p_dettaglio")) + "\nHTML:\n" + t[max(0, i - 1500): i + 3500] + "\nTESTO:\n" + re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", t, flags=re.S))[:3000] + "\nFORM:\n" + " | ".join(re.findall(r"<(?:form|input|select)[^>]*>", t))[:2500] + "\n")
 except Exception as ex:
     log.write("HALLEY " + repr(ex)[:200] + "\n")
 log.close(); print(open(f"{D}/esito.txt").read())
