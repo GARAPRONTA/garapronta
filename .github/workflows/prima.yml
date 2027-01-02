@@ -1,0 +1,39 @@
+name: Prima dell'incarico (Abruzzo e Lazio)
+on:
+  push:
+    paths: ['tools/prima_build.py', 'tools/prima_fonti.json', 'tools/prima_fonti_vps.py', '.github/workflows/prima.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: prima, cancel-in-progress: true }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Dati dal server italiano (ANAC, opere con codice, elenchi del Ministero)
+        env: { SSHPASS: '${{ secrets.VPS_PASSWORD }}', H: '${{ secrets.VPS_HOST }}' }
+        run: |
+          sudo apt-get install -y -qq sshpass poppler-utils >/dev/null
+          O="-o StrictHostKeyChecking=no"; mkdir -p /tmp/fonti docs/diag
+          sshpass -e scp $O tools/prima_fonti_vps.py tools/prima_fonti.json root@$H:/opt/garapronta/
+          sshpass -e ssh $O root@$H "cd /opt/garapronta && timeout 900 ./venv/bin/python -u prima_fonti_vps.py; ls -la indici/prima_tec.parquet indici/opencup_prima.parquet indici/cupcig.parquet" | tee docs/diag/prima_fonti_vps.txt || true
+          sshpass -e scp $O "root@$H:/opt/garapronta/anac/tmp/fonti/*.pdf" /tmp/fonti/ || true
+          for f in prima_tec opencup_prima cupcig; do sshpass -e scp $O root@$H:/opt/garapronta/indici/$f.parquet /tmp/$f.parquet || true; done
+          ls -la /tmp/fonti /tmp/*.parquet || true
+      - name: Unione delle fonti
+        run: |
+          pip install -q duckdb certifi; pip install -q -r requirements.txt || true
+          python -u tools/prima_build.py 2>&1 | tail -300 > /tmp/log.txt; tail -60 /tmp/log.txt
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s/d /tmp/s/i /tmp/s/g; cp docs/diag/prima_build.txt docs/diag/prima_fonti_vps.txt /tmp/s/d/ 2>/dev/null; cp /tmp/log.txt /tmp/s/d/prima_build_log.txt; cp indici/prima/* /tmp/s/i/ 2>/dev/null; cp g/prima/* /tmp/s/g/ 2>/dev/null; true
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag indici/prima g/prima
+            cp /tmp/s/d/* docs/diag/; cp /tmp/s/i/* indici/prima/ 2>/dev/null; cp /tmp/s/g/* g/prima/ 2>/dev/null
+            git add docs/diag indici/prima g/prima; git diff --cached --quiet && exit 0
+            git commit -q -m "Prima dell'incarico: Abruzzo e Lazio [skip ci]" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
