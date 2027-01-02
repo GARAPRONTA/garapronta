@@ -57,7 +57,7 @@ table.u th{width:auto;font-size:11px;padding:6px 8px 6px 0} table.u td{font-size
 <div class="ente">Azienda Municipale Ambiente Spa Roma · Roma · Lazio</div>
 <h1>Lotto 3: manutenzione straordinaria edile e impiantistica delle sedi AMA nell&#x27;Area Nord di Roma (Municipi II, III, XIV e XV) · AMA S.p.A.</h1>
 <div class="imp">14.233.333 €</div>
-<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 12 · OG 1</span><span class="pill">Scadenza 15/02/2027 13:00 · tra 45 giorni</span>
+<span class="pill b">Gara aperta</span><span class="pill">OG 11 · OG 12 · OG 1</span><span class="pill">Scadenza 15/02/2027 13:00 · tra 44 giorni</span>
 
 
 <h2>Cosa si fa</h2><p>Manutenzione straordinaria su richiesta nelle 23 sedi AMA elencate per l&#x27;Area Nord (e in eventuali altre sedi dei Municipi II, III, XIV e XV): sedi di zona, centri di raccolta, officine, stabilimenti e impianti. Si interviene su pareti, pavimenti, infissi, coperture, bagni e impianti di edifici esistenti. Ogni intervento parte con contratto attuativo e ordine di servizio e si paga a misura. Servono almeno 3 squadre (ciascuna con 1 operaio specializzato e 2 comuni, più un addetto al primo soccorso) e un direttore tecnico di cantiere (architetto, ingegnere civile o geometra iscritto all&#x27;albo). Interventi urgenti da avviare entro 48 ore. Lavori di giorno, anche festivi se richiesto; urgenze anche di notte. Rifiuti e sgomberi a carico dell&#x27;impresa. La bonifica dell&#x27;amianto è nel Lotto 5. Durata 36 mesi, prorogabile fino a 12, senza importo minimo garantito.</p>
@@ -122,7 +122,7 @@ if(t){document.getElementById('sem-in').value=t;mostra(leggi(t),t);}
 })();
 </script></div>
 <div class="card" id="date"><h2 style="margin-top:0;color:#007aff">Date e tempi</h2>
-<table><tr><th>Sopralluogo obbligatorio entro</th><td>18/01/2027 <span style="color:#86868b">· tra 17 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>15/02/2027 ore 13:00 <span style="color:#86868b">· tra 45 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
+<table><tr><th>Sopralluogo obbligatorio entro</th><td>18/01/2027 <span style="color:#86868b">· tra 16 giorni</span></td></tr><tr><th>Scadenza dell&#x27;offerta</th><td>15/02/2027 ore 13:00 <span style="color:#86868b">· tra 44 giorni</span></td></tr></table><button onclick="gpIcs()" style="font:inherit;font-weight:600;background:#f0f0f3;color:#1d1d1f;border:0;border-radius:99px;padding:10px 18px;margin-top:12px">Aggiungi le date al calendario</button><script>
 function gpIcs(){var E=[{"t": "Sopralluogo obbligatorio", "d": "20270118T000000"}, {"t": "Scadenza offerta", "d": "20270215T130000"}],T="Manutenzione straordinaria e di bonifica dei manufatti contenenti amianto presso \u00b7 CIG BE8235A224",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GaraPronta//IT"];
 E.forEach(function(x,i){L.push("BEGIN:VEVENT","UID:"+x.d+i+"@garapronta","DTSTAMP:"+x.d,"DTSTART:"+x.d,"DURATION:PT1H","SUMMARY:"+x.t+" - "+T.replace(/[,;\n]/g," "),"BEGIN:VALARM","TRIGGER:-P2D","ACTION:DISPLAY","DESCRIPTION:"+x.t,"END:VALARM","END:VEVENT")});
 L.push("END:VCALENDAR");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="gara-BE8235A224.ics";a.click();}
