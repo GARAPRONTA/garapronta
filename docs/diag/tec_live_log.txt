@@ -1,0 +1,55 @@
+/home/runner/work/garapronta/garapronta/tools/diag_tec_live.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  ORA = datetime.utcnow() + timedelta(hours=1)
+piattaforme 789
+piattaforma.asmecomm.it filtro servizi tecnici: ST | [('', 'Tutte'), ('L', 'Lavori'), ('S', 'Servizi'), ('F', 'Forniture'), ('ST', 'Servizi tecnici'), ('LE', 'Lavori e progettazione esecutiva'), ('LDE', 'Lavori e progettazione definitiva ed esecutiva')]
+comunelaquila.tuttogare.it filtro servizi tecnici: ST | [('', 'Tutte'), ('L', 'Lavori'), ('S', 'Servizi'), ('F', 'Forniture'), ('ST', 'Servizi tecnici'), ('LE', 'Lavori e progettazione esecutiva'), ('LDE', 'Lavori e progettazione definitiva ed esecutiva')]
+0 1 0
+100 69 2
+200 135 4
+300 220 5
+400 325 5
+500 439 5
+600 538 5
+700 1064 6
+righe ultimi 45 giorni 1105 · errori 7 · tipologie {'Servizi': 1105}
+procedure [('Affidamento diretto / RDO', 1020), ("RDO / Affidamento nell'ambito di un accordo quadro/convenzione", 46), ('Aperta', 25), ('Affidamento con indagine di mercato', 6), ("RDO / Affidamento nell'ambito di un accordo quadro/convenzione/strumento esterno", 5), ('Negoziata', 2), ("ODA / affidamento nell'ambito di un mercato esterno", 1)]
+stati [('Aggiudicazione definitiva', 872), ('Inviato esito', 119), ('Annullato', 41), ('Pubblicato', 26), ('Scaduto', 22), ('Deserto', 17), ('Proposta di aggiudicazione', 6), ('Non aggiudicato', 2)]
+
+affidamenti diretti 1020 · con una scadenza per le offerte 511 (50%)
+giorni tra pubblicazione e scadenza: mediana 4 · {0: 65, 1: 73, 2: 61, 3: 30, 4: 57, 5: 53, 6: 65, 7: 53, 8: 14, 9: 6, 10: 7, 11: 6, 12: 7, 13: 1, 14: 5, 15: 8}
+con scadenza: anticipo della piattaforma su ANAC, in giorni (su 341 ritrovati in ANAC): mediana 7 · {1: 15, 2: 27, 3: 24, 4: 17, 5: 30, 6: 24, 7: 36, 8: 38, 9: 20, 10: 15, 11: 8, 12: 21, 13: 17, 14: 9, 15: 5, 17: 2, 18: 4, 19: 2, 20: 27}
+senza scadenza: anticipo della piattaforma su ANAC, in giorni (su 173 ritrovati in ANAC): mediana 1 · {-1: 14, 1: 102, 2: 12, 3: 31, 4: 8, 5: 3, 6: 2, 8: 1}
+
+APERTI ADESSO (scadenza futura): 26 · per procedura [('Aperta', 20), ('Affidamento diretto / RDO', 3), ('Affidamento con indagine di mercato', 2), ('Negoziata', 1)] · stati [('Pubblicato', 26)] · già su ANAC 19
+  07/01/2027 10:00 | pub 11/12/2026 | Aperta | Pubblicato | € 880.654,43 | Provincia di Frosinone | Tecnici GARA PROV. N. 16/2026 Procedura aperta per l'affidamento del servizio di ingegneri | ANAC no | https://gare.provincia.fr.it/gare/dettaglio.php?codice=5459
+  07/01/2027 14:00 | pub 17/12/2026 | Affidamento diretto / RDO | Pubblicato | € 12.787,04 | FRAGNETO MONFORTE | Tecnici Richiesta di preventivo per l'affidamento diretto, ai sensi dell'art. 50, comma 1, | ANAC no | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129382
+  07/01/2027 23:00 | pub 21/12/2026 | Negoziata | Pubblicato | € 163.151,69 | Comune di Fuscaldo | Tecnici Avviso di Manifestazione di Interesse / Indagine di Mercato Oggetto: Manifestazion | ANAC sì | https://comunefuscaldo.tuttogare.it/gare/dettaglio.php?codice=924
+  08/01/2027 08:30 | pub 29/12/2026 | Affidamento diretto / RDO | Pubblicato | € 39.938,70 | Comune di Castellammare di Stabia | Tecnici SERVIZIO DI SORVEGLIANZA ARCHEOLOGICA DURANTE L’ESECUZIONE DEI LAVORI DI ADEGUAMEN | ANAC no | https://castellammaredistabia.tuttogare.it/gare/dettaglio.php?codice=767
+  08/01/2027 12:00 | pub 23/12/2026 | Aperta | Pubblicato | € 470.003,66 | SALZA IRPINA | Tecnici SERVIZI TECNICI DI INGEGNERIA E ARCHITETTURA DI PROGETTAZIONE DI FATTIBILITA TECNI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130152
+  08/01/2027 12:00 | pub 23/12/2026 | Aperta | Pubblicato | € 456.265,56 | SALZA IRPINA | Tecnici GARA EUROPEA PER I SERVIZI TECNICI DI INGEGNERIA E ARCHITETTURA DI PROGETTAZIONE D | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130092
+  09/01/2027 12:00 | pub 24/12/2026 | Aperta | Pubblicato | € 359.586,67 | Unione Montana dei Comuni del Sangro | Tecnici MONTELAPIANO CENTRO ABITATO - GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130311
+  09/01/2027 12:00 | pub 24/12/2026 | Aperta | Pubblicato | € 359.586,67 | Unione Montana dei Comuni del Sangro | Tecnici MONTELAPIANO VIA DEL CIMITERO - GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO  | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130292
+  09/01/2027 12:00 | pub 23/12/2026 | Aperta | Pubblicato | € 470.694,56 | Unione Montana dei Comuni del Sangro | Tecnici GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130274
+  09/01/2027 12:00 | pub 21/12/2026 | Aperta | Pubblicato | € 503.961,60 | Unione Montana dei Comuni del Sangro | Tecnici MONTELAPIANO LOC. TORRE - GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SER | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129189
+  09/01/2027 12:00 | pub 21/12/2026 | Aperta | Pubblicato | € 678.985,58 | Unione Montana dei Comuni del Sangro | Tecnici GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128890
+  09/01/2027 12:00 | pub 21/12/2026 | Aperta | Pubblicato | € 516.134,37 | Unione Montana dei Comuni del Sangro | Tecnici GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=128829
+  10/01/2027 20:00 | pub 15/12/2026 | Affidamento con indagine di mercato | Pubblicato | € 42.600,00 | Comune di Galatone | Tecnici AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023 E | ANAC no | https://galatone.tuttogare.it/gare/dettaglio.php?codice=623
+  11/01/2027 12:00 | pub 24/12/2026 | Aperta | Pubblicato | € 512.574,57 | Unione Montana dei Comuni del Sangro | Tecnici S. EUSANIO D.S. - GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI  | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130330
+  11/01/2027 12:00 | pub 23/12/2026 | Aperta | Pubblicato | € 345.730,01 | Unione Montana dei Comuni del Sangro | Tecnici GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130126
+  11/01/2027 12:00 | pub 23/12/2026 | Aperta | Pubblicato | € 252.875,54 | Unione Montana dei Comuni del Sangro | Tecnici GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130071
+  11/01/2027 12:00 | pub 23/12/2026 | Aperta | Pubblicato | € 345.730,01 | Unione Montana dei Comuni del Sangro | Tecnici GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI INGEGNERIA E ARCHI | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=130028
+  11/01/2027 12:00 | pub 28/12/2026 | Affidamento diretto / RDO | Pubblicato | € 56.973,00 | Politecnico di Bari | Tecnici Servizio di verifica del progetto di fattibilità tecnico-economica e del progetto  | ANAC no | https://poliba.tuttogare.it/gare/dettaglio.php?codice=901
+  13/01/2027 20:00 | pub 21/12/2026 | Affidamento con indagine di mercato | Pubblicato | € 8.400,00 | Comune di Galatone | Tecnici AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023 E | ANAC no | https://galatone.tuttogare.it/gare/dettaglio.php?codice=638
+  15/01/2027 12:00 | pub 30/12/2026 | Aperta | Pubblicato | € 1.165.852,15 | Unione Montana dei Comuni del Sangro | Tecnici PIETRAFERRAZZANA - GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI | ANAC no | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=131194
+  22/01/2027 12:00 | pub 22/12/2026 | Aperta | Pubblicato | € 459.191,56 | MUNICIPIO ROMA IV | Tecnici Servizi di ingegneria e architettura per la redazione del PFTE e del PE, il CSP e  | ANAC sì | https://appalti.comune.roma.it/gare/dettaglio.php?codice=14455
+  22/01/2027 12:00 | pub 22/12/2026 | Aperta | Pubblicato | € 459.191,56 | MUNICIPIO ROMA IV | Tecnici Servizi di ingegneria e architettura per la redazione del PFTE e del PE, il CSP e  | ANAC sì | https://romacapitale.tuttogare.it/gare/dettaglio.php?codice=14455
+  25/01/2027 12:00 | pub 07/12/2026 | Aperta | Pubblicato | € 580.037,59 | Maglie | Tecnici CUP D37D24000090002 – RIGENERAZIONE URBANA DEL CAMPO SPORTIVO COMUNALE "TOTÒ FITTO | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=127232
+  25/01/2027 12:00 | pub 21/12/2026 | Aperta | Pubblicato | € 1.127.017,61 | Consorzio Depurazione del Savonese S.P.A. | Tecnici SERVIZI DI INGEGNERIA PFTE, PE, DL E CSP/CSE, NONCHÉ SERVIZI INTEGRATI DI RILIEVO  | ANAC sì | https://piattaformatelematica.tuttogare.it/gare/dettaglio.php?codice=1090
+  28/01/2027 09:30 | pub 11/12/2026 | Aperta | Pubblicato | € 387.715,30 | MELFI | Tecnici PROCEDURA APERTA PER L’AFFIDAMENTO DELLA PROGETTAZIONE DI FATTIBILITÀ TECNICO-ECON | ANAC sì | https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=127909
+  01/02/2027 11:00 | pub 30/12/2026 | Aperta | Pubblicato | € 131.038,07 | Comune di Barcellona Pozzo di Gotto | Tecnici PROCEDURA APERTA PER L’AFFIDAMENTO DEI SERVIZI TECNICI DI INGEGNERIA E ARCHITETTUR | ANAC sì | https://comunebarcellonapg.tuttogare.it/gare/dettaglio.php?codice=19
+
+affidamenti diretti senza scadenza e NON ancora aggiudicati: 3 · [('Scaduto', 3)]
+  pub 07/12/2026 | Scaduto | € 4.508,25 | Comune di Longobardi | Tecnici Affidamento diretto del servizio tecnico di “Direzione lavori, Coordinatore per la | ANAC no
+  pub 18/12/2026 | Scaduto | € 2.100,00 | Comune di Riccia | Tecnici Servizi tecnici di misurazione, rilievi topografici e progettazione rotatoria su S | ANAC no
+  pub 07/12/2026 | Scaduto | € 139.000,00 | ADSU TERAMO | Tecnici NUOVA RESIDENZA UNIVERSITARIA - TERAMO. LAVORI DI COMPLETAMENTO DELL'EDIFICIO "B"  | ANAC no
+fine
