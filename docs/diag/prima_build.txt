@@ -21,15 +21,51 @@ BDAP abruzzo link ai dati: []
 BDAP lazio link ai dati: []
 albi: segnali Abruzzo 0 Lazio 0
 richieste tecniche aperte ora: Abruzzo 0 Lazio 3
-ERRORE
-Traceback (most recent call last):
-  File "/home/runner/work/garapronta/garapronta/tools/prima_build.py", line 348, in <module>
-    principale()
-  File "/home/runner/work/garapronta/garapronta/tools/prima_build.py", line 264, in principale
-    S1 = [scheda(c) for c in OPERE if regione_di(c) == k]
-          ^^^^^^^^^
-  File "/home/runner/work/garapronta/garapronta/tools/prima_build.py", line 251, in scheda
-    inc = sorted({(x[0], x[3] or x[2][:40]): x for x in TEC.get(c, [])}.values())
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: '<' not supported between instances of 'NoneType' and 'float'
 
+=== ABRUZZO · opere negli elenchi dei contributi 399 · senza alcun incarico tecnico visto 258 · senza progettazione vista 322 · con gara lavori già fatta 100
+   interno_139_2026: 142 opere · senza incarico tecnico 100 · senza progettazione 113 · senza nome ente 30
+   interno_139_istanze: 142 opere · senza incarico tecnico 100 · senza progettazione 113 · senza nome ente 30
+   sisma2016_abruzzo_piano: 140 opere · senza incarico tecnico 115 · senza progettazione 123 · senza nome ente 11
+   abruzzo_fsc_riqualificazione: 55 opere · senza incarico tecnico 18 · senza progettazione 46 · senza nome ente 16
+   interno_rigenerazione: 33 opere · senza incarico tecnico 9 · senza progettazione 21 · senza nome ente 33
+   mit_piccoli_comuni_2026: 14 opere · senza incarico tecnico 10 · senza progettazione 12 · senza nome ente 1
+   abruzzo_piano_2026: 8 opere · senza incarico tecnico 6 · senza progettazione 7 · senza nome ente 0
+   interno_prog_2026: 7 opere · senza incarico tecnico 0 · senza progettazione 0 · senza nome ente 0
+   opere con codice recente senza incarico né gara (non negli elenchi): 2592 · segnali albo 0 (di cui non ancora affidati 0) · aperte ora 0
+     · G75F25000120001 Comune di Casacanditella | STRADE DEL CENTRO URBANO*CENTRO URBANO*MESSA IN SICUREZZA DELLE STRADE COMUNALI | 999.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · D46J25000090001 Amministrazione Comunale | MIGLIORAMENTO SISMICO EX CENTRO VISITATORI VALLE DELL'ORTA, IN VIA A. PALUMBO*VI | 769.200 € | ['interno_139_2026', 'interno_139_istanze']
+     · C88H25000690001 Comune di Caramanico Terme | PISCIARELLO*PISCIARELLO*MITIGAZIONE RISCHIO IDROGEOLOGICO | 995.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · I36F25000090001 Comune di Vasto | LOCALITÀ MONTEVECCHIO - VASTO*VIA DELLA CROCE DI MONTEVECCHIO*INTERVENTO DI CONS | 3.250.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · I36F25000150001 Comune di Vasto | LAVORI DI CONSOLIDAMENTO VIA SAN NICOLA E VIA SANTA LUCIA*ZONA VIA SAN NICOLA E  | 1.750.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · C98H25000480001 Comune di Scerni | MESSA IN SICUREZZA DEL TERRITORIO A RISCHIO IDROGEOLOGICO IN VIA GABRIELE D'ANNU | 500.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · F32B25000370001 Comune di Cortino | STRADA VIA PIZZO DI MOSCIO BORGO DI MACCHIATORNELLA*VIA PIZZO DI MOSCIO*INTERVEN | 1.000.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · I28H25000410001 Comune di Sant Eufemia A Maiel | D.M. 14.07.2025  INTERVENTI DI MESSA IN SICUREZZA DEGLI EDIFICI E DEL TERRITORI | 995.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · B28H25001290001 Amministrazione Comunale Abbat | VIA ITALIA, VIA LA FONTE COMUNALE E VIA PRETALATA*VIA ITALIA, LA FONTE COMUNALE  | 1.000.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · J67H25001220001 Comune di Civitella Roveto | META MESSA IN SICUREZZA FRAZIONE META*VIA DEL LAVATOIO*MESSA IN SICUREZZA DEL TE | 235.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · C58H25000680001  | STRADA COMUNALE*VIA BORGHES*MITIGAZIONE DEL RISCHIO IDROGEOLOGICO PREVIO CONSOLI | 999.000 € | ['interno_139_2026', 'interno_139_istanze']
+     · D95F25000300001 Comune di Colonnella | VIA TRUENTINA*VIA TRUENTINA*MESSA IN SICUREZZA DELLA STRADA DENOMINATA VIA TRUEN | 999.000 € | ['interno_139_2026', 'interno_139_istanze']
+
+=== LAZIO · opere negli elenchi dei contributi 313 · senza alcun incarico tecnico visto 193 · senza progettazione vista 238 · con gara lavori già fatta 97
+   interno_139_2026: 176 opere · senza incarico tecnico 137 · senza progettazione 151 · senza nome ente 25
+   interno_139_istanze: 176 opere · senza incarico tecnico 137 · senza progettazione 151 · senza nome ente 25
+   interno_rigenerazione: 106 opere · senza incarico tecnico 25 · senza progettazione 56 · senza nome ente 106
+   mit_piccoli_comuni_2026: 12 opere · senza incarico tecnico 12 · senza progettazione 12 · senza nome ente 1
+   lazio_infrastrutture_2026: 10 opere · senza incarico tecnico 10 · senza progettazione 10 · senza nome ente 1
+   interno_prog_2026: 8 opere · senza incarico tecnico 8 · senza progettazione 8 · senza nome ente 5
+   sisma2016_abruzzo_piano: 1 opere · senza incarico tecnico 1 · senza progettazione 1 · senza nome ente 1
+   opere con codice recente senza incarico né gara (non negli elenchi): 6162 · segnali albo 0 (di cui non ancora affidati 0) · aperte ora 3
+     · I98H26000040001 Xiv Comunita' Montana Valle di | INTERVENTI DI MESSA IN SICUREZZA E PER L'AUMENTO DELLA RESILIENZA DEI TERRITORI  | 1.170.000 € | ['interno_prog_2026']
+     · C64D26000070001  | INTERVENTI DI RIFUNZIONALIZZAZIONE E MESSA IN SICUREZZA DEL TERRITORIO COMUNALE  |  | ['interno_prog_2026']
+     · J44D25003090001  | RIQUALIFICAZIONE CON MESSA IN SICUREZZA AREE COMUNALI LUNGO LA STRADA PANORAMICA |  | ['interno_prog_2026']
+     · D48H26000030001 Comune di Paganico Sabino | ATTENUAZIONE DEL DISSESTO IDROGEOLOGICO IN LOCALITA' POLLEDRONE - COMUNE DI PAGA | 1.255.000 € | ['interno_prog_2026']
+     · D48H26000040001 Comune di Paganico Sabino | ATTENUAZIONE DEL DISSESTO IDROGEOLOGICO NELL'AREA NORD- OVEST DEL CAPOLUOGO DEL  | 981.000 € | ['interno_prog_2026']
+     · C54D26000150001  | IDROGEOLOGICO LOCALITA' SAN BARNABA VERSANTE NORD*SP N. 17 46114293054 208 31100 |  | ['interno_prog_2026']
+     · C54D26000350001  | MESSA IN SICUREZZA DEL TERRITORIO A RISCHIO IDROGEOLOGICO SP 18 CASTORANESE - FR |  | ['interno_prog_2026']
+     · C53D26000030001  | VIABILITA' RURALE EXTRAURBANA*TERRITORIO COMUNALE*PROGETTAZIONE FATTIBILITA' 468 |  | ['interno_prog_2026']
+     · B18H25001260001 Comune di Palombara Sabina | STRADA DEL PISCIARELLO E STRADA DI COLLE MASSIMIANO*PISCIARELLO*REGIMENTAZIONE I | 831.691 € | ['interno_139_2026', 'interno_139_istanze']
+     · B18H25001270001 Comune di Palombara Sabina | STRADA DI POZZO BADINO E STRADA DELLA FORNACE*BADINO*REGIMENTAZIONE IDRAULICA AC | 832.728 € | ['interno_139_2026', 'interno_139_istanze']
+     · B18H25001280001 Comune di Palombara Sabina | VIA DI VIGNA CIOLLO E STRADA DELL'ACQUA SULFUREA*VIA DI VIGNA CIOLLO*REGIMENTAZI | 829.889 € | ['interno_139_2026', 'interno_139_istanze']
+     · E68H25000520001 Comune di Pescosolido | INTERVENTI DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO AREA CE | 995.000 € | ['interno_139_2026', 'interno_139_istanze']
+pagina abruzzo: con scadenza 0 · aperte 0 · albo 0 · senza incarico 210 · in parte 57 · codice nuovo 2592 · richieste 209
+pagina lazio: con scadenza 8 · aperte 3 · albo 0 · senza incarico 164 · in parte 33 · codice nuovo 6162 · richieste 337
+fine
