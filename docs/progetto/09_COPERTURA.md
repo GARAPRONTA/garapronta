@@ -1,56 +1,54 @@
 # Copertura documenti di gara (aggiornata da sola ogni mattina)
 
-Ultimo aggiornamento: 01/01/2027 06:00 · 31 giorni · 1116 gare di lavori (bandi e indagini).
+Ultimo aggiornamento: 02/01/2027 03:58 · 31 giorni · 1083 gare di lavori (bandi e indagini).
 
-- **Lette con i documenti: 774 su 1116 (69%)**
-- Sulle gare con documenti pubblici (escluse 66 a inviti): **74%**
+- **Lette con i documenti: 758 su 1083 (70%)**
+- Sulle gare con documenti pubblici (escluse 60 a inviti): **74%**
 
 ## Esiti
 
 | Esito | Gare |
 |---|---|
-| ok | 774 |
-| nessun file trovato | 138 |
-| bloccata | 80 |
-| documenti riservati agli invitati | 66 |
-| sito non raggiungibile ora | 45 |
+| ok | 758 |
+| nessun file trovato | 131 |
+| bloccata | 79 |
+| documenti riservati agli invitati | 60 |
+| sito non raggiungibile ora | 43 |
 | troppo lenta | 6 |
 | link senza file | 4 |
 | progetto su cloud da scaricare dall'Italia | 2 |
-| sito con certificato non valido | 1 |
 
 ## Perché mancano
 
 | Motivo | Gare |
 |---|---|
-| da sistemare (lettore o sito) | 114 |
-| gara a inviti (documenti solo agli invitati) | 66 |
-| l'ente ha dato un link generico (home o sezione), non la gara | 65 |
-| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 46 |
-| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 38 |
+| da sistemare (lettore o sito) | 112 |
+| l'ente ha dato un link generico (home o sezione), non la gara | 60 |
+| gara a inviti (documenti solo agli invitati) | 60 |
+| sito dell'ente momentaneamente giù o con certificato scaduto (riprovato) | 43 |
+| piattaforma che blocca i programmi (Traspare, MEPA, JAGGAER) | 37 |
 | gara già chiusa: l'ente ha tolto i documenti | 13 |
 
 ## Piattaforme con più gare perse
 
 | Piattaforma | Lette | Perse | Motivi |
 |---|---|---|---|
-| Traspare | 54 | 65 | sito non raggiungibile ora 22, nessun file trovato 19, bloccata 17, documenti riservati agli invitati 7 |
+| Traspare | 52 | 60 | sito non raggiungibile ora 21, nessun file trovato 17, bloccata 17, documenti riservati agli invitati 5 |
 | www.acquistinretepa.it | 14 | 32 | documenti riservati agli invitati 20, nessun file trovato 8, troppo lenta 4 |
-| Maggioli PortaleAppalti | 171 | 26 | sito non raggiungibile ora 15, nessun file trovato 8, progetto su cloud da scaricare dall'Italia 2, sito con certificato non valido 1 |
-| TuttoGare | 59 | 21 | documenti riservati agli invitati 21 |
-| piattaforma.asmecomm.it | 52 | 12 | documenti riservati agli invitati 12 |
+| Maggioli PortaleAppalti | 168 | 24 | sito non raggiungibile ora 14, nessun file trovato 8, progetto su cloud da scaricare dall'Italia 2 |
+| TuttoGare | 57 | 18 | documenti riservati agli invitati 18 |
+| piattaforma.asmecomm.it | 51 | 12 | documenti riservati agli invitati 12 |
 | app.albofornitori.it | 12 | 11 | nessun file trovato 11 |
-| start.toscana.it | 29 | 8 | bloccata 8 |
+| start.toscana.it | 28 | 8 | bloccata 8 |
 | eprocurement.gruppofs.it | 16 | 8 | bloccata 8 |
-| intercenter.regione.emilia-romagna.it | 50 | 7 | nessun file trovato 6, troppo lenta 1 |
-| appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 6 | documenti riservati agli invitati 6 |
+| intercenter.regione.emilia-romagna.it | 49 | 7 | nessun file trovato 6, troppo lenta 1 |
 | provincia-enna.acquistitelematici.it | 1 | 6 | nessun file trovato 3, bloccata 3 |
 | plures.acquistitelematici.it | 0 | 6 | nessun file trovato 6 |
-| www.sintel.regione.lombardia.it | 24 | 5 | nessun file trovato 5 |
+| appalti.regionesiciliana.lavoripubblici.sicilia.it | 3 | 5 | documenti riservati agli invitati 5 |
 | www.cittametropolitana.torino.it | 5 | 5 | bloccata 5 |
-| sardegnacat.regione.sardegna.it | 22 | 3 | nessun file trovato 3 |
-| acquisti.stradeanas.it | 54 | 3 | nessun file trovato 3 |
+| www.sintel.regione.lombardia.it | 24 | 4 | nessun file trovato 4 |
 | servizi.comune.seregno.mb.it | 0 | 3 | bloccata 3 |
+| sardegnacat.regione.sardegna.it | 19 | 3 | nessun file trovato 3 |
 | sua-mbcmm.acquistitelematici.it | 1 | 3 | bloccata 2, nessun file trovato 1 |
 | provincia-va.acquistitelematici.it | 0 | 3 | nessun file trovato 3 |
 | cloudanac.cittametropolitana.na.it:9191 | 16 | 3 | sito non raggiungibile ora 3 |
@@ -60,10 +58,11 @@ Ultimo aggiornamento: 01/01/2027 06:00 · 31 giorni · 1116 gare di lavori (band
 | www.goriacqua.com | 0 | 3 | nessun file trovato 3 |
 | dati.anticorruzione.it | 0 | 3 | bloccata 3 |
 | siispa.acquistitelematici.it | 0 | 3 | bloccata 3 |
-| www.comune.monte-marenzo.lc.it | 0 | 2 | nessun file trovato 2 |
 | provincia-campobasso.acquistitelematici.it | 1 | 2 | nessun file trovato 1, bloccata 1 |
 | procurement-gruppoacea.app.jaggaer.com | 8 | 2 | nessun file trovato 1, bloccata 1 |
+| acquisti.stradeanas.it | 54 | 2 | nessun file trovato 2 |
 | www.ariaspa.it | 39 | 2 | nessun file trovato 2 |
+| autobrennero.acquistitelematici.it | 0 | 2 | nessun file trovato 2 |
 
 ## Ultime gare perse (più recenti prima)
 
@@ -72,7 +71,6 @@ Ultimo aggiornamento: 01/01/2027 06:00 · 31 giorni · 1116 gare di lavori (band
 | 2026/12/31 | BE8DA5B727 | www.urp.cnr.it | nessun file trovato | https://www.urp.cnr.it/566903-2026 |
 | 2026/12/31 | BE8D7E70EB | cuccasteldisangro.acquistitelematici.it | nessun file trovato | https://cuccasteldisangro.acquistitelematici.it/tender-esiti/dettaglio/496 |
 | 2026/12/31 | BE8D6BFCA3 | www.acquistinretepa.it | documenti riservati agli invitati | https://www.acquistinretepa.it/bandi/negoziata/adi/7bd942ab089c042a |
-| 2026/12/31 | BE8D08E0AB | Maggioli PortaleAppalti | sito con certificato non valido | https://www.cucrivieradiulisse.it/PortaleAppalti/it/procedure/codice/G02966 |
 | 2026/12/31 | BE8CDB67E5 | start.toscana.it | bloccata (START non raggiungibile: URLError) | https://start.toscana.it/tendering/tenders/056891-2026/view/detail/1 |
 | 2026/12/31 | BE8CC316E2 | lamaddalena.acquistitelematici.it | nessun file trovato | https://lamaddalena.acquistitelematici.it/tender-esiti/dettaglio/500 |
 | 2026/12/31 | BE8CC2D396 | Maggioli PortaleAppalti | sito non raggiungibile ora (riprovo) | https://comunetorrecuso-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00780 |
@@ -149,3 +147,4 @@ Ultimo aggiornamento: 01/01/2027 06:00 · 31 giorni · 1116 gare di lavori (band
 | 2026/12/28 | BE73709E6C | eprocurement.gruppofs.it | bloccata (HTTP 401) | https://eprocurement.gruppofs.it/esop/ect/filesharing/flist/1441607/0/foldersFilesList.si? |
 | 2026/12/28 | BE37BE1625 | comune.rho.mi.it | link senza file | https://comune.rho.mi.it/it-it/amministrazione/bandi-di-gara  |
 | 2026/12/28 | BD4B91270A | Traspare | sito non raggiungibile ora (riprovo) | https://retesa.regione.fvg.it/it/amministrazione-trasparente-54874/bandi-di-gara-e-contrat |
+| 2026/12/24 | BE7B35839B | comune.locatevaresino.co.it | nessun file trovato | https://comune.locatevaresino.co.it |
