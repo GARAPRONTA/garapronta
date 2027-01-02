@@ -1,0 +1,35 @@
+FONTE interno_prog_2026: file 1 · codici opera nel documento 7877 · presi 367 · prima posizione I44D26000030001, quarta E78H25001420001
+FONTE interno_139_2026: file 1 · codici opera nel documento 1475 · presi 1475 · prima posizione H98H25000690002, quarta H88H25000850001
+FONTE interno_139_istanze: file 1 · codici opera nel documento 8870 · presi 8870 · prima posizione F34D25001980001, quarta I88H25000530001
+FONTE interno_rigenerazione: file 1 · codici opera nel documento 1005 · presi 1005 · prima posizione B31B20003840001, quarta C17H21002630001
+FONTE abruzzo_piano_2026: file 1 · codici opera nel documento 9 · presi 9 · prima posizione J31B25000800001, quarta C95H20000410001
+FONTE abruzzo_fsc_riqualificazione: file 1 · codici opera nel documento 56 · presi 56 · prima posizione I27H23001550002, quarta G65I25000050006
+FONTE abruzzo_fsc_accordo: file 1 · codici opera nel documento 0 · presi 0
+FONTE lazio_infrastrutture_2026: file 1 · codici opera nel documento 11 · presi 11 · prima posizione D17B26000060006, quarta D22H25000280002
+FONTE lazio_dgr_1191: file 1 · codici opera nel documento 0 · presi 0
+FONTE sisma2016_abruzzo_piano: file 1 · codici opera nel documento 175 · presi 175 · prima posizione I73G17000250002, quarta E72F21000070001
+FONTE sisma2016_ord_291: file 1 · codici opera nel documento 7 · presi 7 · prima posizione B22C21001130001, quarta J85F21001900001
+FONTE sisma2016_ord_281: file 1 · codici opera nel documento 12 · presi 12 · prima posizione I47H21003850002, quarta I47H21003800002
+FONTE mit_piccoli_comuni_2026: file 1 · codici opera nel documento 292 · presi 292 · prima posizione H15F25000590001, quarta G77H24000250001
+opere dagli elenchi dei contributi (tutta Italia): 10797
+OpenCUP colonne ['cup', 'costo', 'regione', 'prov', 'tipo_ente', 'gen', 'cf', 'tip', 'sett', 'sotto', 'cop', 'fin', 'descr', 'chiusa']
+OpenCUP: opere di Abruzzo e Lazio (lavori, codice dal 2022) + quelle degli elenchi: 60214 · ultimo codice 2026-12-14
+ANAC storico: opere con almeno un incarico tecnico collegato 90353 · ultimo 2025-12-31
+opere con una gara di lavori già fatta 179518
+ANAC giornaliero 2026: incarichi tecnici con codice opera 16239 · enti con nome 16124
+BDAP abruzzo link ai dati: []
+BDAP lazio link ai dati: []
+albi: segnali Abruzzo 0 Lazio 0
+richieste tecniche aperte ora: Abruzzo 0 Lazio 3
+ERRORE
+Traceback (most recent call last):
+  File "/home/runner/work/garapronta/garapronta/tools/prima_build.py", line 348, in <module>
+    principale()
+  File "/home/runner/work/garapronta/garapronta/tools/prima_build.py", line 264, in principale
+    S1 = [scheda(c) for c in OPERE if regione_di(c) == k]
+          ^^^^^^^^^
+  File "/home/runner/work/garapronta/garapronta/tools/prima_build.py", line 251, in scheda
+    inc = sorted({(x[0], x[3] or x[2][:40]): x for x in TEC.get(c, [])}.values())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'NoneType' and 'float'
+
