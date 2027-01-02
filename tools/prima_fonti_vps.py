@@ -22,4 +22,11 @@ for f in json.load(open("/opt/garapronta/prima_fonti.json")):
         except Exception as ex:
             log.write(f"{f['id']} rifiutato o errore: {repr(ex)[:160]}\n")
         time.sleep(3)
+try:
+    import re
+    with urllib.request.urlopen(urllib.request.Request("https://www.halleyweb.com/c066065/mc/mc_p_ricerca.php", headers=UA), timeout=40) as r:
+        t = r.read().decode("utf-8", "replace")
+    log.write("HALLEY campione " + str(len(t)) + "\n" + t[t.find("<table"):][:6000] + "\n")
+except Exception as ex:
+    log.write("HALLEY " + repr(ex)[:200] + "\n")
 log.close(); print(open(f"{D}/esito.txt").read())

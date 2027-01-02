@@ -1,7 +1,7 @@
 name: Prima dell'incarico (Abruzzo e Lazio)
 on:
   push:
-    paths: ['tools/prima_build.py', 'tools/prima_fonti.json', 'tools/prima_fonti_vps.py', '.github/workflows/prima.yml']
+    paths: ['tools/prima_build.py', 'tools/prima_fonti.json', 'tools/prima_fonti_vps.py', 'tools/prima_albo.py', '.github/workflows/prima.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,8 +32,21 @@ jobs:
         if: always()
         run: |
           git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
-          mkdir -p /tmp/s/d /tmp/s/i /tmp/s/g; cp docs/diag/prima_build.txt docs/diag/prima_fonti_vps.txt /tmp/s/d/ 2>/dev/null; cp /tmp/log.txt /tmp/s/d/prima_build_log.txt; cp indici/prima/* /tmp/s/i/ 2>/dev/null; cp g/prima/* /tmp/s/g/ 2>/dev/null; true
+          mkdir -p /tmp/s/d /tmp/s/i /tmp/s/g; cp docs/diag/prima_build.txt docs/diag/prima_fonti_vps.txt /tmp/s/d/ || true; cp /tmp/log.txt /tmp/s/d/prima_build_log.txt || true; cp indici/prima/* /tmp/s/i/ || true; cp g/prima/* /tmp/s/g/ || true
           for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag indici/prima g/prima
-            cp /tmp/s/d/* docs/diag/; cp /tmp/s/i/* indici/prima/ 2>/dev/null; cp /tmp/s/g/* g/prima/ 2>/dev/null
-            git add docs/diag indici/prima g/prima; git diff --cached --quiet && exit 0
+            cp /tmp/s/d/* docs/diag/ || true; cp /tmp/s/i/* indici/prima/ || true; cp /tmp/s/g/* g/prima/ || true
+            git add -A docs/diag indici/prima g/prima || true; git diff --cached --quiet && exit 0
+            git commit -q -m "Prima dell'incarico: Abruzzo e Lazio [skip ci]" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
+      - name: Albi pretori
+        run: python -u tools/prima_albo.py 2>&1 | tail -40
+      - name: Unione con gli albi
+        run: python -u tools/prima_build.py 2>&1 | tail -300 > /tmp/log.txt; tail -40 /tmp/log.txt
+      - name: Salva di nuovo
+        if: always()
+        run: |
+          git config user.name "GaraPronta bot"; git config user.email "garapronta@users.noreply.github.com"
+          mkdir -p /tmp/s/d /tmp/s/i /tmp/s/g; cp docs/diag/prima_build.txt docs/diag/prima_fonti_vps.txt /tmp/s/d/ || true; cp /tmp/log.txt /tmp/s/d/prima_build_log.txt || true; cp indici/prima/* /tmp/s/i/ || true; cp g/prima/* /tmp/s/g/ || true
+          for i in 1 2 3 4 5; do git fetch -q origin main && git reset -q --hard origin/main && mkdir -p docs/diag indici/prima g/prima
+            cp /tmp/s/d/* docs/diag/ || true; cp /tmp/s/i/* indici/prima/ || true; cp /tmp/s/g/* g/prima/ || true
+            git add -A docs/diag indici/prima g/prima || true; git diff --cached --quiet && exit 0
             git commit -q -m "Prima dell'incarico: Abruzzo e Lazio [skip ci]" && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1

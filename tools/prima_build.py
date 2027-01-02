@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, "pipeline"); sys.path.insert(0, "tools")
-import duckdb
+import duckdb, traceback
 import inviti_live as IL
 import settori as S
 
@@ -147,13 +147,6 @@ for f in sorted(glob.glob("data/*/*/*.json.gz")):
         if a.get("cf_ente"):
             NOMI[a["cf_ente"]] = a.get("ente") or ""
         for it in a.get("items") or []:
-            try:
-                rr = S.regioni_di(a, it) or []
-            except Exception:
-                rr = []
-            for k, v in REG.items():
-                if v in rr and a.get("cf_ente"):
-                    ENTI[k][a["cf_ente"]] = a.get("ente") or ""
             cc = it.get("cup") or []
             cc = [cc] if isinstance(cc, str) else cc
             ds = it.get("descr") or a.get("titolo") or ""
@@ -172,7 +165,7 @@ for f in sorted(glob.glob("data/*/*/*.json.gz")):
                     ng += 1
                 elif lavori and (it.get("valore") or 0) >= 40000 and re.search(r"lavori", ds, re.I):
                     LAV.setdefault(c, g)
-log("ANAC giornaliero 2026: incarichi tecnici con codice opera", ng, "· enti Abruzzo", len(ENTI["abruzzo"]), "Lazio", len(ENTI["lazio"]))
+log("ANAC giornaliero 2026: incarichi tecnici con codice opera", ng, "· enti con nome", len(NOMI))
 # piattaforme: affidamenti tecnici con CUP (anche aggiudicati da poco, spesso prima di ANAC)
 LIVE = json.load(gzip.open("indici/tecnici_live.json.gz", "rt"))["righe"] if os.path.exists("indici/tecnici_live.json.gz") else []
 for x in LIVE:
@@ -207,41 +200,12 @@ for k, cod in (("abruzzo", "13"), ("lazio", "12")):
     except Exception as ex:
         log("BDAP", k, "non letto:", repr(ex)[:140])
 
-# ------------------------------------------------------------------ 4) ALBI PRETORI (tinnvision): segnali degli ultimi 60 giorni
-SEG = re.compile(r"(?:atto|linee|indirizz\w+) (?:di indirizzo )?.{0,60}(?:incaric|affidament|redazione|progett)|documento di indirizzo alla progett|\bD\.I\.P\.|\(DIP\)|nomina.{0,25}(?:R\.?U\.?P\.?\b|responsabile unic)|(?:determina\w*|decisione) (?:a|di) contrarre|richiesta (?:di )?preventiv|indagine di mercato|manifestazion\w+ di interesse|avviso (?:pubblico )?esplorativ|presa d.atto.{0,40}finanziament|concessione.{0,30}contribut|assegnazione.{0,30}contribut|accertamento.{0,20}entrata|approvazione.{0,30}(?:pfte|progetto di fattibilit|quadro economico)|variazione.{0,40}programma triennale", re.I)
-OPERA = re.compile(r"progett|lavori|messa in sicurezza|riqualificaz|manutenzione straordinaria|adeguament|dissesto|sismic|ristrutturaz|realizzazione|costruzione|piano urbanistic|\bpuc\b|\bptu\b|efficientamento|strad|scuol|edifici|impiant\w+ sportiv|cimiter|ingegneria|architettura|geolog|collaud|direzione lavori|tecnic", re.I)
-VIA = re.compile(r"liquidaz|pagament|saldo|\bSAL\b|stato final|acconto|rimbors|graduatoria|elettoral|assunzion|concorso|personale|dipendent|mensa|trasporto scolastico|sgombero neve|pulizia|assicurativ|legale|avvocat|software|buoni pasto|carburant|cancelleria|eventi|manifestazioni natalizie|contributo (?:economico|a favore)|associazion|concessione (?:loculo|suolo|in uso)", re.I)
-FATTO = re.compile(r"affidamento (?:diretto )?(?:all[ao’']|alla ditta|allo studio|al dott|all.ing|all.arch|al geom)|aggiudicazione|affidat[oa] a\b|impegno di spesa in favore", re.I)
+# ------------------------------------------------------------------ 4) ALBI PRETORI: letti da tools/prima_albo.py
 ALBO = defaultdict(list)
-noti = set()
-if os.path.exists("indici/albo_prova.json.gz"):
-    noti = set(json.load(gzip.open("indici/albo_prova.json.gz", "rt")).get("atti", {}))
-DA = (OGGI - timedelta(days=60)).isoformat()
-
-
-def ddmm(s):
-    m = re.match(r"(\d\d)/(\d\d)/(\d{4})", s or ""); return f"{m[3]}-{m[2]}-{m[1]}" if m else ""
-
-
-prova = [(k, cf) for k in ENTI for cf in ENTI[k] if k == "lazio" or cf in noti or not noti]
-log("albi: enti da interrogare", len(prova))
-na = 0
-for i, (k, cf) in enumerate(prova):
-    if time.time() - T0 > 3000:
-        log("albi: tempo finito a", i); break
-    try:
-        _, b = scarica(f"https://albo.tinnvision.cloud/export/csv?wich=all&da={DA}&a={OGGI}&ente={cf}", 40)
-    except Exception:
-        time.sleep(.5); continue
-    t = b.decode("utf-8", "replace")
-    if len(t) > 200 and not t.lstrip().startswith("<"):
-        na += 1
-        for r in list(csv.reader(io.StringIO(t), delimiter=";"))[1:]:
-            if len(r) >= 9 and SEG.search(r[8]) and OPERA.search(r[8]) and not VIA.search(r[8]):
-                ALBO[k].append({"cf": cf, "ente": ENTI[k][cf], "pub": ddmm(r[3]), "tipo": r[2].strip().title()[:40], "ogg": re.sub(r"\s+", " ", r[8]).replace("\ufffd", "'")[:420], "cup": CUP.findall(r[8].upper()),
-                                "fatto": bool(FATTO.search(r[8])), "link": f"https://albo.tinnvision.cloud/archivio?ente={cf}"})
-    time.sleep(.5)
-log("albi con dati", na, "· segnali Abruzzo", len(ALBO["abruzzo"]), "Lazio", len(ALBO["lazio"]))
+if os.path.exists("indici/prima/albo.json.gz"):
+    for k, v in json.load(gzip.open("indici/prima/albo.json.gz", "rt")).get("segnali", {}).items():
+        ALBO[k] = v
+log("albi: segnali Abruzzo", len(ALBO["abruzzo"]), "Lazio", len(ALBO["lazio"]))
 
 # ------------------------------------------------------------------ 5) APERTE ORA sulle piattaforme
 HREG = {}
@@ -293,86 +257,94 @@ def scheda(c):
             "albo": []}
 
 
-OUT = {}
-for k in REG:
-    S1 = [scheda(c) for c in OPERE if regione_di(c) == k]
-    # opere con codice recente, senza alcun incarico tecnico e senza gara di lavori, non già negli elenchi
-    S2 = []
-    for c, d in OC.items():
-        if c in OPERE or (d.get("regione") or "").strip().lower() != k:
-            continue
-        if str(d.get("gen") or "") < (OGGI - timedelta(days=540)).isoformat() or (d.get("costo") or 0) < 100000 or (d.get("costo") or 0) > 20000000:
-            continue
-        if TEC.get(c) or LAV.get(c) or d.get("chiusa") or (d.get("tip") or "") == "MANUTENZIONE ORDINARIA":
-            continue
-        S2.append(scheda(c))
-    per = defaultdict(list)
-    for a in ALBO[k]:
-        for c in a["cup"]:
-            per[c].append(a)
-    for s in S1 + S2:
-        s["albo"] = per.get(s["cup"], [])
-    OUT[k] = {"aggiornato": datetime.now().isoformat(timespec="minutes"), "contributi": S1, "codice": sorted(S2, key=lambda s: s["codice_dal"], reverse=True),
-              "albo": sorted(ALBO[k], key=lambda a: a["pub"], reverse=True), "aperte": sorted(APERTE[k], key=lambda x: datetime.strptime(x["scad"][:16], "%d/%m/%Y %H:%M"))}
-    json.dump(OUT[k], gzip.open(f"indici/prima/{k}.json.gz", "wt"), ensure_ascii=False, default=str)
-    senza = [s for s in S1 if not s["incarichi"]]
-    sprog = [s for s in S1 if "progettazione" not in s["gia"]]
-    log(f"\n=== {REG[k].upper()} · opere negli elenchi dei contributi {len(S1)} · senza alcun incarico tecnico visto {len(senza)} · senza progettazione vista {len(sprog)} · con gara lavori già fatta {sum(bool(s['lavori']) for s in S1)}")
-    for fid, n in Counter(x for s in S1 for x in s["fonti"]).most_common():
-        ss = [s for s in S1 if fid in s["fonti"]]
-        log(f"   {fid}: {n} opere · senza incarico tecnico {sum(not s['incarichi'] for s in ss)} · senza progettazione {sum('progettazione' not in s['gia'] for s in ss)} · senza nome ente {sum(not s['ente'] for s in ss)}")
-    log(f"   opere con codice recente senza incarico né gara (non negli elenchi): {len(S2)} · segnali albo {len(ALBO[k])} (di cui non ancora affidati {sum(not a['fatto'] for a in ALBO[k])}) · aperte ora {len(APERTE[k])}")
-    for s in senza[:12]:
-        log("     ·", s["cup"], s["ente"][:30], "|", s["titolo"][:80], "|", euro(s["costo"]), "|", s["fonti"])
+def principale():
+    global OUT
+    OUT = {}
+    for k in REG:
+        S1 = [scheda(c) for c in OPERE if regione_di(c) == k]
+        # opere con codice recente, senza alcun incarico tecnico e senza gara di lavori, non già negli elenchi
+        S2 = []
+        for c, d in OC.items():
+            if c in OPERE or (d.get("regione") or "").strip().lower() != k:
+                continue
+            if str(d.get("gen") or "") < (OGGI - timedelta(days=540)).isoformat() or (d.get("costo") or 0) < 100000 or (d.get("costo") or 0) > 20000000:
+                continue
+            if TEC.get(c) or LAV.get(c) or d.get("chiusa") or (d.get("tip") or "") == "MANUTENZIONE ORDINARIA":
+                continue
+            S2.append(scheda(c))
+        per = defaultdict(list)
+        for a in ALBO[k]:
+            for c in a["cup"]:
+                per[c].append(a)
+        for s in S1 + S2:
+            s["albo"] = per.get(s["cup"], [])
+        OUT[k] = {"aggiornato": datetime.now().isoformat(timespec="minutes"), "contributi": S1, "codice": sorted(S2, key=lambda s: s["codice_dal"], reverse=True),
+                  "albo": sorted(ALBO[k], key=lambda a: a["pub"], reverse=True), "aperte": sorted(APERTE[k], key=lambda x: datetime.strptime(x["scad"][:16], "%d/%m/%Y %H:%M"))}
+        json.dump(OUT[k], gzip.open(f"indici/prima/{k}.json.gz", "wt"), ensure_ascii=False, default=str)
+        senza = [s for s in S1 if not s["incarichi"]]
+        sprog = [s for s in S1 if "progettazione" not in s["gia"]]
+        log(f"\n=== {REG[k].upper()} · opere negli elenchi dei contributi {len(S1)} · senza alcun incarico tecnico visto {len(senza)} · senza progettazione vista {len(sprog)} · con gara lavori già fatta {sum(bool(s['lavori']) for s in S1)}")
+        for fid, n in Counter(x for s in S1 for x in s["fonti"]).most_common():
+            ss = [s for s in S1 if fid in s["fonti"]]
+            log(f"   {fid}: {n} opere · senza incarico tecnico {sum(not s['incarichi'] for s in ss)} · senza progettazione {sum('progettazione' not in s['gia'] for s in ss)} · senza nome ente {sum(not s['ente'] for s in ss)}")
+        log(f"   opere con codice recente senza incarico né gara (non negli elenchi): {len(S2)} · segnali albo {len(ALBO[k])} (di cui non ancora affidati {sum(not a['fatto'] for a in ALBO[k])}) · aperte ora {len(APERTE[k])}")
+        for s in senza[:12]:
+            log("     ·", s["cup"], s["ente"][:30], "|", s["titolo"][:80], "|", euro(s["costo"]), "|", s["fonti"])
 
-# ------------------------------------------------------------------ PAGINE
-CSS = """body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f5f5f7;color:#1d1d1f;line-height:1.45}main{max-width:760px;margin:0 auto;padding:16px}
-h1{font-size:24px;margin:8px 0}h2{font-size:18px;margin:26px 0 6px}p.s{color:#6e6e73;font-size:14px;margin:4px 0 12px}.c{background:#fff;border-radius:14px;padding:14px 16px;margin:10px 0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
-.e{font-size:12px;color:#6e6e73;text-transform:uppercase;letter-spacing:.04em}.t{font-weight:600;margin:3px 0 6px}.r{font-size:14px;color:#3a3a3c;margin:3px 0}.b{display:inline-block;font-size:12px;border-radius:20px;padding:2px 9px;margin:2px 4px 2px 0}
-.ro{background:#ffe5e3;color:#b3261e}.gi{background:#fff4d6;color:#8a5a00}.ve{background:#e3f6e8;color:#1b6e34}.gr{background:#eeeef0;color:#48484a}a{color:#007aff;text-decoration:none}
-details{background:#fff;border-radius:14px;margin:10px 0;padding:4px 16px}summary{padding:10px 0;font-weight:600;cursor:pointer}.k{display:flex;gap:8px;flex-wrap:wrap}.k div{background:#fff;border-radius:12px;padding:10px 14px;flex:1;min-width:120px}.k b{font-size:22px;display:block}"""
-
-
-def carta(s, fonte=True):
-    mancano = [t for t in ("progettazione", "direzione lavori", "collaudo") if t not in s["gia"]]
-    h = f'<div class="c"><div class="e">{e(s["ente"] or "ente da verificare")}{" · " + e(", ".join(s["prov"])) if s["prov"] else ""}</div><div class="t">{e(s["titolo"] or s["cup"])}</div>'
-    if s["costo"]:
-        h += f'<div class="r">Costo dell\'opera: <b>{euro(s["costo"])}</b></div>'
-    if fonte:
-        for fid in s["fonti"]:
-            f = FN[fid]
-            h += f'<div class="r">Fonte: {e(f["nome"])}' + (f' — <b>{e(f["scadenza"])}</b>' if f.get("scadenza") else "") + "</div>"
-    if not s["incarichi"]:
-        h += '<span class="b ro">nessun incarico tecnico risulta ancora</span>'
-    else:
-        h += "".join(f'<span class="b ve">già dato: {e(t)}</span>' for t in s["gia"]) + "".join(f'<span class="b gi">non risulta: {e(t)}</span>' for t in mancano)
-        u = s["incarichi"][-1]
-        h += f'<div class="r">Ultimo incarico visto: {e(u["data"])}{" · " + euro(u["importo"]) if u["importo"] else ""} · {e(u["ogg"][:110])}</div>'
-    if s["lavori"]:
-        h += f'<span class="b gr">gara dei lavori già vista ({e(str(s["lavori"])[:10])})</span>'
-    for a in s["albo"][:2]:
-        h += f'<div class="r">Albo pretorio {e(a["pub"])}: {e(a["ogg"][:160])}</div>'
-    return h + f'<div class="r" style="color:#8e8e93;font-size:12px">Codice opera {s["cup"]}</div></div>'
+    # ------------------------------------------------------------------ PAGINE
+    CSS = """body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f5f5f7;color:#1d1d1f;line-height:1.45}main{max-width:760px;margin:0 auto;padding:16px}
+    h1{font-size:24px;margin:8px 0}h2{font-size:18px;margin:26px 0 6px}p.s{color:#6e6e73;font-size:14px;margin:4px 0 12px}.c{background:#fff;border-radius:14px;padding:14px 16px;margin:10px 0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+    .e{font-size:12px;color:#6e6e73;text-transform:uppercase;letter-spacing:.04em}.t{font-weight:600;margin:3px 0 6px}.r{font-size:14px;color:#3a3a3c;margin:3px 0}.b{display:inline-block;font-size:12px;border-radius:20px;padding:2px 9px;margin:2px 4px 2px 0}
+    .ro{background:#ffe5e3;color:#b3261e}.gi{background:#fff4d6;color:#8a5a00}.ve{background:#e3f6e8;color:#1b6e34}.gr{background:#eeeef0;color:#48484a}a{color:#007aff;text-decoration:none}
+    details{background:#fff;border-radius:14px;margin:10px 0;padding:4px 16px}summary{padding:10px 0;font-weight:600;cursor:pointer}.k{display:flex;gap:8px;flex-wrap:wrap}.k div{background:#fff;border-radius:12px;padding:10px 14px;flex:1;min-width:120px}.k b{font-size:22px;display:block}"""
 
 
-for k, o in OUT.items():
-    S1 = o["contributi"]
-    urg = [s for s in S1 if any(FN[f].get("scad_data") for f in s["fonti"]) and "progettazione" not in s["gia"]]
-    altri = [s for s in S1 if s not in urg and not s["incarichi"] and not s["lavori"]]
-    parz = [s for s in S1 if s not in urg and s["incarichi"] and not s["lavori"] and any(t not in s["gia"] for t in ("progettazione", "direzione lavori"))]
-    alb = [a for a in o["albo"] if not a["fatto"]]
-    H = f'<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Prima dell\'incarico · {REG[k]} · GaraPronta</title><style>{CSS}</style><main>'
-    H += f'<h1>Prima dell\'incarico · {REG[k]}</h1><p class="s">Opere per cui un incarico tecnico deve ancora essere dato. Aggiornato il {OGGI.strftime("%d/%m/%Y")}. È un elenco di segnali pubblici: l\'ente può anche progettare con i propri uffici.</p>'
-    H += f'<div class="k"><div><b>{len(urg)}</b>con scadenza, progettazione non ancora vista</div><div><b>{len(o["aperte"])}</b>richieste aperte adesso</div><div><b>{len(alb)}</b>atti degli albi pretori</div><div><b>{len(altri) + len(parz)}</b>opere finanziate senza incarico completo</div><div><b>{len(o["codice"])}</b>opere con codice nuovo</div></div>'
-    H += '<h2>1 · Con scadenza: progettazione da affidare</h2><p class="s">Il contributo si perde se il contratto non è firmato entro la data.</p>' + ("".join(carta(s) for s in sorted(urg, key=lambda s: (bool(s["incarichi"]), s["ente"]))) or '<p class="s">Nessuna.</p>')
-    H += '<h2>2 · Aperte adesso sulle piattaforme</h2><p class="s">Richieste di preventivo, indagini e gare di servizi tecnici con scadenza futura. In alcune può rispondere solo chi è invitato.</p>'
-    H += "".join(f'<div class="c"><div class="e">{e(x["ente"])}</div><div class="t"><a href="{e(x["u"])}">{e(x["t"][:220])}</a></div><div class="r">{e(x["proc"] or "")} · € {e(x["v"])} · scade il <b>{e(x["scad"])}</b></div></div>' for x in o["aperte"]) or '<p class="s">Nessuna in questo momento.</p>'
-    H += '<h2>3 · Atti degli albi pretori (ultimi 60 giorni)</h2><p class="s">Atti di indirizzo, documenti di indirizzo alla progettazione, nomine del responsabile, decisioni di contrarre, finanziamenti ottenuti. Sono letti gli enti che usano l\'albo Tinn.</p>'
-    H += "".join(f'<div class="c"><div class="e">{e(a["ente"])} · {e(a["pub"])} · {e(a["tipo"])}</div><div class="r">{e(a["ogg"])}</div><div class="r"><a href="{e(a["link"])}">Apri l\'albo dell\'ente</a></div></div>' for a in alb[:80]) or '<p class="s">Nessuno.</p>'
-    H += f'<h2>4 · Opere finanziate: incarichi ancora da dare</h2><details><summary>Senza nessun incarico tecnico ({len(altri)})</summary>' + "".join(carta(s) for s in sorted(altri, key=lambda s: s["ente"])[:300]) + "</details>"
-    H += f'<details><summary>Con incarichi solo in parte ({len(parz)})</summary>' + "".join(carta(s) for s in sorted(parz, key=lambda s: s["ente"])[:300]) + "</details>"
-    H += f'<h2>5 · Opere con codice nuovo</h2><p class="s">Opere registrate negli ultimi 18 mesi (da 100 mila euro in su) senza incarico tecnico né gara di lavori. Segnale più debole: in passato circa 1 su 6 è diventata incarico entro un anno.</p><details><summary>Elenco ({len(o["codice"])})</summary>' + "".join(carta(s, False) for s in o["codice"][:400]) + "</details>"
-    H += '<h2>Da dove vengono i dati</h2><div class="c">' + "".join(f'<div class="r">{"✓" if n else "✗"} {e(f["nome"])}: {n} opere lette in tutta Italia{"" if nf else " (documento non raggiunto)"}</div>' for f, nf, n, _ in STATO_FONTI) + '<div class="r">✓ OpenCUP (opere con codice), ANAC (incarichi già dati), albi pretori Tinn, piattaforme TuttoGare/ASMECOMM</div></div></main></html>'
-    open(f"g/prima/{k}.html", "w").write(H)
-    log(f"pagina {k}: con scadenza {len(urg)} · aperte {len(o['aperte'])} · albo {len(alb)} · senza incarico {len(altri)} · in parte {len(parz)} · codice nuovo {len(o['codice'])}")
-log("fine")
+    def carta(s, fonte=True):
+        mancano = [t for t in ("progettazione", "direzione lavori", "collaudo") if t not in s["gia"]]
+        h = f'<div class="c"><div class="e">{e(s["ente"] or "ente da verificare")}{" · " + e(", ".join(s["prov"])) if s["prov"] else ""}</div><div class="t">{e(s["titolo"] or s["cup"])}</div>'
+        if s["costo"]:
+            h += f'<div class="r">Costo dell\'opera: <b>{euro(s["costo"])}</b></div>'
+        if fonte:
+            for fid in s["fonti"]:
+                f = FN[fid]
+                h += f'<div class="r">Fonte: {e(f["nome"])}' + (f' — <b>{e(f["scadenza"])}</b>' if f.get("scadenza") else "") + "</div>"
+        if not s["incarichi"]:
+            h += '<span class="b ro">nessun incarico tecnico risulta ancora</span>'
+        else:
+            h += "".join(f'<span class="b ve">già dato: {e(t)}</span>' for t in s["gia"]) + "".join(f'<span class="b gi">non risulta: {e(t)}</span>' for t in mancano)
+            u = s["incarichi"][-1]
+            h += f'<div class="r">Ultimo incarico visto: {e(u["data"])}{" · " + euro(u["importo"]) if u["importo"] else ""} · {e(u["ogg"][:110])}</div>'
+        if s["lavori"]:
+            h += f'<span class="b gr">gara dei lavori già vista ({e(str(s["lavori"])[:10])})</span>'
+        for a in s["albo"][:2]:
+            h += f'<div class="r">Albo pretorio {e(a["pub"])}: {e(a["ogg"][:160])}</div>'
+        return h + f'<div class="r" style="color:#8e8e93;font-size:12px">Codice opera {s["cup"]}</div></div>'
+
+
+    for k, o in OUT.items():
+        S1 = o["contributi"]
+        urg = [s for s in S1 if any(FN[f].get("scad_data") for f in s["fonti"]) and "progettazione" not in s["gia"]]
+        altri = [s for s in S1 if s not in urg and not s["incarichi"] and not s["lavori"]]
+        parz = [s for s in S1 if s not in urg and s["incarichi"] and not s["lavori"] and any(t not in s["gia"] for t in ("progettazione", "direzione lavori"))]
+        alb = [a for a in o["albo"] if not a["fatto"]]
+        H = f'<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Prima dell\'incarico · {REG[k]} · GaraPronta</title><style>{CSS}</style><main>'
+        H += f'<h1>Prima dell\'incarico · {REG[k]}</h1><p class="s">Opere per cui un incarico tecnico deve ancora essere dato. Aggiornato il {OGGI.strftime("%d/%m/%Y")}. È un elenco di segnali pubblici: l\'ente può anche progettare con i propri uffici.</p>'
+        H += f'<div class="k"><div><b>{len(urg)}</b>con scadenza, progettazione non ancora vista</div><div><b>{len(o["aperte"])}</b>richieste aperte adesso</div><div><b>{len(alb)}</b>atti degli albi pretori</div><div><b>{len(altri) + len(parz)}</b>opere finanziate senza incarico completo</div><div><b>{len(o["codice"])}</b>opere con codice nuovo</div></div>'
+        H += '<h2>1 · Con scadenza: progettazione da affidare</h2><p class="s">Il contributo si perde se il contratto non è firmato entro la data.</p>' + ("".join(carta(s) for s in sorted(urg, key=lambda s: (bool(s["incarichi"]), s["ente"]))) or '<p class="s">Nessuna.</p>')
+        H += '<h2>2 · Aperte adesso sulle piattaforme</h2><p class="s">Richieste di preventivo, indagini e gare di servizi tecnici con scadenza futura. In alcune può rispondere solo chi è invitato.</p>'
+        H += "".join(f'<div class="c"><div class="e">{e(x["ente"])}</div><div class="t"><a href="{e(x["u"])}">{e(x["t"][:220])}</a></div><div class="r">{e(x["proc"] or "")} · € {e(x["v"])} · scade il <b>{e(x["scad"])}</b></div></div>' for x in o["aperte"]) or '<p class="s">Nessuna in questo momento.</p>'
+        H += '<h2>3 · Atti degli albi pretori (ultimi 60 giorni)</h2><p class="s">Atti di indirizzo, documenti di indirizzo alla progettazione, nomine del responsabile, decisioni di contrarre, finanziamenti ottenuti. Sono letti gli enti che usano l\'albo Tinn.</p>'
+        H += "".join(f'<div class="c"><div class="e">{e(a["ente"])} · {e(a["pub"])} · {e(a["tipo"])}</div><div class="r">{e(a["ogg"])}</div><div class="r"><a href="{e(a["link"])}">Apri l\'albo dell\'ente</a></div></div>' for a in alb[:80]) or '<p class="s">Nessuno.</p>'
+        H += f'<h2>4 · Opere finanziate: incarichi ancora da dare</h2><details><summary>Senza nessun incarico tecnico ({len(altri)})</summary>' + "".join(carta(s) for s in sorted(altri, key=lambda s: s["ente"])[:300]) + "</details>"
+        H += f'<details><summary>Con incarichi solo in parte ({len(parz)})</summary>' + "".join(carta(s) for s in sorted(parz, key=lambda s: s["ente"])[:300]) + "</details>"
+        H += f'<h2>5 · Opere con codice nuovo</h2><p class="s">Opere registrate negli ultimi 18 mesi (da 100 mila euro in su) senza incarico tecnico né gara di lavori. Segnale più debole: in passato circa 1 su 6 è diventata incarico entro un anno.</p><details><summary>Elenco ({len(o["codice"])})</summary>' + "".join(carta(s, False) for s in o["codice"][:400]) + "</details>"
+        H += '<h2>Da dove vengono i dati</h2><div class="c">' + "".join(f'<div class="r">{"✓" if n else "✗"} {e(f["nome"])}: {n} opere lette in tutta Italia{"" if nf else " (documento non raggiunto)"}</div>' for f, nf, n, _ in STATO_FONTI) + '<div class="r">✓ OpenCUP (opere con codice), ANAC (incarichi già dati), albi pretori Tinn, piattaforme TuttoGare/ASMECOMM</div></div></main></html>'
+        open(f"g/prima/{k}.html", "w").write(H)
+        log(f"pagina {k}: con scadenza {len(urg)} · aperte {len(o['aperte'])} · albo {len(alb)} · senza incarico {len(altri)} · in parte {len(parz)} · codice nuovo {len(o['codice'])}")
+    log("fine")
+
+
+try:
+    principale()
+except Exception:
+    log("ERRORE\n" + traceback.format_exc())
