@@ -17,60 +17,60 @@
 [  44s]    nature: [(('07', "CONCESSIONE DI INCENTIVI AD UNITA' PRODUTTIVE"), 367776), (('02', 'ACQUISTO O REALIZZAZIONE DI SERVIZI'), 125424), (('03', 'REALIZZAZIONE DI LAVORI PUBBLICI (OPERE ED IMPIANTISTICA)'), 110800), (('06', "CONCESSIONE DI CONTRIBUTI AD ALTRI SOGGETTI (DIVERSI DA UNITA' PRODUTTIVE)"), 75643), (('01', 'ACQUISTO DI BENI'), 27486), (('08', 'SOTTOSCRIZIONE INIZIALE O AUMENTO DI CAPITALE SOCIALE (COMPRESI SPIN OFF), FONDI DI RISCHIO O DI GAR'), 69)]
 [  44s]    stati: [('ATTIVO', 650350), ('CHIUSO', 55575), ("CHIUSO D'UFFICIO", 1273)]
 [  44s]    tipologie non lavori: [('ALTRO', 158988), ('ACQUISTO SERVIZI REALI (INCLUDE FORMAZIONE)', 80698), ('COMPENSAZIONI (AD ESEMPIO PER PERDITA DI REDDITO O MANCATO GUADAGNO)', 70072), ('AMMODERNAMENTO', 47916), ('CORSI DI FORMAZIONE', 25495), ('NUOVA REALIZZAZIONE', 24818), ('NUOVA FORNITURA', 24260), ('INCENTIVI AL LAVORO', 22135), ('PROGETTI DI RICERCA', 22068), ("CARENZA DI LIQUIDITA'", 17899), ('MANUTENZIONE STRAORDINARIA CON EFFIECIENTAMENTO ENERGETICO', 13689), ('MANUTENZIONE STRAORDINARIA', 13357), ('ASSISTENZA', 13266), ('APPLICATIVI E PIATTAFORME WEB', 11761)]
-[  44s] ANAC storico: opere con almeno un incarico tecnico collegato 90353 · ultimo 2025-12-31
+[  45s] ANAC storico: opere con almeno un incarico tecnico collegato 90353 · ultimo 2025-12-31
 [  45s] opere con una gara di lavori già fatta 179518
-[  67s] ANAC giornaliero 2026: incarichi tecnici con codice opera 16239 · enti con nome 16124
+[  68s] ANAC giornaliero 2026: incarichi tecnici con codice opera 16239 · enti con nome 16124
 [  71s] BDAP abruzzo link ai dati: []
-[  73s] BDAP lazio link ai dati: []
-[  73s] albi: segnali Abruzzo 0 Lazio 0
+[  74s] BDAP lazio link ai dati: []
+[  75s] albi: segnali Abruzzo 210 Lazio 76
 /home/runner/work/garapronta/garapronta/tools/prima_build.py:226: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   return datetime.strptime(s[:16], "%d/%m/%Y %H:%M") > datetime.utcnow() + timedelta(hours=1)
-[  77s] richieste tecniche aperte ora: Abruzzo 0 Lazio 3
-[  78s] 
+[  78s] richieste tecniche aperte ora: Abruzzo 0 Lazio 3
+[  79s] 
 === ABRUZZO · opere negli elenchi dei contributi 484 · senza alcun incarico tecnico visto 323 · senza progettazione vista 392 · con gara lavori già fatta 109
-[  78s]    sisma2016_abruzzo_piano: 175 opere · senza incarico tecnico 144 · senza progettazione 156 · senza nome ente 0
-[  78s]    interno_139_2026: 142 opere · senza incarico tecnico 100 · senza progettazione 113 · senza nome ente 0
-[  78s]    interno_139_istanze: 142 opere · senza incarico tecnico 100 · senza progettazione 113 · senza nome ente 0
-[  78s]    interno_prog_2026: 56 opere · senza incarico tecnico 34 · senza progettazione 36 · senza nome ente 0
-[  78s]    abruzzo_fsc_riqualificazione: 56 opere · senza incarico tecnico 19 · senza progettazione 47 · senza nome ente 1
-[  78s]    interno_rigenerazione: 32 opere · senza incarico tecnico 9 · senza progettazione 20 · senza nome ente 0
-[  78s]    mit_piccoli_comuni_2026: 14 opere · senza incarico tecnico 10 · senza progettazione 12 · senza nome ente 0
-[  78s]    abruzzo_piano_2026: 9 opere · senza incarico tecnico 7 · senza progettazione 8 · senza nome ente 0
-[  78s]    opere con codice recente senza incarico né gara (non negli elenchi): 3743 · segnali albo 0 (di cui non ancora affidati 0) · aperte ora 0
-[  78s]      · D84D26000150001 Comune Di Pennadomo - Chieti - | MESSA IN SICUREZZA VERSANTE VIA VIGNALI-QUERCE DEL MULINO A PERICOLOSITÀ MOLTO E | 500.000 € | ['interno_prog_2026']
-[  78s]      · D84D26000160001 Comune Di Pennadomo - Chieti - | MESSA IN SICUREZZA VERSANTE VIA DELLE STARELLE-CRETE ROSSE A PERICOLOSITÀ MOLTO  | 350.000 € | ['interno_prog_2026']
-[  78s]      · F34D26000090001 Comune Di Poggio Picenze - L'A | INTERVENTO DI MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL VERSANTE SETTENTRIONALE  | 262.313 € | ['interno_prog_2026']
-[  78s]      · F34D26000100001 Comune Di Poggio Picenze - L'A | INTERVENTO DI MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL CENTRO STORICO DI POGGIO | 262.313 € | ['interno_prog_2026']
-[  78s]      · H14D23002410001 Comune Di Salle - Pescara - | MESSA IN SICUREZZA TERRITORIO A RISCHIO IDROGEOLOGICO, CONSOLIDAMENTO E RIQUALIF | 145.000 € | ['interno_prog_2026']
-[  78s]      · H14D25002020001 Comune Di Salle - Pescara - | MESSA IN SICUREZZA DEL TERRITORIO A RISCHIO IDROGEOLOGICO E RIQUALIFICAZIONE DEL | 200.000 € | ['interno_prog_2026']
-[  78s]      · H14D25002030001 Comune Di Salle - Pescara - | MESSA IN SICUREZZA DEL TERRITORIO A RISCHIO IDROGEOLOGICO E RIQUALIFICAZIONE AMB | 185.000 € | ['interno_prog_2026']
-[  78s]      · G54D25010100001 Comune Di Bugnara - L'Aquila - | MITIGAZIONE DISSESTO IDROGEOLOGICO TERRITORIO COMUNALE LOCALITÀ VIA PESCARA*VIA  | 240.000 € | ['interno_prog_2026']
-[  78s]      · G54D25010110001 Comune Di Bugnara - L'Aquila - | MITIGAZIONE DISSESTO IDROGEOLOGICO TERRITORIO COMUNALE LOCALITÀ TORRE DEI NOLFI  | 240.000 € | ['interno_prog_2026']
-[  78s]      · G54D25010120001 Comune Di Bugnara - L'Aquila - | MITIGAZIONE DISSESTO IDROGEOLOGICO TERRITORIO COMUNALE INCROCIO LOCALITÀ CONTRAD | 240.000 € | ['interno_prog_2026']
-[  78s]      · G24D26000070001 Comune Di Montebello Di Berton | CAMPO MIRABELLO - RICCHITELLO*VIA CAMPO MIRABELLO*MITIGAZIONE DEL DISSESTO IDROG | 185.954 € | ['interno_prog_2026']
-[  78s]      · G24D26000080001 Comune Di Montebello Di Berton | CAMPO MIRABELLO - CASE PAVONE*VIA CAMPO MIRABELLO*MITIGAZIONE DEL RISCHIO IDROGE | 177.381 € | ['interno_prog_2026']
-[  80s] 
+[  79s]    sisma2016_abruzzo_piano: 175 opere · senza incarico tecnico 144 · senza progettazione 156 · senza nome ente 0
+[  79s]    interno_139_2026: 142 opere · senza incarico tecnico 100 · senza progettazione 113 · senza nome ente 0
+[  79s]    interno_139_istanze: 142 opere · senza incarico tecnico 100 · senza progettazione 113 · senza nome ente 0
+[  79s]    interno_prog_2026: 56 opere · senza incarico tecnico 34 · senza progettazione 36 · senza nome ente 0
+[  79s]    abruzzo_fsc_riqualificazione: 56 opere · senza incarico tecnico 19 · senza progettazione 47 · senza nome ente 1
+[  79s]    interno_rigenerazione: 32 opere · senza incarico tecnico 9 · senza progettazione 20 · senza nome ente 0
+[  79s]    mit_piccoli_comuni_2026: 14 opere · senza incarico tecnico 10 · senza progettazione 12 · senza nome ente 0
+[  79s]    abruzzo_piano_2026: 9 opere · senza incarico tecnico 7 · senza progettazione 8 · senza nome ente 0
+[  79s]    opere con codice recente senza incarico né gara (non negli elenchi): 3743 · segnali albo 210 (di cui non ancora affidati 202) · aperte ora 0
+[  79s]      · D84D26000150001 Comune Di Pennadomo - Chieti - | MESSA IN SICUREZZA VERSANTE VIA VIGNALI-QUERCE DEL MULINO A PERICOLOSITÀ MOLTO E | 500.000 € | ['interno_prog_2026']
+[  79s]      · D84D26000160001 Comune Di Pennadomo - Chieti - | MESSA IN SICUREZZA VERSANTE VIA DELLE STARELLE-CRETE ROSSE A PERICOLOSITÀ MOLTO  | 350.000 € | ['interno_prog_2026']
+[  79s]      · F34D26000090001 Comune Di Poggio Picenze - L'A | INTERVENTO DI MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL VERSANTE SETTENTRIONALE  | 262.313 € | ['interno_prog_2026']
+[  79s]      · F34D26000100001 Comune Di Poggio Picenze - L'A | INTERVENTO DI MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL CENTRO STORICO DI POGGIO | 262.313 € | ['interno_prog_2026']
+[  79s]      · H14D23002410001 Comune Di Salle - Pescara - | MESSA IN SICUREZZA TERRITORIO A RISCHIO IDROGEOLOGICO, CONSOLIDAMENTO E RIQUALIF | 145.000 € | ['interno_prog_2026']
+[  79s]      · H14D25002020001 Comune Di Salle - Pescara - | MESSA IN SICUREZZA DEL TERRITORIO A RISCHIO IDROGEOLOGICO E RIQUALIFICAZIONE DEL | 200.000 € | ['interno_prog_2026']
+[  79s]      · H14D25002030001 Comune Di Salle - Pescara - | MESSA IN SICUREZZA DEL TERRITORIO A RISCHIO IDROGEOLOGICO E RIQUALIFICAZIONE AMB | 185.000 € | ['interno_prog_2026']
+[  79s]      · G54D25010100001 Comune Di Bugnara - L'Aquila - | MITIGAZIONE DISSESTO IDROGEOLOGICO TERRITORIO COMUNALE LOCALITÀ VIA PESCARA*VIA  | 240.000 € | ['interno_prog_2026']
+[  79s]      · G54D25010110001 Comune Di Bugnara - L'Aquila - | MITIGAZIONE DISSESTO IDROGEOLOGICO TERRITORIO COMUNALE LOCALITÀ TORRE DEI NOLFI  | 240.000 € | ['interno_prog_2026']
+[  79s]      · G54D25010120001 Comune Di Bugnara - L'Aquila - | MITIGAZIONE DISSESTO IDROGEOLOGICO TERRITORIO COMUNALE INCROCIO LOCALITÀ CONTRAD | 240.000 € | ['interno_prog_2026']
+[  79s]      · G24D26000070001 Comune Di Montebello Di Berton | CAMPO MIRABELLO - RICCHITELLO*VIA CAMPO MIRABELLO*MITIGAZIONE DEL DISSESTO IDROG | 185.954 € | ['interno_prog_2026']
+[  79s]      · G24D26000080001 Comune Di Montebello Di Berton | CAMPO MIRABELLO - CASE PAVONE*VIA CAMPO MIRABELLO*MITIGAZIONE DEL RISCHIO IDROGE | 177.381 € | ['interno_prog_2026']
+[  81s] 
 === LAZIO · opere negli elenchi dei contributi 317 · senza alcun incarico tecnico visto 191 · senza progettazione vista 236 · con gara lavori già fatta 100
-[  80s]    interno_139_2026: 172 opere · senza incarico tecnico 136 · senza progettazione 148 · senza nome ente 0
-[  80s]    interno_139_istanze: 172 opere · senza incarico tecnico 136 · senza progettazione 148 · senza nome ente 0
-[  80s]    interno_rigenerazione: 106 opere · senza incarico tecnico 25 · senza progettazione 56 · senza nome ente 0
-[  80s]    mit_piccoli_comuni_2026: 12 opere · senza incarico tecnico 12 · senza progettazione 12 · senza nome ente 0
-[  80s]    lazio_infrastrutture_2026: 11 opere · senza incarico tecnico 11 · senza progettazione 11 · senza nome ente 0
-[  80s]    interno_prog_2026: 9 opere · senza incarico tecnico 7 · senza progettazione 7 · senza nome ente 0
-[  80s]    sisma2016_ord_281: 7 opere · senza incarico tecnico 0 · senza progettazione 2 · senza nome ente 0
-[  80s]    opere con codice recente senza incarico né gara (non negli elenchi): 10696 · segnali albo 0 (di cui non ancora affidati 0) · aperte ora 3
-[  80s]      · I98H26000040001 Comunita' Montana Valle Di Com | INTERVENTI DI MESSA IN SICUREZZA E PER L'AUMENTO DELLA RESILIENZA DEI TERRITORI  | 1.170.000 € | ['interno_prog_2026']
-[  80s]      · D48H26000030001 Comune Di Paganico - Rieti - | ATTENUAZIONE DEL DISSESTO IDROGEOLOGICO IN LOCALITA' POLLEDRONE - COMUNE DI PAGA | 1.255.000 € | ['interno_prog_2026']
-[  80s]      · D48H26000040001 Comune Di Paganico - Rieti - | ATTENUAZIONE DEL DISSESTO IDROGEOLOGICO NELL'AREA NORD- OVEST DEL CAPOLUOGO DEL  | 981.000 € | ['interno_prog_2026']
-[  80s]      · E54D26000260001 Comune Di Tessennano - Viterbo | INTERVENTO DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL QUA | 260.000 € | ['interno_prog_2026']
-[  80s]      · E94D26000020001 Comune Di Tessennano - Viterbo | INTERVENTO DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL QUA | 260.000 € | ['interno_prog_2026']
-[  80s]      · E94D26000030001 Comune Di Tessennano - Viterbo | INTERVENTO DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO CON REG | 260.000 € | ['interno_prog_2026']
-[  80s]      · C74D25002650001 Comune Di Trivigliano - Frosin | MESSA IN SICUREZZA DAL RISCHIO IDROGEOLOGICO DEL TERRITORIO COMUNALE NEL QUADRAN | 381.101 € | ['interno_prog_2026']
-[  80s]      · B18H25001260001 Comune Di Palombara Sabina - R | STRADA DEL PISCIARELLO E STRADA DI COLLE MASSIMIANO*PISCIARELLO*REGIMENTAZIONE I | 831.691 € | ['interno_139_2026', 'interno_139_istanze']
-[  80s]      · B18H25001270001 Comune Di Palombara Sabina - R | STRADA DI POZZO BADINO E STRADA DELLA FORNACE*BADINO*REGIMENTAZIONE IDRAULICA AC | 832.728 € | ['interno_139_2026', 'interno_139_istanze']
-[  80s]      · B18H25001280001 Comune Di Palombara Sabina - R | VIA DI VIGNA CIOLLO E STRADA DELL'ACQUA SULFUREA*VIA DI VIGNA CIOLLO*REGIMENTAZI | 829.889 € | ['interno_139_2026', 'interno_139_istanze']
-[  80s]      · E68H25000520001 Comune Di Pescosolido - Frosin | INTERVENTI DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO AREA CE | 995.000 € | ['interno_139_2026', 'interno_139_istanze']
-[  80s]      · C15E25000180001 Comune Di Fiuggi - Frosinone - | SCUOLA MEDIA NELL'AMBITO DELL'IC FIUGGI*VIALE DEGLI STUDI*MESSA IN SICUREZZA SCU | 2.500.000 € | ['interno_139_2026', 'interno_139_istanze']
-[  80s] pagina abruzzo: con scadenza 36 · aperte 0 · albo 0 · senza incarico 235 · in parte 72 · codici di progettazione 1144 · codice nuovo 2599 · richieste 210
-[  80s] pagina lazio: con scadenza 7 · aperte 3 · albo 0 · senza incarico 163 · in parte 34 · codici di progettazione 4522 · codice nuovo 6174 · richieste 329
-[  80s] fine
+[  81s]    interno_139_2026: 172 opere · senza incarico tecnico 136 · senza progettazione 148 · senza nome ente 0
+[  81s]    interno_139_istanze: 172 opere · senza incarico tecnico 136 · senza progettazione 148 · senza nome ente 0
+[  81s]    interno_rigenerazione: 106 opere · senza incarico tecnico 25 · senza progettazione 56 · senza nome ente 0
+[  81s]    mit_piccoli_comuni_2026: 12 opere · senza incarico tecnico 12 · senza progettazione 12 · senza nome ente 0
+[  81s]    lazio_infrastrutture_2026: 11 opere · senza incarico tecnico 11 · senza progettazione 11 · senza nome ente 0
+[  81s]    interno_prog_2026: 9 opere · senza incarico tecnico 7 · senza progettazione 7 · senza nome ente 0
+[  81s]    sisma2016_ord_281: 7 opere · senza incarico tecnico 0 · senza progettazione 2 · senza nome ente 0
+[  81s]    opere con codice recente senza incarico né gara (non negli elenchi): 10696 · segnali albo 76 (di cui non ancora affidati 73) · aperte ora 3
+[  81s]      · I98H26000040001 Comunita' Montana Valle Di Com | INTERVENTI DI MESSA IN SICUREZZA E PER L'AUMENTO DELLA RESILIENZA DEI TERRITORI  | 1.170.000 € | ['interno_prog_2026']
+[  81s]      · D48H26000030001 Comune Di Paganico - Rieti - | ATTENUAZIONE DEL DISSESTO IDROGEOLOGICO IN LOCALITA' POLLEDRONE - COMUNE DI PAGA | 1.255.000 € | ['interno_prog_2026']
+[  81s]      · D48H26000040001 Comune Di Paganico - Rieti - | ATTENUAZIONE DEL DISSESTO IDROGEOLOGICO NELL'AREA NORD- OVEST DEL CAPOLUOGO DEL  | 981.000 € | ['interno_prog_2026']
+[  81s]      · E54D26000260001 Comune Di Tessennano - Viterbo | INTERVENTO DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL QUA | 260.000 € | ['interno_prog_2026']
+[  81s]      · E94D26000020001 Comune Di Tessennano - Viterbo | INTERVENTO DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO NEL QUA | 260.000 € | ['interno_prog_2026']
+[  81s]      · E94D26000030001 Comune Di Tessennano - Viterbo | INTERVENTO DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO CON REG | 260.000 € | ['interno_prog_2026']
+[  81s]      · C74D25002650001 Comune Di Trivigliano - Frosin | MESSA IN SICUREZZA DAL RISCHIO IDROGEOLOGICO DEL TERRITORIO COMUNALE NEL QUADRAN | 381.101 € | ['interno_prog_2026']
+[  81s]      · B18H25001260001 Comune Di Palombara Sabina - R | STRADA DEL PISCIARELLO E STRADA DI COLLE MASSIMIANO*PISCIARELLO*REGIMENTAZIONE I | 831.691 € | ['interno_139_2026', 'interno_139_istanze']
+[  81s]      · B18H25001270001 Comune Di Palombara Sabina - R | STRADA DI POZZO BADINO E STRADA DELLA FORNACE*BADINO*REGIMENTAZIONE IDRAULICA AC | 832.728 € | ['interno_139_2026', 'interno_139_istanze']
+[  81s]      · B18H25001280001 Comune Di Palombara Sabina - R | VIA DI VIGNA CIOLLO E STRADA DELL'ACQUA SULFUREA*VIA DI VIGNA CIOLLO*REGIMENTAZI | 829.889 € | ['interno_139_2026', 'interno_139_istanze']
+[  81s]      · E68H25000520001 Comune Di Pescosolido - Frosin | INTERVENTI DI MESSA IN SICUREZZA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO AREA CE | 995.000 € | ['interno_139_2026', 'interno_139_istanze']
+[  81s]      · C15E25000180001 Comune Di Fiuggi - Frosinone - | SCUOLA MEDIA NELL'AMBITO DELL'IC FIUGGI*VIALE DEGLI STUDI*MESSA IN SICUREZZA SCU | 2.500.000 € | ['interno_139_2026', 'interno_139_istanze']
+[  81s] pagina abruzzo: con scadenza 36 · aperte 0 · albo 202 · senza incarico 235 · in parte 72 · codici di progettazione 1144 · codice nuovo 2599 · richieste 210
+[  81s] pagina lazio: con scadenza 7 · aperte 3 · albo 73 · senza incarico 163 · in parte 34 · codici di progettazione 4522 · codice nuovo 6174 · richieste 329
+[  81s] fine
