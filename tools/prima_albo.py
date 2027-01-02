@@ -76,4 +76,24 @@ for i, (k, cf) in enumerate(prova):
     time.sleep(.5)
 print("albi con dati", na, "· segnali Abruzzo", len(ALBO["abruzzo"]), "Lazio", len(ALBO["lazio"]))
 
-json.dump({"aggiornato": str(OGGI), "segnali": ALBO, "enti_con_albo": CON, "senza_albo_tinn": sorted(SENZA)}, gzip.open("indici/prima/albo.json.gz", "wt"), ensure_ascii=False)
+# ---- albi Halley letti dal server italiano
+HP = {"066": "abruzzo", "067": "abruzzo", "068": "abruzzo", "069": "abruzzo", "056": "lazio", "057": "lazio", "058": "lazio", "059": "lazio", "060": "lazio"}
+nh = 0
+if os.path.exists("/tmp/halley.json"):
+    hj = json.load(open("/tmp/halley.json")); visti = set()
+    for r in hj.get("righe", []):
+        cel = r["cel"]; ogg = max(cel, key=len); tutto = " ".join(cel)
+        dd = [ddmm(x) for x in re.findall(r"\d\d/\d\d/\d{4}", tutto)]
+        dd = [x for x in dd if x and x <= str(OGGI)]
+        pub = max(dd) if dd else ""
+        k = HP.get(r["c"][:3])
+        if not k or (r["c"], ogg) in visti or (pub and pub < DA):
+            continue
+        visti.add((r["c"], ogg))
+        if SEG.search(ogg) and OPERA.search(ogg) and not VIA.search(ogg):
+            nh += 1
+            tipo = next((x for x in cel if x != ogg and re.fullmatch(r"[A-ZÀ' .]{4,40}", x)), "")
+            ALBO[k].append({"cf": "halley:" + r["c"], "ente": re.sub(r"\s*[-|].*$", "", hj["enti"].get(r["c"], "")).strip() or r["c"], "pub": pub, "tipo": tipo.title(), "ogg": ogg[:420], "cup": CUP.findall(ogg.upper()),
+                            "fatto": bool(FATTO.search(ogg)), "link": f"https://www.halleyweb.com/c{r['c']}/mc/mc_p_ricerca.php"})
+    print("halley: enti", len(hj.get("enti", {})), "righe", len(hj.get("righe", [])), "segnali", nh)
+json.dump({"aggiornato": str(OGGI), "segnali": ALBO, "halley_enti": nh, "enti_con_albo": CON, "senza_albo_tinn": sorted(SENZA)}, gzip.open("indici/prima/albo.json.gz", "wt"), ensure_ascii=False)

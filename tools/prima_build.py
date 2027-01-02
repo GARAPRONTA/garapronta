@@ -112,14 +112,17 @@ log("opere dagli elenchi dei contributi (tutta Italia):", len(OPERE))
 
 # ------------------------------------------------------------------ dati dal server: OpenCUP, ANAC servizi tecnici, gare di lavori
 con = duckdb.connect()
-haoc = os.path.exists("/tmp/opencup_prima.parquet")
+OCP = "/tmp/opencup_al.parquet" if os.path.exists("/tmp/opencup_al.parquet") else "/tmp/opencup_prima.parquet"
 OC = {}
-if haoc:
-    cols = [d[0] for d in con.execute("SELECT * FROM '/tmp/opencup_prima.parquet' LIMIT 0").description]
-    log("OpenCUP colonne", cols)
-    for r in con.execute("SELECT * FROM '/tmp/opencup_prima.parquet' WHERE upper(regione) IN ('ABRUZZO','LAZIO') OR cup IN (SELECT unnest(?))", [list(OPERE)]).fetchall():
+if os.path.exists(OCP):
+    cols = [d[0] for d in con.execute(f"SELECT * FROM '{OCP}' LIMIT 0").description]
+    for r in con.execute(f"SELECT * FROM '{OCP}' WHERE upper(regione) IN ('ABRUZZO','LAZIO')").fetchall():
         d = dict(zip(cols, r)); OC[d["cup"]] = d
-    log("OpenCUP: opere di Abruzzo e Lazio (lavori, codice dal 2022) + quelle degli elenchi:", len(OC), "· ultimo codice", max((str(d["gen"]) for d in OC.values()), default="-"))
+    log("OpenCUP", OCP, "colonne", cols)
+    log("OpenCUP: opere di Abruzzo e Lazio:", len(OC), "· ultimo codice", max((str(d["gen"]) for d in OC.values()), default="-"))
+    log("   nature:", Counter((d.get("natura"), d.get("natura_d")) for d in OC.values()).most_common(8))
+    log("   stati:", Counter(d.get("stato") for d in OC.values()).most_common(6))
+    log("   tipologie non lavori:", Counter(d.get("tip") for d in OC.values() if d.get("natura") != "03").most_common(14))
 TEC = defaultdict(list)      # cup -> [(data, importo, oggetto, cig, fonte)]
 if os.path.exists("/tmp/prima_tec.parquet"):
     for cup, cig, d, imp, ogg in con.execute("SELECT cup, cig, data, importo, ogg FROM '/tmp/prima_tec.parquet' WHERE cup IS NOT NULL").fetchall():
@@ -237,13 +240,15 @@ FN = {f["id"]: f for f in FONTI}
 
 def regione_di(c):
     d = OC.get(c)
-    if d and d.get("regione"):
-        r = d["regione"].strip().lower()
-        if r in REG:
-            return r
-        return None
-    o = OPERE.get(c)
-    return (o["reg_testo"] or "").lower() if o and (o["reg_testo"] or "").lower() in REG else None
+    if d:
+        return d["regione"].strip().lower()
+    for f in OPERE.get(c, {}).get("fonti", []):
+        if FN[f].get("regione"):
+            return FN[f]["regione"]
+    return None
+
+
+PROG = re.compile(r"progett|studi", re.I)
 
 
 def scheda(c):
@@ -251,7 +256,8 @@ def scheda(c):
     inc = sorted({(x[0], x[3] or x[2][:40]): x for x in TEC.get(c, [])}.values(), key=lambda x: (x[0] or "", str(x[3])))
     fatti = sorted({t for x in inc for t in tipi(x[2])})
     riga = next(iter(o["righe"].values()), "")
-    return {"cup": c, "ente": NOMI.get(d.get("cf") or "", "") or "", "cf": d.get("cf"), "prov": [p for p in (d.get("prov") or []) if p], "titolo": re.sub(r"\s+", " ", (d.get("descr") or riga or "")).strip()[:260],
+    return {"cup": c, "ente": (d.get("ente") or NOMI.get(d.get("cf") or "", "") or "").title(), "cf": d.get("cf"), "prov": [p for p in (d.get("prov") or []) if p], "comune": [x.title() for x in (d.get("comune") or []) if x][:3],
+            "natura": d.get("natura_d") or "", "tip": d.get("tip") or "", "solo_prog": bool(d.get("natura") and d.get("natura") != "03" and PROG.search((d.get("tip") or "") + " " + (d.get("descr") or ""))), "titolo": re.sub(r"\s+", " ", (d.get("descr") or riga or "")).strip()[:260],
             "costo": d.get("costo"), "codice_dal": str(d.get("gen") or "")[:10], "fonti": o["fonti"], "riga": riga,
             "incarichi": [{"data": x[0], "importo": x[1], "ogg": x[2][:160], "cig": x[3], "da": x[4]} for x in inc][:12], "gia": fatti, "lavori": LAV.get(c),
             "albo": []}
@@ -267,20 +273,21 @@ def principale():
         # opere con codice recente, senza alcun incarico tecnico e senza gara di lavori, non già negli elenchi
         S2 = []
         for c, d in OC.items():
-            if (c in OPERE and not solo_rich(c)) or (d.get("regione") or "").strip().lower() != k:
+            if (c in OPERE and not solo_rich(c)) or d["regione"].strip().lower() != k:
                 continue
-            if str(d.get("gen") or "") < (OGGI - timedelta(days=540)).isoformat() or (d.get("costo") or 0) < 100000 or (d.get("costo") or 0) > 20000000:
+            if str(d.get("gen") or "") < (OGGI - timedelta(days=540)).isoformat() or TEC.get(c) or LAV.get(c) or (d.get("chiusa") or "").strip():
                 continue
-            if TEC.get(c) or LAV.get(c) or d.get("chiusa") or (d.get("tip") or "") == "MANUTENZIONE ORDINARIA":
-                continue
-            S2.append(scheda(c))
+            lavori = d.get("natura") in (None, "03") and 100000 <= (d.get("costo") or 0) <= 20000000 and (d.get("tip") or "") != "MANUTENZIONE ORDINARIA"
+            prog = d.get("natura") not in (None, "03") and PROG.search((d.get("tip") or "") + " " + (d.get("descr") or "")) and not re.search(r"formazion|software|informatic|digital|assunzion|personale|tirocin|borse", d.get("descr") or "", re.I)
+            if lavori or prog:
+                S2.append(scheda(c))
         per = defaultdict(list)
         for a in ALBO[k]:
             for c in a["cup"]:
                 per[c].append(a)
         for s in S1 + S2:
             s["albo"] = per.get(s["cup"], [])
-        OUT[k] = {"aggiornato": datetime.now().isoformat(timespec="minutes"), "contributi": S1, "richieste": [s for s in S3 if not s["incarichi"] and not s["lavori"]], "codice": sorted(S2, key=lambda s: s["codice_dal"], reverse=True),
+        OUT[k] = {"aggiornato": datetime.now().isoformat(timespec="minutes"), "contributi": S1, "richieste": [s for s in S3 if not s["incarichi"] and not s["lavori"]], "codice": sorted([x for x in S2 if not x["solo_prog"]], key=lambda s: s["codice_dal"], reverse=True), "codprog": sorted([x for x in S2 if x["solo_prog"]], key=lambda s: s["codice_dal"], reverse=True),
                   "albo": sorted(ALBO[k], key=lambda a: a["pub"], reverse=True), "aperte": sorted(APERTE[k], key=lambda x: datetime.strptime(x["scad"][:16], "%d/%m/%Y %H:%M"))}
         json.dump(OUT[k], gzip.open(f"indici/prima/{k}.json.gz", "wt"), ensure_ascii=False, default=str)
         senza = [s for s in S1 if not s["incarichi"]]
@@ -303,7 +310,7 @@ def principale():
 
     def carta(s, fonte=True):
         mancano = [t for t in ("progettazione", "direzione lavori", "collaudo") if t not in s["gia"]]
-        h = f'<div class="c"><div class="e">{e(s["ente"] or "ente da verificare")}{" · " + e(", ".join(s["prov"])) if s["prov"] else ""}</div><div class="t">{e(s["titolo"] or s["cup"])}</div>'
+        h = f'<div class="c"><div class="e">{e(s["ente"] or "ente da verificare")}{" · " + e(", ".join(s["comune"] or s["prov"])) if (s["comune"] or s["prov"]) else ""}</div><div class="t">{e(s["titolo"] or s["cup"])}</div>'
         if s["costo"]:
             h += f'<div class="r">Costo dell\'opera: <b>{euro(s["costo"])}</b></div>'
         if fonte:
@@ -331,7 +338,7 @@ def principale():
         alb = [a for a in o["albo"] if not a["fatto"]]
         H = f'<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Prima dell\'incarico · {REG[k]} · GaraPronta</title><style>{CSS}</style><main>'
         H += f'<h1>Prima dell\'incarico · {REG[k]}</h1><p class="s">Opere per cui un incarico tecnico deve ancora essere dato. Aggiornato il {OGGI.strftime("%d/%m/%Y")}. È un elenco di segnali pubblici: l\'ente può anche progettare con i propri uffici.</p>'
-        H += f'<div class="k"><div><b>{len(urg)}</b>con scadenza, progettazione non ancora vista</div><div><b>{len(o["aperte"])}</b>richieste aperte adesso</div><div><b>{len(alb)}</b>atti degli albi pretori</div><div><b>{len(altri) + len(parz)}</b>opere finanziate senza incarico completo</div><div><b>{len(o["codice"])}</b>opere con codice nuovo</div></div>'
+        H += f'<div class="k"><div><b>{len(urg)}</b>con scadenza, progettazione non ancora vista</div><div><b>{len(o["aperte"])}</b>richieste aperte adesso</div><div><b>{len(alb)}</b>atti degli albi pretori</div><div><b>{len(altri) + len(parz)}</b>opere finanziate senza incarico completo</div><div><b>{len(o["codprog"])}</b>codici di progettazione aperti</div><div><b>{len(o["codice"])}</b>opere con codice nuovo</div></div>'
         H += '<h2>1 · Con scadenza: progettazione da affidare</h2><p class="s">Il contributo si perde se il contratto non è firmato entro la data.</p>' + ("".join(carta(s) for s in sorted(urg, key=lambda s: (bool(s["incarichi"]), s["ente"]))) or '<p class="s">Nessuna.</p>')
         H += '<h2>2 · Aperte adesso sulle piattaforme</h2><p class="s">Richieste di preventivo, indagini e gare di servizi tecnici con scadenza futura. In alcune può rispondere solo chi è invitato.</p>'
         H += "".join(f'<div class="c"><div class="e">{e(x["ente"])}</div><div class="t"><a href="{e(x["u"])}">{e(x["t"][:220])}</a></div><div class="r">{e(x["proc"] or "")} · € {e(x["v"])} · scade il <b>{e(x["scad"])}</b></div></div>' for x in o["aperte"]) or '<p class="s">Nessuna in questo momento.</p>'
@@ -339,11 +346,12 @@ def principale():
         H += "".join(f'<div class="c"><div class="e">{e(a["ente"])} · {e(a["pub"])} · {e(a["tipo"])}</div><div class="r">{e(a["ogg"])}</div><div class="r"><a href="{e(a["link"])}">Apri l\'albo dell\'ente</a></div></div>' for a in alb[:80]) or '<p class="s">Nessuno.</p>'
         H += f'<h2>4 · Opere finanziate: incarichi ancora da dare</h2><details><summary>Senza nessun incarico tecnico ({len(altri)})</summary>' + "".join(carta(s) for s in sorted(altri, key=lambda s: s["ente"])[:300]) + "</details>"
         H += f'<details><summary>Con incarichi solo in parte ({len(parz)})</summary>' + "".join(carta(s) for s in sorted(parz, key=lambda s: s["ente"])[:300]) + "</details>"
-        H += f'<h2>5 · Opere con codice nuovo</h2><p class="s">Opere registrate negli ultimi 18 mesi (da 100 mila euro in su) senza incarico tecnico né gara di lavori. Segnale più debole: in passato circa 1 su 6 è diventata incarico entro un anno.</p><details><summary>Elenco ({len(o["codice"])})</summary>' + "".join(carta(s, False) for s in o["codice"][:400]) + "</details>"
+        H += f'<h2>5 · Codici di progettazione aperti</h2><p class="s">L\'ente ha registrato un codice proprio per studi o progettazione negli ultimi 18 mesi e non risulta ancora un incarico collegato.</p><details><summary>Elenco ({len(o["codprog"])})</summary>' + "".join(carta(s, False) for s in o["codprog"][:400]) + "</details>"
+        H += f'<h2>5 bis · Opere con codice nuovo</h2><p class="s">Opere registrate negli ultimi 18 mesi (da 100 mila euro in su) senza incarico tecnico né gara di lavori. Segnale più debole: in passato circa 1 su 6 è diventata incarico entro un anno.</p><details><summary>Elenco ({len(o["codice"])})</summary>' + "".join(carta(s, False) for s in o["codice"][:400]) + "</details>"
         H += f'<h2>6 · Contributi chiesti e non ancora assegnati</h2><p class="s">Opere per cui il comune ha chiesto il contributo statale per la messa in sicurezza 2026-2028 e non risulta tra i finanziati: se arrivano i fondi (anche per scorrimento) servirà il progetto.</p><details><summary>Elenco ({len(o["richieste"])})</summary>' + "".join(carta(s, False) for s in sorted(o["richieste"], key=lambda s: s["ente"])[:400]) + "</details>"
         H += '<h2>Da dove vengono i dati</h2><div class="c">' + "".join(f'<div class="r">{"✓" if n else "✗"} {e(f["nome"])}: {n} opere lette in tutta Italia{"" if nf else " (documento non raggiunto)"}</div>' for f, nf, n, _ in STATO_FONTI) + '<div class="r">✓ OpenCUP (opere con codice), ANAC (incarichi già dati), albi pretori Tinn, piattaforme TuttoGare/ASMECOMM</div></div></main></html>'
         open(f"g/prima/{k}.html", "w").write(H)
-        log(f"pagina {k}: con scadenza {len(urg)} · aperte {len(o['aperte'])} · albo {len(alb)} · senza incarico {len(altri)} · in parte {len(parz)} · codice nuovo {len(o['codice'])} · richieste {len(o['richieste'])}")
+        log(f"pagina {k}: con scadenza {len(urg)} · aperte {len(o['aperte'])} · albo {len(alb)} · senza incarico {len(altri)} · in parte {len(parz)} · codici di progettazione {len(o['codprog'])} · codice nuovo {len(o['codice'])} · richieste {len(o['richieste'])}")
     log("fine")
 
 
